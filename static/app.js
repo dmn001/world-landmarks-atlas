@@ -1354,7 +1354,7 @@
         selectLandmark(item.id, false);
       });
 
-      const marker = new maplibregl.Marker({ element: el, anchor: "bottom", offset: [0, 3] })
+      const marker = new maplibregl.Marker({ element: el, anchor: "bottom", offset: [0, 3], occludedOpacity: 1 })
         .setLngLat([pos.lng, pos.lat])
         .addTo(mlMap);
       mlMarkers.set(item.id, marker);
