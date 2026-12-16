@@ -284,6 +284,23 @@
       "notability": 41
     },
     {
+      "id": "glasgow-city-kelvinbridge",
+      "name": "Kelvinbridge",
+      "built": 1900,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "victorian",
+      "lat": 55.8748,
+      "lng": -4.27977,
+      "location": "Glasgow City, Scotland",
+      "condition": "Cast-iron bridge in Glasgow, Scotland",
+      "summary": "Kelvinbridge — Cast-iron bridge in Glasgow, Scotland in Glasgow City.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kelvinbridge",
+      "notability": 9
+    },
+    {
       "id": "glasgow-city-kelvingrove-art-gallery-and-museum",
       "name": "Kelvingrove Art Gallery and Museum",
       "built": 1901,
@@ -469,6 +486,23 @@
       "summary": "Glasgow Science Centre is a visitor attraction located in the Clyde Waterfront Regeneration area on the south bank of the River Clyde in Glasgow, Scotland. Queen Elizabeth II opened Glasgow Science Centre on 5 July 2001.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Glasgow_Science_Centre",
       "notability": 10
+    },
+    {
+      "id": "glasgow-city-clyde-arc",
+      "name": "Clyde Arc",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 55.8572,
+      "lng": -4.2825,
+      "location": "Glasgow City, Scotland",
+      "condition": "Bridge in Glasgow, Scotland, UK, carries a minor road across River Clyde",
+      "summary": "Clyde Arc — Bridge in Glasgow, Scotland, UK, carries a minor road across River Clyde in Glasgow City.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Clyde_Arc",
+      "notability": 11
     }
   ]
 }

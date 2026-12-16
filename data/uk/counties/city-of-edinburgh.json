@@ -250,6 +250,23 @@
       "notability": 44
     },
     {
+      "id": "city-of-edinburgh-north-bridge",
+      "name": "North Bridge",
+      "built": 1763,
+      "yearDisplay": "1763",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "georgian",
+      "lat": 55.9519,
+      "lng": -3.1884,
+      "location": "City of Edinburgh, Scotland",
+      "condition": "Bridge and street in Edinburgh, Scotland",
+      "summary": "North Bridge — Bridge and street in Edinburgh, Scotland in City of Edinburgh.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/North_Bridge,_Edinburgh",
+      "notability": 7
+    },
+    {
       "id": "city-of-edinburgh-george-iv-bridge",
       "name": "George IV Bridge",
       "built": 1829,
@@ -333,6 +350,23 @@
       "summary": "National Galleries Scotland: Portrait is an art museum on Queen Street, Edinburgh. Portrait holds the national collections of portraits, all of which are of, but not necessarily by, Scots.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Scottish_National_Portrait_Gallery",
       "notability": 19
+    },
+    {
+      "id": "city-of-edinburgh-forth-bridge",
+      "name": "Forth Bridge",
+      "built": 1890,
+      "yearDisplay": "1890",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "victorian",
+      "lat": 55.9984,
+      "lng": -3.3876,
+      "location": "City of Edinburgh, Scotland",
+      "condition": "Railway bridge in eastern Scotland",
+      "summary": "Forth Bridge — Railway bridge in eastern Scotland in City of Edinburgh.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Forth_Bridge",
+      "notability": 55
     },
     {
       "id": "city-of-edinburgh-murrayfield-stadium",
@@ -554,6 +588,23 @@
       "summary": "Modern Two, formerly the Dean Gallery, in Edinburgh, is one of the two buildings housing the Scottish National Gallery of Modern Art, one of Scotland's national art galleries. It is operated by National Galleries Scotland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Modern_Two",
       "notability": 9
+    },
+    {
+      "id": "city-of-edinburgh-queensferry-crossing",
+      "name": "Queensferry Crossing",
+      "built": 2017,
+      "yearDisplay": "2017",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 56.004722,
+      "lng": -3.4125,
+      "location": "City of Edinburgh, Scotland",
+      "condition": "Road bridge across the Firth of Forth, Scotland",
+      "summary": "Queensferry Crossing — Road bridge across the Firth of Forth, Scotland in City of Edinburgh.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Queensferry_Crossing",
+      "notability": 15
     }
   ]
 }

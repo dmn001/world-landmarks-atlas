@@ -114,6 +114,23 @@
       "notability": 10
     },
     {
+      "id": "west-virginia-silver-bridge",
+      "name": "Silver Bridge",
+      "built": 1900,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 38.845,
+      "lng": -82.141111,
+      "location": "West Virginia, South",
+      "condition": "Bridge between West Virginia and Ohio",
+      "summary": "Silver Bridge — Bridge between West Virginia and Ohio in West Virginia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Silver_Bridge",
+      "notability": 15
+    },
+    {
       "id": "us-west-virginia-elakala-falls",
       "name": "Elakala Falls",
       "built": 1950,
@@ -146,6 +163,23 @@
       "summary": "Spruce Knob — Mountain in United States of America.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Spruce_Knob",
       "notability": 12
+    },
+    {
+      "id": "west-virginia-new-river-gorge-bridge",
+      "name": "New River Gorge Bridge",
+      "built": 1977,
+      "yearDisplay": "1977",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 38.068889,
+      "lng": -81.0825,
+      "location": "West Virginia, South",
+      "condition": "Steel arch bridge over New River Gorge near Fayetteville, West Virginia, USA",
+      "summary": "New River Gorge Bridge — Steel arch bridge over New River Gorge near Fayetteville, West Virginia, USA in West Virginia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_River_Gorge_Bridge",
+      "notability": 17
     }
   ]
 }

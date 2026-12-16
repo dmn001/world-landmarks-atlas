@@ -488,7 +488,7 @@ US_QUERIES = [
         "engineering",
         """
         SELECT ?item ?itemLabel ?itemDescription ?coord ?inception ?article ?sitelinks WHERE {
-          VALUES ?cls { wd:Q12280 wd:Q39715 wd:Q12323 wd:Q12518 }
+          VALUES ?cls { wd:Q12280 wd:Q12570 wd:Q158555 wd:Q158626 wd:Q1302299 wd:Q158438 wd:Q537127 wd:Q158218 wd:Q1068842 wd:Q39715 wd:Q12323 wd:Q12518 }
           ?item wdt:P17 wd:Q30 ; wdt:P31 ?cls ; wdt:P625 ?coord ; wikibase:sitelinks ?sitelinks .
           FILTER(?sitelinks >= 7)
           ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> .
@@ -715,7 +715,7 @@ WORLD_QUERIES = [
         "engineering",
         """
         SELECT ?item ?itemLabel ?itemDescription ?coord ?inception ?article ?sitelinks WHERE {
-          VALUES ?cls { wd:Q12280 wd:Q12518 wd:Q11303 wd:Q39715 wd:Q12323 }
+          VALUES ?cls { wd:Q12280 wd:Q12570 wd:Q158555 wd:Q158626 wd:Q1302299 wd:Q158438 wd:Q537127 wd:Q158218 wd:Q1068842 wd:Q12518 wd:Q11303 wd:Q39715 wd:Q12323 }
           ?item wdt:P31 ?cls ; wdt:P625 ?coord ; wikibase:sitelinks ?sitelinks .
           FILTER(?sitelinks >= 26)
           ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> .
