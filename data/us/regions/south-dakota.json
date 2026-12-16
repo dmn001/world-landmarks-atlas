@@ -1,0 +1,168 @@
+{
+  "slug": "south-dakota",
+  "name": "South Dakota",
+  "nation": "Midwest",
+  "tagline": "Midwest USA · 6 Notable Landmarks",
+  "description": "Explore 6 landmarks across South Dakota, United States, in 3D.",
+  "bbox": [
+    -104.053,
+    42.4882,
+    -96.4346,
+    45.9441
+  ],
+  "camera": {
+    "center": [
+      -100.2438,
+      44.2161
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Pre-Columbian & Indigenous",
+      "start": -3000,
+      "end": 1492,
+      "label": "Pre-1492",
+      "summary": "Ancestral cliff dwellings, earthen mounds, petroglyphs, and Indigenous heritage sites."
+    },
+    {
+      "id": "colonial",
+      "name": "Colonial & Founding",
+      "start": 1493,
+      "end": 1800,
+      "label": "1493–1800",
+      "summary": "Spanish missions, colonial forts, Revolutionary War sites, and early civic landmarks."
+    },
+    {
+      "id": "frontier",
+      "name": "19th Century & Frontier",
+      "start": 1801,
+      "end": 1900,
+      "label": "1801–1900",
+      "summary": "Civil War battlefields, pioneering suspension bridges, lighthouses, and national monuments."
+    },
+    {
+      "id": "industrial",
+      "name": "Early 20th Century",
+      "start": 1901,
+      "end": 1959,
+      "label": "1901–1959",
+      "summary": "Art Deco skyscrapers, iconic dams, golden-age bridges, and national park lodges."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Parks",
+      "start": 1960,
+      "end": 2026,
+      "label": "1960–Present",
+      "summary": "Space-age icons, contemporary towers, museums, and America's great natural landscapes."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "us-south-dakota-bear-butte",
+      "name": "Bear Butte",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 44.47582,
+      "lng": -103.42685,
+      "location": "South Dakota, USA",
+      "condition": "Mountain and Plains Indians religious site, host to a South Dakota state park in Meade County, South Dakota",
+      "summary": "Bear Butte — Mountain and Plains Indians religious site, host to a South Dakota state park in Meade County, South Dakota.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bear_Butte",
+      "notability": 8
+    },
+    {
+      "id": "us-south-dakota-jewel-cave-national-monument",
+      "name": "Jewel Cave National Monument",
+      "built": 1908,
+      "yearDisplay": "1908",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 43.72944,
+      "lng": -103.82944,
+      "location": "South Dakota, USA",
+      "condition": "Cave in the Black Hills of South Dakota, USA",
+      "summary": "Jewel Cave National Monument — Cave in the Black Hills of South Dakota, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jewel_Cave_National_Monument",
+      "notability": 14
+    },
+    {
+      "id": "us-south-dakota-badlands-national-park",
+      "name": "Badlands National Park",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 43.75,
+      "lng": -102.5,
+      "location": "South Dakota, USA",
+      "condition": "National park in South Dakota, United States",
+      "summary": "Badlands National Park — National park in South Dakota, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Badlands_National_Park",
+      "notability": 42
+    },
+    {
+      "id": "us-south-dakota-black-elk-peak",
+      "name": "Black Elk Peak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 43.87167,
+      "lng": -103.53167,
+      "location": "South Dakota, USA",
+      "condition": "Tallest mountain in the US state of South Dakota, and the tallest mountain in the United States east of the Rocky Mountains",
+      "summary": "Black Elk Peak — Tallest mountain in the US state of South Dakota, and the tallest mountain in the United States east of the Rocky Mountains.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Black_Elk_Peak",
+      "notability": 18
+    },
+    {
+      "id": "us-south-dakota-mount-rushmore",
+      "name": "Mount Rushmore",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 43.87889,
+      "lng": -103.45917,
+      "location": "South Dakota, USA",
+      "condition": "Mountain in South Dakota featuring a sculpture of four US presidents",
+      "summary": "Mount Rushmore — Mountain in South Dakota featuring a sculpture of four US presidents.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Rushmore",
+      "notability": 96
+    },
+    {
+      "id": "us-south-dakota-wind-cave-national-park",
+      "name": "Wind Cave National Park",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 43.55635,
+      "lng": -103.47865,
+      "location": "South Dakota, USA",
+      "condition": "National park in South Dakota, USA",
+      "summary": "Wind Cave National Park — National park in South Dakota, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wind_Cave_National_Park",
+      "notability": 33
+    }
+  ]
+}

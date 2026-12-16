@@ -1,0 +1,151 @@
+{
+  "slug": "shetland-islands",
+  "name": "Shetland Islands",
+  "nation": "Scotland",
+  "tagline": "Scotland · 5 Notable Landmarks (1598–Present)",
+  "description": "Explore 5 historic and modern landmarks across Shetland Islands, Scotland, in 3D terrain.",
+  "bbox": [
+    -2.11668,
+    59.5115,
+    -0.7547,
+    60.84538
+  ],
+  "camera": {
+    "center": [
+      -1.3904,
+      60.2268
+    ],
+    "zoom": 8.4,
+    "pitch": 50,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Prehistoric & Roman",
+      "start": -3500,
+      "end": 1000,
+      "label": "3500 BC–1000",
+      "summary": "Neolithic stone circles, hillforts, Roman forts, and early medieval kingdoms."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Castles",
+      "start": 1001,
+      "end": 1605,
+      "label": "1001–1605",
+      "summary": "Norman keeps, gothic cathedrals, monastic abbeys, and Tudor strongholds."
+    },
+    {
+      "id": "georgian",
+      "name": "Baronial & Georgian",
+      "start": 1606,
+      "end": 1836,
+      "label": "1606–1836",
+      "summary": "Country estates, Palladian palaces, canals, lighthouses, and early bridges."
+    },
+    {
+      "id": "victorian",
+      "name": "Victorian & Industrial",
+      "start": 1837,
+      "end": 1918,
+      "label": "1837–1918",
+      "summary": "Railway viaducts, grand civic architecture, piers, museums, and seaside icons."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Icons",
+      "start": 1919,
+      "end": 2026,
+      "label": "1919–Present",
+      "summary": "Contemporary architectural landmarks, cultural venues, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "shetland-islands-muness-castle",
+      "name": "Muness Castle",
+      "built": 1598,
+      "yearDisplay": "1598",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 60.689497,
+      "lng": -0.849178,
+      "location": "Shetland Islands, Scotland",
+      "condition": "Castle on Unst, Shetland Islands, Scotland, UK",
+      "summary": "Muness Castle is located on Unst, which is one of the Shetland Islands of Scotland. The castle is three kilometres (two miles) east of the village of Uyeasound.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Muness_Castle",
+      "notability": 15
+    },
+    {
+      "id": "shetland-islands-sumburgh-head-lighthouse",
+      "name": "Sumburgh Head Lighthouse",
+      "built": 1821,
+      "yearDisplay": "1821",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "georgian",
+      "lat": 59.8539,
+      "lng": -1.2747,
+      "location": "Shetland Islands, Scotland",
+      "condition": "Lighthouse at Sumburgh Head on the mainland of Shetland, Shetland Islands, Scotland, UK",
+      "summary": "Sumburgh Head Lighthouse — Lighthouse at Sumburgh Head on the mainland of Shetland, Shetland Islands, Scotland, UK in Shetland Islands.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sumburgh_Head_Lighthouse",
+      "notability": 5
+    },
+    {
+      "id": "shetland-islands-bressay-lighthouse",
+      "name": "Bressay Lighthouse",
+      "built": 1858,
+      "yearDisplay": "1858",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "victorian",
+      "lat": 60.12,
+      "lng": -1.12152,
+      "location": "Shetland Islands, Scotland",
+      "condition": "Lighthouse in Shetland Islands, Scotland, UK",
+      "summary": "Bressay Lighthouse — Lighthouse in Shetland Islands, Scotland, UK in Shetland Islands.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bressay_Lighthouse",
+      "notability": 4
+    },
+    {
+      "id": "shetland-islands-ronas-hill",
+      "name": "Ronas Hill",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 60.533856,
+      "lng": -1.445935,
+      "location": "Shetland Islands, Scotland",
+      "condition": "Natural landmark",
+      "summary": "Ronas Hill (or Rönies Hill) is a hill in Shetland, Scotland. It is classed as a Marilyn, and is the highest point in the Shetland Islands at an elevation of 450 m (1,480 ft).",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ronas_Hill",
+      "notability": 14
+    },
+    {
+      "id": "shetland-islands-shetland-museum",
+      "name": "Shetland Museum",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 60.157833,
+      "lng": -1.150111,
+      "location": "Shetland Islands, Scotland",
+      "condition": "Maritime museum in Shetland Islands, Scotland, United Kingdom",
+      "summary": "Shetland Museum — Maritime museum in Shetland Islands, Scotland, United Kingdom in Shetland Islands.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shetland_Museum",
+      "notability": 7
+    }
+  ]
+}

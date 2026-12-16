@@ -1,0 +1,117 @@
+{
+  "slug": "nigeria",
+  "name": "Nigeria",
+  "nation": "Africa",
+  "tagline": "Africa · 3 Notable Landmarks",
+  "description": "Explore 3 iconic landmarks in Nigeria (Africa) in 3D.",
+  "bbox": [
+    2.686,
+    4.2774,
+    14.6197,
+    13.8729
+  ],
+  "camera": {
+    "center": [
+      8.6529,
+      9.0752
+    ],
+    "zoom": 4.8,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-nigeria-sukur",
+      "name": "Sukur",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 10.74056,
+      "lng": 13.57167,
+      "location": "Nigeria, Africa",
+      "condition": "National monument of Nigeria in Madagali",
+      "summary": "Sukur — National monument of Nigeria in Madagali.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sukur",
+      "notability": 35
+    },
+    {
+      "id": "w-nigeria-osun-osogbo",
+      "name": "Osun-Osogbo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 7.75556,
+      "lng": 4.55222,
+      "location": "Nigeria, Africa",
+      "condition": "Sacred forest along the Osun River in Osogbo, Nigeria",
+      "summary": "Osun-Osogbo — Sacred forest along the Osun River in Osogbo, Nigeria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Osun-Osogbo",
+      "notability": 34
+    },
+    {
+      "id": "w-nigeria-abuja-national-mosque",
+      "name": "Abuja National Mosque",
+      "built": 1984,
+      "yearDisplay": "1984",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 9.06083,
+      "lng": 7.4925,
+      "location": "Nigeria, Africa",
+      "condition": "Mosque in Nigeria",
+      "summary": "Abuja National Mosque — Mosque in Nigeria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abuja_National_Mosque",
+      "notability": 31
+    }
+  ]
+}

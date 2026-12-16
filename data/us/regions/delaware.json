@@ -1,0 +1,117 @@
+{
+  "slug": "delaware",
+  "name": "Delaware",
+  "nation": "South",
+  "tagline": "South USA · 3 Notable Landmarks",
+  "description": "Explore 3 landmarks across Delaware, United States, in 3D.",
+  "bbox": [
+    -75.7865,
+    38.4517,
+    -75.0471,
+    39.8318
+  ],
+  "camera": {
+    "center": [
+      -75.4168,
+      39.1418
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Pre-Columbian & Indigenous",
+      "start": -3000,
+      "end": 1492,
+      "label": "Pre-1492",
+      "summary": "Ancestral cliff dwellings, earthen mounds, petroglyphs, and Indigenous heritage sites."
+    },
+    {
+      "id": "colonial",
+      "name": "Colonial & Founding",
+      "start": 1493,
+      "end": 1800,
+      "label": "1493–1800",
+      "summary": "Spanish missions, colonial forts, Revolutionary War sites, and early civic landmarks."
+    },
+    {
+      "id": "frontier",
+      "name": "19th Century & Frontier",
+      "start": 1801,
+      "end": 1900,
+      "label": "1801–1900",
+      "summary": "Civil War battlefields, pioneering suspension bridges, lighthouses, and national monuments."
+    },
+    {
+      "id": "industrial",
+      "name": "Early 20th Century",
+      "start": 1901,
+      "end": 1959,
+      "label": "1901–1959",
+      "summary": "Art Deco skyscrapers, iconic dams, golden-age bridges, and national park lodges."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Parks",
+      "start": 1960,
+      "end": 2026,
+      "label": "1960–Present",
+      "summary": "Space-age icons, contemporary towers, museums, and America's great natural landscapes."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "us-delaware-fort-christina",
+      "name": "Fort Christina",
+      "built": 1638,
+      "yearDisplay": "1638",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "colonial",
+      "lat": 39.73712,
+      "lng": -75.53846,
+      "location": "Delaware, USA",
+      "condition": "Capital of New Sweden between 1638–1655",
+      "summary": "Fort Christina — Capital of New Sweden between 1638–1655.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Christina",
+      "notability": 13
+    },
+    {
+      "id": "us-delaware-holy-trinity-church",
+      "name": "Holy Trinity Church",
+      "built": 1698,
+      "yearDisplay": "1698",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "colonial",
+      "lat": 39.73853,
+      "lng": -75.54056,
+      "location": "Delaware, USA",
+      "condition": "Church in Wilmington, Delaware",
+      "summary": "Holy Trinity Church — Church in Wilmington, Delaware.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Trinity_Church_(Old_Swedes)",
+      "notability": 5
+    },
+    {
+      "id": "us-delaware-delaware-art-museum",
+      "name": "Delaware Art Museum",
+      "built": 1912,
+      "yearDisplay": "1912",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 39.76537,
+      "lng": -75.5647,
+      "location": "Delaware, USA",
+      "condition": "Art museum located on the Kentmere Parkway in Wilmington, Delaware, USA",
+      "summary": "Delaware Art Museum — Art museum located on the Kentmere Parkway in Wilmington, Delaware, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Delaware_Art_Museum",
+      "notability": 14
+    }
+  ]
+}

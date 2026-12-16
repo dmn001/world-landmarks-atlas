@@ -1,0 +1,117 @@
+{
+  "slug": "bahrain",
+  "name": "Bahrain",
+  "nation": "Asia",
+  "tagline": "Asia · 3 Notable Landmarks",
+  "description": "Explore 3 iconic landmarks in Bahrain (Asia) in 3D.",
+  "bbox": [
+    50.4659,
+    25.8068,
+    50.6072,
+    26.2407
+  ],
+  "camera": {
+    "center": [
+      50.5365,
+      26.0237
+    ],
+    "zoom": 9.2,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-bahrain-dilmun-burial-mounds",
+      "name": "Dilmun Burial Mounds",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 26.14972,
+      "lng": 50.51278,
+      "location": "Bahrain, Asia",
+      "condition": "Archaeological sites in Bahrain",
+      "summary": "Dilmun Burial Mounds — Archaeological sites in Bahrain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dilmun_Burial_Mounds",
+      "notability": 31
+    },
+    {
+      "id": "w-bahrain-qal-at-al-bahrain",
+      "name": "Qal’at al Bahrain",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 26.23361,
+      "lng": 50.52056,
+      "location": "Bahrain, Asia",
+      "condition": "Archaeological site in Bahrain",
+      "summary": "Qal’at al Bahrain — Archaeological site in Bahrain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qal%27at_al-Bahrain",
+      "notability": 51
+    },
+    {
+      "id": "w-bahrain-bahrain-world-trade-center",
+      "name": "Bahrain World Trade Center",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 26.23917,
+      "lng": 50.58139,
+      "location": "Bahrain, Asia",
+      "condition": "Skyscraper",
+      "summary": "Bahrain World Trade Center — Skyscraper.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bahrain_World_Trade_Center",
+      "notability": 26
+    }
+  ]
+}

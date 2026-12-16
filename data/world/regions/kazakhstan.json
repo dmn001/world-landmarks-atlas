@@ -1,0 +1,134 @@
+{
+  "slug": "kazakhstan",
+  "name": "Kazakhstan",
+  "nation": "Asia",
+  "tagline": "Asia · 4 Notable Landmarks",
+  "description": "Explore 4 iconic landmarks in Kazakhstan (Asia) in 3D.",
+  "bbox": [
+    46.6092,
+    40.6194,
+    87.3229,
+    55.3896
+  ],
+  "camera": {
+    "center": [
+      66.966,
+      48.0045
+    ],
+    "zoom": 4.0,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-kazakhstan-saryarka-steppe-and-lakes-of-northern-",
+      "name": "Saryarka – Steppe and Lakes of Northern Kazakhstan",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 50.43333,
+      "lng": 69.18889,
+      "location": "Kazakhstan, Asia",
+      "condition": "UNESCO World Heritage Site in Kazakhstan",
+      "summary": "Saryarka – Steppe and Lakes of Northern Kazakhstan — UNESCO World Heritage Site in Kazakhstan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saryarka_%E2%80%93_Steppe_and_Lakes_of_Northern_Kazakhstan",
+      "notability": 32
+    },
+    {
+      "id": "w-kazakhstan-tanbaly",
+      "name": "Tanbaly",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 43.80333,
+      "lng": 75.535,
+      "location": "Kazakhstan, Asia",
+      "condition": "Archaeological site in Kazakhstan",
+      "summary": "Tanbaly — Archaeological site in Kazakhstan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tanbaly",
+      "notability": 44
+    },
+    {
+      "id": "w-kazakhstan-mausoleum-of-khoja-ahmed-yasawi",
+      "name": "Mausoleum of Khoja Ahmed Yasawi",
+      "built": 1400,
+      "yearDisplay": "1400",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 43.29764,
+      "lng": 68.27104,
+      "location": "Kazakhstan, Asia",
+      "condition": "Mausoleum in the city of Turkistan, Kazakhstan",
+      "summary": "Mausoleum of Khoja Ahmed Yasawi — Mausoleum in the city of Turkistan, Kazakhstan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Khoja_Ahmed_Yasawi",
+      "notability": 50
+    },
+    {
+      "id": "w-kazakhstan-nur-astana-mosque",
+      "name": "Nur-Astana Mosque",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 51.12656,
+      "lng": 71.41574,
+      "location": "Kazakhstan, Asia",
+      "condition": "Mosque in Astana, Kazakhstan",
+      "summary": "Nur-Astana Mosque — Mosque in Astana, Kazakhstan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nur-Astana_Mosque",
+      "notability": 30
+    }
+  ]
+}

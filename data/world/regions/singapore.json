@@ -1,0 +1,100 @@
+{
+  "slug": "singapore",
+  "name": "Singapore",
+  "nation": "Asia",
+  "tagline": "Asia · 2 Notable Landmarks",
+  "description": "Explore 2 iconic landmarks in Singapore (Asia) in 3D.",
+  "bbox": [
+    103.6502,
+    1.2654,
+    103.9697,
+    1.4471
+  ],
+  "camera": {
+    "center": [
+      103.81,
+      1.3563
+    ],
+    "zoom": 10.6,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-singapore-singapore-botanic-gardens",
+      "name": "Singapore Botanic Gardens",
+      "built": 1859,
+      "yearDisplay": "1859",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 1.3151,
+      "lng": 103.8162,
+      "location": "Singapore, Asia",
+      "condition": "Botanical garden located in Singapore",
+      "summary": "Singapore Botanic Gardens — Botanical garden located in Singapore.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Singapore_Botanic_Gardens",
+      "notability": 48
+    },
+    {
+      "id": "w-singapore-one-raffles-place",
+      "name": "One Raffles Place",
+      "built": 1986,
+      "yearDisplay": "1986",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 1.28426,
+      "lng": 103.85106,
+      "location": "Singapore, Asia",
+      "condition": "Skyscraper in Singapore",
+      "summary": "One Raffles Place — Skyscraper in Singapore.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/One_Raffles_Place",
+      "notability": 26
+    }
+  ]
+}

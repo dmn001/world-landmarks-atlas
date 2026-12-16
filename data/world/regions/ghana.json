@@ -1,0 +1,134 @@
+{
+  "slug": "ghana",
+  "name": "Ghana",
+  "nation": "Africa",
+  "tagline": "Africa · 4 Notable Landmarks",
+  "description": "Explore 4 iconic landmarks in Ghana (Africa) in 3D.",
+  "bbox": [
+    -3.2358,
+    4.7625,
+    1.1872,
+    11.1669
+  ],
+  "camera": {
+    "center": [
+      -1.0243,
+      7.9647
+    ],
+    "zoom": 5.5,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-ghana-asante-traditional-buildings",
+      "name": "Asante Traditional Buildings",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 6.40111,
+      "lng": -1.62583,
+      "location": "Ghana, Africa",
+      "condition": "Group of structures and buildings",
+      "summary": "Asante Traditional Buildings — Group of structures and buildings.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Asante_Traditional_Buildings",
+      "notability": 34
+    },
+    {
+      "id": "w-ghana-larabanga-mosque",
+      "name": "Larabanga Mosque",
+      "built": 1421,
+      "yearDisplay": "1421",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 9.2166,
+      "lng": -1.8666,
+      "location": "Ghana, Africa",
+      "condition": "Is a mosque built in the Sudanese architectural style in Ghana",
+      "summary": "Larabanga Mosque — Is a mosque built in the Sudanese architectural style in Ghana.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Larabanga_Mosque",
+      "notability": 32
+    },
+    {
+      "id": "w-ghana-elmina-castle",
+      "name": "Elmina Castle",
+      "built": 1482,
+      "yearDisplay": "1482",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 5.08274,
+      "lng": -1.34821,
+      "location": "Ghana, Africa",
+      "condition": "Fortified colonial trading post in Ghana",
+      "summary": "Elmina Castle — Fortified colonial trading post in Ghana.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elmina_Castle",
+      "notability": 35
+    },
+    {
+      "id": "w-ghana-osu-castle",
+      "name": "Osu Castle",
+      "built": 1659,
+      "yearDisplay": "1659",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 5.54689,
+      "lng": -0.18353,
+      "location": "Ghana, Africa",
+      "condition": "Coastal castle in Osu, Accra, Ghana, built by Denmark-Norway in the 1660s as a slave-trading fort; served as capital of the Danish Gold Coast and later as British colonial seat of government; UNESCO World Heritage Site since 1979",
+      "summary": "Osu Castle — Coastal castle in Osu, Accra, Ghana, built by Denmark-Norway in the 1660s as a slave-trading fort; served as capital of the Danish Gold Coast and later as British colonial seat of government; UNESCO World Heritage Site since 1979.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Osu_Castle",
+      "notability": 27
+    }
+  ]
+}

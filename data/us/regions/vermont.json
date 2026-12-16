@@ -1,0 +1,168 @@
+{
+  "slug": "vermont",
+  "name": "Vermont",
+  "nation": "Northeast",
+  "tagline": "Northeast USA · 6 Notable Landmarks",
+  "description": "Explore 6 landmarks across Vermont, United States, in 3D.",
+  "bbox": [
+    -73.4369,
+    42.7291,
+    -71.4926,
+    45.013
+  ],
+  "camera": {
+    "center": [
+      -72.4647,
+      43.871
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Pre-Columbian & Indigenous",
+      "start": -3000,
+      "end": 1492,
+      "label": "Pre-1492",
+      "summary": "Ancestral cliff dwellings, earthen mounds, petroglyphs, and Indigenous heritage sites."
+    },
+    {
+      "id": "colonial",
+      "name": "Colonial & Founding",
+      "start": 1493,
+      "end": 1800,
+      "label": "1493–1800",
+      "summary": "Spanish missions, colonial forts, Revolutionary War sites, and early civic landmarks."
+    },
+    {
+      "id": "frontier",
+      "name": "19th Century & Frontier",
+      "start": 1801,
+      "end": 1900,
+      "label": "1801–1900",
+      "summary": "Civil War battlefields, pioneering suspension bridges, lighthouses, and national monuments."
+    },
+    {
+      "id": "industrial",
+      "name": "Early 20th Century",
+      "start": 1901,
+      "end": 1959,
+      "label": "1901–1959",
+      "summary": "Art Deco skyscrapers, iconic dams, golden-age bridges, and national park lodges."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Parks",
+      "start": 1960,
+      "end": 2026,
+      "label": "1960–Present",
+      "summary": "Space-age icons, contemporary towers, museums, and America's great natural landscapes."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "us-vermont-vermont-state-house",
+      "name": "Vermont State House",
+      "built": 1833,
+      "yearDisplay": "1833",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 44.2625,
+      "lng": -72.58056,
+      "location": "Vermont, USA",
+      "condition": "State capitol building of the U.S. state of Vermont",
+      "summary": "Vermont State House — State capitol building of the U.S. state of Vermont.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vermont_State_House",
+      "notability": 15
+    },
+    {
+      "id": "us-vermont-fort-crown-point",
+      "name": "Fort Crown Point",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 44.02917,
+      "lng": -73.43111,
+      "location": "Vermont, USA",
+      "condition": "Fort in New York state",
+      "summary": "Fort Crown Point — Fort in New York state.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Crown_Point",
+      "notability": 8
+    },
+    {
+      "id": "us-vermont-fort-saint-fr-d-ric",
+      "name": "Fort Saint-Frédéric",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 44.02917,
+      "lng": -73.43111,
+      "location": "Vermont, USA",
+      "condition": "Fort in New York",
+      "summary": "Fort Saint-Frédéric — Fort in New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Saint-Fr%C3%A9d%C3%A9ric",
+      "notability": 7
+    },
+    {
+      "id": "us-vermont-naulakha",
+      "name": "Naulakha",
+      "built": 1893,
+      "yearDisplay": "1893",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 42.8986,
+      "lng": -72.5642,
+      "location": "Vermont, USA",
+      "condition": "Historic Shingle Style house in Dummerston, Vermont, United States",
+      "summary": "Naulakha — Historic Shingle Style house in Dummerston, Vermont, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Naulakha_(Rudyard_Kipling_House)",
+      "notability": 5
+    },
+    {
+      "id": "us-vermont-stellafane-observatory",
+      "name": "Stellafane Observatory",
+      "built": 1924,
+      "yearDisplay": "1924",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.27828,
+      "lng": -72.51947,
+      "location": "Vermont, USA",
+      "condition": "Observatory in Vermont, USA",
+      "summary": "Stellafane Observatory — Observatory in Vermont, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stellafane",
+      "notability": 8
+    },
+    {
+      "id": "us-vermont-mount-mansfield",
+      "name": "Mount Mansfield",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 44.54361,
+      "lng": -72.81417,
+      "location": "Vermont, USA",
+      "condition": "Highest mountain in Vermont, United States",
+      "summary": "Mount Mansfield — Highest mountain in Vermont, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Mansfield",
+      "notability": 18
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "slug": "liechtenstein",
+  "name": "Liechtenstein",
+  "nation": "Europe",
+  "tagline": "Europe · 1 Notable Landmarks",
+  "description": "Explore 1 iconic landmarks in Liechtenstein (Europe) in 3D.",
+  "bbox": [
+    9.4877,
+    47.0574,
+    9.5803,
+    47.2708
+  ],
+  "camera": {
+    "center": [
+      9.534,
+      47.1641
+    ],
+    "zoom": 10.6,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-liechtenstein-vaduz-castle",
+      "name": "Vaduz Castle",
+      "built": 1350,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 47.13944,
+      "lng": 9.52444,
+      "location": "Liechtenstein, Europe",
+      "condition": "Palace and official residence of the Prince of Liechtenstein",
+      "summary": "Vaduz Castle — Palace and official residence of the Prince of Liechtenstein.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vaduz_Castle",
+      "notability": 41
+    }
+  ]
+}

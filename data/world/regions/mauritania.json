@@ -1,0 +1,134 @@
+{
+  "slug": "mauritania",
+  "name": "Mauritania",
+  "nation": "Africa",
+  "tagline": "Africa · 4 Notable Landmarks",
+  "description": "Explore 4 iconic landmarks in Mauritania (Africa) in 3D.",
+  "bbox": [
+    -17.048,
+    14.7454,
+    -4.8226,
+    27.2859
+  ],
+  "camera": {
+    "center": [
+      -10.9353,
+      21.0157
+    ],
+    "zoom": 4.8,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-mauritania-ancient-ksour-of-ouadane-chinguetti-ti",
+      "name": "Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 20.92889,
+      "lng": -11.62361,
+      "location": "Mauritania, Africa",
+      "condition": "Group of buildings in Mauritania",
+      "summary": "Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata — Group of buildings in Mauritania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ancient_Ksour_of_Ouadane,_Chinguetti,_Tichitt_and_Oualata",
+      "notability": 16
+    },
+    {
+      "id": "w-mauritania-koumbi-saleh",
+      "name": "Koumbi Saleh",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 15.75614,
+      "lng": -7.97144,
+      "location": "Mauritania, Africa",
+      "condition": "Commune of Mauritania",
+      "summary": "Koumbi Saleh — Commune of Mauritania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Koumbi_Saleh",
+      "notability": 24
+    },
+    {
+      "id": "w-mauritania-island-of-saint-louis",
+      "name": "Island of Saint-Louis",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 16.02778,
+      "lng": -16.50444,
+      "location": "Mauritania, Africa",
+      "condition": "Island in Senegal",
+      "summary": "Island of Saint-Louis — Island in Senegal.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Island_of_Saint-Louis",
+      "notability": 12
+    },
+    {
+      "id": "w-mauritania-banc-d-arguin-national-park",
+      "name": "Banc d'Arguin National Park",
+      "built": 1976,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 20.23472,
+      "lng": -16.10889,
+      "location": "Mauritania, Africa",
+      "condition": "Mauritanian National Park",
+      "summary": "Banc d'Arguin National Park — Mauritanian National Park.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Banc_d%27Arguin_National_Park",
+      "notability": 51
+    }
+  ]
+}

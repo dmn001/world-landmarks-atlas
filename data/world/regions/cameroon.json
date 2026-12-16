@@ -1,0 +1,100 @@
+{
+  "slug": "cameroon",
+  "name": "Cameroon",
+  "nation": "Africa",
+  "tagline": "Africa · 2 Notable Landmarks",
+  "description": "Explore 2 iconic landmarks in Cameroon (Africa) in 3D.",
+  "bbox": [
+    8.5559,
+    1.6762,
+    16.1834,
+    13.0785
+  ],
+  "camera": {
+    "center": [
+      12.3697,
+      7.3773
+    ],
+    "zoom": 4.8,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-cameroon-diy-gid-biy",
+      "name": "Diy-Gid-Biy",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 10.91667,
+      "lng": 13.83333,
+      "location": "Cameroon, Africa",
+      "condition": "Monument of Cameroon",
+      "summary": "Diy-Gid-Biy — Monument of Cameroon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Diy-Gid-Biy",
+      "notability": 12
+    },
+    {
+      "id": "w-cameroon-dja-faunal-reserve",
+      "name": "Dja Faunal Reserve",
+      "built": 1987,
+      "yearDisplay": "1987",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "modern",
+      "lat": 3.0167,
+      "lng": 12.9833,
+      "location": "Cameroon, Africa",
+      "condition": "Reserve in Cameroon",
+      "summary": "Dja Faunal Reserve — Reserve in Cameroon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dja_Faunal_Reserve",
+      "notability": 40
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "slug": "libya",
+  "name": "Libya",
+  "nation": "Africa",
+  "tagline": "Africa · 5 Notable Landmarks",
+  "description": "Explore 5 iconic landmarks in Libya (Africa) in 3D.",
+  "bbox": [
+    9.3103,
+    19.4966,
+    25.1505,
+    33.1819
+  ],
+  "camera": {
+    "center": [
+      17.2304,
+      26.3392
+    ],
+    "zoom": 4.8,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-libya-old-town-of-ghadam-s",
+      "name": "Old Town of Ghadamès",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 30.132,
+      "lng": 9.497,
+      "location": "Libya, Africa",
+      "condition": "World heritage site in Libya",
+      "summary": "Old Town of Ghadamès — World heritage site in Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_town_of_Ghadames",
+      "notability": 15
+    },
+    {
+      "id": "w-libya-cyrene",
+      "name": "Cyrene",
+      "built": -629,
+      "yearDisplay": "c. 629 BC",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 32.81667,
+      "lng": 21.85,
+      "location": "Libya, Africa",
+      "condition": "Ancient Greek and Roman city near present-day Shahhat, Libya",
+      "summary": "Cyrene — Ancient Greek and Roman city near present-day Shahhat, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cyrene,_Libya",
+      "notability": 75
+    },
+    {
+      "id": "w-libya-archaeological-site-of-sabratha",
+      "name": "Archaeological Site of Sabratha",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 32.80528,
+      "lng": 12.485,
+      "location": "Libya, Africa",
+      "condition": "Archaeological Site in Libya",
+      "summary": "Archaeological Site of Sabratha — Archaeological Site in Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Archaeological_Site_of_Sabratha",
+      "notability": 19
+    },
+    {
+      "id": "w-libya-ptolemais",
+      "name": "Ptolemais",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 32.70695,
+      "lng": 20.95292,
+      "location": "Libya, Africa",
+      "condition": "One of the ancient capitals of Cyrenaica",
+      "summary": "Ptolemais — One of the ancient capitals of Cyrenaica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ptolemais,_Cyrenaica",
+      "notability": 22
+    },
+    {
+      "id": "w-libya-tadrart-acacus",
+      "name": "Tadrart Acacus",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 24.83343,
+      "lng": 10.33332,
+      "location": "Libya, Africa",
+      "condition": "Mountain range in the desert of the Ghat District in western Libya",
+      "summary": "Tadrart Acacus — Mountain range in the desert of the Ghat District in western Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Acacus_Mountains",
+      "notability": 55
+    }
+  ]
+}

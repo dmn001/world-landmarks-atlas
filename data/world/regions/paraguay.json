@@ -1,0 +1,100 @@
+{
+  "slug": "paraguay",
+  "name": "Paraguay",
+  "nation": "South America",
+  "tagline": "South America · 2 Notable Landmarks",
+  "description": "Explore 2 iconic landmarks in Paraguay (South America) in 3D.",
+  "bbox": [
+    -62.651,
+    -27.5538,
+    -54.2418,
+    -19.2862
+  ],
+  "camera": {
+    "center": [
+      -58.4464,
+      -23.42
+    ],
+    "zoom": 5.5,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-paraguay-jes-s-de-tavarang",
+      "name": "Jesús de Tavarangüé",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": -27.056,
+      "lng": -55.753,
+      "location": "Paraguay, South America",
+      "condition": "Historic Jesuit mission in Itapúa Department, Paraguay",
+      "summary": "Jesús de Tavarangüé — Historic Jesuit mission in Itapúa Department, Paraguay.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ruins_of_Jes%C3%BAs_de_Tavarangue",
+      "notability": 27
+    },
+    {
+      "id": "w-paraguay-la-sant-sima-trinidad-del-paran",
+      "name": "La Santísima Trinidad del Paraná",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": -27.132,
+      "lng": -55.702,
+      "location": "Paraguay, South America",
+      "condition": "Historic Jesuit mission in Itapúa Department, Paraguay",
+      "summary": "La Santísima Trinidad del Paraná — Historic Jesuit mission in Itapúa Department, Paraguay.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Sant%C3%ADsima_Trinidad_de_Paran%C3%A1",
+      "notability": 28
+    }
+  ]
+}

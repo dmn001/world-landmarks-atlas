@@ -1,0 +1,134 @@
+{
+  "slug": "malta",
+  "name": "Malta",
+  "nation": "Europe",
+  "tagline": "Europe · 4 Notable Landmarks",
+  "description": "Explore 4 iconic landmarks in Malta (Europe) in 3D.",
+  "bbox": [
+    14.1804,
+    35.8217,
+    14.5662,
+    36.0604
+  ],
+  "camera": {
+    "center": [
+      14.4588,
+      35.9001
+    ],
+    "zoom": 10.6,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-malta-hypogeum-of-al-saflieni",
+      "name": "Hypogeum of Ħal Saflieni",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 35.86956,
+      "lng": 14.50688,
+      "location": "Malta, Europe",
+      "condition": "Neolithic subterranean structure in Malta",
+      "summary": "Hypogeum of Ħal Saflieni — Neolithic subterranean structure in Malta.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/%C4%A6al_Saflieni_Hypogeum",
+      "notability": 47
+    },
+    {
+      "id": "w-malta-tarxien-temples",
+      "name": "Tarxien Temples",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 35.86917,
+      "lng": 14.51194,
+      "location": "Malta, Europe",
+      "condition": "Archaeological complex in Tarxien, Malta",
+      "summary": "Tarxien Temples — Archaeological complex in Tarxien, Malta.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tarxien_Temples",
+      "notability": 29
+    },
+    {
+      "id": "w-malta-mnajdra",
+      "name": "Mnajdra",
+      "built": 1680,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 35.82667,
+      "lng": 14.43639,
+      "location": "Malta, Europe",
+      "condition": "Megalithic temple complex in Malta",
+      "summary": "Mnajdra — Megalithic temple complex in Malta.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mnajdra",
+      "notability": 33
+    },
+    {
+      "id": "w-malta-a-ar-qim",
+      "name": "Ħaġar Qim",
+      "built": 1680,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 35.82778,
+      "lng": 14.44222,
+      "location": "Malta, Europe",
+      "condition": "Megalithic temple complex",
+      "summary": "Ħaġar Qim — Megalithic temple complex.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/%C4%A6a%C4%A1ar_Qim",
+      "notability": 30
+    }
+  ]
+}

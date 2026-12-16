@@ -1,0 +1,2094 @@
+(() => {
+  const STORAGE_KEY = "world_atlas_3d_state_v1";
+  const HOVER_DELAY_MS = 200;
+
+  const COLORS = {
+    castle: "#f59e0b",
+    ancient: "#c084fc",
+    estate: "#38bdf8",
+    engineering: "#f472b6",
+    natural: "#34d399",
+    modern: "#34d399",
+    present: "#2dd4bf",
+    old: "#f472b6",
+    new: "#fbbf24",
+    landmark: "#a78bfa",
+  };
+
+  const VEGAS_STRIP_LINE = [
+    [-115.1728, 36.0820],
+    [-115.1728, 36.1024],
+    [-115.1728, 36.1147],
+    [-115.1695, 36.1255],
+    [-115.1642, 36.1355],
+    [-115.1567, 36.1436],
+    [-115.1566, 36.1475],
+  ];
+
+  const TERRAIN_SOURCE = {
+    type: "raster-dem",
+    tiles: ["https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png"],
+    encoding: "terrarium",
+    tileSize: 256,
+    maxzoom: 15,
+  };
+
+  function loadSavedPrefs() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      return raw ? JSON.parse(raw) : {};
+    } catch (_) {
+      return {};
+    }
+  }
+
+  const saved = loadSavedPrefs();
+  const VALID_ATLASES = ["world", "us", "uk", "vegas"];
+  const VALID_RANK_MODES = ["all", "top3-unit", "top10", "top20", "top50"];
+
+  const state = {
+    atlas: VALID_ATLASES.includes(saved.atlas) ? saved.atlas : "world",
+    meta: null,
+    region: null,
+    landmarks: [],
+    eras: [],
+    timelineStops: [],
+    filter: saved.filter || "all",
+    eraFilter: saved.eraFilter || "all",
+    rankMode: VALID_RANK_MODES.includes(saved.rankMode) ? saved.rankMode : "all",
+    sortMode: saved.sortMode === "rank" ? "rank" : "chrono",
+    search: "",
+    timeMachine: Boolean(saved.timeMachine),
+    sliderPos: typeof saved.sliderPos === "number" ? saved.sliderPos : 1000,
+    year: 2026,
+    selectedId: saved.selectedId || null,
+    mapStyle: ["dark", "road", "satellite"].includes(saved.mapStyle) ? saved.mapStyle : "dark",
+    is3D: saved.is3D !== undefined ? Boolean(saved.is3D) : true,
+    terrainOn: saved.terrainOn !== undefined ? Boolean(saved.terrainOn) : true,
+    showLabels: saved.showLabels !== undefined ? Boolean(saved.showLabels) : true,
+    showBorders: saved.showBorders !== undefined ? Boolean(saved.showBorders) : true,
+    showRegionNames: Boolean(saved.showRegionNames),
+    orbiting: false,
+    orbitRaf: null,
+    playing: false,
+    playTimer: null,
+    bordersByAtlas: new Map(),
+    regionLabelsByAtlas: new Map(),
+    wasDragging: false,
+    listLimit: 120,
+    usingGpuPoints: false,
+    styleReady: false,
+    savedRegionSlug: saved.regionSlug || null,
+    savedCamera: saved.camera || null,
+    savedAtlas: saved.atlas || null,
+  };
+
+  let mlMap = null;
+  let mlMarkers = new Map();
+  let hoverTimer = null;
+  let pendingHoverId = null;
+  const wikiImageCache = new Map();
+
+  // DOM refs
+  const brandMark = document.getElementById("brandMark");
+  const regionTitleEl = document.getElementById("regionTitle");
+  const regionTotalPill = document.getElementById("regionTotalPill");
+  const regionTaglineEl = document.getElementById("regionTagline");
+  const regionPickerRow = document.getElementById("regionPickerRow");
+  const regionSelect = document.getElementById("regionSelect");
+  const prevRegionBtn = document.getElementById("prevRegionBtn");
+  const nextRegionBtn = document.getElementById("nextRegionBtn");
+  const searchInput = document.getElementById("searchInput");
+  const filterPillsEl = document.getElementById("filterPills");
+  const top3UnitBtn = document.getElementById("top3UnitBtn");
+  const timeMachineToggle = document.getElementById("timeMachineToggle");
+  const visibleCountEl = document.getElementById("visibleCount");
+  const landmarkListEl = document.getElementById("landmarkList");
+  const allAtlasBtn = document.getElementById("allAtlasBtn");
+  const regionNamesBtn = document.getElementById("regionNamesBtn");
+  const bordersBtn = document.getElementById("bordersBtn");
+  const labelsBtn = document.getElementById("labelsBtn");
+  const terrainBtn = document.getElementById("terrainBtn");
+  const toggle3dBtn = document.getElementById("toggle3dBtn");
+  const orbitBtn = document.getElementById("orbitBtn");
+  const fitBtn = document.getElementById("fitBtn");
+  const mapLegendEl = document.getElementById("mapLegend");
+  const northBtn = document.getElementById("northBtn");
+  const northNeedle = document.getElementById("northNeedle");
+  const rotateLeftBtn = document.getElementById("rotateLeftBtn");
+  const rotateRightBtn = document.getElementById("rotateRightBtn");
+  const tiltUpBtn = document.getElementById("tiltUpBtn");
+  const tiltDownBtn = document.getElementById("tiltDownBtn");
+  const mouseHintEl = document.getElementById("mouseHint");
+  const detailCard = document.getElementById("detailCard");
+  const detailContent = document.getElementById("detailContent");
+  const closeDetailBtn = document.getElementById("closeDetailBtn");
+  const playPauseBtn = document.getElementById("playPauseBtn");
+  const yearLabel = document.getElementById("yearLabel");
+  const eraLabel = document.getElementById("eraLabel");
+  const eraChipsEl = document.getElementById("eraChips");
+  const timelineMarkersEl = document.getElementById("timelineMarkers");
+  const eraSlider = document.getElementById("eraSlider");
+  const timelineTicksEl = document.getElementById("timelineTicks");
+
+  function savePrefs() {
+    try {
+      const payload = {
+        atlas: state.atlas,
+        regionSlug: state.region ? state.region.slug : state.savedRegionSlug,
+        selectedId: state.selectedId,
+        mapStyle: state.mapStyle,
+        is3D: state.is3D,
+        terrainOn: state.terrainOn,
+        showLabels: state.showLabels,
+        showBorders: state.showBorders,
+        showRegionNames: state.showRegionNames,
+        filter: state.filter,
+        eraFilter: state.eraFilter,
+        rankMode: state.rankMode,
+        sortMode: state.sortMode,
+        timeMachine: state.timeMachine,
+        sliderPos: state.sliderPos,
+        camera: mlMap
+          ? {
+              center: [mlMap.getCenter().lng, mlMap.getCenter().lat],
+              zoom: Number(mlMap.getZoom().toFixed(3)),
+              pitch: Number(mlMap.getPitch().toFixed(1)),
+              bearing: Number(mlMap.getBearing().toFixed(1)),
+            }
+          : state.savedCamera,
+      };
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+    } catch (_) {}
+  }
+
+  /* ---------------- TIMELINE MATH ---------------- */
+
+  function posToYear(pos) {
+    const stops = state.timelineStops;
+    if (!stops || stops.length < 2) return 2026;
+    const clamped = Math.max(0, Math.min(1000, pos));
+    for (let i = 0; i < stops.length - 1; i++) {
+      const a = stops[i];
+      const b = stops[i + 1];
+      if (clamped >= a.pos && clamped <= b.pos) {
+        const t = (clamped - a.pos) / (b.pos - a.pos);
+        return Math.round(a.year + t * (b.year - a.year));
+      }
+    }
+    return stops[stops.length - 1].year;
+  }
+
+  function yearToPos(year) {
+    const stops = state.timelineStops;
+    if (!stops || stops.length < 2) return 1000;
+    if (year <= stops[0].year) return 0;
+    const last = stops[stops.length - 1];
+    if (year >= last.year) return 1000;
+    for (let i = 0; i < stops.length - 1; i++) {
+      const a = stops[i];
+      const b = stops[i + 1];
+      if (year >= a.year && year <= b.year) {
+        const t = (year - a.year) / (b.year - a.year);
+        return a.pos + t * (b.pos - a.pos);
+      }
+    }
+    return 1000;
+  }
+
+  function formatYear(y) {
+    if (y < 0) return `${Math.abs(y)} BC`;
+    if (y < 1000) return `${y} AD`;
+    return String(y);
+  }
+
+  /* ---------------- CATEGORY & STYLING HELPERS ---------------- */
+
+  function markerColor(item) {
+    if (state.atlas === "vegas") {
+      if (item.category === "landmark") {
+        if (item.status === "closed") return COLORS.old;
+        if (item.status === "upcoming") return COLORS.new;
+        return COLORS.landmark;
+      }
+      if (item.category === "new" || item.status === "upcoming") return COLORS.new;
+      if (item.status === "closed") return COLORS.old;
+      return COLORS.present;
+    }
+    return COLORS[item.category] || COLORS.castle;
+  }
+
+  function tagInfo(item) {
+    if (state.atlas === "vegas") {
+      if (item.status === "upcoming") return { text: `Est. ${item.built}`, cls: "tag-castle" };
+      if (item.status === "closed") return { text: `Closed ${item.closed}`, cls: "tag-ruin" };
+      if (item.category === "landmark") return { text: "Landmark", cls: "tag-ancient" };
+      if (item.category === "new") return { text: "New", cls: "tag-castle" };
+      return { text: "Open", cls: "tag-open" };
+    }
+    if (item.status === "ruin") return { text: "Ruin", cls: "tag-ruin" };
+    if (item.category === "ancient") return { text: "Ancient", cls: "tag-ancient" };
+    if (item.category === "castle") return { text: state.atlas === "us" ? "Fort / Mon." : "Castle", cls: "tag-castle" };
+    if (item.category === "estate") return { text: state.atlas === "world" ? "Palace / Sacred" : "Estate", cls: "tag-estate" };
+    if (item.category === "engineering") return { text: "Engineering", cls: "tag-engineering" };
+    if (item.category === "natural") return { text: "Natural", cls: "tag-natural" };
+    return { text: "Modern", cls: "tag-natural" };
+  }
+
+  function renderAtlasFilterPillsAndLegend() {
+    if (state.atlas === "vegas") {
+      const pills = [
+        ["all", "All", null],
+        ["present", "Present", "dot-open"],
+        ["old", "Past", "dot-ruin"],
+        ["new", "New & Upcoming", "dot-new"],
+        ["landmark", "Landmarks", "dot-ancient"],
+      ];
+      filterPillsEl.innerHTML = pills
+        .map(
+          ([k, lbl, dot]) =>
+            `<button class="pill ${state.filter === k ? "active" : ""}" data-filter="${k}" role="tab">${
+              dot ? `<span class="dot ${dot}"></span>` : ""
+            }${lbl}</button>`
+        )
+        .join("");
+      mapLegendEl.innerHTML = `
+        <span><i class="dot dot-open"></i> Present</span>
+        <span><i class="dot dot-ruin"></i> Past / Demolished</span>
+        <span><i class="dot dot-new"></i> Newest / Upcoming</span>
+        <span><i class="dot dot-ancient"></i> Landmark</span>
+      `;
+    } else {
+      const castleLabel = state.atlas === "us" ? "Forts & Mon." : "Castles";
+      const estateLabel = state.atlas === "world" ? "Palaces & Sacred" : "Estates & Kirks";
+      const pills = [
+        ["all", "All", null],
+        ["castle", castleLabel, "dot-castle"],
+        ["ancient", "Ancient", "dot-ancient"],
+        ["estate", estateLabel, "dot-estate"],
+        ["engineering", "Bridges & Towers", "dot-engineering"],
+        ["natural", "Natural & Modern", "dot-natural"],
+        ["ruins", "Ruins", "dot-ruin"],
+      ];
+      filterPillsEl.innerHTML = pills
+        .map(
+          ([k, lbl, dot]) =>
+            `<button class="pill ${state.filter === k ? "active" : ""}" data-filter="${k}" role="tab">${
+              dot ? `<span class="dot ${dot}"></span>` : ""
+            }${lbl}</button>`
+        )
+        .join("");
+      mapLegendEl.innerHTML = `
+        <span><i class="dot dot-castle"></i> ${castleLabel}</span>
+        <span><i class="dot dot-ancient"></i> Ancient</span>
+        <span><i class="dot dot-estate"></i> ${estateLabel}</span>
+        <span><i class="dot dot-engineering"></i> Engineering</span>
+        <span><i class="dot dot-natural"></i> Natural / Modern</span>
+      `;
+    }
+
+    filterPillsEl.querySelectorAll(".pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.filter = btn.dataset.filter;
+        filterPillsEl.querySelectorAll(".pill").forEach((b) => b.classList.toggle("active", b.dataset.filter === state.filter));
+        savePrefs();
+        renderAll();
+      });
+    });
+  }
+
+  function syncToolbarFromState() {
+    document.querySelectorAll(".style-btn").forEach((b) => b.classList.toggle("active", b.dataset.style === state.mapStyle));
+    bordersBtn.classList.toggle("is-active", state.showBorders);
+    regionNamesBtn.classList.toggle("is-active", state.showRegionNames);
+    labelsBtn.classList.toggle("is-active", state.showLabels);
+    terrainBtn.classList.toggle("is-active", state.terrainOn);
+    document.getElementById("map").classList.toggle("hide-labels", !state.showLabels);
+    timeMachineToggle.checked = state.timeMachine;
+    eraSlider.value = state.sliderPos;
+    document.querySelectorAll(".rank-pill").forEach((btn) => {
+      const active = btn.dataset.rank === state.rankMode;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-checked", String(active));
+    });
+    document.querySelectorAll(".sort-chip").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.sort === state.sortMode);
+    });
+    update3DButton();
+  }
+
+  function updateAtlasTabsUI() {
+    const slug = state.region ? state.region.slug : "";
+    document.querySelectorAll(".atlas-tab").forEach((btn) => {
+      const isEuropeTab = btn.dataset.start === "group-europe";
+      let active = false;
+      if (state.atlas === "world") {
+        active = isEuropeTab ? slug === "group-europe" : slug !== "group-europe" && btn.dataset.atlas === "world";
+      } else {
+        active = btn.dataset.atlas === state.atlas;
+      }
+      btn.classList.toggle("active", active);
+    });
+  }
+
+  function getFilteredLandmarks() {
+    const base = state.landmarks.filter((item) => {
+      if (state.atlas === "vegas") {
+        if (state.filter === "present" && item.status !== "open") return false;
+        if (state.filter === "old" && item.status !== "closed") return false;
+        if (state.filter === "new" && item.category !== "new" && item.built < 2020) return false;
+        if (state.filter === "landmark" && !item.isLandmark) return false;
+      } else {
+        if (state.filter === "ruins" && item.status !== "ruin") return false;
+        if (state.filter === "natural" && item.category !== "natural" && item.category !== "modern") return false;
+        if (
+          state.filter !== "all" &&
+          state.filter !== "ruins" &&
+          state.filter !== "natural" &&
+          item.category !== state.filter
+        ) {
+          return false;
+        }
+      }
+
+      if (state.eraFilter !== "all" && item.era !== state.eraFilter) return false;
+
+      if (state.timeMachine) {
+        if (item.built > state.year) return false;
+        if (state.atlas === "vegas" && item.closed !== null && item.closed !== undefined && item.closed < state.year) {
+          return false;
+        }
+      }
+
+      if (state.search) {
+        const q = state.search.toLowerCase();
+        const hay = [
+          item.name,
+          item.summary,
+          item.location,
+          item.condition,
+          item.yearDisplay,
+          item.regionName || "",
+          item.groupName || "",
+        ]
+          .join(" ")
+          .toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+
+      return true;
+    });
+
+    // Rank by notability (Wikipedia sitelinks)
+    const byRank = [...base].sort((a, b) => (b.notability || 0) - (a.notability || 0) || a.built - b.built);
+    const viewRankMap = new Map();
+    const unitCounts = new Map();
+    const unitRankMap = new Map();
+
+    byRank.forEach((item, idx) => {
+      viewRankMap.set(item.id, idx + 1);
+      const uKey = item.regionSlug || "default";
+      const uRank = (unitCounts.get(uKey) || 0) + 1;
+      unitCounts.set(uKey, uRank);
+      unitRankMap.set(item.id, uRank);
+    });
+
+    let result = base;
+    if (state.rankMode === "top3-unit") {
+      result = base.filter((item) => unitRankMap.get(item.id) <= 3);
+    } else if (state.rankMode === "top10") {
+      result = byRank.slice(0, 10);
+    } else if (state.rankMode === "top20") {
+      result = byRank.slice(0, 20);
+    } else if (state.rankMode === "top50") {
+      result = byRank.slice(0, 50);
+    }
+
+    const enriched = result.map((item) => ({
+      ...item,
+      _viewRank: viewRankMap.get(item.id),
+      _unitRank: unitRankMap.get(item.id),
+      _displayRank: state.rankMode === "top3-unit" ? unitRankMap.get(item.id) : viewRankMap.get(item.id),
+    }));
+
+    if (state.sortMode === "rank") {
+      enriched.sort((a, b) => a._viewRank - b._viewRank);
+    } else {
+      enriched.sort((a, b) => a.built - b.built || a.name.localeCompare(b.name));
+    }
+    return enriched;
+  }
+
+  /* ---------------- MAP STYLES & BORDERS ---------------- */
+
+  function buildDarkStyle() {
+    return {
+      version: 8,
+      name: "Atlas Dark 3D",
+      glyphs: "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf",
+      sources: {
+        openmaptiles: { type: "vector", url: "https://tiles.openfreemap.org/planet" },
+        "terrain-dem": TERRAIN_SOURCE,
+      },
+      layers: [
+        { id: "background", type: "background", paint: { "background-color": "#0b131a" } },
+        {
+          id: "landcover-wood",
+          type: "fill",
+          source: "openmaptiles",
+          "source-layer": "landcover",
+          filter: ["in", "class", "wood", "grass", "park", "wetland"],
+          paint: { "fill-color": "#10211d", "fill-opacity": 0.6 },
+        },
+        {
+          id: "hillshade",
+          type: "hillshade",
+          source: "terrain-dem",
+          paint: {
+            "hillshade-shadow-color": "#04080c",
+            "hillshade-highlight-color": "#2c4955",
+            "hillshade-accent-color": "#192e36",
+            "hillshade-exaggeration": 0.6,
+          },
+        },
+        { id: "water", type: "fill", source: "openmaptiles", "source-layer": "water", paint: { "fill-color": "#091f33" } },
+        { id: "waterway", type: "line", source: "openmaptiles", "source-layer": "waterway", paint: { "line-color": "#143754", "line-width": 1.2 } },
+        {
+          id: "roads-minor",
+          type: "line",
+          source: "openmaptiles",
+          "source-layer": "transportation",
+          filter: ["in", "class", "minor", "service", "secondary", "tertiary"],
+          paint: { "line-color": "#1d2c38", "line-width": ["interpolate", ["linear"], ["zoom"], 8, 0.5, 15, 2.8] },
+        },
+        {
+          id: "roads-major",
+          type: "line",
+          source: "openmaptiles",
+          "source-layer": "transportation",
+          filter: ["in", "class", "primary", "trunk", "motorway"],
+          paint: { "line-color": "#3f5360", "line-width": ["interpolate", ["linear"], ["zoom"], 5, 0.8, 15, 6] },
+        },
+        {
+          id: "building-3d",
+          type: "fill-extrusion",
+          source: "openmaptiles",
+          "source-layer": "building",
+          minzoom: 12.5,
+          filter: ["!", ["has", "hide_3d"]],
+          paint: {
+            "fill-extrusion-color": [
+              "interpolate",
+              ["linear"],
+              ["coalesce", ["get", "render_height"], 10],
+              0, "#1c2c3a",
+              30, "#2f4761",
+              100, "#5a5a75",
+              200, "#7c6b64",
+            ],
+            "fill-extrusion-height": ["coalesce", ["get", "render_height"], 10],
+            "fill-extrusion-base": ["coalesce", ["get", "render_min_height"], 0],
+            "fill-extrusion-opacity": 0.9,
+            "fill-extrusion-vertical-gradient": true,
+          },
+        },
+        {
+          id: "place-labels",
+          type: "symbol",
+          source: "openmaptiles",
+          "source-layer": "place",
+          filter: ["in", "class", "city", "town"],
+          layout: {
+            "text-field": ["coalesce", ["get", "name:en"], ["get", "name"]],
+            "text-font": ["Noto Sans Bold"],
+            "text-size": ["interpolate", ["linear"], ["zoom"], 4, 9, 11, 13],
+          },
+          paint: { "text-color": "#94aec0", "text-halo-color": "#080f14", "text-halo-width": 1.6 },
+        },
+      ],
+    };
+  }
+
+  function buildSatelliteStyle() {
+    return {
+      version: 8,
+      name: "Atlas Satellite 3D",
+      glyphs: "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf",
+      sources: {
+        esri: {
+          type: "raster",
+          tiles: ["https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"],
+          tileSize: 256,
+          attribution: "Tiles &copy; Esri",
+        },
+        openmaptiles: { type: "vector", url: "https://tiles.openfreemap.org/planet" },
+        "terrain-dem": TERRAIN_SOURCE,
+      },
+      layers: [
+        { id: "esri-satellite", type: "raster", source: "esri" },
+        {
+          id: "building-3d",
+          type: "fill-extrusion",
+          source: "openmaptiles",
+          "source-layer": "building",
+          minzoom: 13.5,
+          filter: ["!", ["has", "hide_3d"]],
+          paint: {
+            "fill-extrusion-color": "#d8c39b",
+            "fill-extrusion-height": ["coalesce", ["get", "render_height"], 10],
+            "fill-extrusion-base": ["coalesce", ["get", "render_min_height"], 0],
+            "fill-extrusion-opacity": 0.45,
+          },
+        },
+        {
+          id: "place-labels",
+          type: "symbol",
+          source: "openmaptiles",
+          "source-layer": "place",
+          filter: ["in", "class", "city", "town"],
+          layout: {
+            "text-field": ["coalesce", ["get", "name:en"], ["get", "name"]],
+            "text-font": ["Noto Sans Bold"],
+            "text-size": 11,
+          },
+          paint: { "text-color": "#ffffff", "text-halo-color": "#0b1116", "text-halo-width": 1.7 },
+        },
+      ],
+    };
+  }
+
+  function getStyleConfig(style) {
+    if (style === "road") return "https://tiles.openfreemap.org/styles/liberty";
+    if (style === "satellite") return buildSatelliteStyle();
+    return buildDarkStyle();
+  }
+
+  function getBorderPalette() {
+    if (state.mapStyle === "road") {
+      return {
+        activeDash: "#be123c",
+        activeCasing: "#ffffff",
+        otherLine: "#1e293b",
+        otherOpacity: 0.62,
+        fillActive: "#be123c",
+        labelColor: "#0f172a",
+        labelActiveColor: "#9f1239",
+        labelHalo: "#ffffff",
+      };
+    }
+    if (state.mapStyle === "satellite") {
+      return {
+        activeDash: "#fde047",
+        activeCasing: "#090e14",
+        otherLine: "#e2e8f0",
+        otherOpacity: 0.52,
+        fillActive: "#fde047",
+        labelColor: "#ffffff",
+        labelActiveColor: "#fde047",
+        labelHalo: "#060b10",
+      };
+    }
+    return {
+      activeDash: "#fbbf24",
+      activeCasing: "#060b10",
+      otherLine: "#94a3b8",
+      otherOpacity: 0.48,
+      fillActive: "#fbbf24",
+      labelColor: "#e2e8f0",
+      labelActiveColor: "#fbbf24",
+      labelHalo: "#060b10",
+    };
+  }
+
+  function computeRegionLabelGeoJson(bordersFc) {
+    const ringArea = (ring) => {
+      let a = 0;
+      for (let i = 0; i < ring.length - 1; i++) {
+        a += ring[i][0] * ring[i + 1][1] - ring[i + 1][0] * ring[i][1];
+      }
+      return Math.abs(a) * 0.5;
+    };
+    const features = (bordersFc.features || []).map((f) => {
+      const geom = f.geometry;
+      const polys = geom.type === "Polygon" ? [geom.coordinates] : geom.coordinates;
+      let bestRing = polys[0][0];
+      let bestArea = -1;
+      for (const p of polys) {
+        const a = ringArea(p[0]);
+        if (a > bestArea) {
+          bestArea = a;
+          bestRing = p[0];
+        }
+      }
+      let sx = 0, sy = 0;
+      const n = bestRing.length > 1 ? bestRing.length - 1 : bestRing.length;
+      for (let i = 0; i < n; i++) {
+        sx += bestRing[i][0];
+        sy += bestRing[i][1];
+      }
+      return {
+        type: "Feature",
+        geometry: { type: "Point", coordinates: [sx / n, sy / n] },
+        properties: {
+          slug: f.properties.slug,
+          name: f.properties.name,
+          nation: f.properties.nation || "",
+          area: bestArea,
+        },
+      };
+    });
+    return { type: "FeatureCollection", features };
+  }
+
+  function ensureOverlaysOnMap() {
+    if (!mlMap) return;
+    if (!mlMap.getSource("terrain-dem")) {
+      mlMap.addSource("terrain-dem", TERRAIN_SOURCE);
+    }
+    if (state.mapStyle === "road" && !mlMap.getLayer("hillshade-topo")) {
+      const firstSym = mlMap.getStyle().layers.find((l) => l.type === "symbol");
+      mlMap.addLayer(
+        {
+          id: "hillshade-topo",
+          type: "hillshade",
+          source: "terrain-dem",
+          paint: { "hillshade-exaggeration": 0.4, "hillshade-shadow-color": "#475569" },
+        },
+        firstSym ? firstSym.id : undefined
+      );
+    }
+    if (mlMap.getLayer("building-3d") && state.mapStyle === "road") {
+      mlMap.setLayerZoomRange("building-3d", 12.5, 24);
+    }
+
+    const useTerrain = state.terrainOn && state.atlas !== "vegas";
+    mlMap.setTerrain(useTerrain ? { source: "terrain-dem", exaggeration: 1.35 } : null);
+
+    // Borders + Region Labels
+    const emptyFc = { type: "FeatureCollection", features: [] };
+    const bordersFc = state.bordersByAtlas.get(state.atlas) || emptyFc;
+    const labelsFc = state.regionLabelsByAtlas.get(state.atlas) || emptyFc;
+
+    if (!mlMap.getSource("atlas-borders")) {
+      mlMap.addSource("atlas-borders", { type: "geojson", data: bordersFc });
+    } else {
+      mlMap.getSource("atlas-borders").setData(bordersFc);
+    }
+    if (!mlMap.getSource("atlas-region-labels")) {
+      mlMap.addSource("atlas-region-labels", { type: "geojson", data: labelsFc });
+    } else {
+      mlMap.getSource("atlas-region-labels").setData(labelsFc);
+    }
+
+    const pal = getBorderPalette();
+    if (!mlMap.getLayer("atlas-borders-fill")) {
+      mlMap.addLayer({
+        id: "atlas-borders-fill",
+        type: "fill",
+        source: "atlas-borders",
+        paint: { "fill-color": pal.fillActive, "fill-opacity": 0.01 },
+      });
+    }
+    if (!mlMap.getLayer("atlas-borders-others")) {
+      mlMap.addLayer({
+        id: "atlas-borders-others",
+        type: "line",
+        source: "atlas-borders",
+        layout: { "line-cap": "butt", "line-join": "round" },
+        paint: {
+          "line-color": pal.otherLine,
+          "line-width": 1.5,
+          "line-opacity": pal.otherOpacity,
+          "line-dasharray": [4, 3],
+        },
+      });
+    }
+    if (!mlMap.getLayer("atlas-border-casing")) {
+      mlMap.addLayer({
+        id: "atlas-border-casing",
+        type: "line",
+        source: "atlas-borders",
+        layout: { "line-cap": "butt", "line-join": "round" },
+        paint: { "line-color": pal.activeCasing, "line-width": 5.5, "line-opacity": 0.75 },
+      });
+    }
+    if (!mlMap.getLayer("atlas-border-dashed")) {
+      mlMap.addLayer({
+        id: "atlas-border-dashed",
+        type: "line",
+        source: "atlas-borders",
+        layout: { "line-cap": "butt", "line-join": "round" },
+        paint: {
+          "line-color": pal.activeDash,
+          "line-width": 3.2,
+          "line-opacity": 1.0,
+          "line-dasharray": [4.5, 2.8],
+        },
+      });
+    }
+
+    // Vegas Strip centerline
+    if (!mlMap.getSource("vegas-strip-line")) {
+      mlMap.addSource("vegas-strip-line", {
+        type: "geojson",
+        data: { type: "Feature", geometry: { type: "LineString", coordinates: VEGAS_STRIP_LINE } },
+      });
+    }
+    if (!mlMap.getLayer("vegas-strip-core")) {
+      mlMap.addLayer({
+        id: "vegas-strip-core",
+        type: "line",
+        source: "vegas-strip-line",
+        layout: { visibility: state.atlas === "vegas" ? "visible" : "none" },
+        paint: { "line-color": "#f5c451", "line-width": 3.5, "line-opacity": 0.85, "line-dasharray": [2.5, 1.5] },
+      });
+    }
+
+    // GPU Landmark Points & Labels
+    if (!mlMap.getSource("atlas-gpu")) {
+      mlMap.addSource("atlas-gpu", { type: "geojson", data: emptyFc });
+    }
+    if (!mlMap.getLayer("atlas-gpu-points")) {
+      mlMap.addLayer({
+        id: "atlas-gpu-points",
+        type: "circle",
+        source: "atlas-gpu",
+        paint: {
+          "circle-radius": [
+            "interpolate",
+            ["linear"],
+            ["zoom"],
+            2,
+            ["case", ["==", ["get", "selected"], 1], 7.5, [">=", ["get", "notability"], 40], 5.0, 3.2],
+            6,
+            ["case", ["==", ["get", "selected"], 1], 9, [">=", ["get", "notability"], 30], 6.4, 4.4],
+            12,
+            ["case", ["==", ["get", "selected"], 1], 11, 7.2],
+          ],
+          "circle-color": ["get", "color"],
+          "circle-stroke-color": ["case", ["==", ["get", "selected"], 1], "#ffffff", "#0b1116"],
+          "circle-stroke-width": ["case", ["==", ["get", "selected"], 1], 2.8, 1.4],
+          "circle-opacity": 0.95,
+        },
+      });
+    }
+    if (!mlMap.getLayer("atlas-gpu-labels")) {
+      mlMap.addLayer({
+        id: "atlas-gpu-labels",
+        type: "symbol",
+        source: "atlas-gpu",
+        layout: {
+          visibility: state.showLabels ? "visible" : "none",
+          "text-field": ["get", "name"],
+          "text-font": ["Noto Sans Bold"],
+          "text-size": ["interpolate", ["linear"], ["zoom"], 3, 9.5, 8, 11.5, 13, 12.5],
+          "text-variable-anchor": ["bottom", "top", "right", "left", "top-right", "bottom-right", "top-left", "bottom-left"],
+          "text-radial-offset": 1.05,
+          "text-justify": "auto",
+          "text-optional": true,
+          "text-padding": 4,
+          "symbol-sort-key": [
+            "case",
+            ["==", ["get", "selected"], 1],
+            -1000,
+            ["-", 0, ["coalesce", ["get", "notability"], 1]],
+          ],
+        },
+        paint: {
+          "text-color": ["case", ["==", ["get", "selected"], 1], "#f5c451", "#eef4f8"],
+          "text-halo-color": "#091015",
+          "text-halo-width": 1.6,
+        },
+      });
+    }
+
+    // Region Names ALWAYS layered cleanly ON TOP of dots!
+    if (!mlMap.getLayer("atlas-region-names")) {
+      mlMap.addLayer({
+        id: "atlas-region-names",
+        type: "symbol",
+        source: "atlas-region-labels",
+        layout: {
+          visibility: state.showRegionNames && state.atlas !== "vegas" ? "visible" : "none",
+          "text-field": ["get", "name"],
+          "text-font": ["Noto Sans Bold"],
+          "text-transform": "uppercase",
+          "text-letter-spacing": 0.08,
+          "text-max-width": 9,
+          "text-size": ["interpolate", ["linear"], ["zoom"], 2, 10, 5, 13, 8, 17, 11, 22],
+          "text-padding": 5,
+          "symbol-sort-key": ["-", 0, ["get", "area"]],
+        },
+        paint: {
+          "text-color": pal.labelColor,
+          "text-halo-color": pal.labelHalo,
+          "text-halo-width": 2.4,
+          "text-halo-blur": 0.4,
+          "text-opacity": 0.94,
+        },
+      });
+    } else {
+      mlMap.moveLayer("atlas-region-names");
+    }
+
+    updateBordersAndOverlays();
+  }
+
+  function updateBordersAndOverlays() {
+    if (!mlMap || !state.styleReady) return;
+    if (mlMap.getLayer("vegas-strip-core")) {
+      mlMap.setLayoutProperty("vegas-strip-core", "visibility", state.atlas === "vegas" ? "visible" : "none");
+    }
+
+    const bordersFc = state.bordersByAtlas.get(state.atlas) || { type: "FeatureCollection", features: [] };
+    const labelsFc = state.regionLabelsByAtlas.get(state.atlas) || { type: "FeatureCollection", features: [] };
+    if (mlMap.getSource("atlas-borders")) mlMap.getSource("atlas-borders").setData(bordersFc);
+    if (mlMap.getSource("atlas-region-labels")) mlMap.getSource("atlas-region-labels").setData(labelsFc);
+
+    const isVegas = state.atlas === "vegas";
+    const isOverview = Boolean(state.region && state.region.isOverview);
+    const groupFilter = state.region ? state.region.groupFilter : null;
+    const activeSlug = state.region ? state.region.slug : "";
+    const vis = !isVegas && state.showBorders ? "visible" : "none";
+    const pal = getBorderPalette();
+
+    const activeExpr = isOverview
+      ? groupFilter
+        ? ["==", ["get", "nation"], groupFilter]
+        : ["!=", ["get", "slug"], ""]
+      : ["==", ["get", "slug"], activeSlug];
+    const otherExpr = isOverview
+      ? groupFilter
+        ? ["!=", ["get", "nation"], groupFilter]
+        : ["==", ["get", "slug"], "__none__"]
+      : ["!=", ["get", "slug"], activeSlug];
+
+    if (mlMap.getLayer("atlas-borders-fill")) {
+      mlMap.setLayoutProperty("atlas-borders-fill", "visibility", isVegas ? "none" : "visible");
+      mlMap.setPaintProperty("atlas-borders-fill", "fill-color", ["case", activeExpr, pal.fillActive, "#38bdf8"]);
+      mlMap.setPaintProperty("atlas-borders-fill", "fill-opacity", [
+        "case",
+        activeExpr,
+        state.showBorders ? (isOverview ? 0.02 : 0.06) : 0.001,
+        state.showBorders ? 0.008 : 0.001,
+      ]);
+    }
+    if (mlMap.getLayer("atlas-borders-others")) {
+      mlMap.setLayoutProperty("atlas-borders-others", "visibility", vis);
+      mlMap.setFilter("atlas-borders-others", otherExpr);
+      mlMap.setPaintProperty("atlas-borders-others", "line-color", pal.otherLine);
+      mlMap.setPaintProperty("atlas-borders-others", "line-opacity", pal.otherOpacity);
+    }
+    if (mlMap.getLayer("atlas-border-casing")) {
+      mlMap.setLayoutProperty("atlas-border-casing", "visibility", vis);
+      mlMap.setFilter("atlas-border-casing", activeExpr);
+      mlMap.setPaintProperty("atlas-border-casing", "line-color", pal.activeCasing);
+      mlMap.setPaintProperty("atlas-border-casing", "line-width", isOverview ? 3.5 : 5.6);
+      mlMap.setPaintProperty("atlas-border-casing", "line-opacity", isOverview ? 0.55 : 0.8);
+    }
+    if (mlMap.getLayer("atlas-border-dashed")) {
+      mlMap.setLayoutProperty("atlas-border-dashed", "visibility", vis);
+      mlMap.setFilter("atlas-border-dashed", activeExpr);
+      mlMap.setPaintProperty("atlas-border-dashed", "line-color", pal.activeDash);
+      mlMap.setPaintProperty("atlas-border-dashed", "line-width", isOverview ? 2.0 : 3.3);
+      mlMap.setPaintProperty("atlas-border-dashed", "line-opacity", isOverview ? 0.9 : 1.0);
+    }
+    if (mlMap.getLayer("atlas-region-names")) {
+      mlMap.setLayoutProperty(
+        "atlas-region-names",
+        "visibility",
+        !isVegas && state.showRegionNames ? "visible" : "none"
+      );
+      mlMap.setPaintProperty("atlas-region-names", "text-color", ["case", activeExpr, pal.labelActiveColor, pal.labelColor]);
+      mlMap.setPaintProperty("atlas-region-names", "text-halo-color", pal.labelHalo);
+    }
+  }
+
+  /* ---------------- MAP INIT & 3D/2D CONTROLS ---------------- */
+
+  function initMap(camera, moveCamera = true) {
+    if (mlMap) {
+      if (moveCamera) {
+        mlMap.flyTo({
+          center: camera.center,
+          zoom: camera.zoom,
+          pitch: state.is3D ? (typeof camera.pitch === "number" ? camera.pitch : mlMap.getPitch()) : 0,
+          bearing: state.is3D ? mlMap.getBearing() : 0,
+          duration: 850,
+        });
+      }
+      return;
+    }
+
+    mlMap = new maplibregl.Map({
+      container: "map",
+      style: getStyleConfig(state.mapStyle),
+      center: camera.center,
+      zoom: camera.zoom,
+      pitch: state.is3D ? (typeof camera.pitch === "number" ? camera.pitch : 44) : 0,
+      bearing: state.is3D && typeof camera.bearing === "number" ? camera.bearing : 0,
+      maxPitch: 75,
+      antialias: true,
+      dragPan: false,
+      dragRotate: false,
+      boxZoom: false,
+    });
+
+    mlMap.addControl(new maplibregl.NavigationControl({ visualizePitch: false, showZoom: true, showCompass: false }), "top-left");
+
+    mlMap.on("style.load", () => {
+      state.styleReady = true;
+      ensureOverlaysOnMap();
+      renderMapMarkers(getFilteredLandmarks());
+    });
+
+    setupCustomMouseControls(mlMap);
+
+    ["touchstart", "wheel"].forEach((evt) => {
+      mlMap.on(evt, () => {
+        if (state.orbiting) setOrbiting(false);
+      });
+    });
+
+    mlMap.on("pitchend", () => {
+      state.is3D = mlMap.getPitch() > 15;
+      update3DButton();
+      savePrefs();
+    });
+    mlMap.on("moveend", () => {
+      savePrefs();
+      layoutMarkerLabels();
+    });
+    mlMap.on("rotate", () => {
+      updateNorthCompass(mlMap.getBearing());
+      scheduleLabelLayout();
+    });
+    mlMap.on("move", () => {
+      updateNorthCompass(mlMap.getBearing());
+      scheduleLabelLayout();
+    });
+    mlMap.on("resize", scheduleLabelLayout);
+
+    mlMap.on("click", (e) => {
+      if (state.wasDragging) return;
+      const lmLayers = ["atlas-gpu-points", "atlas-gpu-labels"].filter((id) => mlMap.getLayer(id));
+      if (state.usingGpuPoints && lmLayers.length) {
+        const hitLm = mlMap.queryRenderedFeatures(e.point, { layers: lmLayers });
+        if (hitLm.length && hitLm[0].properties && hitLm[0].properties.id) {
+          selectLandmark(hitLm[0].properties.id, false);
+          return;
+        }
+      }
+      if (state.atlas !== "vegas" && mlMap.getLayer("atlas-borders-fill")) {
+        const hitRegion = mlMap.queryRenderedFeatures(e.point, { layers: ["atlas-borders-fill"] });
+        if (hitRegion.length) {
+          const clickedSlug = hitRegion[0].properties.slug;
+          if (clickedSlug && (!state.region || clickedSlug !== state.region.slug)) {
+            loadRegion(clickedSlug, { keepCamera: true });
+          }
+        } else if (state.meta && state.region && state.region.slug !== state.meta.allSlug) {
+          // Clicking ocean / outside restores all regions in current atlas without moving camera
+          loadRegion(state.meta.allSlug, { keepCamera: true });
+        }
+      }
+    });
+
+    ["atlas-gpu-points", "atlas-gpu-labels"].forEach((layerId) => {
+      mlMap.on("mouseenter", layerId, (e) => {
+        mlMap.getCanvas().style.cursor = "pointer";
+        if (e.features && e.features.length && e.features[0].properties && e.features[0].properties.id) {
+          previewLandmark(e.features[0].properties.id);
+        }
+      });
+      mlMap.on("mousemove", layerId, (e) => {
+        if (e.features && e.features.length && e.features[0].properties && e.features[0].properties.id) {
+          previewLandmark(e.features[0].properties.id);
+        }
+      });
+      mlMap.on("mouseleave", layerId, () => {
+        mlMap.getCanvas().style.cursor = "";
+        cancelHoverPreview();
+      });
+    });
+
+    updateNorthCompass(mlMap.getBearing());
+  }
+
+  function setupCustomMouseControls(map) {
+    const canvas = map.getCanvas();
+    const mapEl = document.getElementById("map");
+    let dragMode = null;
+    let startX = 0, startY = 0, lastX = 0, lastY = 0;
+
+    canvas.addEventListener("contextmenu", (e) => e.preventDefault());
+
+    canvas.addEventListener("mousedown", (e) => {
+      if (state.orbiting) setOrbiting(false);
+
+      if (!state.is3D) {
+        if (e.button === 0 || e.button === 1 || e.button === 2) {
+          dragMode = "pan";
+          mapEl.classList.add("mode-panning");
+        } else return;
+      } else if (e.button === 2 || e.button === 1 || (e.button === 0 && e.shiftKey)) {
+        dragMode = "pan";
+        mapEl.classList.add("mode-panning");
+      } else if (e.button === 0) {
+        dragMode = "orbit";
+        mapEl.classList.add("mode-orbiting");
+      } else return;
+
+      state.wasDragging = false;
+      startX = lastX = e.clientX;
+      startY = lastY = e.clientY;
+      e.preventDefault();
+    });
+
+    window.addEventListener("mousemove", (e) => {
+      if (!dragMode || !mlMap) return;
+      const dx = e.clientX - lastX;
+      const dy = e.clientY - lastY;
+      if (Math.hypot(e.clientX - startX, e.clientY - startY) > 5) state.wasDragging = true;
+      lastX = e.clientX;
+      lastY = e.clientY;
+
+      if (dragMode === "orbit") {
+        const nextBearing = mlMap.getBearing() + dx * 0.35;
+        const nextPitch = Math.max(0, Math.min(75, mlMap.getPitch() - dy * 0.28));
+        mlMap.jumpTo({ bearing: nextBearing, pitch: nextPitch });
+      } else if (dragMode === "pan") {
+        mlMap.panBy([-dx, -dy], { animate: false });
+      }
+    });
+
+    const endDrag = () => {
+      if (!dragMode) return;
+      const wasOrbit = dragMode === "orbit";
+      dragMode = null;
+      mapEl.classList.remove("mode-orbiting", "mode-panning");
+      if (wasOrbit && mlMap) {
+        state.is3D = mlMap.getPitch() > 15;
+        update3DButton();
+        savePrefs();
+      }
+    };
+    window.addEventListener("mouseup", endDrag);
+    window.addEventListener("blur", endDrag);
+  }
+
+  function updateNorthCompass(bearing) {
+    northNeedle.style.transform = `rotate(${-bearing}deg)`;
+    const deg = ((Math.round(bearing) % 360) + 360) % 360;
+    northBtn.title = `Compass (${deg}°) — click to face North`;
+  }
+
+  function update3DButton() {
+    toggle3dBtn.textContent = state.is3D ? "3D View" : "2D View";
+    toggle3dBtn.classList.toggle("is-active", state.is3D);
+    mouseHintEl.textContent = state.is3D
+      ? "3D Mode · Drag: Rotate & Orbit · Right-drag or Shift+drag: Pan · Scroll: Zoom"
+      : "2D Mode · Drag: Pan (Google Maps style) · Scroll: Zoom";
+  }
+
+  function setOrbiting(shouldOrbit) {
+    state.orbiting = shouldOrbit;
+    orbitBtn.classList.toggle("is-active", shouldOrbit);
+    orbitBtn.textContent = shouldOrbit ? "⏸ Orbiting" : "⟳ Orbit";
+    if (state.orbitRaf) {
+      cancelAnimationFrame(state.orbitRaf);
+      state.orbitRaf = null;
+    }
+    if (shouldOrbit && mlMap) {
+      if (mlMap.getPitch() < 30) {
+        state.is3D = true;
+        update3DButton();
+        mlMap.easeTo({ pitch: 55, duration: 500 });
+      }
+      const step = () => {
+        if (!state.orbiting || !mlMap) return;
+        mlMap.setBearing((mlMap.getBearing() + 0.14) % 360);
+        state.orbitRaf = requestAnimationFrame(step);
+      };
+      state.orbitRaf = requestAnimationFrame(step);
+    }
+  }
+
+  function flyToLandmark(item) {
+    if (state.orbiting) setOrbiting(false);
+    if (!mlMap) return;
+    const targetZoom = state.atlas === "vegas" ? 16.2 : Math.max(mlMap.getZoom(), 12.8);
+    mlMap.flyTo({
+      center: [item.lng, item.lat],
+      zoom: targetZoom,
+      pitch: state.is3D ? mlMap.getPitch() : 0,
+      bearing: state.is3D ? mlMap.getBearing() : 0,
+      duration: 900,
+    });
+  }
+
+  /* ---------------- RENDERING ---------------- */
+
+  function computeDisplayCoords(items) {
+    // Only spread exact-duplicate parcels (Vegas Strip predecessors/successors)
+    const buckets = new Map();
+    items.forEach((h) => {
+      const k = `${h.lat.toFixed(5)},${h.lng.toFixed(5)}`;
+      if (!buckets.has(k)) buckets.set(k, []);
+      buckets.get(k).push(h);
+    });
+    const out = new Map();
+    buckets.forEach((grp) => {
+      if (grp.length === 1) {
+        out.set(grp[0].id, { lat: grp[0].lat, lng: grp[0].lng });
+      } else {
+        const sorted = [...grp].sort((a, b) => (a.status === "open" ? 0 : 1) - (b.status === "open" ? 0 : 1));
+        sorted.forEach((h, idx) => {
+          if (idx === 0) out.set(h.id, { lat: h.lat, lng: h.lng });
+          else {
+            const ang = (idx * Math.PI) / 2;
+            out.set(h.id, { lat: h.lat + Math.sin(ang) * 0.00014, lng: h.lng + Math.cos(ang) * 0.00018 });
+          }
+        });
+      }
+    });
+    return out;
+  }
+
+  const mlMarkerMeta = new Map();
+  let labelLayoutRaf = null;
+
+  function scheduleLabelLayout() {
+    if (labelLayoutRaf !== null || !mlMarkerMeta.size) return;
+    labelLayoutRaf = requestAnimationFrame(() => {
+      labelLayoutRaf = null;
+      layoutMarkerLabels();
+    });
+  }
+
+  function boxesOverlap(a, b) {
+    return a.x1 < b.x2 && a.x2 > b.x1 && a.y1 < b.y2 && a.y2 > b.y1;
+  }
+
+  function overlapArea(a, b) {
+    const ox = Math.max(0, Math.min(a.x2, b.x2) - Math.max(a.x1, b.x1));
+    const oy = Math.max(0, Math.min(a.y2, b.y2) - Math.max(a.y1, b.y1));
+    return ox * oy;
+  }
+
+  function layoutMarkerLabels() {
+    if (!mlMap || !mlMarkerMeta.size || !state.showLabels) return;
+    const canvas = mlMap.getCanvas();
+    const viewW = canvas ? canvas.clientWidth : window.innerWidth;
+    const viewH = canvas ? canvas.clientHeight : window.innerHeight;
+    const margin = 160;
+    const pad = 3;
+
+    const entries = [];
+    mlMarkerMeta.forEach((meta, id) => {
+      const pt = mlMap.project(meta.marker.getLngLat());
+      if (pt.x < -margin || pt.x > viewW + margin || pt.y < -margin || pt.y > viewH + margin) {
+        return;
+      }
+      const isSelected = id === state.selectedId;
+      const w = meta.labelEl.offsetWidth || meta.w || 96;
+      const h = meta.labelEl.offsetHeight || meta.h || 22;
+      meta.w = w;
+      meta.h = h;
+      entries.push({
+        id,
+        meta,
+        pt,
+        w,
+        h,
+        isSelected,
+        notability: meta.item.notability || 1,
+        rank: meta.item._displayRank || 9999,
+      });
+    });
+
+    if (!entries.length) return;
+
+    // Place selected first, then highest-notability / top-ranked, then top-to-bottom for stability
+    entries.sort((a, b) => {
+      if (a.isSelected !== b.isSelected) return a.isSelected ? -1 : 1;
+      if (b.notability !== a.notability) return b.notability - a.notability;
+      if (a.rank !== b.rank) return a.rank - b.rank;
+      return a.pt.y - b.pt.y || a.pt.x - b.pt.x;
+    });
+
+    const placedBoxes = [];
+
+    for (const entry of entries) {
+      const { pt, w, h, meta } = entry;
+      const baseX = pt.x + 16;
+      const baseY = pt.y - 30;
+      const leftOx = -(w + 32);
+      const stepY = h + 4;
+
+      const candidates = [
+        [0, 0],
+        [0, -stepY],
+        [0, stepY],
+        [leftOx, 0],
+        [leftOx, -stepY],
+        [leftOx, stepY],
+      ];
+      for (let row = 2; row <= 7; row++) {
+        candidates.push([0, -row * stepY]);
+        candidates.push([0, row * stepY]);
+        candidates.push([leftOx, -row * stepY]);
+        candidates.push([leftOx, row * stepY]);
+      }
+
+      let best = candidates[0];
+      let bestBox = null;
+      let bestScore = Infinity;
+
+      for (let i = 0; i < candidates.length; i++) {
+        const [ox, oy] = candidates[i];
+        const box = {
+          x1: baseX + ox - pad,
+          y1: baseY + oy - pad,
+          x2: baseX + ox + w + pad,
+          y2: baseY + oy + h + pad,
+        };
+        let totalOverlap = 0;
+        for (let j = 0; j < placedBoxes.length; j++) {
+          if (boxesOverlap(box, placedBoxes[j])) {
+            totalOverlap += overlapArea(box, placedBoxes[j]);
+          }
+        }
+        // Slight penalty for going off-screen
+        if (box.x1 < 4 || box.x2 > viewW - 4 || box.y1 < 48 || box.y2 > viewH - 110) {
+          totalOverlap += 250;
+        }
+        if (totalOverlap === 0) {
+          best = [ox, oy];
+          bestBox = box;
+          break;
+        }
+        const score = totalOverlap + i * 2;
+        if (score < bestScore) {
+          bestScore = score;
+          best = [ox, oy];
+          bestBox = box;
+        }
+      }
+
+      if (bestBox) placedBoxes.push(bestBox);
+      meta.labelEl.style.transform = `translate3d(${Math.round(best[0])}px, ${Math.round(best[1])}px, 0)`;
+    }
+  }
+
+  function renderMapMarkers(visible) {
+    if (!mlMap) return;
+    const useGpu = visible.length > 60;
+    state.usingGpuPoints = useGpu;
+
+    if (useGpu) {
+      mlMarkers.forEach((m) => m.remove());
+      mlMarkers.clear();
+      mlMarkerMeta.clear();
+      if (state.styleReady && mlMap.getSource("atlas-gpu")) {
+        mlMap.getSource("atlas-gpu").setData({
+          type: "FeatureCollection",
+          features: visible.map((item) => ({
+            type: "Feature",
+            geometry: { type: "Point", coordinates: [item.lng, item.lat] },
+            properties: {
+              id: item.id,
+              name: state.rankMode === "top3-unit" ? `#${item._unitRank} ${item.name}` : item.name,
+              color: markerColor(item),
+              notability: item.notability || 1,
+              selected: item.id === state.selectedId ? 1 : 0,
+            },
+          })),
+        });
+        if (mlMap.getLayer("atlas-gpu-labels")) {
+          mlMap.setLayoutProperty("atlas-gpu-labels", "visibility", state.showLabels ? "visible" : "none");
+        }
+      }
+      return;
+    }
+
+    if (state.styleReady && mlMap.getSource("atlas-gpu")) {
+      mlMap.getSource("atlas-gpu").setData({ type: "FeatureCollection", features: [] });
+    }
+
+    mlMarkers.forEach((m) => m.remove());
+    mlMarkers.clear();
+    mlMarkerMeta.clear();
+
+    const coords = computeDisplayCoords(visible);
+    const showNumbers = state.rankMode !== "all" || state.sortMode === "rank";
+
+    visible.forEach((item) => {
+      const pos = coords.get(item.id) || { lat: item.lat, lng: item.lng };
+      const isSelected = item.id === state.selectedId;
+      const isDiamond = item.category === "ancient" || item.category === "natural" || item.isLandmark;
+      const rankNum = item._displayRank;
+      const isTopThree = showNumbers && rankNum <= 3;
+      const shortName = item.name.replace(/\s*\(orig\.[^)]+\)/i, "");
+
+      const el = document.createElement("div");
+      el.className = `atlas-marker ${isSelected ? "selected" : ""}`;
+      el.innerHTML = `
+        <div class="atlas-marker-inner">
+          <div class="atlas-pin-label">${showNumbers ? `#${rankNum} ` : ""}${escapeHtml(
+        shortName
+      )}<span class="label-year">(${escapeHtml(item.yearDisplay)})</span></div>
+          <div class="atlas-pin ${showNumbers ? "ranked-pin" : isDiamond ? "diamond" : ""} ${
+        isTopThree ? "top-three" : ""
+      } ${isSelected ? "selected" : ""}" style="background:${markerColor(item)}">${
+        showNumbers ? rankNum : ""
+      }</div>
+          <div class="atlas-pin-stem"></div>
+          <div class="atlas-pin-anchor"></div>
+        </div>
+      `;
+      const labelEl = el.querySelector(".atlas-pin-label");
+      el.addEventListener("mouseenter", () => previewLandmark(item.id));
+      el.addEventListener("mouseleave", cancelHoverPreview);
+      el.addEventListener("click", (e) => {
+        e.stopPropagation();
+        selectLandmark(item.id, false);
+      });
+
+      const marker = new maplibregl.Marker({ element: el, anchor: "bottom", offset: [0, 3] })
+        .setLngLat([pos.lng, pos.lat])
+        .addTo(mlMap);
+      mlMarkers.set(item.id, marker);
+      if (labelEl) {
+        mlMarkerMeta.set(item.id, { marker, labelEl, item, w: 0, h: 0 });
+      }
+    });
+
+    scheduleLabelLayout();
+  }
+
+  function renderLandmarkList(visible) {
+    visibleCountEl.textContent = `${visible.length.toLocaleString()} site${visible.length === 1 ? "" : "s"}`;
+    if (!visible.length) {
+      landmarkListEl.innerHTML = `<div class="empty-state">No landmarks match the current filter or era.</div>`;
+      return;
+    }
+
+    const slice = visible.slice(0, state.listLimit);
+    const hasMore = visible.length > slice.length;
+    const showRankBadge = state.rankMode !== "all" || state.sortMode === "rank";
+
+    landmarkListEl.innerHTML =
+      slice
+        .map((item) => {
+          const tag = tagInfo(item);
+          const selectedCls = item.id === state.selectedId ? "selected" : "";
+          const regSuffix =
+            state.region && state.region.isOverview && item.regionName ? ` · ${item.regionName}` : "";
+          return `
+            <article class="landmark-item ${selectedCls}" data-id="${item.id}" role="listitem" tabindex="0">
+              <div class="landmark-year-col">
+                ${showRankBadge ? `<span class="rank-badge">#${item._displayRank}</span>` : ""}
+                <span class="landmark-year">${escapeHtml(item.yearDisplay)}</span>
+              </div>
+              <div class="landmark-meta">
+                <div class="landmark-title-row">
+                  <span class="landmark-name">${escapeHtml(item.name)}</span>
+                  <span class="status-tag ${tag.cls}">${tag.text}</span>
+                </div>
+                <p class="landmark-snippet">${escapeHtml(item.summary)}${escapeHtml(regSuffix)}</p>
+              </div>
+            </article>
+          `;
+        })
+        .join("") +
+      (hasMore
+        ? `<button id="loadMoreBtn" class="load-more-btn">Show more (${slice.length.toLocaleString()} of ${visible.length.toLocaleString()})</button>`
+        : "");
+
+    landmarkListEl.querySelectorAll(".landmark-item").forEach((el) => {
+      el.addEventListener("mouseenter", () => previewLandmark(el.dataset.id));
+      el.addEventListener("mouseleave", cancelHoverPreview);
+      el.addEventListener("click", () => selectLandmark(el.dataset.id, false));
+      el.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          selectLandmark(el.dataset.id, false);
+        }
+      });
+    });
+
+    const loadMoreBtn = document.getElementById("loadMoreBtn");
+    if (loadMoreBtn) {
+      loadMoreBtn.addEventListener("click", () => {
+        state.listLimit += 150;
+        renderLandmarkList(visible);
+      });
+    }
+  }
+
+  function renderEraChips() {
+    const allChip = `<button class="era-chip ${state.eraFilter === "all" ? "active" : ""}" data-era="all">All Eras</button>`;
+    const chips = state.eras
+      .map(
+        (e) =>
+          `<button class="era-chip ${state.eraFilter === e.id ? "active" : ""}" data-era="${e.id}">${escapeHtml(
+            e.name
+          )}</button>`
+      )
+      .join("");
+    eraChipsEl.innerHTML = allChip + chips;
+
+    eraChipsEl.querySelectorAll(".era-chip").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.eraFilter = btn.dataset.era;
+        if (state.eraFilter !== "all" && state.timeMachine) {
+          const era = state.eras.find((e) => e.id === state.eraFilter);
+          if (era) {
+            state.year = era.end;
+            state.sliderPos = Math.round(yearToPos(era.end));
+            eraSlider.value = state.sliderPos;
+          }
+        }
+        savePrefs();
+        renderAll();
+      });
+    });
+  }
+
+  function renderTimelineTicksAndDots() {
+    timelineTicksEl.innerHTML = (state.timelineStops || [])
+      .map((s) => `<span>${escapeHtml(s.label)}</span>`)
+      .join("");
+
+    const items = state.landmarks;
+    const step = items.length > 120 ? Math.ceil(items.length / 120) : 1;
+    const sampled = step === 1 ? items : items.filter((_, idx) => idx % step === 0);
+
+    timelineMarkersEl.innerHTML = sampled
+      .map((item) => {
+        const pct = (yearToPos(item.built) / 1000) * 100;
+        const active = item.id === state.selectedId ? "active" : "";
+        return `<button class="t-dot ${active}" style="left:${pct.toFixed(2)}%;background:${markerColor(
+          item
+        )}" title="${escapeHtml(item.name)} (${escapeHtml(item.yearDisplay)})" data-id="${item.id}"></button>`;
+      })
+      .join("");
+
+    timelineMarkersEl.querySelectorAll(".t-dot").forEach((dot) => {
+      dot.addEventListener("click", () => {
+        const item = state.landmarks.find((x) => x.id === dot.dataset.id);
+        if (!item) return;
+        if (state.timeMachine) {
+          state.year = item.built;
+          state.sliderPos = Math.round(yearToPos(item.built));
+          eraSlider.value = state.sliderPos;
+        }
+        selectLandmark(item.id, false);
+      });
+    });
+  }
+
+  function renderTimelineHeader() {
+    if (state.timeMachine) {
+      const era = state.eras.find((e) => state.year >= e.start && state.year <= e.end) || state.eras[state.eras.length - 1];
+      yearLabel.textContent = formatYear(state.year);
+      eraLabel.textContent = era ? `${era.name} · ${era.summary}` : "";
+    } else {
+      yearLabel.textContent = "All Eras";
+      const era = state.eraFilter !== "all" ? state.eras.find((e) => e.id === state.eraFilter) : null;
+      eraLabel.textContent = era
+        ? `${era.name} · ${era.summary}`
+        : `${state.region ? state.region.tagline : ""} · Drag slider or enable Time Machine`;
+    }
+  }
+
+  async function resolveWikipediaInfo(item) {
+    if (wikiImageCache.has(item.id)) return wikiImageCache.get(item.id);
+    let title = null;
+    if (item.wikipediaUrl && item.wikipediaUrl.includes("/wiki/") && !item.wikipediaUrl.includes("Special:Search")) {
+      title = decodeURIComponent(item.wikipediaUrl.split("/wiki/")[1]).replace(/_/g, " ");
+    }
+    try {
+      if (title) {
+        const res = await fetch(
+          `https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title.replace(/ /g, "_"))}`
+        );
+        if (res.ok) {
+          const j = await res.json();
+          const out = {
+            img: (j.thumbnail && j.thumbnail.source) || (j.originalimage && j.originalimage.source) || null,
+            url: (j.content_urls && j.content_urls.desktop && j.content_urls.desktop.page) || null,
+            extract: j.extract || null,
+          };
+          wikiImageCache.set(item.id, out);
+          return out;
+        }
+      }
+      const cleanName = item.name.replace(/\s*\([^)]+\)/g, "").trim();
+      const q = state.atlas === "vegas" ? `${cleanName} Las Vegas` : `${cleanName} ${item.regionName || ""}`;
+      const sRes = await fetch(
+        `https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrsearch=${encodeURIComponent(
+          q
+        )}&gsrlimit=1&prop=pageimages|info&inprop=url&pithumbsize=640`
+      );
+      if (sRes.ok) {
+        const sj = await sRes.json();
+        const pages = sj.query && sj.query.pages ? Object.values(sj.query.pages) : [];
+        if (pages.length) {
+          const p = pages[0];
+          const out = { img: p.thumbnail ? p.thumbnail.source : null, url: p.fullurl || null, extract: null };
+          wikiImageCache.set(item.id, out);
+          return out;
+        }
+      }
+    } catch (_) {}
+    const empty = { img: null, url: null, extract: null };
+    wikiImageCache.set(item.id, empty);
+    return empty;
+  }
+
+  function renderDetailCard() {
+    const visible = getFilteredLandmarks();
+    const item = visible.find((x) => x.id === state.selectedId) || state.landmarks.find((x) => x.id === state.selectedId);
+    if (!item) {
+      detailCard.classList.add("hidden");
+      return;
+    }
+
+    const era = state.eras.find((e) => e.id === item.era);
+    const tag = tagInfo(item);
+    const regName = item.regionName || (state.region ? state.region.name : "");
+    const wikiUrl =
+      item.wikipediaUrl ||
+      `https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(
+        state.atlas === "vegas" ? `${item.name.replace(/\s*\([^)]+\)/g, "")} Las Vegas` : item.name
+      )}`;
+    const googleUrl = `https://www.google.com/search?q=${encodeURIComponent(`${item.name} ${regName}`)}`;
+    const showRegionJump = Boolean(state.atlas !== "vegas" && state.region && state.region.isOverview && item.regionSlug);
+    const rankLabel = item._unitRank
+      ? state.region && state.region.isOverview
+        ? `#${item._viewRank} in ${state.region.name} · #${item._unitRank} in ${regName}`
+        : `#${item._unitRank} in ${regName}`
+      : null;
+
+    const findVegasPartner = (txt) => {
+      if (!txt || state.atlas !== "vegas") return null;
+      const low = txt.toLowerCase();
+      return state.landmarks.find((h) => low.includes(h.name.toLowerCase().split(" (")[0]));
+    };
+    const pred = findVegasPartner(item.replaces);
+    const succ = findVegasPartner(item.replacedBy);
+
+    detailContent.innerHTML = `
+      <div id="detailPhotoWrap" class="detail-photo-wrap">
+        <img id="detailPhoto" class="detail-photo" alt="${escapeHtml(item.name)}" />
+      </div>
+      <div class="detail-era">${escapeHtml(era ? era.name : item.era)}</div>
+      <h2 class="detail-title">${escapeHtml(item.name)}</h2>
+      <div class="detail-badges">
+        <span class="status-tag ${tag.cls}">${tag.text}</span>
+        <span class="detail-chip">${escapeHtml(item.yearDisplay)}</span>
+        ${rankLabel ? `<span class="detail-chip">★ ${escapeHtml(rankLabel)}</span>` : ""}
+        ${item.rooms ? `<span class="detail-chip">${item.rooms.toLocaleString()} rooms</span>` : ""}
+      </div>
+      <p class="detail-summary">${escapeHtml(item.summary)}</p>
+      <div class="detail-grid">
+        <div class="detail-row">
+          <strong>Location</strong>
+          <span>${escapeHtml(item.location)}</span>
+          <div class="detail-inline-actions">
+            <button id="zoomSiteBtn" class="county-jump-btn">⌖ Zoom to site</button>
+            ${
+              showRegionJump
+                ? `<button id="jumpRegionBtn" class="county-jump-btn">Explore ${escapeHtml(regName)} →</button>`
+                : ""
+            }
+          </div>
+        </div>
+        <div class="detail-row">
+          <strong>Status &amp; Notes</strong>
+          <span>${escapeHtml(item.condition || "Landmark")}</span>
+        </div>
+        ${
+          item.replaces
+            ? `<div class="detail-row"><strong>Built On Site Of</strong><span>${escapeHtml(item.replaces)}</span>${
+                pred ? `<div><button class="county-jump-btn" data-jump-item="${pred.id}">← Inspect ${escapeHtml(pred.name)}</button></div>` : ""
+              }</div>`
+            : ""
+        }
+        ${
+          item.replacedBy
+            ? `<div class="detail-row"><strong>Replaced By</strong><span>${escapeHtml(item.replacedBy)}</span>${
+                succ ? `<div><button class="county-jump-btn" data-jump-item="${succ.id}">Inspect ${escapeHtml(succ.name)} →</button></div>` : ""
+              }</div>`
+            : ""
+        }
+      </div>
+      <div class="detail-links">
+        <a id="wikiLinkBtn" class="ext-link-btn wiki-btn" href="${escapeHtml(wikiUrl)}" target="_blank" rel="noopener noreferrer">
+          Wikipedia ↗
+        </a>
+        <a class="ext-link-btn google-btn" href="${escapeHtml(googleUrl)}" target="_blank" rel="noopener noreferrer">
+          Google Search ↗
+        </a>
+      </div>
+    `;
+
+    document.getElementById("zoomSiteBtn")?.addEventListener("click", () => flyToLandmark(item));
+    document.getElementById("jumpRegionBtn")?.addEventListener("click", () => loadRegion(item.regionSlug));
+    detailContent.querySelectorAll("[data-jump-item]").forEach((btn) => {
+      btn.addEventListener("click", () => selectLandmark(btn.dataset.jumpItem, true));
+    });
+
+    detailCard.classList.remove("hidden");
+
+    const reqId = item.id;
+    resolveWikipediaInfo(item).then((res) => {
+      if (state.selectedId !== reqId) return;
+      const wrap = document.getElementById("detailPhotoWrap");
+      const img = document.getElementById("detailPhoto");
+      const wikiBtn = document.getElementById("wikiLinkBtn");
+      if (!wrap || !img) return;
+      if (res.url && wikiBtn && wikiBtn.href.includes("Special:Search")) wikiBtn.href = res.url;
+      if (res.extract && item.summary.length < 130 && state.atlas !== "vegas") {
+        const sumEl = detailContent.querySelector(".detail-summary");
+        if (sumEl) sumEl.textContent = res.extract;
+      }
+      if (res.img) {
+        img.onload = () => wrap.classList.add("loaded");
+        img.onerror = () => wrap.classList.add("hidden");
+        img.src = res.img;
+      } else {
+        wrap.classList.add("hidden");
+      }
+    });
+  }
+
+  /* ---------------- HOVER (200ms DWELL) & SELECTION ---------------- */
+
+  function cancelHoverPreview() {
+    if (hoverTimer) {
+      clearTimeout(hoverTimer);
+      hoverTimer = null;
+    }
+    pendingHoverId = null;
+  }
+
+  function previewLandmark(id) {
+    if (!id || id === state.selectedId) {
+      cancelHoverPreview();
+      return;
+    }
+    if (pendingHoverId === id) return;
+    cancelHoverPreview();
+    pendingHoverId = id;
+    hoverTimer = setTimeout(() => {
+      hoverTimer = null;
+      pendingHoverId = null;
+      if (id === state.selectedId) return;
+      state.selectedId = id;
+      updateSelectionVisualsOnly();
+      renderDetailCard();
+    }, HOVER_DELAY_MS);
+  }
+
+  function updateSelectionVisualsOnly() {
+    landmarkListEl.querySelectorAll(".landmark-item").forEach((el) => {
+      el.classList.toggle("selected", el.dataset.id === state.selectedId);
+    });
+    if (state.usingGpuPoints) {
+      renderMapMarkers(getFilteredLandmarks());
+    } else {
+      mlMarkers.forEach((marker, id) => {
+        const el = marker.getElement();
+        const active = id === state.selectedId;
+        el.classList.toggle("selected", active);
+        const pin = el.querySelector(".atlas-pin");
+        if (pin) pin.classList.toggle("selected", active);
+      });
+    }
+  }
+
+  function selectLandmark(id, shouldFly = false) {
+    cancelHoverPreview();
+    state.selectedId = id;
+    savePrefs();
+    const item = state.landmarks.find((x) => x.id === id);
+    updateSelectionVisualsOnly();
+    scheduleLabelLayout();
+    renderDetailCard();
+    if (item && shouldFly) flyToLandmark(item);
+  }
+
+  function renderAll() {
+    const visible = getFilteredLandmarks();
+    renderLandmarkList(visible);
+    renderMapMarkers(visible);
+    renderEraChips();
+    renderTimelineTicksAndDots();
+    renderTimelineHeader();
+    renderDetailCard();
+  }
+
+  function setPlaying(shouldPlay) {
+    state.playing = shouldPlay;
+    playPauseBtn.textContent = shouldPlay ? "⏸ Pause" : "▶ Play";
+    if (state.playTimer) {
+      clearInterval(state.playTimer);
+      state.playTimer = null;
+    }
+    if (shouldPlay) {
+      if (!state.timeMachine || state.sliderPos >= 1000) {
+        state.timeMachine = true;
+        timeMachineToggle.checked = true;
+        state.sliderPos = 0;
+        state.year = posToYear(0);
+        eraSlider.value = 0;
+      }
+      renderAll();
+      state.playTimer = setInterval(() => {
+        if (state.sliderPos >= 1000) {
+          setPlaying(false);
+          return;
+        }
+        state.sliderPos = Math.min(1000, state.sliderPos + 14);
+        state.year = posToYear(state.sliderPos);
+        eraSlider.value = state.sliderPos;
+        renderAll();
+      }, 280);
+    }
+  }
+
+  /* ---------------- ATLAS & REGION LOADING ---------------- */
+
+  async function ensureAtlasBordersLoaded(atlas) {
+    if (atlas === "vegas") {
+      state.bordersByAtlas.set("vegas", { type: "FeatureCollection", features: [] });
+      state.regionLabelsByAtlas.set("vegas", { type: "FeatureCollection", features: [] });
+      return;
+    }
+    if (state.bordersByAtlas.has(atlas)) return;
+    try {
+      const geo = await fetch(`/api/atlas/${encodeURIComponent(atlas)}/borders`).then((r) => r.json());
+      state.bordersByAtlas.set(atlas, geo);
+      state.regionLabelsByAtlas.set(atlas, computeRegionLabelGeoJson(geo));
+    } catch (e) {
+      console.warn("Borders load error:", e);
+    }
+  }
+
+  function populateRegionSelect(meta) {
+    if (state.atlas === "vegas") {
+      regionPickerRow.classList.add("hidden");
+      return;
+    }
+    regionPickerRow.classList.remove("hidden");
+
+    const overviewHtml = `<optgroup label="Overview (${escapeHtml(meta.title)})">${meta.overviews
+      .map((o) => `<option value="${escapeHtml(o.slug)}">${escapeHtml(o.name)}</option>`)
+      .join("")}</optgroup>`;
+    const groupsHtml = meta.grouped
+      .map(
+        (g) =>
+          `<optgroup label="${escapeHtml(g.group)} (${g.count})">${g.items
+            .map((r) => `<option value="${escapeHtml(r.slug)}">${escapeHtml(r.name)} (${r.count})</option>`)
+            .join("")}</optgroup>`
+      )
+      .join("");
+    regionSelect.innerHTML = overviewHtml + groupsHtml;
+  }
+
+  async function switchAtlas(atlas, startRegionSlug = null, isInitialLoad = false) {
+    if (state.playing) setPlaying(false);
+    cancelHoverPreview();
+
+    const atlasChanged = state.atlas !== atlas;
+    state.atlas = atlas;
+    if (atlasChanged && !isInitialLoad) {
+      state.filter = "all";
+      state.eraFilter = "all";
+      state.selectedId = null;
+      state.search = "";
+      searchInput.value = "";
+    }
+
+    const [meta] = await Promise.all([
+      fetch(`/api/atlas/${encodeURIComponent(atlas)}/meta`).then((r) => r.json()),
+      ensureAtlasBordersLoaded(atlas),
+    ]);
+
+    state.meta = meta;
+    state.timelineStops = meta.timelineStops || [];
+    state.year = posToYear(state.sliderPos);
+
+    // Update Atlas-specific UI labels
+    const icons = { world: "✦", us: "★", uk: "♜", vegas: "♦" };
+    brandMark.textContent = icons[atlas] || "✦";
+    regionTotalPill.textContent =
+      atlas === "vegas" ? `${meta.totalLandmarks} Sites` : `${meta.regionCount} ${meta.unitPlural}`;
+    allAtlasBtn.textContent = atlas === "vegas" ? "Center Strip" : `All ${meta.title.replace("United States", "USA").replace("United Kingdom", "UK").replace("World Atlas", "World")}`;
+
+    const isVegas = atlas === "vegas";
+    regionNamesBtn.classList.toggle("hidden", isVegas);
+    bordersBtn.classList.toggle("hidden", isVegas);
+    terrainBtn.classList.toggle("hidden", isVegas);
+    top3UnitBtn.classList.toggle("hidden", isVegas);
+
+    if (!isVegas) {
+      const capUnit = meta.unit.charAt(0).toUpperCase() + meta.unit.slice(1);
+      regionNamesBtn.textContent = `${capUnit} Names`;
+      top3UnitBtn.textContent = `Top 3 / ${meta.unit}`;
+    } else if (state.rankMode === "top3-unit") {
+      state.rankMode = "all";
+    }
+
+    populateRegionSelect(meta);
+    renderAtlasFilterPillsAndLegend();
+    syncToolbarFromState();
+
+    const validSlugs = new Set(Array.from(regionSelect.options).map((o) => o.value));
+    const targetSlug =
+      startRegionSlug && (isVegas || validSlugs.has(startRegionSlug))
+        ? startRegionSlug
+        : isInitialLoad && state.savedAtlas === atlas && state.savedRegionSlug && (isVegas || validSlugs.has(state.savedRegionSlug))
+        ? state.savedRegionSlug
+        : meta.allSlug;
+
+    await loadRegion(targetSlug, { isInitialLoad });
+  }
+
+  async function loadRegion(slug, opts = {}) {
+    const isInitialLoad = Boolean(opts.isInitialLoad);
+    const keepCamera = Boolean(opts.keepCamera);
+    const data = await fetch(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}`).then((r) =>
+      r.json()
+    );
+    state.region = data;
+    state.landmarks = data.landmarks || [];
+    state.eras = data.eras || [];
+    state.listLimit = 120;
+
+    if (!isInitialLoad) {
+      state.selectedId = null;
+      state.eraFilter = "all";
+    } else if (state.savedRegionSlug !== data.slug || !state.landmarks.some((x) => x.id === state.selectedId)) {
+      state.selectedId = null;
+    }
+
+    if (state.atlas !== "vegas") regionSelect.value = data.slug;
+    regionTitleEl.textContent = data.name;
+    regionTaglineEl.textContent = data.tagline;
+    allAtlasBtn.classList.toggle("is-active", Boolean(state.meta && data.slug === state.meta.allSlug && state.atlas !== "vegas"));
+    document.title = `${data.name} — 3D World Landmarks Atlas`;
+    updateAtlasTabsUI();
+
+    const cam =
+      isInitialLoad && state.savedCamera && state.savedAtlas === state.atlas && state.savedRegionSlug === data.slug
+        ? state.savedCamera
+        : { ...data.camera, bearing: 0 };
+
+    if (mlMap && state.styleReady) {
+      mlMap.setTerrain(state.terrainOn && state.atlas !== "vegas" ? { source: "terrain-dem", exaggeration: 1.35 } : null);
+      updateBordersAndOverlays();
+    }
+    initMap(cam, !keepCamera);
+    savePrefs();
+    renderAll();
+  }
+
+  function escapeHtml(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  /* ---------------- EVENT LISTENERS ---------------- */
+
+  document.querySelectorAll(".atlas-tab").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const targetAtlas = btn.dataset.atlas;
+      const startSlug = btn.dataset.start;
+      if (targetAtlas === state.atlas) {
+        loadRegion(startSlug);
+      } else {
+        switchAtlas(targetAtlas, startSlug, false);
+      }
+    });
+  });
+
+  regionSelect.addEventListener("change", (e) => loadRegion(e.target.value));
+  const stepRegion = (delta) => {
+    const opts = Array.from(regionSelect.options).map((o) => o.value);
+    if (!opts.length) return;
+    const cur = opts.indexOf(regionSelect.value);
+    loadRegion(opts[(cur + delta + opts.length) % opts.length]);
+  };
+  prevRegionBtn.addEventListener("click", () => stepRegion(-1));
+  nextRegionBtn.addEventListener("click", () => stepRegion(1));
+
+  document.querySelectorAll(".style-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.mapStyle = btn.dataset.style;
+      document.querySelectorAll(".style-btn").forEach((b) => b.classList.toggle("active", b.dataset.style === state.mapStyle));
+      savePrefs();
+      if (mlMap) {
+        state.styleReady = false;
+        mlMap.setStyle(getStyleConfig(state.mapStyle));
+      }
+    });
+  });
+
+  searchInput.addEventListener("input", (e) => {
+    state.search = e.target.value.trim();
+    renderAll();
+  });
+
+  document.querySelectorAll(".rank-pill").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.rankMode = btn.dataset.rank;
+      if (state.rankMode !== "all") state.sortMode = "rank";
+      state.listLimit = 120;
+      syncToolbarFromState();
+      savePrefs();
+      renderAll();
+    });
+  });
+
+  document.querySelectorAll(".sort-chip").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.sortMode = btn.dataset.sort;
+      syncToolbarFromState();
+      savePrefs();
+      renderAll();
+    });
+  });
+
+  timeMachineToggle.addEventListener("change", (e) => {
+    state.timeMachine = e.target.checked;
+    if (!state.timeMachine && state.playing) setPlaying(false);
+    savePrefs();
+    renderAll();
+  });
+
+  eraSlider.addEventListener("input", (e) => {
+    state.sliderPos = Number(e.target.value);
+    state.year = posToYear(state.sliderPos);
+    if (!state.timeMachine) {
+      state.timeMachine = true;
+      timeMachineToggle.checked = true;
+    }
+    savePrefs();
+    renderAll();
+  });
+
+  playPauseBtn.addEventListener("click", () => setPlaying(!state.playing));
+  detailCard.addEventListener("mouseenter", cancelHoverPreview);
+  closeDetailBtn.addEventListener("click", () => {
+    cancelHoverPreview();
+    state.selectedId = null;
+    savePrefs();
+    renderAll();
+  });
+
+  allAtlasBtn.addEventListener("click", () => {
+    if (state.atlas === "vegas") {
+      if (mlMap && state.region) mlMap.flyTo({ ...state.region.camera, pitch: state.is3D ? 58 : 0, bearing: 0, duration: 900 });
+    } else if (state.meta) {
+      loadRegion(state.meta.allSlug);
+    }
+  });
+
+  regionNamesBtn.addEventListener("click", () => {
+    state.showRegionNames = !state.showRegionNames;
+    regionNamesBtn.classList.toggle("is-active", state.showRegionNames);
+    if (state.showRegionNames && !state.showBorders) {
+      state.showBorders = true;
+      bordersBtn.classList.toggle("is-active", true);
+    }
+    updateBordersAndOverlays();
+    savePrefs();
+  });
+
+  bordersBtn.addEventListener("click", () => {
+    state.showBorders = !state.showBorders;
+    bordersBtn.classList.toggle("is-active", state.showBorders);
+    updateBordersAndOverlays();
+    savePrefs();
+  });
+
+  labelsBtn.addEventListener("click", () => {
+    state.showLabels = !state.showLabels;
+    labelsBtn.classList.toggle("is-active", state.showLabels);
+    document.getElementById("map").classList.toggle("hide-labels", !state.showLabels);
+    if (mlMap && mlMap.getLayer("atlas-gpu-labels")) {
+      mlMap.setLayoutProperty("atlas-gpu-labels", "visibility", state.showLabels ? "visible" : "none");
+    }
+    if (state.showLabels) scheduleLabelLayout();
+    savePrefs();
+  });
+
+  terrainBtn.addEventListener("click", () => {
+    state.terrainOn = !state.terrainOn;
+    terrainBtn.classList.toggle("is-active", state.terrainOn);
+    if (mlMap && state.atlas !== "vegas") {
+      mlMap.setTerrain(state.terrainOn ? { source: "terrain-dem", exaggeration: 1.35 } : null);
+    }
+    savePrefs();
+  });
+
+  toggle3dBtn.addEventListener("click", () => {
+    state.is3D = !state.is3D;
+    if (!state.is3D && state.orbiting) setOrbiting(false);
+    update3DButton();
+    savePrefs();
+    if (mlMap) {
+      mlMap.easeTo({ pitch: state.is3D ? 50 : 0, bearing: state.is3D ? mlMap.getBearing() : 0, duration: 550 });
+    }
+  });
+
+  orbitBtn.addEventListener("click", () => setOrbiting(!state.orbiting));
+  fitBtn.addEventListener("click", () => {
+    if (state.orbiting) setOrbiting(false);
+    if (!mlMap || !state.region) return;
+    const cam = state.region.camera;
+    mlMap.flyTo({
+      center: cam.center,
+      zoom: cam.zoom,
+      pitch: state.is3D ? mlMap.getPitch() : 0,
+      bearing: state.is3D ? mlMap.getBearing() : 0,
+      duration: 900,
+    });
+  });
+
+  northBtn.addEventListener("click", () => {
+    if (state.orbiting) setOrbiting(false);
+    if (mlMap) mlMap.easeTo({ bearing: 0, duration: 450 });
+  });
+  rotateLeftBtn.addEventListener("click", () => {
+    if (state.orbiting) setOrbiting(false);
+    if (mlMap) mlMap.easeTo({ bearing: mlMap.getBearing() - 30, duration: 380 });
+  });
+  rotateRightBtn.addEventListener("click", () => {
+    if (state.orbiting) setOrbiting(false);
+    if (mlMap) mlMap.easeTo({ bearing: mlMap.getBearing() + 30, duration: 380 });
+  });
+  tiltUpBtn.addEventListener("click", () => {
+    if (!mlMap) return;
+    const next = Math.min(75, mlMap.getPitch() + 14);
+    mlMap.easeTo({ pitch: next, duration: 320 });
+    state.is3D = next > 15;
+    update3DButton();
+  });
+  tiltDownBtn.addEventListener("click", () => {
+    if (!mlMap) return;
+    const next = Math.max(0, mlMap.getPitch() - 14);
+    mlMap.easeTo({ pitch: next, duration: 320 });
+    state.is3D = next > 15;
+    update3DButton();
+  });
+
+  /* ---------------- BOOTSTRAP ---------------- */
+  switchAtlas(state.atlas, null, true);
+})();

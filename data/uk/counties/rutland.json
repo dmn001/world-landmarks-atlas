@@ -1,0 +1,100 @@
+{
+  "slug": "rutland",
+  "name": "Rutland",
+  "nation": "England",
+  "tagline": "England · 2 Notable Landmarks (Medieval–Present)",
+  "description": "Explore 2 historic and modern landmarks across Rutland, England, in 3D terrain.",
+  "bbox": [
+    -0.82175,
+    52.52496,
+    -0.43044,
+    52.75971
+  ],
+  "camera": {
+    "center": [
+      -0.6426,
+      52.6449
+    ],
+    "zoom": 11.1,
+    "pitch": 50,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Prehistoric & Roman",
+      "start": -3500,
+      "end": 1000,
+      "label": "3500 BC–1000",
+      "summary": "Neolithic stone circles, hillforts, Roman forts, and early medieval kingdoms."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Castles",
+      "start": 1001,
+      "end": 1605,
+      "label": "1001–1605",
+      "summary": "Norman keeps, gothic cathedrals, monastic abbeys, and Tudor strongholds."
+    },
+    {
+      "id": "georgian",
+      "name": "Baronial & Georgian",
+      "start": 1606,
+      "end": 1836,
+      "label": "1606–1836",
+      "summary": "Country estates, Palladian palaces, canals, lighthouses, and early bridges."
+    },
+    {
+      "id": "victorian",
+      "name": "Victorian & Industrial",
+      "start": 1837,
+      "end": 1918,
+      "label": "1837–1918",
+      "summary": "Railway viaducts, grand civic architecture, piers, museums, and seaside icons."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Icons",
+      "start": 1919,
+      "end": 2026,
+      "label": "1919–Present",
+      "summary": "Contemporary architectural landmarks, cultural venues, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "rutland-burley-castle",
+      "name": "Burley Castle",
+      "built": 1250,
+      "yearDisplay": "Medieval",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 52.6974,
+      "lng": -0.67854,
+      "location": "Rutland, England",
+      "condition": "Possible castle in the county of Rutland, England",
+      "summary": "Burley Castle — Possible castle in the county of Rutland, England in Rutland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Burley_Castle",
+      "notability": 3
+    },
+    {
+      "id": "rutland-exton-hall",
+      "name": "Exton Hall",
+      "built": 1811,
+      "yearDisplay": "1811",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "georgian",
+      "lat": 52.6925,
+      "lng": -0.6382,
+      "location": "Rutland, England",
+      "condition": "Country house in Rutland, East Midlands, England, UK",
+      "summary": "Exton Hall — Country house in Rutland, East Midlands, England, UK in Rutland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Exton_Hall",
+      "notability": 3
+    }
+  ]
+}

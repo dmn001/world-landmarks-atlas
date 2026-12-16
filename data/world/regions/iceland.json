@@ -1,0 +1,134 @@
+{
+  "slug": "iceland",
+  "name": "Iceland",
+  "nation": "Europe",
+  "tagline": "Europe · 4 Notable Landmarks",
+  "description": "Explore 4 iconic landmarks in Iceland (Europe) in 3D.",
+  "bbox": [
+    -24.4757,
+    63.4067,
+    -13.5697,
+    66.5229
+  ],
+  "camera": {
+    "center": [
+      -19.0227,
+      64.9648
+    ],
+    "zoom": 6.2,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-iceland-thingvellir-national-park",
+      "name": "Thingvellir National Park",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 64.25806,
+      "lng": -21.125,
+      "location": "Iceland, Europe",
+      "condition": "National park in Iceland",
+      "summary": "Thingvellir National Park — National park in Iceland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/%C3%9Eingvellir",
+      "notability": 62
+    },
+    {
+      "id": "w-iceland-hallgr-mskirkja",
+      "name": "Hallgrímskirkja",
+      "built": 1986,
+      "yearDisplay": "1986",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 64.14194,
+      "lng": -21.92694,
+      "location": "Iceland, Europe",
+      "condition": "Church in Reykjavík, Iceland",
+      "summary": "Hallgrímskirkja — Church in Reykjavík, Iceland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hallgr%C3%ADmskirkja",
+      "notability": 43
+    },
+    {
+      "id": "w-iceland-icelandic-phallological-museum",
+      "name": "Icelandic Phallological Museum",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 64.1485,
+      "lng": -21.93578,
+      "location": "Iceland, Europe",
+      "condition": "Museum in Reykjavík, Iceland",
+      "summary": "Icelandic Phallological Museum — Museum in Reykjavík, Iceland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Icelandic_Phallological_Museum",
+      "notability": 41
+    },
+    {
+      "id": "w-iceland-vatnaj-kull-national-park",
+      "name": "Vatnajökull National Park",
+      "built": 2008,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 64.5,
+      "lng": -17.0,
+      "location": "Iceland, Europe",
+      "condition": "National park in Iceland",
+      "summary": "Vatnajökull National Park — National park in Iceland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vatnaj%C3%B6kull_National_Park",
+      "notability": 48
+    }
+  ]
+}

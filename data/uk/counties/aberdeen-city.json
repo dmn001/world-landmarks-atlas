@@ -1,0 +1,168 @@
+{
+  "slug": "aberdeen-city",
+  "name": "Aberdeen City",
+  "nation": "Scotland",
+  "tagline": "Scotland · 6 Notable Landmarks (Ancient–Present)",
+  "description": "Explore 6 historic and modern landmarks across Aberdeen City, Scotland, in 3D terrain.",
+  "bbox": [
+    -2.36087,
+    57.07619,
+    -2.04671,
+    57.23535
+  ],
+  "camera": {
+    "center": [
+      -2.1909,
+      57.1526
+    ],
+    "zoom": 11.1,
+    "pitch": 50,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Prehistoric & Roman",
+      "start": -3500,
+      "end": 1000,
+      "label": "3500 BC–1000",
+      "summary": "Neolithic stone circles, hillforts, Roman forts, and early medieval kingdoms."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Castles",
+      "start": 1001,
+      "end": 1605,
+      "label": "1001–1605",
+      "summary": "Norman keeps, gothic cathedrals, monastic abbeys, and Tudor strongholds."
+    },
+    {
+      "id": "georgian",
+      "name": "Baronial & Georgian",
+      "start": 1606,
+      "end": 1836,
+      "label": "1606–1836",
+      "summary": "Country estates, Palladian palaces, canals, lighthouses, and early bridges."
+    },
+    {
+      "id": "victorian",
+      "name": "Victorian & Industrial",
+      "start": 1837,
+      "end": 1918,
+      "label": "1837–1918",
+      "summary": "Railway viaducts, grand civic architecture, piers, museums, and seaside icons."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Icons",
+      "start": 1919,
+      "end": 2026,
+      "label": "1919–Present",
+      "summary": "Contemporary architectural landmarks, cultural venues, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "aberdeen-city-lang-stane-aberdeen",
+      "name": "Lang Stane, Aberdeen",
+      "built": -1500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 57.1446,
+      "lng": -2.10462,
+      "location": "Aberdeen City, Scotland",
+      "condition": "Prehistoric / ancient monument",
+      "summary": "The Lang Stane in Aberdeen, Scotland is a granite Menhir type standing stone that sits recessed into an alcove at the south east corner of 10 Langstane Place, just off Aberdeen's main thoroughfare Union Street.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lang_Stane,_Aberdeen",
+      "notability": 2
+    },
+    {
+      "id": "aberdeen-city-normandykes",
+      "name": "Normandykes",
+      "built": 120,
+      "yearDisplay": "Roman Era",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 57.085276,
+      "lng": -2.282442,
+      "location": "Aberdeen City, Scotland",
+      "condition": "Prehistoric / ancient monument",
+      "summary": "Normandykes (Grid Reference: NO 830994) is the site of a Roman marching camp 1 mile (1.6 km) to the southwest of Peterculter, City of Aberdeen, Scotland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Normandykes",
+      "notability": 3
+    },
+    {
+      "id": "aberdeen-city-st-machar-s-cathedral",
+      "name": "St Machar's Cathedral",
+      "built": 1131,
+      "yearDisplay": "1131",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 57.169804,
+      "lng": -2.102426,
+      "location": "Aberdeen City, Scotland",
+      "condition": "Church in Aberdeen, Scotland, UK",
+      "summary": "St Machar's Cathedral is a Church of Scotland church in Aberdeen, Scotland, located to the north of the city centre, in the former burgh of Old Aberdeen. Technically, St Machar's is no longer a cathedral but rather a high kirk, as it has not been the seat of a bishop since 1690.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Machar%27s_Cathedral",
+      "notability": 14
+    },
+    {
+      "id": "aberdeen-city-aberdeen-castle",
+      "name": "Aberdeen Castle",
+      "built": 1250,
+      "yearDisplay": "Medieval",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 57.1492,
+      "lng": -2.09028,
+      "location": "Aberdeen City, Scotland",
+      "condition": "Castle in Aberdeen City, Scotland, UK",
+      "summary": "Aberdeen Castle was a late Middle Ages fortification, in Aberdeen, Scotland. It was situated on Castle Hill, a site today known as the Castlegate, and the location of the castle is now occupied by blocks of flats.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aberdeen_Castle",
+      "notability": 8
+    },
+    {
+      "id": "aberdeen-city-girdleness-lighthouse",
+      "name": "Girdleness Lighthouse",
+      "built": 1833,
+      "yearDisplay": "1833",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "georgian",
+      "lat": 57.139,
+      "lng": -2.04858,
+      "location": "Aberdeen City, Scotland",
+      "condition": "Lighthouse in Aberdeen, Scotland, UK",
+      "summary": "Girdle Ness Lighthouse (or Girdleness Lighthouse) is situated near Torry Battery on the Girdle Ness peninsula just south of the entrance to Aberdeen's harbour, in Scotland. It is an active light, managed by the Northern Lighthouse Board.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Girdle_Ness_Lighthouse",
+      "notability": 5
+    },
+    {
+      "id": "aberdeen-city-aberdeen-art-gallery",
+      "name": "Aberdeen Art Gallery",
+      "built": 1885,
+      "yearDisplay": "1885",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "victorian",
+      "lat": 57.148191,
+      "lng": -2.102713,
+      "location": "Aberdeen City, Scotland",
+      "condition": "Local Authority Museum in Scotland, United Kingdom",
+      "summary": "Aberdeen Art Gallery is the main visual arts exhibition space in the city of Aberdeen, Scotland. It was founded in 1884 in a building designed by Alexander Marshall Mackenzie, with a sculpture court added in 1905.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aberdeen_Art_Gallery",
+      "notability": 10
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "slug": "lithuania",
+  "name": "Lithuania",
+  "nation": "Europe",
+  "tagline": "Europe · 6 Notable Landmarks",
+  "description": "Explore 6 iconic landmarks in Lithuania (Europe) in 3D.",
+  "bbox": [
+    20.8998,
+    53.893,
+    26.7757,
+    56.4112
+  ],
+  "camera": {
+    "center": [
+      23.9109,
+      55.1521
+    ],
+    "zoom": 7.0,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-lithuania-vilnius-old-town",
+      "name": "Vilnius Old Town",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 54.68333,
+      "lng": 25.28333,
+      "location": "Lithuania, Europe",
+      "condition": "UNESCO World Heritage Site in Vilnius, Lithuania",
+      "summary": "Vilnius Old Town — UNESCO World Heritage Site in Vilnius, Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vilnius_Old_Town",
+      "notability": 36
+    },
+    {
+      "id": "w-lithuania-trakai-island-castle",
+      "name": "Trakai Island Castle",
+      "built": 1250,
+      "yearDisplay": "Medieval",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 54.6525,
+      "lng": 24.93306,
+      "location": "Lithuania, Europe",
+      "condition": "Island castle in Trakai, Lithuania",
+      "summary": "Trakai Island Castle — Island castle in Trakai, Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trakai_Island_Castle",
+      "notability": 37
+    },
+    {
+      "id": "w-lithuania-gediminas-tower",
+      "name": "Gediminas' Tower",
+      "built": 1301,
+      "yearDisplay": "1301",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 54.68676,
+      "lng": 25.29068,
+      "location": "Lithuania, Europe",
+      "condition": "Castle in Vilnius, Lithuania",
+      "summary": "Gediminas' Tower — Castle in Vilnius, Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gediminas%27s_Tower",
+      "notability": 32
+    },
+    {
+      "id": "w-lithuania-kernav",
+      "name": "Kernavė",
+      "built": 1350,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 54.88333,
+      "lng": 24.85,
+      "location": "Lithuania, Europe",
+      "condition": "City in Lithuania",
+      "summary": "Kernavė — City in Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kernav%C4%97",
+      "notability": 49
+    },
+    {
+      "id": "w-lithuania-vilnius-cathedral",
+      "name": "Vilnius Cathedral",
+      "built": 1387,
+      "yearDisplay": "1387",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 54.68589,
+      "lng": 25.28788,
+      "location": "Lithuania, Europe",
+      "condition": "Cathedral in Lithuania",
+      "summary": "Vilnius Cathedral — Cathedral in Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vilnius_Cathedral",
+      "notability": 35
+    },
+    {
+      "id": "w-lithuania-presidential-palace-of-lithuania",
+      "name": "Presidential Palace of Lithuania",
+      "built": 1400,
+      "yearDisplay": "1400",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 54.68316,
+      "lng": 25.28587,
+      "location": "Lithuania, Europe",
+      "condition": "Building in Vilnius Old Town",
+      "summary": "Presidential Palace of Lithuania — Building in Vilnius Old Town.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Presidential_Palace,_Vilnius",
+      "notability": 26
+    }
+  ]
+}

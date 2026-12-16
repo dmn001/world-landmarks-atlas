@@ -1,0 +1,117 @@
+{
+  "slug": "cyprus",
+  "name": "Cyprus",
+  "nation": "Asia",
+  "tagline": "Asia · 3 Notable Landmarks",
+  "description": "Explore 3 iconic landmarks in Cyprus (Asia) in 3D.",
+  "bbox": [
+    32.301,
+    34.5759,
+    34.0502,
+    35.171
+  ],
+  "camera": {
+    "center": [
+      33.1756,
+      34.8734
+    ],
+    "zoom": 8.0,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-cyprus-khirokitia",
+      "name": "Khirokitia",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 34.79673,
+      "lng": 33.34372,
+      "location": "Cyprus, Asia",
+      "condition": "Archaeological site in Cyprus",
+      "summary": "Khirokitia — Archaeological site in Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khirokitia",
+      "notability": 49
+    },
+    {
+      "id": "w-cyprus-amathus",
+      "name": "Amathus",
+      "built": -300,
+      "yearDisplay": "c. 300 BC",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 34.71235,
+      "lng": 33.13033,
+      "location": "Cyprus, Asia",
+      "condition": "Ancient city and one of the ancient royal cities of Cyprus until about 300 BC.",
+      "summary": "Amathus — Ancient city and one of the ancient royal cities of Cyprus until about 300 BC..",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amathus",
+      "notability": 25
+    },
+    {
+      "id": "w-cyprus-painted-churches-in-the-tro-dos-region",
+      "name": "Painted Churches in the Troödos Region",
+      "built": 1680,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 34.92028,
+      "lng": 33.09583,
+      "location": "Cyprus, Asia",
+      "condition": "10 churches and monasteries designated as one of Cyprus' UNESCO World Heritage Sites",
+      "summary": "Painted Churches in the Troödos Region — 10 churches and monasteries designated as one of Cyprus' UNESCO World Heritage Sites.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Painted_Churches_in_the_Troodos_Region",
+      "notability": 35
+    }
+  ]
+}

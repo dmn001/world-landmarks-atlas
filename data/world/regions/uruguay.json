@@ -1,0 +1,83 @@
+{
+  "slug": "uruguay",
+  "name": "Uruguay",
+  "nation": "South America",
+  "tagline": "South America · 1 Notable Landmarks",
+  "description": "Explore 1 iconic landmarks in Uruguay (South America) in 3D.",
+  "bbox": [
+    -58.4381,
+    -34.9328,
+    -53.1256,
+    -30.1072
+  ],
+  "camera": {
+    "center": [
+      -55.7818,
+      -32.52
+    ],
+    "zoom": 6.2,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-uruguay-church-of-cristo-obrero-y-nuestra-se-o",
+      "name": "Church of Cristo Obrero y Nuestra Señora de Lourdes",
+      "built": 1958,
+      "yearDisplay": "1958",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": -34.744,
+      "lng": -55.766,
+      "location": "Uruguay, South America",
+      "condition": "Church in Uruguay",
+      "summary": "Church of Cristo Obrero y Nuestra Señora de Lourdes — Church in Uruguay.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Iglesia_de_Cristo_Obrero_y_Nuestra_Se%C3%B1ora_de_Lourdes",
+      "notability": 21
+    }
+  ]
+}

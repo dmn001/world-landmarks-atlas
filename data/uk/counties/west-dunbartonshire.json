@@ -1,0 +1,100 @@
+{
+  "slug": "west-dunbartonshire",
+  "name": "West Dunbartonshire",
+  "nation": "Scotland",
+  "tagline": "Scotland · 2 Notable Landmarks (Medieval–Present)",
+  "description": "Explore 2 historic and modern landmarks across West Dunbartonshire, Scotland, in 3D terrain.",
+  "bbox": [
+    -4.65991,
+    55.88958,
+    -4.3756,
+    56.08423
+  ],
+  "camera": {
+    "center": [
+      -4.5161,
+      55.9848
+    ],
+    "zoom": 11.1,
+    "pitch": 50,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Prehistoric & Roman",
+      "start": -3500,
+      "end": 1000,
+      "label": "3500 BC–1000",
+      "summary": "Neolithic stone circles, hillforts, Roman forts, and early medieval kingdoms."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Castles",
+      "start": 1001,
+      "end": 1605,
+      "label": "1001–1605",
+      "summary": "Norman keeps, gothic cathedrals, monastic abbeys, and Tudor strongholds."
+    },
+    {
+      "id": "georgian",
+      "name": "Baronial & Georgian",
+      "start": 1606,
+      "end": 1836,
+      "label": "1606–1836",
+      "summary": "Country estates, Palladian palaces, canals, lighthouses, and early bridges."
+    },
+    {
+      "id": "victorian",
+      "name": "Victorian & Industrial",
+      "start": 1837,
+      "end": 1918,
+      "label": "1837–1918",
+      "summary": "Railway viaducts, grand civic architecture, piers, museums, and seaside icons."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Icons",
+      "start": 1919,
+      "end": 2026,
+      "label": "1919–Present",
+      "summary": "Contemporary architectural landmarks, cultural venues, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "west-dunbartonshire-dumbarton-castle",
+      "name": "Dumbarton Castle",
+      "built": 1250,
+      "yearDisplay": "Medieval",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 55.936,
+      "lng": -4.5628,
+      "location": "West Dunbartonshire, Scotland",
+      "condition": "Castle in West Dunbartonshire, Scotland, UK",
+      "summary": "Dumbarton Castle (Scottish Gaelic: Dùn Breatainn, pronounced [t̪unˈpɾʲɛʰt̪ɪɲ]; Welsh: Alt Clut) has the longest recorded history of any stronghold in Scotland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dumbarton_Castle",
+      "notability": 26
+    },
+    {
+      "id": "west-dunbartonshire-tullichewan-castle",
+      "name": "Tullichewan Castle",
+      "built": 1250,
+      "yearDisplay": "Medieval",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 55.9956,
+      "lng": -4.5963,
+      "location": "West Dunbartonshire, Scotland",
+      "condition": "Castle in West Dunbartonshire, Scotland, UK",
+      "summary": "Tullichewan Castle — Castle in West Dunbartonshire, Scotland, UK in West Dunbartonshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tullichewan",
+      "notability": 3
+    }
+  ]
+}

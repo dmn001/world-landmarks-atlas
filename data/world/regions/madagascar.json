@@ -1,0 +1,117 @@
+{
+  "slug": "madagascar",
+  "name": "Madagascar",
+  "nation": "Africa",
+  "tagline": "Africa · 3 Notable Landmarks",
+  "description": "Explore 3 iconic landmarks in Madagascar (Africa) in 3D.",
+  "bbox": [
+    43.2648,
+    -25.5632,
+    50.4827,
+    -12.0796
+  ],
+  "camera": {
+    "center": [
+      46.8738,
+      -18.8214
+    ],
+    "zoom": 4.8,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-madagascar-ambohimanga",
+      "name": "Ambohimanga",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": -18.75917,
+      "lng": 47.56278,
+      "location": "Madagascar, Africa",
+      "condition": "Royal hill and fortified royal settlement in Madagascar",
+      "summary": "Ambohimanga — Royal hill and fortified royal settlement in Madagascar.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ambohimanga",
+      "notability": 45
+    },
+    {
+      "id": "w-madagascar-rainforests-of-the-atsinanana",
+      "name": "Rainforests of the Atsinanana",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": -14.45972,
+      "lng": 49.7025,
+      "location": "Madagascar, Africa",
+      "condition": "Madagascan World Heritage Sitie",
+      "summary": "Rainforests of the Atsinanana — Madagascan World Heritage Sitie.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rainforests_of_the_Atsinanana",
+      "notability": 44
+    },
+    {
+      "id": "w-madagascar-tsingy-de-bemaraha-strict-nature-reser",
+      "name": "Tsingy de Bemaraha Strict Nature Reserve",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "modern",
+      "lat": -18.66667,
+      "lng": 44.75,
+      "location": "Madagascar, Africa",
+      "condition": "Strict nature reserve of Madagascar",
+      "summary": "Tsingy de Bemaraha Strict Nature Reserve — Strict nature reserve of Madagascar.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tsingy_de_Bemaraha_Strict_Nature_Reserve",
+      "notability": 48
+    }
+  ]
+}

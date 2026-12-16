@@ -1,0 +1,117 @@
+{
+  "slug": "bangladesh",
+  "name": "Bangladesh",
+  "nation": "Asia",
+  "tagline": "Asia · 3 Notable Landmarks",
+  "description": "Explore 3 iconic landmarks in Bangladesh (Asia) in 3D.",
+  "bbox": [
+    88.0234,
+    20.7918,
+    92.6316,
+    26.5715
+  ],
+  "camera": {
+    "center": [
+      90.3275,
+      23.6816
+    ],
+    "zoom": 6.2,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-bangladesh-mosque-city-of-bagerhat",
+      "name": "Mosque City of Bagerhat",
+      "built": 1680,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 22.66097,
+      "lng": 89.75855,
+      "location": "Bangladesh, Asia",
+      "condition": "Historical Mosque City of Bagerhat",
+      "summary": "Mosque City of Bagerhat — Historical Mosque City of Bagerhat.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mosque_City_of_Bagerhat",
+      "notability": 51
+    },
+    {
+      "id": "w-bangladesh-ahsan-manzil",
+      "name": "Ahsan Manzil",
+      "built": 1872,
+      "yearDisplay": "1872",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 23.70861,
+      "lng": 90.40611,
+      "location": "Bangladesh, Asia",
+      "condition": "National museum in Bangladesh",
+      "summary": "Ahsan Manzil — National museum in Bangladesh.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ahsan_Manzil",
+      "notability": 23
+    },
+    {
+      "id": "w-bangladesh-baitul-mukarram-national-mosque",
+      "name": "Baitul Mukarram National Mosque",
+      "built": 1968,
+      "yearDisplay": "1968",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 23.72944,
+      "lng": 90.41222,
+      "location": "Bangladesh, Asia",
+      "condition": "National Mosque of Bangladesh",
+      "summary": "Baitul Mukarram National Mosque — National Mosque of Bangladesh.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baitul_Mukarram",
+      "notability": 38
+    }
+  ]
+}

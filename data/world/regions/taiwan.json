@@ -1,0 +1,117 @@
+{
+  "slug": "taiwan",
+  "name": "Taiwan",
+  "nation": "Asia",
+  "tagline": "Asia · 3 Notable Landmarks",
+  "description": "Explore 3 iconic landmarks in Taiwan (Asia) in 3D.",
+  "bbox": [
+    118.2951,
+    21.925,
+    121.929,
+    25.2753
+  ],
+  "camera": {
+    "center": [
+      121.0062,
+      23.6001
+    ],
+    "zoom": 7.0,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-taiwan-chiang-kai-shek-memorial-hall",
+      "name": "Chiang Kai-shek Memorial Hall",
+      "built": 1980,
+      "yearDisplay": "1980",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 25.03444,
+      "lng": 121.52167,
+      "location": "Taiwan, Asia",
+      "condition": "Memorial hall in Taipei",
+      "summary": "Chiang Kai-shek Memorial Hall — Memorial hall in Taipei.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chiang_Kai-shek_Memorial_Hall",
+      "notability": 33
+    },
+    {
+      "id": "w-taiwan-tuntex-sky-tower",
+      "name": "Tuntex Sky Tower",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 22.61167,
+      "lng": 120.3,
+      "location": "Taiwan, Asia",
+      "condition": "Architectural structure",
+      "summary": "Tuntex Sky Tower — Architectural structure.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/85_Sky_Tower",
+      "notability": 38
+    },
+    {
+      "id": "w-taiwan-taipei-101",
+      "name": "Taipei 101",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 25.03361,
+      "lng": 121.56472,
+      "location": "Taiwan, Asia",
+      "condition": "Skyscraper located in Xinyi District, Taipei, Taiwan",
+      "summary": "Taipei 101 — Skyscraper located in Xinyi District, Taipei, Taiwan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taipei_101",
+      "notability": 85
+    }
+  ]
+}

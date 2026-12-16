@@ -1,0 +1,202 @@
+{
+  "slug": "dundee-city",
+  "name": "Dundee City",
+  "nation": "Scotland",
+  "tagline": "Scotland · 8 Notable Landmarks (1313–Present)",
+  "description": "Explore 8 historic and modern landmarks across Dundee City, Scotland, in 3D terrain.",
+  "bbox": [
+    -3.09802,
+    56.45099,
+    -2.83564,
+    56.50346
+  ],
+  "camera": {
+    "center": [
+      -2.9673,
+      56.4809
+    ],
+    "zoom": 11.8,
+    "pitch": 50,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Prehistoric & Roman",
+      "start": -3500,
+      "end": 1000,
+      "label": "3500 BC–1000",
+      "summary": "Neolithic stone circles, hillforts, Roman forts, and early medieval kingdoms."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Castles",
+      "start": 1001,
+      "end": 1605,
+      "label": "1001–1605",
+      "summary": "Norman keeps, gothic cathedrals, monastic abbeys, and Tudor strongholds."
+    },
+    {
+      "id": "georgian",
+      "name": "Baronial & Georgian",
+      "start": 1606,
+      "end": 1836,
+      "label": "1606–1836",
+      "summary": "Country estates, Palladian palaces, canals, lighthouses, and early bridges."
+    },
+    {
+      "id": "victorian",
+      "name": "Victorian & Industrial",
+      "start": 1837,
+      "end": 1918,
+      "label": "1837–1918",
+      "summary": "Railway viaducts, grand civic architecture, piers, museums, and seaside icons."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Icons",
+      "start": 1919,
+      "end": 2026,
+      "label": "1919–Present",
+      "summary": "Contemporary architectural landmarks, cultural venues, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "dundee-city-dundee-castle",
+      "name": "Dundee Castle",
+      "built": 1313,
+      "yearDisplay": "1313",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 56.461,
+      "lng": -2.968,
+      "location": "Dundee City, Scotland",
+      "condition": "Historic ruins",
+      "summary": "Dundee Castle was a castle in Dundee, Scotland, that Robert the Bruce destroyed in 1313. Dundee was created a royal burgh by King William the Lion in the 13th century.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dundee_Castle",
+      "notability": 3
+    },
+    {
+      "id": "dundee-city-dudhope-castle",
+      "name": "Dudhope Castle",
+      "built": 1350,
+      "yearDisplay": "Medieval",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 56.464262,
+      "lng": -2.984111,
+      "location": "Dundee City, Scotland",
+      "condition": "Castle in Dundee City, Scotland, UK",
+      "summary": "Dudhope Castle is an extended late medieval tower house located on the southern face of Dundee Law in Dundee, Scotland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dudhope_Castle",
+      "notability": 8
+    },
+    {
+      "id": "dundee-city-broughty-castle",
+      "name": "Broughty Castle",
+      "built": 1490,
+      "yearDisplay": "1490",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 56.462778,
+      "lng": -2.870278,
+      "location": "Dundee City, Scotland",
+      "condition": "Castle and museum in Dundee City, Scotland, United Kingdom",
+      "summary": "Broughty Castle is a historic castle on the banks of the River Tay in Broughty Ferry, Dundee, Scotland. It was completed around 1495, although the site was earlier fortified in 1454, when George Douglas, 4th Earl of Angus, received permission to build on the site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Broughty_Castle",
+      "notability": 11
+    },
+    {
+      "id": "dundee-city-claypotts-castle",
+      "name": "Claypotts Castle",
+      "built": 1550,
+      "yearDisplay": "16th c.",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 56.476389,
+      "lng": -2.89,
+      "location": "Dundee City, Scotland",
+      "condition": "Castle in Dundee City, Scotland, UK",
+      "summary": "Claypotts Castle is a late medieval castle in the suburban West Ferry area of Dundee, Scotland. It is one of the best-preserved examples of a 16th-century Z-plan tower house in Scotland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Claypotts_Castle",
+      "notability": 11
+    },
+    {
+      "id": "dundee-city-mains-castle",
+      "name": "Mains Castle",
+      "built": 1550,
+      "yearDisplay": "16th c.",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 56.485556,
+      "lng": -2.958056,
+      "location": "Dundee City, Scotland",
+      "condition": "Castle in Dundee City, Scotland, UK",
+      "summary": "Mains Castle (also known as Claverhouse Castle or Fintry Castle ) is a 16th-century castle in Dundee, Scotland. The castle consists of several buildings surrounding a courtyard, although several of the original western buildings no longer exist.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mains_Castle",
+      "notability": 10
+    },
+    {
+      "id": "dundee-city-mcmanus-gallery",
+      "name": "McManus Gallery",
+      "built": 1867,
+      "yearDisplay": "1867",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "victorian",
+      "lat": 56.462615,
+      "lng": -2.970761,
+      "location": "Dundee City, Scotland",
+      "condition": "Historic building and museum in Dundee, Scotland",
+      "summary": "The McManus: Dundee's Art Gallery and Museum is a Gothic Revival-style building, located in the centre of Dundee, Scotland. The building houses a museum and art gallery with a collection of fine and decorative art as well as a natural history collection.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_McManus",
+      "notability": 7
+    },
+    {
+      "id": "dundee-city-dens-park",
+      "name": "Dens Park",
+      "built": 1899,
+      "yearDisplay": "1899",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "victorian",
+      "lat": 56.475264,
+      "lng": -2.973194,
+      "location": "Dundee City, Scotland",
+      "condition": "Football stadium in Dundee, Scotland, UK",
+      "summary": "Dens Park is a football stadium in Dundee, Scotland, which is the home of Scottish Premiership club Dundee F.C. and has a capacity of 11,775. Tannadice Park, the home of rivals Dundee United, is just 200 yards (183 metres) away.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dens_Park",
+      "notability": 19
+    },
+    {
+      "id": "dundee-city-dundee-law",
+      "name": "Dundee Law",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 56.47017,
+      "lng": -2.989399,
+      "location": "Dundee City, Scotland",
+      "condition": "Natural landmark",
+      "summary": "Dundee Law is a hill in the centre of Dundee, Scotland, and is the highest point in the city. The Law is what remains of a volcanic sill, which is the result of volcanic activity around 400 million years ago.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dundee_Law",
+      "notability": 10
+    }
+  ]
+}

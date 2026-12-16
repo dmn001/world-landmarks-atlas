@@ -1,0 +1,134 @@
+{
+  "slug": "yemen",
+  "name": "Yemen",
+  "nation": "Asia",
+  "tagline": "Asia · 4 Notable Landmarks",
+  "description": "Explore 4 iconic landmarks in Yemen (Asia) in 3D.",
+  "bbox": [
+    42.6578,
+    12.319,
+    54.5111,
+    18.9961
+  ],
+  "camera": {
+    "center": [
+      47.8717,
+      15.8019
+    ],
+    "zoom": 4.8,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-yemen-landmarks-of-the-ancient-kingdom-of-sa",
+      "name": "Landmarks of the Ancient Kingdom of Saba",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 15.42677,
+      "lng": 45.33523,
+      "location": "Yemen, Asia",
+      "condition": "World Heritage Site in Yemen",
+      "summary": "Landmarks of the Ancient Kingdom of Saba — World Heritage Site in Yemen.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Landmarks_of_the_Ancient_Kingdom_of_Saba,_Marib",
+      "notability": 18
+    },
+    {
+      "id": "w-yemen-socotra-archipelago",
+      "name": "Socotra Archipelago",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 12.5,
+      "lng": 53.4,
+      "location": "Yemen, Asia",
+      "condition": "Yemeni Archipelago in the Indian Ocean",
+      "summary": "Socotra Archipelago — Yemeni Archipelago in the Indian Ocean.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Socotra_Archipelago",
+      "notability": 24
+    },
+    {
+      "id": "w-yemen-zabid",
+      "name": "Zabid",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 14.2,
+      "lng": 43.31667,
+      "location": "Yemen, Asia",
+      "condition": "City in Yemen",
+      "summary": "Zabid — City in Yemen.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zabid",
+      "notability": 59
+    },
+    {
+      "id": "w-yemen-shibam",
+      "name": "Shibam",
+      "built": 1600,
+      "yearDisplay": "1600",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "renaissance",
+      "lat": 15.92694,
+      "lng": 48.62667,
+      "location": "Yemen, Asia",
+      "condition": "Town in Yemen",
+      "summary": "Shibam — Town in Yemen.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shibam",
+      "notability": 70
+    }
+  ]
+}

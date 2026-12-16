@@ -1,0 +1,117 @@
+{
+  "slug": "burkina-faso",
+  "name": "Burkina Faso",
+  "nation": "Africa",
+  "tagline": "Africa · 3 Notable Landmarks",
+  "description": "Explore 3 iconic landmarks in Burkina Faso (Africa) in 3D.",
+  "bbox": [
+    -5.5235,
+    9.4247,
+    2.3892,
+    15.0698
+  ],
+  "camera": {
+    "center": [
+      -1.5672,
+      12.2473
+    ],
+    "zoom": 5.5,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-burkina-faso-ancient-ferrous-metallurgy-sites-of-bu",
+      "name": "Ancient ferrous metallurgy sites of Burkina Faso",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 12.5878,
+      "lng": -3.329,
+      "location": "Burkina Faso, Africa",
+      "condition": "World Heritage site in Burkina Faso",
+      "summary": "Ancient ferrous metallurgy sites of Burkina Faso — World Heritage site in Burkina Faso.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ancient_Ferrous_Metallurgy_Sites_of_Burkina_Faso",
+      "notability": 17
+    },
+    {
+      "id": "w-burkina-faso-royal-court-of-ti-b-l",
+      "name": "Royal Court of Tiébélé",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 11.08972,
+      "lng": -0.96156,
+      "location": "Burkina Faso, Africa",
+      "condition": "World Heritage Site in Burkina Faso",
+      "summary": "Royal Court of Tiébélé — World Heritage Site in Burkina Faso.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Court_of_Ti%C3%A9b%C3%A9l%C3%A9",
+      "notability": 18
+    },
+    {
+      "id": "w-burkina-faso-ruins-of-lorop-ni",
+      "name": "Ruins of Loropéni",
+      "built": 1400,
+      "yearDisplay": "1400",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 10.31028,
+      "lng": -3.56306,
+      "location": "Burkina Faso, Africa",
+      "condition": "Ancient heritage site in Burkina Faso",
+      "summary": "Ruins of Loropéni — Ancient heritage site in Burkina Faso.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ruins_of_Lorop%C3%A9ni",
+      "notability": 23
+    }
+  ]
+}

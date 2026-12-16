@@ -1,0 +1,117 @@
+{
+  "slug": "uganda",
+  "name": "Uganda",
+  "nation": "Africa",
+  "tagline": "Africa · 3 Notable Landmarks",
+  "description": "Explore 3 iconic landmarks in Uganda (Africa) in 3D.",
+  "bbox": [
+    29.5619,
+    -1.4699,
+    34.9765,
+    4.2202
+  ],
+  "camera": {
+    "center": [
+      32.2692,
+      1.3752
+    ],
+    "zoom": 6.2,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-uganda-kasubi-tombs",
+      "name": "Kasubi Tombs",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 0.32917,
+      "lng": 32.55333,
+      "location": "Uganda, Africa",
+      "condition": "Grass thatched round house containing the tombs and insignia of Mutesa I, and three northern subsequent rulers of Buganda",
+      "summary": "Kasubi Tombs — Grass thatched round house containing the tombs and insignia of Mutesa I, and three northern subsequent rulers of Buganda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kasubi_Tombs",
+      "notability": 57
+    },
+    {
+      "id": "w-uganda-bwindi-impenetrable-national-park",
+      "name": "Bwindi Impenetrable National Park",
+      "built": 1991,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": -1.05,
+      "lng": 29.71667,
+      "location": "Uganda, Africa",
+      "condition": "National park in Uganda",
+      "summary": "Bwindi Impenetrable National Park — National park in Uganda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bwindi_Impenetrable_National_Park",
+      "notability": 48
+    },
+    {
+      "id": "w-uganda-rwenzori-mountains-national-park",
+      "name": "Rwenzori Mountains National Park",
+      "built": 1991,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 0.4,
+      "lng": 29.95,
+      "location": "Uganda, Africa",
+      "condition": "National park in Uganda",
+      "summary": "Rwenzori Mountains National Park — National park in Uganda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rwenzori_Mountains_National_Park",
+      "notability": 47
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "slug": "benin",
+  "name": "Benin",
+  "nation": "Africa",
+  "tagline": "Africa · 2 Notable Landmarks",
+  "description": "Explore 2 iconic landmarks in Benin (Africa) in 3D.",
+  "bbox": [
+    0.78,
+    6.2168,
+    3.8345,
+    12.3838
+  ],
+  "camera": {
+    "center": [
+      2.3072,
+      9.3003
+    ],
+    "zoom": 5.5,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-benin-w-arly-pendjari-complex",
+      "name": "W-Arly-Pendjari Complex",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 11.53,
+      "lng": 2.29,
+      "location": "Benin, Africa",
+      "condition": "Natural UNESCO World Heritage Site in Benin, Burkina Faso and Niger",
+      "summary": "W-Arly-Pendjari Complex — Natural UNESCO World Heritage Site in Benin, Burkina Faso and Niger.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/W%E2%80%93Arly%E2%80%93Pendjari_Complex",
+      "notability": 25
+    },
+    {
+      "id": "w-benin-royal-palaces-of-abomey",
+      "name": "Royal Palaces of Abomey",
+      "built": 1680,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 7.18556,
+      "lng": 1.98806,
+      "location": "Benin, Africa",
+      "condition": "Group of palaces in Africa",
+      "summary": "Royal Palaces of Abomey — Group of palaces in Africa.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palaces_of_Abomey",
+      "notability": 39
+    }
+  ]
+}

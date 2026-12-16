@@ -1,0 +1,60 @@
+# 3D World Landmarks Atlas
+
+[![CI](https://github.com/dmn001/world-landmarks-atlas/actions/workflows/ci.yml/badge.svg)](https://github.com/dmn001/world-landmarks-atlas/actions/workflows/ci.yml)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://world-landmarks-atlas.me-5b1.workers.dev)
+
+An interactive, zero-API-key **3D map and chronological timeline** exploring historic and modern landmarks across **World**, **Europe**, **United States**, and **United Kingdom** — plus a featured street-level Time Machine deep dive of the **Las Vegas Strip**.
+
+**Live Demo:** https://world-landmarks-atlas.me-5b1.workers.dev
+
+## Features
+
+- **Global & Regional Atlases**
+  - **World** — Sovereign countries across 6 continents (Europe, Asia, Africa, North America, South America, Oceania)
+  - **Europe** — Direct one-click continental focus across European countries
+  - **United States** — All 50 US states + District of Columbia
+  - **United Kingdom** — All 93 counties across England, Scotland, Wales, and Northern Ireland
+- **★ Featured Deep Dive: Las Vegas Strip (1941–2028)** — Street-level Time Machine showcase demonstrating how the same 3D engine zooms from continents down to individual resort parcels, complete with predecessor/successor lineage.
+- **Interactive 3D Terrain & Buildings** — Powered by **MapLibre GL JS** with **Dark**, **Topo**, and **Satellite** styles, 3D elevation terrain, 3D camera orbit/tilt/compass HUD, smart non-overlapping map labels, and zero API keys required.
+- **Era-Weighted Timeline & Time Machine** — Scrub or animate through history from 3500 BC to the present day to see which landmarks were standing in any era.
+- **Notability Ranking & Tour Mode** — Filter by category, search by name/region/era, or highlight the Top 3 per region / Top 10 / Top 20 / Top 50 landmarks.
+
+## Quick Start
+
+```bash
+pip install -r requirements.txt
+python app.py
+```
+
+Open `http://127.0.0.1:5000` in your browser.
+
+### Running Tests
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+## API Endpoints
+
+| Endpoint | Description |
+| --- | --- |
+| `GET /api/atlas/:atlas/meta` | Region index, overview counts, and timeline stops (`world`, `us`, `uk`, `vegas`) |
+| `GET /api/atlas/:atlas/borders` | GeoJSON border polygons for the selected atlas |
+| `GET /api/atlas/:atlas/region/:slug` | Landmarks, eras, and camera framing for a region, group (`group-*`), or full atlas (`all-*`) |
+
+## Project Structure
+
+```text
+├── .github/workflows/ci.yml   # GitHub Actions CI (unittest)
+├── app.py                     # Flask backend & JSON API
+├── data/                      # World, US, UK, and Vegas landmark datasets
+├── templates/index.html       # Web UI template
+├── static/                    # CSS & 3D MapLibre client app
+├── scripts/                   # Dataset builder script
+└── tests/test_app.py          # Automated Flask API tests
+```
+
+## License
+
+This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** — see [LICENSE](LICENSE) for details.

@@ -1,0 +1,83 @@
+{
+  "slug": "solomon-is",
+  "name": "Solomon Is.",
+  "nation": "Oceania",
+  "tagline": "Oceania · 1 Notable Landmarks",
+  "description": "Explore 1 iconic landmarks in Solomon Is. (Oceania) in 3D.",
+  "bbox": [
+    155.6775,
+    -11.8149,
+    166.9292,
+    -6.6383
+  ],
+  "camera": {
+    "center": [
+      160.2156,
+      -9.6006
+    ],
+    "zoom": 8.0,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-solomon-is-east-rennell",
+      "name": "East Rennell",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": -11.68333,
+      "lng": 160.33333,
+      "location": "Solomon Is., Oceania",
+      "condition": "Southern portion of Rennell Island in the Solomon Islands",
+      "summary": "East Rennell — Southern portion of Rennell Island in the Solomon Islands.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/East_Rennell",
+      "notability": 38
+    }
+  ]
+}

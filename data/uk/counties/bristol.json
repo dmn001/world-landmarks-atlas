@@ -1,0 +1,168 @@
+{
+  "slug": "bristol",
+  "name": "Bristol",
+  "nation": "England",
+  "tagline": "England · 6 Notable Landmarks (11th c.–Present)",
+  "description": "Explore 6 historic and modern landmarks across Bristol, England, in 3D terrain.",
+  "bbox": [
+    -2.71836,
+    51.39755,
+    -2.511,
+    51.54443
+  ],
+  "camera": {
+    "center": [
+      -2.6078,
+      51.4699
+    ],
+    "zoom": 11.8,
+    "pitch": 50,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Prehistoric & Roman",
+      "start": -3500,
+      "end": 1000,
+      "label": "3500 BC–1000",
+      "summary": "Neolithic stone circles, hillforts, Roman forts, and early medieval kingdoms."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Castles",
+      "start": 1001,
+      "end": 1605,
+      "label": "1001–1605",
+      "summary": "Norman keeps, gothic cathedrals, monastic abbeys, and Tudor strongholds."
+    },
+    {
+      "id": "georgian",
+      "name": "Baronial & Georgian",
+      "start": 1606,
+      "end": 1836,
+      "label": "1606–1836",
+      "summary": "Country estates, Palladian palaces, canals, lighthouses, and early bridges."
+    },
+    {
+      "id": "victorian",
+      "name": "Victorian & Industrial",
+      "start": 1837,
+      "end": 1918,
+      "label": "1837–1918",
+      "summary": "Railway viaducts, grand civic architecture, piers, museums, and seaside icons."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Icons",
+      "start": 1919,
+      "end": 2026,
+      "label": "1919–Present",
+      "summary": "Contemporary architectural landmarks, cultural venues, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "bristol-bristol-castle",
+      "name": "Bristol Castle",
+      "built": 1050,
+      "yearDisplay": "11th c.",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 51.4559,
+      "lng": -2.5883,
+      "location": "Bristol, England",
+      "condition": "Norman castle in Bristol",
+      "summary": "Bristol Castle was a Norman castle established in the late 11th century on the north bank of the River Avon in Bristol. Remains can be seen today in Castle Park near the Broadmead Shopping Centre, including the sally port.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bristol_Castle",
+      "notability": 8
+    },
+    {
+      "id": "bristol-kings-weston-house",
+      "name": "Kings Weston House",
+      "built": 1719,
+      "yearDisplay": "1719",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "georgian",
+      "lat": 51.494407,
+      "lng": -2.661508,
+      "location": "Bristol, England",
+      "condition": "Grade I listed country house in Lawrence Weston, Bristol, England, UK",
+      "summary": "Kings Weston House (grid reference ST529771) is a historic building in Kings Weston Lane, Kingsweston, Bristol, England. Built during the early 18th century, it was remodelled several times, most recently in the mid-19th century.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kings_Weston_House",
+      "notability": 4
+    },
+    {
+      "id": "bristol-clifton-hill-house",
+      "name": "Clifton Hill House",
+      "built": 1750,
+      "yearDisplay": "1750",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "georgian",
+      "lat": 51.4533,
+      "lng": -2.61326,
+      "location": "Bristol, England",
+      "condition": "Grade I listed English country house in Bristol, United Kingdom",
+      "summary": "Clifton Hill House is a Grade I listed Palladian villa in the Clifton area of Bristol, England. It was the first hall of residence for women in south-west England in 1909 due to the efforts of May Staveley.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Clifton_Hill_House",
+      "notability": 3
+    },
+    {
+      "id": "bristol-bristol-city-museum-art-gallery",
+      "name": "Bristol City Museum & Art Gallery",
+      "built": 1823,
+      "yearDisplay": "1823",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "georgian",
+      "lat": 51.4561,
+      "lng": -2.6053,
+      "location": "Bristol, England",
+      "condition": "Museum",
+      "summary": "Bristol Museum & Art Gallery is a large museum and art gallery in Bristol, England. The museum is situated in Clifton, about 0.5 miles (0.8 km) from the city centre.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bristol_Museum_%26_Art_Gallery",
+      "notability": 12
+    },
+    {
+      "id": "bristol-royal-west-of-england-academy",
+      "name": "Royal West of England Academy",
+      "built": 1844,
+      "yearDisplay": "1844",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "victorian",
+      "lat": 51.4581,
+      "lng": -2.6084,
+      "location": "Bristol, England",
+      "condition": "Art gallery in Bristol, England, United Kingdom",
+      "summary": "The Royal West of England Academy (RWA) is Bristol's oldest art gallery, located in Clifton, Bristol, near the junction of Queens Road and Whiteladies Road.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_West_of_England_Academy",
+      "notability": 7
+    },
+    {
+      "id": "bristol-arnolfini",
+      "name": "Arnolfini",
+      "built": 1961,
+      "yearDisplay": "1961",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 51.4492,
+      "lng": -2.5972,
+      "location": "Bristol, England",
+      "condition": "Arts centre and gallery in Bristol, UK",
+      "summary": "Arnolfini is an international arts centre and gallery in Bristol, England. It has a programme of contemporary art exhibitions, artist's performance, music and dance events, poetry and book readings, talks, lectures and cinema.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arnolfini,_Bristol",
+      "notability": 6
+    }
+  ]
+}

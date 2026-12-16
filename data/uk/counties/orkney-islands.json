@@ -1,0 +1,202 @@
+{
+  "slug": "orkney-islands",
+  "name": "Orkney Islands",
+  "nation": "Scotland",
+  "tagline": "Scotland · 8 Notable Landmarks (Neolithic–Present)",
+  "description": "Explore 8 historic and modern landmarks across Orkney Islands, Scotland, in 3D terrain.",
+  "bbox": [
+    -3.43506,
+    58.73,
+    -2.37047,
+    59.39273
+  ],
+  "camera": {
+    "center": [
+      -2.9577,
+      59.0042
+    ],
+    "zoom": 9.6,
+    "pitch": 50,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Prehistoric & Roman",
+      "start": -3500,
+      "end": 1000,
+      "label": "3500 BC–1000",
+      "summary": "Neolithic stone circles, hillforts, Roman forts, and early medieval kingdoms."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Castles",
+      "start": 1001,
+      "end": 1605,
+      "label": "1001–1605",
+      "summary": "Norman keeps, gothic cathedrals, monastic abbeys, and Tudor strongholds."
+    },
+    {
+      "id": "georgian",
+      "name": "Baronial & Georgian",
+      "start": 1606,
+      "end": 1836,
+      "label": "1606–1836",
+      "summary": "Country estates, Palladian palaces, canals, lighthouses, and early bridges."
+    },
+    {
+      "id": "victorian",
+      "name": "Victorian & Industrial",
+      "start": 1837,
+      "end": 1918,
+      "label": "1837–1918",
+      "summary": "Railway viaducts, grand civic architecture, piers, museums, and seaside icons."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Icons",
+      "start": 1919,
+      "end": 2026,
+      "label": "1919–Present",
+      "summary": "Contemporary architectural landmarks, cultural venues, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "orkney-islands-mor-stein",
+      "name": "Mor Stein",
+      "built": -2500,
+      "yearDisplay": "Neolithic",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 59.036071,
+      "lng": -2.831196,
+      "location": "Orkney Islands, Scotland",
+      "condition": "Prehistoric / ancient monument",
+      "summary": "Mor Stein — Neolithic standing stone in southeast Shapinsay, Orkney Islands, Scotland, UK in Orkney Islands.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mor_Stein",
+      "notability": 8
+    },
+    {
+      "id": "orkney-islands-stane-o-quoybune",
+      "name": "Stane o’Quoybune",
+      "built": -1500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 59.1159,
+      "lng": -3.305864,
+      "location": "Orkney Islands, Scotland",
+      "condition": "Prehistoric / ancient monument",
+      "summary": "Stane o’Quoybune — Standing stone on Mainland, Orkney Islands, Scotland, UK in Orkney Islands.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wheebin_standing_stone",
+      "notability": 2
+    },
+    {
+      "id": "orkney-islands-st-magnus-cathedral-kirkwall",
+      "name": "St Magnus Cathedral, Kirkwall",
+      "built": 1137,
+      "yearDisplay": "1137",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 58.9814,
+      "lng": -2.9599,
+      "location": "Orkney Islands, Scotland",
+      "condition": "Cathedral in Kirkwall, Orkney, Scotland",
+      "summary": "St Magnus Cathedral is a Church of Scotland parish church in Kirkwall, the main town of Orkney, a group of islands off the north coast of mainland Scotland. Originally a Roman Catholic cathedral, it is the oldest cathedral in Scotland and the most northerly cathedral in the United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Magnus_Cathedral",
+      "notability": 22
+    },
+    {
+      "id": "orkney-islands-bishop-s-palace",
+      "name": "Bishop's Palace",
+      "built": 1250,
+      "yearDisplay": "Medieval",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 58.980278,
+      "lng": -2.956944,
+      "location": "Orkney Islands, Scotland",
+      "condition": "Palace in Kirkwall, Scotland",
+      "summary": "Bishop's Palace — Palace in Kirkwall, Scotland in Orkney Islands.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bishop%27s_Palace,_Kirkwall",
+      "notability": 7
+    },
+    {
+      "id": "orkney-islands-kirkwall-castle",
+      "name": "Kirkwall Castle",
+      "built": 1379,
+      "yearDisplay": "1379",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 58.9823,
+      "lng": -2.9605,
+      "location": "Orkney Islands, Scotland",
+      "condition": "Castle in Orkney Islands, Scotland, UK",
+      "summary": "Kirkwall Castle — Castle in Orkney Islands, Scotland, UK in Orkney Islands.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kirkwall_Castle",
+      "notability": 4
+    },
+    {
+      "id": "orkney-islands-noltland-castle",
+      "name": "Noltland Castle",
+      "built": 1550,
+      "yearDisplay": "16th c.",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 59.3207,
+      "lng": -3.0044,
+      "location": "Orkney Islands, Scotland",
+      "condition": "Castle on the island of Westray in the Orkney Islands of Scotland",
+      "summary": "Noltland Castle is located near Pierowall on the island of Westray in the Orkney Islands of Scotland. It dates mainly to the later 16th century, although it was never fully completed.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Noltland_Castle",
+      "notability": 10
+    },
+    {
+      "id": "orkney-islands-dennis-head-old-beacon",
+      "name": "Dennis Head Old Beacon",
+      "built": 1789,
+      "yearDisplay": "1789",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "engineering",
+      "era": "georgian",
+      "lat": 59.3843,
+      "lng": -2.37136,
+      "location": "Orkney Islands, Scotland",
+      "condition": "Historic ruins",
+      "summary": "Dennis Head Old Beacon — Ruined lighthouse on the island of North Ronaldsay, Orkney, Scotland in Orkney Islands.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dennis_Head_Old_Beacon",
+      "notability": 6
+    },
+    {
+      "id": "orkney-islands-north-ronaldsay-lighthouse",
+      "name": "North Ronaldsay Lighthouse",
+      "built": 1852,
+      "yearDisplay": "1852",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "victorian",
+      "lat": 59.3897,
+      "lng": -2.38133,
+      "location": "Orkney Islands, Scotland",
+      "condition": "Lighthouse on North Ronaldsay in the Orkney Islands, Scotland, UK",
+      "summary": "North Ronaldsay Lighthouse — Lighthouse on North Ronaldsay in the Orkney Islands, Scotland, UK in Orkney Islands.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/North_Ronaldsay_Lighthouse",
+      "notability": 3
+    }
+  ]
+}

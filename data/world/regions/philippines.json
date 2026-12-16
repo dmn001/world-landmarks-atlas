@@ -1,0 +1,134 @@
+{
+  "slug": "philippines",
+  "name": "Philippines",
+  "nation": "Asia",
+  "tagline": "Asia · 4 Notable Landmarks",
+  "description": "Explore 4 iconic landmarks in Philippines (Asia) in 3D.",
+  "bbox": [
+    116.9695,
+    5.0695,
+    126.5815,
+    18.6153
+  ],
+  "camera": {
+    "center": [
+      121.9558,
+      15.5912
+    ],
+    "zoom": 5.5,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-philippines-rice-terraces-of-the-philippine-cordil",
+      "name": "Rice Terraces of the Philippine Cordilleras",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 16.93389,
+      "lng": 121.13667,
+      "location": "Philippines, Asia",
+      "condition": "Various rice terraces located at the Cordillera Administrative Region, Philippines",
+      "summary": "Rice Terraces of the Philippine Cordilleras — Various rice terraces located at the Cordillera Administrative Region, Philippines.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rice_Terraces_of_the_Philippine_Cordilleras",
+      "notability": 30
+    },
+    {
+      "id": "w-philippines-malaca-ang-palace",
+      "name": "Malacañang Palace",
+      "built": 1350,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 14.59386,
+      "lng": 120.99452,
+      "location": "Philippines, Asia",
+      "condition": "Official residence and principal workplace of the President of the Philippines",
+      "summary": "Malacañang Palace — Official residence and principal workplace of the President of the Philippines.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Malaca%C3%B1ang_Palace",
+      "notability": 24
+    },
+    {
+      "id": "w-philippines-baroque-churches-of-the-philippines",
+      "name": "Baroque Churches of the Philippines",
+      "built": 1680,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 10.64191,
+      "lng": 122.23549,
+      "location": "Philippines, Asia",
+      "condition": "World Heritage Site consisting of four churches in the Philippines",
+      "summary": "Baroque Churches of the Philippines — World Heritage Site consisting of four churches in the Philippines.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baroque_Churches_of_the_Philippines",
+      "notability": 36
+    },
+    {
+      "id": "w-philippines-puerto-princesa-subterranean-river-nat",
+      "name": "Puerto Princesa Subterranean River National Park",
+      "built": 1971,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 10.16667,
+      "lng": 118.91667,
+      "location": "Philippines, Asia",
+      "condition": "National park in the Philippines",
+      "summary": "Puerto Princesa Subterranean River National Park — National park in the Philippines.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Puerto_Princesa_Subterranean_River_National_Park",
+      "notability": 52
+    }
+  ]
+}

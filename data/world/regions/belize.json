@@ -1,0 +1,134 @@
+{
+  "slug": "belize",
+  "name": "Belize",
+  "nation": "North America",
+  "tagline": "North America · 4 Notable Landmarks",
+  "description": "Explore 4 iconic landmarks in Belize (North America) in 3D.",
+  "bbox": [
+    -89.2375,
+    15.8906,
+    -87.8264,
+    18.4724
+  ],
+  "camera": {
+    "center": [
+      -88.6673,
+      17.1815
+    ],
+    "zoom": 7.0,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-belize-caracol",
+      "name": "Caracol",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 16.76393,
+      "lng": -89.11759,
+      "location": "Belize, North America",
+      "condition": "Maya city in Belize",
+      "summary": "Caracol — Maya city in Belize.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Caracol",
+      "notability": 30
+    },
+    {
+      "id": "w-belize-altun-ha",
+      "name": "Altun Ha",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 17.76464,
+      "lng": -88.3475,
+      "location": "Belize, North America",
+      "condition": "Archaeological site",
+      "summary": "Altun Ha — Archaeological site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Altun_Ha",
+      "notability": 22
+    },
+    {
+      "id": "w-belize-lamanai",
+      "name": "Lamanai",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 17.76432,
+      "lng": -88.65246,
+      "location": "Belize, North America",
+      "condition": "Archaeological site in Belize",
+      "summary": "Lamanai — Archaeological site in Belize.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lamanai",
+      "notability": 23
+    },
+    {
+      "id": "w-belize-xunantunich",
+      "name": "Xunantunich",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 17.09019,
+      "lng": -89.14221,
+      "location": "Belize, North America",
+      "condition": "Ancient Maya archaeological site in western Belize",
+      "summary": "Xunantunich — Ancient Maya archaeological site in western Belize.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xunantunich",
+      "notability": 25
+    }
+  ]
+}

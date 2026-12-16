@@ -1,0 +1,117 @@
+{
+  "slug": "clackmannanshire",
+  "name": "Clackmannanshire",
+  "nation": "Scotland",
+  "tagline": "Scotland · 3 Notable Landmarks (19th c.–Present)",
+  "description": "Explore 3 historic and modern landmarks across Clackmannanshire, Scotland, in 3D terrain.",
+  "bbox": [
+    -3.88397,
+    56.07707,
+    -3.57141,
+    56.21723
+  ],
+  "camera": {
+    "center": [
+      -3.7347,
+      56.1467
+    ],
+    "zoom": 11.1,
+    "pitch": 50,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Prehistoric & Roman",
+      "start": -3500,
+      "end": 1000,
+      "label": "3500 BC–1000",
+      "summary": "Neolithic stone circles, hillforts, Roman forts, and early medieval kingdoms."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Castles",
+      "start": 1001,
+      "end": 1605,
+      "label": "1001–1605",
+      "summary": "Norman keeps, gothic cathedrals, monastic abbeys, and Tudor strongholds."
+    },
+    {
+      "id": "georgian",
+      "name": "Baronial & Georgian",
+      "start": 1606,
+      "end": 1836,
+      "label": "1606–1836",
+      "summary": "Country estates, Palladian palaces, canals, lighthouses, and early bridges."
+    },
+    {
+      "id": "victorian",
+      "name": "Victorian & Industrial",
+      "start": 1837,
+      "end": 1918,
+      "label": "1837–1918",
+      "summary": "Railway viaducts, grand civic architecture, piers, museums, and seaside icons."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Icons",
+      "start": 1919,
+      "end": 2026,
+      "label": "1919–Present",
+      "summary": "Contemporary architectural landmarks, cultural venues, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "clackmannanshire-castle-campbell",
+      "name": "Castle Campbell",
+      "built": 1850,
+      "yearDisplay": "19th c.",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "victorian",
+      "lat": 56.1748,
+      "lng": -3.6748,
+      "location": "Clackmannanshire, Scotland",
+      "condition": "Castle in Clackmannanshire, Scotland, UK",
+      "summary": "Castle Campbell is a medieval castle situated above the town of Dollar, Clackmannanshire, in central Scotland. It was the lowland seat of the earls and dukes of Argyll, chiefs of Clan Campbell, from the 15th to the 19th century, and was visited by Mary, Queen of Scots, in the 16th century.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_Campbell",
+      "notability": 10
+    },
+    {
+      "id": "clackmannanshire-recreation-park",
+      "name": "Recreation Park",
+      "built": 1895,
+      "yearDisplay": "1895",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "victorian",
+      "lat": 56.1166,
+      "lng": -3.77864,
+      "location": "Clackmannanshire, Scotland",
+      "condition": "Football stadium in Alloa, Clackmannanshire, Scotland, UK",
+      "summary": "Recreation Park, also known as Recreation Grounds, \"The Recs\" and The Indodrill Stadium for sponsorship reasons, is a football stadium in Alloa, Clackmannanshire, Scotland. It is the home ground of Scottish Professional Football League team Alloa Athletic, who have played there since 1895.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Recreation_Park,_Alloa",
+      "notability": 6
+    },
+    {
+      "id": "clackmannanshire-tullibody-old-bridge",
+      "name": "Tullibody Old Bridge",
+      "built": 1915,
+      "yearDisplay": "1915",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "victorian",
+      "lat": 56.135,
+      "lng": -3.85756,
+      "location": "Clackmannanshire, Scotland",
+      "condition": "Bridge in Tullibody, Clackmannanshire, Scotland",
+      "summary": "Tullibody Old Bridge, over the River Devon near Tullibody, Clackmannanshire, Scotland, dates from the early 16th century. Disused after 1915, it was restored for use by walkers and cyclists in 2003.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tullibody_Old_Bridge",
+      "notability": 3
+    }
+  ]
+}

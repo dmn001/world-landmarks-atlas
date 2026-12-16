@@ -1,0 +1,134 @@
+{
+  "slug": "kyrgyzstan",
+  "name": "Kyrgyzstan",
+  "nation": "Asia",
+  "tagline": "Asia · 4 Notable Landmarks",
+  "description": "Explore 4 iconic landmarks in Kyrgyzstan (Asia) in 3D.",
+  "bbox": [
+    69.2291,
+    39.2075,
+    80.2462,
+    43.2404
+  ],
+  "camera": {
+    "center": [
+      74.7377,
+      41.224
+    ],
+    "zoom": 5.5,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-kyrgyzstan-balasagun",
+      "name": "Balasagun",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "ancient",
+      "lat": 42.74759,
+      "lng": 75.24842,
+      "location": "Kyrgyzstan, Asia",
+      "condition": "Ancient Sogdian city in modern-day Kyrgyzstan",
+      "summary": "Balasagun — Ancient Sogdian city in modern-day Kyrgyzstan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Balasagun",
+      "notability": 34
+    },
+    {
+      "id": "w-kyrgyzstan-suyab",
+      "name": "Suyab",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 42.8,
+      "lng": 75.2667,
+      "location": "Kyrgyzstan, Asia",
+      "condition": "Ancient Silk Road city",
+      "summary": "Suyab — Ancient Silk Road city.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Suyab",
+      "notability": 29
+    },
+    {
+      "id": "w-kyrgyzstan-burana-tower",
+      "name": "Burana Tower",
+      "built": 1100,
+      "yearDisplay": "1100",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 42.74648,
+      "lng": 75.25038,
+      "location": "Kyrgyzstan, Asia",
+      "condition": "Minaret",
+      "summary": "Burana Tower — Minaret.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Burana_Tower",
+      "notability": 39
+    },
+    {
+      "id": "w-kyrgyzstan-sulaiman-too",
+      "name": "Sulaiman-Too",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.52944,
+      "lng": 72.78333,
+      "location": "Kyrgyzstan, Asia",
+      "condition": "Mountain in Osh city, Kyrgyzstan",
+      "summary": "Sulaiman-Too — Mountain in Osh city, Kyrgyzstan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sulayman_Mountain",
+      "notability": 46
+    }
+  ]
+}

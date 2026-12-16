@@ -1,0 +1,134 @@
+{
+  "slug": "hong-kong",
+  "name": "Hong Kong",
+  "nation": "Asia",
+  "tagline": "Asia · 4 Notable Landmarks",
+  "description": "Explore 4 iconic landmarks in Hong Kong (Asia) in 3D.",
+  "bbox": [
+    113.8389,
+    22.2105,
+    114.3353,
+    22.541
+  ],
+  "camera": {
+    "center": [
+      114.1159,
+      22.4183
+    ],
+    "zoom": 9.2,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-hong-kong-bank-of-china-tower",
+      "name": "Bank of China Tower",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 22.27917,
+      "lng": 114.16139,
+      "location": "Hong Kong, Asia",
+      "condition": "Skyscraper in Hong Kong",
+      "summary": "Bank of China Tower — Skyscraper in Hong Kong.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bank_of_China_Tower_(Hong_Kong)",
+      "notability": 45
+    },
+    {
+      "id": "w-hong-kong-central-plaza",
+      "name": "Central Plaza",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 22.28,
+      "lng": 114.17361,
+      "location": "Hong Kong, Asia",
+      "condition": "Skyscraper in Wan Chai, Hong Kong",
+      "summary": "Central Plaza — Skyscraper in Wan Chai, Hong Kong.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Central_Plaza_(Hong_Kong)",
+      "notability": 37
+    },
+    {
+      "id": "w-hong-kong-the-center",
+      "name": "The Center",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 22.28472,
+      "lng": 114.15444,
+      "location": "Hong Kong, Asia",
+      "condition": "Skyscraper in Hong Kong",
+      "summary": "The Center — Skyscraper in Hong Kong.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Center",
+      "notability": 32
+    },
+    {
+      "id": "w-hong-kong-nina-tower",
+      "name": "Nina Tower",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 22.36861,
+      "lng": 114.11306,
+      "location": "Hong Kong, Asia",
+      "condition": "Skyscraper",
+      "summary": "Nina Tower — Skyscraper.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nina_Tower",
+      "notability": 30
+    }
+  ]
+}

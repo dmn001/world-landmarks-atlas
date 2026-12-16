@@ -1,0 +1,134 @@
+{
+  "slug": "kansas",
+  "name": "Kansas",
+  "nation": "Midwest",
+  "tagline": "Midwest USA · 4 Notable Landmarks",
+  "description": "Explore 4 landmarks across Kansas, United States, in 3D.",
+  "bbox": [
+    -102.0539,
+    36.9948,
+    -94.6108,
+    40.0016
+  ],
+  "camera": {
+    "center": [
+      -98.3323,
+      38.4982
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Pre-Columbian & Indigenous",
+      "start": -3000,
+      "end": 1492,
+      "label": "Pre-1492",
+      "summary": "Ancestral cliff dwellings, earthen mounds, petroglyphs, and Indigenous heritage sites."
+    },
+    {
+      "id": "colonial",
+      "name": "Colonial & Founding",
+      "start": 1493,
+      "end": 1800,
+      "label": "1493–1800",
+      "summary": "Spanish missions, colonial forts, Revolutionary War sites, and early civic landmarks."
+    },
+    {
+      "id": "frontier",
+      "name": "19th Century & Frontier",
+      "start": 1801,
+      "end": 1900,
+      "label": "1801–1900",
+      "summary": "Civil War battlefields, pioneering suspension bridges, lighthouses, and national monuments."
+    },
+    {
+      "id": "industrial",
+      "name": "Early 20th Century",
+      "start": 1901,
+      "end": 1959,
+      "label": "1901–1959",
+      "summary": "Art Deco skyscrapers, iconic dams, golden-age bridges, and national park lodges."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Parks",
+      "start": 1960,
+      "end": 2026,
+      "label": "1960–Present",
+      "summary": "Space-age icons, contemporary towers, museums, and America's great natural landscapes."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "us-kansas-fort-larned-national-historic-site",
+      "name": "Fort Larned National Historic Site",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 38.15667,
+      "lng": -99.22667,
+      "location": "Kansas, USA",
+      "condition": "National Historic Site of the United States",
+      "summary": "Fort Larned National Historic Site — National Historic Site of the United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Larned_National_Historic_Site",
+      "notability": 7
+    },
+    {
+      "id": "us-kansas-haskell-indian-nations-university",
+      "name": "Haskell Indian Nations University",
+      "built": 1884,
+      "yearDisplay": "1884",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 38.93972,
+      "lng": -95.23278,
+      "location": "Kansas, USA",
+      "condition": "Tribal university in Lawrence, Kansas",
+      "summary": "Haskell Indian Nations University — Tribal university in Lawrence, Kansas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Haskell_Indian_Nations_University",
+      "notability": 9
+    },
+    {
+      "id": "us-kansas-mount-sunflower",
+      "name": "Mount Sunflower",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 39.0219,
+      "lng": -102.037,
+      "location": "Kansas, USA",
+      "condition": "Highest point in Kansas, United States",
+      "summary": "Mount Sunflower — Highest point in Kansas, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Sunflower",
+      "notability": 14
+    },
+    {
+      "id": "us-kansas-sporting-park",
+      "name": "Sporting Park",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 39.1218,
+      "lng": -94.8237,
+      "location": "Kansas, USA",
+      "condition": "Soccer stadium in Kansas City, Kansas, USA",
+      "summary": "Sporting Park — Soccer stadium in Kansas City, Kansas, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sporting_Park",
+      "notability": 23
+    }
+  ]
+}

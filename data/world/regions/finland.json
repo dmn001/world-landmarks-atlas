@@ -1,0 +1,202 @@
+{
+  "slug": "finland",
+  "name": "Finland",
+  "nation": "Europe",
+  "tagline": "Europe · 8 Notable Landmarks",
+  "description": "Explore 8 iconic landmarks in Finland (Europe) in 3D.",
+  "bbox": [
+    20.6222,
+    59.8264,
+    31.534,
+    70.0617
+  ],
+  "camera": {
+    "center": [
+      26.0781,
+      64.9441
+    ],
+    "zoom": 4.8,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-finland-old-rauma",
+      "name": "Old Rauma",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 61.12827,
+      "lng": 21.51321,
+      "location": "Finland, Europe",
+      "condition": "Old town of the city of Rauma, Finland",
+      "summary": "Old Rauma — Old town of the city of Rauma, Finland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Rauma",
+      "notability": 37
+    },
+    {
+      "id": "w-finland-verla",
+      "name": "Verla",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 61.06199,
+      "lng": 26.64002,
+      "location": "Finland, Europe",
+      "condition": "Finnish UNESCO world heritage site",
+      "summary": "Verla — Finnish UNESCO world heritage site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Verla",
+      "notability": 38
+    },
+    {
+      "id": "w-finland-sammallahdenm-ki",
+      "name": "Sammallahdenmäki",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 61.11767,
+      "lng": 21.77517,
+      "location": "Finland, Europe",
+      "condition": "Bronze Age archaeological site in Rauma, Finland",
+      "summary": "Sammallahdenmäki — Bronze Age archaeological site in Rauma, Finland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sammallahdenm%C3%A4ki",
+      "notability": 40
+    },
+    {
+      "id": "w-finland-h-me-castle",
+      "name": "Häme Castle",
+      "built": 1300,
+      "yearDisplay": "1300",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 61.00351,
+      "lng": 24.45982,
+      "location": "Finland, Europe",
+      "condition": "Medieval castle in Hämeenlinna, Finland",
+      "summary": "Häme Castle — Medieval castle in Hämeenlinna, Finland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/H%C3%A4me_Castle",
+      "notability": 24
+    },
+    {
+      "id": "w-finland-turku-cathedral",
+      "name": "Turku Cathedral",
+      "built": 1300,
+      "yearDisplay": "1300",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 60.45246,
+      "lng": 22.27853,
+      "location": "Finland, Europe",
+      "condition": "Cathedral in Turku, Finland",
+      "summary": "Turku Cathedral — Cathedral in Turku, Finland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Turku_Cathedral",
+      "notability": 32
+    },
+    {
+      "id": "w-finland-olavinlinna-castle",
+      "name": "Olavinlinna Castle",
+      "built": 1475,
+      "yearDisplay": "1475",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 61.86371,
+      "lng": 28.90124,
+      "location": "Finland, Europe",
+      "condition": "Medieval castle in Savonlinna, Finland",
+      "summary": "Olavinlinna Castle — Medieval castle in Savonlinna, Finland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Olavinlinna",
+      "notability": 30
+    },
+    {
+      "id": "w-finland-pet-j-vesi-old-church",
+      "name": "Petäjävesi Old Church",
+      "built": 1763,
+      "yearDisplay": "1763",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 62.25014,
+      "lng": 25.18394,
+      "location": "Finland, Europe",
+      "condition": "Church building in Petäjävesi, Finland",
+      "summary": "Petäjävesi Old Church — Church building in Petäjävesi, Finland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pet%C3%A4j%C3%A4vesi_Old_Church",
+      "notability": 42
+    },
+    {
+      "id": "w-finland-helsinki-olympic-stadium",
+      "name": "Helsinki Olympic Stadium",
+      "built": 1938,
+      "yearDisplay": "1938",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 60.18689,
+      "lng": 24.92606,
+      "location": "Finland, Europe",
+      "condition": "Stadium in Helsinki, Finland",
+      "summary": "Helsinki Olympic Stadium — Stadium in Helsinki, Finland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Helsinki_Olympic_Stadium",
+      "notability": 43
+    }
+  ]
+}

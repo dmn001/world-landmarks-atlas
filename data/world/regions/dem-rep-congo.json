@@ -1,0 +1,151 @@
+{
+  "slug": "dem-rep-congo",
+  "name": "Dem. Rep. Congo",
+  "nation": "Africa",
+  "tagline": "Africa · 5 Notable Landmarks",
+  "description": "Explore 5 iconic landmarks in Dem. Rep. Congo (Africa) in 3D.",
+  "bbox": [
+    12.2137,
+    -13.4381,
+    31.274,
+    5.3121
+  ],
+  "camera": {
+    "center": [
+      21.7439,
+      -4.063
+    ],
+    "zoom": 4.0,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-dem-rep-congo-garamba-national-park",
+      "name": "Garamba National Park",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 4.0,
+      "lng": 29.25,
+      "location": "Dem. Rep. Congo, Africa",
+      "condition": "National park in DR Congo",
+      "summary": "Garamba National Park — National park in DR Congo.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Garamba_National_Park",
+      "notability": 60
+    },
+    {
+      "id": "w-dem-rep-congo-virunga-national-park",
+      "name": "Virunga National Park",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": -0.5,
+      "lng": 29.5,
+      "location": "Dem. Rep. Congo, Africa",
+      "condition": "National park in the Democratic Republic of the Congo",
+      "summary": "Virunga National Park — National park in the Democratic Republic of the Congo.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Virunga_National_Park",
+      "notability": 79
+    },
+    {
+      "id": "w-dem-rep-congo-kahuzi-bi-ga-national-park",
+      "name": "Kahuzi-Biéga National Park",
+      "built": 1970,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": -2.31481,
+      "lng": 28.75867,
+      "location": "Dem. Rep. Congo, Africa",
+      "condition": "National park in the Democratic Republic of the Congo",
+      "summary": "Kahuzi-Biéga National Park — National park in the Democratic Republic of the Congo.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kahuzi-Bi%C3%A9ga_National_Park",
+      "notability": 57
+    },
+    {
+      "id": "w-dem-rep-congo-salonga-national-park",
+      "name": "Salonga National Park",
+      "built": 1970,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": -2.0,
+      "lng": 21.0,
+      "location": "Dem. Rep. Congo, Africa",
+      "condition": "National park in the Democratic Republic of the Congo",
+      "summary": "Salonga National Park — National park in the Democratic Republic of the Congo.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Salonga_National_Park",
+      "notability": 59
+    },
+    {
+      "id": "w-dem-rep-congo-okapi-wildlife-reserve",
+      "name": "Okapi Wildlife Reserve",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "modern",
+      "lat": 2.0,
+      "lng": 28.5,
+      "location": "Dem. Rep. Congo, Africa",
+      "condition": "Faunal reserve",
+      "summary": "Okapi Wildlife Reserve — Faunal reserve.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Okapi_Wildlife_Reserve",
+      "notability": 63
+    }
+  ]
+}

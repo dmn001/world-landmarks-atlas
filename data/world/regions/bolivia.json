@@ -1,0 +1,168 @@
+{
+  "slug": "bolivia",
+  "name": "Bolivia",
+  "nation": "South America",
+  "tagline": "South America · 6 Notable Landmarks",
+  "description": "Explore 6 iconic landmarks in Bolivia (South America) in 3D.",
+  "bbox": [
+    -69.6249,
+    -22.8892,
+    -57.4957,
+    -9.7124
+  ],
+  "camera": {
+    "center": [
+      -63.5603,
+      -16.3008
+    ],
+    "zoom": 4.8,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-bolivia-jesuit-missions-of-chiquitos",
+      "name": "Jesuit Missions of Chiquitos",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": -16.2748,
+      "lng": -62.5072,
+      "location": "Bolivia, South America",
+      "condition": "Catholic missions in Bolivia",
+      "summary": "Jesuit Missions of Chiquitos — Catholic missions in Bolivia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jesuit_Missions_of_Chiquitos",
+      "notability": 32
+    },
+    {
+      "id": "w-bolivia-pumapunku",
+      "name": "Pumapunku",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": -16.56139,
+      "lng": -68.67944,
+      "location": "Bolivia, South America",
+      "condition": "Terraced platform mound of the Tiwanaku culture",
+      "summary": "Pumapunku — Terraced platform mound of the Tiwanaku culture.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pumapunku",
+      "notability": 27
+    },
+    {
+      "id": "w-bolivia-el-fuerte-de-samaipata",
+      "name": "El Fuerte de Samaipata",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": -18.17836,
+      "lng": -63.81899,
+      "location": "Bolivia, South America",
+      "condition": "Archaeological site in Santa Cruz province, Bolivia",
+      "summary": "El Fuerte de Samaipata — Archaeological site in Santa Cruz province, Bolivia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Fuerte_de_Samaipata",
+      "notability": 38
+    },
+    {
+      "id": "w-bolivia-tiwanaku",
+      "name": "Tiwanaku",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": -16.55472,
+      "lng": -68.67333,
+      "location": "Bolivia, South America",
+      "condition": "Archaeological site in Bolivia",
+      "summary": "Tiwanaku — Archaeological site in Bolivia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tiwanaku",
+      "notability": 70
+    },
+    {
+      "id": "w-bolivia-potos",
+      "name": "Potosí",
+      "built": 1545,
+      "yearDisplay": "1545",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "renaissance",
+      "lat": -19.58917,
+      "lng": -65.75333,
+      "location": "Bolivia, South America",
+      "condition": "City in Bolivia",
+      "summary": "Potosí — City in Bolivia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Potos%C3%AD",
+      "notability": 85
+    },
+    {
+      "id": "w-bolivia-noel-kempff-mercado-national-park",
+      "name": "Noel Kempff Mercado National Park",
+      "built": 1979,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": -14.23028,
+      "lng": -60.84667,
+      "location": "Bolivia, South America",
+      "condition": "National park",
+      "summary": "Noel Kempff Mercado National Park — National park.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Noel_Kempff_Mercado_National_Park",
+      "notability": 46
+    }
+  ]
+}

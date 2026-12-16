@@ -1,0 +1,117 @@
+{
+  "slug": "east-dunbartonshire",
+  "name": "East Dunbartonshire",
+  "nation": "Scotland",
+  "tagline": "Scotland · 3 Notable Landmarks (Roman Era–Present)",
+  "description": "Explore 3 historic and modern landmarks across East Dunbartonshire, Scotland, in 3D terrain.",
+  "bbox": [
+    -4.40205,
+    55.89609,
+    -4.04758,
+    56.0303
+  ],
+  "camera": {
+    "center": [
+      -4.2306,
+      55.9587
+    ],
+    "zoom": 11.1,
+    "pitch": 50,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Prehistoric & Roman",
+      "start": -3500,
+      "end": 1000,
+      "label": "3500 BC–1000",
+      "summary": "Neolithic stone circles, hillforts, Roman forts, and early medieval kingdoms."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Castles",
+      "start": 1001,
+      "end": 1605,
+      "label": "1001–1605",
+      "summary": "Norman keeps, gothic cathedrals, monastic abbeys, and Tudor strongholds."
+    },
+    {
+      "id": "georgian",
+      "name": "Baronial & Georgian",
+      "start": 1606,
+      "end": 1836,
+      "label": "1606–1836",
+      "summary": "Country estates, Palladian palaces, canals, lighthouses, and early bridges."
+    },
+    {
+      "id": "victorian",
+      "name": "Victorian & Industrial",
+      "start": 1837,
+      "end": 1918,
+      "label": "1837–1918",
+      "summary": "Railway viaducts, grand civic architecture, piers, museums, and seaside icons."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Icons",
+      "start": 1919,
+      "end": 2026,
+      "label": "1919–Present",
+      "summary": "Contemporary architectural landmarks, cultural venues, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "east-dunbartonshire-auchendavy-roman-fort",
+      "name": "Auchendavy Roman fort",
+      "built": 120,
+      "yearDisplay": "Roman Era",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 55.94906,
+      "lng": -4.119186,
+      "location": "East Dunbartonshire, Scotland",
+      "condition": "Historic ruins",
+      "summary": "Auchendavy was a Roman fort on the Antonine Wall in Scotland. Much of the site archeology was destroyed by the builders of the Forth and Clyde Canal.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Auchendavy",
+      "notability": 3
+    },
+    {
+      "id": "east-dunbartonshire-bar-hill-roman-fort",
+      "name": "Bar Hill Roman fort",
+      "built": 120,
+      "yearDisplay": "Roman Era",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 55.95889,
+      "lng": -4.07211,
+      "location": "East Dunbartonshire, Scotland",
+      "condition": "Prehistoric / ancient monument",
+      "summary": "Bar Hill Fort was a Roman fort on the Antonine Wall in Scotland. It was built around the year 142 CE. Older maps and documents sometimes spell the name as Barr Hill.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bar_Hill_Fort",
+      "notability": 3
+    },
+    {
+      "id": "east-dunbartonshire-lennox-castle",
+      "name": "Lennox Castle",
+      "built": 1250,
+      "yearDisplay": "Medieval",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 55.977361,
+      "lng": -4.235528,
+      "location": "East Dunbartonshire, Scotland",
+      "condition": "Castle and former hospital in East Dunbartonshire, Scotland, UK",
+      "summary": "Lennox Castle is an abandoned castle in Lennoxtown, East Dunbartonshire, Scotland, approximately 12 miles (19 kilometres) north of Glasgow. It is infamous for previously hosting Lennox Castle Hospital, Scotland's \"largest institution for people with learning disabilities\".",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lennox_Castle",
+      "notability": 5
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "mississippi",
+  "name": "Mississippi",
+  "nation": "South",
+  "tagline": "South USA · 3 Notable Landmarks",
+  "description": "Explore 3 landmarks across Mississippi, United States, in 3D.",
+  "bbox": [
+    -91.6368,
+    30.1815,
+    -88.0987,
+    34.9957
+  ],
+  "camera": {
+    "center": [
+      -89.8678,
+      32.5886
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Pre-Columbian & Indigenous",
+      "start": -3000,
+      "end": 1492,
+      "label": "Pre-1492",
+      "summary": "Ancestral cliff dwellings, earthen mounds, petroglyphs, and Indigenous heritage sites."
+    },
+    {
+      "id": "colonial",
+      "name": "Colonial & Founding",
+      "start": 1493,
+      "end": 1800,
+      "label": "1493–1800",
+      "summary": "Spanish missions, colonial forts, Revolutionary War sites, and early civic landmarks."
+    },
+    {
+      "id": "frontier",
+      "name": "19th Century & Frontier",
+      "start": 1801,
+      "end": 1900,
+      "label": "1801–1900",
+      "summary": "Civil War battlefields, pioneering suspension bridges, lighthouses, and national monuments."
+    },
+    {
+      "id": "industrial",
+      "name": "Early 20th Century",
+      "start": 1901,
+      "end": 1959,
+      "label": "1901–1959",
+      "summary": "Art Deco skyscrapers, iconic dams, golden-age bridges, and national park lodges."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Parks",
+      "start": 1960,
+      "end": 2026,
+      "label": "1960–Present",
+      "summary": "Space-age icons, contemporary towers, museums, and America's great natural landscapes."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "us-mississippi-winterville-site",
+      "name": "Winterville Site",
+      "built": 900,
+      "yearDisplay": "Pre-Columbian",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 33.4858,
+      "lng": -91.0611,
+      "location": "Mississippi, USA",
+      "condition": "Archaeological site in Washington County, Mississippi, United States",
+      "summary": "Winterville Site — Archaeological site in Washington County, Mississippi, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Winterville_site",
+      "notability": 5
+    },
+    {
+      "id": "us-mississippi-mississippi-state-capitol",
+      "name": "Mississippi State Capitol",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 32.30389,
+      "lng": -90.18222,
+      "location": "Mississippi, USA",
+      "condition": "State capitol building of the U.S. state of Mississippi",
+      "summary": "Mississippi State Capitol — State capitol building of the U.S. state of Mississippi.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mississippi_State_Capitol",
+      "notability": 11
+    },
+    {
+      "id": "us-mississippi-elvis-presley-birthplace",
+      "name": "Elvis Presley Birthplace",
+      "built": 1965,
+      "yearDisplay": "Modern",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 34.26,
+      "lng": -88.68,
+      "location": "Mississippi, USA",
+      "condition": "Historic museum at the birthplace of Elvis Presley",
+      "summary": "Elvis Presley Birthplace — Historic museum at the birthplace of Elvis Presley.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elvis_Presley_Birthplace",
+      "notability": 10
+    }
+  ]
+}

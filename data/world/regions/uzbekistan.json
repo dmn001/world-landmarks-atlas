@@ -1,0 +1,151 @@
+{
+  "slug": "uzbekistan",
+  "name": "Uzbekistan",
+  "nation": "Asia",
+  "tagline": "Asia · 5 Notable Landmarks",
+  "description": "Explore 5 iconic landmarks in Uzbekistan (Asia) in 3D.",
+  "bbox": [
+    55.9757,
+    37.1722,
+    73.1369,
+    45.5554
+  ],
+  "camera": {
+    "center": [
+      64.5563,
+      41.3638
+    ],
+    "zoom": 4.8,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-uzbekistan-itchan-kala",
+      "name": "Itchan Kala",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 41.37772,
+      "lng": 60.35948,
+      "location": "Uzbekistan, Asia",
+      "condition": "World Heritage Site in Khiva, Uzbekistan",
+      "summary": "Itchan Kala — World Heritage Site in Khiva, Uzbekistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Itchan_Kala",
+      "notability": 52
+    },
+    {
+      "id": "w-uzbekistan-shahrisabz",
+      "name": "Shahrisabz",
+      "built": -700,
+      "yearDisplay": "c. 700 BC",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 39.05,
+      "lng": 66.83333,
+      "location": "Uzbekistan, Asia",
+      "condition": "City in Uzbekistan",
+      "summary": "Shahrisabz — City in Uzbekistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shahrisabz",
+      "notability": 83
+    },
+    {
+      "id": "w-uzbekistan-afrasiyab",
+      "name": "Afrasiyab",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 39.67133,
+      "lng": 66.98771,
+      "location": "Uzbekistan, Asia",
+      "condition": "Archaeological site in Uzbekistan",
+      "summary": "Afrasiyab — Archaeological site in Uzbekistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Afrasiyab_(Samarkand)",
+      "notability": 24
+    },
+    {
+      "id": "w-uzbekistan-teshik-tash",
+      "name": "Teshik-Tash",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 37.96596,
+      "lng": 67.15651,
+      "location": "Uzbekistan, Asia",
+      "condition": "Archaeological site in Uzbekistan",
+      "summary": "Teshik-Tash — Archaeological site in Uzbekistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teshik-Tash_1",
+      "notability": 24
+    },
+    {
+      "id": "w-uzbekistan-bibi-khanym-mosque",
+      "name": "Bibi-Khanym Mosque",
+      "built": 1404,
+      "yearDisplay": "1404",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 39.66056,
+      "lng": 66.97972,
+      "location": "Uzbekistan, Asia",
+      "condition": "Historical mosque in Samarkand, Uzbekistan",
+      "summary": "Bibi-Khanym Mosque — Historical mosque in Samarkand, Uzbekistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bibi-Khanym_Mosque",
+      "notability": 43
+    }
+  ]
+}

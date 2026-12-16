@@ -1,0 +1,185 @@
+{
+  "slug": "rhode-island",
+  "name": "Rhode Island",
+  "nation": "Northeast",
+  "tagline": "Northeast USA · 7 Notable Landmarks",
+  "description": "Explore 7 landmarks across Rhode Island, United States, in 3D.",
+  "bbox": [
+    -71.8596,
+    41.3216,
+    -71.1202,
+    42.0171
+  ],
+  "camera": {
+    "center": [
+      -71.5419,
+      41.6693
+    ],
+    "zoom": 9.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Pre-Columbian & Indigenous",
+      "start": -3000,
+      "end": 1492,
+      "label": "Pre-1492",
+      "summary": "Ancestral cliff dwellings, earthen mounds, petroglyphs, and Indigenous heritage sites."
+    },
+    {
+      "id": "colonial",
+      "name": "Colonial & Founding",
+      "start": 1493,
+      "end": 1800,
+      "label": "1493–1800",
+      "summary": "Spanish missions, colonial forts, Revolutionary War sites, and early civic landmarks."
+    },
+    {
+      "id": "frontier",
+      "name": "19th Century & Frontier",
+      "start": 1801,
+      "end": 1900,
+      "label": "1801–1900",
+      "summary": "Civil War battlefields, pioneering suspension bridges, lighthouses, and national monuments."
+    },
+    {
+      "id": "industrial",
+      "name": "Early 20th Century",
+      "start": 1901,
+      "end": 1959,
+      "label": "1901–1959",
+      "summary": "Art Deco skyscrapers, iconic dams, golden-age bridges, and national park lodges."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Parks",
+      "start": 1960,
+      "end": 2026,
+      "label": "1960–Present",
+      "summary": "Space-age icons, contemporary towers, museums, and America's great natural landscapes."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "us-rhode-island-newport-tower",
+      "name": "Newport Tower",
+      "built": 900,
+      "yearDisplay": "Pre-Columbian",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 41.4858,
+      "lng": -71.3099,
+      "location": "Rhode Island, USA",
+      "condition": "Archaeological site",
+      "summary": "Newport Tower — Archaeological site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Newport_Tower_(Rhode_Island)",
+      "notability": 10
+    },
+    {
+      "id": "us-rhode-island-first-baptist-church-in-america",
+      "name": "First Baptist Church in America",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 41.82722,
+      "lng": -71.40806,
+      "location": "Rhode Island, USA",
+      "condition": "Church building in Providence, United States of America",
+      "summary": "First Baptist Church in America — Church building in Providence, United States of America.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/First_Baptist_Church_in_America",
+      "notability": 8
+    },
+    {
+      "id": "us-rhode-island-newport-casino",
+      "name": "Newport Casino",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 41.48222,
+      "lng": -71.3075,
+      "location": "Rhode Island, USA",
+      "condition": "Athletic complex and recreation center located in Newport, Rhode Island, United States",
+      "summary": "Newport Casino — Athletic complex and recreation center located in Newport, Rhode Island, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Newport_Casino",
+      "notability": 5
+    },
+    {
+      "id": "us-rhode-island-fox-point-hurricane-barrier",
+      "name": "Fox Point Hurricane Barrier",
+      "built": 1890,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 41.816,
+      "lng": -71.4015,
+      "location": "Rhode Island, USA",
+      "condition": "Dam in Rhode Island, United States of America, United States of America",
+      "summary": "Fox Point Hurricane Barrier — Dam in Rhode Island, United States of America, United States of America.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fox_Point_Hurricane_Barrier",
+      "notability": 7
+    },
+    {
+      "id": "us-rhode-island-the-elms",
+      "name": "The Elms",
+      "built": 1899,
+      "yearDisplay": "1899",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 41.4778,
+      "lng": -71.309,
+      "location": "Rhode Island, USA",
+      "condition": "Mansion in Newport Rhode Island",
+      "summary": "The Elms — Mansion in Newport Rhode Island.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Elms_(Newport,_Rhode_Island)",
+      "notability": 5
+    },
+    {
+      "id": "us-rhode-island-111-westminster-street",
+      "name": "111 Westminster Street",
+      "built": 1928,
+      "yearDisplay": "1928",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 41.82455,
+      "lng": -71.4107,
+      "location": "Rhode Island, USA",
+      "condition": "Building in the city of Providence, Rhode Island, United States",
+      "summary": "111 Westminster Street — Building in the city of Providence, Rhode Island, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Industrial_National_Bank_Building",
+      "notability": 10
+    },
+    {
+      "id": "us-rhode-island-jerimoth-hill",
+      "name": "Jerimoth Hill",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 41.84944,
+      "lng": -71.77861,
+      "location": "Rhode Island, USA",
+      "condition": "Mountain",
+      "summary": "Jerimoth Hill — Mountain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jerimoth_Hill",
+      "notability": 11
+    }
+  ]
+}

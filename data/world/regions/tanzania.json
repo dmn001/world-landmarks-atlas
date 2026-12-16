@@ -1,0 +1,185 @@
+{
+  "slug": "tanzania",
+  "name": "Tanzania",
+  "nation": "Africa",
+  "tagline": "Africa · 7 Notable Landmarks",
+  "description": "Explore 7 iconic landmarks in Tanzania (Africa) in 3D.",
+  "bbox": [
+    29.3234,
+    -11.7104,
+    40.4636,
+    -0.9949
+  ],
+  "camera": {
+    "center": [
+      34.8935,
+      -6.3526
+    ],
+    "zoom": 4.8,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-tanzania-kondoa-rock-art-sites",
+      "name": "Kondoa Rock Art Sites",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": -4.72444,
+      "lng": 35.83389,
+      "location": "Tanzania, Africa",
+      "condition": "Cave in Tanzania",
+      "summary": "Kondoa Rock Art Sites — Cave in Tanzania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kondoa_Rock-Art_Sites",
+      "notability": 34
+    },
+    {
+      "id": "w-tanzania-laetoli",
+      "name": "Laetoli",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": -2.99622,
+      "lng": 35.3524,
+      "location": "Tanzania, Africa",
+      "condition": "Footprints site",
+      "summary": "Laetoli — Footprints site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Laetoli",
+      "notability": 29
+    },
+    {
+      "id": "w-tanzania-stone-town",
+      "name": "Stone Town",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": -6.16494,
+      "lng": 39.19879,
+      "location": "Tanzania, Africa",
+      "condition": "Old part of Zanzibar City, the main city of Zanzibar, in Tanzania",
+      "summary": "Stone Town — Old part of Zanzibar City, the main city of Zanzibar, in Tanzania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stone_Town",
+      "notability": 55
+    },
+    {
+      "id": "w-tanzania-selous-game-reserve",
+      "name": "Selous Game Reserve",
+      "built": 1922,
+      "yearDisplay": "1922",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": -9.0,
+      "lng": 37.4,
+      "location": "Tanzania, Africa",
+      "condition": "Game reserve and World Heritage Site in Tanzania",
+      "summary": "Selous Game Reserve — Game reserve and World Heritage Site in Tanzania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Selous_Game_Reserve",
+      "notability": 57
+    },
+    {
+      "id": "w-tanzania-serengeti-national-park",
+      "name": "Serengeti National Park",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": -2.4,
+      "lng": 34.6,
+      "location": "Tanzania, Africa",
+      "condition": "National park in Tanzania",
+      "summary": "Serengeti National Park — National park in Tanzania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Serengeti_National_Park",
+      "notability": 78
+    },
+    {
+      "id": "w-tanzania-ngorongoro-conservation-area",
+      "name": "Ngorongoro Conservation Area",
+      "built": 1959,
+      "yearDisplay": "1959",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "modern",
+      "lat": -3.21,
+      "lng": 35.46,
+      "location": "Tanzania, Africa",
+      "condition": "World Heritage Site",
+      "summary": "Ngorongoro Conservation Area — World Heritage Site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ngorongoro_Conservation_Area",
+      "notability": 68
+    },
+    {
+      "id": "w-tanzania-kilimanjaro-national-park",
+      "name": "Kilimanjaro National Park",
+      "built": 1973,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": -3.06667,
+      "lng": 37.36667,
+      "location": "Tanzania, Africa",
+      "condition": "National park in Tanzania",
+      "summary": "Kilimanjaro National Park — National park in Tanzania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kilimanjaro_National_Park",
+      "notability": 48
+    }
+  ]
+}

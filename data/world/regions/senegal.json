@@ -1,0 +1,134 @@
+{
+  "slug": "senegal",
+  "name": "Senegal",
+  "nation": "Africa",
+  "tagline": "Africa · 4 Notable Landmarks",
+  "description": "Explore 4 iconic landmarks in Senegal (Africa) in 3D.",
+  "bbox": [
+    -17.5356,
+    12.328,
+    -11.3894,
+    16.6789
+  ],
+  "camera": {
+    "center": [
+      -14.4625,
+      14.5034
+    ],
+    "zoom": 6.2,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-senegal-bassari-country",
+      "name": "Bassari Country",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 12.59333,
+      "lng": -12.84583,
+      "location": "Senegal, Africa",
+      "condition": "World Heritage Site in Senegal",
+      "summary": "Bassari Country — World Heritage Site in Senegal.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bassari_Country",
+      "notability": 29
+    },
+    {
+      "id": "w-senegal-saloum-delta",
+      "name": "Saloum Delta",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 13.83528,
+      "lng": -16.49861,
+      "location": "Senegal, Africa",
+      "condition": "River delta in Senegal",
+      "summary": "Saloum Delta — River delta in Senegal.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saloum_Delta",
+      "notability": 24
+    },
+    {
+      "id": "w-senegal-niokolo-koba-national-park",
+      "name": "Niokolo-Koba National Park",
+      "built": 1954,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 13.07417,
+      "lng": -12.72222,
+      "location": "Senegal, Africa",
+      "condition": "National park of Senegal and UNESCO World Heritage Site",
+      "summary": "Niokolo-Koba National Park — National park of Senegal and UNESCO World Heritage Site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Niokolo-Koba_National_Park",
+      "notability": 60
+    },
+    {
+      "id": "w-senegal-djoudj-national-bird-sanctuary",
+      "name": "Djoudj National Bird Sanctuary",
+      "built": 1971,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 16.35849,
+      "lng": -16.2741,
+      "location": "Senegal, Africa",
+      "condition": "National park in Senegal",
+      "summary": "Djoudj National Bird Sanctuary — National park in Senegal.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Djoudj_National_Bird_Sanctuary",
+      "notability": 47
+    }
+  ]
+}

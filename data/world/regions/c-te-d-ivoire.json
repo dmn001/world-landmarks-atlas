@@ -1,0 +1,117 @@
+{
+  "slug": "c-te-d-ivoire",
+  "name": "Côte d'Ivoire",
+  "nation": "Africa",
+  "tagline": "Africa · 3 Notable Landmarks",
+  "description": "Explore 3 iconic landmarks in Côte d'Ivoire (Africa) in 3D.",
+  "bbox": [
+    -8.6036,
+    4.3513,
+    -2.5059,
+    10.7241
+  ],
+  "camera": {
+    "center": [
+      -5.5548,
+      7.5377
+    ],
+    "zoom": 5.5,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-c-te-d-ivoire-sudanese-style-mosques-in-northern-c-t",
+      "name": "Sudanese style mosques in northern Côte d'Ivoire",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 10.49032,
+      "lng": -6.41017,
+      "location": "Côte d'Ivoire, Africa",
+      "condition": "World Heritage Site in Côte d'Ivoire",
+      "summary": "Sudanese style mosques in northern Côte d'Ivoire — World Heritage Site in Côte d'Ivoire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sudanese_style_mosques_in_northern_C%C3%B4te_d%27Ivoire",
+      "notability": 15
+    },
+    {
+      "id": "w-c-te-d-ivoire-como-national-park",
+      "name": "Comoé National Park",
+      "built": 1968,
+      "yearDisplay": "1968",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "modern",
+      "lat": 8.8225,
+      "lng": -3.59056,
+      "location": "Côte d'Ivoire, Africa",
+      "condition": "Protected areas of Côte d'Ivoire",
+      "summary": "Comoé National Park — Protected areas of Côte d'Ivoire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Como%C3%A9_National_Park",
+      "notability": 60
+    },
+    {
+      "id": "w-c-te-d-ivoire-ta-national-park",
+      "name": "Taï National Park",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "modern",
+      "lat": 5.75,
+      "lng": -7.12,
+      "location": "Côte d'Ivoire, Africa",
+      "condition": "Protected areas of Côte d'Ivoire",
+      "summary": "Taï National Park — Protected areas of Côte d'Ivoire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ta%C3%AF_National_Park",
+      "notability": 52
+    }
+  ]
+}

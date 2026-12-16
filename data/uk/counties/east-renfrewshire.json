@@ -1,0 +1,134 @@
+{
+  "slug": "east-renfrewshire",
+  "name": "East Renfrewshire",
+  "nation": "Scotland",
+  "tagline": "Scotland · 4 Notable Landmarks (Medieval–Present)",
+  "description": "Explore 4 historic and modern landmarks across East Renfrewshire, Scotland, in 3D terrain.",
+  "bbox": [
+    -4.55095,
+    55.67586,
+    -4.21876,
+    55.82315
+  ],
+  "camera": {
+    "center": [
+      -4.3748,
+      55.7567
+    ],
+    "zoom": 11.1,
+    "pitch": 50,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Prehistoric & Roman",
+      "start": -3500,
+      "end": 1000,
+      "label": "3500 BC–1000",
+      "summary": "Neolithic stone circles, hillforts, Roman forts, and early medieval kingdoms."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Castles",
+      "start": 1001,
+      "end": 1605,
+      "label": "1001–1605",
+      "summary": "Norman keeps, gothic cathedrals, monastic abbeys, and Tudor strongholds."
+    },
+    {
+      "id": "georgian",
+      "name": "Baronial & Georgian",
+      "start": 1606,
+      "end": 1836,
+      "label": "1606–1836",
+      "summary": "Country estates, Palladian palaces, canals, lighthouses, and early bridges."
+    },
+    {
+      "id": "victorian",
+      "name": "Victorian & Industrial",
+      "start": 1837,
+      "end": 1918,
+      "label": "1837–1918",
+      "summary": "Railway viaducts, grand civic architecture, piers, museums, and seaside icons."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Icons",
+      "start": 1919,
+      "end": 2026,
+      "label": "1919–Present",
+      "summary": "Contemporary architectural landmarks, cultural venues, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "east-renfrewshire-caldwell-castle",
+      "name": "Caldwell Castle",
+      "built": 1250,
+      "yearDisplay": "Medieval",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 55.7547,
+      "lng": -4.52726,
+      "location": "East Renfrewshire, Scotland",
+      "condition": "Castle in East Renfrewshire, Scotland, UK",
+      "summary": "Caldwell is a mansion and old estate with the remains of a castle nearby. These lands lie close to the Lugton Water and the villages of Uplawmoor in East Renfrewshire and Lugton in East Ayrshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Caldwell,_East_Renfrewshire",
+      "notability": 5
+    },
+    {
+      "id": "east-renfrewshire-pollock-castle",
+      "name": "Pollock Castle",
+      "built": 1250,
+      "yearDisplay": "Medieval",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 55.7826,
+      "lng": -4.35561,
+      "location": "East Renfrewshire, Scotland",
+      "condition": "Castle in Glasgow City, Scotland, UK",
+      "summary": "Pollock Castle, also known as Pollok Castle, was a tower house castle located to the west of modern Newton Mearns in East Renfrewshire, on the opposite side of the M77 motorway from the town.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pollock_Castle",
+      "notability": 2
+    },
+    {
+      "id": "east-renfrewshire-polnoon-castle",
+      "name": "Polnoon Castle",
+      "built": 1350,
+      "yearDisplay": "14th c.",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 55.7346,
+      "lng": -4.2551,
+      "location": "East Renfrewshire, Scotland",
+      "condition": "Castle in East Renfrewshire, Scotland, UK",
+      "summary": "Polnoon Castle was a 14th-century fortification located on a motte beside the Polnoon Water in Millhall, in the Parish of Eaglesham, East Renfrewshire, Scotland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Polnoon_Castle",
+      "notability": 4
+    },
+    {
+      "id": "east-renfrewshire-mearns-castle",
+      "name": "Mearns Castle",
+      "built": 1450,
+      "yearDisplay": "15th c.",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 55.769803,
+      "lng": -4.309628,
+      "location": "East Renfrewshire, Scotland",
+      "condition": "Castle in East Renfrewshire, Scotland, UK",
+      "summary": "Mearns Castle is a 15th-century tower house in Newton Mearns, East Renfrewshire, south of Glasgow, Scotland. It is a Category A listed building.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mearns_Castle",
+      "notability": 5
+    }
+  ]
+}

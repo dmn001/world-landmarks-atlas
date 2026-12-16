@@ -1,0 +1,168 @@
+{
+  "slug": "denmark",
+  "name": "Denmark",
+  "nation": "Europe",
+  "tagline": "Europe · 6 Notable Landmarks",
+  "description": "Explore 6 iconic landmarks in Denmark (Europe) in 3D.",
+  "bbox": [
+    8.1215,
+    54.6289,
+    15.1326,
+    57.7369
+  ],
+  "camera": {
+    "center": [
+      9.5238,
+      56.2724
+    ],
+    "zoom": 7.0,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-denmark-par-force-hunting-landscape-in-north-z",
+      "name": "Par force hunting landscape in North Zealand",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 55.9136,
+      "lng": 12.3578,
+      "location": "Denmark, Europe",
+      "condition": "World Heritage Site in North Zealand, Denmark",
+      "summary": "Par force hunting landscape in North Zealand — World Heritage Site in North Zealand, Denmark.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Par_force_hunting_landscape_in_North_Zealand",
+      "notability": 28
+    },
+    {
+      "id": "w-denmark-roskilde-cathedral",
+      "name": "Roskilde Cathedral",
+      "built": 1201,
+      "yearDisplay": "1201",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 55.64267,
+      "lng": 12.08031,
+      "location": "Denmark, Europe",
+      "condition": "Cathedral in Denmark (Church of Denmark)",
+      "summary": "Roskilde Cathedral — Cathedral in Denmark (Church of Denmark).",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roskilde_Cathedral",
+      "notability": 49
+    },
+    {
+      "id": "w-denmark-egeskov-castle",
+      "name": "Egeskov Castle",
+      "built": 1554,
+      "yearDisplay": "1554",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 55.17639,
+      "lng": 10.48944,
+      "location": "Denmark, Europe",
+      "condition": "Castle",
+      "summary": "Egeskov Castle — Castle.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Egeskov_Castle",
+      "notability": 33
+    },
+    {
+      "id": "w-denmark-frederiksborg-palace",
+      "name": "Frederiksborg Palace",
+      "built": 1560,
+      "yearDisplay": "1560",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 55.935,
+      "lng": 12.30083,
+      "location": "Denmark, Europe",
+      "condition": "Castle in Hillerød, Denmark",
+      "summary": "Frederiksborg Palace — Castle in Hillerød, Denmark.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Frederiksborg_Castle",
+      "notability": 35
+    },
+    {
+      "id": "w-denmark-christiansfeld",
+      "name": "Christiansfeld",
+      "built": 1773,
+      "yearDisplay": "1773",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "renaissance",
+      "lat": 55.35667,
+      "lng": 9.48306,
+      "location": "Denmark, Europe",
+      "condition": "Town in Denmark",
+      "summary": "Christiansfeld — Town in Denmark.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Christiansfeld",
+      "notability": 34
+    },
+    {
+      "id": "w-denmark-grundtvig-s-church",
+      "name": "Grundtvig's Church",
+      "built": 1940,
+      "yearDisplay": "1940",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 55.71658,
+      "lng": 12.53361,
+      "location": "Denmark, Europe",
+      "condition": "Church in Copenhagen",
+      "summary": "Grundtvig's Church — Church in Copenhagen.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grundtvig%27s_Church",
+      "notability": 30
+    }
+  ]
+}

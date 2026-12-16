@@ -1,0 +1,134 @@
+{
+  "slug": "mongolia",
+  "name": "Mongolia",
+  "nation": "Asia",
+  "tagline": "Asia · 4 Notable Landmarks",
+  "description": "Explore 4 iconic landmarks in Mongolia (Asia) in 3D.",
+  "bbox": [
+    87.7432,
+    41.5955,
+    119.8979,
+    52.1173
+  ],
+  "camera": {
+    "center": [
+      103.8205,
+      46.8564
+    ],
+    "zoom": 4.0,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-mongolia-orkhon-valley",
+      "name": "Orkhon Valley",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 47.55667,
+      "lng": 102.83139,
+      "location": "Mongolia, Asia",
+      "condition": "Valley",
+      "summary": "Orkhon Valley — Valley.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Orkhon_Valley",
+      "notability": 37
+    },
+    {
+      "id": "w-mongolia-ordu-baliq",
+      "name": "Ordu-Baliq",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 47.43111,
+      "lng": 102.65944,
+      "location": "Mongolia, Asia",
+      "condition": "Archaeological site in Mongolia",
+      "summary": "Ordu-Baliq — Archaeological site in Mongolia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ordu-Baliq",
+      "notability": 23
+    },
+    {
+      "id": "w-mongolia-karakorum",
+      "name": "Karakorum",
+      "built": 1220,
+      "yearDisplay": "1220",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 47.19753,
+      "lng": 102.82379,
+      "location": "Mongolia, Asia",
+      "condition": "First capital of the Mongol empire, established in 1220",
+      "summary": "Karakorum — First capital of the Mongol empire, established in 1220.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karakorum",
+      "notability": 59
+    },
+    {
+      "id": "w-mongolia-burkhan-khaldun",
+      "name": "Burkhan Khaldun",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 48.78333,
+      "lng": 109.16667,
+      "location": "Mongolia, Asia",
+      "condition": "Mountain in the Khentii Province in Mongolia",
+      "summary": "Burkhan Khaldun — Mountain in the Khentii Province in Mongolia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Burkhan_Khaldun",
+      "notability": 47
+    }
+  ]
+}

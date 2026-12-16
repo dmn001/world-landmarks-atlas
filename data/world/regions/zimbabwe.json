@@ -1,0 +1,117 @@
+{
+  "slug": "zimbabwe",
+  "name": "Zimbabwe",
+  "nation": "Africa",
+  "tagline": "Africa · 3 Notable Landmarks",
+  "description": "Explore 3 iconic landmarks in Zimbabwe (Africa) in 3D.",
+  "bbox": [
+    25.2423,
+    -22.4021,
+    33.0067,
+    -15.6431
+  ],
+  "camera": {
+    "center": [
+      29.1245,
+      -19.0226
+    ],
+    "zoom": 5.5,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-zimbabwe-khami",
+      "name": "Khami",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": -20.14329,
+      "lng": 28.42344,
+      "location": "Zimbabwe, Africa",
+      "condition": "Ruined city and capital of the Kingdom of Butua",
+      "summary": "Khami — Ruined city and capital of the Kingdom of Butua.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khami",
+      "notability": 39
+    },
+    {
+      "id": "w-zimbabwe-great-zimbabwe",
+      "name": "Great Zimbabwe",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": -20.27,
+      "lng": 30.933,
+      "location": "Zimbabwe, Africa",
+      "condition": "Ruined city in the south-eastern hills of Zimbabwe near Lake Mutirikwe and the town of Masvingo, was once the capital of the Kingdom of Zimbabwe during the country's Late Iron Age",
+      "summary": "Great Zimbabwe — Ruined city in the south-eastern hills of Zimbabwe near Lake Mutirikwe and the town of Masvingo, was once the capital of the Kingdom of Zimbabwe during the country's Late Iron Age.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+      "notability": 75
+    },
+    {
+      "id": "w-zimbabwe-matobo-hills",
+      "name": "Matobo Hills",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": -20.58333,
+      "lng": 28.66667,
+      "location": "Zimbabwe, Africa",
+      "condition": "Mountains in Zimbabwe",
+      "summary": "Matobo Hills — Mountains in Zimbabwe.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Matobo_Hills",
+      "notability": 26
+    }
+  ]
+}

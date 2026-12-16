@@ -1,0 +1,202 @@
+{
+  "slug": "iowa",
+  "name": "Iowa",
+  "nation": "Midwest",
+  "tagline": "Midwest USA · 8 Notable Landmarks",
+  "description": "Explore 8 landmarks across Iowa, United States, in 3D.",
+  "bbox": [
+    -96.6318,
+    40.3795,
+    -90.1416,
+    43.5014
+  ],
+  "camera": {
+    "center": [
+      -93.3867,
+      41.9404
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Pre-Columbian & Indigenous",
+      "start": -3000,
+      "end": 1492,
+      "label": "Pre-1492",
+      "summary": "Ancestral cliff dwellings, earthen mounds, petroglyphs, and Indigenous heritage sites."
+    },
+    {
+      "id": "colonial",
+      "name": "Colonial & Founding",
+      "start": 1493,
+      "end": 1800,
+      "label": "1493–1800",
+      "summary": "Spanish missions, colonial forts, Revolutionary War sites, and early civic landmarks."
+    },
+    {
+      "id": "frontier",
+      "name": "19th Century & Frontier",
+      "start": 1801,
+      "end": 1900,
+      "label": "1801–1900",
+      "summary": "Civil War battlefields, pioneering suspension bridges, lighthouses, and national monuments."
+    },
+    {
+      "id": "industrial",
+      "name": "Early 20th Century",
+      "start": 1901,
+      "end": 1959,
+      "label": "1901–1959",
+      "summary": "Art Deco skyscrapers, iconic dams, golden-age bridges, and national park lodges."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Parks",
+      "start": 1960,
+      "end": 2026,
+      "label": "1960–Present",
+      "summary": "Space-age icons, contemporary towers, museums, and America's great natural landscapes."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "us-iowa-amana-colonies",
+      "name": "Amana Colonies",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 41.79972,
+      "lng": -91.92083,
+      "location": "Iowa, USA",
+      "condition": "Intentional community in Iowa, USA",
+      "summary": "Amana Colonies — Intentional community in Iowa, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amana_Colonies",
+      "notability": 8
+    },
+    {
+      "id": "us-iowa-lone-star",
+      "name": "Lone Star",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 41.5983,
+      "lng": -90.34256,
+      "location": "Iowa, USA",
+      "condition": "Wooden hull, steam-powered stern-wheeled towboat in LeClaire, Iowa, United States",
+      "summary": "Lone Star — Wooden hull, steam-powered stern-wheeled towboat in LeClaire, Iowa, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lone_Star_(towboat)",
+      "notability": 5
+    },
+    {
+      "id": "us-iowa-rock-island-arsenal",
+      "name": "Rock Island Arsenal",
+      "built": 1862,
+      "yearDisplay": "1862",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "frontier",
+      "lat": 41.51694,
+      "lng": -90.54194,
+      "location": "Iowa, USA",
+      "condition": "Army post located on Arsenal Island on the Mississippi River",
+      "summary": "Rock Island Arsenal — Army post located on Arsenal Island on the Mississippi River.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rock_Island_Arsenal",
+      "notability": 11
+    },
+    {
+      "id": "us-iowa-iowa-state-capitol",
+      "name": "Iowa State Capitol",
+      "built": 1886,
+      "yearDisplay": "1886",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 41.59119,
+      "lng": -93.60381,
+      "location": "Iowa, USA",
+      "condition": "State capitol building of the U.S. state of Iowa",
+      "summary": "Iowa State Capitol — State capitol building of the U.S. state of Iowa.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Iowa_State_Capitol",
+      "notability": 13
+    },
+    {
+      "id": "us-iowa-uss-hazard",
+      "name": "USS Hazard",
+      "built": 1944,
+      "yearDisplay": "1944",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 41.27694,
+      "lng": -95.90167,
+      "location": "Iowa, USA",
+      "condition": "1944 Admirable-class minesweeper",
+      "summary": "USS Hazard — 1944 Admirable-class minesweeper.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Hazard",
+      "notability": 6
+    },
+    {
+      "id": "us-iowa-effigy-mounds-national-monument",
+      "name": "Effigy Mounds National Monument",
+      "built": 1949,
+      "yearDisplay": "1949",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 43.0886,
+      "lng": -91.1856,
+      "location": "Iowa, USA",
+      "condition": "National monument of prehistoric mounds built by Native Americans, in Iowa, United States",
+      "summary": "Effigy Mounds National Monument — National monument of prehistoric mounds built by Native Americans, in Iowa, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Effigy_Mounds_National_Monument",
+      "notability": 10
+    },
+    {
+      "id": "us-iowa-herbert-hoover-presidential-library-an",
+      "name": "Herbert Hoover Presidential Library and Museum",
+      "built": 1962,
+      "yearDisplay": "1962",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 41.669,
+      "lng": -91.348,
+      "location": "Iowa, USA",
+      "condition": "Presidential library and museum for U.S. President Herbert Hoover in West Branch, Iowa",
+      "summary": "Herbert Hoover Presidential Library and Museum — Presidential library and museum for U.S. President Herbert Hoover in West Branch, Iowa.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Herbert_Hoover_Presidential_Library_and_Museum",
+      "notability": 10
+    },
+    {
+      "id": "us-iowa-herbert-hoover-national-historic-site",
+      "name": "Herbert Hoover National Historic Site",
+      "built": 1965,
+      "yearDisplay": "1965",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 41.6686,
+      "lng": -91.3481,
+      "location": "Iowa, USA",
+      "condition": "National Historic Site in West Branch, Iowa, United States",
+      "summary": "Herbert Hoover National Historic Site — National Historic Site in West Branch, Iowa, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Herbert_Hoover_National_Historic_Site",
+      "notability": 5
+    }
+  ]
+}

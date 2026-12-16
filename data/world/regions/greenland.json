@@ -1,0 +1,117 @@
+{
+  "slug": "greenland",
+  "name": "Greenland",
+  "nation": "North America",
+  "tagline": "North America · 3 Notable Landmarks",
+  "description": "Explore 3 iconic landmarks in Greenland (North America) in 3D.",
+  "bbox": [
+    -72.8181,
+    59.8155,
+    -11.4255,
+    83.5648
+  ],
+  "camera": {
+    "center": [
+      -42.1218,
+      71.6902
+    ],
+    "zoom": 4.0,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-greenland-aasivissuit-nipisat",
+      "name": "Aasivissuit–Nipisat",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 67.06393,
+      "lng": -51.43321,
+      "location": "Greenland, North America",
+      "condition": "Cultural landscape in Greenland",
+      "summary": "Aasivissuit–Nipisat — Cultural landscape in Greenland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aasivissuit_%E2%80%93_Nipisat:_Inuit_Hunting_Ground_between_Ice_and_Sea",
+      "notability": 22
+    },
+    {
+      "id": "w-greenland-kujataa",
+      "name": "Kujataa",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 61.16444,
+      "lng": -45.59806,
+      "location": "Greenland, North America",
+      "condition": "World Heritage Site on Greenland",
+      "summary": "Kujataa — World Heritage Site on Greenland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kujataa",
+      "notability": 30
+    },
+    {
+      "id": "w-greenland-ilulissat-icefjord",
+      "name": "Ilulissat Icefjord",
+      "built": 2003,
+      "yearDisplay": "2003",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "modern",
+      "lat": 69.15,
+      "lng": -49.55,
+      "location": "Greenland, North America",
+      "condition": "Fjord covered with ice and icebergs in Greenland",
+      "summary": "Ilulissat Icefjord — Fjord covered with ice and icebergs in Greenland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ilulissat_Icefjord",
+      "notability": 38
+    }
+  ]
+}

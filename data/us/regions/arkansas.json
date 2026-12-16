@@ -1,0 +1,168 @@
+{
+  "slug": "arkansas",
+  "name": "Arkansas",
+  "nation": "South",
+  "tagline": "South USA · 6 Notable Landmarks",
+  "description": "Explore 6 landmarks across Arkansas, United States, in 3D.",
+  "bbox": [
+    -94.6162,
+    33.0021,
+    -89.7308,
+    36.5019
+  ],
+  "camera": {
+    "center": [
+      -92.1735,
+      34.752
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Pre-Columbian & Indigenous",
+      "start": -3000,
+      "end": 1492,
+      "label": "Pre-1492",
+      "summary": "Ancestral cliff dwellings, earthen mounds, petroglyphs, and Indigenous heritage sites."
+    },
+    {
+      "id": "colonial",
+      "name": "Colonial & Founding",
+      "start": 1493,
+      "end": 1800,
+      "label": "1493–1800",
+      "summary": "Spanish missions, colonial forts, Revolutionary War sites, and early civic landmarks."
+    },
+    {
+      "id": "frontier",
+      "name": "19th Century & Frontier",
+      "start": 1801,
+      "end": 1900,
+      "label": "1801–1900",
+      "summary": "Civil War battlefields, pioneering suspension bridges, lighthouses, and national monuments."
+    },
+    {
+      "id": "industrial",
+      "name": "Early 20th Century",
+      "start": 1901,
+      "end": 1959,
+      "label": "1901–1959",
+      "summary": "Art Deco skyscrapers, iconic dams, golden-age bridges, and national park lodges."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Parks",
+      "start": 1960,
+      "end": 2026,
+      "label": "1960–Present",
+      "summary": "Space-age icons, contemporary towers, museums, and America's great natural landscapes."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "us-arkansas-fort-smith-national-historic-site",
+      "name": "Fort Smith National Historic Site",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 35.3433,
+      "lng": -94.4228,
+      "location": "Arkansas, USA",
+      "condition": "US National Historic Site in Arkansas",
+      "summary": "Fort Smith National Historic Site — US National Historic Site in Arkansas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Smith_National_Historic_Site",
+      "notability": 5
+    },
+    {
+      "id": "us-arkansas-little-rock-central-high-school",
+      "name": "Little Rock Central High School",
+      "built": 1905,
+      "yearDisplay": "1905",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 34.73667,
+      "lng": -92.29861,
+      "location": "Arkansas, USA",
+      "condition": "Historic school in Little Rock, Arkansas, USA",
+      "summary": "Little Rock Central High School — Historic school in Little Rock, Arkansas, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Little_Rock_Central_High_School",
+      "notability": 7
+    },
+    {
+      "id": "us-arkansas-hot-springs-national-park",
+      "name": "Hot Springs National Park",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 34.51361,
+      "lng": -93.05361,
+      "location": "Arkansas, USA",
+      "condition": "United States National Park in central Arkansas",
+      "summary": "Hot Springs National Park — United States National Park in central Arkansas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hot_Springs_National_Park",
+      "notability": 33
+    },
+    {
+      "id": "us-arkansas-mount-magazine",
+      "name": "Mount Magazine",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 35.16722,
+      "lng": -93.645,
+      "location": "Arkansas, USA",
+      "condition": "Highest mountain in Arkansas, United States",
+      "summary": "Mount Magazine — Highest mountain in Arkansas, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Magazine",
+      "notability": 12
+    },
+    {
+      "id": "us-arkansas-clinton-presidential-center",
+      "name": "Clinton Presidential Center",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 34.74643,
+      "lng": -92.25846,
+      "location": "Arkansas, USA",
+      "condition": "Presidential library and museum for U.S. President Bill Clinton, located in Little Rock, Arkansas",
+      "summary": "Clinton Presidential Center — Presidential library and museum for U.S. President Bill Clinton, located in Little Rock, Arkansas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Clinton_Presidential_Center",
+      "notability": 18
+    },
+    {
+      "id": "us-arkansas-crystal-bridges-museum-of-american-art",
+      "name": "Crystal Bridges Museum of American Art",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 36.38185,
+      "lng": -94.20265,
+      "location": "Arkansas, USA",
+      "condition": "Art museum in Bentonville, Arkansas",
+      "summary": "Crystal Bridges Museum of American Art — Art museum in Bentonville, Arkansas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Crystal_Bridges_Museum_of_American_Art",
+      "notability": 14
+    }
+  ]
+}

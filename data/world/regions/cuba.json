@@ -1,0 +1,168 @@
+{
+  "slug": "cuba",
+  "name": "Cuba",
+  "nation": "North America",
+  "tagline": "North America · 6 Notable Landmarks",
+  "description": "Explore 6 iconic landmarks in Cuba (North America) in 3D.",
+  "bbox": [
+    -84.8872,
+    19.8555,
+    -74.1537,
+    23.1904
+  ],
+  "camera": {
+    "center": [
+      -79.5205,
+      21.523
+    ],
+    "zoom": 5.5,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-cuba-archaeological-landscape-of-the-first-",
+      "name": "Archaeological Landscape of the First Coffee Plantations in the South-East of Cuba",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 20.03,
+      "lng": -75.3914,
+      "location": "Cuba, North America",
+      "condition": "World Heritage site in Cuba",
+      "summary": "Archaeological Landscape of the First Coffee Plantations in the South-East of Cuba — World Heritage site in Cuba.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Archaeological_Landscape_of_the_First_Coffee_Plantations_in_the_South-East_of_Cuba",
+      "notability": 33
+    },
+    {
+      "id": "w-cuba-historic-centre-of-cienfuegos",
+      "name": "Historic Centre of Cienfuegos",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 22.14556,
+      "lng": -80.43639,
+      "location": "Cuba, North America",
+      "condition": "UNESCO World Heritage",
+      "summary": "Historic Centre of Cienfuegos — UNESCO World Heritage.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Centre_of_Cienfuegos",
+      "notability": 11
+    },
+    {
+      "id": "w-cuba-vi-ales-valley",
+      "name": "Viñales Valley",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 22.61667,
+      "lng": -83.71667,
+      "location": "Cuba, North America",
+      "condition": "Valley",
+      "summary": "Viñales Valley — Valley.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vi%C3%B1ales_Valley",
+      "notability": 42
+    },
+    {
+      "id": "w-cuba-castillo-de-san-pedro-de-la-roca",
+      "name": "Castillo de San Pedro de la Roca",
+      "built": 1350,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 19.96871,
+      "lng": -75.8703,
+      "location": "Cuba, North America",
+      "condition": "Fortress in Santiago de Cuba",
+      "summary": "Castillo de San Pedro de la Roca — Fortress in Santiago de Cuba.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castillo_de_San_Pedro_de_la_Roca",
+      "notability": 36
+    },
+    {
+      "id": "w-cuba-desembarco-del-granma-national-park",
+      "name": "Desembarco del Granma National Park",
+      "built": 1985,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 19.88333,
+      "lng": -77.63333,
+      "location": "Cuba, North America",
+      "condition": "National park",
+      "summary": "Desembarco del Granma National Park — National park.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Desembarco_del_Granma_National_Park",
+      "notability": 38
+    },
+    {
+      "id": "w-cuba-alexander-von-humboldt-national-park",
+      "name": "Alexander von Humboldt National Park",
+      "built": 2001,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 20.49675,
+      "lng": -74.8579,
+      "location": "Cuba, North America",
+      "condition": "National park in Cuba",
+      "summary": "Alexander von Humboldt National Park — National park in Cuba.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alejandro_de_Humboldt_National_Park",
+      "notability": 44
+    }
+  ]
+}

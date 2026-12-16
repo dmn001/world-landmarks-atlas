@@ -1,0 +1,117 @@
+{
+  "slug": "panama",
+  "name": "Panama",
+  "nation": "North America",
+  "tagline": "North America · 3 Notable Landmarks",
+  "description": "Explore 3 iconic landmarks in Panama (North America) in 3D.",
+  "bbox": [
+    -83.0273,
+    7.2257,
+    -77.196,
+    9.5979
+  ],
+  "camera": {
+    "center": [
+      -80.1116,
+      8.4118
+    ],
+    "zoom": 6.2,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-panama-panam-viejo",
+      "name": "Panamá Viejo",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 9.00683,
+      "lng": -79.48515,
+      "location": "Panama, North America",
+      "condition": "Archaeological site",
+      "summary": "Panamá Viejo — Archaeological site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Panam%C3%A1_Viejo",
+      "notability": 27
+    },
+    {
+      "id": "w-panama-dari-n-national-park",
+      "name": "Darién National Park",
+      "built": 1980,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 7.73611,
+      "lng": -77.54722,
+      "location": "Panama, North America",
+      "condition": "National park in Panamá",
+      "summary": "Darién National Park — National park in Panamá.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dari%C3%A9n_National_Park",
+      "notability": 41
+    },
+    {
+      "id": "w-panama-coiba",
+      "name": "Coiba",
+      "built": 1992,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 7.48,
+      "lng": -81.79,
+      "location": "Panama, North America",
+      "condition": "Island and national park in Panama",
+      "summary": "Coiba — Island and national park in Panama.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Coiba",
+      "notability": 44
+    }
+  ]
+}

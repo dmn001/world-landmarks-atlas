@@ -1,0 +1,134 @@
+{
+  "slug": "venezuela",
+  "name": "Venezuela",
+  "nation": "South America",
+  "tagline": "South America · 4 Notable Landmarks",
+  "description": "Explore 4 iconic landmarks in Venezuela (South America) in 3D.",
+  "bbox": [
+    -73.3662,
+    0.688,
+    -59.8491,
+    12.1779
+  ],
+  "camera": {
+    "center": [
+      -66.6077,
+      6.4329
+    ],
+    "zoom": 4.8,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-venezuela-coro-and-its-port",
+      "name": "Coro and its Port",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 11.4,
+      "lng": -69.6833,
+      "location": "Venezuela, South America",
+      "condition": "World Heritage site in Venezuela",
+      "summary": "Coro and its Port — World Heritage site in Venezuela.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Coro_and_its_Port",
+      "notability": 10
+    },
+    {
+      "id": "w-venezuela-university-city-of-caracas",
+      "name": "University City of Caracas",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 10.49083,
+      "lng": -66.89056,
+      "location": "Venezuela, South America",
+      "condition": "Main campus of the Central University of Venezuela in Caracas",
+      "summary": "University City of Caracas — Main campus of the Central University of Venezuela in Caracas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/University_City_of_Caracas",
+      "notability": 31
+    },
+    {
+      "id": "w-venezuela-canaima-national-park",
+      "name": "Canaima National Park",
+      "built": 1962,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 5.31934,
+      "lng": -61.79535,
+      "location": "Venezuela, South America",
+      "condition": "National park in Venezuela",
+      "summary": "Canaima National Park — National park in Venezuela.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canaima_National_Park",
+      "notability": 57
+    },
+    {
+      "id": "w-venezuela-guri-dam",
+      "name": "Guri Dam",
+      "built": 1978,
+      "yearDisplay": "1978",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 7.76557,
+      "lng": -63.00033,
+      "location": "Venezuela, South America",
+      "condition": "Hydroelectric dam on the Caroní River, Venezuela",
+      "summary": "Guri Dam — Hydroelectric dam on the Caroní River, Venezuela.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guri_Dam",
+      "notability": 27
+    }
+  ]
+}

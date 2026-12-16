@@ -1,0 +1,100 @@
+{
+  "slug": "luxembourg",
+  "name": "Luxembourg",
+  "nation": "Europe",
+  "tagline": "Europe · 2 Notable Landmarks",
+  "description": "Explore 2 iconic landmarks in Luxembourg (Europe) in 3D.",
+  "bbox": [
+    5.725,
+    49.4455,
+    6.4873,
+    50.1672
+  ],
+  "camera": {
+    "center": [
+      6.1061,
+      49.8064
+    ],
+    "zoom": 9.2,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-luxembourg-grand-ducal-palace",
+      "name": "Grand Ducal Palace",
+      "built": 1574,
+      "yearDisplay": "1574",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 49.61089,
+      "lng": 6.13283,
+      "location": "Luxembourg, Europe",
+      "condition": "Official residence of the Grand Duke of Luxembourg",
+      "summary": "Grand Ducal Palace — Official residence of the Grand Duke of Luxembourg.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Ducal_Palace,_Luxembourg",
+      "notability": 22
+    },
+    {
+      "id": "w-luxembourg-berg-castle",
+      "name": "Berg Castle",
+      "built": 1911,
+      "yearDisplay": "1911",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 49.81417,
+      "lng": 6.08694,
+      "location": "Luxembourg, Europe",
+      "condition": "Principal residence of the Grand Duke of Luxembourg",
+      "summary": "Berg Castle — Principal residence of the Grand Duke of Luxembourg.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berg_Castle",
+      "notability": 24
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "slug": "norway",
+  "name": "Norway",
+  "nation": "Europe",
+  "tagline": "Europe · 8 Notable Landmarks",
+  "description": "Explore 8 iconic landmarks in Norway (Europe) in 3D.",
+  "bbox": [
+    -9.0989,
+    58.0209,
+    33.6293,
+    80.4778
+  ],
+  "camera": {
+    "center": [
+      17.9442,
+      64.5561
+    ],
+    "zoom": 4.8,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-norway-bryggen",
+      "name": "Bryggen",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 60.3975,
+      "lng": 5.32333,
+      "location": "Norway, Europe",
+      "condition": "Series of Hanseatic commercial buildings in Bergen, Norway",
+      "summary": "Bryggen — Series of Hanseatic commercial buildings in Bergen, Norway.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bryggen",
+      "notability": 47
+    },
+    {
+      "id": "w-norway-rjukan-notodden-industrial-heritage-si",
+      "name": "Rjukan–Notodden Industrial Heritage Site",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 59.87861,
+      "lng": 8.59361,
+      "location": "Norway, Europe",
+      "condition": "Norwegian industrial World Heritage Site",
+      "summary": "Rjukan–Notodden Industrial Heritage Site — Norwegian industrial World Heritage Site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rjukan%E2%80%93Notodden_Industrial_Heritage_Site",
+      "notability": 24
+    },
+    {
+      "id": "w-norway-rock-carvings-at-alta",
+      "name": "Rock carvings at Alta",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 69.94694,
+      "lng": 23.18778,
+      "location": "Norway, Europe",
+      "condition": "Cave paintings located in and around the municipality of Alta in the county of Finnmark in northern Norway",
+      "summary": "Rock carvings at Alta — Cave paintings located in and around the municipality of Alta in the county of Finnmark in northern Norway.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rock_carvings_at_Alta",
+      "notability": 38
+    },
+    {
+      "id": "w-norway-vega-yan",
+      "name": "Vegaøyan",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 65.63333,
+      "lng": 11.9,
+      "location": "Norway, Europe",
+      "condition": "Archipelago and World Heritage Site in Vega, Norway",
+      "summary": "Vegaøyan — Archipelago and World Heritage Site in Vega, Norway.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vega%C3%B8yan",
+      "notability": 40
+    },
+    {
+      "id": "w-norway-west-norwegian-fjords",
+      "name": "West Norwegian Fjords",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 60.96578,
+      "lng": 6.97769,
+      "location": "Norway, Europe",
+      "condition": "World Heritage Site in Norway",
+      "summary": "West Norwegian Fjords — World Heritage Site in Norway.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/West_Norwegian_Fjords",
+      "notability": 10
+    },
+    {
+      "id": "w-norway-akershus-fortress",
+      "name": "Akershus Fortress",
+      "built": 1290,
+      "yearDisplay": "1290",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 59.90661,
+      "lng": 10.73625,
+      "location": "Norway, Europe",
+      "condition": "Former medieval castle in Oslo, Norway",
+      "summary": "Akershus Fortress — Former medieval castle in Oslo, Norway.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Akershus_Fortress",
+      "notability": 37
+    },
+    {
+      "id": "w-norway-bislett-stadion",
+      "name": "Bislett Stadion",
+      "built": 1922,
+      "yearDisplay": "1922",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 59.92472,
+      "lng": 10.73333,
+      "location": "Norway, Europe",
+      "condition": "Stadium at Oslo, Norway",
+      "summary": "Bislett Stadion — Stadium at Oslo, Norway.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bislett_Stadium",
+      "notability": 31
+    },
+    {
+      "id": "w-norway-munch-museum",
+      "name": "Munch Museum",
+      "built": 1963,
+      "yearDisplay": "1963",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 59.90575,
+      "lng": 10.75531,
+      "location": "Norway, Europe",
+      "condition": "Art museum in Oslo, Norway",
+      "summary": "Munch Museum — Art museum in Oslo, Norway.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Munch_Museum",
+      "notability": 38
+    }
+  ]
+}

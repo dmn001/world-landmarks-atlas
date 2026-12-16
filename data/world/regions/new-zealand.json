@@ -1,0 +1,134 @@
+{
+  "slug": "new-zealand",
+  "name": "New Zealand",
+  "nation": "Oceania",
+  "tagline": "Oceania · 4 Notable Landmarks",
+  "description": "Explore 4 iconic landmarks in New Zealand (Oceania) in 3D.",
+  "bbox": [
+    -176.8477,
+    -50.8457,
+    178.5362,
+    -34.4291
+  ],
+  "camera": {
+    "center": [
+      170.4316,
+      -43.5745
+    ],
+    "zoom": 5.5,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-new-zealand-new-zealand-subantarctic-islands",
+      "name": "New Zealand Subantarctic Islands",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": -50.75,
+      "lng": 166.104,
+      "location": "New Zealand, Oceania",
+      "condition": "World heritage site in New Zealand",
+      "summary": "New Zealand Subantarctic Islands — World heritage site in New Zealand.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Zealand_Subantarctic_Islands",
+      "notability": 41
+    },
+    {
+      "id": "w-new-zealand-te-wahipounamu",
+      "name": "Te Wahipounamu",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": -45.036,
+      "lng": 167.32,
+      "location": "New Zealand, Oceania",
+      "condition": "World Heritage Site in the south west corner of the South Island of New Zealand",
+      "summary": "Te Wahipounamu — World Heritage Site in the south west corner of the South Island of New Zealand.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Te_Wahipounamu",
+      "notability": 41
+    },
+    {
+      "id": "w-new-zealand-tongariro-national-park",
+      "name": "Tongariro National Park",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": -39.2,
+      "lng": 175.58333,
+      "location": "New Zealand, Oceania",
+      "condition": "National park in New Zealand",
+      "summary": "Tongariro National Park — National park in New Zealand.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tongariro_National_Park",
+      "notability": 48
+    },
+    {
+      "id": "w-new-zealand-museum-of-new-zealand-te-papa-tongarew",
+      "name": "Museum of New Zealand Te Papa Tongarewa",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -41.29056,
+      "lng": 174.78194,
+      "location": "New Zealand, Oceania",
+      "condition": "National museum of New Zealand",
+      "summary": "Museum of New Zealand Te Papa Tongarewa — National museum of New Zealand.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Te_Papa",
+      "notability": 33
+    }
+  ]
+}

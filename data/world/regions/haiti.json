@@ -1,0 +1,134 @@
+{
+  "slug": "haiti",
+  "name": "Haiti",
+  "nation": "North America",
+  "tagline": "North America · 4 Notable Landmarks",
+  "description": "Explore 4 iconic landmarks in Haiti (North America) in 3D.",
+  "bbox": [
+    -74.46,
+    18.0392,
+    -71.6453,
+    20.0623
+  ],
+  "camera": {
+    "center": [
+      -73.0526,
+      18.9837
+    ],
+    "zoom": 7.0,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-haiti-sans-souci-palace",
+      "name": "Sans-Souci Palace",
+      "built": 1813,
+      "yearDisplay": "1813",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 19.60469,
+      "lng": -72.2186,
+      "location": "Haiti, North America",
+      "condition": "Palace in Haiti",
+      "summary": "Sans-Souci Palace — Palace in Haiti.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sans-Souci_Palace",
+      "notability": 25
+    },
+    {
+      "id": "w-haiti-national-palace",
+      "name": "National Palace",
+      "built": 1920,
+      "yearDisplay": "1920",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 18.54311,
+      "lng": -72.33886,
+      "location": "Haiti, North America",
+      "condition": "Former official residence of the President of Haiti",
+      "summary": "National Palace — Former official residence of the President of Haiti.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Palace_(Haiti)",
+      "notability": 22
+    },
+    {
+      "id": "w-haiti-citadelle-laferri-re",
+      "name": "Citadelle Laferrière",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 19.57361,
+      "lng": -72.24389,
+      "location": "Haiti, North America",
+      "condition": "Large mountaintop fortress in northern Haiti",
+      "summary": "Citadelle Laferrière — Large mountaintop fortress in northern Haiti.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Citadelle_Laferri%C3%A8re",
+      "notability": 32
+    },
+    {
+      "id": "w-haiti-national-history-park",
+      "name": "National History Park",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 19.57361,
+      "lng": -72.24389,
+      "location": "Haiti, North America",
+      "condition": "National park in Haiti",
+      "summary": "National History Park — National park in Haiti.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_History_Park",
+      "notability": 19
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "slug": "idaho",
+  "name": "Idaho",
+  "nation": "West",
+  "tagline": "West USA · 7 Notable Landmarks",
+  "description": "Explore 7 landmarks across Idaho, United States, in 3D.",
+  "bbox": [
+    -117.2415,
+    42.0007,
+    -111.0471,
+    49.0002
+  ],
+  "camera": {
+    "center": [
+      -114.1443,
+      45.5005
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Pre-Columbian & Indigenous",
+      "start": -3000,
+      "end": 1492,
+      "label": "Pre-1492",
+      "summary": "Ancestral cliff dwellings, earthen mounds, petroglyphs, and Indigenous heritage sites."
+    },
+    {
+      "id": "colonial",
+      "name": "Colonial & Founding",
+      "start": 1493,
+      "end": 1800,
+      "label": "1493–1800",
+      "summary": "Spanish missions, colonial forts, Revolutionary War sites, and early civic landmarks."
+    },
+    {
+      "id": "frontier",
+      "name": "19th Century & Frontier",
+      "start": 1801,
+      "end": 1900,
+      "label": "1801–1900",
+      "summary": "Civil War battlefields, pioneering suspension bridges, lighthouses, and national monuments."
+    },
+    {
+      "id": "industrial",
+      "name": "Early 20th Century",
+      "start": 1901,
+      "end": 1959,
+      "label": "1901–1959",
+      "summary": "Art Deco skyscrapers, iconic dams, golden-age bridges, and national park lodges."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Parks",
+      "start": 1960,
+      "end": 2026,
+      "label": "1960–Present",
+      "summary": "Space-age icons, contemporary towers, museums, and America's great natural landscapes."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "us-idaho-fort-hall",
+      "name": "Fort Hall",
+      "built": 1834,
+      "yearDisplay": "1834",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 43.0202,
+      "lng": -112.635,
+      "location": "Idaho, USA",
+      "condition": "Historic site in Idaho. Former fort and trading post",
+      "summary": "Fort Hall — Historic site in Idaho. Former fort and trading post.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Hall",
+      "notability": 6
+    },
+    {
+      "id": "us-idaho-experimental-breeder-reactor-i",
+      "name": "Experimental Breeder Reactor I",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 43.5113,
+      "lng": -113.006,
+      "location": "Idaho, USA",
+      "condition": "Breeder reactor",
+      "summary": "Experimental Breeder Reactor I — Breeder reactor.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I",
+      "notability": 12
+    },
+    {
+      "id": "us-idaho-teton-dam",
+      "name": "Teton Dam",
+      "built": 1890,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 43.90972,
+      "lng": -111.53917,
+      "location": "Idaho, USA",
+      "condition": "Former earthen dam on the Teton River in Idaho, United States",
+      "summary": "Teton Dam — Former earthen dam on the Teton River in Idaho, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teton_Dam",
+      "notability": 12
+    },
+    {
+      "id": "us-idaho-borah-peak",
+      "name": "Borah Peak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 44.13739,
+      "lng": -113.7811,
+      "location": "Idaho, USA",
+      "condition": "The highest mountain in the US state of Idaho",
+      "summary": "Borah Peak — The highest mountain in the US state of Idaho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Borah_Peak",
+      "notability": 17
+    },
+    {
+      "id": "us-idaho-dworshak-dam",
+      "name": "Dworshak Dam",
+      "built": 1966,
+      "yearDisplay": "1966",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 46.515,
+      "lng": -116.296,
+      "location": "Idaho, USA",
+      "condition": "Dam on the North Fork Clearwater River in Clearwater County, Idaho, USA",
+      "summary": "Dworshak Dam — Dam on the North Fork Clearwater River in Clearwater County, Idaho, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dworshak_Dam",
+      "notability": 12
+    },
+    {
+      "id": "us-idaho-city-of-rocks-national-reserve",
+      "name": "City of Rocks National Reserve",
+      "built": 1988,
+      "yearDisplay": "1988",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 42.076,
+      "lng": -113.702,
+      "location": "Idaho, USA",
+      "condition": "United States National Reserve and state park",
+      "summary": "City of Rocks National Reserve — United States National Reserve and state park.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/City_of_Rocks_National_Reserve",
+      "notability": 7
+    },
+    {
+      "id": "us-idaho-hagerman-fossil-beds-national-monument",
+      "name": "Hagerman Fossil Beds National Monument",
+      "built": 1988,
+      "yearDisplay": "1988",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "modern",
+      "lat": 42.7903,
+      "lng": -114.945,
+      "location": "Idaho, USA",
+      "condition": "National monument in the United States",
+      "summary": "Hagerman Fossil Beds National Monument — National monument in the United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hagerman_Fossil_Beds_National_Monument",
+      "notability": 6
+    }
+  ]
+}

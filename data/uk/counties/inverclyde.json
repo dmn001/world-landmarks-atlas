@@ -1,0 +1,117 @@
+{
+  "slug": "inverclyde",
+  "name": "Inverclyde",
+  "nation": "Scotland",
+  "tagline": "Scotland · 3 Notable Landmarks (Medieval–Present)",
+  "description": "Explore 3 historic and modern landmarks across Inverclyde, Scotland, in 3D terrain.",
+  "bbox": [
+    -4.89834,
+    55.83798,
+    -4.59732,
+    55.96343
+  ],
+  "camera": {
+    "center": [
+      -4.7467,
+      55.9
+    ],
+    "zoom": 11.1,
+    "pitch": 50,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Prehistoric & Roman",
+      "start": -3500,
+      "end": 1000,
+      "label": "3500 BC–1000",
+      "summary": "Neolithic stone circles, hillforts, Roman forts, and early medieval kingdoms."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Castles",
+      "start": 1001,
+      "end": 1605,
+      "label": "1001–1605",
+      "summary": "Norman keeps, gothic cathedrals, monastic abbeys, and Tudor strongholds."
+    },
+    {
+      "id": "georgian",
+      "name": "Baronial & Georgian",
+      "start": 1606,
+      "end": 1836,
+      "label": "1606–1836",
+      "summary": "Country estates, Palladian palaces, canals, lighthouses, and early bridges."
+    },
+    {
+      "id": "victorian",
+      "name": "Victorian & Industrial",
+      "start": 1837,
+      "end": 1918,
+      "label": "1837–1918",
+      "summary": "Railway viaducts, grand civic architecture, piers, museums, and seaside icons."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Icons",
+      "start": 1919,
+      "end": 2026,
+      "label": "1919–Present",
+      "summary": "Contemporary architectural landmarks, cultural venues, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "inverclyde-duchal-castle",
+      "name": "Duchal Castle",
+      "built": 1250,
+      "yearDisplay": "Medieval",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 55.880987,
+      "lng": -4.664114,
+      "location": "Inverclyde, Scotland",
+      "condition": "Castle at Kilmacolm, Inverclyde, Scotland, UK",
+      "summary": "Duchal Castle — Castle at Kilmacolm, Inverclyde, Scotland, UK in Inverclyde.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Duchal_Castle",
+      "notability": 3
+    },
+    {
+      "id": "inverclyde-easter-greenock-castle",
+      "name": "Easter Greenock Castle",
+      "built": 1250,
+      "yearDisplay": "Medieval",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 55.9367,
+      "lng": -4.73556,
+      "location": "Inverclyde, Scotland",
+      "condition": "Castle in Inverclyde, Scotland, UK",
+      "summary": "Easter Greenock Castle — Castle in Inverclyde, Scotland, UK in Inverclyde.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Easter_Greenock_Castle",
+      "notability": 2
+    },
+    {
+      "id": "inverclyde-cloch-lighthouse",
+      "name": "Cloch Lighthouse",
+      "built": 1797,
+      "yearDisplay": "1797",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "georgian",
+      "lat": 55.9422,
+      "lng": -4.87864,
+      "location": "Inverclyde, Scotland",
+      "condition": "Lighthouse on Cloch Point, Inverclyde, Scotland, UK",
+      "summary": "Cloch Lighthouse — Lighthouse on Cloch Point, Inverclyde, Scotland, UK in Inverclyde.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cloch_lighthouse",
+      "notability": 3
+    }
+  ]
+}

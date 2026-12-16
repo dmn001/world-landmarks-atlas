@@ -1,0 +1,100 @@
+{
+  "slug": "brunei",
+  "name": "Brunei",
+  "nation": "Asia",
+  "tagline": "Asia · 2 Notable Landmarks",
+  "description": "Explore 2 iconic landmarks in Brunei (Asia) in 3D.",
+  "bbox": [
+    114.0639,
+    4.0376,
+    115.2906,
+    5.0224
+  ],
+  "camera": {
+    "center": [
+      114.5453,
+      4.53
+    ],
+    "zoom": 9.2,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-brunei-omar-ali-saifuddien-mosque",
+      "name": "Omar Ali Saifuddien Mosque",
+      "built": 1954,
+      "yearDisplay": "1954",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 4.88958,
+      "lng": 114.93914,
+      "location": "Brunei, Asia",
+      "condition": "Architectural structure",
+      "summary": "Omar Ali Saifuddien Mosque — Architectural structure.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Omar_Ali_Saifuddien_Mosque",
+      "notability": 40
+    },
+    {
+      "id": "w-brunei-istana-nurul-iman",
+      "name": "Istana Nurul Iman",
+      "built": 1984,
+      "yearDisplay": "1984",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "modern",
+      "lat": 4.87203,
+      "lng": 114.92076,
+      "location": "Brunei, Asia",
+      "condition": "Palace of Sultan of Brunei",
+      "summary": "Istana Nurul Iman — Palace of Sultan of Brunei.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Istana_Nurul_Iman",
+      "notability": 28
+    }
+  ]
+}

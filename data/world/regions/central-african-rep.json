@@ -1,0 +1,100 @@
+{
+  "slug": "central-african-rep",
+  "name": "Central African Rep.",
+  "nation": "Africa",
+  "tagline": "Africa · 2 Notable Landmarks",
+  "description": "Explore 2 iconic landmarks in Central African Rep. (Africa) in 3D.",
+  "bbox": [
+    14.4407,
+    2.2701,
+    27.4033,
+    10.9962
+  ],
+  "camera": {
+    "center": [
+      20.922,
+      6.6331
+    ],
+    "zoom": 4.8,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-central-african-rep-manovo-gounda-st-floris-national-park",
+      "name": "Manovo-Gounda St. Floris National Park",
+      "built": 1979,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 8.5,
+      "lng": 21.5,
+      "location": "Central African Rep., Africa",
+      "condition": "National park",
+      "summary": "Manovo-Gounda St. Floris National Park — National park.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Manovo-Gounda_St._Floris_National_Park",
+      "notability": 56
+    },
+    {
+      "id": "w-central-african-rep-sangha-trinational",
+      "name": "Sangha Trinational",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "modern",
+      "lat": 2.66667,
+      "lng": 16.33333,
+      "location": "Central African Rep., Africa",
+      "condition": "UNESCO World Heritage Site",
+      "summary": "Sangha Trinational — UNESCO World Heritage Site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sangha_Trinational",
+      "notability": 36
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "laos",
+  "name": "Laos",
+  "nation": "Asia",
+  "tagline": "Asia · 3 Notable Landmarks",
+  "description": "Explore 3 iconic landmarks in Laos (Asia) in 3D.",
+  "bbox": [
+    100.1149,
+    13.9212,
+    107.6531,
+    22.4953
+  ],
+  "camera": {
+    "center": [
+      103.884,
+      18.2082
+    ],
+    "zoom": 5.5,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-laos-hin-nam-no-national-protected-area",
+      "name": "Hin Nam No National Protected Area",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 17.4583,
+      "lng": 105.9333,
+      "location": "Laos, Asia",
+      "condition": "Protected area in Laos",
+      "summary": "Hin Nam No National Protected Area — Protected area in Laos.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hin_Namno_National_Park",
+      "notability": 18
+    },
+    {
+      "id": "w-laos-luang-prabang",
+      "name": "Luang Prabang",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 19.89,
+      "lng": 102.13472,
+      "location": "Laos, Asia",
+      "condition": "The municipality is located in north-central Laos",
+      "summary": "Luang Prabang — The municipality is located in north-central Laos.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Luang_Prabang",
+      "notability": 91
+    },
+    {
+      "id": "w-laos-plain-of-jars",
+      "name": "Plain of Jars",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 19.43111,
+      "lng": 103.1525,
+      "location": "Laos, Asia",
+      "condition": "Megalithic archaeological landscape in Laos, consisting of thousands of stone jars scattered around the upland valleys and the lower foothills of the central plain of the Xiangkhoang Plateau",
+      "summary": "Plain of Jars — Megalithic archaeological landscape in Laos, consisting of thousands of stone jars scattered around the upland valleys and the lower foothills of the central plain of the Xiangkhoang Plateau.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Plain_of_Jars",
+      "notability": 48
+    }
+  ]
+}

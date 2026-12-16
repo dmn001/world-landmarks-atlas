@@ -1,0 +1,202 @@
+{
+  "slug": "croatia",
+  "name": "Croatia",
+  "nation": "Europe",
+  "tagline": "Europe · 8 Notable Landmarks",
+  "description": "Explore 8 iconic landmarks in Croatia (Europe) in 3D.",
+  "bbox": [
+    13.5172,
+    42.4329,
+    19.401,
+    46.5346
+  ],
+  "camera": {
+    "center": [
+      16.4591,
+      44.7365
+    ],
+    "zoom": 6.2,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-croatia-stari-grad-plain",
+      "name": "Stari Grad Plain",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 43.18167,
+      "lng": 16.63861,
+      "location": "Croatia, Europe",
+      "condition": "Agricultural landscape on Hvar, Croatia",
+      "summary": "Stari Grad Plain — Agricultural landscape on Hvar, Croatia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stari_Grad_Plain",
+      "notability": 31
+    },
+    {
+      "id": "w-croatia-salona",
+      "name": "Salona",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 43.53944,
+      "lng": 16.48306,
+      "location": "Croatia, Europe",
+      "condition": "Ancient Roman city on the Dalmatian coast, in present Croatia",
+      "summary": "Salona — Ancient Roman city on the Dalmatian coast, in present Croatia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Salona",
+      "notability": 34
+    },
+    {
+      "id": "w-croatia-pula-arena",
+      "name": "Pula Arena",
+      "built": -26,
+      "yearDisplay": "c. 26 BC",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 44.873,
+      "lng": 13.85,
+      "location": "Croatia, Europe",
+      "condition": "Roman amphitheatre in Pula, Croatia",
+      "summary": "Pula Arena — Roman amphitheatre in Pula, Croatia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pula_Arena",
+      "notability": 37
+    },
+    {
+      "id": "w-croatia-euphrasian-basilica",
+      "name": "Euphrasian Basilica",
+      "built": 553,
+      "yearDisplay": "c. 553 AD",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 45.22861,
+      "lng": 13.59361,
+      "location": "Croatia, Europe",
+      "condition": "Basilica in Poreč, Croatia",
+      "summary": "Euphrasian Basilica — Basilica in Poreč, Croatia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Euphrasian_Basilica",
+      "notability": 40
+    },
+    {
+      "id": "w-croatia-st-mark-s-church-in-zagreb",
+      "name": "St. Mark's Church in Zagreb",
+      "built": 1201,
+      "yearDisplay": "1201",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 45.81611,
+      "lng": 15.97389,
+      "location": "Croatia, Europe",
+      "condition": "Church building in Zagreb, Croatia",
+      "summary": "St. Mark's Church in Zagreb — Church building in Zagreb, Croatia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Mark%27s_Church,_Zagreb",
+      "notability": 29
+    },
+    {
+      "id": "w-croatia-ibenik-cathedral",
+      "name": "Šibenik Cathedral",
+      "built": 1431,
+      "yearDisplay": "1431",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 43.73556,
+      "lng": 15.88917,
+      "location": "Croatia, Europe",
+      "condition": "Cathedral in Croatia",
+      "summary": "Šibenik Cathedral — Cathedral in Croatia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/%C5%A0ibenik_Cathedral",
+      "notability": 40
+    },
+    {
+      "id": "w-croatia-stadion-maksimir",
+      "name": "Stadion Maksimir",
+      "built": 1911,
+      "yearDisplay": "1911",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 45.81886,
+      "lng": 16.01808,
+      "location": "Croatia, Europe",
+      "condition": "Stadium in Maksimir, Croatia",
+      "summary": "Stadion Maksimir — Stadium in Maksimir, Croatia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maksimir_Stadium",
+      "notability": 46
+    },
+    {
+      "id": "w-croatia-plitvice-lakes-national-park",
+      "name": "Plitvice Lakes National Park",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.88045,
+      "lng": 15.61604,
+      "location": "Croatia, Europe",
+      "condition": "National park of Croatia, a UNESCO World Heritage Site",
+      "summary": "Plitvice Lakes National Park — National park of Croatia, a UNESCO World Heritage Site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+      "notability": 71
+    }
+  ]
+}

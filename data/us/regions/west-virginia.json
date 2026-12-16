@@ -1,0 +1,151 @@
+{
+  "slug": "west-virginia",
+  "name": "West Virginia",
+  "nation": "South",
+  "tagline": "South USA · 5 Notable Landmarks",
+  "description": "Explore 5 landmarks across West Virginia, United States, in 3D.",
+  "bbox": [
+    -82.6217,
+    37.2029,
+    -77.7199,
+    40.637
+  ],
+  "camera": {
+    "center": [
+      -80.1708,
+      38.92
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Pre-Columbian & Indigenous",
+      "start": -3000,
+      "end": 1492,
+      "label": "Pre-1492",
+      "summary": "Ancestral cliff dwellings, earthen mounds, petroglyphs, and Indigenous heritage sites."
+    },
+    {
+      "id": "colonial",
+      "name": "Colonial & Founding",
+      "start": 1493,
+      "end": 1800,
+      "label": "1493–1800",
+      "summary": "Spanish missions, colonial forts, Revolutionary War sites, and early civic landmarks."
+    },
+    {
+      "id": "frontier",
+      "name": "19th Century & Frontier",
+      "start": 1801,
+      "end": 1900,
+      "label": "1801–1900",
+      "summary": "Civil War battlefields, pioneering suspension bridges, lighthouses, and national monuments."
+    },
+    {
+      "id": "industrial",
+      "name": "Early 20th Century",
+      "start": 1901,
+      "end": 1959,
+      "label": "1901–1959",
+      "summary": "Art Deco skyscrapers, iconic dams, golden-age bridges, and national park lodges."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Parks",
+      "start": 1960,
+      "end": 2026,
+      "label": "1960–Present",
+      "summary": "Space-age icons, contemporary towers, museums, and America's great natural landscapes."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "us-west-virginia-wheeling-suspension-bridge",
+      "name": "Wheeling Suspension Bridge",
+      "built": 1849,
+      "yearDisplay": "1849",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 40.0702,
+      "lng": -80.7273,
+      "location": "West Virginia, USA",
+      "condition": "Bridge in West Virginia, United States",
+      "summary": "Wheeling Suspension Bridge — Bridge in West Virginia, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wheeling_Suspension_Bridge",
+      "notability": 6
+    },
+    {
+      "id": "us-west-virginia-grave-creek-mound",
+      "name": "Grave Creek Mound",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 39.91694,
+      "lng": -80.74444,
+      "location": "West Virginia, USA",
+      "condition": "Burial mound in Moundsville, West Virginia, United States of America",
+      "summary": "Grave Creek Mound — Burial mound in Moundsville, West Virginia, United States of America.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grave_Creek_Mound",
+      "notability": 7
+    },
+    {
+      "id": "us-west-virginia-the-greenbrier",
+      "name": "The Greenbrier",
+      "built": 1858,
+      "yearDisplay": "1858",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 37.7854,
+      "lng": -80.3083,
+      "location": "West Virginia, USA",
+      "condition": "Hotel in the U.S. state of West Virginia",
+      "summary": "The Greenbrier — Hotel in the U.S. state of West Virginia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Greenbrier",
+      "notability": 10
+    },
+    {
+      "id": "us-west-virginia-elakala-falls",
+      "name": "Elakala Falls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 39.109,
+      "lng": -79.499,
+      "location": "West Virginia, USA",
+      "condition": "Waterfalls in West Virginia, United States",
+      "summary": "Elakala Falls — Waterfalls in West Virginia, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elakala_Falls",
+      "notability": 12
+    },
+    {
+      "id": "us-west-virginia-spruce-knob",
+      "name": "Spruce Knob",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 38.69984,
+      "lng": -79.53283,
+      "location": "West Virginia, USA",
+      "condition": "Mountain in United States of America",
+      "summary": "Spruce Knob — Mountain in United States of America.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Spruce_Knob",
+      "notability": 12
+    }
+  ]
+}

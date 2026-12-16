@@ -1,0 +1,185 @@
+{
+  "slug": "nepal",
+  "name": "Nepal",
+  "nation": "Asia",
+  "tagline": "Asia · 7 Notable Landmarks",
+  "description": "Explore 7 iconic landmarks in Nepal (Asia) in 3D.",
+  "bbox": [
+    80.0517,
+    26.3603,
+    88.1572,
+    30.3624
+  ],
+  "camera": {
+    "center": [
+      84.1044,
+      28.3614
+    ],
+    "zoom": 5.5,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-nepal-kathmandu-valley",
+      "name": "Kathmandu Valley",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 27.70394,
+      "lng": 85.30858,
+      "location": "Nepal, Asia",
+      "condition": "Valley in Bagmati Province, Nepal",
+      "summary": "Kathmandu Valley — Valley in Bagmati Province, Nepal.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kathmandu_Valley",
+      "notability": 68
+    },
+    {
+      "id": "w-nepal-lumbini",
+      "name": "Lumbini",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 27.4814,
+      "lng": 83.27583,
+      "location": "Nepal, Asia",
+      "condition": "Buddhist pilgrimage site in Nepal",
+      "summary": "Lumbini — Buddhist pilgrimage site in Nepal.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lumbini",
+      "notability": 77
+    },
+    {
+      "id": "w-nepal-kapilavastu",
+      "name": "Kapilavastu",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 27.57645,
+      "lng": 83.05498,
+      "location": "Nepal, Asia",
+      "condition": "Ancient Buddhist city",
+      "summary": "Kapilavastu — Ancient Buddhist city.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kapilavastu_(ancient_city)",
+      "notability": 30
+    },
+    {
+      "id": "w-nepal-pashupatinath-temple",
+      "name": "Pashupatinath Temple",
+      "built": 1680,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 27.7105,
+      "lng": 85.34865,
+      "location": "Nepal, Asia",
+      "condition": "Hindu temple in Kathmandu",
+      "summary": "Pashupatinath Temple — Hindu temple in Kathmandu.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pashupatinath_Temple",
+      "notability": 45
+    },
+    {
+      "id": "w-nepal-dharahara",
+      "name": "Dharahara",
+      "built": 1825,
+      "yearDisplay": "1825",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 27.7006,
+      "lng": 85.3117,
+      "location": "Nepal, Asia",
+      "condition": "Nine storey tower built in 1832",
+      "summary": "Dharahara — Nine storey tower built in 1832.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dharahara",
+      "notability": 36
+    },
+    {
+      "id": "w-nepal-chitwan-national-park",
+      "name": "Chitwan National Park",
+      "built": 1973,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 27.5,
+      "lng": 84.33333,
+      "location": "Nepal, Asia",
+      "condition": "National park of Nepal",
+      "summary": "Chitwan National Park — National park of Nepal.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chitwan_National_Park",
+      "notability": 62
+    },
+    {
+      "id": "w-nepal-sagarmatha-national-park",
+      "name": "Sagarmatha National Park",
+      "built": 1976,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 27.89107,
+      "lng": 86.69303,
+      "location": "Nepal, Asia",
+      "condition": "National park in Nepal",
+      "summary": "Sagarmatha National Park — National park in Nepal.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sagarmatha_National_Park",
+      "notability": 60
+    }
+  ]
+}

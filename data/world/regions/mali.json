@@ -1,0 +1,168 @@
+{
+  "slug": "mali",
+  "name": "Mali",
+  "nation": "Africa",
+  "tagline": "Africa · 6 Notable Landmarks",
+  "description": "Explore 6 iconic landmarks in Mali (Africa) in 3D.",
+  "bbox": [
+    -12.2806,
+    10.1433,
+    4.2276,
+    24.9956
+  ],
+  "camera": {
+    "center": [
+      -4.0265,
+      17.5694
+    ],
+    "zoom": 4.8,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-mali-bandiagara-escarpment",
+      "name": "Bandiagara Escarpment",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 14.41667,
+      "lng": -3.31667,
+      "location": "Mali, Africa",
+      "condition": "Escarpment in Dogon country of Mali",
+      "summary": "Bandiagara Escarpment — Escarpment in Dogon country of Mali.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bandiagara_Escarpment",
+      "notability": 46
+    },
+    {
+      "id": "w-mali-old-towns-of-djenn",
+      "name": "Old Towns of Djenné",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 13.90639,
+      "lng": -4.555,
+      "location": "Mali, Africa",
+      "condition": "UNESCO World Heritage cite",
+      "summary": "Old Towns of Djenné — UNESCO World Heritage cite.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Towns_of_Djenn%C3%A9",
+      "notability": 18
+    },
+    {
+      "id": "w-mali-timbuktu",
+      "name": "Timbuktu",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 16.77348,
+      "lng": -3.00742,
+      "location": "Mali, Africa",
+      "condition": "City in Mali",
+      "summary": "Timbuktu — City in Mali.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Timbuktu",
+      "notability": 131
+    },
+    {
+      "id": "w-mali-sankore-madrasah",
+      "name": "Sankore Madrasah",
+      "built": 988,
+      "yearDisplay": "c. 988 AD",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 16.77583,
+      "lng": -3.00556,
+      "location": "Mali, Africa",
+      "condition": "Ancient center of learning in Timbuktu, Mali",
+      "summary": "Sankore Madrasah — Ancient center of learning in Timbuktu, Mali.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sankor%C3%A9_Madrasah",
+      "notability": 28
+    },
+    {
+      "id": "w-mali-tomb-of-askia",
+      "name": "Tomb of Askia",
+      "built": 1495,
+      "yearDisplay": "1495",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 16.28972,
+      "lng": -0.04444,
+      "location": "Mali, Africa",
+      "condition": "Tomb in Gao, Mali",
+      "summary": "Tomb of Askia — Tomb in Gao, Mali.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Askia",
+      "notability": 55
+    },
+    {
+      "id": "w-mali-great-mosque-of-djenn",
+      "name": "Great Mosque of Djenné",
+      "built": 1906,
+      "yearDisplay": "1906",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 13.90528,
+      "lng": -4.55556,
+      "location": "Mali, Africa",
+      "condition": "Mosque in Djenné, Mali",
+      "summary": "Great Mosque of Djenné — Mosque in Djenné, Mali.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9",
+      "notability": 57
+    }
+  ]
+}

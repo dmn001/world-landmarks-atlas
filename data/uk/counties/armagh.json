@@ -1,0 +1,202 @@
+{
+  "slug": "armagh",
+  "name": "Armagh",
+  "nation": "Northern Ireland",
+  "tagline": "Northern Ireland · 8 Notable Landmarks (Medieval–Present)",
+  "description": "Explore 8 historic and modern landmarks across Armagh, Northern Ireland, in 3D terrain.",
+  "bbox": [
+    -6.87804,
+    54.03646,
+    -6.29086,
+    54.56754
+  ],
+  "camera": {
+    "center": [
+      -6.58,
+      54.2871
+    ],
+    "zoom": 9.6,
+    "pitch": 50,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Prehistoric & Roman",
+      "start": -3500,
+      "end": 1000,
+      "label": "3500 BC–1000",
+      "summary": "Neolithic stone circles, hillforts, Roman forts, and early medieval kingdoms."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Castles",
+      "start": 1001,
+      "end": 1605,
+      "label": "1001–1605",
+      "summary": "Norman keeps, gothic cathedrals, monastic abbeys, and Tudor strongholds."
+    },
+    {
+      "id": "georgian",
+      "name": "Baronial & Georgian",
+      "start": 1606,
+      "end": 1836,
+      "label": "1606–1836",
+      "summary": "Country estates, Palladian palaces, canals, lighthouses, and early bridges."
+    },
+    {
+      "id": "victorian",
+      "name": "Victorian & Industrial",
+      "start": 1837,
+      "end": 1918,
+      "label": "1837–1918",
+      "summary": "Railway viaducts, grand civic architecture, piers, museums, and seaside icons."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Icons",
+      "start": 1919,
+      "end": 2026,
+      "label": "1919–Present",
+      "summary": "Contemporary architectural landmarks, cultural venues, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "armagh-benburb-castle",
+      "name": "Benburb Castle",
+      "built": 1250,
+      "yearDisplay": "Medieval",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 54.408333,
+      "lng": -6.745,
+      "location": "Armagh, Northern Ireland",
+      "condition": "Castle in Northern Irelandˌ UK",
+      "summary": "Benburb Castle is a castle situated in Benburb, County Tyrone, Northern Ireland. It is built on a limestone cliff overlooking the River Blackwater, the border between County Tyrone and County Armagh.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Benburb_Castle",
+      "notability": 4
+    },
+    {
+      "id": "armagh-creevekeeran-castle",
+      "name": "Creevekeeran Castle",
+      "built": 1250,
+      "yearDisplay": "Medieval",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 54.2766,
+      "lng": -6.79607,
+      "location": "Armagh, Northern Ireland",
+      "condition": "Castle in the United Kingdom",
+      "summary": "Creevekeeran Castle is a castle in County Armagh, Northern Ireland. It stands on a rocky outcrop but only the west wall, three stories high, remains.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Creevekeeran_Castle",
+      "notability": 6
+    },
+    {
+      "id": "armagh-moyry-castle",
+      "name": "Moyry Castle",
+      "built": 1601,
+      "yearDisplay": "1601",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 54.0703,
+      "lng": -6.38528,
+      "location": "Armagh, Northern Ireland",
+      "condition": "Castle in Northern Ireland",
+      "summary": "Moyry Castle (from the Irish Maġ Rí or \"plain of the king\") is a small 17th century castle in County Armagh, Northern Ireland. It was built during the latter stages of the Nine Years' War in June 1601 by Lord Mountjoy to help secure Moyry Pass and the Gap of the North.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Moyry_Castle",
+      "notability": 8
+    },
+    {
+      "id": "armagh-clare-castle",
+      "name": "Clare Castle",
+      "built": 1650,
+      "yearDisplay": "17th c.",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "castle",
+      "era": "georgian",
+      "lat": 54.3344,
+      "lng": -6.4396,
+      "location": "Armagh, Northern Ireland",
+      "condition": "Historic ruins",
+      "summary": "Clare Castle is a ruined tower situated near the village of Clare in County Armagh, Northern Ireland. It traces its origins back to the early 17th century, coinciding with the Ulster Plantation.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Clare_Castle,_County_Armagh",
+      "notability": 3
+    },
+    {
+      "id": "armagh-tandragee-castle",
+      "name": "Tandragee Castle",
+      "built": 1798,
+      "yearDisplay": "1798",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "georgian",
+      "lat": 54.3539,
+      "lng": -6.41652,
+      "location": "Armagh, Northern Ireland",
+      "condition": "Castle in the UK",
+      "summary": "The current Tandragee Castle, in Tandragee, County Armagh, Northern Ireland, was rebuilt in 1837 for George Montagu, 6th Duke of Manchester as the family's Irish home. The 6th Duke of Manchester acquired the estate through his marriage to Millicent Sparrow (1798–1848).",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tandragee_Castle",
+      "notability": 5
+    },
+    {
+      "id": "armagh-killevy-castle",
+      "name": "Killevy Castle",
+      "built": 1836,
+      "yearDisplay": "1836",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "georgian",
+      "lat": 54.1232,
+      "lng": -6.4107,
+      "location": "Armagh, Northern Ireland",
+      "condition": "Country house in Clonlum, County Armagh, Northern Ireland",
+      "summary": "Killeavy Castle is a Grade A listed 19th-century castle in County Armagh, Northern Ireland. It was built for the Foxall family between 1810 and 1820 and was later designed to resemble Gosford Castle in Markethill, also in County Armagh.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Killeavy_Castle",
+      "notability": 5
+    },
+    {
+      "id": "armagh-gosford-castle",
+      "name": "Gosford Castle",
+      "built": 1850,
+      "yearDisplay": "19th c.",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "victorian",
+      "lat": 54.346,
+      "lng": -6.515,
+      "location": "Armagh, Northern Ireland",
+      "condition": "County Armagh, Northern Ireland",
+      "summary": "Gosford Castle is a 19th-century country house situated in Gosford, a townland of Markethill, County Armagh, Northern Ireland. It was built for Archibald Acheson, 2nd Earl of Gosford, and designed in the Norman revival style by London architect Thomas Hopper.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gosford_Castle",
+      "notability": 9
+    },
+    {
+      "id": "armagh-slieve-gullion",
+      "name": "Slieve Gullion",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 54.133333,
+      "lng": -6.433333,
+      "location": "Armagh, Northern Ireland",
+      "condition": "Natural landmark",
+      "summary": "Slieve Gullion (from Irish Sliabh gCuillinn, meaning 'hill of the steep slope' or Sliabh Cuilinn, \"Culann's mountain\") is a mountain in the south of County Armagh, Northern Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Slieve_Gullion",
+      "notability": 12
+    }
+  ]
+}

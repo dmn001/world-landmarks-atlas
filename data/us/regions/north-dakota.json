@@ -1,0 +1,134 @@
+{
+  "slug": "north-dakota",
+  "name": "North Dakota",
+  "nation": "Midwest",
+  "tagline": "Midwest USA · 4 Notable Landmarks",
+  "description": "Explore 4 landmarks across North Dakota, United States, in 3D.",
+  "bbox": [
+    -104.0475,
+    45.9332,
+    -96.5606,
+    49.0002
+  ],
+  "camera": {
+    "center": [
+      -100.304,
+      47.4667
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Pre-Columbian & Indigenous",
+      "start": -3000,
+      "end": 1492,
+      "label": "Pre-1492",
+      "summary": "Ancestral cliff dwellings, earthen mounds, petroglyphs, and Indigenous heritage sites."
+    },
+    {
+      "id": "colonial",
+      "name": "Colonial & Founding",
+      "start": 1493,
+      "end": 1800,
+      "label": "1493–1800",
+      "summary": "Spanish missions, colonial forts, Revolutionary War sites, and early civic landmarks."
+    },
+    {
+      "id": "frontier",
+      "name": "19th Century & Frontier",
+      "start": 1801,
+      "end": 1900,
+      "label": "1801–1900",
+      "summary": "Civil War battlefields, pioneering suspension bridges, lighthouses, and national monuments."
+    },
+    {
+      "id": "industrial",
+      "name": "Early 20th Century",
+      "start": 1901,
+      "end": 1959,
+      "label": "1901–1959",
+      "summary": "Art Deco skyscrapers, iconic dams, golden-age bridges, and national park lodges."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Parks",
+      "start": 1960,
+      "end": 2026,
+      "label": "1960–Present",
+      "summary": "Space-age icons, contemporary towers, museums, and America's great natural landscapes."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "us-north-dakota-north-dakota-state-capitol",
+      "name": "North Dakota State Capitol",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 46.8208,
+      "lng": -100.783,
+      "location": "North Dakota, USA",
+      "condition": "State capitol building of the U.S. state of North Dakota",
+      "summary": "North Dakota State Capitol — State capitol building of the U.S. state of North Dakota.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/North_Dakota_State_Capitol",
+      "notability": 12
+    },
+    {
+      "id": "us-north-dakota-white-butte",
+      "name": "White Butte",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 46.38668,
+      "lng": -103.3024,
+      "location": "North Dakota, USA",
+      "condition": "Highest mountain of North Dakota",
+      "summary": "White Butte — Highest mountain of North Dakota.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/White_Butte_(North_Dakota)",
+      "notability": 11
+    },
+    {
+      "id": "us-north-dakota-fort-union-trading-post-national-histo",
+      "name": "Fort Union Trading Post National Historic Site",
+      "built": 1966,
+      "yearDisplay": "1966",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 47.99944,
+      "lng": -104.04056,
+      "location": "North Dakota, USA",
+      "condition": "National Historic Site of the United States in North Dakota",
+      "summary": "Fort Union Trading Post National Historic Site — National Historic Site of the United States in North Dakota.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Union_Trading_Post_National_Historic_Site",
+      "notability": 6
+    },
+    {
+      "id": "us-north-dakota-theodore-roosevelt-national-park",
+      "name": "Theodore Roosevelt National Park",
+      "built": 1978,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 46.96667,
+      "lng": -103.45,
+      "location": "North Dakota, USA",
+      "condition": "United States National Park in western North Dakota",
+      "summary": "Theodore Roosevelt National Park — United States National Park in western North Dakota.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Theodore_Roosevelt_National_Park",
+      "notability": 36
+    }
+  ]
+}

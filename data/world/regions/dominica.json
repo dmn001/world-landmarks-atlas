@@ -1,0 +1,83 @@
+{
+  "slug": "dominica",
+  "name": "Dominica",
+  "nation": "North America",
+  "tagline": "North America · 1 Notable Landmarks",
+  "description": "Explore 1 iconic landmarks in Dominica (North America) in 3D.",
+  "bbox": [
+    -61.4581,
+    15.2273,
+    -61.2772,
+    15.6331
+  ],
+  "camera": {
+    "center": [
+      -61.3676,
+      15.4302
+    ],
+    "zoom": 9.2,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-dominica-morne-trois-pitons-national-park",
+      "name": "Morne Trois Pitons National Park",
+      "built": 1975,
+      "yearDisplay": "1975",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "modern",
+      "lat": 15.26667,
+      "lng": -61.28333,
+      "location": "Dominica, North America",
+      "condition": "World Heritage Site in Dominica, in the Caribbean",
+      "summary": "Morne Trois Pitons National Park — World Heritage Site in Dominica, in the Caribbean.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Morne_Trois_Pitons_National_Park",
+      "notability": 38
+    }
+  ]
+}

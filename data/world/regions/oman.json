@@ -1,0 +1,185 @@
+{
+  "slug": "oman",
+  "name": "Oman",
+  "nation": "Asia",
+  "tagline": "Asia · 7 Notable Landmarks",
+  "description": "Explore 7 iconic landmarks in Oman (Asia) in 3D.",
+  "bbox": [
+    51.9776,
+    16.6484,
+    59.8232,
+    26.3563
+  ],
+  "camera": {
+    "center": [
+      55.9004,
+      20.8138
+    ],
+    "zoom": 5.5,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-oman-aflaj-irrigation-system-of-oman",
+      "name": "Aflaj Irrigation System of Oman",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 22.99889,
+      "lng": 57.53606,
+      "location": "Oman, Asia",
+      "condition": "Irrigation system in Oman",
+      "summary": "Aflaj Irrigation System of Oman — Irrigation system in Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aflaj_Irrigation_Systems_of_Oman",
+      "notability": 41
+    },
+    {
+      "id": "w-oman-land-of-frankincense",
+      "name": "Land of Frankincense",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 18.25333,
+      "lng": 53.64759,
+      "location": "Oman, Asia",
+      "condition": "Cultural landscape",
+      "summary": "Land of Frankincense — Cultural landscape.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Land_of_Frankincense",
+      "notability": 35
+    },
+    {
+      "id": "w-oman-bat-al-khutm-and-al-ayn-archaeological",
+      "name": "Bat, Al-Khutm and Al-Ayn archaeological sites",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 23.27,
+      "lng": 56.745,
+      "location": "Oman, Asia",
+      "condition": "Archaeological site",
+      "summary": "Bat, Al-Khutm and Al-Ayn archaeological sites — Archaeological site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Archaeological_Sites_of_Bat,_Al-Khutm_and_Al-Ayn",
+      "notability": 31
+    },
+    {
+      "id": "w-oman-qalhat",
+      "name": "Qalhat",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 22.7,
+      "lng": 59.3699,
+      "location": "Oman, Asia",
+      "condition": "Ancient city of the Kingdom of Hormuz, in Oman",
+      "summary": "Qalhat — Ancient city of the Kingdom of Hormuz, in Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qalhat",
+      "notability": 33
+    },
+    {
+      "id": "w-oman-bahla-fort",
+      "name": "Bahla Fort",
+      "built": 1250,
+      "yearDisplay": "Medieval",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 22.9644,
+      "lng": 57.3007,
+      "location": "Oman, Asia",
+      "condition": "Medieval Islamic fort in Oman",
+      "summary": "Bahla Fort — Medieval Islamic fort in Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bahla_Fort",
+      "notability": 45
+    },
+    {
+      "id": "w-oman-sultan-qaboos-grand-mosque",
+      "name": "Sultan Qaboos Grand Mosque",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 23.58389,
+      "lng": 58.38917,
+      "location": "Oman, Asia",
+      "condition": "Mosque in Muscat, Sultanate of Oman",
+      "summary": "Sultan Qaboos Grand Mosque — Mosque in Muscat, Sultanate of Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque",
+      "notability": 35
+    },
+    {
+      "id": "w-oman-arabian-oryx-sanctuary",
+      "name": "Arabian Oryx Sanctuary",
+      "built": 1994,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 19.7,
+      "lng": 57.0,
+      "location": "Oman, Asia",
+      "condition": "Animal sanctuary in the Omani Central Desert and Coastal Hills",
+      "summary": "Arabian Oryx Sanctuary — Animal sanctuary in the Omani Central Desert and Coastal Hills.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Wusta_Wildlife_Reserve",
+      "notability": 25
+    }
+  ]
+}

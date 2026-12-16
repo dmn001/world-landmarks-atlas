@@ -1,0 +1,185 @@
+{
+  "slug": "north-lanarkshire",
+  "name": "North Lanarkshire",
+  "nation": "Scotland",
+  "tagline": "Scotland · 7 Notable Landmarks (Ancient–Present)",
+  "description": "Explore 7 historic and modern landmarks across North Lanarkshire, Scotland, in 3D terrain.",
+  "bbox": [
+    -4.19449,
+    55.73472,
+    -3.71113,
+    56.03126
+  ],
+  "camera": {
+    "center": [
+      -3.9688,
+      55.8918
+    ],
+    "zoom": 11.1,
+    "pitch": 50,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Prehistoric & Roman",
+      "start": -3500,
+      "end": 1000,
+      "label": "3500 BC–1000",
+      "summary": "Neolithic stone circles, hillforts, Roman forts, and early medieval kingdoms."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Castles",
+      "start": 1001,
+      "end": 1605,
+      "label": "1001–1605",
+      "summary": "Norman keeps, gothic cathedrals, monastic abbeys, and Tudor strongholds."
+    },
+    {
+      "id": "georgian",
+      "name": "Baronial & Georgian",
+      "start": 1606,
+      "end": 1836,
+      "label": "1606–1836",
+      "summary": "Country estates, Palladian palaces, canals, lighthouses, and early bridges."
+    },
+    {
+      "id": "victorian",
+      "name": "Victorian & Industrial",
+      "start": 1837,
+      "end": 1918,
+      "label": "1837–1918",
+      "summary": "Railway viaducts, grand civic architecture, piers, museums, and seaside icons."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Icons",
+      "start": 1919,
+      "end": 2026,
+      "label": "1919–Present",
+      "summary": "Contemporary architectural landmarks, cultural venues, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "north-lanarkshire-bothwellhaugh-roman-fort",
+      "name": "Bothwellhaugh Roman Fort",
+      "built": -1500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 55.794,
+      "lng": -4.027,
+      "location": "North Lanarkshire, Scotland",
+      "condition": "Prehistoric / ancient monument",
+      "summary": "Bothwellhaugh Roman Fort — Architectural structure in North Lanarkshire, Scotland, UK in North Lanarkshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bothwellhaugh_Roman_Fort",
+      "notability": 3
+    },
+    {
+      "id": "north-lanarkshire-croy-hill-roman-fort",
+      "name": "Croy Hill Roman fort",
+      "built": 120,
+      "yearDisplay": "Roman Era",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 55.9644,
+      "lng": -4.0323,
+      "location": "North Lanarkshire, Scotland",
+      "condition": "Prehistoric / ancient monument",
+      "summary": "Croy Hill Roman fort — Site of Roman fort on the Antonine Wall in central Scotland in North Lanarkshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Croy_Hill",
+      "notability": 3
+    },
+    {
+      "id": "north-lanarkshire-bedlay-castle",
+      "name": "Bedlay Castle",
+      "built": 1250,
+      "yearDisplay": "Medieval",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 55.905779,
+      "lng": -4.093946,
+      "location": "North Lanarkshire, Scotland",
+      "condition": "Castle in North Lanarkshire, Scotland, UK",
+      "summary": "Bedlay Castle — Castle in North Lanarkshire, Scotland, UK in North Lanarkshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bedlay_Castle",
+      "notability": 4
+    },
+    {
+      "id": "north-lanarkshire-dalzell-house",
+      "name": "Dalzell House",
+      "built": 1250,
+      "yearDisplay": "Medieval",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 55.7724,
+      "lng": -3.97803,
+      "location": "North Lanarkshire, Scotland",
+      "condition": "Castle in North Lanarkshire, Scotland, UK",
+      "summary": "Dalzell House — Castle in North Lanarkshire, Scotland, UK in North Lanarkshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dalzell_House",
+      "notability": 7
+    },
+    {
+      "id": "north-lanarkshire-motherwell-cathedral",
+      "name": "Motherwell Cathedral",
+      "built": 1899,
+      "yearDisplay": "1899",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 55.7913,
+      "lng": -3.9871,
+      "location": "North Lanarkshire, Scotland",
+      "condition": "Church in North Lanarkshire, Scotland, UK",
+      "summary": "The Cathedral Church of Our Lady of Good Aid, popularly known as Motherwell Cathedral, is a Roman Catholic cathedral located in the town of Motherwell in North Lanarkshire, Scotland. It is the seat of the Bishop of Motherwell and the mother church of the Diocese of Motherwell.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Motherwell_Cathedral",
+      "notability": 13
+    },
+    {
+      "id": "north-lanarkshire-cliftonhill",
+      "name": "Cliftonhill",
+      "built": 1919,
+      "yearDisplay": "1919",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 55.8603,
+      "lng": -4.01139,
+      "location": "North Lanarkshire, Scotland",
+      "condition": "Stadium in North Lanarkshire, Scotland, UK",
+      "summary": "Cliftonhill — Stadium in North Lanarkshire, Scotland, UK in North Lanarkshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cliftonhill",
+      "notability": 7
+    },
+    {
+      "id": "north-lanarkshire-broadwood-stadium",
+      "name": "Broadwood Stadium",
+      "built": 1994,
+      "yearDisplay": "1994",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 55.9448,
+      "lng": -4.03709,
+      "location": "North Lanarkshire, Scotland",
+      "condition": "Football stadium in North Lanarkshire, Scotland, UK",
+      "summary": "Broadwood Stadium is a multi-use community stadium and sports complex in the Westfield area of Cumbernauld, North Lanarkshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Broadwood_Stadium",
+      "notability": 10
+    }
+  ]
+}

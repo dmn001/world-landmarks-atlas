@@ -1,0 +1,202 @@
+{
+  "slug": "kenya",
+  "name": "Kenya",
+  "nation": "Africa",
+  "tagline": "Africa · 8 Notable Landmarks",
+  "description": "Explore 8 iconic landmarks in Kenya (Africa) in 3D.",
+  "bbox": [
+    33.9032,
+    -4.6772,
+    41.884,
+    5.4923
+  ],
+  "camera": {
+    "center": [
+      37.8936,
+      0.4076
+    ],
+    "zoom": 4.8,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-kenya-kenya-lake-system-in-the-great-rift-va",
+      "name": "Kenya Lake System in the Great Rift Valley",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 0.4425,
+      "lng": 36.24,
+      "location": "Kenya, Africa",
+      "condition": "Part of an intra-continental ridge system that runs through Kenya",
+      "summary": "Kenya Lake System in the Great Rift Valley — Part of an intra-continental ridge system that runs through Kenya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Rift_Valley,_Kenya",
+      "notability": 27
+    },
+    {
+      "id": "w-kenya-koobi-fora",
+      "name": "Koobi Fora",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 3.94778,
+      "lng": 36.18722,
+      "location": "Kenya, Africa",
+      "condition": "Kenyan archeological site",
+      "summary": "Koobi Fora — Kenyan archeological site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Koobi_Fora",
+      "notability": 22
+    },
+    {
+      "id": "w-kenya-thimlich-ohinga",
+      "name": "Thimlich Ohinga",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": -0.89134,
+      "lng": 34.32611,
+      "location": "Kenya, Africa",
+      "condition": "National Monument of Kenya",
+      "summary": "Thimlich Ohinga — National Monument of Kenya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thimlich_Ohinga",
+      "notability": 28
+    },
+    {
+      "id": "w-kenya-ruins-of-gedi",
+      "name": "Ruins of Gedi",
+      "built": 1300,
+      "yearDisplay": "1300",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": -3.30917,
+      "lng": 40.01667,
+      "location": "Kenya, Africa",
+      "condition": "Archaeological site in Kenya",
+      "summary": "Ruins of Gedi — Archaeological site in Kenya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ruins_of_Gedi",
+      "notability": 24
+    },
+    {
+      "id": "w-kenya-fort-jesus-museum",
+      "name": "Fort Jesus Museum",
+      "built": 1593,
+      "yearDisplay": "1593",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": -4.07117,
+      "lng": 39.68206,
+      "location": "Kenya, Africa",
+      "condition": "Fort in Mombasa, Kenya",
+      "summary": "Fort Jesus Museum — Fort in Mombasa, Kenya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Jesus",
+      "notability": 48
+    },
+    {
+      "id": "w-kenya-lake-turkana-national-parks",
+      "name": "Lake Turkana National Parks",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 3.05131,
+      "lng": 36.50367,
+      "location": "Kenya, Africa",
+      "condition": "Group of three national parks of Kenya",
+      "summary": "Lake Turkana National Parks — Group of three national parks of Kenya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Turkana_National_Parks",
+      "notability": 40
+    },
+    {
+      "id": "w-kenya-mount-kenya-national-park",
+      "name": "Mount Kenya National Park",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": -0.12389,
+      "lng": 37.33667,
+      "location": "Kenya, Africa",
+      "condition": "National park in Kenya",
+      "summary": "Mount Kenya National Park — National park in Kenya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Kenya_National_Park",
+      "notability": 46
+    },
+    {
+      "id": "w-kenya-sacred-mijikenda-kaya-forests",
+      "name": "Sacred Mijikenda Kaya Forests",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": -3.93194,
+      "lng": 39.59611,
+      "location": "Kenya, Africa",
+      "condition": "Forest in Kenya",
+      "summary": "Sacred Mijikenda Kaya Forests — Forest in Kenya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaya_(Mijikenda)",
+      "notability": 33
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "slug": "turkmenistan",
+  "name": "Turkmenistan",
+  "nation": "Asia",
+  "tagline": "Asia · 4 Notable Landmarks",
+  "description": "Explore 4 iconic landmarks in Turkmenistan (Asia) in 3D.",
+  "bbox": [
+    52.4938,
+    35.1708,
+    66.6293,
+    42.7785
+  ],
+  "camera": {
+    "center": [
+      59.5615,
+      38.9746
+    ],
+    "zoom": 4.8,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-turkmenistan-k-ne-rgen",
+      "name": "Köneürgenç",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 42.32613,
+      "lng": 59.15307,
+      "location": "Turkmenistan, Asia",
+      "condition": "City in Daşoguz Province, Turkménistan",
+      "summary": "Köneürgenç — City in Daşoguz Province, Turkménistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Konye-Urgench",
+      "notability": 63
+    },
+    {
+      "id": "w-turkmenistan-nisa",
+      "name": "Nisa",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 37.95115,
+      "lng": 58.21241,
+      "location": "Turkmenistan, Asia",
+      "condition": "Capital of Parthian Empire",
+      "summary": "Nisa — Capital of Parthian Empire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nisa,_Turkmenistan",
+      "notability": 50
+    },
+    {
+      "id": "w-turkmenistan-gonur-depe",
+      "name": "Gonur Depe",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 38.21333,
+      "lng": 62.0375,
+      "location": "Turkmenistan, Asia",
+      "condition": "Archaeological site in Turkmenistan",
+      "summary": "Gonur Depe — Archaeological site in Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gonur_Depe",
+      "notability": 22
+    },
+    {
+      "id": "w-turkmenistan-merv",
+      "name": "Merv",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ruin",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 37.66278,
+      "lng": 62.1925,
+      "location": "Turkmenistan, Asia",
+      "condition": "Archaeological site in Turkmenistan",
+      "summary": "Merv — Archaeological site in Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Merv",
+      "notability": 72
+    }
+  ]
+}

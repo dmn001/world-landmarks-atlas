@@ -1,0 +1,185 @@
+{
+  "slug": "sri-lanka",
+  "name": "Sri Lanka",
+  "nation": "Asia",
+  "tagline": "Asia · 7 Notable Landmarks",
+  "description": "Explore 7 iconic landmarks in Sri Lanka (Asia) in 3D.",
+  "bbox": [
+    79.713,
+    5.9791,
+    81.8741,
+    9.8127
+  ],
+  "camera": {
+    "center": [
+      80.7935,
+      7.8959
+    ],
+    "zoom": 6.2,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-sri-lanka-anuradhapura",
+      "name": "Anuradhapura",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 8.335,
+      "lng": 80.41083,
+      "location": "Sri Lanka, Asia",
+      "condition": "City in North Central Province, Sri Lanka",
+      "summary": "Anuradhapura — City in North Central Province, Sri Lanka.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anuradhapura",
+      "notability": 81
+    },
+    {
+      "id": "w-sri-lanka-central-highlands-of-sri-lanka",
+      "name": "Central Highlands of Sri Lanka",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 7.45245,
+      "lng": 80.8021,
+      "location": "Sri Lanka, Asia",
+      "condition": "Geographic region",
+      "summary": "Central Highlands of Sri Lanka — Geographic region.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Central_Highlands_of_Sri_Lanka",
+      "notability": 32
+    },
+    {
+      "id": "w-sri-lanka-dambulla-cave-temple",
+      "name": "Dambulla cave temple",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 7.85656,
+      "lng": 80.64834,
+      "location": "Sri Lanka, Asia",
+      "condition": "UNESCO World Heritage Site in Matale District, Sri Lanka",
+      "summary": "Dambulla cave temple — UNESCO World Heritage Site in Matale District, Sri Lanka.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dambulla_cave_temple",
+      "notability": 40
+    },
+    {
+      "id": "w-sri-lanka-kandy",
+      "name": "Kandy",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 7.29306,
+      "lng": 80.635,
+      "location": "Sri Lanka, Asia",
+      "condition": "Capital city in Central Province, Sri Lanka",
+      "summary": "Kandy — Capital city in Central Province, Sri Lanka.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kandy",
+      "notability": 88
+    },
+    {
+      "id": "w-sri-lanka-polonnaruwa",
+      "name": "Polonnaruwa",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 7.93333,
+      "lng": 81.0,
+      "location": "Sri Lanka, Asia",
+      "condition": "Town in North Central Province, Sri Lanka",
+      "summary": "Polonnaruwa — Town in North Central Province, Sri Lanka.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Polonnaruwa",
+      "notability": 57
+    },
+    {
+      "id": "w-sri-lanka-sigiriya",
+      "name": "Sigiriya",
+      "built": -500,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "ancient",
+      "lat": 7.95694,
+      "lng": 80.75972,
+      "location": "Sri Lanka, Asia",
+      "condition": "Ancient rock fortress near Dambulla, Sri Lanka.",
+      "summary": "Sigiriya — Ancient rock fortress near Dambulla, Sri Lanka..",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sigiriya",
+      "notability": 66
+    },
+    {
+      "id": "w-sri-lanka-sinharaja-forest-reserve",
+      "name": "Sinharaja Forest Reserve",
+      "built": 1978,
+      "yearDisplay": "1978",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "modern",
+      "lat": 6.24,
+      "lng": 80.28,
+      "location": "Sri Lanka, Asia",
+      "condition": "Protected area in Sri Lanka",
+      "summary": "Sinharaja Forest Reserve — Protected area in Sri Lanka.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sinharaja_Forest_Reserve",
+      "notability": 46
+    }
+  ]
+}

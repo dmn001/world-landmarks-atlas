@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D World Landmarks Atlas</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link
+    href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css"
+    rel="stylesheet"
+  />
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=3" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Left Sidebar -->
+    <aside class="sidebar" aria-label="3D World Landmarks Atlas">
+      <!-- Top-Level Atlas Mode Switcher -->
+      <nav class="atlas-switcher" role="tablist" aria-label="Choose Atlas">
+        <button class="atlas-tab active" data-atlas="world" data-start="all-world" role="tab">World</button>
+        <button class="atlas-tab" data-atlas="world" data-start="group-europe" role="tab">Europe</button>
+        <button class="atlas-tab" data-atlas="us" data-start="all-us" role="tab">USA</button>
+        <button class="atlas-tab" data-atlas="uk" data-start="all-uk" role="tab">UK</button>
+        <span class="atlas-divider" aria-hidden="true"></span>
+        <button class="atlas-tab atlas-tab-spotlight" data-atlas="vegas" data-start="strip" role="tab" title="Featured Street-Level Deep Dive: Las Vegas Strip (1941–2028)">★ Vegas</button>
+      </nav>
+
+      <header class="sidebar-header">
+        <div class="brand-row">
+          <div id="brandMark" class="brand-mark" aria-hidden="true">✦</div>
+          <div class="brand-text">
+            <div class="county-row">
+              <h1 id="regionTitle">World Atlas</h1>
+              <span id="regionTotalPill" class="county-total-pill">Loading…</span>
+            </div>
+            <p id="regionTagline" class="subtitle">Explore landmarks in 3D terrain &amp; history</p>
+          </div>
+        </div>
+
+        <div id="regionPickerRow" class="county-picker-row">
+          <button id="prevRegionBtn" class="nav-county-btn" title="Previous region">‹</button>
+          <select id="regionSelect" class="county-select" aria-label="Choose country, state, or county"></select>
+          <button id="nextRegionBtn" class="nav-county-btn" title="Next region">›</button>
+        </div>
+
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Search landmarks, countries, eras…"
+            autocomplete="off"
+          />
+        </div>
+
+        <div id="filterPills" class="filter-pills" role="tablist" aria-label="Filter category"></div>
+
+        <div class="notability-bar">
+          <div class="notability-header">
+            <span>Highlight / Tour Mode</span>
+            <div class="sort-toggle" role="group" aria-label="Sort list">
+              <button id="sortChronoBtn" class="sort-chip active" data-sort="chrono" title="Sort sidebar chronologically">Chrono</button>
+              <button id="sortRankBtn" class="sort-chip" data-sort="rank" title="Sort sidebar by notability rank">Ranked</button>
+            </div>
+          </div>
+          <div class="rank-pills" role="radiogroup" aria-label="Show top landmarks">
+            <button class="rank-pill active" data-rank="all" role="radio" aria-checked="true">All</button>
+            <button id="top3UnitBtn" class="rank-pill" data-rank="top3-unit" role="radio" aria-checked="false">Top 3 / country</button>
+            <button class="rank-pill" data-rank="top10" role="radio" aria-checked="false">Top 10</button>
+            <button class="rank-pill" data-rank="top20" role="radio" aria-checked="false">Top 20</button>
+            <button class="rank-pill" data-rank="top50" role="radio" aria-checked="false">Top 50</button>
+          </div>
+        </div>
+
+        <div class="mode-bar">
+          <label class="toggle-label" title="Show only sites standing in the selected timeline year">
+            <input type="checkbox" id="timeMachineToggle" />
+            <span class="toggle-track"></span>
+            <span>Time Machine</span>
+          </label>
+          <span id="visibleCount" class="count-badge">0 sites</span>
+        </div>
+      </header>
+
+      <div id="landmarkList" class="landmark-list" role="list"></div>
+    </aside>
+
+    <!-- Main 3D Map + Controls + Era-Weighted Timeline -->
+    <main class="map-stage">
+      <div id="map" class="map-canvas" aria-label="3D World Landmarks Map"></div>
+
+      <!-- Top Floating Map Bar (Single Row) -->
+      <div class="map-top-bar">
+        <div class="map-style-switcher" role="group" aria-label="Map style">
+          <button class="style-btn active" data-style="dark">Dark</button>
+          <button class="style-btn" data-style="road">Topo</button>
+          <button class="style-btn" data-style="satellite">Satellite</button>
+        </div>
+
+        <div class="map-actions">
+          <button id="allAtlasBtn" class="action-btn" title="Show all regions in the current atlas">
+            All World
+          </button>
+          <button id="regionNamesBtn" class="action-btn" title="Show bold country/state/county names">
+            Country Names
+          </button>
+          <button id="bordersBtn" class="action-btn is-active" title="Toggle dashed borders">
+            Borders
+          </button>
+          <button id="labelsBtn" class="action-btn is-active" title="Toggle landmark labels">
+            Labels
+          </button>
+          <button id="terrainBtn" class="action-btn is-active" title="Toggle 3D terrain elevation">
+            Terrain
+          </button>
+          <button id="toggle3dBtn" class="action-btn is-active" title="Toggle 3D tilt vs 2D Google Maps pan">
+            3D View
+          </button>
+          <button id="orbitBtn" class="action-btn" title="Slowly orbit camera around current view">
+            ⟳ Orbit
+          </button>
+          <button id="fitBtn" class="action-btn" title="Recenter current region">
+            Center
+          </button>
+        </div>
+      </div>
+
+      <!-- Dynamic Legend -->
+      <div id="mapLegend" class="map-legend" aria-label="Map legend"></div>
+
+      <!-- 3D Camera HUD (N on TOP!) -->
+      <div class="camera-hud" aria-label="3D camera controls">
+        <button id="northBtn" class="hud-btn north-btn" title="Compass — click to face North (0°)">
+          <span class="north-label">N</span>
+          <span id="northNeedle" class="north-needle" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20">
+              <polygon points="12,2 16,12 12,10 8,12" fill="#ef4444" />
+              <polygon points="12,22 16,12 12,14 8,12" fill="#94a3b8" />
+            </svg>
+          </span>
+        </button>
+        <div class="hud-divider"></div>
+        <button id="rotateLeftBtn" class="hud-btn" title="Rotate camera left">↺</button>
+        <button id="rotateRightBtn" class="hud-btn" title="Rotate camera right">↻</button>
+        <button id="tiltUpBtn" class="hud-btn" title="Increase 3D tilt">▲</button>
+        <button id="tiltDownBtn" class="hud-btn" title="Decrease 3D tilt">▼</button>
+      </div>
+
+      <div id="mouseHint" class="mouse-hint" aria-hidden="true">
+        3D Mode · Drag: Rotate &amp; Orbit · Right-drag or Shift+drag: Pan · Scroll: Zoom
+      </div>
+
+      <!-- Selected Landmark Detail Card -->
+      <section id="detailCard" class="detail-card hidden" aria-live="polite">
+        <button id="closeDetailBtn" class="close-btn" aria-label="Close details">×</button>
+        <div id="detailContent"></div>
+      </section>
+
+      <!-- Bottom Era-Weighted Chronological Timeline -->
+      <section class="timeline-dock" aria-label="Chronological Timeline">
+        <div class="timeline-header">
+          <div class="timeline-controls">
+            <button id="playPauseBtn" class="play-btn" title="Play chronological history">▶ Play</button>
+            <div class="year-readout">
+              <span id="yearLabel" class="year-value">All Eras</span>
+              <span id="eraLabel" class="era-caption">Drag slider or enable Time Machine to step through history</span>
+            </div>
+          </div>
+
+          <div id="eraChips" class="era-chips"></div>
+        </div>
+
+        <div class="timeline-track-wrap">
+          <div id="timelineMarkers" class="timeline-markers"></div>
+          <input
+            id="eraSlider"
+            class="year-slider"
+            type="range"
+            min="0"
+            max="1000"
+            value="1000"
+            step="1"
+            aria-label="Chronological timeline"
+          />
+          <div id="timelineTicks" class="timeline-ticks"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="{{ url_for('static', filename='app.js') }}?v=3"></script>
+</body>
+</html>

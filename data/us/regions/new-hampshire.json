@@ -1,0 +1,151 @@
+{
+  "slug": "new-hampshire",
+  "name": "New Hampshire",
+  "nation": "Northeast",
+  "tagline": "Northeast USA · 5 Notable Landmarks",
+  "description": "Explore 5 landmarks across New Hampshire, United States, in 3D.",
+  "bbox": [
+    -72.5442,
+    42.6963,
+    -70.7039,
+    45.3033
+  ],
+  "camera": {
+    "center": [
+      -71.6241,
+      43.9998
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Pre-Columbian & Indigenous",
+      "start": -3000,
+      "end": 1492,
+      "label": "Pre-1492",
+      "summary": "Ancestral cliff dwellings, earthen mounds, petroglyphs, and Indigenous heritage sites."
+    },
+    {
+      "id": "colonial",
+      "name": "Colonial & Founding",
+      "start": 1493,
+      "end": 1800,
+      "label": "1493–1800",
+      "summary": "Spanish missions, colonial forts, Revolutionary War sites, and early civic landmarks."
+    },
+    {
+      "id": "frontier",
+      "name": "19th Century & Frontier",
+      "start": 1801,
+      "end": 1900,
+      "label": "1801–1900",
+      "summary": "Civil War battlefields, pioneering suspension bridges, lighthouses, and national monuments."
+    },
+    {
+      "id": "industrial",
+      "name": "Early 20th Century",
+      "start": 1901,
+      "end": 1959,
+      "label": "1901–1959",
+      "summary": "Art Deco skyscrapers, iconic dams, golden-age bridges, and national park lodges."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Parks",
+      "start": 1960,
+      "end": 2026,
+      "label": "1960–Present",
+      "summary": "Space-age icons, contemporary towers, museums, and America's great natural landscapes."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "us-new-hampshire-mount-washington-hotel",
+      "name": "Mount Washington Hotel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 44.25762,
+      "lng": -71.44022,
+      "location": "New Hampshire, USA",
+      "condition": "Hotel in Bretton Woods, New Hampshire, USA",
+      "summary": "Mount Washington Hotel — Hotel in Bretton Woods, New Hampshire, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Washington_Hotel",
+      "notability": 7
+    },
+    {
+      "id": "us-new-hampshire-mount-monadnock",
+      "name": "Mount Monadnock",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 42.86083,
+      "lng": -72.10806,
+      "location": "New Hampshire, USA",
+      "condition": "Mountain in New Hampshire, USA",
+      "summary": "Mount Monadnock — Mountain in New Hampshire, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Monadnock",
+      "notability": 19
+    },
+    {
+      "id": "us-new-hampshire-mount-washington",
+      "name": "Mount Washington",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 44.27083,
+      "lng": -71.30348,
+      "location": "New Hampshire, USA",
+      "condition": "Highest mountain in the U.S. state of New Hampshire",
+      "summary": "Mount Washington — Highest mountain in the U.S. state of New Hampshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Washington",
+      "notability": 33
+    },
+    {
+      "id": "us-new-hampshire-uss-albacore",
+      "name": "USS Albacore",
+      "built": 1953,
+      "yearDisplay": "1953",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.08237,
+      "lng": -70.76674,
+      "location": "New Hampshire, USA",
+      "condition": "1953 research submarine",
+      "summary": "USS Albacore — 1953 research submarine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Albacore_(AGSS-569)",
+      "notability": 15
+    },
+    {
+      "id": "us-new-hampshire-saint-gaudens-national-historical-park",
+      "name": "Saint-Gaudens National Historical Park",
+      "built": 1977,
+      "yearDisplay": "1977",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 43.50083,
+      "lng": -72.36806,
+      "location": "New Hampshire, USA",
+      "condition": "House and garden of American sculptor Augustus Saint-Gaudens in Cornish City, Sullivan County, New Hampshire, United States",
+      "summary": "Saint-Gaudens National Historical Park — House and garden of American sculptor Augustus Saint-Gaudens in Cornish City, Sullivan County, New Hampshire, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint-Gaudens_National_Historical_Park",
+      "notability": 6
+    }
+  ]
+}

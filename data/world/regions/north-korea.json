@@ -1,0 +1,168 @@
+{
+  "slug": "north-korea",
+  "name": "North Korea",
+  "nation": "Asia",
+  "tagline": "Asia · 6 Notable Landmarks",
+  "description": "Explore 6 iconic landmarks in North Korea (Asia) in 3D.",
+  "bbox": [
+    124.3486,
+    37.7248,
+    130.6873,
+    42.9742
+  ],
+  "camera": {
+    "center": [
+      127.5179,
+      40.3495
+    ],
+    "zoom": 6.2,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-north-korea-goguryeo-tombs",
+      "name": "Goguryeo tombs",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 38.86306,
+      "lng": 125.415,
+      "location": "North Korea, Asia",
+      "condition": "Building complex in North Korea",
+      "summary": "Goguryeo tombs — Building complex in North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Goguryeo_tombs",
+      "notability": 38
+    },
+    {
+      "id": "w-north-korea-historic-monuments-and-sites-in-kaeson",
+      "name": "Historic Monuments and Sites in Kaesong",
+      "built": -800,
+      "yearDisplay": "Ancient",
+      "ruinedYear": null,
+      "status": "ancient",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 37.98167,
+      "lng": 126.50806,
+      "location": "North Korea, Asia",
+      "condition": "World Heritage site in North Korea",
+      "summary": "Historic Monuments and Sites in Kaesong — World Heritage site in North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Monuments_and_Sites_in_Kaesong",
+      "notability": 14
+    },
+    {
+      "id": "w-north-korea-ryugyong-hotel",
+      "name": "Ryugyong Hotel",
+      "built": 1890,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 39.03667,
+      "lng": 125.73083,
+      "location": "North Korea, Asia",
+      "condition": "Unfinished pyramid-shaped skyscraper in North Korea",
+      "summary": "Ryugyong Hotel — Unfinished pyramid-shaped skyscraper in North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ryugyong_Hotel",
+      "notability": 58
+    },
+    {
+      "id": "w-north-korea-mount-kumgang",
+      "name": "Mount Kumgang",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "natural",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.65676,
+      "lng": 128.1049,
+      "location": "North Korea, Asia",
+      "condition": "Mountain range in North Korea",
+      "summary": "Mount Kumgang — Mountain range in North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Kumgang",
+      "notability": 41
+    },
+    {
+      "id": "w-north-korea-kumsusan-palace-of-the-sun",
+      "name": "Kumsusan Palace of the Sun",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 39.06327,
+      "lng": 125.78905,
+      "location": "North Korea, Asia",
+      "condition": "Mausoleum in Pyongyang, North Korea, containing the enbalmed bodies of Kim Il-sung and Kim Jong-il",
+      "summary": "Kumsusan Palace of the Sun — Mausoleum in Pyongyang, North Korea, containing the enbalmed bodies of Kim Il-sung and Kim Jong-il.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kumsusan_Palace_of_the_Sun",
+      "notability": 36
+    },
+    {
+      "id": "w-north-korea-arch-of-reunification",
+      "name": "Arch of Reunification",
+      "built": 2001,
+      "yearDisplay": "2001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 38.96453,
+      "lng": 125.71582,
+      "location": "North Korea, Asia",
+      "condition": "Pyongyang Monument",
+      "summary": "Arch of Reunification — Pyongyang Monument.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arch_of_Reunification",
+      "notability": 30
+    }
+  ]
+}
