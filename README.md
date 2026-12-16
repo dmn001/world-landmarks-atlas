@@ -55,6 +55,14 @@ python -m unittest discover -s tests -v
 └── tests/test_app.py          # Automated Flask API tests
 ```
 
+## Data Sources & Attribution
+
+- **World borders:** [Natural Earth](https://www.naturalearthdata.com/) (`ne_50m_admin_0_countries`, Public Domain)
+- **US state borders:** [PublicaMundi/MappingAPI](https://github.com/PublicaMundi/MappingAPI) (derived from US Census Bureau TIGER/Line, Public Domain / MIT)
+- **UK county borders:** Derived from OS OpenData & ONS Open Geography via `evansd/uk-ceremonial-counties` and `martinjc/UK-GeoJSON`, licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). *Contains OS data © Crown copyright and database right.*
+- **Landmarks metadata & summaries:** [Wikidata](https://www.wikidata.org/) (CC0) and [Wikipedia](https://www.wikipedia.org/) (CC BY-SA 4.0)
+- **Base map tiles & 3D terrain:** [MapLibre GL JS](https://maplibre.org/), OpenFreeMap / OpenStreetMap contributors, and AWS Terrain Tiles
+
 ## License
 
 This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** — see [LICENSE](LICENSE) for details.
