@@ -2225,6 +2225,28 @@
     }
   }
 
+  function flyToTourStop(item) {
+    if (!mlMap) return;
+    const isOverview = Boolean(state.region && state.region.isOverview);
+    let targetZoom;
+    if (state.atlas === "vegas") {
+      targetZoom = 15.4;
+    } else if (isOverview) {
+      targetZoom = state.atlas === "uk" ? 8.2 : state.atlas === "us" ? 6.6 : 5.6;
+    } else {
+      targetZoom = state.atlas === "uk" ? 9.6 : state.atlas === "us" ? 7.8 : 7.2;
+    }
+    mlMap.flyTo({
+      center: [item.lng, item.lat],
+      zoom: targetZoom,
+      pitch: state.is3D ? Math.max(42, mlMap.getPitch()) : 0,
+      bearing: state.is3D ? mlMap.getBearing() : 0,
+      duration: 2800,
+      curve: 1.15,
+      essential: true,
+    });
+  }
+
   function advanceTourStep() {
     if (!tourActive || !tourStops.length) {
       stopTour();
@@ -2239,8 +2261,9 @@
     if (tourBtn) {
       tourBtn.textContent = `■ Tour (${tourIdx}/${tourStops.length})`;
     }
-    selectLandmark(item.id, true);
-    tourTimer = setTimeout(advanceTourStep, 5500);
+    selectLandmark(item.id, false);
+    flyToTourStop(item);
+    tourTimer = setTimeout(advanceTourStep, 7000);
   }
 
   function startTour() {
