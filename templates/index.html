@@ -18,7 +18,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=9" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=11" />
 </head>
 <body>
   <div class="app-shell">
@@ -172,15 +172,17 @@
 
       <!-- Bottom Dock: Switchable Thumbnails Strip / Chronological Timeline -->
       <section class="timeline-dock" aria-label="Landmarks Strip and Timeline">
-        <div class="dock-top-bar">
+        <div class="dock-side-rail">
           <div class="dock-tabs" role="tablist" aria-label="Bottom panel view">
             <button class="dock-tab active" data-dock-tab="thumbnails" role="tab" aria-selected="true">Thumbnails</button>
             <button class="dock-tab" data-dock-tab="timeline" role="tab" aria-selected="false">Timeline</button>
           </div>
           <div id="thumbControls" class="thumb-controls">
+            <div class="thumb-nav-row">
+              <button id="thumbPrevBtn" class="thumb-nav-btn" title="Scroll left" aria-label="Scroll thumbnails left">‹</button>
+              <button id="thumbNextBtn" class="thumb-nav-btn" title="Scroll right" aria-label="Scroll thumbnails right">›</button>
+            </div>
             <span id="thumbCountLabel" class="thumb-count-label"></span>
-            <button id="thumbPrevBtn" class="thumb-nav-btn" title="Scroll left" aria-label="Scroll thumbnails left">‹</button>
-            <button id="thumbNextBtn" class="thumb-nav-btn" title="Scroll right" aria-label="Scroll thumbnails right">›</button>
           </div>
         </div>
 

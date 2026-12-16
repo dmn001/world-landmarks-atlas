@@ -565,7 +565,7 @@ html, body {
 .mouse-hint {
   position: absolute;
   left: 14px;
-  bottom: 162px;
+  bottom: 186px;
   z-index: 480;
   padding: 5px 10px;
   border-radius: 8px;
@@ -682,10 +682,14 @@ html, body {
   position: absolute;
   left: 14px; right: 14px; bottom: 14px;
   z-index: 500;
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
   background: var(--bg-panel);
   border: 1px solid var(--border);
+  border-top: none;
   border-radius: var(--radius);
-  padding: 11px 15px 9px;
+  padding: 6px 10px;
   box-shadow: var(--shadow);
   backdrop-filter: blur(14px);
 }
@@ -904,24 +908,27 @@ html, body {
   background: linear-gradient(135deg, #ef4444, #dc2626) !important;
 }
 
-/* Bottom Dock Tabs + Scrollable Numbered Thumbnail Strip */
-.dock-top-bar {
+/* Bottom Dock Vertical Left Rail + Scrollable Numbered Thumbnail Strip */
+.dock-side-rail {
+  flex: 0 0 auto;
   display: flex;
-  align-items: center;
+  flex-direction: column;
   justify-content: space-between;
-  gap: 8px;
-  margin-bottom: 8px;
+  gap: 6px;
+  padding-right: 10px;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
 }
 .dock-tabs {
-  display: inline-flex;
-  gap: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
   padding: 2px;
   border-radius: 8px;
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.09);
 }
 .dock-tab {
-  padding: 3px 10px;
+  padding: 5px 10px;
   border-radius: 6px;
   border: none;
   background: transparent;
@@ -929,6 +936,8 @@ html, body {
   font-size: 0.72rem;
   font-weight: 700;
   cursor: pointer;
+  text-align: left;
+  white-space: nowrap;
   transition: all 0.14s ease;
 }
 .dock-tab:hover { color: var(--text-main); }
@@ -936,18 +945,34 @@ html, body {
   background: var(--accent-soft);
   color: var(--accent);
 }
+.dock-panel {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
 .dock-panel.hidden { display: none; }
 
 .thumb-controls {
   display: flex;
-  align-items: center;
-  gap: 6px;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
 }
 .thumb-controls.hidden { display: none; }
+.thumb-nav-row {
+  display: flex;
+  gap: 4px;
+}
+.thumb-nav-row .thumb-nav-btn {
+  flex: 1;
+}
 .thumb-count-label {
-  font-size: 0.7rem;
+  font-size: 0.64rem;
   color: var(--text-muted);
-  margin-right: 4px;
+  text-align: center;
+  white-space: nowrap;
 }
 .thumb-nav-btn {
   width: 24px;
@@ -984,7 +1009,7 @@ html, body {
   border-radius: 999px;
 }
 .thumb-card {
-  flex: 0 0 144px;
+  flex: 0 0 173px;
   display: flex;
   flex-direction: column;
   background: rgba(10, 17, 24, 0.85);
@@ -1008,7 +1033,7 @@ html, body {
 .thumb-img-wrap {
   position: relative;
   width: 100%;
-  height: 70px;
+  height: 84px;
   background: linear-gradient(135deg, #121e2a, #1a2c3d);
   overflow: hidden;
   display: grid;
