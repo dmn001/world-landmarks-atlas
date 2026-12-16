@@ -55,6 +55,7 @@
     timelineStops: [],
     filter: saved.filter || "all",
     eraFilter: saved.eraFilter || "all",
+    dockTab: saved.dockTab === "timeline" ? "timeline" : "thumbnails",
     rankMode: VALID_RANK_MODES.includes(saved.rankMode) ? saved.rankMode : "all",
     sortMode: saved.sortMode === "rank" ? "rank" : "chrono",
     search: "",
@@ -147,6 +148,7 @@
         eraFilter: state.eraFilter,
         rankMode: state.rankMode,
         sortMode: state.sortMode,
+        dockTab: state.dockTab,
         timeMachine: state.timeMachine,
         sliderPos: state.sliderPos,
         camera: mlMap
@@ -1746,6 +1748,7 @@
     savePrefs();
     const item = state.landmarks.find((x) => x.id === id);
     updateSelectionVisualsOnly();
+    syncThumbStripSelection();
     scheduleLabelLayout();
     renderDetailCard();
     if (item && shouldFly) flyToLandmark(item);
@@ -1754,6 +1757,7 @@
   function renderAll() {
     const visible = getFilteredLandmarks();
     renderLandmarkList(visible);
+    renderThumbStrip(visible);
     renderMapMarkers(visible);
     renderEraChips();
     renderTimelineTicksAndDots();
@@ -2297,6 +2301,163 @@
       if (tourActive) stopTour();
     }, { passive: true });
   });
+
+  /* ---------------- BOTTOM DOCK TABS & SCROLLABLE THUMBNAILS ---------------- */
+  const dockPanelThumbnails = document.getElementById("dockPanelThumbnails");
+  const dockPanelTimeline = document.getElementById("dockPanelTimeline");
+  const thumbControlsEl = document.getElementById("thumbControls");
+  const thumbCountLabel = document.getElementById("thumbCountLabel");
+  const thumbStripEl = document.getElementById("thumbStrip");
+  const thumbPrevBtn = document.getElementById("thumbPrevBtn");
+  const thumbNextBtn = document.getElementById("thumbNextBtn");
+  let thumbObserver = null;
+
+  function applyDockTab() {
+    const isThumbs = state.dockTab === "thumbnails";
+    if (dockPanelThumbnails) dockPanelThumbnails.classList.toggle("hidden", !isThumbs);
+    if (dockPanelTimeline) dockPanelTimeline.classList.toggle("hidden", isThumbs);
+    if (thumbControlsEl) thumbControlsEl.classList.toggle("hidden", !isThumbs);
+    document.querySelectorAll(".dock-tab").forEach((btn) => {
+      const active = btn.dataset.dockTab === state.dockTab;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-selected", String(active));
+    });
+  }
+
+  document.querySelectorAll(".dock-tab").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.dockTab = btn.dataset.dockTab === "timeline" ? "timeline" : "thumbnails";
+      applyDockTab();
+      savePrefs();
+      if (state.dockTab === "thumbnails") {
+        renderThumbStrip(getFilteredLandmarks());
+      }
+    });
+  });
+
+  if (thumbPrevBtn && thumbStripEl) {
+    thumbPrevBtn.addEventListener("click", () => {
+      thumbStripEl.scrollBy({ left: -460, behavior: "smooth" });
+    });
+  }
+  if (thumbNextBtn && thumbStripEl) {
+    thumbNextBtn.addEventListener("click", () => {
+      thumbStripEl.scrollBy({ left: 460, behavior: "smooth" });
+    });
+  }
+  if (thumbStripEl) {
+    thumbStripEl.addEventListener(
+      "wheel",
+      (e) => {
+        if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+          e.preventDefault();
+          thumbStripEl.scrollLeft += e.deltaY;
+        }
+      },
+      { passive: false }
+    );
+  }
+
+  function loadThumbForCard(cardEl, item) {
+    const wrap = cardEl.querySelector(".thumb-img-wrap");
+    const img = cardEl.querySelector(".thumb-img");
+    if (!wrap || !img || cardEl.dataset.thumbLoaded === "1") return;
+    cardEl.dataset.thumbLoaded = "1";
+    fetchWikiImage(item).then((res) => {
+      if (res && res.img && cardEl.isConnected) {
+        img.onload = () => wrap.classList.add("loaded");
+        img.src = res.img;
+      }
+    });
+  }
+
+  function renderThumbStrip(visible) {
+    if (!thumbStripEl) return;
+    if (thumbObserver) {
+      thumbObserver.disconnect();
+      thumbObserver = null;
+    }
+
+    const slice = visible.slice(0, 100);
+    if (thumbCountLabel) {
+      thumbCountLabel.textContent =
+        visible.length > slice.length
+          ? `Showing ${slice.length} of ${visible.length.toLocaleString()}`
+          : `${visible.length.toLocaleString()} site${visible.length === 1 ? "" : "s"}`;
+    }
+
+    if (!slice.length) {
+      thumbStripEl.innerHTML = `<div class="empty-state" style="padding:18px 8px;">No landmarks match the current filter.</div>`;
+      return;
+    }
+
+    const itemById = new Map();
+    thumbStripEl.innerHTML = slice
+      .map((item, idx) => {
+        itemById.set(item.id, item);
+        const num = idx + 1;
+        const selectedCls = item.id === state.selectedId ? "selected" : "";
+        const topCls = num <= 3 ? "top-three" : "";
+        const sub =
+          state.region && state.region.isOverview && item.regionName
+            ? `${item.regionName} · ${item.yearDisplay}`
+            : item.yearDisplay;
+        return `
+          <button type="button" class="thumb-card ${selectedCls}" data-id="${item.id}" role="listitem" title="${escapeHtml(item.name)}">
+            <div class="thumb-img-wrap">
+              <img class="thumb-img" alt="${escapeHtml(item.name)}" loading="lazy" />
+              <span class="thumb-fallback-dot" style="background:${markerColor(item)}"></span>
+              <span class="thumb-rank-badge ${topCls}">#${num}</span>
+            </div>
+            <div class="thumb-body">
+              <span class="thumb-title">${escapeHtml(item.name)}</span>
+              <span class="thumb-meta">${escapeHtml(sub)}</span>
+            </div>
+          </button>
+        `;
+      })
+      .join("");
+
+    const cards = thumbStripEl.querySelectorAll(".thumb-card");
+    if ("IntersectionObserver" in window) {
+      thumbObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const el = entry.target;
+              const it = itemById.get(el.dataset.id);
+              if (it) loadThumbForCard(el, it);
+              if (thumbObserver) thumbObserver.unobserve(el);
+            }
+          });
+        },
+        { root: thumbStripEl, rootMargin: "240px" }
+      );
+    }
+
+    cards.forEach((card) => {
+      const it = itemById.get(card.dataset.id);
+      if (thumbObserver) thumbObserver.observe(card);
+      else if (it) loadThumbForCard(card, it);
+
+      card.addEventListener("mouseenter", () => previewLandmark(card.dataset.id));
+      card.addEventListener("mouseleave", cancelHoverPreview);
+      card.addEventListener("click", () => selectLandmark(card.dataset.id, true));
+    });
+  }
+
+  function syncThumbStripSelection() {
+    if (!thumbStripEl) return;
+    thumbStripEl.querySelectorAll(".thumb-card").forEach((el) => {
+      const isSel = el.dataset.id === state.selectedId;
+      el.classList.toggle("selected", isSel);
+      if (isSel && state.dockTab === "thumbnails") {
+        el.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      }
+    });
+  }
+
+  applyDockTab();
 
   /* ---------------- BOOTSTRAP ---------------- */
   switchAtlas(state.atlas, null, true);

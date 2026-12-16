@@ -18,7 +18,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=7" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=8" />
 </head>
 <body>
   <div class="app-shell">
@@ -170,38 +170,56 @@
         <div id="detailContent"></div>
       </section>
 
-      <!-- Bottom Era-Weighted Chronological Timeline -->
-      <section class="timeline-dock" aria-label="Chronological Timeline">
-        <div class="timeline-header">
-          <div class="timeline-controls">
-            <button id="playPauseBtn" class="play-btn" title="Play chronological history">▶ Play</button>
-            <div class="year-readout">
-              <span id="yearLabel" class="year-value">All Eras</span>
-              <span id="eraLabel" class="era-caption">Drag slider or enable Time Machine to step through history</span>
-            </div>
+      <!-- Bottom Dock: Switchable Thumbnails Strip / Chronological Timeline -->
+      <section class="timeline-dock" aria-label="Landmarks Strip and Timeline">
+        <div class="dock-top-bar">
+          <div class="dock-tabs" role="tablist" aria-label="Bottom panel view">
+            <button class="dock-tab active" data-dock-tab="thumbnails" role="tab" aria-selected="true">Thumbnails</button>
+            <button class="dock-tab" data-dock-tab="timeline" role="tab" aria-selected="false">Timeline</button>
           </div>
-
-          <div id="eraChips" class="era-chips"></div>
+          <div id="thumbControls" class="thumb-controls">
+            <span id="thumbCountLabel" class="thumb-count-label"></span>
+            <button id="thumbPrevBtn" class="thumb-nav-btn" title="Scroll left" aria-label="Scroll thumbnails left">‹</button>
+            <button id="thumbNextBtn" class="thumb-nav-btn" title="Scroll right" aria-label="Scroll thumbnails right">›</button>
+          </div>
         </div>
 
-        <div class="timeline-track-wrap">
-          <div id="timelineMarkers" class="timeline-markers"></div>
-          <input
-            id="eraSlider"
-            class="year-slider"
-            type="range"
-            min="0"
-            max="1000"
-            value="1000"
-            step="1"
-            aria-label="Chronological timeline"
-          />
-          <div id="timelineTicks" class="timeline-ticks"></div>
+        <div id="dockPanelThumbnails" class="dock-panel">
+          <div id="thumbStrip" class="thumb-strip" role="list"></div>
+        </div>
+
+        <div id="dockPanelTimeline" class="dock-panel hidden">
+          <div class="timeline-header">
+            <div class="timeline-controls">
+              <button id="playPauseBtn" class="play-btn" title="Play chronological history">▶ Play</button>
+              <div class="year-readout">
+                <span id="yearLabel" class="year-value">All Eras</span>
+                <span id="eraLabel" class="era-caption">Drag slider or enable Time Machine to step through history</span>
+              </div>
+            </div>
+
+            <div id="eraChips" class="era-chips"></div>
+          </div>
+
+          <div class="timeline-track-wrap">
+            <div id="timelineMarkers" class="timeline-markers"></div>
+            <input
+              id="eraSlider"
+              class="year-slider"
+              type="range"
+              min="0"
+              max="1000"
+              value="1000"
+              step="1"
+              aria-label="Chronological timeline"
+            />
+            <div id="timelineTicks" class="timeline-ticks"></div>
+          </div>
         </div>
       </section>
     </main>
   </div>
 
-  <script src="{{ url_for('static', filename='app.js') }}?v=14"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=15"></script>
 </body>
 </html>
