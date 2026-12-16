@@ -1441,7 +1441,14 @@
     eraChipsEl.querySelectorAll(".era-chip").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.eraFilter = btn.dataset.era;
-        if (state.eraFilter !== "all" && state.timeMachine) {
+        if (state.eraFilter === "all") {
+          if (state.playing) setPlaying(false);
+          state.timeMachine = false;
+          timeMachineToggle.checked = false;
+          state.sliderPos = 1000;
+          state.year = posToYear(1000);
+          eraSlider.value = 1000;
+        } else if (state.timeMachine) {
           const era = state.eras.find((e) => e.id === state.eraFilter);
           if (era) {
             state.year = era.end;
