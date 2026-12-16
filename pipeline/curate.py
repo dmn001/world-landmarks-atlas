@@ -1,0 +1,313 @@
+"""Rapidly iterate on category mapping, heritage boosts, ~150m spatial dedup, and per-country Top N rankings.
+
+Reads purely from the local SQLite store created by `ingest_wikidata.py` (and optional `join_pageviews.py`).
+Supports two modes:
+  - `travel`:     Visitable discovery mode — filters out non-ruin demolished items (P576),
+                  weights pageviews + heritage + sitelinks.
+  - `historical`: Educational atlas mode — preserves demolished items with `ruinedYear` for the Time Machine,
+                  weights sitelinks + heritage + historical depth.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import math
+import sqlite3
+from collections import defaultdict
+from dataclasses import asdict, dataclass
+from pathlib import Path
+
+from .config import (
+    CATEGORY_PRIORITY,
+    DEFAULT_DEDUP_METERS,
+    DEFAULT_HERITAGE_BOOST,
+    HERITAGE_BOOSTS,
+    P31_CATEGORY_MAP,
+)
+
+EARTH_RADIUS_M = 6_371_000.0
+
+
+@dataclass
+class CuratedLandmark:
+    qid: str
+    name: str
+    description: str
+    enwiki_title: str
+    wikipedia_url: str
+    country_qid: str
+    lat: float
+    lng: float
+    category: str
+    built: int | None
+    demolished: int | None
+    status: str
+    is_ruin: bool
+    is_unesco: bool
+    sitelinks: int
+    pageviews: int
+    heritage_boost: float
+    score: float
+    rank_in_country: int = 0
+    merged_qids: list[str] | None = None
+
+
+def haversine_meters(lat1: float, lng1: float, lat2: float, lng2: float) -> float:
+    phi1 = math.radians(lat1)
+    phi2 = math.radians(lat2)
+    dphi = math.radians(lat2 - lat1)
+    dlambda = math.radians(lng2 - lng1)
+    a = math.sin(dphi / 2.0) ** 2 + math.cos(phi1) * math.cos(phi2) * math.sin(dlambda / 2.0) ** 2
+    return 2.0 * EARTH_RADIUS_M * math.atan2(math.sqrt(a), math.sqrt(max(0.0, 1.0 - a)))
+
+
+def map_category(p31_qids: list[str], p1435_qids: list[str]) -> str | None:
+    matched = {P31_CATEGORY_MAP[q] for q in p31_qids if q in P31_CATEGORY_MAP}
+    for cat in CATEGORY_PRIORITY:
+        if cat in matched:
+            return cat
+    if "Q9259" in p1435_qids:
+        return "ancient"
+    return None
+
+
+def compute_heritage_boost(p1435_qids: list[str]) -> float:
+    if not p1435_qids:
+        return 0.0
+    best = 0.0
+    for q in p1435_qids:
+        best = max(best, HERITAGE_BOOSTS.get(q, DEFAULT_HERITAGE_BOOST))
+    return best
+
+
+def score_landmark(
+    sitelinks: int,
+    pageviews: int,
+    heritage_boost: float,
+    inception_year: int | None,
+    mode: str,
+) -> float:
+    pv_term = math.log10(pageviews + 1) * (10.0 if mode == "travel" else 4.0)
+    age_bonus = 0.0
+    if mode == "historical" and inception_year is not None:
+        if inception_year <= 500:
+            age_bonus = 8.0
+        elif inception_year <= 1500:
+            age_bonus = 5.0
+        elif inception_year <= 1800:
+            age_bonus = 2.5
+    sitelink_weight = 1.0 if mode == "travel" else 1.25
+    return round(sitelinks * sitelink_weight + heritage_boost + pv_term + age_bonus, 3)
+
+
+def deduplicate_nearby(
+    candidates: list[CuratedLandmark],
+    radius_meters: float = DEFAULT_DEDUP_METERS,
+) -> list[CuratedLandmark]:
+    """Greedy spatial clustering: highest-scoring landmark absorbs nearby sub-entities within `radius_meters`."""
+    if radius_meters <= 0:
+        return candidates
+
+    # Grid cell size in degrees (~radius_meters at equator; check 3x3 neighbor cells)
+    cell_deg = max(radius_meters / 111_000.0, 1e-4)
+    grid: dict[tuple[int, int], list[CuratedLandmark]] = defaultdict(list)
+    kept: list[CuratedLandmark] = []
+
+    ordered = sorted(candidates, key=lambda x: (-x.score, -x.sitelinks, x.name))
+    for item in ordered:
+        cx = int(math.floor(item.lat / cell_deg))
+        cy = int(math.floor(item.lng / cell_deg))
+        duplicate_of: CuratedLandmark | None = None
+
+        for dx in (-1, 0, 1):
+            for dy in (-1, 0, 1):
+                for existing in grid.get((cx + dx, cy + dy), ()):
+                    if haversine_meters(item.lat, item.lng, existing.lat, existing.lng) <= radius_meters:
+                        duplicate_of = existing
+                        break
+                if duplicate_of is not None:
+                    break
+            if duplicate_of is not None:
+                break
+
+        if duplicate_of is not None:
+            if duplicate_of.merged_qids is None:
+                duplicate_of.merged_qids = []
+            duplicate_of.merged_qids.append(item.qid)
+        else:
+            kept.append(item)
+            grid[(cx, cy)].append(item)
+
+    return kept
+
+
+def curate_from_db(
+    db_path: Path,
+    mode: str = "travel",
+    top_n_per_country: int = 20,
+    dedup_meters: float = DEFAULT_DEDUP_METERS,
+    min_sitelinks: int = 2,
+    country_filter: set[str] | None = None,
+) -> dict[str, list[CuratedLandmark]]:
+    if mode not in ("travel", "historical"):
+        raise ValueError(f"Unsupported mode: {mode!r} (expected 'travel' or 'historical')")
+
+    conn = sqlite3.connect(str(db_path))
+    try:
+        rows = conn.execute(
+            """
+            SELECT e.qid, e.label, e.description, e.enwiki_title, e.sitelinks,
+                   e.lat, e.lng, e.country_qid, e.inception_year, e.demolished_year,
+                   e.is_ruin, e.p31_qids, e.p1435_qids, COALESCE(p.views, 0)
+            FROM entities e
+            LEFT JOIN pageviews p ON p.enwiki_title = e.enwiki_title
+            WHERE e.sitelinks >= ?
+            """,
+            (min_sitelinks,),
+        ).fetchall()
+    finally:
+        conn.close()
+
+    by_country: dict[str, list[CuratedLandmark]] = defaultdict(list)
+
+    for row in rows:
+        (
+            qid,
+            label,
+            desc,
+            enwiki_title,
+            sitelinks,
+            lat,
+            lng,
+            country_qid,
+            inception,
+            demolished,
+            is_ruin_int,
+            p31_csv,
+            p1435_csv,
+            views,
+        ) = row
+
+        if not country_qid:
+            continue
+        if country_filter and country_qid not in country_filter:
+            continue
+
+        p31_list = [q for q in p31_csv.split(",") if q]
+        p1435_list = [q for q in p1435_csv.split(",") if q]
+        category = map_category(p31_list, p1435_list)
+        if category is None:
+            continue
+
+        is_ruin = bool(is_ruin_int)
+        is_demolished = demolished is not None
+
+        # Travel / discovery mode filters out non-ruin demolished items (P576)
+        if mode == "travel" and is_demolished and not is_ruin:
+            continue
+
+        if is_ruin or is_demolished:
+            status = "ruined"
+        else:
+            status = "standing"
+
+        heritage_boost = compute_heritage_boost(p1435_list)
+        score = score_landmark(sitelinks, views, heritage_boost, inception, mode)
+        wiki_url = f"https://en.wikipedia.org/wiki/{enwiki_title.replace(' ', '_')}" if enwiki_title else ""
+
+        by_country[country_qid].append(
+            CuratedLandmark(
+                qid=qid,
+                name=label,
+                description=desc,
+                enwiki_title=enwiki_title,
+                wikipedia_url=wiki_url,
+                country_qid=country_qid,
+                lat=lat,
+                lng=lng,
+                category=category,
+                built=inception,
+                demolished=demolished,
+                status=status,
+                is_ruin=is_ruin,
+                is_unesco="Q9259" in p1435_list,
+                sitelinks=sitelinks,
+                pageviews=views,
+                heritage_boost=heritage_boost,
+                score=score,
+            )
+        )
+
+    ranked_by_country: dict[str, list[CuratedLandmark]] = {}
+    for country_qid, items in sorted(by_country.items()):
+        deduped = deduplicate_nearby(items, radius_meters=dedup_meters)
+        top_items = deduped[:top_n_per_country] if top_n_per_country > 0 else deduped
+        for idx, item in enumerate(top_items, start=1):
+            item.rank_in_country = idx
+        ranked_by_country[country_qid] = top_items
+
+    return ranked_by_country
+
+
+def write_parquet_if_available(records: list[dict], parquet_path: Path) -> None:
+    try:
+        import pyarrow as pa
+        import pyarrow.parquet as pq
+    except ImportError as exc:
+        raise RuntimeError("Parquet export requires `pyarrow` (`pip install pyarrow`).") from exc
+
+    parquet_path.parent.mkdir(parents=True, exist_ok=True)
+    table = pa.Table.from_pylist(records)
+    pq.write_table(table, str(parquet_path))
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Curate and rank per-country landmarks from the offline SQLite store.")
+    parser.add_argument("--db", type=Path, required=True, help="Path to SQLite database")
+    parser.add_argument("--mode", choices=["travel", "historical"], default="travel", help="Ranking mode")
+    parser.add_argument("--top-n", type=int, default=20, help="Top N landmarks per country (default: 20)")
+    parser.add_argument("--dedup-meters", type=float, default=DEFAULT_DEDUP_METERS, help="Spatial dedup radius in meters")
+    parser.add_argument("--min-sitelinks", type=int, default=2, help="Minimum sitelinks threshold")
+    parser.add_argument("--countries", nargs="*", help="Optional list of Wikidata country QIDs (e.g. Q145 Q30)")
+    parser.add_argument("--out-json", type=Path, help="Output JSON file path")
+    parser.add_argument("--out-parquet", type=Path, help="Optional Parquet output path (requires pyarrow)")
+    args = parser.parse_args()
+
+    country_filter = set(args.countries) if args.countries else None
+    ranked = curate_from_db(
+        db_path=args.db,
+        mode=args.mode,
+        top_n_per_country=args.top_n,
+        dedup_meters=args.dedup_meters,
+        min_sitelinks=args.min_sitelinks,
+        country_filter=country_filter,
+    )
+
+    flat_records = [asdict(item) for items in ranked.values() for item in items]
+    total_merged = sum(len(item.merged_qids or []) for items in ranked.values() for item in items)
+    print(
+        f"[{args.mode}] Curated {len(flat_records):,} landmarks across {len(ranked):,} countries "
+        f"(deduped {total_merged:,} nearby sub-entities within {args.dedup_meters:.0f}m)."
+    )
+
+    if args.out_json:
+        args.out_json.parent.mkdir(parents=True, exist_ok=True)
+        payload = {
+            "mode": args.mode,
+            "topNPerCountry": args.top_n,
+            "dedupMeters": args.dedup_meters,
+            "countryCount": len(ranked),
+            "totalLandmarks": len(flat_records),
+            "countries": {k: [asdict(x) for x in v] for k, v in ranked.items()},
+        }
+        args.out_json.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(f"Wrote JSON output to {args.out_json}")
+
+    if args.out_parquet:
+        write_parquet_if_available(flat_records, args.out_parquet)
+        print(f"Wrote Parquet output to {args.out_parquet}")
+
+
+if __name__ == "__main__":
+    main()
