@@ -1813,7 +1813,7 @@
     }
 
     const [meta] = await Promise.all([
-      fetch(`/api/atlas/${encodeURIComponent(atlas)}/meta`).then((r) => r.json()),
+      fetch(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=2`).then((r) => r.json()),
       ensureAtlasBordersLoaded(atlas),
     ]);
 
@@ -1860,7 +1860,7 @@
   async function loadRegion(slug, opts = {}) {
     const isInitialLoad = Boolean(opts.isInitialLoad);
     const keepCamera = Boolean(opts.keepCamera);
-    const data = await fetch(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}`).then((r) =>
+    const data = await fetch(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=2`).then((r) =>
       r.json()
     );
     state.region = data;
