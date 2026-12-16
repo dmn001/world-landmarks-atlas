@@ -61,5 +61,57 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "burundi-kibira-national-park",
+      "name": "Kibira National Park",
+      "built": 1933,
+      "yearDisplay": "1933",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": -2.914664,
+      "lng": 29.433611,
+      "location": "Burundi, Africa",
+      "condition": "National park in northwestern Burundi",
+      "summary": "Kibira National Park — National park in northwestern Burundi in Burundi.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kibira_National_Park",
+      "notability": 23
+    },
+    {
+      "id": "burundi-rusizi-national-park",
+      "name": "Rusizi National Park",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -3.247723,
+      "lng": 29.230671,
+      "location": "Burundi, Africa",
+      "condition": "National park in Burundi",
+      "summary": "Rusizi National Park — National park in Burundi in Burundi.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rusizi_National_Park",
+      "notability": 19
+    },
+    {
+      "id": "burundi-ruvubu-national-park",
+      "name": "Ruvubu National Park",
+      "built": 1980,
+      "yearDisplay": "1980",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -3.111,
+      "lng": 30.373,
+      "location": "Burundi, Africa",
+      "condition": "National park in Burundi",
+      "summary": "Ruvubu National Park — National park in Burundi in Burundi.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ruvubu_National_Park",
+      "notability": 18
+    }
+  ]
 }

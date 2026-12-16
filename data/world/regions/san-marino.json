@@ -61,5 +61,23 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "san-marino-palazzo-pubblico",
+      "name": "Palazzo Pubblico",
+      "built": 1894,
+      "yearDisplay": "1894",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.936786,
+      "lng": 12.446436,
+      "location": "San Marino, Europe",
+      "condition": "City hall and parliament seat of San Marino",
+      "summary": "Palazzo Pubblico — City hall and parliament seat of San Marino in San Marino.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_Pubblico_(San_Marino)",
+      "notability": 20
+    }
+  ]
 }

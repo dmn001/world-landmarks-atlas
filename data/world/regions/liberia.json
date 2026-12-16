@@ -61,5 +61,23 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "liberia-sapo-national-park",
+      "name": "Sapo National Park",
+      "built": 1983,
+      "yearDisplay": "1983",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 5.36985,
+      "lng": -8.50503,
+      "location": "Liberia, Africa",
+      "condition": "National park in Liberia",
+      "summary": "Sapo National Park — National park in Liberia in Liberia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sapo_National_Park",
+      "notability": 20
+    }
+  ]
 }

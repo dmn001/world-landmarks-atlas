@@ -61,5 +61,23 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "guyana-kaieteur-national-park",
+      "name": "Kaieteur National Park",
+      "built": 1929,
+      "yearDisplay": "1929",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 5.216667,
+      "lng": -59.416667,
+      "location": "Guyana, South America",
+      "condition": "National park in Guyana",
+      "summary": "Kaieteur National Park — National park in Guyana in Guyana.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaieteur_National_Park",
+      "notability": 16
+    }
+  ]
 }

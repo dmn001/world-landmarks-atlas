@@ -61,5 +61,91 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "bhutan-wangdue-phodrang",
+      "name": "Wangdue Phodrang",
+      "built": 1638,
+      "yearDisplay": "1638",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 27.466667,
+      "lng": 89.9,
+      "location": "Bhutan, Asia",
+      "condition": "City in Bhutan",
+      "summary": "Wangdue Phodrang — City in Bhutan in Bhutan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wangdue_Phodrang",
+      "notability": 24
+    },
+    {
+      "id": "bhutan-rinpung-dzong",
+      "name": "Rinpung Dzong",
+      "built": 1645,
+      "yearDisplay": "1645",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 27.42667,
+      "lng": 89.42333,
+      "location": "Bhutan, Asia",
+      "condition": "Buddhist monastery in Bhutan",
+      "summary": "Rinpung Dzong — Buddhist monastery in Bhutan in Bhutan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rinpung_Dzong",
+      "notability": 16
+    },
+    {
+      "id": "bhutan-royal-manas-national-park",
+      "name": "Royal Manas National Park",
+      "built": 1966,
+      "yearDisplay": "1966",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 26.899444,
+      "lng": 90.758056,
+      "location": "Bhutan, Asia",
+      "condition": "National park in Bhutan",
+      "summary": "Royal Manas National Park — National park in Bhutan in Bhutan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Manas_National_Park",
+      "notability": 23
+    },
+    {
+      "id": "bhutan-jigme-singye-wangchuck-national-park",
+      "name": "Jigme Singye Wangchuck National Park",
+      "built": 1995,
+      "yearDisplay": "1995",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 27.166667,
+      "lng": 90.433333,
+      "location": "Bhutan, Asia",
+      "condition": "National park",
+      "summary": "Jigme Singye Wangchuck National Park — National park in Bhutan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jigme_Singye_Wangchuck_National_Park",
+      "notability": 17
+    },
+    {
+      "id": "bhutan-phrumsengla-national-park",
+      "name": "Phrumsengla National Park",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 27.2831,
+      "lng": 90.9778,
+      "location": "Bhutan, Asia",
+      "condition": "Ex Thrumshingla National Park",
+      "summary": "Phrumsengla National Park — Ex Thrumshingla National Park in Bhutan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Phrumsengla_National_Park",
+      "notability": 17
+    }
+  ]
 }

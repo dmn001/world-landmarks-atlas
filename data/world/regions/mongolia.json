@@ -114,6 +114,23 @@
       "notability": 59
     },
     {
+      "id": "mongolia-erdene-zuu-monastery",
+      "name": "Erdene Zuu Monastery",
+      "built": 1579,
+      "yearDisplay": "1579",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 47.201667,
+      "lng": 102.843333,
+      "location": "Mongolia, Asia",
+      "condition": "Monastery",
+      "summary": "Erdene Zuu Monastery — Monastery in Mongolia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Erdene_Zuu_Monastery",
+      "notability": 27
+    },
+    {
       "id": "w-mongolia-burkhan-khaldun",
       "name": "Burkhan Khaldun",
       "built": 1950,
@@ -129,6 +146,57 @@
       "summary": "Burkhan Khaldun — Mountain in the Khentii Province in Mongolia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Burkhan_Khaldun",
       "notability": 47
+    },
+    {
+      "id": "mongolia-gobi-gurvansaikhan-national-park",
+      "name": "Gobi Gurvansaikhan National Park",
+      "built": 1993,
+      "yearDisplay": "1993",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.802728,
+      "lng": 101.589664,
+      "location": "Mongolia, Asia",
+      "condition": "National park of Mongolia",
+      "summary": "Gobi Gurvansaikhan National Park — National park of Mongolia in Mongolia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gobi_Gurvansaikhan_National_Park",
+      "notability": 21
+    },
+    {
+      "id": "mongolia-gorkhi-terelj-national-park",
+      "name": "Gorkhi-Terelj National Park",
+      "built": 1993,
+      "yearDisplay": "1993",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 48.150203,
+      "lng": 107.576006,
+      "location": "Mongolia, Asia",
+      "condition": "National park of Mongolia",
+      "summary": "Gorkhi-Terelj National Park — National park of Mongolia in Mongolia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gorkhi-Terelj_National_Park",
+      "notability": 22
+    },
+    {
+      "id": "mongolia-khustain-nuruu-national-park",
+      "name": "Khustain Nuruu National Park",
+      "built": 2003,
+      "yearDisplay": "2003",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 47.7,
+      "lng": 105.9,
+      "location": "Mongolia, Asia",
+      "condition": "National park in Mongolia",
+      "summary": "Khustain Nuruu National Park — National park in Mongolia in Mongolia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hustai_National_Park",
+      "notability": 21
     }
   ]
 }

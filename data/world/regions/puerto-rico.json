@@ -61,5 +61,40 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "puerto-rico-la-fortaleza",
+      "name": "La Fortaleza",
+      "built": 1533,
+      "yearDisplay": "1533",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 18.464106,
+      "lng": -66.119232,
+      "location": "Puerto Rico, North America",
+      "condition": "Official residence and office of the Governor of Puerto Rico",
+      "summary": "La Fortaleza — Official residence and office of the Governor of Puerto Rico in Puerto Rico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Fortaleza",
+      "notability": 22
+    },
+    {
+      "id": "puerto-rico-san-juan-national-historic-site",
+      "name": "San Juan National Historic Site",
+      "built": 1949,
+      "yearDisplay": "1949",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 18.4675,
+      "lng": -66.110278,
+      "location": "Puerto Rico, North America",
+      "condition": "U.S. national park in Puerto Rico",
+      "summary": "San Juan National Historic Site — U.S. national park in Puerto Rico in Puerto Rico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Juan_National_Historic_Site",
+      "notability": 19
+    }
+  ]
 }

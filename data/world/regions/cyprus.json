@@ -63,6 +63,23 @@
   ],
   "landmarks": [
     {
+      "id": "cyprus-idalion",
+      "name": "Idalion",
+      "built": -1200,
+      "yearDisplay": "-1200",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 35.019966,
+      "lng": 33.412994,
+      "location": "Cyprus, Asia",
+      "condition": "Ancient city in Cyprus",
+      "summary": "Idalion — Ancient city in Cyprus in Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Idalion",
+      "notability": 20
+    },
+    {
       "id": "w-cyprus-khirokitia",
       "name": "Khirokitia",
       "built": -500,
@@ -97,6 +114,40 @@
       "notability": 25
     },
     {
+      "id": "cyprus-kykkos-monastery",
+      "name": "Kykkos Monastery",
+      "built": 1001,
+      "yearDisplay": "1001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 34.983867,
+      "lng": 32.741075,
+      "location": "Cyprus, Asia",
+      "condition": "Monastery in Cyprus",
+      "summary": "Kykkos Monastery — Monastery in Cyprus in Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kykkos_Monastery",
+      "notability": 26
+    },
+    {
+      "id": "cyprus-kolossi-castle",
+      "name": "Kolossi Castle",
+      "built": 1210,
+      "yearDisplay": "1210",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "medieval",
+      "lat": 34.665,
+      "lng": 32.934167,
+      "location": "Cyprus, Asia",
+      "condition": "Building in Limassol, Cyprus",
+      "summary": "Kolossi Castle — Building in Limassol, Cyprus in Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kolossi_Castle",
+      "notability": 21
+    },
+    {
       "id": "w-cyprus-painted-churches-in-the-tro-dos-region",
       "name": "Painted Churches in the Troödos Region",
       "built": 1680,
@@ -112,6 +163,40 @@
       "summary": "Painted Churches in the Troödos Region — 10 churches and monasteries designated as one of Cyprus' UNESCO World Heritage Sites.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Painted_Churches_in_the_Troodos_Region",
       "notability": 35
+    },
+    {
+      "id": "cyprus-larnaca-castle",
+      "name": "Larnaca Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 34.910519,
+      "lng": 33.637686,
+      "location": "Cyprus, Asia",
+      "condition": "Castle in Larnaca, Cyprus",
+      "summary": "Larnaca Castle — Castle in Larnaca, Cyprus in Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Larnaca_Castle",
+      "notability": 22
+    },
+    {
+      "id": "cyprus-paphos-castle",
+      "name": "Paphos Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 34.753675,
+      "lng": 32.406959,
+      "location": "Cyprus, Asia",
+      "condition": "Building in Paphos, Cyprus",
+      "summary": "Paphos Castle — Building in Paphos, Cyprus in Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paphos_Castle",
+      "notability": 24
     }
   ]
 }

@@ -61,5 +61,23 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "djibouti-day-forest-national-park",
+      "name": "Day Forest National Park",
+      "built": 1939,
+      "yearDisplay": "1939",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 11.8,
+      "lng": 42.683333,
+      "location": "Djibouti, Africa",
+      "condition": "National park",
+      "summary": "Day Forest National Park — National park in Djibouti.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Day_Forest_National_Park",
+      "notability": 16
+    }
+  ]
 }

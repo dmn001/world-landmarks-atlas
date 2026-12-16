@@ -63,6 +63,23 @@
   ],
   "landmarks": [
     {
+      "id": "liechtenstein-gutenberg-castle",
+      "name": "Gutenberg Castle",
+      "built": 1101,
+      "yearDisplay": "1101",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 47.06525,
+      "lng": 9.500278,
+      "location": "Liechtenstein, Europe",
+      "condition": "Castle",
+      "summary": "Gutenberg Castle — Castle in Liechtenstein.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gutenberg_Castle",
+      "notability": 17
+    },
+    {
       "id": "w-liechtenstein-vaduz-castle",
       "name": "Vaduz Castle",
       "built": 1350,

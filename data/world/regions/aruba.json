@@ -61,5 +61,23 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "aruba-arikok-national-park",
+      "name": "Arikok National Park",
+      "built": 2000,
+      "yearDisplay": "2000",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 12.4988,
+      "lng": -69.92654,
+      "location": "Aruba, North America",
+      "condition": "National park in Aruba",
+      "summary": "Arikok National Park — National park in Aruba in Aruba.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arikok_National_Park",
+      "notability": 18
+    }
+  ]
 }

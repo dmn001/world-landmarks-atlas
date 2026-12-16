@@ -61,5 +61,57 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "s-sudan-nimule-national-park",
+      "name": "Nimule National Park",
+      "built": 1954,
+      "yearDisplay": "1954",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 3.7026,
+      "lng": 31.9476,
+      "location": "S. Sudan, Africa",
+      "condition": "National park in South Sudan",
+      "summary": "Nimule National Park — National park in South Sudan in S. Sudan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nimule_National_Park",
+      "notability": 16
+    },
+    {
+      "id": "s-sudan-boma-national-park",
+      "name": "Boma National Park",
+      "built": 1986,
+      "yearDisplay": "1986",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 6.489,
+      "lng": 33.914,
+      "location": "S. Sudan, Africa",
+      "condition": "National park in South Sudan",
+      "summary": "Boma National Park — National park in South Sudan in S. Sudan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Boma_National_Park",
+      "notability": 21
+    },
+    {
+      "id": "s-sudan-bandingilo-national-park",
+      "name": "Bandingilo National Park",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 5.432778,
+      "lng": 32.2775,
+      "location": "S. Sudan, Africa",
+      "condition": "National park in South Sudan",
+      "summary": "Bandingilo National Park — National park in South Sudan in S. Sudan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bandingilo_National_Park",
+      "notability": 19
+    }
+  ]
 }

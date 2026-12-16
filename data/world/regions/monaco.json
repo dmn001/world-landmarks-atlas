@@ -61,5 +61,23 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "monaco-cathedral-of-our-lady-immaculate",
+      "name": "Cathedral of Our Lady Immaculate",
+      "built": 1911,
+      "yearDisplay": "1911",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.730214,
+      "lng": 7.422664,
+      "location": "Monaco, Europe",
+      "condition": "Monaco",
+      "summary": "Cathedral of Our Lady Immaculate — Monaco in Monaco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_Immaculate",
+      "notability": 27
+    }
+  ]
 }

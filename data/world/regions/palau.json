@@ -61,5 +61,23 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "palau-jellyfish-lake",
+      "name": "Jellyfish Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 7.161111,
+      "lng": 134.376111,
+      "location": "Palau, Oceania",
+      "condition": "Marine lake located on Eil Malk island in Palau",
+      "summary": "Jellyfish Lake — Marine lake located on Eil Malk island in Palau in Palau.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jellyfish_Lake",
+      "notability": 22
+    }
+  ]
 }

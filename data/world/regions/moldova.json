@@ -61,5 +61,40 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "moldova-c-priana-monastery",
+      "name": "Căpriana monastery",
+      "built": 1401,
+      "yearDisplay": "1401",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "medieval",
+      "lat": 47.116622,
+      "lng": 28.510636,
+      "location": "Moldova, Europe",
+      "condition": "Architectural monument of national importance in Moldova",
+      "summary": "Căpriana monastery — Architectural monument of national importance in Moldova in Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/C%C4%83priana_monastery",
+      "notability": 16
+    },
+    {
+      "id": "moldova-orhei-national-park",
+      "name": "Orhei National Park",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 47.3,
+      "lng": 28.966667,
+      "location": "Moldova, Europe",
+      "condition": "National park in Moldova",
+      "summary": "Orhei National Park — National park in Moldova in Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Orhei_National_Park",
+      "notability": 19
+    }
+  ]
 }
