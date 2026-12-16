@@ -1176,12 +1176,31 @@
   }
 
   function layoutMarkerLabels() {
-    if (!mlMap || !mlMarkerMeta.size || !state.showLabels) return;
+    if (!mlMap) return;
+    const mapEl = document.getElementById("map");
+    if (!mlMarkerMeta.size || !state.showLabels) {
+      if (mapEl) mapEl.classList.remove("zoom-hide-labels");
+      return;
+    }
+
+    const zoom = mlMap.getZoom();
+    // At far-out continental/world zoom levels, show pins only (hover/selected label still shows)
+    const hideForZoom = zoom < 4.5 && mlMarkerMeta.size > 10;
+    if (mapEl) mapEl.classList.toggle("zoom-hide-labels", hideForZoom);
+    if (hideForZoom) {
+      mlMarkerMeta.forEach((meta) => {
+        meta.labelEl.classList.remove("label-crowded");
+        meta.labelEl.style.transform = "translate3d(0px, 0px, 0)";
+      });
+      return;
+    }
+
     const canvas = mlMap.getCanvas();
     const viewW = canvas ? canvas.clientWidth : window.innerWidth;
     const viewH = canvas ? canvas.clientHeight : window.innerHeight;
     const margin = 160;
     const pad = 3;
+    const maxRow = zoom < 6.5 ? 2 : 5;
 
     const entries = [];
     mlMarkerMeta.forEach((meta, id) => {
@@ -1219,7 +1238,7 @@
     const placedBoxes = [];
 
     for (const entry of entries) {
-      const { pt, w, h, meta } = entry;
+      const { pt, w, h, meta, isSelected } = entry;
       const baseX = pt.x + 16;
       const baseY = pt.y - 30;
       const leftOx = -(w + 32);
@@ -1233,16 +1252,16 @@
         [leftOx, -stepY],
         [leftOx, stepY],
       ];
-      for (let row = 2; row <= 7; row++) {
+      for (let row = 2; row <= maxRow; row++) {
         candidates.push([0, -row * stepY]);
         candidates.push([0, row * stepY]);
         candidates.push([leftOx, -row * stepY]);
         candidates.push([leftOx, row * stepY]);
       }
 
+      let placed = false;
       let best = candidates[0];
       let bestBox = null;
-      let bestScore = Infinity;
 
       for (let i = 0; i < candidates.length; i++) {
         const [ox, oy] = candidates[i];
@@ -1252,29 +1271,28 @@
           x2: baseX + ox + w + pad,
           y2: baseY + oy + h + pad,
         };
-        let totalOverlap = 0;
+        let collides = false;
         for (let j = 0; j < placedBoxes.length; j++) {
           if (boxesOverlap(box, placedBoxes[j])) {
-            totalOverlap += overlapArea(box, placedBoxes[j]);
+            collides = true;
+            break;
           }
         }
-        // Slight penalty for going off-screen
-        if (box.x1 < 4 || box.x2 > viewW - 4 || box.y1 < 48 || box.y2 > viewH - 110) {
-          totalOverlap += 250;
-        }
-        if (totalOverlap === 0) {
+        if (!collides) {
           best = [ox, oy];
           bestBox = box;
+          placed = true;
           break;
-        }
-        const score = totalOverlap + i * 2;
-        if (score < bestScore) {
-          bestScore = score;
-          best = [ox, oy];
-          bestBox = box;
         }
       }
 
+      if (!placed && !isSelected) {
+        meta.labelEl.classList.add("label-crowded");
+        meta.labelEl.style.transform = "translate3d(0px, 0px, 0)";
+        continue;
+      }
+
+      meta.labelEl.classList.remove("label-crowded");
       if (bestBox) placedBoxes.push(bestBox);
       meta.labelEl.style.transform = `translate3d(${Math.round(best[0])}px, ${Math.round(best[1])}px, 0)`;
     }
