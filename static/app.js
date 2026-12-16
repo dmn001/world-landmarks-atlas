@@ -2363,7 +2363,7 @@
     const img = cardEl.querySelector(".thumb-img");
     if (!wrap || !img || cardEl.dataset.thumbLoaded === "1") return;
     cardEl.dataset.thumbLoaded = "1";
-    fetchWikiImage(item).then((res) => {
+    resolveWikipediaInfo(item).then((res) => {
       if (res && res.img && cardEl.isConnected) {
         img.onload = () => wrap.classList.add("loaded");
         img.src = res.img;
