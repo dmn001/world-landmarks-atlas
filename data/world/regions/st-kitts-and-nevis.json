@@ -61,5 +61,23 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "st-kitts-and-nevis-brimstone-hill-fortress-national-park",
+      "name": "Brimstone Hill Fortress National Park",
+      "built": 1987,
+      "yearDisplay": "1987",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 17.347,
+      "lng": -62.836,
+      "location": "St. Kitts and Nevis, North America",
+      "condition": "UNESCO World Heritage Site · National park in Saint Kitts",
+      "summary": "Brimstone Hill Fortress National Park — UNESCO World Heritage Site · National park in Saint Kitts in St. Kitts and Nevis.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brimstone_Hill_Fortress_National_Park",
+      "notability": 47
+    }
+  ]
 }

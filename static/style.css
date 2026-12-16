@@ -815,6 +815,78 @@ html, body {
 }
 .atlas-marker:hover .atlas-pin-label .label-year, .atlas-marker.selected .atlas-pin-label .label-year { display: inline; }
 
+/* Global cross-atlas search dropdown */
+.global-search-results {
+  position: absolute;
+  top: calc(100% + 5px);
+  left: 0;
+  right: 0;
+  z-index: 60;
+  background: rgba(11, 18, 26, 0.98);
+  border: 1px solid rgba(232, 185, 92, 0.35);
+  border-radius: 10px;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
+  overflow: hidden;
+  max-height: 310px;
+  overflow-y: auto;
+}
+.global-search-results.hidden { display: none; }
+.global-search-header {
+  padding: 5px 10px;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(255, 255, 255, 0.02);
+}
+.global-search-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  text-align: left;
+  padding: 7px 10px;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  background: transparent;
+  color: var(--text-main);
+  cursor: pointer;
+  font-size: 0.76rem;
+}
+.global-search-item:last-child { border-bottom: none; }
+.global-search-item:hover { background: rgba(232, 185, 92, 0.14); }
+.global-search-main { min-width: 0; flex: 1; }
+.global-search-name {
+  display: block;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.global-search-sub {
+  display: block;
+  font-size: 0.66rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.global-search-badge {
+  flex-shrink: 0;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: rgba(232, 185, 92, 0.14);
+  color: var(--accent);
+  border: 1px solid rgba(232, 185, 92, 0.3);
+}
+
 @media (max-width: 900px) {
   .app-shell { grid-template-columns: 1fr; grid-template-rows: 46vh 54vh; }
   .sidebar { order: 2; border-right: none; border-top: 1px solid var(--border); }

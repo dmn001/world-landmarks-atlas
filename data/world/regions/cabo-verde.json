@@ -61,5 +61,23 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "cabo-verde-cidade-velha",
+      "name": "Cidade Velha",
+      "built": 1462,
+      "yearDisplay": "1462",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 14.916667,
+      "lng": -23.604167,
+      "location": "Cabo Verde, Africa",
+      "condition": "UNESCO World Heritage Site · Oldest settlement in Cape Verde, and former capital of the territory",
+      "summary": "Cidade Velha — UNESCO World Heritage Site · Oldest settlement in Cape Verde, and former capital of the territory in Cabo Verde.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cidade_Velha",
+      "notability": 64
+    }
+  ]
 }

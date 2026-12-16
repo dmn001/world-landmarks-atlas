@@ -61,5 +61,23 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "antigua-and-barb-nelson-s-dockyard",
+      "name": "Nelson's Dockyard",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 17.008333,
+      "lng": -61.764444,
+      "location": "Antigua and Barb., North America",
+      "condition": "UNESCO World Heritage Site · Cultural heritage site and marina in Antigua",
+      "summary": "Nelson's Dockyard — UNESCO World Heritage Site · Cultural heritage site and marina in Antigua in Antigua and Barb..",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nelson%27s_Dockyard",
+      "notability": 34
+    }
+  ]
 }

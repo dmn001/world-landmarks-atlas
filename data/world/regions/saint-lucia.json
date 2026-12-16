@@ -61,5 +61,23 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "saint-lucia-pitons",
+      "name": "Pitons",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 13.807083,
+      "lng": -61.070361,
+      "location": "Saint Lucia, North America",
+      "condition": "UNESCO World Heritage Site · Volcanic spires in Saint Lucia",
+      "summary": "Pitons — UNESCO World Heritage Site · Volcanic spires in Saint Lucia in Saint Lucia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pitons_(Saint_Lucia)",
+      "notability": 41
+    }
+  ]
 }

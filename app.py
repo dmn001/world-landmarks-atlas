@@ -1,5 +1,6 @@
 import json
 import os
+import re
 from pathlib import Path
 from flask import Flask, jsonify, render_template, send_file
 
@@ -242,6 +243,40 @@ def index():
     return render_template("index.html")
 
 
+@app.route("/api/atlas/search-index")
+def api_atlas_search_index():
+    key = "global:search-index"
+    if key in _CACHE:
+        return jsonify(_CACHE[key])
+    rows = []
+    for atlas in ("world", "us", "uk"):
+        for lm in load_all_landmarks(atlas):
+            rows.append([
+                atlas,
+                lm["regionSlug"],
+                lm["regionName"],
+                lm["id"],
+                lm["name"],
+                lm.get("yearDisplay", str(lm.get("built", ""))),
+                lm.get("category", ""),
+                lm.get("notability", 1),
+            ])
+    for lm in load_vegas_region()["landmarks"]:
+        rows.append([
+            "vegas",
+            "strip",
+            "Las Vegas Strip",
+            lm["id"],
+            lm["name"],
+            lm.get("yearDisplay", str(lm.get("built", ""))),
+            lm.get("category", ""),
+            lm.get("notability", 1),
+        ])
+    rows.sort(key=lambda r: (-r[7], r[4]))
+    _CACHE[key] = rows
+    return jsonify(rows)
+
+
 @app.route("/api/atlas/<atlas>/meta")
 def api_atlas_meta(atlas):
     if atlas not in ATLAS_CONFIG:
@@ -337,6 +372,12 @@ def api_atlas_region(atlas, slug):
         lm["regionName"] = doc["name"]
         lm["groupName"] = doc.get("nation", "")
     doc["landmarks"].sort(key=lambda x: (x["built"], x["name"]))
+    tagline = re.sub(
+        r"\b\d[\d,]*\s+Notable\s+Landmarks",
+        f"{len(doc['landmarks']):,} Notable Landmarks",
+        doc.get("tagline", ""),
+        flags=re.IGNORECASE,
+    )
     return jsonify({
         "atlas": atlas,
         "slug": doc["slug"],
@@ -344,7 +385,7 @@ def api_atlas_region(atlas, slug):
         "group": doc.get("nation", ""),
         "isOverview": False,
         "groupFilter": None,
-        "tagline": doc.get("tagline", ""),
+        "tagline": tagline,
         "camera": doc["camera"],
         "eras": doc.get("eras", cfg["eras"]),
         "landmarks": doc["landmarks"],

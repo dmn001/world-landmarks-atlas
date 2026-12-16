@@ -18,7 +18,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=4" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=5" />
 </head>
 <body>
   <div class="app-shell">
@@ -57,9 +57,10 @@
           <input
             id="searchInput"
             type="search"
-            placeholder="Search landmarks, countries, eras…"
+            placeholder="Search any landmark worldwide…"
             autocomplete="off"
           />
+          <div id="globalSearchResults" class="global-search-results hidden" role="listbox" aria-label="Global search results"></div>
         </div>
 
         <div id="filterPills" class="filter-pills" role="tablist" aria-label="Filter category"></div>
@@ -124,6 +125,9 @@
           </button>
           <button id="toggle3dBtn" class="action-btn is-active" title="Toggle 3D tilt vs 2D Google Maps pan">
             3D View
+          </button>
+          <button id="tourBtn" class="action-btn" title="Guided 3D camera tour of top landmarks in current view">
+            ▶ Tour
           </button>
           <button id="orbitBtn" class="action-btn" title="Slowly orbit camera around current view">
             ⟳ Orbit
@@ -197,6 +201,6 @@
     </main>
   </div>
 
-  <script src="{{ url_for('static', filename='app.js') }}?v=5"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=6"></script>
 </body>
 </html>

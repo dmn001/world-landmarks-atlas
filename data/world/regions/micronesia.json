@@ -61,5 +61,23 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "micronesia-nan-madol",
+      "name": "Nan Madol",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 6.841944,
+      "lng": 158.332222,
+      "location": "Micronesia, Oceania",
+      "condition": "UNESCO World Heritage Site · Ruined city of Federated States of Micronesesia",
+      "summary": "Nan Madol — UNESCO World Heritage Site · Ruined city of Federated States of Micronesesia in Micronesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nan_Madol",
+      "notability": 63
+    }
+  ]
 }

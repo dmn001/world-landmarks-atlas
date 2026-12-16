@@ -1813,7 +1813,7 @@
     }
 
     const [meta] = await Promise.all([
-      fetch(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=2`).then((r) => r.json()),
+      fetch(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=3`).then((r) => r.json()),
       ensureAtlasBordersLoaded(atlas),
     ]);
 
@@ -1860,7 +1860,7 @@
   async function loadRegion(slug, opts = {}) {
     const isInitialLoad = Boolean(opts.isInitialLoad);
     const keepCamera = Boolean(opts.keepCamera);
-    const data = await fetch(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=2`).then((r) =>
+    const data = await fetch(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=3`).then((r) =>
       r.json()
     );
     state.region = data;
@@ -2087,6 +2087,161 @@
     mlMap.easeTo({ pitch: next, duration: 320 });
     state.is3D = next > 15;
     update3DButton();
+  });
+
+  /* ---------------- GLOBAL SEARCH & 3D GUIDED AUTO-TOUR ---------------- */
+  const globalSearchResultsEl = document.getElementById("globalSearchResults");
+  const tourBtn = document.getElementById("tourBtn");
+  let globalSearchIndex = null;
+  let globalSearchPromise = null;
+  let tourActive = false;
+  let tourTimer = null;
+  let tourStops = [];
+  let tourIdx = 0;
+
+  function ensureGlobalSearchIndex() {
+    if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
+    if (!globalSearchPromise) {
+      globalSearchPromise = fetch("/api/atlas/search-index?v=3")
+        .then((r) => r.json())
+        .then((rows) => {
+          globalSearchIndex = Array.isArray(rows) ? rows : [];
+          return globalSearchIndex;
+        })
+        .catch(() => []);
+    }
+    return globalSearchPromise;
+  }
+
+  function hideGlobalSearch() {
+    if (globalSearchResultsEl) globalSearchResultsEl.classList.add("hidden");
+  }
+
+  async function updateGlobalSearchDropdown() {
+    if (!globalSearchResultsEl) return;
+    const q = (searchInput.value || "").trim().toLowerCase();
+    if (q.length < 2) {
+      hideGlobalSearch();
+      return;
+    }
+    const rows = await ensureGlobalSearchIndex();
+    const matches = [];
+    for (let i = 0; i < rows.length && matches.length < 8; i++) {
+      const r = rows[i];
+      if (r[4].toLowerCase().includes(q) || r[2].toLowerCase().includes(q)) {
+        matches.push(r);
+      }
+    }
+    if (!matches.length) {
+      hideGlobalSearch();
+      return;
+    }
+    const atlasLabels = { world: "World", us: "USA", uk: "UK", vegas: "Vegas" };
+    globalSearchResultsEl.innerHTML =
+      `<div class="global-search-header">Jump to Landmark Worldwide</div>` +
+      matches
+        .map(
+          (r, idx) => `
+          <button type="button" class="global-search-item" data-idx="${idx}" role="option">
+            <span class="global-search-main">
+              <span class="global-search-name">${escapeHtml(r[4])}</span>
+              <span class="global-search-sub">${escapeHtml(r[2])}${r[5] ? ` · ${escapeHtml(r[5])}` : ""}</span>
+            </span>
+            <span class="global-search-badge">${atlasLabels[r[0]] || r[0]}</span>
+          </button>`
+        )
+        .join("");
+    globalSearchResultsEl.classList.remove("hidden");
+
+    globalSearchResultsEl.querySelectorAll(".global-search-item").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const hit = matches[Number(btn.dataset.idx)];
+        if (!hit) return;
+        const [targetAtlas, targetSlug, , targetId] = hit;
+        hideGlobalSearch();
+        stopTour();
+        searchInput.value = "";
+        state.query = "";
+        state.filter = "all";
+        state.era = "all";
+        if (state.atlas !== targetAtlas) {
+          await switchAtlas(targetAtlas, targetSlug, false);
+        } else if (!state.region || state.region.slug !== targetSlug) {
+          await loadRegion(targetSlug, true);
+        } else {
+          renderAll();
+        }
+        selectLandmark(targetId, true);
+      });
+    });
+  }
+
+  searchInput.addEventListener("focus", () => {
+    ensureGlobalSearchIndex();
+    if ((searchInput.value || "").trim().length >= 2) updateGlobalSearchDropdown();
+  });
+  searchInput.addEventListener("input", () => updateGlobalSearchDropdown());
+  searchInput.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") hideGlobalSearch();
+  });
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest(".search-box")) hideGlobalSearch();
+  });
+
+  function stopTour() {
+    tourActive = false;
+    if (tourTimer) {
+      clearTimeout(tourTimer);
+      tourTimer = null;
+    }
+    if (tourBtn) {
+      tourBtn.classList.remove("is-active");
+      tourBtn.textContent = "▶ Tour";
+    }
+  }
+
+  function advanceTourStep() {
+    if (!tourActive || !tourStops.length) {
+      stopTour();
+      return;
+    }
+    if (tourIdx >= tourStops.length) {
+      stopTour();
+      return;
+    }
+    const item = tourStops[tourIdx];
+    tourIdx += 1;
+    if (tourBtn) {
+      tourBtn.textContent = `■ Tour (${tourIdx}/${tourStops.length})`;
+    }
+    selectLandmark(item.id, true);
+    tourTimer = setTimeout(advanceTourStep, 5500);
+  }
+
+  function startTour() {
+    const visible = getFilteredLandmarks();
+    if (!visible.length) return;
+    if (state.orbiting) setOrbiting(false);
+    if (state.playing) setPlaying(false);
+    tourStops = [...visible]
+      .sort((a, b) => (b.notability || 0) - (a.notability || 0))
+      .slice(0, 10);
+    tourIdx = 0;
+    tourActive = true;
+    if (tourBtn) tourBtn.classList.add("is-active");
+    advanceTourStep();
+  }
+
+  if (tourBtn) {
+    tourBtn.addEventListener("click", () => {
+      if (tourActive) stopTour();
+      else startTour();
+    });
+  }
+  ["mousedown", "wheel", "touchstart"].forEach((evt) => {
+    document.getElementById("map").addEventListener(evt, () => {
+      if (tourActive) stopTour();
+    }, { passive: true });
   });
 
   /* ---------------- BOOTSTRAP ---------------- */
