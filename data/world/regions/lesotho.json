@@ -2,7 +2,7 @@
   "slug": "lesotho",
   "name": "Lesotho",
   "nation": "Africa",
-  "tagline": "Africa · 0 Notable Landmarks",
+  "tagline": "Africa · 5 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Lesotho (Africa) in 3D.",
   "bbox": [
     27.0569,
@@ -61,5 +61,91 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "lesotho-katse-dam",
+      "name": "Katse Dam",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": -29.337083,
+      "lng": 28.506031,
+      "location": "Lesotho, Africa",
+      "condition": "Dam",
+      "summary": "Katse Dam — Dam in Lesotho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Katse_Dam",
+      "notability": 45
+    },
+    {
+      "id": "lesotho-mohale-dam",
+      "name": "Mohale Dam",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": -29.456667,
+      "lng": 28.095833,
+      "location": "Lesotho, Africa",
+      "condition": "Dam",
+      "summary": "Mohale Dam — Dam in Lesotho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mohale_Dam",
+      "notability": 31
+    },
+    {
+      "id": "lesotho-setsoto-stadium",
+      "name": "Setsoto Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -29.310975,
+      "lng": 27.501339,
+      "location": "Lesotho, Africa",
+      "condition": "Building in Lesotho",
+      "summary": "Setsoto Stadium — Building in Lesotho in Lesotho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Setsoto_Stadium",
+      "notability": 36
+    },
+    {
+      "id": "lesotho-morosi-s-mountain",
+      "name": "Morosi's Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -30.2786,
+      "lng": 27.8722,
+      "location": "Lesotho, Africa",
+      "condition": "Mountain in Lesotho",
+      "summary": "Morosi's Mountain — Mountain in Lesotho in Lesotho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Moorosi",
+      "notability": 23
+    },
+    {
+      "id": "lesotho-morija-museum-archives",
+      "name": "Morija Museum & Archives",
+      "built": 1956,
+      "yearDisplay": "1956",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -29.626268,
+      "lng": 27.508795,
+      "location": "Lesotho, Africa",
+      "condition": "Muesum of Lesotho",
+      "summary": "Morija Museum & Archives — Muesum of Lesotho in Lesotho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Morija_Museum_&_Archives",
+      "notability": 19
+    }
+  ]
 }

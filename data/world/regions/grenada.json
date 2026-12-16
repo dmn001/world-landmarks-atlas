@@ -2,7 +2,7 @@
   "slug": "grenada",
   "name": "Grenada",
   "nation": "North America",
-  "tagline": "North America · 0 Notable Landmarks",
+  "tagline": "North America · 5 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Grenada (North America) in 3D.",
   "bbox": [
     -61.7822,
@@ -61,5 +61,91 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "grenada-fort-george",
+      "name": "Fort George",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 12.049167,
+      "lng": -61.753889,
+      "location": "Grenada, North America",
+      "condition": "Fort in St. George's, Grenada",
+      "summary": "Fort George — Fort in St. George's, Grenada in Grenada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_George,_Grenada",
+      "notability": 27
+    },
+    {
+      "id": "grenada-kirani-james-athletic-stadium",
+      "name": "Kirani James Athletic Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 12.06,
+      "lng": -61.753611,
+      "location": "Grenada, North America",
+      "condition": "Stadium in Grenada",
+      "summary": "Kirani James Athletic Stadium — Stadium in Grenada in Grenada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kirani_James_Athletic_Stadium",
+      "notability": 38
+    },
+    {
+      "id": "grenada-grand-etang-lake",
+      "name": "Grand Etang Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 12.083333,
+      "lng": -61.7,
+      "location": "Grenada, North America",
+      "condition": "Lake in Saint Andrew Parish, Grenada",
+      "summary": "Grand Etang Lake — Lake in Saint Andrew Parish, Grenada in Grenada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Etang_(Grenada)",
+      "notability": 36
+    },
+    {
+      "id": "grenada-mount-saint-catherine",
+      "name": "Mount Saint Catherine",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 12.162222,
+      "lng": -61.675278,
+      "location": "Grenada, North America",
+      "condition": "Mountain in Grenada",
+      "summary": "Mount Saint Catherine — Mountain in Grenada in Grenada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Saint_Catherine_(Grenada)",
+      "notability": 47
+    },
+    {
+      "id": "grenada-tufton-hall-waterfall",
+      "name": "Tufton Hall Waterfall",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 12.171333,
+      "lng": -61.692748,
+      "location": "Grenada, North America",
+      "condition": "Waterfalls in St Mark parish, Grenada",
+      "summary": "Tufton Hall Waterfall — Waterfalls in St Mark parish, Grenada in Grenada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tufton_Hall_Waterfall",
+      "notability": 23
+    }
+  ]
 }

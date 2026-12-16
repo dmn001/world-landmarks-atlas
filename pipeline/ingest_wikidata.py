@@ -9,13 +9,20 @@ from __future__ import annotations
 import argparse
 import bz2
 import gzip
+import io
 import json
+import os
 import re
 import sqlite3
 import sys
 import time
 from pathlib import Path
 from typing import BinaryIO, Iterator
+
+try:
+    import indexed_bzip2  # type: ignore
+except ImportError:
+    indexed_bzip2 = None
 
 from .config import P31_CATEGORY_MAP, RUIN_OR_ARCHAEOLOGICAL_QIDS
 
@@ -57,6 +64,9 @@ YEAR_RE = re.compile(r"^([+-]?\d{1,5})-")
 def open_dump(path: Path) -> BinaryIO:
     suffix = path.suffix.lower()
     if suffix == ".bz2":
+        if indexed_bzip2 is not None:
+            threads = max(1, min(16, (os.cpu_count() or 4)))
+            return io.BufferedReader(indexed_bzip2.open(str(path), parallelization=threads), buffer_size=4 * 1024 * 1024)
         return bz2.open(path, "rb")
     if suffix == ".gz":
         return gzip.open(path, "rb")

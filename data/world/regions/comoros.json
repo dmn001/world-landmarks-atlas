@@ -2,7 +2,7 @@
   "slug": "comoros",
   "name": "Comoros",
   "nation": "Africa",
-  "tagline": "Africa · 0 Notable Landmarks",
+  "tagline": "Africa · 4 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Comoros (Africa) in 3D.",
   "bbox": [
     43.2267,
@@ -61,5 +61,74 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "comoros-st-theresa-of-the-child-jesus-church-moroni",
+      "name": "St. Theresa of the Child Jesus Church, Moroni",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": -11.708694,
+      "lng": 43.252944,
+      "location": "Comoros, Africa",
+      "condition": "Building in Comoros",
+      "summary": "St. Theresa of the Child Jesus Church, Moroni — Building in Comoros in Comoros.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Theresa_of_the_Child_Jesus_Church,_Moroni",
+      "notability": 20
+    },
+    {
+      "id": "comoros-stade-de-beaumer",
+      "name": "Stade de Beaumer",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -11.708417,
+      "lng": 43.248056,
+      "location": "Comoros, Africa",
+      "condition": "Multi-use stadium in Moroni, Comoros",
+      "summary": "Stade de Beaumer — Multi-use stadium in Moroni, Comoros in Comoros.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_de_Beaumer",
+      "notability": 20
+    },
+    {
+      "id": "comoros-stade-de-moroni",
+      "name": "Stade de Moroni",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -11.710968,
+      "lng": 43.244891,
+      "location": "Comoros, Africa",
+      "condition": "Building in Africa",
+      "summary": "Stade de Moroni — Building in Africa in Comoros.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_de_Moroni",
+      "notability": 22
+    },
+    {
+      "id": "comoros-la-grille",
+      "name": "La Grille",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -11.466667,
+      "lng": 43.333333,
+      "location": "Comoros, Africa",
+      "condition": "Mountain in Comoros",
+      "summary": "La Grille — Mountain in Comoros in Comoros.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Grille",
+      "notability": 27
+    }
+  ]
 }

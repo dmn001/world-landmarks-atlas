@@ -2,7 +2,7 @@
   "slug": "kiribati",
   "name": "Kiribati",
   "nation": "Oceania",
-  "tagline": "Oceania · 0 Notable Landmarks",
+  "tagline": "Oceania · 3 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Kiribati (Oceania) in 3D.",
   "bbox": [
     -174.5129,
@@ -61,5 +61,57 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "kiribati-bairiki-national-stadium",
+      "name": "Bairiki National Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 1.32916,
+      "lng": 172.97694,
+      "location": "Kiribati, Oceania",
+      "condition": "Stadium",
+      "summary": "Bairiki National Stadium — Stadium in Kiribati.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bairiki_National_Stadium",
+      "notability": 40
+    },
+    {
+      "id": "kiribati-our-lady-of-the-rosary-church-koinawa",
+      "name": "Our Lady of the Rosary Church, Koinawa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 1.864783,
+      "lng": 172.988223,
+      "location": "Kiribati, Oceania",
+      "condition": "Church in Koinawa, Kiribati",
+      "summary": "Our Lady of the Rosary Church, Koinawa — Church in Koinawa, Kiribati in Kiribati.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_the_Rosary_Church,_Koinawa",
+      "notability": 22
+    },
+    {
+      "id": "kiribati-sacred-heart-cathedral",
+      "name": "Sacred Heart Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 1.33266,
+      "lng": 173.007,
+      "location": "Kiribati, Oceania",
+      "condition": "Cathedral in South Tarawa, Kiribati",
+      "summary": "Sacred Heart Cathedral — Cathedral in South Tarawa, Kiribati in Kiribati.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacred_Heart_Cathedral,_Kiribati",
+      "notability": 25
+    }
+  ]
 }

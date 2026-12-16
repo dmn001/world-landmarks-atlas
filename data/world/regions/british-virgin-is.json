@@ -2,7 +2,7 @@
   "slug": "british-virgin-is",
   "name": "British Virgin Is.",
   "nation": "North America",
-  "tagline": "North America · 0 Notable Landmarks",
+  "tagline": "North America · 4 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in British Virgin Is. (North America) in 3D.",
   "bbox": [
     -64.6951,
@@ -61,5 +61,74 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "british-virgin-is-fort-george",
+      "name": "Fort George",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 18.426,
+      "lng": -64.607,
+      "location": "British Virgin Is., North America",
+      "condition": "Fort in Tortola, British Virgin Islands",
+      "summary": "Fort George — Fort in Tortola, British Virgin Islands in British Virgin Is..",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_George,_Tortola",
+      "notability": 19
+    },
+    {
+      "id": "british-virgin-is-road-town-fort",
+      "name": "Road Town Fort",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 18.4203,
+      "lng": -64.6184,
+      "location": "British Virgin Is., North America",
+      "condition": "Notable landmark",
+      "summary": "Road Town Fort — Notable landmark in British Virgin Is..",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Road_Town_Fort",
+      "notability": 17
+    },
+    {
+      "id": "british-virgin-is-st-phillip-s-church",
+      "name": "St. Phillip's Church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 18.416,
+      "lng": -64.5951,
+      "location": "British Virgin Is., North America",
+      "condition": "Church in Tortola, British Virgin Islands",
+      "summary": "St. Phillip's Church — Church in Tortola, British Virgin Islands in British Virgin Is..",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Phillip's_Anglican_Church_(British_Virgin_Islands)",
+      "notability": 23
+    },
+    {
+      "id": "british-virgin-is-whelk-point-fort",
+      "name": "Whelk Point Fort",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 18.4207,
+      "lng": -64.5702,
+      "location": "British Virgin Is., North America",
+      "condition": "Notable landmark",
+      "summary": "Whelk Point Fort — Notable landmark in British Virgin Is..",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Whelk_Point_Fort",
+      "notability": 16
+    }
+  ]
 }

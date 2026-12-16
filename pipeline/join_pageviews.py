@@ -13,6 +13,8 @@ from __future__ import annotations
 import argparse
 import bz2
 import gzip
+import io
+import os
 import sqlite3
 import time
 import urllib.parse
@@ -20,10 +22,19 @@ from collections import defaultdict
 from pathlib import Path
 from typing import TextIO
 
+try:
+    import indexed_bzip2  # type: ignore
+except ImportError:
+    indexed_bzip2 = None
+
 
 def open_text_dump(path: Path) -> TextIO:
     suffix = path.suffix.lower()
     if suffix == ".bz2":
+        if indexed_bzip2 is not None:
+            threads = max(1, min(16, (os.cpu_count() or 4)))
+            raw = io.BufferedReader(indexed_bzip2.open(str(path), parallelization=threads), buffer_size=4 * 1024 * 1024)
+            return io.TextIOWrapper(raw, encoding="utf-8", errors="ignore")
         return bz2.open(path, "rt", encoding="utf-8", errors="ignore")
     if suffix == ".gz":
         return gzip.open(path, "rt", encoding="utf-8", errors="ignore")

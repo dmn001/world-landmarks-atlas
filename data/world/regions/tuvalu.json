@@ -2,7 +2,7 @@
   "slug": "tuvalu",
   "name": "Tuvalu",
   "nation": "Oceania",
-  "tagline": "Oceania · 0 Notable Landmarks",
+  "tagline": "Oceania · 2 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Tuvalu (Oceania) in 3D.",
   "bbox": [
     179.1957,
@@ -61,5 +61,40 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "tuvalu-teone-church",
+      "name": "Teone Church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": -8.521111,
+      "lng": 179.198333,
+      "location": "Tuvalu, Oceania",
+      "condition": "Church in Vaiaku, Tuvalu",
+      "summary": "Teone Church — Church in Vaiaku, Tuvalu in Tuvalu.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teone_Church",
+      "notability": 21
+    },
+    {
+      "id": "tuvalu-tuvalu-sports-ground",
+      "name": "Tuvalu Sports Ground",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -8.523889,
+      "lng": 179.198611,
+      "location": "Tuvalu, Oceania",
+      "condition": "Stadium",
+      "summary": "Tuvalu Sports Ground — Stadium in Tuvalu.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tuvalu_Sports_Ground",
+      "notability": 39
+    }
+  ]
 }

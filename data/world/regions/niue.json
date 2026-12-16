@@ -2,7 +2,7 @@
   "slug": "niue",
   "name": "Niue",
   "nation": "Oceania",
-  "tagline": "Oceania · 0 Notable Landmarks",
+  "tagline": "Oceania · 1 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Niue (Oceania) in 3D.",
   "bbox": [
     -169.9483,
@@ -61,5 +61,23 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "niue-niue-high-school-oval",
+      "name": "Niue High School Oval",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -19.056111,
+      "lng": -169.909167,
+      "location": "Niue, Oceania",
+      "condition": "Notable landmark",
+      "summary": "Niue High School Oval — Notable landmark in Niue.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Niue_High_School_Oval",
+      "notability": 18
+    }
+  ]
 }

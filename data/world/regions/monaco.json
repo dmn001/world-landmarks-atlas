@@ -2,7 +2,7 @@
   "slug": "monaco",
   "name": "Monaco",
   "nation": "Europe",
-  "tagline": "Europe · 0 Notable Landmarks",
+  "tagline": "Europe · 3 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Monaco (Europe) in 3D.",
   "bbox": [
     7.3777,
@@ -63,13 +63,47 @@
   ],
   "landmarks": [
     {
+      "id": "monaco-fontvieille-park-and-princess-grace-rose-garden",
+      "name": "Fontvieille Park and Princess Grace Rose Garden",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.727217,
+      "lng": 7.419286,
+      "location": "Monaco, Europe",
+      "condition": "Park in Fontvieille, Monaco",
+      "summary": "Fontvieille Park and Princess Grace Rose Garden — Park in Fontvieille, Monaco in Monaco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fontvieille_Park_and_Princess_Grace_Rose_Garden",
+      "notability": 24
+    },
+    {
+      "id": "monaco-mus-e-oc-anographique-de-monaco",
+      "name": "Musée océanographique de Monaco",
+      "built": 1889,
+      "yearDisplay": "1889",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.730833,
+      "lng": 7.425278,
+      "location": "Monaco, Europe",
+      "condition": "Museum of marine sciences",
+      "summary": "Musée océanographique de Monaco — Museum of marine sciences in Monaco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oceanographic_Museum_of_Monaco",
+      "notability": 61
+    },
+    {
       "id": "monaco-cathedral-of-our-lady-immaculate",
       "name": "Cathedral of Our Lady Immaculate",
       "built": 1911,
       "yearDisplay": "1911",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "estate",
       "era": "industrial",
       "lat": 43.730214,
       "lng": 7.422664,
@@ -77,7 +111,7 @@
       "condition": "Monaco",
       "summary": "Cathedral of Our Lady Immaculate — Monaco in Monaco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_Immaculate",
-      "notability": 27
+      "notability": 60
     }
   ]
 }

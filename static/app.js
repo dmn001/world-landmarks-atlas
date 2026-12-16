@@ -1842,7 +1842,7 @@
     }
 
     const [meta] = await Promise.all([
-      fetch(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=5`).then((r) => r.json()),
+      fetch(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=6`).then((r) => r.json()),
       ensureAtlasBordersLoaded(atlas),
     ]);
 
@@ -1889,7 +1889,7 @@
   async function loadRegion(slug, opts = {}) {
     const isInitialLoad = Boolean(opts.isInitialLoad);
     const keepCamera = Boolean(opts.keepCamera);
-    const data = await fetch(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=5`).then((r) =>
+    const data = await fetch(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=6`).then((r) =>
       r.json()
     );
     state.region = data;
@@ -2131,7 +2131,7 @@
   function ensureGlobalSearchIndex() {
     if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
     if (!globalSearchPromise) {
-      globalSearchPromise = fetch("/api/atlas/search-index?v=5")
+      globalSearchPromise = fetch("/api/atlas/search-index?v=6")
         .then((r) => r.json())
         .then((rows) => {
           globalSearchIndex = Array.isArray(rows) ? rows : [];

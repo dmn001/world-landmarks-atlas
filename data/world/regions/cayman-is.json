@@ -2,7 +2,7 @@
   "slug": "cayman-is",
   "name": "Cayman Is.",
   "nation": "North America",
-  "tagline": "North America · 0 Notable Landmarks",
+  "tagline": "North America · 1 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Cayman Is. (North America) in 3D.",
   "bbox": [
     -81.4191,
@@ -61,5 +61,23 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "cayman-is-cayman-motor-museum",
+      "name": "Cayman Motor Museum",
+      "built": 2010,
+      "yearDisplay": "2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 19.3823,
+      "lng": -81.4156,
+      "location": "Cayman Is., North America",
+      "condition": "Museum on the Cayman Islands",
+      "summary": "Cayman Motor Museum — Museum on the Cayman Islands in Cayman Is..",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cayman_Motor_Museum",
+      "notability": 19
+    }
+  ]
 }

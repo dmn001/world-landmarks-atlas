@@ -2,7 +2,7 @@
   "slug": "bermuda",
   "name": "Bermuda",
   "nation": "North America",
-  "tagline": "North America · 0 Notable Landmarks",
+  "tagline": "North America · 1 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Bermuda (North America) in 3D.",
   "bbox": [
     -64.8628,
@@ -61,5 +61,23 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "bermuda-bermuda-aquarium-museum-and-zoo",
+      "name": "Bermuda Aquarium, Museum and Zoo",
+      "built": 1926,
+      "yearDisplay": "1926",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 32.323396,
+      "lng": -64.737132,
+      "location": "Bermuda, North America",
+      "condition": "Aquarium in Flatts Village, Bermuda",
+      "summary": "Bermuda Aquarium, Museum and Zoo — Aquarium in Flatts Village, Bermuda in Bermuda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bermuda_Aquarium,_Museum_and_Zoo",
+      "notability": 26
+    }
+  ]
 }

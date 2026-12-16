@@ -2,7 +2,7 @@
   "slug": "eswatini",
   "name": "eSwatini",
   "nation": "Africa",
-  "tagline": "Africa · 0 Notable Landmarks",
+  "tagline": "Africa · 5 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in eSwatini (Africa) in 3D.",
   "bbox": [
     30.7891,
@@ -61,5 +61,91 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "eswatini-ezulwini-handicrafts-centre",
+      "name": "Ezulwini Handicrafts Centre",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -26.415,
+      "lng": 31.181,
+      "location": "eSwatini, Africa",
+      "condition": "Handicrafts centre for regional significance",
+      "summary": "Ezulwini Handicrafts Centre — Handicrafts centre for regional significance in eSwatini.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ezulwini_Handicrafts_Centre",
+      "notability": 14
+    },
+    {
+      "id": "eswatini-ezulwini-mosque",
+      "name": "Ezulwini Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": -26.399083,
+      "lng": 31.169556,
+      "location": "eSwatini, Africa",
+      "condition": "Mosque in Lobamba, Hhohho, Eswatini",
+      "summary": "Ezulwini Mosque — Mosque in Lobamba, Hhohho, Eswatini in eSwatini.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ezulwini_Mosque",
+      "notability": 21
+    },
+    {
+      "id": "eswatini-ntondozi",
+      "name": "Ntondozi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -26.635,
+      "lng": 31.225556,
+      "location": "eSwatini, Africa",
+      "condition": "Mountain and settlement in Eswatini",
+      "summary": "Ntondozi — Mountain and settlement in Eswatini in eSwatini.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ntondozi",
+      "notability": 20
+    },
+    {
+      "id": "eswatini-hlane-royal-national-park",
+      "name": "Hlane Royal National Park",
+      "built": 1967,
+      "yearDisplay": "1967",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -26.25,
+      "lng": 31.88,
+      "location": "eSwatini, Africa",
+      "condition": "Nature preserve in Eswatini",
+      "summary": "Hlane Royal National Park — Nature preserve in Eswatini in eSwatini.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hlane_Royal_National_Park",
+      "notability": 36
+    },
+    {
+      "id": "eswatini-indingilizi-gallery",
+      "name": "Indingilizi Gallery",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -26.320556,
+      "lng": 31.144444,
+      "location": "eSwatini, Africa",
+      "condition": "Notable landmark",
+      "summary": "Indingilizi Gallery — Notable landmark in eSwatini.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Indingilizi_Gallery",
+      "notability": 19
+    }
+  ]
 }

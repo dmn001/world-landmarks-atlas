@@ -2,7 +2,7 @@
   "slug": "sint-maarten",
   "name": "Sint Maarten",
   "nation": "North America",
-  "tagline": "North America · 0 Notable Landmarks",
+  "tagline": "North America · 3 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Sint Maarten (North America) in 3D.",
   "bbox": [
     -63.123,
@@ -61,5 +61,57 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "sint-maarten-fort-amsterdam",
+      "name": "Fort Amsterdam",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 18.0148,
+      "lng": -63.0595,
+      "location": "Sint Maarten, North America",
+      "condition": "17th century Dutch fort near Philipsburg, Sint Maarten",
+      "summary": "Fort Amsterdam — 17th century Dutch fort near Philipsburg, Sint Maarten in Sint Maarten.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Amsterdam_(Sint_Maarten)",
+      "notability": 31
+    },
+    {
+      "id": "sint-maarten-st-martin-of-tours-church-sint-maarten",
+      "name": "St. Martin of Tours' Church, Sint Maarten",
+      "built": 1950,
+      "yearDisplay": "1950",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 18.025039,
+      "lng": -63.047581,
+      "location": "Sint Maarten, North America",
+      "condition": "Church in Sint Maarten, Netherlands",
+      "summary": "St. Martin of Tours' Church, Sint Maarten — Church in Sint Maarten, Netherlands in Sint Maarten.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Martin_of_Tours'_Church,_Sint_Maarten",
+      "notability": 25
+    },
+    {
+      "id": "sint-maarten-raoul-illidge-sports-complex",
+      "name": "Raoul Illidge Sports Complex",
+      "built": 1987,
+      "yearDisplay": "1987",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 18.02875,
+      "lng": -63.066667,
+      "location": "Sint Maarten, North America",
+      "condition": "Architectural structure",
+      "summary": "Raoul Illidge Sports Complex — Architectural structure in Sint Maarten.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Raoul_Illidge_Sports_Complex",
+      "notability": 29
+    }
+  ]
 }

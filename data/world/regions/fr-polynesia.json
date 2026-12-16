@@ -63,38 +63,21 @@
   ],
   "landmarks": [
     {
-      "id": "w-fr-polynesia-marquesas-islands",
+      "id": "fr-polynesia-marquesas-islands",
       "name": "Marquesas Islands",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
+      "built": 1850,
+      "yearDisplay": "Historic",
       "ruinedYear": null,
-      "status": "natural",
-      "category": "natural",
-      "era": "modern",
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
       "lat": -8.9,
       "lng": -139.6,
       "location": "Fr. Polynesia, Oceania",
-      "condition": "Island group in French Polynesia",
-      "summary": "Marquesas Islands — Island group in French Polynesia.",
+      "condition": "UNESCO World Heritage Site · Island group in French Polynesia",
+      "summary": "Marquesas Islands — UNESCO World Heritage Site · Island group in French Polynesia in Fr. Polynesia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Marquesas_Islands",
-      "notability": 86
-    },
-    {
-      "id": "fr-polynesia-taputapuatea-marae",
-      "name": "Taputapuatea marae",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "era": "modern",
-      "lat": -16.836111,
-      "lng": -151.359167,
-      "location": "Fr. Polynesia, Oceania",
-      "condition": "UNESCO World Heritage Site · Large marae complex at Opoa in Taputapuatea, on the south eastern coast of Raiatea",
-      "summary": "Taputapuatea marae — UNESCO World Heritage Site · Large marae complex at Opoa in Taputapuatea, on the south eastern coast of Raiatea in Fr. Polynesia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taputapuatea_marae",
-      "notability": 25
+      "notability": 152
     }
   ]
 }

@@ -2,7 +2,7 @@
   "slug": "marshall-is",
   "name": "Marshall Is.",
   "nation": "Oceania",
-  "tagline": "Oceania · 0 Notable Landmarks",
+  "tagline": "Oceania · 2 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Marshall Is. (Oceania) in 3D.",
   "bbox": [
     166.8447,
@@ -61,5 +61,40 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "marshall-is-baet-ul-ahad-mosque",
+      "name": "Baet-Ul-Ahad Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 7.107833,
+      "lng": 171.374167,
+      "location": "Marshall Is., Oceania",
+      "condition": "Mosque in Delap-Uliga-Djarrit, Majuro, Marshall Islands",
+      "summary": "Baet-Ul-Ahad Mosque — Mosque in Delap-Uliga-Djarrit, Majuro, Marshall Islands in Marshall Is..",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baet-Ul-Ahad_Mosque",
+      "notability": 24
+    },
+    {
+      "id": "marshall-is-sports-stadium",
+      "name": "Sports Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 7.086828,
+      "lng": 171.375753,
+      "location": "Marshall Is., Oceania",
+      "condition": "National stadium of the Marshall Islands on Majuro",
+      "summary": "Sports Stadium — National stadium of the Marshall Islands on Majuro in Marshall Is..",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/ECC_Sports_Stadium",
+      "notability": 19
+    }
+  ]
 }
