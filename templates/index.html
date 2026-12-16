@@ -18,7 +18,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=11" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=12" />
 </head>
 <body>
   <div class="app-shell">
@@ -171,7 +171,10 @@
       </section>
 
       <!-- Bottom Dock: Switchable Thumbnails Strip / Chronological Timeline -->
-      <section class="timeline-dock" aria-label="Landmarks Strip and Timeline">
+      <section id="bottomDock" class="timeline-dock" aria-label="Landmarks Strip and Timeline">
+        <div id="dockResizeHandle" class="dock-resize-handle" title="Drag up or down to resize thumbnails (double-click to reset)">
+          <span></span>
+        </div>
         <div class="dock-side-rail">
           <div class="dock-tabs" role="tablist" aria-label="Bottom panel view">
             <button class="dock-tab active" data-dock-tab="thumbnails" role="tab" aria-selected="true">Thumbnails</button>
@@ -222,6 +225,6 @@
     </main>
   </div>
 
-  <script src="{{ url_for('static', filename='app.js') }}?v=16"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=18"></script>
 </body>
 </html>

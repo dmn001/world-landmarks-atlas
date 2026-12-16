@@ -56,6 +56,7 @@
     filter: saved.filter || "all",
     eraFilter: saved.eraFilter || "all",
     dockTab: saved.dockTab === "timeline" ? "timeline" : "thumbnails",
+    thumbHeight: typeof saved.thumbHeight === "number" ? Math.max(52, Math.min(240, saved.thumbHeight)) : 84,
     rankMode: VALID_RANK_MODES.includes(saved.rankMode) ? saved.rankMode : "all",
     sortMode: saved.sortMode === "rank" ? "rank" : "chrono",
     search: "",
@@ -149,6 +150,7 @@
         rankMode: state.rankMode,
         sortMode: state.sortMode,
         dockTab: state.dockTab,
+        thumbHeight: state.thumbHeight,
         timeMachine: state.timeMachine,
         sliderPos: state.sliderPos,
         camera: mlMap
@@ -2457,7 +2459,79 @@
     });
   }
 
+  const bottomDockEl = document.getElementById("bottomDock");
+  const dockResizeHandleEl = document.getElementById("dockResizeHandle");
+
+  function applyThumbSize(h) {
+    const clamped = Math.max(52, Math.min(240, Math.round(h)));
+    state.thumbHeight = clamped;
+    if (bottomDockEl) {
+      bottomDockEl.style.setProperty("--thumb-img-h", `${clamped}px`);
+      bottomDockEl.style.setProperty("--thumb-card-w", `${Math.round(clamped * 2.06)}px`);
+      if (mouseHintEl) {
+        const dockH = bottomDockEl.offsetHeight || clamped + 62;
+        mouseHintEl.style.bottom = `${dockH + 24}px`;
+      }
+    }
+  }
+
+  if (dockResizeHandleEl && bottomDockEl) {
+    let dragStartY = 0;
+    let dragStartH = state.thumbHeight;
+    let isDraggingDock = false;
+
+    const onDragMove = (clientY) => {
+      if (!isDraggingDock) return;
+      const dy = dragStartY - clientY;
+      applyThumbSize(dragStartH + dy);
+    };
+
+    const onDragEnd = () => {
+      if (!isDraggingDock) return;
+      isDraggingDock = false;
+      document.body.classList.remove("resizing-dock");
+      savePrefs();
+    };
+
+    dockResizeHandleEl.addEventListener("mousedown", (e) => {
+      if (state.dockTab !== "thumbnails") return;
+      e.preventDefault();
+      isDraggingDock = true;
+      dragStartY = e.clientY;
+      dragStartH = state.thumbHeight;
+      document.body.classList.add("resizing-dock");
+    });
+    window.addEventListener("mousemove", (e) => onDragMove(e.clientY));
+    window.addEventListener("mouseup", onDragEnd);
+
+    dockResizeHandleEl.addEventListener(
+      "touchstart",
+      (e) => {
+        if (state.dockTab !== "thumbnails" || !e.touches.length) return;
+        isDraggingDock = true;
+        dragStartY = e.touches[0].clientY;
+        dragStartH = state.thumbHeight;
+        document.body.classList.add("resizing-dock");
+      },
+      { passive: true }
+    );
+    window.addEventListener(
+      "touchmove",
+      (e) => {
+        if (isDraggingDock && e.touches.length) onDragMove(e.touches[0].clientY);
+      },
+      { passive: true }
+    );
+    window.addEventListener("touchend", onDragEnd);
+
+    dockResizeHandleEl.addEventListener("dblclick", () => {
+      applyThumbSize(84);
+      savePrefs();
+    });
+  }
+
   applyDockTab();
+  applyThumbSize(state.thumbHeight);
 
   /* ---------------- BOOTSTRAP ---------------- */
   switchAtlas(state.atlas, null, true);
