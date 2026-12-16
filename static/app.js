@@ -1700,6 +1700,10 @@
   }
 
   function previewLandmark(id) {
+    if (tourActive) {
+      cancelHoverPreview();
+      return;
+    }
     if (!id || id === state.selectedId) {
       cancelHoverPreview();
       return;
@@ -2259,7 +2263,7 @@
     const item = tourStops[tourIdx];
     tourIdx += 1;
     if (tourBtn) {
-      tourBtn.textContent = `■ Tour (${tourIdx}/${tourStops.length})`;
+      tourBtn.textContent = `■ Stop Tour (${tourIdx}/${tourStops.length})`;
     }
     selectLandmark(item.id, false);
     flyToTourStop(item);
