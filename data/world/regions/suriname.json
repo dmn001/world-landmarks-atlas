@@ -2,7 +2,7 @@
   "slug": "suriname",
   "name": "Suriname",
   "nation": "South America",
-  "tagline": "South America · 25 Notable Landmarks",
+  "tagline": "South America · 27 Notable Landmarks",
   "description": "Explore 2 iconic landmarks in Suriname (South America) in 3D.",
   "bbox": [
     -58.0545,
@@ -250,6 +250,23 @@
       "notability": 18
     },
     {
+      "id": "suriname-fatoeswietie-gebergte",
+      "name": "Fatoeswietie Gebergte",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 3.633333,
+      "lng": -54.166667,
+      "location": "Suriname, South America",
+      "condition": "Mountain in Suriname",
+      "summary": "Fatoeswietie Gebergte — Mountain in Suriname in Suriname.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fatoe_Switie_Mountains",
+      "notability": 11
+    },
+    {
       "id": "suriname-kasikasima",
       "name": "Kasikasima",
       "built": 1950,
@@ -316,6 +333,23 @@
       "summary": "Tafelberg — Mountain in Suriname.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tafelberg,_Suriname",
       "notability": 34
+    },
+    {
+      "id": "suriname-tebu-top",
+      "name": "Tebu Top",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 3.488889,
+      "lng": -55.151389,
+      "location": "Suriname, South America",
+      "condition": "Mountain in Suriname",
+      "summary": "Tebu Top — Mountain in Suriname in Suriname.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tebutop",
+      "notability": 15
     },
     {
       "id": "suriname-van-stockum-berg",

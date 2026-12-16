@@ -2,7 +2,7 @@
   "slug": "arizona",
   "name": "Arizona",
   "nation": "West",
-  "tagline": "West · 35 Notable Landmarks",
+  "tagline": "West · 50 Notable Landmarks",
   "description": "Explore 28 landmarks across Arizona, United States, in 3D.",
   "bbox": [
     -114.8152,
@@ -63,6 +63,23 @@
   ],
   "landmarks": [
     {
+      "id": "arizona-guevavi-mission",
+      "name": "Guevavi Mission",
+      "built": 1701,
+      "yearDisplay": "1701",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "colonial",
+      "lat": 31.409908,
+      "lng": -110.902689,
+      "location": "Arizona, West",
+      "condition": "Historic mission ruins in Arizona, USA",
+      "summary": "Guevavi Mission — Historic mission ruins in Arizona, USA in Arizona.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mission_Los_Santos_Ángeles_de_Guevavi",
+      "notability": 36
+    },
+    {
       "id": "arizona-awatovi-ruins",
       "name": "Awatovi Ruins",
       "built": 1850,
@@ -95,6 +112,23 @@
       "summary": "Bartlett Dam — Concrete multiple-arch buttress dam on the Verde River in Arizona.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bartlett_Dam",
       "notability": 42
+    },
+    {
+      "id": "arizona-boyce-thompson-arboretum",
+      "name": "Boyce Thompson Arboretum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 33.279167,
+      "lng": -111.158333,
+      "location": "Arizona, West",
+      "condition": "Botanical garden",
+      "summary": "Boyce Thompson Arboretum — Botanical garden in Arizona.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Boyce_Thompson_Arboretum",
+      "notability": 36
     },
     {
       "id": "arizona-central-arizona-project",
@@ -131,6 +165,23 @@
       "notability": 55
     },
     {
+      "id": "arizona-dream-city-church",
+      "name": "Dream City Church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 33.609928,
+      "lng": -112.031969,
+      "location": "Arizona, West",
+      "condition": "Church in Az., United States",
+      "summary": "Dream City Church — Church in Az., United States in Arizona.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dream_City_Church",
+      "notability": 36
+    },
+    {
       "id": "arizona-grand-canyon-skywalk",
       "name": "Grand Canyon Skywalk",
       "built": 1850,
@@ -148,6 +199,57 @@
       "notability": 49
     },
     {
+      "id": "arizona-kinishba-ruins",
+      "name": "Kinishba Ruins",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "frontier",
+      "lat": 33.814722,
+      "lng": -110.054444,
+      "location": "Arizona, West",
+      "condition": "Great house archaeological site in eastern Arizona on Apache lands",
+      "summary": "Kinishba Ruins — Great house archaeological site in eastern Arizona on Apache lands in Arizona.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kinishba_Ruins",
+      "notability": 36
+    },
+    {
+      "id": "arizona-lehner-mammoth-kill-site",
+      "name": "Lehner Mammoth-Kill Site",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "frontier",
+      "lat": 31.433333,
+      "lng": -110.1,
+      "location": "Arizona, West",
+      "condition": "Location in southern Arizona",
+      "summary": "Lehner Mammoth-Kill Site — Location in southern Arizona in Arizona.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lehner_Mammoth-Kill_Site",
+      "notability": 37
+    },
+    {
+      "id": "arizona-mesa-grande",
+      "name": "Mesa Grande",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "frontier",
+      "lat": 33.4342,
+      "lng": -111.845,
+      "location": "Arizona, West",
+      "condition": "Cultural park in Mesa, Arizona, preserving a group of Hohokam structures",
+      "summary": "Mesa Grande — Cultural park in Mesa, Arizona, preserving a group of Hohokam structures in Arizona.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mesa_Grande",
+      "notability": 35
+    },
+    {
       "id": "arizona-pueblo-grande-ruin-and-irrigation-sites",
       "name": "Pueblo Grande Ruin and Irrigation Sites",
       "built": 1850,
@@ -163,6 +265,23 @@
       "summary": "Pueblo Grande Ruin and Irrigation Sites — Archaeological park in Arizona.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pueblo_Grande_Ruin_and_Irrigation_Sites",
       "notability": 40
+    },
+    {
+      "id": "arizona-snaketown",
+      "name": "Snaketown",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "frontier",
+      "lat": 33.183056,
+      "lng": -111.92,
+      "location": "Arizona, West",
+      "condition": "Archaeological site of the Hohokam people, southeast of Phoenix, Arizona",
+      "summary": "Snaketown — Archaeological site of the Hohokam people, southeast of Phoenix, Arizona in Arizona.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Snaketown",
+      "notability": 35
     },
     {
       "id": "arizona-state-farm-stadium",
@@ -267,6 +386,23 @@
       "notability": 127
     },
     {
+      "id": "arizona-heard-museum",
+      "name": "Heard Museum",
+      "built": 1929,
+      "yearDisplay": "1929",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 33.4735,
+      "lng": -112.074,
+      "location": "Arizona, West",
+      "condition": "Art and culture museum in Phoenix, Arizona",
+      "summary": "Heard Museum — Art and culture museum in Phoenix, Arizona in Arizona.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Heard_Museum",
+      "notability": 38
+    },
+    {
       "id": "arizona-coolidge-dam",
       "name": "Coolidge Dam",
       "built": 1930,
@@ -318,6 +454,23 @@
       "notability": 41
     },
     {
+      "id": "arizona-hunt-s-tomb",
+      "name": "Hunt's Tomb",
+      "built": 1932,
+      "yearDisplay": "1932",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 33.451889,
+      "lng": -111.944361,
+      "location": "Arizona, West",
+      "condition": "Tomb of former governor of Arizona, United States",
+      "summary": "Hunt's Tomb — Tomb of former governor of Arizona, United States in Arizona.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hunt's_Tomb",
+      "notability": 35
+    },
+    {
       "id": "arizona-parker-dam",
       "name": "Parker Dam",
       "built": 1934,
@@ -333,6 +486,23 @@
       "summary": "Parker Dam — Dam on the Colorado River between California and Arizona in Arizona.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Parker_Dam",
       "notability": 43
+    },
+    {
+      "id": "arizona-desert-botanical-garden",
+      "name": "Desert Botanical Garden",
+      "built": 1937,
+      "yearDisplay": "1937",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 33.461944,
+      "lng": -111.944722,
+      "location": "Arizona, West",
+      "condition": "Non-profit organization in Arizona, USA",
+      "summary": "Desert Botanical Garden — Non-profit organization in Arizona, USA in Arizona.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Desert_Botanical_Garden",
+      "notability": 35
     },
     {
       "id": "arizona-agathla-peak",
@@ -471,6 +641,23 @@
       "notability": 41
     },
     {
+      "id": "arizona-marble-canyon",
+      "name": "Marble Canyon",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 36.863622,
+      "lng": -111.590153,
+      "location": "Arizona, West",
+      "condition": "Section of the Colorado River canyon from Lee's Ferry to the confluence with the Little Colorado River",
+      "summary": "Marble Canyon — Section of the Colorado River canyon from Lee's Ferry to the confluence with the Little Colorado River in Arizona.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Marble_Canyon",
+      "notability": 35
+    },
+    {
       "id": "arizona-mount-graham",
       "name": "Mount Graham",
       "built": 1950,
@@ -486,6 +673,23 @@
       "summary": "Mount Graham — Mountain in the Pinaleño Mountains in Graham County, Arizona, United States in Arizona.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Graham",
       "notability": 46
+    },
+    {
+      "id": "arizona-mount-wrightson",
+      "name": "Mount Wrightson",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 31.69612,
+      "lng": -110.8481,
+      "location": "Arizona, West",
+      "condition": "Peak in the Santa Rita Mountains",
+      "summary": "Mount Wrightson — Peak in the Santa Rita Mountains in Arizona.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Wrightson",
+      "notability": 37
     },
     {
       "id": "arizona-oak-creek-canyon",
@@ -522,6 +726,23 @@
       "notability": 39
     },
     {
+      "id": "arizona-sentinel-peak",
+      "name": "Sentinel Peak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 32.2106,
+      "lng": -110.992,
+      "location": "Arizona, West",
+      "condition": "Mountain in Arizona, United States of America",
+      "summary": "Sentinel Peak — Mountain in Arizona, United States of America in Arizona.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sentinel_Peak_(Arizona)",
+      "notability": 35
+    },
+    {
       "id": "arizona-sunset-crater",
       "name": "Sunset Crater",
       "built": 1950,
@@ -539,6 +760,23 @@
       "notability": 50
     },
     {
+      "id": "arizona-superstition-mountain",
+      "name": "Superstition Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 33.411017,
+      "lng": -111.400764,
+      "location": "Arizona, West",
+      "condition": "Mountain in Pinal County, Arizona, United States",
+      "summary": "Superstition Mountain — Mountain in Pinal County, Arizona, United States in Arizona.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Superstition_Mountain",
+      "notability": 35
+    },
+    {
       "id": "arizona-tempe-butte",
       "name": "Tempe Butte",
       "built": 1950,
@@ -554,6 +792,23 @@
       "summary": "Tempe Butte — Mountain in United States of America in Arizona.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tempe_Butte",
       "notability": 39
+    },
+    {
+      "id": "arizona-watson-lake",
+      "name": "Watson Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 34.5869,
+      "lng": -112.423,
+      "location": "Arizona, West",
+      "condition": "Lake in Yavapai County, Arizona, United States of America",
+      "summary": "Watson Lake — Lake in Yavapai County, Arizona, United States of America in Arizona.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Watson_Lake_(Arizona)",
+      "notability": 35
     },
     {
       "id": "arizona-yuma-territorial-prison",

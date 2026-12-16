@@ -44,7 +44,7 @@
 
   const saved = loadSavedPrefs();
   const VALID_ATLASES = ["world", "us", "uk", "vegas"];
-  const VALID_RANK_MODES = ["all", "top3-unit", "top10", "top20", "top50"];
+  const VALID_RANK_MODES = ["all", "top3-unit", "top10", "top20", "top50", "top100"];
 
   const state = {
     atlas: VALID_ATLASES.includes(saved.atlas) ? saved.atlas : "world",
@@ -402,6 +402,8 @@
       result = byRank.slice(0, 20);
     } else if (state.rankMode === "top50") {
       result = byRank.slice(0, 50);
+    } else if (state.rankMode === "top100") {
+      result = byRank.slice(0, 100);
     }
 
     const enriched = result.map((item) => ({
@@ -1842,7 +1844,7 @@
     }
 
     const [meta] = await Promise.all([
-      fetch(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=6`).then((r) => r.json()),
+      fetch(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=7`).then((r) => r.json()),
       ensureAtlasBordersLoaded(atlas),
     ]);
 
@@ -1889,7 +1891,7 @@
   async function loadRegion(slug, opts = {}) {
     const isInitialLoad = Boolean(opts.isInitialLoad);
     const keepCamera = Boolean(opts.keepCamera);
-    const data = await fetch(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=6`).then((r) =>
+    const data = await fetch(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=7`).then((r) =>
       r.json()
     );
     state.region = data;
@@ -2131,7 +2133,7 @@
   function ensureGlobalSearchIndex() {
     if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
     if (!globalSearchPromise) {
-      globalSearchPromise = fetch("/api/atlas/search-index?v=6")
+      globalSearchPromise = fetch("/api/atlas/search-index?v=7")
         .then((r) => r.json())
         .then((rows) => {
           globalSearchIndex = Array.isArray(rows) ? rows : [];

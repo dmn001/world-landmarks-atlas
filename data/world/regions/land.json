@@ -2,7 +2,7 @@
   "slug": "land",
   "name": "Åland",
   "nation": "Europe",
-  "tagline": "Europe · 0 Notable Landmarks",
+  "tagline": "Europe · 4 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Åland (Europe) in 3D.",
   "bbox": [
     19.519,
@@ -61,5 +61,74 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "land-church-of-st-olaf",
+      "name": "Church of St. Olaf",
+      "built": 1201,
+      "yearDisplay": "1201",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 60.155038,
+      "lng": 19.948451,
+      "location": "Åland, Europe",
+      "condition": "Church building in Jomala, Åland, Finland",
+      "summary": "Church of St. Olaf — Church building in Jomala, Åland, Finland in Åland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Olaf's_Church,_Jomala",
+      "notability": 34
+    },
+    {
+      "id": "land-kastelholm-castle",
+      "name": "Kastelholm Castle",
+      "built": 1400,
+      "yearDisplay": "1400",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 60.232904,
+      "lng": 20.080661,
+      "location": "Åland, Europe",
+      "condition": "Medieval castle on Åland, Sweden",
+      "summary": "Kastelholm Castle — Medieval castle on Åland, Sweden in Åland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kastelholm_Castle",
+      "notability": 44
+    },
+    {
+      "id": "land-land-maritime-museum",
+      "name": "Åland Maritime Museum",
+      "built": 1949,
+      "yearDisplay": "1949",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 60.096944,
+      "lng": 19.926389,
+      "location": "Åland, Europe",
+      "condition": "Museum in Mariehamn, Åland, Finland",
+      "summary": "Åland Maritime Museum — Museum in Mariehamn, Åland, Finland in Åland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Åland_Maritime_Museum",
+      "notability": 36
+    },
+    {
+      "id": "land-orrdalsklint",
+      "name": "Orrdalsklint",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 60.328333,
+      "lng": 20.121111,
+      "location": "Åland, Europe",
+      "condition": "Highest peak of Åland",
+      "summary": "Orrdalsklint — Highest peak of Åland in Åland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Orrdalsklint",
+      "notability": 37
+    }
+  ]
 }

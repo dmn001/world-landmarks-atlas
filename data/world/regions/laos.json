@@ -2,7 +2,7 @@
   "slug": "laos",
   "name": "Laos",
   "nation": "Asia",
-  "tagline": "Asia · 23 Notable Landmarks",
+  "tagline": "Asia · 25 Notable Landmarks",
   "description": "Explore 3 iconic landmarks in Laos (Asia) in 3D.",
   "bbox": [
     100.1149,
@@ -437,6 +437,23 @@
       "notability": 51
     },
     {
+      "id": "laos-third-thai-lao-friendship-bridge",
+      "name": "Third Thai–Lao Friendship Bridge",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 17.4925,
+      "lng": 104.728333,
+      "location": "Laos, Asia",
+      "condition": "Bridge in Khammouane Province, Laos",
+      "summary": "Third Thai–Lao Friendship Bridge — Bridge in Khammouane Province, Laos in Laos.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Third_Thai–Lao_Friendship_Bridge",
+      "notability": 35
+    },
+    {
       "id": "laos-xayaburi-dam",
       "name": "Xayaburi Dam",
       "built": 2012,
@@ -452,6 +469,23 @@
       "summary": "Xayaburi Dam — Dam in Laos.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Xayaburi_Dam",
       "notability": 35
+    },
+    {
+      "id": "laos-fourth-thai-lao-friendship-bridge",
+      "name": "Fourth Thai–Lao Friendship Bridge",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 20.283333,
+      "lng": 100.416667,
+      "location": "Laos, Asia",
+      "condition": "Bridge in Houayxay, Bokèo Province",
+      "summary": "Fourth Thai–Lao Friendship Bridge — Bridge in Houayxay, Bokèo Province in Laos.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fourth_Thai–Lao_Friendship_Bridge",
+      "notability": 39
     }
   ]
 }

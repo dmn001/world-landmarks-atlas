@@ -2,7 +2,7 @@
   "slug": "fr-polynesia",
   "name": "Fr. Polynesia",
   "nation": "Oceania",
-  "tagline": "Oceania · 1 Notable Landmarks",
+  "tagline": "Oceania · 3 Notable Landmarks",
   "description": "Explore 1 iconic landmarks in Fr. Polynesia (Oceania) in 3D.",
   "bbox": [
     -151.5124,
@@ -78,6 +78,40 @@
       "summary": "Marquesas Islands — UNESCO World Heritage Site · Island group in French Polynesia in Fr. Polynesia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Marquesas_Islands",
       "notability": 152
+    },
+    {
+      "id": "fr-polynesia-taputapuatea-marae",
+      "name": "Taputapuatea marae",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": -16.836111,
+      "lng": -151.359167,
+      "location": "Fr. Polynesia, Oceania",
+      "condition": "UNESCO World Heritage Site · Large marae complex at Opoa in Taputapuatea, on the south eastern coast of Raiatea",
+      "summary": "Taputapuatea marae — UNESCO World Heritage Site · Large marae complex at Opoa in Taputapuatea, on the south eastern coast of Raiatea in Fr. Polynesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taputapuatea_marae",
+      "notability": 69
+    },
+    {
+      "id": "fr-polynesia-mont-orohena",
+      "name": "Mont Orohena",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -17.623056,
+      "lng": -149.476944,
+      "location": "Fr. Polynesia, Oceania",
+      "condition": "Mountain on the island of Tahiti",
+      "summary": "Mont Orohena — Mountain on the island of Tahiti in Fr. Polynesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mont_Orohena",
+      "notability": 62
     }
   ]
 }

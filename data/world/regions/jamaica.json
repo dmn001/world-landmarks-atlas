@@ -2,7 +2,7 @@
   "slug": "jamaica",
   "name": "Jamaica",
   "nation": "North America",
-  "tagline": "North America · 23 Notable Landmarks",
+  "tagline": "North America · 25 Notable Landmarks",
   "description": "Explore 1 iconic landmarks in Jamaica (North America) in 3D.",
   "bbox": [
     -78.3395,
@@ -335,6 +335,23 @@
       "notability": 15
     },
     {
+      "id": "jamaica-dunn-s-hole",
+      "name": "Dunn's Hole",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 18.362019,
+      "lng": -77.447433,
+      "location": "Jamaica, North America",
+      "condition": "Cave in Jamaica",
+      "summary": "Dunn's Hole — Cave in Jamaica in Jamaica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dunn's_Hole",
+      "notability": 15
+    },
+    {
       "id": "jamaica-gourie-cave",
       "name": "Gourie Cave",
       "built": 1950,
@@ -367,6 +384,23 @@
       "summary": "Hutchinson's Hole — Sinkhole in Saint Ann, Jamaica in Jamaica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hutchinson's_Hole",
       "notability": 26
+    },
+    {
+      "id": "jamaica-morgans-pond-hole",
+      "name": "Morgans Pond Hole",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 18.133453,
+      "lng": -77.475244,
+      "location": "Jamaica, North America",
+      "condition": "Cave in Jamaica",
+      "summary": "Morgans Pond Hole — Cave in Jamaica in Jamaica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Morgans_Pond_Hole",
+      "notability": 14
     },
     {
       "id": "jamaica-oxford-cave",

@@ -2,7 +2,7 @@
   "slug": "hawaii",
   "name": "Hawaii",
   "nation": "West",
-  "tagline": "West · 35 Notable Landmarks",
+  "tagline": "West · 50 Notable Landmarks",
   "description": "Explore 13 landmarks across Hawaii, United States, in 3D.",
   "bbox": [
     -159.7644,
@@ -165,6 +165,23 @@
       "notability": 54
     },
     {
+      "id": "hawaii-hawaii-shingon-mission",
+      "name": "Hawaii Shingon Mission",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "frontier",
+      "lat": 21.284722,
+      "lng": -157.849167,
+      "location": "Hawaii, West",
+      "condition": "Notable landmark",
+      "summary": "Hawaii Shingon Mission — Notable landmark in Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hawaii_Shingon_Mission",
+      "notability": 28
+    },
+    {
       "id": "hawaii-iraivan-temple",
       "name": "Iraivan Temple",
       "built": 1850,
@@ -199,6 +216,40 @@
       "notability": 45
     },
     {
+      "id": "hawaii-kaim",
+      "name": "Kaimū",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "frontier",
+      "lat": 19.358333,
+      "lng": -154.975,
+      "location": "Hawaii, West",
+      "condition": "Human settlement in Hawaii County, Hawaii, United States of America",
+      "summary": "Kaimū — Human settlement in Hawaii County, Hawaii, United States of America in Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaimū,_Hawaii",
+      "notability": 29
+    },
+    {
+      "id": "hawaii-kaunolu-village-site",
+      "name": "Kaunolu Village Site",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "frontier",
+      "lat": 20.734722,
+      "lng": -156.964444,
+      "location": "Hawaii, West",
+      "condition": "Archaeological site in Lanai, United States of America",
+      "summary": "Kaunolu Village Site — Archaeological site in Lanai, United States of America in Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaunolū_Village_Site",
+      "notability": 28
+    },
+    {
       "id": "hawaii-kawaiaha-o-church",
       "name": "Kawaiahaʻo Church",
       "built": 1850,
@@ -216,6 +267,23 @@
       "notability": 35
     },
     {
+      "id": "hawaii-kuamoo-burials",
+      "name": "Kuamoo Burials",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "frontier",
+      "lat": 19.550817,
+      "lng": -155.958883,
+      "location": "Hawaii, West",
+      "condition": "Archaeological site in Kona District, United States of America",
+      "summary": "Kuamoo Burials — Archaeological site in Kona District, United States of America in Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kuamoʻo_Burials",
+      "notability": 29
+    },
+    {
       "id": "hawaii-moku-ula",
       "name": "Mokuʻula",
       "built": 1850,
@@ -231,6 +299,23 @@
       "summary": "Mokuʻula — Historic house in Hawaii, United States in Hawaii.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mokuʻula",
       "notability": 33
+    },
+    {
+      "id": "hawaii-queen-kapi-olani-regional-park",
+      "name": "Queen Kapiʻolani Regional Park",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 21.2692,
+      "lng": -157.819,
+      "location": "Hawaii, West",
+      "condition": "Public park in Hawaii",
+      "summary": "Queen Kapiʻolani Regional Park — Public park in Hawaii in Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kapiʻolani_Park",
+      "notability": 28
     },
     {
       "id": "hawaii-star-of-the-sea-painted-church",
@@ -282,6 +367,40 @@
       "summary": "Ulupo Heiau State Historic Site — Historic Place in Honolulu County, Hawaii in Hawaii.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ulupō_Heiau_State_Historic_Site",
       "notability": 31
+    },
+    {
+      "id": "hawaii-waimea-valley",
+      "name": "Waimea Valley",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 21.6339,
+      "lng": -158.052,
+      "location": "Hawaii, West",
+      "condition": "Botanical garden",
+      "summary": "Waimea Valley — Botanical garden in Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Waimea_Valley",
+      "notability": 28
+    },
+    {
+      "id": "hawaii-wananalua-congregational-church",
+      "name": "Wananalua Congregational Church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 20.751667,
+      "lng": -155.986667,
+      "location": "Hawaii, West",
+      "condition": "Church building in Hana, United States of America",
+      "summary": "Wananalua Congregational Church — Church building in Hana, United States of America in Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wananalua_Congregational_Church",
+      "notability": 28
     },
     {
       "id": "hawaii-iolani-palace",
@@ -369,6 +488,23 @@
       "notability": 33
     },
     {
+      "id": "hawaii-moloka-i-light",
+      "name": "Moloka'i Light",
+      "built": 1909,
+      "yearDisplay": "1909",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 21.212222,
+      "lng": -156.9725,
+      "location": "Hawaii, West",
+      "condition": "Lighthouse in Hawaii, United States",
+      "summary": "Moloka'i Light — Lighthouse in Hawaii, United States in Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Molokaʻi_Light",
+      "notability": 29
+    },
+    {
       "id": "hawaii-hawai-i-volcanoes-national-park",
       "name": "Hawaiʻi Volcanoes National Park",
       "built": 1916,
@@ -420,6 +556,23 @@
       "notability": 45
     },
     {
+      "id": "hawaii-opaeka-a-falls",
+      "name": "'Opaeka'a Falls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 22.052222,
+      "lng": -159.364167,
+      "location": "Hawaii, West",
+      "condition": "Waterfall on the Wailua River",
+      "summary": "'Opaeka'a Falls — Waterfall on the Wailua River in Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/ʻŌpaekaʻa_Falls",
+      "notability": 28
+    },
+    {
       "id": "hawaii-diamond-head",
       "name": "Diamond Head",
       "built": 1950,
@@ -454,6 +607,23 @@
       "notability": 30
     },
     {
+      "id": "hawaii-hi-ilawe-falls",
+      "name": "Hiʻilawe Falls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 20.094444,
+      "lng": -155.595833,
+      "location": "Hawaii, West",
+      "condition": "Waterfall in Hawaii, United States",
+      "summary": "Hiʻilawe Falls — Waterfall in Hawaii, United States in Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hiʻilawe_Waterfall",
+      "notability": 29
+    },
+    {
       "id": "hawaii-lake-waiau",
       "name": "Lake Waiau",
       "built": 1950,
@@ -469,6 +639,23 @@
       "summary": "Lake Waiau — Lake in United States of America in Hawaii.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Waiau",
       "notability": 32
+    },
+    {
+      "id": "hawaii-manawaiopuna-falls",
+      "name": "Manawaiopuna Falls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 21.988333,
+      "lng": -159.525556,
+      "location": "Hawaii, West",
+      "condition": "Waterfall in Kauai, Hawaii, United States",
+      "summary": "Manawaiopuna Falls — Waterfall in Kauai, Hawaii, United States in Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mānāwaiopuna_Falls",
+      "notability": 29
     },
     {
       "id": "hawaii-manoa-falls",
@@ -539,6 +726,40 @@
       "notability": 39
     },
     {
+      "id": "hawaii-puu-kukui",
+      "name": "Puu Kukui",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 20.8906,
+      "lng": -156.586,
+      "location": "Hawaii, West",
+      "condition": "Mountain in United States of America",
+      "summary": "Puu Kukui — Mountain in United States of America in Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Puʻu_Kukui",
+      "notability": 29
+    },
+    {
+      "id": "hawaii-p-n-au",
+      "name": "Pānīʻau",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 21.938611,
+      "lng": -160.083333,
+      "location": "Hawaii, West",
+      "condition": "Mountain in Hawaii, United States of America",
+      "summary": "Pānīʻau — Mountain in Hawaii, United States of America in Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Pānīʻau",
+      "notability": 27
+    },
+    {
       "id": "hawaii-rainbow-falls",
       "name": "Rainbow Falls",
       "built": 1950,
@@ -607,6 +828,23 @@
       "notability": 34
     },
     {
+      "id": "hawaii-waikiki-shell",
+      "name": "Waikiki Shell",
+      "built": 1956,
+      "yearDisplay": "1956",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 21.271667,
+      "lng": -157.821389,
+      "location": "Hawaii, West",
+      "condition": "Outdoor concert venue in Honolulu, Hawaii",
+      "summary": "Waikiki Shell — Outdoor concert venue in Honolulu, Hawaii in Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Waikiki_Shell",
+      "notability": 29
+    },
+    {
       "id": "hawaii-haleakal-national-park",
       "name": "Haleakalā National Park",
       "built": 1961,
@@ -656,6 +894,23 @@
       "summary": "Shangri La Museum — Museum founded by Doris Duke, Islamic-style mansion in Hawaii in Hawaii.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shangri_La_(Doris_Duke)",
       "notability": 33
+    },
+    {
+      "id": "hawaii-kawai-nui-marsh",
+      "name": "Kawai Nui Marsh",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 21.391864,
+      "lng": -157.758028,
+      "location": "Hawaii, West",
+      "condition": "Park in Honolulu County, Hawaii, United States of America",
+      "summary": "Kawai Nui Marsh — Park in Honolulu County, Hawaii, United States of America in Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kawainui_Marsh",
+      "notability": 27
     }
   ]
 }

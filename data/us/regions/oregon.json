@@ -2,7 +2,7 @@
   "slug": "oregon",
   "name": "Oregon",
   "nation": "West",
-  "tagline": "West · 35 Notable Landmarks",
+  "tagline": "West · 50 Notable Landmarks",
   "description": "Explore 25 landmarks across Oregon, United States, in 3D.",
   "bbox": [
     -124.5532,
@@ -80,6 +80,23 @@
       "notability": 45
     },
     {
+      "id": "oregon-burnside-bridge",
+      "name": "Burnside Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 45.5231,
+      "lng": -122.667,
+      "location": "Oregon, West",
+      "condition": "Bridge in Portland, Oregon, USA",
+      "summary": "Burnside Bridge — Bridge in Portland, Oregon, USA in Oregon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Burnside_Bridge",
+      "notability": 36
+    },
+    {
       "id": "oregon-fort-clatsop",
       "name": "Fort Clatsop",
       "built": 1850,
@@ -148,6 +165,23 @@
       "notability": 42
     },
     {
+      "id": "oregon-owyhee-dam",
+      "name": "Owyhee Dam",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 43.641944,
+      "lng": -117.2425,
+      "location": "Oregon, West",
+      "condition": "Dam in Malheur County, Oregon, United States of America",
+      "summary": "Owyhee Dam — Dam in Malheur County, Oregon, United States of America in Oregon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Owyhee_Dam",
+      "notability": 35
+    },
+    {
       "id": "oregon-paisley-caves",
       "name": "Paisley Caves",
       "built": 1850,
@@ -180,6 +214,23 @@
       "summary": "Reser Stadium — Outdoor athletic stadium in Corvallis, Oregon at Oregon State University in Oregon.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Reser_Stadium",
       "notability": 39
+    },
+    {
+      "id": "oregon-siletz-agency-site",
+      "name": "Siletz Agency Site",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 44.7233,
+      "lng": -123.909,
+      "location": "Oregon, West",
+      "condition": "Government Indian agency in Oregon, USA",
+      "summary": "Siletz Agency Site — Government Indian agency in Oregon, USA in Oregon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Siletz_Agency_Site",
+      "notability": 35
     },
     {
       "id": "oregon-st-johns-bridge",
@@ -250,6 +301,23 @@
       "notability": 42
     },
     {
+      "id": "oregon-fort-klamath",
+      "name": "Fort Klamath",
+      "built": 1863,
+      "yearDisplay": "1863",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "frontier",
+      "lat": 42.69152,
+      "lng": -121.97335,
+      "location": "Oregon, West",
+      "condition": "Park and former fort in Oregon, USA",
+      "summary": "Fort Klamath — Park and former fort in Oregon, USA in Oregon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Klamath",
+      "notability": 35
+    },
+    {
       "id": "oregon-fort-stevens",
       "name": "Fort Stevens",
       "built": 1863,
@@ -265,6 +333,23 @@
       "summary": "Fort Stevens — Historic military installation in Clatsop County, Oregon, United States in Oregon.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Stevens_(Oregon)",
       "notability": 43
+    },
+    {
+      "id": "oregon-kam-wah-chung-co-museum",
+      "name": "Kam Wah Chung & Co. Museum",
+      "built": 1866,
+      "yearDisplay": "1866",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 44.418688,
+      "lng": -118.956922,
+      "location": "Oregon, West",
+      "condition": "Hisoric building and museum in John Day, Oregon, USA",
+      "summary": "Kam Wah Chung & Co. Museum — Hisoric building and museum in John Day, Oregon, USA in Oregon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kam_Wah_Chung_&_Co._Museum",
+      "notability": 35
     },
     {
       "id": "oregon-heceta-head-light",
@@ -299,6 +384,23 @@
       "summary": "Portland Art Museum — Art museum in Portland, Oregon in Oregon.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Portland_Art_Museum",
       "notability": 43
+    },
+    {
+      "id": "oregon-broadway-bridge",
+      "name": "Broadway Bridge",
+      "built": 1912,
+      "yearDisplay": "1912",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 45.531917,
+      "lng": -122.673861,
+      "location": "Oregon, West",
+      "condition": "Bridge in Portland, Oregon, USA",
+      "summary": "Broadway Bridge — Bridge in Portland, Oregon, USA in Oregon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Broadway_Bridge_(Portland,_Oregon)",
+      "notability": 35
     },
     {
       "id": "oregon-bridge-of-the-gods",
@@ -437,6 +539,23 @@
       "notability": 46
     },
     {
+      "id": "oregon-mount-ashland",
+      "name": "Mount Ashland",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 42.080556,
+      "lng": -122.717222,
+      "location": "Oregon, West",
+      "condition": "Mountain in United States of America",
+      "summary": "Mount Ashland — Mountain in United States of America in Oregon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Ashland",
+      "notability": 34
+    },
+    {
       "id": "oregon-mount-bachelor",
       "name": "Mount Bachelor",
       "built": 1950,
@@ -503,6 +622,23 @@
       "summary": "Mount McLoughlin — Stratovolcano in the Cascade Range of southern Oregon in Oregon.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_McLoughlin",
       "notability": 45
+    },
+    {
+      "id": "oregon-mount-scott",
+      "name": "Mount Scott",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 42.923611,
+      "lng": -122.014722,
+      "location": "Oregon, West",
+      "condition": "Mountain in United States of America",
+      "summary": "Mount Scott — Mountain in United States of America in Oregon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Scott_(Klamath_County,_Oregon)",
+      "notability": 36
     },
     {
       "id": "oregon-mount-thielsen",
@@ -607,6 +743,57 @@
       "notability": 40
     },
     {
+      "id": "oregon-wallowa-lake",
+      "name": "Wallowa Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 45.308889,
+      "lng": -117.210556,
+      "location": "Oregon, West",
+      "condition": "Lake of Oregon, United States",
+      "summary": "Wallowa Lake — Lake of Oregon, United States in Oregon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wallowa_Lake",
+      "notability": 35
+    },
+    {
+      "id": "oregon-willamette-falls",
+      "name": "Willamette Falls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 45.3524,
+      "lng": -122.618,
+      "location": "Oregon, West",
+      "condition": "Waterfall on the Willamette River in Oregon, United States",
+      "summary": "Willamette Falls — Waterfall on the Willamette River in Oregon, United States in Oregon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Willamette_Falls",
+      "notability": 35
+    },
+    {
+      "id": "oregon-morrison-bridge",
+      "name": "Morrison Bridge",
+      "built": 1958,
+      "yearDisplay": "1958",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 45.5179,
+      "lng": -122.67,
+      "location": "Oregon, West",
+      "condition": "Bridge in Portland, Oregon, USA",
+      "summary": "Morrison Bridge — Bridge in Portland, Oregon, USA in Oregon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Morrison_Bridge",
+      "notability": 35
+    },
+    {
       "id": "oregon-john-day-dam",
       "name": "John Day Dam",
       "built": 1959,
@@ -622,6 +809,23 @@
       "summary": "John Day Dam — Concrete gravity run-of-the-river dam on the Columbia River in Oregon and Washington, United States in Oregon.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Day_Dam",
       "notability": 36
+    },
+    {
+      "id": "oregon-statue-of-paul-bunyan",
+      "name": "Statue of Paul Bunyan",
+      "built": 1959,
+      "yearDisplay": "1959",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 45.583817,
+      "lng": -122.686598,
+      "location": "Oregon, West",
+      "condition": "Public artwork in Portland, Oregon, USA",
+      "summary": "Statue of Paul Bunyan — Public artwork in Portland, Oregon, USA in Oregon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Statue_of_Paul_Bunyan_(Portland,_Oregon)",
+      "notability": 35
     },
     {
       "id": "oregon-autzen-stadium",
@@ -641,6 +845,40 @@
       "notability": 44
     },
     {
+      "id": "oregon-u-s-bancorp-tower",
+      "name": "U.S. Bancorp Tower",
+      "built": 1983,
+      "yearDisplay": "1983",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 45.5228,
+      "lng": -122.6759,
+      "location": "Oregon, West",
+      "condition": "Skyscraper in Portland, Oregon",
+      "summary": "U.S. Bancorp Tower — Skyscraper in Portland, Oregon in Oregon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/U.S._Bancorp_Tower",
+      "notability": 35
+    },
+    {
+      "id": "oregon-portlandia",
+      "name": "Portlandia",
+      "built": 1985,
+      "yearDisplay": "1985",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 45.515556,
+      "lng": -122.679167,
+      "location": "Oregon, West",
+      "condition": "Statue by Raymond Kaskey in Portland, USA",
+      "summary": "Portlandia — Statue by Raymond Kaskey in Portland, USA in Oregon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Portlandia_(statue)",
+      "notability": 36
+    },
+    {
       "id": "oregon-evergreen-aviation-space-museum",
       "name": "Evergreen Aviation & Space Museum",
       "built": 1991,
@@ -656,6 +894,23 @@
       "summary": "Evergreen Aviation & Space Museum — Aerospace museum in McMinnville, Oregon, USA in Oregon.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/North_American_Aerospace_Museum",
       "notability": 46
+    },
+    {
+      "id": "oregon-hillsboro-stadium",
+      "name": "Hillsboro Stadium",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 45.554569,
+      "lng": -122.906628,
+      "location": "Oregon, West",
+      "condition": "Sport stadium in Oregon, USA",
+      "summary": "Hillsboro Stadium — Sport stadium in Oregon, USA in Oregon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hillsboro_Stadium",
+      "notability": 36
     }
   ]
 }

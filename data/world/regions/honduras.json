@@ -2,7 +2,7 @@
   "slug": "honduras",
   "name": "Honduras",
   "nation": "North America",
-  "tagline": "North America · 25 Notable Landmarks",
+  "tagline": "North America · 40 Notable Landmarks",
   "description": "Explore 2 iconic landmarks in Honduras (North America) in 3D.",
   "bbox": [
     -89.3626,
@@ -80,6 +80,40 @@
       "notability": 118
     },
     {
+      "id": "honduras-santa-b-rbara-fortress",
+      "name": "Santa Bárbara fortress",
+      "built": 1550,
+      "yearDisplay": "1550",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 15.921094,
+      "lng": -85.952594,
+      "location": "Honduras, North America",
+      "condition": "Notable landmark",
+      "summary": "Santa Bárbara fortress — Notable landmark in Honduras.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Bárbara_fortress",
+      "notability": 20
+    },
+    {
+      "id": "honduras-st-rose-cathedral-santa-rosa-de-cop-n",
+      "name": "St. Rose Cathedral, Santa Rosa de Copán",
+      "built": 1803,
+      "yearDisplay": "1803",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 14.767394,
+      "lng": -88.777642,
+      "location": "Honduras, North America",
+      "condition": "Church in Santa Rosa de Copán, Honduras",
+      "summary": "St. Rose Cathedral, Santa Rosa de Copán — Church in Santa Rosa de Copán, Honduras in Honduras.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Rose_Cathedral,_Santa_Rosa_de_Copán",
+      "notability": 20
+    },
+    {
       "id": "honduras-altar-q",
       "name": "Altar Q",
       "built": 1850,
@@ -131,6 +165,23 @@
       "notability": 35
     },
     {
+      "id": "honduras-estadio-humberto-micheletti",
+      "name": "Estadio Humberto Micheletti",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 15.400672,
+      "lng": -87.815287,
+      "location": "Honduras, North America",
+      "condition": "Football stadium in El Progreso, Honduras",
+      "summary": "Estadio Humberto Micheletti — Football stadium in El Progreso, Honduras in Honduras.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Humberto_Micheletti_Stadium",
+      "notability": 13
+    },
+    {
       "id": "honduras-estadio-nilmo-edwards",
       "name": "Estadio Nilmo Edwards",
       "built": 1850,
@@ -148,6 +199,23 @@
       "notability": 24
     },
     {
+      "id": "honduras-estadio-rub-n-guifarro",
+      "name": "Estadio Rubén Guifarro",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 14.842502,
+      "lng": -85.886591,
+      "location": "Honduras, North America",
+      "condition": "Notable landmark",
+      "summary": "Estadio Rubén Guifarro — Notable landmark in Honduras.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Rubén_Guifarro",
+      "notability": 15
+    },
+    {
       "id": "honduras-fortaleza-de-san-fernando",
       "name": "Fortaleza de San Fernando",
       "built": 1850,
@@ -163,6 +231,23 @@
       "summary": "Fortaleza de San Fernando — Fortification in Honduras in Honduras.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fortaleza_de_San_Fernando",
       "notability": 33
+    },
+    {
+      "id": "honduras-la-merced-church",
+      "name": "La Merced Church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 14.457372,
+      "lng": -87.639533,
+      "location": "Honduras, North America",
+      "condition": "Historic monument in Comayagua, Honduras",
+      "summary": "La Merced Church — Historic monument in Comayagua, Honduras in Honduras.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Merced_Church_(Honduras)",
+      "notability": 19
     },
     {
       "id": "honduras-lancetilla-botanical-garden",
@@ -199,6 +284,57 @@
       "notability": 27
     },
     {
+      "id": "honduras-national-gallery-of-art",
+      "name": "National Gallery of Art",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 14.104139,
+      "lng": -87.204542,
+      "location": "Honduras, North America",
+      "condition": "Art museum in Tegucigalpa, Honduras",
+      "summary": "National Gallery of Art — Art museum in Tegucigalpa, Honduras in Honduras.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Gallery_of_Art_(Honduras)",
+      "notability": 19
+    },
+    {
+      "id": "honduras-rio-amarillo",
+      "name": "Rio Amarillo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 14.889444,
+      "lng": -89.003056,
+      "location": "Honduras, North America",
+      "condition": "Archaeological site of the Mayan civilization",
+      "summary": "Rio Amarillo — Archaeological site of the Mayan civilization in Honduras.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rio_Amarillo_(Mayan_site)",
+      "notability": 17
+    },
+    {
+      "id": "honduras-tenamp-a",
+      "name": "Tenampúa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 14.233342,
+      "lng": -87.550003,
+      "location": "Honduras, North America",
+      "condition": "Archaeological site in Honduras",
+      "summary": "Tenampúa — Archaeological site in Honduras in Honduras.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tenampúa",
+      "notability": 19
+    },
+    {
       "id": "honduras-yarumela",
       "name": "Yarumela",
       "built": 1850,
@@ -216,6 +352,23 @@
       "notability": 29
     },
     {
+      "id": "honduras-cerro-congol-n",
+      "name": "Cerro Congolón",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 14.187694,
+      "lng": -88.552222,
+      "location": "Honduras, North America",
+      "condition": "Mountain in Honduras",
+      "summary": "Cerro Congolón — Mountain in Honduras in Honduras.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cerro_Congolón",
+      "notability": 15
+    },
+    {
       "id": "honduras-cerro-las-minas",
       "name": "Cerro Las Minas",
       "built": 1950,
@@ -231,6 +384,23 @@
       "summary": "Cerro Las Minas — Mountain in Lempira Department, Honduras in Honduras.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cerro_Las_Minas",
       "notability": 49
+    },
+    {
+      "id": "honduras-cerro-ten-n",
+      "name": "Cerro Tenán",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 14.65,
+      "lng": -88.816667,
+      "location": "Honduras, North America",
+      "condition": "Mountain in Honduras",
+      "summary": "Cerro Tenán — Mountain in Honduras in Honduras.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cerro_Tenán",
+      "notability": 11
     },
     {
       "id": "honduras-lake-yojoa",
@@ -301,6 +471,23 @@
       "notability": 29
     },
     {
+      "id": "honduras-estadio-sergio-antonio-reyes",
+      "name": "Estadio Sergio Antonio Reyes",
+      "built": 1974,
+      "yearDisplay": "1974",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 14.780751,
+      "lng": -88.782272,
+      "location": "Honduras, North America",
+      "condition": "Stadium",
+      "summary": "Estadio Sergio Antonio Reyes — Stadium in Honduras.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Sergio_Antonio_Reyes",
+      "notability": 15
+    },
+    {
       "id": "honduras-el-caj-n-dam",
       "name": "El Cajón Dam",
       "built": 1980,
@@ -352,6 +539,23 @@
       "notability": 97
     },
     {
+      "id": "honduras-estadio-le-n-g-mez",
+      "name": "Estadio León Gómez",
+      "built": 1985,
+      "yearDisplay": "1985",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 15.779845,
+      "lng": -87.450421,
+      "location": "Honduras, North America",
+      "condition": "Football stadium in Honduras",
+      "summary": "Estadio León Gómez — Football stadium in Honduras in Honduras.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_León_Gómez",
+      "notability": 17
+    },
+    {
       "id": "honduras-celaque-national-park",
       "name": "Celaque National Park",
       "built": 1987,
@@ -367,6 +571,23 @@
       "summary": "Celaque National Park — National park in Honduras in Honduras.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Celaque_National_Park",
       "notability": 35
+    },
+    {
+      "id": "honduras-monta-a-de-yoro-national-park",
+      "name": "Montaña de Yoro National Park",
+      "built": 1987,
+      "yearDisplay": "1987",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 15.004722,
+      "lng": -87.072222,
+      "location": "Honduras, North America",
+      "condition": "Park in Honduras",
+      "summary": "Montaña de Yoro National Park — Park in Honduras in Honduras.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Montaña_de_Yoro_National_Park",
+      "notability": 21
     },
     {
       "id": "honduras-montecristo-trifinio-national-park",
@@ -454,6 +675,23 @@
       "notability": 22
     },
     {
+      "id": "honduras-la-muralla-national-park",
+      "name": "La Muralla National Park",
+      "built": 1993,
+      "yearDisplay": "1993",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 15.139722,
+      "lng": -86.67,
+      "location": "Honduras, North America",
+      "condition": "National park in Honduras",
+      "summary": "La Muralla National Park — National park in Honduras in Honduras.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Muralla_National_Park",
+      "notability": 18
+    },
+    {
       "id": "honduras-christ-at-el-picacho",
       "name": "Christ at El Picacho",
       "built": 1998,
@@ -486,6 +724,23 @@
       "summary": "Patuca National Park — National park in Honduras in Honduras.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Patuca_National_Park",
       "notability": 23
+    },
+    {
+      "id": "honduras-estadio-yankel-rosenthal-cuello",
+      "name": "Estadio Yankel Rosenthal Cuello",
+      "built": 2010,
+      "yearDisplay": "2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 15.495556,
+      "lng": -87.999167,
+      "location": "Honduras, North America",
+      "condition": "Football stadium in San Pedro Sula, Honduras",
+      "summary": "Estadio Yankel Rosenthal Cuello — Football stadium in San Pedro Sula, Honduras in Honduras.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yankel_Rosenthal_Stadium",
+      "notability": 17
     }
   ]
 }

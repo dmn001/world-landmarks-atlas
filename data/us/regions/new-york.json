@@ -2,7 +2,7 @@
   "slug": "new-york",
   "name": "New York",
   "nation": "Northeast",
-  "tagline": "Northeast · 35 Notable Landmarks",
+  "tagline": "Northeast · 50 Notable Landmarks",
   "description": "Explore 28 landmarks across New York, United States, in 3D.",
   "bbox": [
     -79.7628,
@@ -78,6 +78,23 @@
       "summary": "Trinity Church — Episcopal parish church in Manhattan, New York, United States in New York.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Trinity_Church_(Manhattan)",
       "notability": 81
+    },
+    {
+      "id": "new-york-castle-clinton",
+      "name": "Castle Clinton",
+      "built": 1808,
+      "yearDisplay": "1808",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "frontier",
+      "lat": 40.703611,
+      "lng": -74.016667,
+      "location": "New York, Northeast",
+      "condition": "Former fortress in New York City",
+      "summary": "Castle Clinton — Former fortress in New York City in New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_Clinton",
+      "notability": 58
     },
     {
       "id": "new-york-111-west-57th-street",
@@ -165,6 +182,23 @@
       "notability": 65
     },
     {
+      "id": "new-york-lever-house",
+      "name": "Lever House",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 40.759722,
+      "lng": -73.972778,
+      "location": "New York, Northeast",
+      "condition": "Office building in Manhattan, New York",
+      "summary": "Lever House — Office building in Manhattan, New York in New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lever_House",
+      "notability": 57
+    },
+    {
       "id": "new-york-queensboro-bridge",
       "name": "Queensboro Bridge",
       "built": 1850,
@@ -233,6 +267,23 @@
       "notability": 136
     },
     {
+      "id": "new-york-riverside-park",
+      "name": "Riverside Park",
+      "built": 1874,
+      "yearDisplay": "1874",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 40.804,
+      "lng": -73.97,
+      "location": "New York, Northeast",
+      "condition": "Public park on the Upper West Side of the borough of Manhattan in New York City",
+      "summary": "Riverside Park — Public park on the Upper West Side of the borough of Manhattan in New York City in New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Riverside_Park_(Manhattan)",
+      "notability": 56
+    },
+    {
       "id": "new-york-new-york-botanical-garden",
       "name": "New York Botanical Garden",
       "built": 1891,
@@ -265,6 +316,23 @@
       "summary": "Brooklyn Museum — Art museum in Brooklyn, New York in New York.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Brooklyn_Museum",
       "notability": 92
+    },
+    {
+      "id": "new-york-george-eastman-museum",
+      "name": "George Eastman Museum",
+      "built": 1905,
+      "yearDisplay": "1905",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.152778,
+      "lng": -77.580278,
+      "location": "New York, Northeast",
+      "condition": "Film and photography museum and archive in Rochester, New York, United States",
+      "summary": "George Eastman Museum — Film and photography museum and archive in Rochester, New York, United States in New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/George_Eastman_Museum",
+      "notability": 57
     },
     {
       "id": "new-york-plaza-hotel",
@@ -318,6 +386,74 @@
       "notability": 97
     },
     {
+      "id": "new-york-manhattan-municipal-building",
+      "name": "Manhattan Municipal Building",
+      "built": 1914,
+      "yearDisplay": "1914",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 40.71292,
+      "lng": -74.00354,
+      "location": "New York, Northeast",
+      "condition": "Skyscraper in New York City",
+      "summary": "Manhattan Municipal Building — Skyscraper in New York City in New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Manhattan_Municipal_Building",
+      "notability": 59
+    },
+    {
+      "id": "new-york-hell-gate-bridge",
+      "name": "Hell Gate Bridge",
+      "built": 1916,
+      "yearDisplay": "1916",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 40.7825,
+      "lng": -73.921944,
+      "location": "New York, Northeast",
+      "condition": "Through arch bridge connecting the Bronx and Queens in New York City",
+      "summary": "Hell Gate Bridge — Through arch bridge connecting the Bronx and Queens in New York City in New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hell_Gate_Bridge",
+      "notability": 57
+    },
+    {
+      "id": "new-york-american-radiator-building",
+      "name": "American Radiator Building",
+      "built": 1924,
+      "yearDisplay": "1924",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 40.752806,
+      "lng": -73.983778,
+      "location": "New York, Northeast",
+      "condition": "Skyscraper in New York City",
+      "summary": "American Radiator Building — Skyscraper in New York City in New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/American_Radiator_Building",
+      "notability": 57
+    },
+    {
+      "id": "new-york-new-york-life-building",
+      "name": "New York Life Building",
+      "built": 1928,
+      "yearDisplay": "1928",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 40.742778,
+      "lng": -73.985556,
+      "location": "New York, Northeast",
+      "condition": "Skyscraper in New York City",
+      "summary": "New York Life Building — Skyscraper in New York City in New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_York_Life_Building",
+      "notability": 61
+    },
+    {
       "id": "new-york-museum-of-modern-art",
       "name": "Museum of Modern Art",
       "built": 1929,
@@ -367,6 +503,23 @@
       "summary": "Chrysler Building — Building in New York City in New York.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chrysler_Building",
       "notability": 132
+    },
+    {
+      "id": "new-york-20-exchange-place",
+      "name": "20 Exchange Place",
+      "built": 1931,
+      "yearDisplay": "1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 40.705556,
+      "lng": -74.009722,
+      "location": "New York, Northeast",
+      "condition": "Skyscraper in New York City",
+      "summary": "20 Exchange Place — Skyscraper in New York City in New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/20_Exchange_Place",
+      "notability": 59
     },
     {
       "id": "new-york-empire-state-building",
@@ -454,6 +607,23 @@
       "notability": 68
     },
     {
+      "id": "new-york-robert-f-kennedy-bridge",
+      "name": "Robert F. Kennedy Bridge",
+      "built": 1936,
+      "yearDisplay": "1936",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 40.78,
+      "lng": -73.926667,
+      "location": "New York, Northeast",
+      "condition": "Bridge in New York City",
+      "summary": "Robert F. Kennedy Bridge — Bridge in New York City in New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Robert_F._Kennedy_Bridge",
+      "notability": 58
+    },
+    {
       "id": "new-york-the-cloisters",
       "name": "The Cloisters",
       "built": 1938,
@@ -469,6 +639,23 @@
       "summary": "The Cloisters — Museum in New York City part of the Metropolitan Museum of Art in New York.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Cloisters",
       "notability": 67
+    },
+    {
+      "id": "new-york-lake-george",
+      "name": "Lake George",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 43.622222,
+      "lng": -73.546667,
+      "location": "New York, Northeast",
+      "condition": "Lake in Warren County, New York, United States",
+      "summary": "Lake George — Lake in Warren County, New York, United States in New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_George_(New_York)",
+      "notability": 57
     },
     {
       "id": "new-york-niagara-falls",
@@ -556,6 +743,23 @@
       "notability": 70
     },
     {
+      "id": "new-york-one-astor-plaza",
+      "name": "One Astor Plaza",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 40.757778,
+      "lng": -73.986389,
+      "location": "New York, Northeast",
+      "condition": "Office skyscraper in Manhattan, New York, United States",
+      "summary": "One Astor Plaza — Office skyscraper in Manhattan, New York, United States in New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/One_Astor_Plaza",
+      "notability": 61
+    },
+    {
       "id": "new-york-trump-tower",
       "name": "Trump Tower",
       "built": 1983,
@@ -573,6 +777,23 @@
       "notability": 90
     },
     {
+      "id": "new-york-arthur-ashe-stadium",
+      "name": "Arthur Ashe Stadium",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 40.749886,
+      "lng": -73.847033,
+      "location": "New York, Northeast",
+      "condition": "Tennis stadium",
+      "summary": "Arthur Ashe Stadium — Tennis stadium in New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arthur_Ashe_Stadium",
+      "notability": 58
+    },
+    {
       "id": "new-york-4-times-square",
       "name": "4 Times Square",
       "built": 1999,
@@ -588,6 +809,23 @@
       "summary": "4 Times Square — Office skyscraper in Manhattan, New York in New York.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/4_Times_Square",
       "notability": 64
+    },
+    {
+      "id": "new-york-731-lexington-avenue",
+      "name": "731 Lexington Avenue",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 40.761806,
+      "lng": -73.968,
+      "location": "New York, Northeast",
+      "condition": "Skyscraper in New York City",
+      "summary": "731 Lexington Avenue — Skyscraper in New York City in New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/731_Lexington_Avenue",
+      "notability": 61
     },
     {
       "id": "new-york-new-york-times-building",
@@ -656,6 +894,23 @@
       "summary": "432 Park Avenue — Skyscraper in Manhattan, New York, United States of America in New York.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/432_Park_Avenue",
       "notability": 76
+    },
+    {
+      "id": "new-york-30-hudson-yards",
+      "name": "30 Hudson Yards",
+      "built": 2019,
+      "yearDisplay": "2019",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 40.753967,
+      "lng": -74.00075,
+      "location": "New York, Northeast",
+      "condition": "Supertall skyscraper in New York City",
+      "summary": "30 Hudson Yards — Supertall skyscraper in New York City in New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/30_Hudson_Yards",
+      "notability": 61
     }
   ]
 }

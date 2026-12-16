@@ -2,7 +2,7 @@
   "slug": "mali",
   "name": "Mali",
   "nation": "Africa",
-  "tagline": "Africa · 24 Notable Landmarks",
+  "tagline": "Africa · 27 Notable Landmarks",
   "description": "Explore 6 iconic landmarks in Mali (Africa) in 3D.",
   "bbox": [
     -12.2806,
@@ -301,6 +301,23 @@
       "notability": 36
     },
     {
+      "id": "mali-ouezzin-coulibaly-stadium",
+      "name": "Ouezzin-Coulibaly Stadium",
+      "built": 1946,
+      "yearDisplay": "1946",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 12.65445,
+      "lng": -7.99886,
+      "location": "Mali, Africa",
+      "condition": "Building in Mali",
+      "summary": "Ouezzin-Coulibaly Stadium — Building in Mali in Mali.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ouezzin-Coulibaly_Stadium",
+      "notability": 16
+    },
+    {
       "id": "mali-f-lou-falls",
       "name": "Félou Falls",
       "built": 1950,
@@ -367,6 +384,40 @@
       "summary": "Lake Faguibine — Lake in Mali in Mali.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Faguibine",
       "notability": 38
+    },
+    {
+      "id": "mali-lake-gossi",
+      "name": "Lake Gossi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 15.822778,
+      "lng": -1.297222,
+      "location": "Mali, Africa",
+      "condition": "Lake",
+      "summary": "Lake Gossi — Lake in Mali.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Gossi",
+      "notability": 17
+    },
+    {
+      "id": "mali-talari-gorges",
+      "name": "Talari Gorges",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 13.783333,
+      "lng": -10.966667,
+      "location": "Mali, Africa",
+      "condition": "Gorges in Mali",
+      "summary": "Talari Gorges — Gorges in Mali in Mali.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Talari_Gorges",
+      "notability": 16
     },
     {
       "id": "mali-manantali-dam",

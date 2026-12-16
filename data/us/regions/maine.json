@@ -2,7 +2,7 @@
   "slug": "maine",
   "name": "Maine",
   "nation": "Northeast",
-  "tagline": "Northeast · 35 Notable Landmarks",
+  "tagline": "Northeast · 50 Notable Landmarks",
   "description": "Explore 10 landmarks across Maine, United States, in 3D.",
   "bbox": [
     -71.0818,
@@ -114,6 +114,23 @@
       "notability": 32
     },
     {
+      "id": "maine-whitehead-light",
+      "name": "Whitehead Light",
+      "built": 1804,
+      "yearDisplay": "1804",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 43.978716,
+      "lng": -69.124369,
+      "location": "Maine, Northeast",
+      "condition": "Lighthouse in Maine, United States",
+      "summary": "Whitehead Light — Lighthouse in Maine, United States in Maine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Whitehead_Light",
+      "notability": 29
+    },
+    {
       "id": "maine-portland-observatory",
       "name": "Portland Observatory",
       "built": 1807,
@@ -163,6 +180,40 @@
       "summary": "Boon Island Light — Lighthouse in Maine, United States in Maine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Boon_Island_Light",
       "notability": 36
+    },
+    {
+      "id": "maine-petit-manan-light",
+      "name": "Petit Manan Light",
+      "built": 1817,
+      "yearDisplay": "1817",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 44.367581,
+      "lng": -67.864361,
+      "location": "Maine, Northeast",
+      "condition": "Lighthouse in Maine, United States",
+      "summary": "Petit Manan Light — Lighthouse in Maine, United States in Maine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Petit_Manan_Light",
+      "notability": 28
+    },
+    {
+      "id": "maine-monhegan-island-light",
+      "name": "Monhegan Island Light",
+      "built": 1824,
+      "yearDisplay": "1824",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 43.764801,
+      "lng": -69.315828,
+      "location": "Maine, Northeast",
+      "condition": "Lighthouse in Maine, United States",
+      "summary": "Monhegan Island Light — Lighthouse in Maine, United States in Maine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monhegan_Island_Light",
+      "notability": 29
     },
     {
       "id": "maine-owls-head-light",
@@ -250,6 +301,40 @@
       "notability": 34
     },
     {
+      "id": "maine-goat-island-light",
+      "name": "Goat Island Light",
+      "built": 1835,
+      "yearDisplay": "1835",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 43.357778,
+      "lng": -70.425,
+      "location": "Maine, Northeast",
+      "condition": "Lighthouse in Maine, United States",
+      "summary": "Goat Island Light — Lighthouse in Maine, United States in Maine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Goat_Island_Light",
+      "notability": 28
+    },
+    {
+      "id": "maine-bear-island-light",
+      "name": "Bear Island Light",
+      "built": 1839,
+      "yearDisplay": "1839",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 44.2835,
+      "lng": -68.269889,
+      "location": "Maine, Northeast",
+      "condition": "Lighthouse in Maine, United States",
+      "summary": "Bear Island Light — Lighthouse in Maine, United States in Maine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bear_Island_Light",
+      "notability": 29
+    },
+    {
       "id": "maine-bailey-island-bridge",
       "name": "Bailey Island Bridge",
       "built": 1850,
@@ -284,6 +369,23 @@
       "notability": 38
     },
     {
+      "id": "maine-fort-william-henry",
+      "name": "Fort William Henry",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "frontier",
+      "lat": 43.8775,
+      "lng": -69.524722,
+      "location": "Maine, Northeast",
+      "condition": "Fort in Maine",
+      "summary": "Fort William Henry — Fort in Maine in Maine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_William_Henry_(Maine)",
+      "notability": 29
+    },
+    {
       "id": "maine-fort-william-and-mary",
       "name": "Fort William and Mary",
       "built": 1850,
@@ -301,6 +403,23 @@
       "notability": 37
     },
     {
+      "id": "maine-franklin-delano-roosevelt-bridge",
+      "name": "Franklin Delano Roosevelt Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 44.859389,
+      "lng": -66.980222,
+      "location": "Maine, Northeast",
+      "condition": "Bridge in the United States and Canada",
+      "summary": "Franklin Delano Roosevelt Bridge — Bridge in the United States and Canada in Maine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Franklin_Delano_Roosevelt_Bridge",
+      "notability": 29
+    },
+    {
       "id": "maine-katahdin-iron-works",
       "name": "Katahdin Iron Works",
       "built": 1850,
@@ -316,6 +435,23 @@
       "summary": "Katahdin Iron Works — Place in Maine listed on National Register of Historic Places in Maine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Katahdin_Iron_Works",
       "notability": 31
+    },
+    {
+      "id": "maine-new-portland-wire-bridge",
+      "name": "New Portland Wire Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 44.8908,
+      "lng": -70.0936,
+      "location": "Maine, Northeast",
+      "condition": "Notable landmark",
+      "summary": "New Portland Wire Bridge — Notable landmark in Maine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Portland_Wire_Bridge",
+      "notability": 29
     },
     {
       "id": "maine-norridgewock",
@@ -403,6 +539,23 @@
       "notability": 34
     },
     {
+      "id": "maine-tenants-harbor-light",
+      "name": "Tenants Harbor Light",
+      "built": 1857,
+      "yearDisplay": "1857",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 43.961111,
+      "lng": -69.184833,
+      "location": "Maine, Northeast",
+      "condition": "Lighthouse in Maine, United States",
+      "summary": "Tenants Harbor Light — Lighthouse in Maine, United States in Maine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tenants_Harbor_Light",
+      "notability": 30
+    },
+    {
       "id": "maine-bass-harbor-head-light",
       "name": "Bass Harbor Head Light",
       "built": 1858,
@@ -488,6 +641,23 @@
       "notability": 32
     },
     {
+      "id": "maine-androscoggin-swinging-bridge",
+      "name": "Androscoggin Swinging Bridge",
+      "built": 1892,
+      "yearDisplay": "1892",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 43.918333,
+      "lng": -69.973889,
+      "location": "Maine, Northeast",
+      "condition": "Pedestrian suspension bridge spanning the Androscoggin River in Maine",
+      "summary": "Androscoggin Swinging Bridge — Pedestrian suspension bridge spanning the Androscoggin River in Maine in Maine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Androscoggin_Swinging_Bridge",
+      "notability": 28
+    },
+    {
       "id": "maine-the-cuckolds-light",
       "name": "The Cuckolds Light",
       "built": 1892,
@@ -522,6 +692,23 @@
       "notability": 30
     },
     {
+      "id": "maine-fort-baldwin",
+      "name": "Fort Baldwin",
+      "built": 1905,
+      "yearDisplay": "1905",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 43.75,
+      "lng": -69.785,
+      "location": "Maine, Northeast",
+      "condition": "Coastal defence and fortification in Phippsburg, Maine",
+      "summary": "Fort Baldwin — Coastal defence and fortification in Phippsburg, Maine in Maine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Baldwin",
+      "notability": 29
+    },
+    {
       "id": "maine-ram-island-ledge-light",
       "name": "Ram Island Ledge Light",
       "built": 1905,
@@ -537,6 +724,23 @@
       "summary": "Ram Island Ledge Light — Lighthouse in Maine, United States in Maine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ram_Island_Ledge_Light",
       "notability": 32
+    },
+    {
+      "id": "maine-isle-au-haut-light",
+      "name": "Isle Au Haut Light",
+      "built": 1907,
+      "yearDisplay": "1907",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 44.064743,
+      "lng": -68.651376,
+      "location": "Maine, Northeast",
+      "condition": "Lighthouse in Maine, United States",
+      "summary": "Isle Au Haut Light — Lighthouse in Maine, United States in Maine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Isle_au_Haut_Light",
+      "notability": 29
     },
     {
       "id": "maine-waldo-hancock-bridge",
@@ -573,6 +777,23 @@
       "notability": 30
     },
     {
+      "id": "maine-cobbosseecontee-lake",
+      "name": "Cobbosseecontee Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 44.25,
+      "lng": -69.933333,
+      "location": "Maine, Northeast",
+      "condition": "Lake in Kennebec County, Maine",
+      "summary": "Cobbosseecontee Lake — Lake in Kennebec County, Maine in Maine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cobbosseecontee_Lake",
+      "notability": 28
+    },
+    {
       "id": "maine-katahdin",
       "name": "Katahdin",
       "built": 1950,
@@ -605,6 +826,23 @@
       "summary": "Moosehead Lake — Lake in Maine, United States in Maine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Moosehead_Lake",
       "notability": 48
+    },
+    {
+      "id": "maine-mooselookmeguntic-lake",
+      "name": "Mooselookmeguntic Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 44.905,
+      "lng": -70.808889,
+      "location": "Maine, Northeast",
+      "condition": "Lake of the United States of America",
+      "summary": "Mooselookmeguntic Lake — Lake of the United States of America in Maine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mooselookmeguntic_Lake",
+      "notability": 29
     },
     {
       "id": "maine-mount-kineo",
@@ -656,6 +894,23 @@
       "summary": "Sugarloaf Mountain — Mountain in Franklin County, Maine, United States in Maine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sugarloaf_Mountain_(Maine)",
       "notability": 33
+    },
+    {
+      "id": "maine-allagash-wilderness-waterway",
+      "name": "Allagash Wilderness Waterway",
+      "built": 1966,
+      "yearDisplay": "1966",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 46.332,
+      "lng": -69.359,
+      "location": "Maine, Northeast",
+      "condition": "State wilderness area in Maine",
+      "summary": "Allagash Wilderness Waterway — State wilderness area in Maine in Maine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Allagash_Wilderness_Waterway",
+      "notability": 29
     }
   ]
 }

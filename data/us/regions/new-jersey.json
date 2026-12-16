@@ -2,7 +2,7 @@
   "slug": "new-jersey",
   "name": "New Jersey",
   "nation": "Northeast",
-  "tagline": "Northeast · 35 Notable Landmarks",
+  "tagline": "Northeast · 50 Notable Landmarks",
   "description": "Explore 19 landmarks across New Jersey, United States, in 3D.",
   "bbox": [
     -75.562,
@@ -63,6 +63,23 @@
   ],
   "landmarks": [
     {
+      "id": "new-jersey-old-barracks-museum",
+      "name": "Old Barracks Museum",
+      "built": 1758,
+      "yearDisplay": "1758",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "colonial",
+      "lat": 40.219891,
+      "lng": -74.768724,
+      "location": "New Jersey, Northeast",
+      "condition": "Historic building in Trenton, New Jersey",
+      "summary": "Old Barracks Museum — Historic building in Trenton, New Jersey in New Jersey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Barracks_Museum",
+      "notability": 34
+    },
+    {
       "id": "new-jersey-fort-jay",
       "name": "Fort Jay",
       "built": 1794,
@@ -97,6 +114,23 @@
       "notability": 42
     },
     {
+      "id": "new-jersey-cape-may-lighthouse",
+      "name": "Cape May Lighthouse",
+      "built": 1823,
+      "yearDisplay": "1823",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 38.933,
+      "lng": -74.960417,
+      "location": "New Jersey, Northeast",
+      "condition": "Lighthouse in New Jersey, United States",
+      "summary": "Cape May Lighthouse — Lighthouse in New Jersey, United States in New Jersey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_May_Lighthouse",
+      "notability": 33
+    },
+    {
       "id": "new-jersey-barnegat-lighthouse",
       "name": "Barnegat Lighthouse",
       "built": 1835,
@@ -129,6 +163,23 @@
       "summary": "Robbins Reef Light — Lighthouse in New Jersey, United States in New Jersey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Robbins_Reef_Light",
       "notability": 36
+    },
+    {
+      "id": "new-jersey-abbott-farm-historic-district",
+      "name": "Abbott Farm Historic District",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "frontier",
+      "lat": 40.175,
+      "lng": -74.708333,
+      "location": "New Jersey, Northeast",
+      "condition": "Historic district in Burlington County and Mercer County, New Jersey",
+      "summary": "Abbott Farm Historic District — Historic district in Burlington County and Mercer County, New Jersey in New Jersey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abbott_Farm_Historic_District",
+      "notability": 34
     },
     {
       "id": "new-jersey-akshardham",
@@ -182,6 +233,23 @@
       "notability": 37
     },
     {
+      "id": "new-jersey-driscoll-bridge",
+      "name": "Driscoll Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 40.5093,
+      "lng": -74.3013,
+      "location": "New Jersey, Northeast",
+      "condition": "Toll bridge in New Jersey carrying the Garden State Parkway",
+      "summary": "Driscoll Bridge — Toll bridge in New Jersey carrying the Garden State Parkway in New Jersey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Driscoll_Bridge",
+      "notability": 33
+    },
+    {
       "id": "new-jersey-fort-delaware",
       "name": "Fort Delaware",
       "built": 1850,
@@ -214,6 +282,40 @@
       "summary": "Fort Hancock — Fort at Sandy Hook, New Jersey in New Jersey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Hancock_(New_Jersey)",
       "notability": 39
+    },
+    {
+      "id": "new-jersey-grace-church",
+      "name": "Grace Church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 40.7306,
+      "lng": -74.1744,
+      "location": "New Jersey, Northeast",
+      "condition": "Church in Newark, Essex County, New Jersey",
+      "summary": "Grace Church — Church in Newark, Essex County, New Jersey in New Jersey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grace_Church_(Newark)",
+      "notability": 34
+    },
+    {
+      "id": "new-jersey-grover-cleveland-birthplace",
+      "name": "Grover Cleveland Birthplace",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 40.8369,
+      "lng": -74.2719,
+      "location": "New Jersey, Northeast",
+      "condition": "Church building in New Jersey, United States of America",
+      "summary": "Grover Cleveland Birthplace — Church building in New Jersey, United States of America in New Jersey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grover_Cleveland_Birthplace",
+      "notability": 34
     },
     {
       "id": "new-jersey-hinchliffe-stadium",
@@ -284,6 +386,23 @@
       "notability": 97
     },
     {
+      "id": "new-jersey-pennsbury-manor",
+      "name": "Pennsbury Manor",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "frontier",
+      "lat": 40.132778,
+      "lng": -74.768333,
+      "location": "New Jersey, Northeast",
+      "condition": "Building and archaeological site in Pennsylvania, United States",
+      "summary": "Pennsbury Manor — Building and archaeological site in Pennsylvania, United States in New Jersey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pennsbury_Manor",
+      "notability": 35
+    },
+    {
       "id": "new-jersey-pier-57",
       "name": "Pier 57",
       "built": 1850,
@@ -299,6 +418,23 @@
       "summary": "Pier 57 — Pier in Manhattan, New York in New Jersey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pier_57",
       "notability": 37
+    },
+    {
+      "id": "new-jersey-princeton-university-stadium",
+      "name": "Princeton University Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 40.345755,
+      "lng": -74.65003,
+      "location": "New Jersey, Northeast",
+      "condition": "Stadium in Princeton",
+      "summary": "Princeton University Stadium — Stadium in Princeton in New Jersey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Powers_Field_at_Princeton_Stadium",
+      "notability": 34
     },
     {
       "id": "new-jersey-red-bank-battlefield",
@@ -335,6 +471,23 @@
       "notability": 41
     },
     {
+      "id": "new-jersey-st-stephan-s-church",
+      "name": "St. Stephan's Church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 40.727812,
+      "lng": -74.155274,
+      "location": "New Jersey, Northeast",
+      "condition": "Church building in New Jersey, United States of America",
+      "summary": "St. Stephan's Church — Church building in New Jersey, United States of America in New Jersey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Stephan's_Church_(Ironbound,_Newark,_New_Jersey)",
+      "notability": 33
+    },
+    {
       "id": "new-jersey-steel-pier",
       "name": "Steel Pier",
       "built": 1850,
@@ -350,6 +503,23 @@
       "summary": "Steel Pier — Pier and amusement park in Atlantic City, New Jersey in New Jersey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Steel_Pier",
       "notability": 36
+    },
+    {
+      "id": "new-jersey-absecon-light",
+      "name": "Absecon Light",
+      "built": 1856,
+      "yearDisplay": "1856",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 39.366111,
+      "lng": -74.414167,
+      "location": "New Jersey, Northeast",
+      "condition": "Lighthouse in New Jersey, United States",
+      "summary": "Absecon Light — Lighthouse in New Jersey, United States in New Jersey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Absecon_Lighthouse",
+      "notability": 34
     },
     {
       "id": "new-jersey-lucy-the-elephant",
@@ -401,6 +571,40 @@
       "summary": "The Newark Museum of Art — Museum in New Jersey, United States in New Jersey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Newark_Museum_of_Art",
       "notability": 37
+    },
+    {
+      "id": "new-jersey-montclair-art-museum",
+      "name": "Montclair Art Museum",
+      "built": 1914,
+      "yearDisplay": "1914",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 40.818611,
+      "lng": -74.224167,
+      "location": "New Jersey, Northeast",
+      "condition": "Art museum in Montclair, New Jersey",
+      "summary": "Montclair Art Museum — Art museum in Montclair, New Jersey in New Jersey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Montclair_Art_Museum",
+      "notability": 34
+    },
+    {
+      "id": "new-jersey-princeton-university-chapel",
+      "name": "Princeton University Chapel",
+      "built": 1928,
+      "yearDisplay": "1928",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.34888,
+      "lng": -74.65689,
+      "location": "New Jersey, Northeast",
+      "condition": "University chapel at Princeton University, Princeton, New Jersey, U.S.A.",
+      "summary": "Princeton University Chapel — University chapel at Princeton University, Princeton, New Jersey, U.S.A. in New Jersey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Princeton_University_Chapel",
+      "notability": 33
     },
     {
       "id": "new-jersey-bayonne-bridge",
@@ -469,6 +673,23 @@
       "summary": "Thomas Alva Edison Memorial Tower and Museum — Notable landmark in New Jersey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Thomas_Alva_Edison_Memorial_Tower_and_Museum",
       "notability": 39
+    },
+    {
+      "id": "new-jersey-jacques-marchais-museum-of-tibetan-art",
+      "name": "Jacques Marchais Museum of Tibetan Art",
+      "built": 1947,
+      "yearDisplay": "1947",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 40.576314,
+      "lng": -74.138347,
+      "location": "New Jersey, Northeast",
+      "condition": "NY location listed on National Register of Historic Places",
+      "summary": "Jacques Marchais Museum of Tibetan Art — NY location listed on National Register of Historic Places in New Jersey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jacques_Marchais_Museum_of_Tibetan_Art",
+      "notability": 34
     },
     {
       "id": "new-jersey-high-point",
@@ -590,6 +811,23 @@
       "notability": 38
     },
     {
+      "id": "new-jersey-sterling-hill-mining-museum",
+      "name": "Sterling Hill Mining Museum",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 41.0831,
+      "lng": -74.6067,
+      "location": "New Jersey, Northeast",
+      "condition": "Zinc mine and museum in Ogdensburg, New Jersey",
+      "summary": "Sterling Hill Mining Museum — Zinc mine and museum in Ogdensburg, New Jersey in New Jersey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sterling_Hill_Mining_Museum",
+      "notability": 35
+    },
+    {
       "id": "new-jersey-30-hudson-street",
       "name": "30 Hudson Street",
       "built": 2004,
@@ -656,6 +894,23 @@
       "summary": "Goethals Bridge — Pair of highway bridges between NW Staten Island and New Jersey, USA in New Jersey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Goethals_Bridge",
       "notability": 37
+    },
+    {
+      "id": "new-jersey-statue-of-liberty-museum",
+      "name": "Statue of Liberty Museum",
+      "built": 2019,
+      "yearDisplay": "2019",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 40.690058,
+      "lng": -74.046201,
+      "location": "New Jersey, Northeast",
+      "condition": "Museum located on Liberty Island in New York City, USA",
+      "summary": "Statue of Liberty Museum — Museum located on Liberty Island in New York City, USA in New Jersey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Statue_of_Liberty_Museum",
+      "notability": 33
     }
   ]
 }

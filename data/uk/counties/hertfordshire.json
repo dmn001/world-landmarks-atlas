@@ -2,7 +2,7 @@
   "slug": "hertfordshire",
   "name": "Hertfordshire",
   "nation": "England",
-  "tagline": "England · 40 Notable Landmarks",
+  "tagline": "England · 60 Notable Landmarks",
   "description": "Explore 37 historic and modern landmarks across Hertfordshire, England, in 3D terrain.",
   "bbox": [
     -0.74568,
@@ -199,6 +199,57 @@
       "notability": 31
     },
     {
+      "id": "hertfordshire-church-of-the-holy-trinity",
+      "name": "Church of the Holy Trinity",
+      "built": 1150,
+      "yearDisplay": "1150",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 51.9537,
+      "lng": -0.159341,
+      "location": "Hertfordshire, England",
+      "condition": "Church in Weston, Hertfordshire, England, UK",
+      "summary": "Church of the Holy Trinity — Church in Weston, Hertfordshire, England, UK in Hertfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Trinity_Church,_Weston",
+      "notability": 29
+    },
+    {
+      "id": "hertfordshire-st-james-church-stanstead-abbotts",
+      "name": "St James' Church, Stanstead Abbotts",
+      "built": 1150,
+      "yearDisplay": "1150",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 51.7807,
+      "lng": 0.0276,
+      "location": "Hertfordshire, England",
+      "condition": "Church in Stanstead Abbotts, Hertfordshire, England, UK",
+      "summary": "St James' Church, Stanstead Abbotts — Church in Stanstead Abbotts, Hertfordshire, England, UK in Hertfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_James'_Church,_Stanstead_Abbotts",
+      "notability": 30
+    },
+    {
+      "id": "hertfordshire-church-of-st-peter-great-berkhamsted",
+      "name": "Church of St Peter, Great Berkhamsted",
+      "built": 1201,
+      "yearDisplay": "1201",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 51.759673,
+      "lng": -0.561751,
+      "location": "Hertfordshire, England",
+      "condition": "Church in Berkhamsted, Dacorum, Hertfordshire, England, UK",
+      "summary": "Church of St Peter, Great Berkhamsted — Church in Berkhamsted, Dacorum, Hertfordshire, England, UK in Hertfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St_Peter,_Great_Berkhamsted",
+      "notability": 30
+    },
+    {
       "id": "hertfordshire-kings-langley-palace",
       "name": "Kings Langley Palace",
       "built": 1201,
@@ -233,6 +284,23 @@
       "notability": 35
     },
     {
+      "id": "hertfordshire-church-of-st-mary",
+      "name": "Church of St Mary",
+      "built": 1250,
+      "yearDisplay": "1250",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 51.812,
+      "lng": -0.033216,
+      "location": "Hertfordshire, England",
+      "condition": "Church in Ware, East Hertfordshire, England, UK",
+      "summary": "Church of St Mary — Church in Ware, East Hertfordshire, England, UK in Hertfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Mary's_Church,_Ware",
+      "notability": 31
+    },
+    {
       "id": "hertfordshire-st-mary-s-church",
       "name": "St Mary's Church",
       "built": 1381,
@@ -248,6 +316,23 @@
       "summary": "St Mary's Church — Church in Ashwell, Hertfordshire, England, UK in Hertfordshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Mary's_Church,_Ashwell,_Hertfordshire",
       "notability": 35
+    },
+    {
+      "id": "hertfordshire-church-of-st-augustine-broxbourne",
+      "name": "Church of St Augustine, Broxbourne",
+      "built": 1450,
+      "yearDisplay": "1450",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 51.7444,
+      "lng": -0.014729,
+      "location": "Hertfordshire, England",
+      "condition": "Grade I listed church in Broxbourne, Hertfordshire, England, UK",
+      "summary": "Church of St Augustine, Broxbourne — Grade I listed church in Broxbourne, Hertfordshire, England, UK in Hertfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Augustine's_Church,_Broxbourne",
+      "notability": 30
     },
     {
       "id": "hertfordshire-hatfield-house",
@@ -335,6 +420,23 @@
       "notability": 31
     },
     {
+      "id": "hertfordshire-hilfield-castle",
+      "name": "Hilfield Castle",
+      "built": 1799,
+      "yearDisplay": "1799",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "georgian",
+      "lat": 51.6536,
+      "lng": -0.3348,
+      "location": "Hertfordshire, England",
+      "condition": "English country estate",
+      "summary": "Hilfield Castle — English country estate in Hertfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hilfield_Castle",
+      "notability": 31
+    },
+    {
       "id": "hertfordshire-all-saints-pastoral-centre",
       "name": "All Saints Pastoral Centre",
       "built": 1850,
@@ -369,6 +471,40 @@
       "notability": 43
     },
     {
+      "id": "hertfordshire-aston-bury",
+      "name": "Aston Bury",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 51.879,
+      "lng": -0.148,
+      "location": "Hertfordshire, England",
+      "condition": "Manor house in Aston, Hertfordshire, England, UK",
+      "summary": "Aston Bury — Manor house in Aston, Hertfordshire, England, UK in Hertfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aston_Bury",
+      "notability": 30
+    },
+    {
+      "id": "hertfordshire-beech-bottom-dyke",
+      "name": "Beech Bottom Dyke",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "victorian",
+      "lat": 51.7688,
+      "lng": -0.327423,
+      "location": "Hertfordshire, England",
+      "condition": "Iron Age ditch in St Albans, Hertfordshire, England, UK",
+      "summary": "Beech Bottom Dyke — Iron Age ditch in St Albans, Hertfordshire, England, UK in Hertfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beech_Bottom_Dyke",
+      "notability": 30
+    },
+    {
       "id": "hertfordshire-beechwood-park",
       "name": "Beechwood Park",
       "built": 1850,
@@ -384,6 +520,23 @@
       "summary": "Beechwood Park — Grade I listed English country house in Flamstead, Dacorum, Hertfordshire, England, UK in Hertfordshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Beechwood_Park_(mansion)",
       "notability": 32
+    },
+    {
+      "id": "hertfordshire-cassiobury-house",
+      "name": "Cassiobury House",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 51.665,
+      "lng": -0.418889,
+      "location": "Hertfordshire, England",
+      "condition": "Demolished country house in Watford., Hertfordshire, England",
+      "summary": "Cassiobury House — Demolished country house in Watford., Hertfordshire, England in Hertfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cassiobury_House",
+      "notability": 31
     },
     {
       "id": "hertfordshire-cassiobury-park",
@@ -420,6 +573,40 @@
       "notability": 45
     },
     {
+      "id": "hertfordshire-church-of-st-john-the-baptist-royston-hertfordshire",
+      "name": "Church of St John the Baptist, Royston, Hertfordshire",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 52.0479,
+      "lng": -0.021682,
+      "location": "Hertfordshire, England",
+      "condition": "Church in Royston, North Hertfordshire, England, UK",
+      "summary": "Church of St John the Baptist, Royston, Hertfordshire — Church in Royston, North Hertfordshire, England, UK in Hertfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St_John_the_Baptist,_Royston,_Hertfordshire",
+      "notability": 30
+    },
+    {
+      "id": "hertfordshire-fanhams-hall",
+      "name": "Fanhams Hall",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 51.8225,
+      "lng": -0.011389,
+      "location": "Hertfordshire, England",
+      "condition": "18th-century Queen Anne House-style hotel in Ware, Hertfordshire, England, UK",
+      "summary": "Fanhams Hall — 18th-century Queen Anne House-style hotel in Ware, Hertfordshire, England, UK in Hertfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fanhams_Hall",
+      "notability": 30
+    },
+    {
       "id": "hertfordshire-gorhambury-house",
       "name": "Gorhambury House",
       "built": 1850,
@@ -454,6 +641,23 @@
       "notability": 42
     },
     {
+      "id": "hertfordshire-langleybury",
+      "name": "Langleybury",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 51.69,
+      "lng": -0.442778,
+      "location": "Hertfordshire, England",
+      "condition": "Country house in Abbots Langley, Hertfordshire, England, UK",
+      "summary": "Langleybury — Country house in Abbots Langley, Hertfordshire, England, UK in Hertfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Langleybury",
+      "notability": 30
+    },
+    {
       "id": "hertfordshire-minsden-chapel",
       "name": "Minsden Chapel",
       "built": 1850,
@@ -469,6 +673,23 @@
       "summary": "Minsden Chapel — Ruined chapel in Langley, Hertfordshire, England, UK in Hertfordshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Minsden_Chapel",
       "notability": 33
+    },
+    {
+      "id": "hertfordshire-moor-place",
+      "name": "Moor Place",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 51.8508,
+      "lng": 0.062459,
+      "location": "Hertfordshire, England",
+      "condition": "Grade I listed building in East Hertfordshire, England, UK",
+      "summary": "Moor Place — Grade I listed building in East Hertfordshire, England, UK in Hertfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Moor_Place,_Hertfordshire",
+      "notability": 29
     },
     {
       "id": "hertfordshire-much-hadham-palace",
@@ -590,6 +811,23 @@
       "notability": 34
     },
     {
+      "id": "hertfordshire-st-nicholas-church-harpenden",
+      "name": "St Nicholas Church, Harpenden",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 51.8169,
+      "lng": -0.3584,
+      "location": "Hertfordshire, England",
+      "condition": "Church in the United Kingdom",
+      "summary": "St Nicholas Church, Harpenden — Church in the United Kingdom in Hertfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Nicholas_Church,_Harpenden",
+      "notability": 30
+    },
+    {
       "id": "hertfordshire-st-paul-s-walden-bury",
       "name": "St Paul's Walden Bury",
       "built": 1850,
@@ -641,6 +879,23 @@
       "notability": 41
     },
     {
+      "id": "hertfordshire-the-troopie",
+      "name": "The Troopie",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "victorian",
+      "lat": 51.769833,
+      "lng": -0.196528,
+      "location": "Hertfordshire, England",
+      "condition": "Rhodesian statue in England",
+      "summary": "The Troopie — Rhodesian statue in England in Hertfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Troopie",
+      "notability": 30
+    },
+    {
       "id": "hertfordshire-theobalds-house",
       "name": "Theobalds House",
       "built": 1850,
@@ -656,6 +911,23 @@
       "summary": "Theobalds House — Ruined stately home and palace near Cheshunt in Hertfordshire, England, UK in Hertfordshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Theobalds_House",
       "notability": 48
+    },
+    {
+      "id": "hertfordshire-tring-park",
+      "name": "Tring Park",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "victorian",
+      "lat": 51.7837,
+      "lng": -0.6561,
+      "location": "Hertfordshire, England",
+      "condition": "Public open space in Tring, Hertfordshire, England",
+      "summary": "Tring Park — Public open space in Tring, Hertfordshire, England in Hertfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tring_Park",
+      "notability": 29
     },
     {
       "id": "hertfordshire-tyttenhanger-house",
@@ -692,6 +964,23 @@
       "notability": 68
     },
     {
+      "id": "hertfordshire-wall-hall",
+      "name": "Wall Hall",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 51.682782,
+      "lng": -0.356809,
+      "location": "Hertfordshire, England",
+      "condition": "English country house",
+      "summary": "Wall Hall — English country house in Hertfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wall_Hall",
+      "notability": 30
+    },
+    {
       "id": "hertfordshire-woodhall-park",
       "name": "Woodhall Park",
       "built": 1850,
@@ -707,6 +996,23 @@
       "summary": "Woodhall Park — Historic house in Hertfordshire, England, set in landscaped park in Hertfordshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Woodhall_Park",
       "notability": 34
+    },
+    {
+      "id": "hertfordshire-pendley-manor",
+      "name": "Pendley Manor",
+      "built": 1874,
+      "yearDisplay": "1874",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 51.796667,
+      "lng": -0.634667,
+      "location": "Hertfordshire, England",
+      "condition": "Historic manor house near Tring, Hertfordshire, UK; hotel",
+      "summary": "Pendley Manor — Historic manor house near Tring, Hertfordshire, UK; hotel in Hertfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pendley_Manor",
+      "notability": 30
     },
     {
       "id": "hertfordshire-bhaktivedanta-manor",
@@ -726,6 +1032,23 @@
       "notability": 42
     },
     {
+      "id": "hertfordshire-lululaund",
+      "name": "Lululaund",
+      "built": 1894,
+      "yearDisplay": "1894",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 51.6441,
+      "lng": -0.35896,
+      "location": "Hertfordshire, England",
+      "condition": "House in Bushey, Hertfordshire, England, UK",
+      "summary": "Lululaund — House in Bushey, Hertfordshire, England, UK in Hertfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lululaund",
+      "notability": 30
+    },
+    {
       "id": "hertfordshire-vicarage-road",
       "name": "Vicarage Road",
       "built": 1922,
@@ -741,6 +1064,23 @@
       "summary": "Vicarage Road — Association football stadium in Watford, Hertfordshire, England, home to Watford F.C. in Hertfordshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vicarage_Road",
       "notability": 74
+    },
+    {
+      "id": "hertfordshire-henry-moore-foundation",
+      "name": "Henry Moore Foundation",
+      "built": 1977,
+      "yearDisplay": "1977",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 51.8369,
+      "lng": 0.086389,
+      "location": "Hertfordshire, England",
+      "condition": "Charity and museum in England, United Kingdom",
+      "summary": "Henry Moore Foundation — Charity and museum in England, United Kingdom in Hertfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Henry_Moore_Foundation",
+      "notability": 30
     }
   ]
 }

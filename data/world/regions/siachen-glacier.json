@@ -2,7 +2,7 @@
   "slug": "siachen-glacier",
   "name": "Siachen Glacier",
   "nation": "Asia",
-  "tagline": "Asia · 0 Notable Landmarks",
+  "tagline": "Asia · 1 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Siachen Glacier (Asia) in 3D.",
   "bbox": [
     76.7669,
@@ -61,5 +61,23 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "siachen-glacier-siachen-glacier",
+      "name": "Siachen Glacier",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 35.19861,
+      "lng": 77.20139,
+      "location": "Siachen Glacier, Asia",
+      "condition": "Glacier located in the eastern Karakoram range in the Himalayas",
+      "summary": "Siachen Glacier — Glacier located in the eastern Karakoram range in the Himalayas in Siachen Glacier.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Siachen_Glacier",
+      "notability": 88
+    }
+  ]
 }

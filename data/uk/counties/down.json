@@ -2,7 +2,7 @@
   "slug": "down",
   "name": "Down",
   "nation": "Northern Ireland",
-  "tagline": "Northern Ireland · 40 Notable Landmarks",
+  "tagline": "Northern Ireland · 44 Notable Landmarks",
   "description": "Explore 32 historic and modern landmarks across Down, Northern Ireland, in 3D terrain.",
   "bbox": [
     -6.40025,
@@ -165,6 +165,23 @@
       "notability": 24
     },
     {
+      "id": "down-loughinisland-churches",
+      "name": "Loughinisland Churches",
+      "built": 1599,
+      "yearDisplay": "1599",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 54.3372,
+      "lng": -5.81245,
+      "location": "Down, Northern Ireland",
+      "condition": "Set of 3 ruined church building in Downpatrick, County Down, Northern Ireland",
+      "summary": "Loughinisland Churches — Set of 3 ruined church building in Downpatrick, County Down, Northern Ireland in Down.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Loughinisland_Churches",
+      "notability": 15
+    },
+    {
       "id": "down-portaferry-castle",
       "name": "Portaferry Castle",
       "built": 1599,
@@ -265,6 +282,40 @@
       "summary": "Ardglass Castle — Row of 15th century warehouses in Northern Ireland in Down.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ardglass_Castle",
       "notability": 26
+    },
+    {
+      "id": "down-ballievey-bridge",
+      "name": "Ballievey Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "victorian",
+      "lat": 54.34189,
+      "lng": -6.21983,
+      "location": "Down, Northern Ireland",
+      "condition": "Bridge in United Kingdom",
+      "summary": "Ballievey Bridge — Bridge in United Kingdom in Down.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ballievey_Bridge",
+      "notability": 15
+    },
+    {
+      "id": "down-ballyroney-castle",
+      "name": "Ballyroney Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "victorian",
+      "lat": 54.282,
+      "lng": -6.13,
+      "location": "Down, Northern Ireland",
+      "condition": "Castle in Northern Ireland",
+      "summary": "Ballyroney Castle — Castle in Northern Ireland in Down.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ballyroney_Castle",
+      "notability": 14
     },
     {
       "id": "down-bright-castle",
@@ -452,6 +503,23 @@
       "summary": "Struell Wells — Wells in County Down in Down.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Struell_Wells",
       "notability": 24
+    },
+    {
+      "id": "down-upritchard-park",
+      "name": "Upritchard Park",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "victorian",
+      "lat": 54.6436,
+      "lng": -5.65537,
+      "location": "Down, Northern Ireland",
+      "condition": "Cricket ground in Northern Ireland",
+      "summary": "Upritchard Park — Cricket ground in Northern Ireland in Down.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Upritchard_Park",
+      "notability": 12
     },
     {
       "id": "down-victoria-park-belfast",

@@ -2,7 +2,7 @@
   "slug": "colorado",
   "name": "Colorado",
   "nation": "West",
-  "tagline": "West · 35 Notable Landmarks",
+  "tagline": "West · 50 Notable Landmarks",
   "description": "Explore 28 landmarks across Colorado, United States, in 3D.",
   "bbox": [
     -109.0589,
@@ -62,6 +62,23 @@
     }
   ],
   "landmarks": [
+    {
+      "id": "colorado-canvas-stadium",
+      "name": "Canvas Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 40.569781,
+      "lng": -105.087949,
+      "location": "Colorado, West",
+      "condition": "Football stadium at Colorado State University",
+      "summary": "Canvas Stadium — Football stadium at Colorado State University in Colorado.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canvas_Stadium",
+      "notability": 35
+    },
     {
       "id": "colorado-cliff-palace",
       "name": "Cliff Palace",
@@ -165,6 +182,23 @@
       "notability": 40
     },
     {
+      "id": "colorado-lowry-pueblo",
+      "name": "Lowry Pueblo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "frontier",
+      "lat": 37.584531,
+      "lng": -108.919647,
+      "location": "Colorado, West",
+      "condition": "Archaeological site in Colorado, United States",
+      "summary": "Lowry Pueblo — Archaeological site in Colorado, United States in Colorado.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lowry_Pueblo",
+      "notability": 34
+    },
+    {
       "id": "colorado-molly-brown-house",
       "name": "Molly Brown House",
       "built": 1850,
@@ -199,6 +233,23 @@
       "notability": 38
     },
     {
+      "id": "colorado-washington-park",
+      "name": "Washington Park",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 39.7,
+      "lng": -104.971,
+      "location": "Colorado, West",
+      "condition": "Human settlement in Denver, Colorado, United States of America",
+      "summary": "Washington Park — Human settlement in Denver, Colorado, United States of America in Colorado.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Washington_Park,_Denver",
+      "notability": 35
+    },
+    {
       "id": "colorado-will-rogers-shrine-of-the-sun",
       "name": "Will Rogers Shrine of the Sun",
       "built": 1850,
@@ -214,6 +265,23 @@
       "summary": "Will Rogers Shrine of the Sun — Commemorative tower and chapel in Colorado Springs, Colorado in Colorado.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Will_Rogers_Shrine_of_the_Sun",
       "notability": 40
+    },
+    {
+      "id": "colorado-city-park",
+      "name": "City Park",
+      "built": 1880,
+      "yearDisplay": "1880",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 39.747222,
+      "lng": -104.950556,
+      "location": "Colorado, West",
+      "condition": "Park in Denver, Colorado, United States of America",
+      "summary": "City Park — Park in Denver, Colorado, United States of America in Colorado.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/City_Park,_Denver",
+      "notability": 35
     },
     {
       "id": "colorado-denver-art-museum",
@@ -284,6 +352,23 @@
       "notability": 37
     },
     {
+      "id": "colorado-yucca-house-national-monument",
+      "name": "Yucca House National Monument",
+      "built": 1919,
+      "yearDisplay": "1919",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.2503,
+      "lng": -108.686,
+      "location": "Colorado, West",
+      "condition": "United States National Monument; Ancestral Puebloan archaeological site located in Montezuma County, Colorado",
+      "summary": "Yucca House National Monument — United States National Monument; Ancestral Puebloan archaeological site located in Montezuma County, Colorado in Colorado.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yucca_House_National_Monument",
+      "notability": 36
+    },
+    {
       "id": "colorado-royal-gorge-bridge",
       "name": "Royal Gorge Bridge",
       "built": 1929,
@@ -335,6 +420,23 @@
       "notability": 36
     },
     {
+      "id": "colorado-cave-of-the-winds",
+      "name": "Cave of the Winds",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 38.87321,
+      "lng": -104.92218,
+      "location": "Colorado, West",
+      "condition": "Cave in United States of America",
+      "summary": "Cave of the Winds — Cave in United States of America in Colorado.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cave_of_the_Winds_(Colorado)",
+      "notability": 35
+    },
+    {
       "id": "colorado-cheyenne-mountain",
       "name": "Cheyenne Mountain",
       "built": 1950,
@@ -384,6 +486,57 @@
       "summary": "Flatirons — Rock formations near Boulder, Colorado in Colorado.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Flatirons",
       "notability": 39
+    },
+    {
+      "id": "colorado-hesperus-mountain",
+      "name": "Hesperus Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 37.445,
+      "lng": -108.089,
+      "location": "Colorado, West",
+      "condition": "Highest summit in the La Plata Mountains, a small subrange of the San Juan Mountains of southwest Colorado",
+      "summary": "Hesperus Mountain — Highest summit in the La Plata Mountains, a small subrange of the San Juan Mountains of southwest Colorado in Colorado.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hesperus_Mountain_(Colorado)",
+      "notability": 35
+    },
+    {
+      "id": "colorado-humboldt-peak",
+      "name": "Humboldt Peak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 37.9761,
+      "lng": -105.555,
+      "location": "Colorado, West",
+      "condition": "Mountain in Colorado, United States",
+      "summary": "Humboldt Peak — Mountain in Colorado, United States in Colorado.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Humboldt_Peak_(Colorado)",
+      "notability": 34
+    },
+    {
+      "id": "colorado-la-plata-peak",
+      "name": "La Plata Peak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 39.0294,
+      "lng": -106.473,
+      "location": "Colorado, West",
+      "condition": "Fourteener and fifth highest mountain in the US state of Colorado (14,343')",
+      "summary": "La Plata Peak — Fourteener and fifth highest mountain in the US state of Colorado (14,343') in Colorado.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Plata_Peak",
+      "notability": 35
     },
     {
       "id": "colorado-longs-peak",
@@ -454,6 +607,23 @@
       "notability": 49
     },
     {
+      "id": "colorado-mount-democrat",
+      "name": "Mount Democrat",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 39.339722,
+      "lng": -106.14,
+      "location": "Colorado, West",
+      "condition": "Mountain in United States of America",
+      "summary": "Mount Democrat — Mountain in United States of America in Colorado.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Democrat",
+      "notability": 33
+    },
+    {
       "id": "colorado-mount-lincoln",
       "name": "Mount Lincoln",
       "built": 1950,
@@ -471,6 +641,23 @@
       "notability": 37
     },
     {
+      "id": "colorado-mount-princeton",
+      "name": "Mount Princeton",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 38.749167,
+      "lng": -106.2425,
+      "location": "Colorado, West",
+      "condition": "Fourteener and eighteenth highest mountain in the US state of Colorado (14,204')",
+      "summary": "Mount Princeton — Fourteener and eighteenth highest mountain in the US state of Colorado (14,204') in Colorado.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Princeton",
+      "notability": 34
+    },
+    {
       "id": "colorado-mount-sneffels",
       "name": "Mount Sneffels",
       "built": 1950,
@@ -486,6 +673,23 @@
       "summary": "Mount Sneffels — Mountain in Colorado, United States in Colorado.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Sneffels",
       "notability": 41
+    },
+    {
+      "id": "colorado-mount-sopris",
+      "name": "Mount Sopris",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 39.2632,
+      "lng": -107.176,
+      "location": "Colorado, West",
+      "condition": "Mountain in Colorado, United States",
+      "summary": "Mount Sopris — Mountain in Colorado, United States in Colorado.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Sopris",
+      "notability": 33
     },
     {
       "id": "colorado-mount-of-the-holy-cross",
@@ -522,6 +726,23 @@
       "notability": 83
     },
     {
+      "id": "colorado-quandary-peak",
+      "name": "Quandary Peak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 39.3973,
+      "lng": -106.106,
+      "location": "Colorado, West",
+      "condition": "Fourteener and thirteenth highest mountain in the US state of Colorado (14,271')",
+      "summary": "Quandary Peak — Fourteener and thirteenth highest mountain in the US state of Colorado (14,271') in Colorado.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Quandary_Peak",
+      "notability": 35
+    },
+    {
       "id": "colorado-royal-gorge",
       "name": "Royal Gorge",
       "built": 1950,
@@ -537,6 +758,23 @@
       "summary": "Royal Gorge — Fremont, CO in Colorado.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Gorge",
       "notability": 38
+    },
+    {
+      "id": "colorado-san-juan-volcanic-field",
+      "name": "San Juan volcanic field",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 37.8933,
+      "lng": -106.774,
+      "location": "Colorado, West",
+      "condition": "Mountain in United States of America",
+      "summary": "San Juan volcanic field — Mountain in United States of America in Colorado.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Juan_volcanic_field",
+      "notability": 34
     },
     {
       "id": "colorado-uncompahgre-peak",
@@ -605,6 +843,23 @@
       "summary": "United States Air Force Academy Cadet Chapel — Chapel in Colorado, USA in Colorado.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/United_States_Air_Force_Academy_Cadet_Chapel",
       "notability": 42
+    },
+    {
+      "id": "colorado-new-life-church",
+      "name": "New Life Church",
+      "built": 1984,
+      "yearDisplay": "1984",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 38.9925,
+      "lng": -104.796,
+      "location": "Colorado, West",
+      "condition": "Protestant Church in Colorado Springs, Colorado, United States",
+      "summary": "New Life Church — Protestant Church in Colorado Springs, Colorado, United States in Colorado.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Life_Church_(Colorado_Springs,_Colorado)",
+      "notability": 35
     },
     {
       "id": "colorado-republic-plaza",

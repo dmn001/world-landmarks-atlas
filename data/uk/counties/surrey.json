@@ -2,7 +2,7 @@
   "slug": "surrey",
   "name": "Surrey",
   "nation": "England",
-  "tagline": "England · 40 Notable Landmarks",
+  "tagline": "England · 60 Notable Landmarks",
   "description": "Explore 30 historic and modern landmarks across Surrey, England, in 3D terrain.",
   "bbox": [
     -0.84891,
@@ -80,6 +80,23 @@
       "notability": 32
     },
     {
+      "id": "surrey-church-of-st-john-the-evangelist",
+      "name": "Church of St John the Evangelist",
+      "built": 1050,
+      "yearDisplay": "1050",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 51.2199,
+      "lng": -0.389525,
+      "location": "Surrey, England",
+      "condition": "Church in Mole Valley, UK",
+      "summary": "Church of St John the Evangelist — Church in Mole Valley, UK in Surrey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St_John_the_Evangelist,_Wotton",
+      "notability": 28
+    },
+    {
       "id": "surrey-church-of-st-peter-and-st-paul",
       "name": "Church of St Peter and St Paul",
       "built": 1050,
@@ -112,6 +129,23 @@
       "summary": "Guildford Castle — Castle in Guildford, Surrey, England, UK in Surrey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Guildford_Castle",
       "notability": 46
+    },
+    {
+      "id": "surrey-church-of-st-lawrence-chobham",
+      "name": "Church of St Lawrence, Chobham",
+      "built": 1150,
+      "yearDisplay": "1150",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 51.3469,
+      "lng": -0.6032,
+      "location": "Surrey, England",
+      "condition": "Grade I listed church in Chobham, Surrey, England, UK",
+      "summary": "Church of St Lawrence, Chobham — Grade I listed church in Chobham, Surrey, England, UK in Surrey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St_Lawrence,_Chobham",
+      "notability": 27
     },
     {
       "id": "surrey-church-of-st-peter-st-paul-godalming",
@@ -163,6 +197,40 @@
       "summary": "St Andrew's Church, Farnham — Church in Farnham, Surrey, England, UK in Surrey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Andrew's_Church,_Farnham",
       "notability": 34
+    },
+    {
+      "id": "surrey-church-of-st-nicholas-thames-ditton",
+      "name": "Church of St. Nicholas, Thames Ditton",
+      "built": 1250,
+      "yearDisplay": "1250",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 51.392,
+      "lng": -0.331,
+      "location": "Surrey, England",
+      "condition": "Church in Thames Ditton",
+      "summary": "Church of St. Nicholas, Thames Ditton — Church in Thames Ditton in Surrey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St_Nicholas,_Thames_Ditton",
+      "notability": 30
+    },
+    {
+      "id": "surrey-st-andrew-s-church",
+      "name": "St Andrew's Church",
+      "built": 1250,
+      "yearDisplay": "1250",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 51.2608,
+      "lng": -0.17364,
+      "location": "Surrey, England",
+      "condition": "Church in Gatton, Surrey, England, UK",
+      "summary": "St Andrew's Church — Church in Gatton, Surrey, England, UK in Surrey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Andrew's_Church,_Gatton",
+      "notability": 27
     },
     {
       "id": "surrey-holy-trinity-church-guildford",
@@ -267,6 +335,23 @@
       "notability": 31
     },
     {
+      "id": "surrey-staines-bridge",
+      "name": "Staines Bridge",
+      "built": 1832,
+      "yearDisplay": "1832",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "georgian",
+      "lat": 51.433269,
+      "lng": -0.5169,
+      "location": "Surrey, England",
+      "condition": "Bridge over the Thames in Runnymede, Surrey, England, UK",
+      "summary": "Staines Bridge — Bridge over the Thames in Runnymede, Surrey, England, UK in Surrey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Staines_Bridge",
+      "notability": 28
+    },
+    {
       "id": "surrey-albury-park",
       "name": "Albury Park",
       "built": 1850,
@@ -282,6 +367,23 @@
       "summary": "Albury Park — Country house in Surrey, England, UK in Surrey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Albury_Park",
       "notability": 36
+    },
+    {
+      "id": "surrey-ashtead-park",
+      "name": "Ashtead Park",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "victorian",
+      "lat": 51.308,
+      "lng": -0.287,
+      "location": "Surrey, England",
+      "condition": "Area of parkland at Ashtead in Surrey, England, UK",
+      "summary": "Ashtead Park — Area of parkland at Ashtead in Surrey, England, UK in Surrey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ashtead_Park",
+      "notability": 26
     },
     {
       "id": "surrey-bagshot-park-mansion",
@@ -350,6 +452,40 @@
       "summary": "Cherkley Court — Building in Mole Valley, Surrey, England, UK in Surrey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cherkley_Court",
       "notability": 33
+    },
+    {
+      "id": "surrey-church-of-st-peter",
+      "name": "Church of St Peter",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 51.261,
+      "lng": 0.01231,
+      "location": "Surrey, England",
+      "condition": "Church in Limpsfield, Surrey, England, UK",
+      "summary": "Church of St Peter — Church in Limpsfield, Surrey, England, UK in Surrey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St_Peter,_Limpsfield",
+      "notability": 28
+    },
+    {
+      "id": "surrey-church-of-st-peter-hascombe",
+      "name": "Church of St Peter, Hascombe",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 51.1464,
+      "lng": -0.56918,
+      "location": "Surrey, England",
+      "condition": "Church in Hascombe, Surrey, England, UK",
+      "summary": "Church of St Peter, Hascombe — Church in Hascombe, Surrey, England, UK in Surrey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Peter's_Church,_Hascombe",
+      "notability": 25
     },
     {
       "id": "surrey-clandon-park",
@@ -437,6 +573,23 @@
       "notability": 34
     },
     {
+      "id": "surrey-horton-country-park",
+      "name": "Horton Country Park",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "victorian",
+      "lat": 51.3542,
+      "lng": -0.2894,
+      "location": "Surrey, England",
+      "condition": "Nature reserve in Epsom and Ewell, Surrey, England",
+      "summary": "Horton Country Park — Nature reserve in Epsom and Ewell, Surrey, England in Surrey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Horton_Country_Park",
+      "notability": 26
+    },
+    {
       "id": "surrey-juniper-hall",
       "name": "Juniper Hall",
       "built": 1850,
@@ -452,6 +605,23 @@
       "summary": "Juniper Hall — Country house in Surrey, England, UK in Surrey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Juniper_Hall",
       "notability": 31
+    },
+    {
+      "id": "surrey-milton-court",
+      "name": "Milton Court",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 51.2317,
+      "lng": -0.352244,
+      "location": "Surrey, England",
+      "condition": "16th-century country house near Dorking, Surrey, England, UK",
+      "summary": "Milton Court — 16th-century country house near Dorking, Surrey, England, UK in Surrey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Milton_Court",
+      "notability": 26
     },
     {
       "id": "surrey-nonsuch-palace",
@@ -556,6 +726,23 @@
       "notability": 48
     },
     {
+      "id": "surrey-st-martin-s-church-dorking",
+      "name": "St Martin's Church, Dorking",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 51.2328,
+      "lng": -0.332181,
+      "location": "Surrey, England",
+      "condition": "Church in Mole Valley, Surrey, England, UK",
+      "summary": "St Martin's Church, Dorking — Church in Mole Valley, Surrey, England, UK in Surrey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Martin's_Church,_Dorking",
+      "notability": 27
+    },
+    {
       "id": "surrey-sutton-place",
       "name": "Sutton Place",
       "built": 1850,
@@ -573,6 +760,23 @@
       "notability": 47
     },
     {
+      "id": "surrey-titsey-place",
+      "name": "Titsey Place",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 51.2773,
+      "lng": 0.0159,
+      "location": "Surrey, England",
+      "condition": "Country house in Titsey, Surrey, England, UK",
+      "summary": "Titsey Place — Country house in Titsey, Surrey, England, UK in Surrey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Titsey_Place",
+      "notability": 30
+    },
+    {
       "id": "surrey-undershaw",
       "name": "Undershaw",
       "built": 1850,
@@ -588,6 +792,23 @@
       "summary": "Undershaw — Residence of Sir Arthur Conan Doyle in Surrey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Undershaw",
       "notability": 34
+    },
+    {
+      "id": "surrey-wanborough-manor",
+      "name": "Wanborough Manor",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 51.231925,
+      "lng": -0.662348,
+      "location": "Surrey, England",
+      "condition": "Building in Wanborough, Guildford, Surrey, England, UK",
+      "summary": "Wanborough Manor — Building in Wanborough, Guildford, Surrey, England, UK in Surrey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wanborough_Manor",
+      "notability": 29
     },
     {
       "id": "surrey-wayneflete-tower",
@@ -622,6 +843,23 @@
       "summary": "West Horsley Place — Country house in West Horsley, Surrey, England, UK in Surrey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/West_Horsley_Place",
       "notability": 52
+    },
+    {
+      "id": "surrey-windlesham-moor",
+      "name": "Windlesham Moor",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 51.3801,
+      "lng": -0.6757,
+      "location": "Surrey, England",
+      "condition": "Country house in Surrey, England",
+      "summary": "Windlesham Moor — Country house in Surrey, England in Surrey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Windlesham_Moor",
+      "notability": 27
     },
     {
       "id": "surrey-witley-park",
@@ -675,6 +913,23 @@
       "notability": 31
     },
     {
+      "id": "surrey-christ-church-woking",
+      "name": "Christ Church, Woking",
+      "built": 1908,
+      "yearDisplay": "1908",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 51.319959,
+      "lng": -0.558032,
+      "location": "Surrey, England",
+      "condition": "Church building in Woking, Surrey, England, UK",
+      "summary": "Christ Church, Woking — Church building in Woking, Surrey, England, UK in Surrey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Christ_Church,_Woking",
+      "notability": 26
+    },
+    {
       "id": "surrey-kingfield-stadium",
       "name": "Kingfield Stadium",
       "built": 1922,
@@ -690,6 +945,40 @@
       "summary": "Kingfield Stadium — Football stadium in Woking, Surrey, England in Surrey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kingfield_Stadium",
       "notability": 32
+    },
+    {
+      "id": "surrey-st-joan-of-arc-s-church-farnham",
+      "name": "St Joan of Arc's Church, Farnham",
+      "built": 1930,
+      "yearDisplay": "1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 51.2111,
+      "lng": -0.7892,
+      "location": "Surrey, England",
+      "condition": "Grade II listed church in Farnham, Waverley, Surrey, England, UK",
+      "summary": "St Joan of Arc's Church, Farnham — Grade II listed church in Farnham, Waverley, Surrey, England, UK in Surrey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Joan_of_Arc's_Church,_Farnham",
+      "notability": 25
+    },
+    {
+      "id": "surrey-mother-ludlam-s-cave",
+      "name": "Mother Ludlam's Cave",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.2043,
+      "lng": -0.7549,
+      "location": "Surrey, England",
+      "condition": "Cave in Farnham, Surrey, UK",
+      "summary": "Mother Ludlam's Cave — Cave in Farnham, Surrey, UK in Surrey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mother_Ludlam's_Cave",
+      "notability": 28
     },
     {
       "id": "surrey-silent-pool",
@@ -726,6 +1015,23 @@
       "notability": 35
     },
     {
+      "id": "surrey-church-of-st-edward-the-martyr-brookwood",
+      "name": "Church of St Edward the Martyr, Brookwood",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 51.299484,
+      "lng": -0.624069,
+      "location": "Surrey, England",
+      "condition": "Church in Brookwood, Surrey, UK",
+      "summary": "Church of St Edward the Martyr, Brookwood — Church in Brookwood, Surrey, UK in Surrey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St_Edward_the_Martyr,_Brookwood",
+      "notability": 26
+    },
+    {
       "id": "surrey-updown-court",
       "name": "Updown Court",
       "built": 2006,
@@ -741,6 +1047,40 @@
       "summary": "Updown Court — Building in Surrey, England in Surrey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Updown_Court",
       "notability": 34
+    },
+    {
+      "id": "surrey-dorking-cockerel",
+      "name": "Dorking Cockerel",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 51.235722,
+      "lng": -0.322361,
+      "location": "Surrey, England",
+      "condition": "Public sculpture in Dorking, Surrey, England",
+      "summary": "Dorking Cockerel — Public sculpture in Dorking, Surrey, England in Surrey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dorking_Cockerel",
+      "notability": 27
+    },
+    {
+      "id": "surrey-walton-bridge",
+      "name": "Walton Bridge",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 51.3875,
+      "lng": -0.431111,
+      "location": "Surrey, England",
+      "condition": "This bridge in England, across the Thames, is in its sixth incarnation, built in 2013, one which is single-span and tied-arch above in design.",
+      "summary": "Walton Bridge — This bridge in England, across the Thames, is in its sixth incarnation, built in 2013, one which is single-span and tied-arch above in design. in Surrey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Walton_Bridge",
+      "notability": 28
     }
   ]
 }

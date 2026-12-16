@@ -2,7 +2,7 @@
   "slug": "idaho",
   "name": "Idaho",
   "nation": "West",
-  "tagline": "West · 35 Notable Landmarks",
+  "tagline": "West · 50 Notable Landmarks",
   "description": "Explore 7 landmarks across Idaho, United States, in 3D.",
   "bbox": [
     -117.2415,
@@ -97,6 +97,23 @@
       "notability": 42
     },
     {
+      "id": "idaho-anderson-ranch-dam",
+      "name": "Anderson Ranch Dam",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 43.3575,
+      "lng": -115.449,
+      "location": "Idaho, West",
+      "condition": "Dam in Elmore County, Idaho, United States",
+      "summary": "Anderson Ranch Dam — Dam in Elmore County, Idaho, United States in Idaho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anderson_Ranch_Dam",
+      "notability": 24
+    },
+    {
       "id": "idaho-anne-frank-human-rights-memorial",
       "name": "Anne Frank Human Rights Memorial",
       "built": 1850,
@@ -129,6 +146,23 @@
       "summary": "Bear River Massacre Site — Archaeological site in Idaho, United States of America in Idaho.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bear_River_Massacre_Site",
       "notability": 36
+    },
+    {
+      "id": "idaho-c-j-strike-dam",
+      "name": "C. J. Strike Dam",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 42.9483,
+      "lng": -115.975,
+      "location": "Idaho, West",
+      "condition": "Dam in Owyhee County, Idaho, United States of America",
+      "summary": "C. J. Strike Dam — Dam in Owyhee County, Idaho, United States of America in Idaho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/C._J._Strike_Dam",
+      "notability": 23
     },
     {
       "id": "idaho-christ-chapel",
@@ -182,6 +216,23 @@
       "notability": 39
     },
     {
+      "id": "idaho-fort-lapwai",
+      "name": "Fort Lapwai",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "frontier",
+      "lat": 46.45,
+      "lng": -116.817,
+      "location": "Idaho, West",
+      "condition": "Historic fortification of the American Civil War in Idaho",
+      "summary": "Fort Lapwai — Historic fortification of the American Civil War in Idaho in Idaho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Lapwai",
+      "notability": 24
+    },
+    {
       "id": "idaho-idaho-potato-museum",
       "name": "Idaho Potato Museum",
       "built": 1850,
@@ -231,6 +282,23 @@
       "summary": "Old Idaho State Penitentiary — Historical place and former prison in Idaho, United States in Idaho.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Idaho_State_Penitentiary",
       "notability": 36
+    },
+    {
+      "id": "idaho-our-lady-queen-of-heaven-church",
+      "name": "Our Lady, Queen of Heaven Church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 43.0403,
+      "lng": -116.394,
+      "location": "Idaho, West",
+      "condition": "Church building in Oreana, Idaho, United States of America",
+      "summary": "Our Lady, Queen of Heaven Church — Church building in Oreana, Idaho, United States of America in Idaho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady,_Queen_of_Heaven_Church",
+      "notability": 24
     },
     {
       "id": "idaho-salmon-falls-dam",
@@ -335,6 +403,23 @@
       "notability": 33
     },
     {
+      "id": "idaho-gimlet-pegram-truss-railroad-bridge",
+      "name": "Gimlet Pegram Truss Railroad Bridge",
+      "built": 1894,
+      "yearDisplay": "1894",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 43.5981,
+      "lng": -114.346,
+      "location": "Idaho, West",
+      "condition": "Notable landmark",
+      "summary": "Gimlet Pegram Truss Railroad Bridge — Notable landmark in Idaho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gimlet_Pegram_Truss_Railroad_Bridge",
+      "notability": 23
+    },
+    {
       "id": "idaho-ahavath-beth-israel",
       "name": "Ahavath Beth Israel",
       "built": 1896,
@@ -352,6 +437,40 @@
       "notability": 31
     },
     {
+      "id": "idaho-st-anthony-pegram-truss-railroad-bridge",
+      "name": "St. Anthony Pegram Truss Railroad Bridge",
+      "built": 1896,
+      "yearDisplay": "1896",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 43.950278,
+      "lng": -111.716389,
+      "location": "Idaho, West",
+      "condition": "Bridge in Idaho, United States",
+      "summary": "St. Anthony Pegram Truss Railroad Bridge — Bridge in Idaho, United States in Idaho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Anthony_Pegram_Truss_Railroad_Bridge",
+      "notability": 24
+    },
+    {
+      "id": "idaho-our-lady-of-limerick-catholic-church",
+      "name": "Our Lady of Limerick Catholic Church",
+      "built": 1915,
+      "yearDisplay": "1915",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 42.950278,
+      "lng": -115.297778,
+      "location": "Idaho, West",
+      "condition": "Historic church building in Glenns Ferry, Idaho",
+      "summary": "Our Lady of Limerick Catholic Church — Historic church building in Glenns Ferry, Idaho in Idaho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Limerick_Catholic_Church_(Glenns_Ferry,_Idaho)",
+      "notability": 22
+    },
+    {
       "id": "idaho-cathedral-of-st-john-the-evangelist",
       "name": "Cathedral of St. John the Evangelist",
       "built": 1921,
@@ -367,6 +486,40 @@
       "summary": "Cathedral of St. John the Evangelist — Church in Idaho, United States in Idaho.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_St._John_the_Evangelist_(Boise,_Idaho)",
       "notability": 34
+    },
+    {
+      "id": "idaho-boise-art-museum",
+      "name": "Boise Art Museum",
+      "built": 1937,
+      "yearDisplay": "1937",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.609968,
+      "lng": -116.206243,
+      "location": "Idaho, West",
+      "condition": "Art museum in Boise, Idaho",
+      "summary": "Boise Art Museum — Art museum in Boise, Idaho in Idaho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Boise_Art_Museum",
+      "notability": 24
+    },
+    {
+      "id": "idaho-holy-rosary-church",
+      "name": "Holy Rosary Church",
+      "built": 1948,
+      "yearDisplay": "1948",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.4894,
+      "lng": -112.03,
+      "location": "Idaho, West",
+      "condition": "Idaho Falls, Idaho",
+      "summary": "Holy Rosary Church — Idaho Falls, Idaho in Idaho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Rosary_Church_(Idaho_Falls,_Idaho)",
+      "notability": 22
     },
     {
       "id": "idaho-bald-mountain",
@@ -420,6 +573,23 @@
       "notability": 49
     },
     {
+      "id": "idaho-burke-canyon",
+      "name": "Burke Canyon",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 47.5136,
+      "lng": -115.855,
+      "location": "Idaho, West",
+      "condition": "Canyon in Shoshone County, Idaho, United States",
+      "summary": "Burke Canyon — Canyon in Shoshone County, Idaho, United States in Idaho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Burke_Canyon",
+      "notability": 23
+    },
+    {
       "id": "idaho-castle-peak",
       "name": "Castle Peak",
       "built": 1950,
@@ -454,6 +624,23 @@
       "notability": 25
     },
     {
+      "id": "idaho-east-butte",
+      "name": "East Butte",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 43.501389,
+      "lng": -112.6625,
+      "location": "Idaho, West",
+      "condition": "Mountain in Idaho, United States of America",
+      "summary": "East Butte — Mountain in Idaho, United States of America in Idaho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/East_Butte",
+      "notability": 22
+    },
+    {
       "id": "idaho-hyndman-peak",
       "name": "Hyndman Peak",
       "built": 1950,
@@ -486,6 +673,23 @@
       "summary": "Lake Pend Oreille — Lake in Kootenai and Bonner counties in Idaho, United States in Idaho.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Pend_Oreille",
       "notability": 50
+    },
+    {
+      "id": "idaho-lewiston-hill",
+      "name": "Lewiston Hill",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 46.463611,
+      "lng": -116.976944,
+      "location": "Idaho, West",
+      "condition": "Escarpment in Nez Perce County, Idaho, United States of America",
+      "summary": "Lewiston Hill — Escarpment in Nez Perce County, Idaho, United States of America in Idaho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lewiston_Hill",
+      "notability": 24
     },
     {
       "id": "idaho-menan-buttes",
@@ -607,6 +811,23 @@
       "notability": 34
     },
     {
+      "id": "idaho-spirit-lake",
+      "name": "Spirit Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 47.94,
+      "lng": -116.9,
+      "location": "Idaho, West",
+      "condition": "Lake in Kootenai County, Idaho, United States",
+      "summary": "Spirit Lake — Lake in Kootenai County, Idaho, United States in Idaho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Spirit_Lake_(Idaho)",
+      "notability": 23
+    },
+    {
       "id": "idaho-thompson-peak",
       "name": "Thompson Peak",
       "built": 1950,
@@ -656,6 +877,40 @@
       "summary": "Twin Falls — Waterfall on the Snake River in Jerome and Twin Falls counties in Idaho, United States in Idaho.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Twin_Falls_(Idaho)",
       "notability": 30
+    },
+    {
+      "id": "idaho-warbonnet-peak",
+      "name": "Warbonnet Peak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 44.0792,
+      "lng": -115.054,
+      "location": "Idaho, West",
+      "condition": "Mountain in United States of America",
+      "summary": "Warbonnet Peak — Mountain in United States of America in Idaho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Warbonnet_Peak_(Idaho)",
+      "notability": 23
+    },
+    {
+      "id": "idaho-hansen-bridge-1966",
+      "name": "Hansen Bridge (1966)",
+      "built": 1966,
+      "yearDisplay": "1966",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 42.5664,
+      "lng": -114.2998,
+      "location": "Idaho, West",
+      "condition": "Bridge in United States of America",
+      "summary": "Hansen Bridge (1966) — Bridge in United States of America in Idaho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hansen_Bridge",
+      "notability": 23
     }
   ]
 }

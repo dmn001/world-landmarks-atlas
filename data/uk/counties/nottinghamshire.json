@@ -2,7 +2,7 @@
   "slug": "nottinghamshire",
   "name": "Nottinghamshire",
   "nation": "England",
-  "tagline": "England · 40 Notable Landmarks",
+  "tagline": "England · 60 Notable Landmarks",
   "description": "Explore 14 historic and modern landmarks across Nottinghamshire, England, in 3D terrain.",
   "bbox": [
     -1.34411,
@@ -63,6 +63,23 @@
   ],
   "landmarks": [
     {
+      "id": "nottinghamshire-holy-trinity-church-lambley",
+      "name": "Holy Trinity Church, Lambley",
+      "built": 1001,
+      "yearDisplay": "1001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 53.002478,
+      "lng": -1.060872,
+      "location": "Nottinghamshire, England",
+      "condition": "Grade I listed church in Lambley, Gedling, Nottinghamshire, England, UK",
+      "summary": "Holy Trinity Church, Lambley — Grade I listed church in Lambley, Gedling, Nottinghamshire, England, UK in Nottinghamshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Trinity_Church,_Lambley",
+      "notability": 26
+    },
+    {
       "id": "nottinghamshire-church-of-our-lady-of-egmanton",
       "name": "Church of Our Lady of Egmanton",
       "built": 1050,
@@ -95,6 +112,23 @@
       "summary": "St Peter and St Paul's Church, Church Warsop — Church in Mansfield, UK in Nottinghamshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Peter_and_St_Paul's_Church,_Church_Warsop",
       "notability": 28
+    },
+    {
+      "id": "nottinghamshire-st-helena-s-church-thoroton",
+      "name": "St. Helena's Church, Thoroton",
+      "built": 1050,
+      "yearDisplay": "1050",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 52.9747,
+      "lng": -0.862778,
+      "location": "Nottinghamshire, England",
+      "condition": "Grade I listed church in Thoroton, Rushcliffe, Nottinghamshire, England, UK",
+      "summary": "St. Helena's Church, Thoroton — Grade I listed church in Thoroton, Rushcliffe, Nottinghamshire, England, UK in Nottinghamshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Helena's_Church,_Thoroton",
+      "notability": 26
     },
     {
       "id": "nottinghamshire-st-mary-and-st-martin-s-church-blyth",
@@ -148,6 +182,23 @@
       "notability": 27
     },
     {
+      "id": "nottinghamshire-elston-chapel",
+      "name": "Elston Chapel",
+      "built": 1101,
+      "yearDisplay": "1101",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 53.0263,
+      "lng": -0.8647,
+      "location": "Nottinghamshire, England",
+      "condition": "Church in Newark and Sherwood, Nottinghamshire, England, UK",
+      "summary": "Elston Chapel — Church in Newark and Sherwood, Nottinghamshire, England, UK in Nottinghamshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elston_Chapel",
+      "notability": 26
+    },
+    {
       "id": "nottinghamshire-st-peter-and-st-paul-s-church-mansfield",
       "name": "St. Peter and St. Paul's Church, Mansfield",
       "built": 1101,
@@ -182,6 +233,23 @@
       "notability": 48
     },
     {
+      "id": "nottinghamshire-st-andrew-s-church-caunton",
+      "name": "St Andrew's Church, Caunton",
+      "built": 1150,
+      "yearDisplay": "1150",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 53.1322,
+      "lng": -0.88697,
+      "location": "Nottinghamshire, England",
+      "condition": "Grade I listed church in Caunton, Newark and Sherwood, Nottinghamshire, England, UK",
+      "summary": "St Andrew's Church, Caunton — Grade I listed church in Caunton, Newark and Sherwood, Nottinghamshire, England, UK in Nottinghamshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Andrew's_Church,_Caunton",
+      "notability": 26
+    },
+    {
       "id": "nottinghamshire-st-giles-church-holme",
       "name": "St Giles' Church, Holme",
       "built": 1150,
@@ -199,6 +267,23 @@
       "notability": 31
     },
     {
+      "id": "nottinghamshire-st-mary-s-church-east-leake",
+      "name": "St Mary's Church, East Leake",
+      "built": 1150,
+      "yearDisplay": "1150",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 52.830645,
+      "lng": -1.182462,
+      "location": "Nottinghamshire, England",
+      "condition": "Church in East Leake, Nottinghamshire, England, UK",
+      "summary": "St Mary's Church, East Leake — Church in East Leake, Nottinghamshire, England, UK in Nottinghamshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Mary's_Church,_East_Leake",
+      "notability": 26
+    },
+    {
       "id": "nottinghamshire-st-mary-s-church-norton-cuckney",
       "name": "St Mary's Church, Norton Cuckney",
       "built": 1150,
@@ -214,6 +299,23 @@
       "summary": "St Mary's Church, Norton Cuckney — Church in Bassetlaw, UK in Nottinghamshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Mary's_Church,_Norton_Cuckney",
       "notability": 30
+    },
+    {
+      "id": "nottinghamshire-st-peter-s-church-east-drayton",
+      "name": "St Peter's Church, East Drayton",
+      "built": 1150,
+      "yearDisplay": "1150",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 53.269,
+      "lng": -0.839422,
+      "location": "Nottinghamshire, England",
+      "condition": "Church in Bassetlaw, UK",
+      "summary": "St Peter's Church, East Drayton — Church in Bassetlaw, UK in Nottinghamshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Peter's_Church,_East_Drayton",
+      "notability": 27
     },
     {
       "id": "nottinghamshire-st-mary-s-church-attenborough",
@@ -386,6 +488,23 @@
       "notability": 29
     },
     {
+      "id": "nottinghamshire-st-bartholomew-s-church-langford",
+      "name": "St Bartholomew's Church, Langford",
+      "built": 1250,
+      "yearDisplay": "1250",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 53.1228,
+      "lng": -0.774597,
+      "location": "Nottinghamshire, England",
+      "condition": "Church in Newark and Sherwood, Nottinghamshire, England, UK",
+      "summary": "St Bartholomew's Church, Langford — Church in Newark and Sherwood, Nottinghamshire, England, UK in Nottinghamshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Bartholomew's_Church,_Langford",
+      "notability": 26
+    },
+    {
       "id": "nottinghamshire-st-mary-s-church-lowdham",
       "name": "St Mary's Church, Lowdham",
       "built": 1250,
@@ -403,6 +522,23 @@
       "notability": 30
     },
     {
+      "id": "nottinghamshire-st-michael-the-archangel-s-church-laxton",
+      "name": "St Michael the Archangel's Church, Laxton",
+      "built": 1250,
+      "yearDisplay": "1250",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 53.1958,
+      "lng": -0.920833,
+      "location": "Nottinghamshire, England",
+      "condition": "Church in Newark and Sherwood, Nottinghamshire, England, UK",
+      "summary": "St Michael the Archangel's Church, Laxton — Church in Newark and Sherwood, Nottinghamshire, England, UK in Nottinghamshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Michael_the_Archangel's_Church,_Laxton",
+      "notability": 26
+    },
+    {
       "id": "nottinghamshire-st-peter-s-church-nottingham",
       "name": "St Peter's Church, Nottingham",
       "built": 1250,
@@ -418,6 +554,23 @@
       "summary": "St Peter's Church, Nottingham — Church in Nottingham in Nottinghamshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Peter's_Church,_Nottingham",
       "notability": 36
+    },
+    {
+      "id": "nottinghamshire-st-wilfrid-s-church-south-muskham",
+      "name": "St. Wilfrid's Church, South Muskham",
+      "built": 1250,
+      "yearDisplay": "1250",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 53.1069,
+      "lng": -0.815556,
+      "location": "Nottinghamshire, England",
+      "condition": "Church in Newark and Sherwood, Nottinghamshire, England, UK",
+      "summary": "St. Wilfrid's Church, South Muskham — Church in Newark and Sherwood, Nottinghamshire, England, UK in Nottinghamshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Wilfrid's_Church,_South_Muskham",
+      "notability": 26
     },
     {
       "id": "nottinghamshire-st-mary-s-church-clifton",
@@ -505,6 +658,23 @@
       "notability": 30
     },
     {
+      "id": "nottinghamshire-st-winifred-s-church-kingston-on-soar",
+      "name": "St. Winifred's Church, Kingston on Soar",
+      "built": 1540,
+      "yearDisplay": "1540",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 52.8448,
+      "lng": -1.2563,
+      "location": "Nottinghamshire, England",
+      "condition": "Grade I listed church in Kingston on Soar, Rushcliffe, Nottinghamshire, England, UK",
+      "summary": "St. Winifred's Church, Kingston on Soar — Grade I listed church in Kingston on Soar, Rushcliffe, Nottinghamshire, England, UK in Nottinghamshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Winifred's_Church,_Kingston_on_Soar",
+      "notability": 26
+    },
+    {
       "id": "nottinghamshire-milton-mausoleum",
       "name": "Milton Mausoleum",
       "built": 1832,
@@ -520,6 +690,23 @@
       "summary": "Milton Mausoleum — Church in Milton, West Markham, Nottinghamshire, England, UK in Nottinghamshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Milton_Mausoleum",
       "notability": 28
+    },
+    {
+      "id": "nottinghamshire-kingston-hall",
+      "name": "Kingston Hall",
+      "built": 1846,
+      "yearDisplay": "1846",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 52.846,
+      "lng": -1.24881,
+      "location": "Nottinghamshire, England",
+      "condition": "Country house in Nottinghamshire, England, UK",
+      "summary": "Kingston Hall — Country house in Nottinghamshire, England, UK in Nottinghamshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kingston_Hall,_Nottinghamshire",
+      "notability": 27
     },
     {
       "id": "nottinghamshire-colwick-hall",
@@ -556,6 +743,23 @@
       "notability": 55
     },
     {
+      "id": "nottinghamshire-forest-recreation-ground",
+      "name": "Forest Recreation Ground",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "victorian",
+      "lat": 52.965,
+      "lng": -1.16,
+      "location": "Nottinghamshire, England",
+      "condition": "Park in Nottingham, United Kingdom",
+      "summary": "Forest Recreation Ground — Park in Nottingham, United Kingdom in Nottinghamshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Forest_Recreation_Ground",
+      "notability": 26
+    },
+    {
       "id": "nottinghamshire-holme-pierrepont-hall",
       "name": "Holme Pierrepont Hall",
       "built": 1850,
@@ -573,6 +777,23 @@
       "notability": 37
     },
     {
+      "id": "nottinghamshire-holy-trinity-church",
+      "name": "Holy Trinity Church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 52.9483,
+      "lng": -1.17639,
+      "location": "Nottinghamshire, England",
+      "condition": "Church in Lenton, Nottingham, Nottinghamshire, England, UK",
+      "summary": "Holy Trinity Church — Church in Lenton, Nottingham, Nottinghamshire, England, UK in Nottinghamshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Trinity_Church,_Lenton",
+      "notability": 27
+    },
+    {
       "id": "nottinghamshire-kelham-hall",
       "name": "Kelham Hall",
       "built": 1850,
@@ -588,6 +809,23 @@
       "summary": "Kelham Hall — Country house in Kelham, Newark and Sherwood, Nottinghamshire, England, UK in Nottinghamshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kelham_Hall",
       "notability": 37
+    },
+    {
+      "id": "nottinghamshire-laxton-castle",
+      "name": "Laxton Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "victorian",
+      "lat": 53.2009,
+      "lng": -0.9236,
+      "location": "Nottinghamshire, England",
+      "condition": "Castle in Laxton, Nottinghamshire, England, UK",
+      "summary": "Laxton Castle — Castle in Laxton, Nottinghamshire, England, UK in Nottinghamshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Laxton_Castle",
+      "notability": 26
     },
     {
       "id": "nottinghamshire-margidunum-roman-station",
@@ -624,6 +862,57 @@
       "notability": 32
     },
     {
+      "id": "nottinghamshire-st-mary-s-church-edwinstowe",
+      "name": "St Mary's Church, Edwinstowe",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 53.1955,
+      "lng": -1.06594,
+      "location": "Nottinghamshire, England",
+      "condition": "Church in Newark and Sherwood, Nottinghamshire, England, UK",
+      "summary": "St Mary's Church, Edwinstowe — Church in Newark and Sherwood, Nottinghamshire, England, UK in Nottinghamshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Mary's_Church,_Edwinstowe",
+      "notability": 27
+    },
+    {
+      "id": "nottinghamshire-st-nicholas-church-nottingham",
+      "name": "St Nicholas' Church, Nottingham",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 52.950447,
+      "lng": -1.150992,
+      "location": "Nottinghamshire, England",
+      "condition": "Church in Nottingham, Nottinghamshire, England, UK",
+      "summary": "St Nicholas' Church, Nottingham — Church in Nottingham, Nottinghamshire, England, UK in Nottinghamshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Nicholas_Church,_Nottingham",
+      "notability": 26
+    },
+    {
+      "id": "nottinghamshire-teversal-manor",
+      "name": "Teversal Manor",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 53.1513,
+      "lng": -1.2792,
+      "location": "Nottinghamshire, England",
+      "condition": "Manor house in Teversal, Nottinghamshire, England, UK",
+      "summary": "Teversal Manor — Manor house in Teversal, Nottinghamshire, England, UK in Nottinghamshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teversal_Manor",
+      "notability": 26
+    },
+    {
       "id": "nottinghamshire-trent-bridge",
       "name": "Trent Bridge",
       "built": 1850,
@@ -639,6 +928,23 @@
       "summary": "Trent Bridge — Bridge in Nottingham, England in Nottinghamshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Trent_Bridge_(bridge)",
       "notability": 31
+    },
+    {
+      "id": "nottinghamshire-wilford-suspension-bridge",
+      "name": "Wilford Suspension Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "victorian",
+      "lat": 52.933225,
+      "lng": -1.139141,
+      "location": "Nottinghamshire, England",
+      "condition": "Footbridge and aqueduct which crosses the River Trent in the UK",
+      "summary": "Wilford Suspension Bridge — Footbridge and aqueduct which crosses the River Trent in the UK in Nottinghamshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wilford_Suspension_Bridge",
+      "notability": 26
     },
     {
       "id": "nottinghamshire-wiverton-hall",
@@ -741,6 +1047,40 @@
       "summary": "Church of St. Mary the Virgin, Clumber Park — Church in Bassetlaw, UK in Nottinghamshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St_Mary_the_Virgin,_Clumber_Park",
       "notability": 31
+    },
+    {
+      "id": "nottinghamshire-statue-of-robin-hood",
+      "name": "Statue of Robin Hood",
+      "built": 1952,
+      "yearDisplay": "1952",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 52.950441,
+      "lng": -1.153389,
+      "location": "Nottinghamshire, England",
+      "condition": "Statue in Nottingham, England",
+      "summary": "Statue of Robin Hood — Statue in Nottingham, England in Nottinghamshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Statue_of_Robin_Hood",
+      "notability": 26
+    },
+    {
+      "id": "nottinghamshire-church-of-the-good-shepherd-nottingham",
+      "name": "Church of the Good Shepherd, Nottingham",
+      "built": 1964,
+      "yearDisplay": "1964",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 52.993,
+      "lng": -1.13646,
+      "location": "Nottinghamshire, England",
+      "condition": "Church in Gedling, Nottinghamshire, England, UK",
+      "summary": "Church of the Good Shepherd, Nottingham — Church in Gedling, Nottinghamshire, England, UK in Nottinghamshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_the_Good_Shepherd,_Nottingham",
+      "notability": 26
     }
   ]
 }

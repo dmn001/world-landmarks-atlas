@@ -2,7 +2,7 @@
   "slug": "utah",
   "name": "Utah",
   "nation": "West",
-  "tagline": "West · 35 Notable Landmarks",
+  "tagline": "West · 50 Notable Landmarks",
   "description": "Explore 28 landmarks across Utah, United States, in 3D.",
   "bbox": [
     -114.0484,
@@ -97,6 +97,23 @@
       "notability": 41
     },
     {
+      "id": "utah-false-kiva",
+      "name": "False Kiva",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "frontier",
+      "lat": 38.418496,
+      "lng": -109.918422,
+      "location": "Utah, West",
+      "condition": "Stone circle in a cave in the Canyonlands National Park in Utah",
+      "summary": "False Kiva — Stone circle in a cave in the Canyonlands National Park in Utah in Utah.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/False_Kiva",
+      "notability": 30
+    },
+    {
       "id": "utah-fort-douglas",
       "name": "Fort Douglas",
       "built": 1850,
@@ -112,6 +129,23 @@
       "summary": "Fort Douglas — Former fort in Salt Lake City, Utah, United States in Utah.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Douglas",
       "notability": 44
+    },
+    {
+      "id": "utah-hogup-cave",
+      "name": "Hogup Cave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "frontier",
+      "lat": 41.487778,
+      "lng": -113.123889,
+      "location": "Utah, West",
+      "condition": "Cave in United States of America",
+      "summary": "Hogup Cave — Cave in United States of America in Utah.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hogup_Cave",
+      "notability": 30
     },
     {
       "id": "utah-matthew-stanford-robison-memorial",
@@ -148,6 +182,23 @@
       "notability": 42
     },
     {
+      "id": "utah-thompson-wash-rock-art-district",
+      "name": "Thompson Wash Rock Art District",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "frontier",
+      "lat": 39.01811,
+      "lng": -109.710356,
+      "location": "Utah, West",
+      "condition": "Archeological site in Grand County, Utah, United States, that is listed on the National Register of Historic Places",
+      "summary": "Thompson Wash Rock Art District — Archeological site in Grand County, Utah, United States, that is listed on the National Register of Historic Places in Utah.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thompson_Wash_Rock_Art_District",
+      "notability": 28
+    },
+    {
       "id": "utah-capitol-reef-national-park",
       "name": "Capitol Reef National Park",
       "built": 1937,
@@ -180,6 +231,23 @@
       "summary": "Springville Museum of Art — Art museum in Springville, Utah, United States in Utah.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Springville_Museum_of_Art",
       "notability": 31
+    },
+    {
+      "id": "utah-abbey-of-our-lady-of-the-holy-trinity",
+      "name": "Abbey of Our Lady of the Holy Trinity",
+      "built": 1947,
+      "yearDisplay": "1947",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 41.2406,
+      "lng": -111.71,
+      "location": "Utah, West",
+      "condition": "Monastery in Utah",
+      "summary": "Abbey of Our Lady of the Holy Trinity — Monastery in Utah in Utah.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abbey_of_Our_Lady_of_the_Holy_Trinity",
+      "notability": 29
     },
     {
       "id": "utah-angels-landing",
@@ -216,6 +284,23 @@
       "notability": 39
     },
     {
+      "id": "utah-brian-head",
+      "name": "Brian Head",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 37.681111,
+      "lng": -112.831389,
+      "location": "Utah, West",
+      "condition": "Mountain in Iron County, Utah, United States",
+      "summary": "Brian Head — Mountain in Iron County, Utah, United States in Utah.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brian_Head_(mountain)",
+      "notability": 30
+    },
+    {
       "id": "utah-browns-park",
       "name": "Browns Park",
       "built": 1950,
@@ -230,6 +315,23 @@
       "condition": "Isolated mountain valley along the Green River in Moffat County, Colorado and Daggett County, Utah",
       "summary": "Browns Park — Isolated mountain valley along the Green River in Moffat County, Colorado and Daggett County, Utah in Utah.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Browns_Park",
+      "notability": 30
+    },
+    {
+      "id": "utah-castleton-tower",
+      "name": "Castleton Tower",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 38.6514,
+      "lng": -109.3686,
+      "location": "Utah, West",
+      "condition": "Rock pillar in Grand County, Utah, United States",
+      "summary": "Castleton Tower — Rock pillar in Grand County, Utah, United States in Utah.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castleton_Tower",
       "notability": 30
     },
     {
@@ -267,6 +369,23 @@
       "notability": 31
     },
     {
+      "id": "utah-deseret-peak",
+      "name": "Deseret Peak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 40.459514,
+      "lng": -112.626322,
+      "location": "Utah, West",
+      "condition": "Mountain",
+      "summary": "Deseret Peak — Mountain in Utah.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Deseret_Peak",
+      "notability": 30
+    },
+    {
       "id": "utah-desolation-canyon",
       "name": "Desolation Canyon",
       "built": 1950,
@@ -282,6 +401,23 @@
       "summary": "Desolation Canyon — Canyon in eastern Utah, United States in Utah.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Desolation_Canyon",
       "notability": 37
+    },
+    {
+      "id": "utah-ensign-peak",
+      "name": "Ensign Peak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 40.794167,
+      "lng": -111.890556,
+      "location": "Utah, West",
+      "condition": "Mountain in Salt Lake County, Utah, United States",
+      "summary": "Ensign Peak — Mountain in Salt Lake County, Utah, United States in Utah.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ensign_Peak",
+      "notability": 30
     },
     {
       "id": "utah-factory-butte",
@@ -316,6 +452,40 @@
       "summary": "Fish Lake — Lake in Sevier County, Utah, United States in Utah.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fish_Lake_(Utah)",
       "notability": 31
+    },
+    {
+      "id": "utah-fisher-towers",
+      "name": "Fisher Towers",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 38.724,
+      "lng": -109.308,
+      "location": "Utah, West",
+      "condition": "Mountain in Grand County, Utah, United States",
+      "summary": "Fisher Towers — Mountain in Grand County, Utah, United States in Utah.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fisher_Towers",
+      "notability": 30
+    },
+    {
+      "id": "utah-horse-ranch-mountain",
+      "name": "Horse Ranch Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 37.4778,
+      "lng": -113.158,
+      "location": "Utah, West",
+      "condition": "Mountain in Zion National Park in Washington County, Utah, United States",
+      "summary": "Horse Ranch Mountain — Mountain in Zion National Park in Washington County, Utah, United States in Utah.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Horse_Ranch_Mountain",
+      "notability": 29
     },
     {
       "id": "utah-horseshoe-canyon",
@@ -367,6 +537,40 @@
       "summary": "Little Cottonwood Canyon — Canyon in the Wasatch Range in Salt Lake County, Utah, United States in Utah.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Little_Cottonwood_Canyon",
       "notability": 31
+    },
+    {
+      "id": "utah-lone-peak",
+      "name": "Lone Peak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 40.526333,
+      "lng": -111.755236,
+      "location": "Utah, West",
+      "condition": "Mountain in the Wasatch Range on the border of Utah and Salt Lake counties in Utah, United States",
+      "summary": "Lone Peak — Mountain in the Wasatch Range on the border of Utah and Salt Lake counties in Utah, United States in Utah.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lone_Peak_(Utah)",
+      "notability": 29
+    },
+    {
+      "id": "utah-mount-ellen",
+      "name": "Mount Ellen",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 38.1088,
+      "lng": -110.814,
+      "location": "Utah, West",
+      "condition": "Mountain in Garfield County, Utah, United States",
+      "summary": "Mount Ellen — Mountain in Garfield County, Utah, United States in Utah.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Ellen_(Utah)",
+      "notability": 29
     },
     {
       "id": "utah-mount-nebo",
@@ -539,6 +743,23 @@
       "notability": 33
     },
     {
+      "id": "utah-topaz-mountain",
+      "name": "Topaz Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 39.7094,
+      "lng": -113.103,
+      "location": "Utah, West",
+      "condition": "Mountain in the Thomas Range in Juab County, Utah, United States",
+      "summary": "Topaz Mountain — Mountain in the Thomas Range in Juab County, Utah, United States in Utah.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Topaz_Mountain",
+      "notability": 28
+    },
+    {
       "id": "utah-y-mountain",
       "name": "Y Mountain",
       "built": 1950,
@@ -573,6 +794,23 @@
       "notability": 36
     },
     {
+      "id": "utah-anasazi-state-park-museum",
+      "name": "Anasazi State Park Museum",
+      "built": 1960,
+      "yearDisplay": "1960",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "modern",
+      "lat": 37.9108,
+      "lng": -111.423,
+      "location": "Utah, West",
+      "condition": "State park in San Juan County, Utah, United States",
+      "summary": "Anasazi State Park Museum — State park in San Juan County, Utah, United States in Utah.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anasazi_State_Park_Museum",
+      "notability": 28
+    },
+    {
       "id": "utah-canyonlands-national-park",
       "name": "Canyonlands National Park",
       "built": 1964,
@@ -588,6 +826,23 @@
       "summary": "Canyonlands National Park — U.S. National Park located in southeastern Utah near the town of Moab in Utah.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Canyonlands_National_Park",
       "notability": 82
+    },
+    {
+      "id": "utah-hite-crossing-bridge",
+      "name": "Hite Crossing Bridge",
+      "built": 1966,
+      "yearDisplay": "1966",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 37.8911,
+      "lng": -110.371,
+      "location": "Utah, West",
+      "condition": "Bridge on Utah State Route 95 in Garfield and San Juan counties in Utah, United States",
+      "summary": "Hite Crossing Bridge — Bridge on Utah State Route 95 in Garfield and San Juan counties in Utah, United States in Utah.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hite_Crossing_Bridge",
+      "notability": 28
     },
     {
       "id": "utah-arches-national-park",

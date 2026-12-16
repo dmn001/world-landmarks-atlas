@@ -2,7 +2,7 @@
   "slug": "oklahoma",
   "name": "Oklahoma",
   "nation": "South",
-  "tagline": "South · 35 Notable Landmarks",
+  "tagline": "South · 50 Notable Landmarks",
   "description": "Explore 6 landmarks across Oklahoma, United States, in 3D.",
   "bbox": [
     -103.0014,
@@ -80,6 +80,23 @@
       "notability": 29
     },
     {
+      "id": "oklahoma-eufaula-dam",
+      "name": "Eufaula Dam",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 35.3069,
+      "lng": -95.3581,
+      "location": "Oklahoma, South",
+      "condition": "Dam in Oklahoma, United States of America",
+      "summary": "Eufaula Dam — Dam in Oklahoma, United States of America in Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eufaula_Dam",
+      "notability": 24
+    },
+    {
       "id": "oklahoma-first-christian-church",
       "name": "First Christian Church",
       "built": 1850,
@@ -97,6 +114,23 @@
       "notability": 27
     },
     {
+      "id": "oklahoma-first-church-of-christ-scientist",
+      "name": "First Church of Christ, Scientist",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 35.485278,
+      "lng": -97.5191,
+      "location": "Oklahoma, South",
+      "condition": "Church building in Oklahoma City, Oklahoma, United States",
+      "summary": "First Church of Christ, Scientist — Church building in Oklahoma City, Oklahoma, United States in Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/First_Church_of_Christ,_Scientist_(Oklahoma_City)",
+      "notability": 25
+    },
+    {
       "id": "oklahoma-fort-gibson",
       "name": "Fort Gibson",
       "built": 1850,
@@ -112,6 +146,23 @@
       "summary": "Fort Gibson — Fort in Oklahoma in Oklahoma.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Gibson",
       "notability": 44
+    },
+    {
+      "id": "oklahoma-fort-mcculloch",
+      "name": "Fort McCulloch",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "frontier",
+      "lat": 34.131389,
+      "lng": -96.395833,
+      "location": "Oklahoma, South",
+      "condition": "Fort in Oklahoma",
+      "summary": "Fort McCulloch — Fort in Oklahoma in Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_McCulloch",
+      "notability": 24
     },
     {
       "id": "oklahoma-fort-washita",
@@ -148,6 +199,23 @@
       "notability": 44
     },
     {
+      "id": "oklahoma-kansas-missouri-oklahoma-tri-state-marker",
+      "name": "Kansas-Missouri-Oklahoma Tri-State Marker",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 36.998599,
+      "lng": -94.617931,
+      "location": "Oklahoma, South",
+      "condition": "Tripoint boundary marker for Kansas, Missouri, and Oklahoma",
+      "summary": "Kansas-Missouri-Oklahoma Tri-State Marker — Tripoint boundary marker for Kansas, Missouri, and Oklahoma in Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/OKKAMO_Tri-State_Marker",
+      "notability": 23
+    },
+    {
       "id": "oklahoma-legends-tower",
       "name": "Legends Tower",
       "built": 1850,
@@ -165,6 +233,23 @@
       "notability": 43
     },
     {
+      "id": "oklahoma-moore-lindsay-house",
+      "name": "Moore–Lindsay House",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 35.2254,
+      "lng": -97.4442,
+      "location": "Oklahoma, South",
+      "condition": "Historic house in Oklahoma, United States",
+      "summary": "Moore–Lindsay House — Historic house in Oklahoma, United States in Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Moore–Lindsay_House",
+      "notability": 23
+    },
+    {
       "id": "oklahoma-oklahoma-city-museum-of-art",
       "name": "Oklahoma City Museum of Art",
       "built": 1850,
@@ -180,6 +265,23 @@
       "summary": "Oklahoma City Museum of Art — Museum in Oklahoma City, Oklahoma in Oklahoma.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Oklahoma_City_Museum_of_Art",
       "notability": 26
+    },
+    {
+      "id": "oklahoma-oklahoma-tower",
+      "name": "Oklahoma Tower",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 35.4686,
+      "lng": -97.5164,
+      "location": "Oklahoma, South",
+      "condition": "Skyscraper in downtown Oklahoma City",
+      "summary": "Oklahoma Tower — Skyscraper in downtown Oklahoma City in Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oklahoma_Tower",
+      "notability": 24
     },
     {
       "id": "oklahoma-pensacola-dam",
@@ -267,6 +369,23 @@
       "notability": 26
     },
     {
+      "id": "oklahoma-wanette-byars-bridge",
+      "name": "Wanette–Byars Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 34.92,
+      "lng": -97.05,
+      "location": "Oklahoma, South",
+      "condition": "Bridge in Oklahoma, USA",
+      "summary": "Wanette–Byars Bridge — Bridge in Oklahoma, USA in Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wanette–Byars_Bridge",
+      "notability": 26
+    },
+    {
       "id": "oklahoma-woodward-park",
       "name": "Woodward Park",
       "built": 1850,
@@ -282,6 +401,23 @@
       "summary": "Woodward Park — Park, botanical garden, and arboretum in Tulsa, Oklahoma, United States in Oklahoma.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Woodward_Park_(Tulsa)",
       "notability": 31
+    },
+    {
+      "id": "oklahoma-splitlog-church",
+      "name": "Splitlog Church",
+      "built": 1893,
+      "yearDisplay": "1893",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 36.6335,
+      "lng": -94.6797,
+      "location": "Oklahoma, South",
+      "condition": "Historic church building in Grove, Oklahoma",
+      "summary": "Splitlog Church — Historic church building in Grove, Oklahoma in Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Splitlog_Church",
+      "notability": 24
     },
     {
       "id": "oklahoma-oklahoma-city-zoo-and-botanical-garden",
@@ -437,6 +573,23 @@
       "notability": 28
     },
     {
+      "id": "oklahoma-canton-lake",
+      "name": "Canton Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 36.123056,
+      "lng": -98.599444,
+      "location": "Oklahoma, South",
+      "condition": "Lake in United States",
+      "summary": "Canton Lake — Lake in United States in Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canton_Lake_(Oklahoma)",
+      "notability": 23
+    },
+    {
       "id": "oklahoma-cavanal-hill",
       "name": "Cavanal Hill",
       "built": 1950,
@@ -488,6 +641,40 @@
       "notability": 28
     },
     {
+      "id": "oklahoma-lake-overholser",
+      "name": "Lake Overholser",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 35.4977,
+      "lng": -97.6796,
+      "location": "Oklahoma, South",
+      "condition": "Lake of the United States of America",
+      "summary": "Lake Overholser — Lake of the United States of America in Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Overholser",
+      "notability": 24
+    },
+    {
+      "id": "oklahoma-mount-pinchot",
+      "name": "Mount Pinchot",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 34.7994,
+      "lng": -98.7725,
+      "location": "Oklahoma, South",
+      "condition": "Mountain in Oklahoma, United States of America",
+      "summary": "Mount Pinchot — Mountain in Oklahoma, United States of America in Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Pinchot_(Oklahoma)",
+      "notability": 26
+    },
+    {
       "id": "oklahoma-mount-scott",
       "name": "Mount Scott",
       "built": 1950,
@@ -520,6 +707,40 @@
       "summary": "Optima Lake — Lake of the United States of America in Oklahoma.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Optima_Lake",
       "notability": 27
+    },
+    {
+      "id": "oklahoma-quartz-mountain",
+      "name": "Quartz Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 34.906944,
+      "lng": -99.323333,
+      "location": "Oklahoma, South",
+      "condition": "Mountain in United States of America",
+      "summary": "Quartz Mountain — Mountain in United States of America in Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Quartz_Mountain",
+      "notability": 25
+    },
+    {
+      "id": "oklahoma-sardis-lake-oklahoma",
+      "name": "Sardis Lake (Oklahoma)",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 34.6583,
+      "lng": -95.3789,
+      "location": "Oklahoma, South",
+      "condition": "Lake of the United States of America",
+      "summary": "Sardis Lake (Oklahoma) — Lake of the United States of America in Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sardis_Lake_(Oklahoma)",
+      "notability": 26
     },
     {
       "id": "oklahoma-turkey-mountain-urban-wilderness-area",
@@ -607,6 +828,23 @@
       "notability": 28
     },
     {
+      "id": "oklahoma-international-photography-hall-of-fame-and-museum",
+      "name": "International Photography Hall of Fame and Museum",
+      "built": 1965,
+      "yearDisplay": "1965",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 35.52357,
+      "lng": -97.47542,
+      "location": "Oklahoma, South",
+      "condition": "American photography museum",
+      "summary": "International Photography Hall of Fame and Museum — American photography museum in Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/International_Photography_Hall_of_Fame_and_Museum",
+      "notability": 26
+    },
+    {
       "id": "oklahoma-university-club-tower",
       "name": "University Club Tower",
       "built": 1966,
@@ -639,6 +877,23 @@
       "summary": "Oklahoma City National Memorial — Memorial in Oklahoma City, Oklahoma, U.S in Oklahoma.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Oklahoma_City_National_Memorial",
       "notability": 48
+    },
+    {
+      "id": "oklahoma-american-banjo-museum",
+      "name": "American Banjo Museum",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 35.466692,
+      "lng": -97.511529,
+      "location": "Oklahoma, South",
+      "condition": "Museum in Oklahoma City dedicated to the banjo and its history",
+      "summary": "American Banjo Museum — Museum in Oklahoma City dedicated to the banjo and its history in Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/American_Banjo_Museum",
+      "notability": 26
     },
     {
       "id": "oklahoma-the-outsiders-house-museum",

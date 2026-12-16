@@ -2,7 +2,7 @@
   "slug": "alabama",
   "name": "Alabama",
   "nation": "South",
-  "tagline": "South · 35 Notable Landmarks",
+  "tagline": "South · 50 Notable Landmarks",
   "description": "Explore 21 landmarks across Alabama, United States, in 3D.",
   "bbox": [
     -88.4711,
@@ -97,6 +97,23 @@
       "notability": 36
     },
     {
+      "id": "alabama-fort-mitchell-historic-site",
+      "name": "Fort Mitchell Historic Site",
+      "built": 1813,
+      "yearDisplay": "1813",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "frontier",
+      "lat": 32.351944,
+      "lng": -85.021667,
+      "location": "Alabama, South",
+      "condition": "Park and historic site located in Alabama",
+      "summary": "Fort Mitchell Historic Site — Park and historic site located in Alabama in Alabama.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Mitchell_Historic_Site",
+      "notability": 28
+    },
+    {
       "id": "alabama-blakeley",
       "name": "Blakeley",
       "built": 1814,
@@ -129,6 +146,40 @@
       "summary": "Trinity Episcopal Church — Church building in Alabama, United States of America in Alabama.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Trinity_Episcopal_Church_(Mobile,_Alabama)",
       "notability": 28
+    },
+    {
+      "id": "alabama-at-t-city-center",
+      "name": "AT&T City Center",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 33.518517,
+      "lng": -86.811331,
+      "location": "Alabama, South",
+      "condition": "30-story office building in Birmingham, Alabama",
+      "summary": "AT&T City Center — 30-story office building in Birmingham, Alabama in Alabama.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/AT&T_City_Center",
+      "notability": 26
+    },
+    {
+      "id": "alabama-auburn-university-chapel",
+      "name": "Auburn University Chapel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 32.604722,
+      "lng": -85.480833,
+      "location": "Alabama, South",
+      "condition": "Hospital in Alabama, United States",
+      "summary": "Auburn University Chapel — Hospital in Alabama, United States in Alabama.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Auburn_University_Chapel",
+      "notability": 26
     },
     {
       "id": "alabama-big-spring-park",
@@ -199,6 +250,23 @@
       "notability": 30
     },
     {
+      "id": "alabama-fort-sinquefield",
+      "name": "Fort Sinquefield",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "frontier",
+      "lat": 31.661111,
+      "lng": -87.706111,
+      "location": "Alabama, South",
+      "condition": "Fort in Alabama",
+      "summary": "Fort Sinquefield — Fort in Alabama in Alabama.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Sinquefield",
+      "notability": 27
+    },
+    {
       "id": "alabama-fort-toulouse",
       "name": "Fort Toulouse",
       "built": 1850,
@@ -231,6 +299,23 @@
       "summary": "Hickory Ground — Human settlement in Alabama, United States of America in Alabama.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hickory_Ground",
       "notability": 31
+    },
+    {
+      "id": "alabama-kymulga-mill-covered-bridge",
+      "name": "Kymulga Mill & Covered Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 33.334439,
+      "lng": -86.299556,
+      "location": "Alabama, South",
+      "condition": "Bridge in United States of America",
+      "summary": "Kymulga Mill & Covered Bridge — Bridge in United States of America in Alabama.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kymulga_Mill_&_Covered_Bridge",
+      "notability": 27
     },
     {
       "id": "alabama-moundville-archaeological-site",
@@ -267,6 +352,23 @@
       "notability": 31
     },
     {
+      "id": "alabama-silk-stocking-district",
+      "name": "Silk Stocking District",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 33.431667,
+      "lng": -86.098333,
+      "location": "Alabama, South",
+      "condition": "Historic district listed on the National Register of Historic Places in Talladega, Alabama",
+      "summary": "Silk Stocking District — Historic district listed on the National Register of Historic Places in Talladega, Alabama in Alabama.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Silk_Stocking_District_(Talladega)",
+      "notability": 26
+    },
+    {
       "id": "alabama-tannehill-ironworks",
       "name": "Tannehill Ironworks",
       "built": 1850,
@@ -284,6 +386,23 @@
       "notability": 29
     },
     {
+      "id": "alabama-temple-beth-el",
+      "name": "Temple Beth-El",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 33.661111,
+      "lng": -85.825833,
+      "location": "Alabama, South",
+      "condition": "Historic Reform synagogue in Anniston, Alabama, US",
+      "summary": "Temple Beth-El — Historic Reform synagogue in Anniston, Alabama, US in Alabama.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_Beth-El_(Anniston,_Alabama)",
+      "notability": 26
+    },
+    {
       "id": "alabama-the-national-memorial-to-peace-and-justice",
       "name": "The National Memorial to Peace and Justice",
       "built": 1850,
@@ -299,6 +418,23 @@
       "summary": "The National Memorial to Peace and Justice — National memorial in Montgomery, Alabama that commemorates the victims of lynching in the United States in Alabama.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Memorial_for_Peace_and_Justice",
       "notability": 36
+    },
+    {
+      "id": "alabama-yuchi-town-site",
+      "name": "Yuchi Town Site",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "frontier",
+      "lat": 32.3,
+      "lng": -84.983333,
+      "location": "Alabama, South",
+      "condition": "Archaeological site in Alabama, United States",
+      "summary": "Yuchi Town Site — Archaeological site in Alabama, United States in Alabama.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yuchi_Town_Site",
+      "notability": 26
     },
     {
       "id": "alabama-st-john-s-episcopal-church",
@@ -420,6 +556,23 @@
       "notability": 53
     },
     {
+      "id": "alabama-denny-chimes",
+      "name": "Denny Chimes",
+      "built": 1929,
+      "yearDisplay": "1929",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 33.2097,
+      "lng": -87.5467,
+      "location": "Alabama, South",
+      "condition": "Campanile in Alabama, United States",
+      "summary": "Denny Chimes — Campanile in Alabama, United States in Alabama.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Denny_Chimes",
+      "notability": 28
+    },
+    {
       "id": "alabama-montgomery-museum-of-fine-arts",
       "name": "Montgomery Museum of Fine Arts",
       "built": 1930,
@@ -454,6 +607,23 @@
       "notability": 35
     },
     {
+      "id": "alabama-guntersville-dam",
+      "name": "Guntersville Dam",
+      "built": 1935,
+      "yearDisplay": "1935",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 34.4211,
+      "lng": -86.3931,
+      "location": "Alabama, South",
+      "condition": "Hydroelectric dam on the Tennessee River in Marshall County, in the U.S. state of Alabama",
+      "summary": "Guntersville Dam — Hydroelectric dam on the Tennessee River in Marshall County, in the U.S. state of Alabama in Alabama.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guntersville_Dam",
+      "notability": 28
+    },
+    {
       "id": "alabama-ladd-peebles-stadium",
       "name": "Ladd–Peebles Stadium",
       "built": 1948,
@@ -469,6 +639,40 @@
       "summary": "Ladd–Peebles Stadium — Stadium in Mobile, Alabama in Alabama.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ladd–Peebles_Stadium",
       "notability": 33
+    },
+    {
+      "id": "alabama-brindlee-mountain",
+      "name": "Brindlee Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 34.48981,
+      "lng": -86.62638,
+      "location": "Alabama, South",
+      "condition": "Mountain in United States of America",
+      "summary": "Brindlee Mountain — Mountain in United States of America in Alabama.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brindley_Mountain",
+      "notability": 28
+    },
+    {
+      "id": "alabama-desoto-falls",
+      "name": "DeSoto Falls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 34.55,
+      "lng": -85.59,
+      "location": "Alabama, South",
+      "condition": "Waterfall in Alabama, United States",
+      "summary": "DeSoto Falls — Waterfall in Alabama, United States in Alabama.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/DeSoto_Falls_(Alabama)",
+      "notability": 28
     },
     {
       "id": "alabama-noccalula-falls-park",
@@ -539,6 +743,23 @@
       "notability": 29
     },
     {
+      "id": "alabama-mobile-museum-of-art",
+      "name": "Mobile Museum of Art",
+      "built": 1963,
+      "yearDisplay": "1963",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 30.703611,
+      "lng": -88.155278,
+      "location": "Alabama, South",
+      "condition": "Museum in Alabama",
+      "summary": "Mobile Museum of Art — Museum in Alabama in Alabama.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mobile_Museum_of_Art",
+      "notability": 27
+    },
+    {
       "id": "alabama-jubilee-parkway",
       "name": "Jubilee Parkway",
       "built": 1978,
@@ -607,6 +828,23 @@
       "notability": 29
     },
     {
+      "id": "alabama-louis-crews-stadium",
+      "name": "Louis Crews Stadium",
+      "built": 1996,
+      "yearDisplay": "1996",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 34.783672,
+      "lng": -86.578444,
+      "location": "Alabama, South",
+      "condition": "Multi-purpose stadium in Alabama",
+      "summary": "Louis Crews Stadium — Multi-purpose stadium in Alabama in Alabama.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Louis_Crews_Stadium",
+      "notability": 27
+    },
+    {
       "id": "alabama-church-of-the-highlands",
       "name": "Church of the Highlands",
       "built": 2001,
@@ -656,6 +894,23 @@
       "summary": "Hornet Stadium — Football stadium in Montgomery, Alabama in Alabama.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/ASU_Stadium_(Alabama)",
       "notability": 31
+    },
+    {
+      "id": "alabama-mothers-of-gynecology-monument",
+      "name": "Mothers of Gynecology Monument",
+      "built": 2021,
+      "yearDisplay": "2021",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 32.370963,
+      "lng": -86.309693,
+      "location": "Alabama, South",
+      "condition": "Monument in Montgomery, Alabama, U.S",
+      "summary": "Mothers of Gynecology Monument — Monument in Montgomery, Alabama, U.S in Alabama.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mothers_of_Gynecology_Monument",
+      "notability": 28
     }
   ]
 }

@@ -2,7 +2,7 @@
   "slug": "paraguay",
   "name": "Paraguay",
   "nation": "South America",
-  "tagline": "South America · 16 Notable Landmarks",
+  "tagline": "South America · 18 Notable Landmarks",
   "description": "Explore 2 iconic landmarks in Paraguay (South America) in 3D.",
   "bbox": [
     -62.651,
@@ -267,6 +267,23 @@
       "notability": 55
     },
     {
+      "id": "paraguay-gua-ra-falls",
+      "name": "Guaíra Falls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -24.073,
+      "lng": -54.284,
+      "location": "Paraguay, South America",
+      "condition": "Submerged waterfall on the Paraná River in Paraguay and Brazil",
+      "summary": "Guaíra Falls — Submerged waterfall on the Paraná River in Paraguay and Brazil in Paraguay.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guaíra_Falls",
+      "notability": 65
+    },
+    {
       "id": "paraguay-ypacara-lake",
       "name": "Ypacaraí Lake",
       "built": 1950,
@@ -316,6 +333,23 @@
       "summary": "Cerro Cora National Park — National Park in Paraguay in Paraguay.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cerro_Corá_National_Park",
       "notability": 38
+    },
+    {
+      "id": "paraguay-san-roque-gonz-lez-de-santa-cruz-bridge",
+      "name": "San Roque González de Santa Cruz Bridge",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": -27.373111,
+      "lng": -55.871889,
+      "location": "Paraguay, South America",
+      "condition": "International bridge between Argentina and Paraguay",
+      "summary": "San Roque González de Santa Cruz Bridge — International bridge between Argentina and Paraguay in Paraguay.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Roque_González_de_Santa_Cruz_Bridge",
+      "notability": 37
     },
     {
       "id": "paraguay-ypo-national-park",

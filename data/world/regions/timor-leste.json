@@ -2,7 +2,7 @@
   "slug": "timor-leste",
   "name": "Timor-Leste",
   "nation": "Asia",
-  "tagline": "Asia · 24 Notable Landmarks",
+  "tagline": "Asia · 28 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Timor-Leste (Asia) in 3D.",
   "bbox": [
     124.0363,
@@ -352,6 +352,23 @@
       "notability": 24
     },
     {
+      "id": "timor-leste-fatumasin",
+      "name": "Fatumasin",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.648272,
+      "lng": 125.366358,
+      "location": "Timor-Leste, Asia",
+      "condition": "Mountain",
+      "summary": "Fatumasin — Mountain in Timor-Leste.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fatumasin",
+      "notability": 12
+    },
+    {
       "id": "timor-leste-lake-be-malae",
       "name": "Lake Be Malae",
       "built": 1950,
@@ -420,6 +437,40 @@
       "notability": 22
     },
     {
+      "id": "timor-leste-taroman",
+      "name": "Taroman",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -9.21306,
+      "lng": 125.144,
+      "location": "Timor-Leste, Asia",
+      "condition": "Mountain in the Cova Lima district of East Timor",
+      "summary": "Taroman — Mountain in the Cova Lima district of East Timor in Timor-Leste.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taroman",
+      "notability": 17
+    },
+    {
+      "id": "timor-leste-tasitolu",
+      "name": "Tasitolu",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.566667,
+      "lng": 125.5,
+      "location": "Timor-Leste, Asia",
+      "condition": "Lake in East Timor",
+      "summary": "Tasitolu — Lake in East Timor in Timor-Leste.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tasi_Tolu",
+      "notability": 17
+    },
+    {
       "id": "timor-leste-gariuai-hydroelectric-plant",
       "name": "Gariuai Hydroelectric Plant",
       "built": 2006,
@@ -452,6 +503,23 @@
       "summary": "Nino Konis Santana National Park — National park in Timor-Leste.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nino_Konis_Santana_National_Park",
       "notability": 35
+    },
+    {
+      "id": "timor-leste-hinode-bridge",
+      "name": "Hinode Bridge",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": -8.561111,
+      "lng": 125.534167,
+      "location": "Timor-Leste, Asia",
+      "condition": "Road bridge over the Comoro River",
+      "summary": "Hinode Bridge — Road bridge over the Comoro River in Timor-Leste.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hinode_Bridge",
+      "notability": 16
     },
     {
       "id": "timor-leste-president-b-j-habibie-bridge",

@@ -2,7 +2,7 @@
   "slug": "st-kitts-and-nevis",
   "name": "St. Kitts and Nevis",
   "nation": "North America",
-  "tagline": "North America · 11 Notable Landmarks",
+  "tagline": "North America · 13 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in St. Kitts and Nevis (North America) in 3D.",
   "bbox": [
     -62.7755,
@@ -62,6 +62,23 @@
     }
   ],
   "landmarks": [
+    {
+      "id": "st-kitts-and-nevis-fort-oranje",
+      "name": "Fort Oranje",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 17.481917,
+      "lng": -62.986694,
+      "location": "St. Kitts and Nevis, North America",
+      "condition": "Fort in Oranjestad, St Eustatius, the Netherlands",
+      "summary": "Fort Oranje — Fort in Oranjestad, St Eustatius, the Netherlands in St. Kitts and Nevis.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Oranje_(Sint_Eustatius)",
+      "notability": 39
+    },
     {
       "id": "st-kitts-and-nevis-st-theresa-church-charlestown",
       "name": "St. Theresa Church, Charlestown",
@@ -231,6 +248,23 @@
       "summary": "St. Anthony's Peak — Peak on the island of Saint Kitts in Saint Kitts and Nevis in St. Kitts and Nevis.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Anthony's_Peak",
       "notability": 17
+    },
+    {
+      "id": "st-kitts-and-nevis-the-quill",
+      "name": "The Quill",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 17.477778,
+      "lng": -62.959722,
+      "location": "St. Kitts and Nevis, North America",
+      "condition": "Stratovolcano on Sint Eustatius, the Caribbean Netherlands",
+      "summary": "The Quill — Stratovolcano on Sint Eustatius, the Caribbean Netherlands in St. Kitts and Nevis.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Quill_(volcano)",
+      "notability": 46
     },
     {
       "id": "st-kitts-and-nevis-brimstone-hill-fortress-national-park",

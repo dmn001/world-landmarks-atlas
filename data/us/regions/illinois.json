@@ -2,7 +2,7 @@
   "slug": "illinois",
   "name": "Illinois",
   "nation": "Midwest",
-  "tagline": "Midwest · 35 Notable Landmarks",
+  "tagline": "Midwest · 50 Notable Landmarks",
   "description": "Explore 28 landmarks across Illinois, United States, in 3D.",
   "bbox": [
     -91.5053,
@@ -114,6 +114,23 @@
       "notability": 57
     },
     {
+      "id": "illinois-860-880-lake-shore-drive-apartments",
+      "name": "860–880 Lake Shore Drive Apartments",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 41.898611,
+      "lng": -87.618611,
+      "location": "Illinois, Midwest",
+      "condition": "Architectural structure",
+      "summary": "860–880 Lake Shore Drive Apartments — Architectural structure in Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/860–880_Lake_Shore_Drive",
+      "notability": 41
+    },
+    {
       "id": "illinois-barack-obama-presidential-center",
       "name": "Barack Obama Presidential Center",
       "built": 1850,
@@ -165,6 +182,23 @@
       "notability": 47
     },
     {
+      "id": "illinois-garfield-park",
+      "name": "Garfield Park",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 41.886389,
+      "lng": -87.717222,
+      "location": "Illinois, Midwest",
+      "condition": "Botanical garden in Chicago, United States of America",
+      "summary": "Garfield Park — Botanical garden in Chicago, United States of America in Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Garfield_Park_(Chicago)",
+      "notability": 39
+    },
+    {
       "id": "illinois-gies-memorial-stadium",
       "name": "Gies Memorial Stadium",
       "built": 1850,
@@ -182,6 +216,40 @@
       "notability": 41
     },
     {
+      "id": "illinois-grand-village-of-the-illinois",
+      "name": "Grand Village of the Illinois",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "frontier",
+      "lat": 41.321389,
+      "lng": -88.967778,
+      "location": "Illinois, Midwest",
+      "condition": "Archaeological site in Illinois, United States",
+      "summary": "Grand Village of the Illinois — Archaeological site in Illinois, United States in Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Village_of_the_Illinois",
+      "notability": 38
+    },
+    {
+      "id": "illinois-michigan-avenue-bridge",
+      "name": "Michigan Avenue Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 41.888861,
+      "lng": -87.624361,
+      "location": "Illinois, Midwest",
+      "condition": "Bridge in Chicago, Illinois",
+      "summary": "Michigan Avenue Bridge — Bridge in Chicago, Illinois in Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/DuSable_Bridge",
+      "notability": 39
+    },
+    {
       "id": "illinois-mosque-maryam",
       "name": "Mosque Maryam",
       "built": 1850,
@@ -197,6 +265,23 @@
       "summary": "Mosque Maryam — Mosque in Illinois, United States in Illinois.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mosque_Maryam",
       "notability": 53
+    },
+    {
+      "id": "illinois-museum-campus",
+      "name": "Museum Campus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 41.8665,
+      "lng": -87.6141,
+      "location": "Illinois, Midwest",
+      "condition": "Human settlement in Chicago, Illinois, United States of America",
+      "summary": "Museum Campus — Human settlement in Chicago, Illinois, United States of America in Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_Campus",
+      "notability": 38
     },
     {
       "id": "illinois-navy-pier",
@@ -267,6 +352,23 @@
       "notability": 61
     },
     {
+      "id": "illinois-st-mary-of-the-assumption",
+      "name": "St. Mary of the Assumption",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 41.645264,
+      "lng": -87.614495,
+      "location": "Illinois, Midwest",
+      "condition": "Former roman catholic church building",
+      "summary": "St. Mary of the Assumption — Former roman catholic church building in Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Mary_of_the_Assumption_Church_(Chicago)",
+      "notability": 39
+    },
+    {
       "id": "illinois-wrigley-field",
       "name": "Wrigley Field",
       "built": 1850,
@@ -284,6 +386,57 @@
       "notability": 81
     },
     {
+      "id": "illinois-grosse-point-light",
+      "name": "Grosse Point Light",
+      "built": 1873,
+      "yearDisplay": "1873",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 42.063889,
+      "lng": -87.676111,
+      "location": "Illinois, Midwest",
+      "condition": "Lighthouse in Illinois, United States",
+      "summary": "Grosse Point Light — Lighthouse in Illinois, United States in Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grosse_Point_Light",
+      "notability": 38
+    },
+    {
+      "id": "illinois-second-presbyterian-church",
+      "name": "Second Presbyterian Church",
+      "built": 1874,
+      "yearDisplay": "1874",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 41.855833,
+      "lng": -87.624444,
+      "location": "Illinois, Midwest",
+      "condition": "Church building in Illinois, United States of America",
+      "summary": "Second Presbyterian Church — Church building in Illinois, United States of America in Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Second_Presbyterian_Church_(Chicago)",
+      "notability": 39
+    },
+    {
+      "id": "illinois-abraham-lincoln-the-man",
+      "name": "Abraham Lincoln: The Man",
+      "built": 1887,
+      "yearDisplay": "1887",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 41.91263,
+      "lng": -87.63026,
+      "location": "Illinois, Midwest",
+      "condition": "The original statue, placed in Lincoln Park, Chicago. Several re-castings donated to other cities / coutries.",
+      "summary": "Abraham Lincoln: The Man — The original statue, placed in Lincoln Park, Chicago. Several re-castings donated to other cities / coutries. in Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abraham_Lincoln:_The_Man",
+      "notability": 39
+    },
+    {
       "id": "illinois-reliance-building",
       "name": "Reliance Building",
       "built": 1895,
@@ -299,6 +452,23 @@
       "summary": "Reliance Building — Building in Illinois.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Reliance_Building",
       "notability": 52
+    },
+    {
+      "id": "illinois-holy-trinity-cathedral",
+      "name": "Holy Trinity Cathedral",
+      "built": 1903,
+      "yearDisplay": "1903",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 41.901939,
+      "lng": -87.681881,
+      "location": "Illinois, Midwest",
+      "condition": "Cathedral in Chicago, Illinois",
+      "summary": "Holy Trinity Cathedral — Cathedral in Chicago, Illinois in Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Trinity_Orthodox_Cathedral_(Chicago)",
+      "notability": 40
     },
     {
       "id": "illinois-institute-for-the-study-of-ancient-cultures-west-asia-north-",
@@ -505,6 +675,23 @@
       "notability": 46
     },
     {
+      "id": "illinois-333-south-wabash",
+      "name": "333 South Wabash",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 41.877417,
+      "lng": -87.625639,
+      "location": "Illinois, Midwest",
+      "condition": "Skyscraper in Chicago, Illinois, USA",
+      "summary": "333 South Wabash — Skyscraper in Chicago, Illinois, USA in Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/333_South_Wabash",
+      "notability": 39
+    },
+    {
       "id": "illinois-aon-center",
       "name": "Aon Center",
       "built": 1973,
@@ -573,6 +760,23 @@
       "notability": 50
     },
     {
+      "id": "illinois-olympia-centre",
+      "name": "Olympia Centre",
+      "built": 1986,
+      "yearDisplay": "1986",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 41.896358,
+      "lng": -87.623064,
+      "location": "Illinois, Midwest",
+      "condition": "Skyscraper in Chicago",
+      "summary": "Olympia Centre — Skyscraper in Chicago in Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Olympia_Centre",
+      "notability": 41
+    },
+    {
       "id": "illinois-nbc-tower",
       "name": "NBC Tower",
       "built": 1989,
@@ -605,6 +809,23 @@
       "summary": "311 South Wacker Drive — Tower Block in Illinois.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/311_South_Wacker_Drive",
       "notability": 51
+    },
+    {
+      "id": "illinois-77-west-wacker-drive",
+      "name": "77 West Wacker Drive",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 41.8865,
+      "lng": -87.6305,
+      "location": "Illinois, Midwest",
+      "condition": "Office building in Chicago, Illinois, United States",
+      "summary": "77 West Wacker Drive — Office building in Chicago, Illinois, United States in Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/77_West_Wacker_Drive",
+      "notability": 38
     },
     {
       "id": "illinois-united-center",
@@ -641,6 +862,23 @@
       "notability": 43
     },
     {
+      "id": "illinois-bp-pedestrian-bridge",
+      "name": "BP Pedestrian Bridge",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 41.8828,
+      "lng": -87.6206,
+      "location": "Illinois, Midwest",
+      "condition": "Footbridge located in Chicago, Illinois",
+      "summary": "BP Pedestrian Bridge — Footbridge located in Chicago, Illinois in Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/BP_Pedestrian_Bridge",
+      "notability": 40
+    },
+    {
       "id": "illinois-aqua",
       "name": "Aqua",
       "built": 2009,
@@ -656,6 +894,23 @@
       "summary": "Aqua — Skyscraper in Chicago, Illinois in Illinois.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aqua_(Chicago)",
       "notability": 57
+    },
+    {
+      "id": "illinois-150-north-riverside-chicago",
+      "name": "150 North Riverside Chicago",
+      "built": 2017,
+      "yearDisplay": "2017",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 41.885105,
+      "lng": -87.638672,
+      "location": "Illinois, Midwest",
+      "condition": "Skyscraper in Chicago, Illinois",
+      "summary": "150 North Riverside Chicago — Skyscraper in Chicago, Illinois in Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/150_North_Riverside",
+      "notability": 41
     }
   ]
 }

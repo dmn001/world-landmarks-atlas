@@ -2,7 +2,7 @@
   "slug": "montserrat",
   "name": "Montserrat",
   "nation": "North America",
-  "tagline": "North America · 0 Notable Landmarks",
+  "tagline": "North America · 1 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Montserrat (North America) in 3D.",
   "bbox": [
     -62.2216,
@@ -61,5 +61,23 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "montserrat-soufri-re-hills",
+      "name": "Soufrière Hills",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 16.716667,
+      "lng": -62.183333,
+      "location": "Montserrat, North America",
+      "condition": "Volcano on Montserrat in the Caribbean",
+      "summary": "Soufrière Hills — Volcano on Montserrat in the Caribbean in Montserrat.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Soufrière_Hills",
+      "notability": 73
+    }
+  ]
 }

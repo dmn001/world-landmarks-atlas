@@ -2,7 +2,7 @@
   "slug": "iowa",
   "name": "Iowa",
   "nation": "Midwest",
-  "tagline": "Midwest · 35 Notable Landmarks",
+  "tagline": "Midwest · 50 Notable Landmarks",
   "description": "Explore 8 landmarks across Iowa, United States, in 3D.",
   "bbox": [
     -96.6318,
@@ -63,6 +63,23 @@
   ],
   "landmarks": [
     {
+      "id": "iowa-b-nai-jacob-synagogue",
+      "name": "B'nai Jacob Synagogue",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 41.0139,
+      "lng": -92.4069,
+      "location": "Iowa, Midwest",
+      "condition": "Listed on the National Register of Historic Places in Wapello County",
+      "summary": "B'nai Jacob Synagogue — Listed on the National Register of Historic Places in Wapello County in Iowa.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/B'nai_Jacob_Synagogue_(Ottumwa,_Iowa)",
+      "notability": 25
+    },
+    {
       "id": "iowa-cedar-falls-ice-house",
       "name": "Cedar Falls Ice House",
       "built": 1850,
@@ -97,6 +114,23 @@
       "notability": 27
     },
     {
+      "id": "iowa-first-avenue-bridge",
+      "name": "First Avenue Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 41.976667,
+      "lng": -91.672222,
+      "location": "Iowa, Midwest",
+      "condition": "Bridge in Cedar Rapids, Iowa",
+      "summary": "First Avenue Bridge — Bridge in Cedar Rapids, Iowa in Iowa.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/First_Avenue_Bridge",
+      "notability": 26
+    },
+    {
       "id": "iowa-freedom-park",
       "name": "Freedom Park",
       "built": 1850,
@@ -114,6 +148,23 @@
       "notability": 31
     },
     {
+      "id": "iowa-international-video-game-hall-of-fame",
+      "name": "International Video Game Hall of Fame",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 41.0511,
+      "lng": -92.409,
+      "location": "Iowa, Midwest",
+      "condition": "Museum in Iowa, US",
+      "summary": "International Video Game Hall of Fame — Museum in Iowa, US in Iowa.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/International_Video_Game_Hall_of_Fame",
+      "notability": 25
+    },
+    {
       "id": "iowa-kcci-tower",
       "name": "KCCI Tower",
       "built": 1850,
@@ -129,6 +180,23 @@
       "summary": "KCCI Tower — Architectural structure in Iowa.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/KCCI_Tower",
       "notability": 29
+    },
+    {
+      "id": "iowa-king-memorial-chapel",
+      "name": "King Memorial Chapel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 41.925,
+      "lng": -91.423611,
+      "location": "Iowa, Midwest",
+      "condition": "Chapel in Iowa, United States of America",
+      "summary": "King Memorial Chapel — Chapel in Iowa, United States of America in Iowa.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/King_Memorial_Chapel",
+      "notability": 26
     },
     {
       "id": "iowa-lock-and-dam-no-12",
@@ -163,6 +231,40 @@
       "summary": "Lock and Dam No. 15 — Lock and dam on the Mississippi River between Rock Island, Illinois and Davenport, Iowa, USA in Iowa.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lock_and_Dam_No._15",
       "notability": 35
+    },
+    {
+      "id": "iowa-lock-and-dam-no-16",
+      "name": "Lock and Dam No. 16",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 41.427,
+      "lng": -91.0105,
+      "location": "Iowa, Midwest",
+      "condition": "Lock and dam on the Mississippi River near Muscatine, Iowa, USA",
+      "summary": "Lock and Dam No. 16 — Lock and dam on the Mississippi River near Muscatine, Iowa, USA in Iowa.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lock_and_Dam_No._16",
+      "notability": 27
+    },
+    {
+      "id": "iowa-lock-and-dam-no-17",
+      "name": "Lock and Dam No. 17",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 41.1908,
+      "lng": -91.0603,
+      "location": "Iowa, Midwest",
+      "condition": "Dam in Illinois, United States of America, United States of America",
+      "summary": "Lock and Dam No. 17 — Dam in Illinois, United States of America, United States of America in Iowa.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lock_and_Dam_No._17",
+      "notability": 26
     },
     {
       "id": "iowa-lock-and-dam-no-18",
@@ -250,6 +352,23 @@
       "notability": 39
     },
     {
+      "id": "iowa-st-anthony-s-catholic-church",
+      "name": "St. Anthony's Catholic Church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 41.523889,
+      "lng": -90.575278,
+      "location": "Iowa, Midwest",
+      "condition": "Church building in Iowa, United States of America",
+      "summary": "St. Anthony's Catholic Church — Church building in Iowa, United States of America in Iowa.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Anthony's_Catholic_Church_(Davenport,_Iowa)",
+      "notability": 27
+    },
+    {
       "id": "iowa-st-mary-s-church-and-rectory",
       "name": "St. Mary's Church and Rectory",
       "built": 1850,
@@ -299,6 +418,23 @@
       "summary": "Rock Island Arsenal — Army post located on Arsenal Island on the Mississippi River in Iowa.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rock_Island_Arsenal",
       "notability": 58
+    },
+    {
+      "id": "iowa-st-mary-s-catholic-church",
+      "name": "St. Mary's Catholic Church",
+      "built": 1867,
+      "yearDisplay": "1867",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 41.525,
+      "lng": -90.594167,
+      "location": "Iowa, Midwest",
+      "condition": "Church building in Davenport, Iowa",
+      "summary": "St. Mary's Catholic Church — Church building in Davenport, Iowa in Iowa.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Mary's_Catholic_Church_(Davenport,_Iowa)",
+      "notability": 26
     },
     {
       "id": "iowa-cutler-donahoe-bridge",
@@ -403,6 +539,23 @@
       "notability": 52
     },
     {
+      "id": "iowa-iowa-field",
+      "name": "Iowa Field",
+      "built": 1890,
+      "yearDisplay": "1890",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 41.659722,
+      "lng": -91.539861,
+      "location": "Iowa, Midwest",
+      "condition": "Football stadium in Iowa, US",
+      "summary": "Iowa Field — Football stadium in Iowa, US in Iowa.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Iowa_Field",
+      "notability": 25
+    },
+    {
       "id": "iowa-all-saints-catholic-church",
       "name": "All Saints Catholic Church",
       "built": 1908,
@@ -488,6 +641,23 @@
       "notability": 29
     },
     {
+      "id": "iowa-rock-island-centennial-bridge",
+      "name": "Rock Island Centennial Bridge",
+      "built": 1940,
+      "yearDisplay": "1940",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 41.515,
+      "lng": -90.5817,
+      "location": "Iowa, Midwest",
+      "condition": "US 67 bridge between Davenport, Iowa and Rock Island, Illinois",
+      "summary": "Rock Island Centennial Bridge — US 67 bridge between Davenport, Iowa and Rock Island, Illinois in Iowa.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rock_Island_Centennial_Bridge",
+      "notability": 27
+    },
+    {
       "id": "iowa-julien-dubuque-bridge",
       "name": "Julien Dubuque Bridge",
       "built": 1943,
@@ -520,6 +690,40 @@
       "summary": "Des Moines Art Center — Art museum in Des Moines, Iowa in Iowa.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Des_Moines_Art_Center",
       "notability": 42
+    },
+    {
+      "id": "iowa-carter-lake",
+      "name": "Carter Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 41.301889,
+      "lng": -95.914917,
+      "location": "Iowa, Midwest",
+      "condition": "Lake in United States of America",
+      "summary": "Carter Lake — Lake in United States of America in Iowa.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Carter_Lake_(Iowa–Nebraska)",
+      "notability": 26
+    },
+    {
+      "id": "iowa-clear-lake",
+      "name": "Clear Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 43.1256,
+      "lng": -93.4247,
+      "location": "Iowa, Midwest",
+      "condition": "Lake in Cerro Gordo County, Iowa, USA",
+      "summary": "Clear Lake — Lake in Cerro Gordo County, Iowa, USA in Iowa.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Clear_Lake_(Iowa)",
+      "notability": 26
     },
     {
       "id": "iowa-west-okoboji-lake",
@@ -571,6 +775,40 @@
       "summary": "Fort Atkinson — 1840s U.S. Army post in Fort Atkinson, Iowa in Iowa.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Atkinson_State_Preserve",
       "notability": 29
+    },
+    {
+      "id": "iowa-university-of-iowa-stanley-museum-of-art",
+      "name": "University of Iowa Stanley Museum of Art",
+      "built": 1969,
+      "yearDisplay": "1969",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 41.6653,
+      "lng": -91.5402,
+      "location": "Iowa, Midwest",
+      "condition": "Museum in Iowa City, Iowa",
+      "summary": "University of Iowa Stanley Museum of Art — Museum in Iowa City, Iowa in Iowa.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/University_of_Iowa_Stanley_Museum_of_Art",
+      "notability": 27
+    },
+    {
+      "id": "iowa-living-history-farms",
+      "name": "Living History Farms",
+      "built": 1970,
+      "yearDisplay": "1970",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 41.617,
+      "lng": -93.771,
+      "location": "Iowa, Midwest",
+      "condition": "Agricultural history museum in Iowa, US",
+      "summary": "Living History Farms — Agricultural history museum in Iowa, US in Iowa.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Living_History_Farms",
+      "notability": 26
     },
     {
       "id": "iowa-national-czech-slovak-museum-library",
@@ -656,6 +894,23 @@
       "summary": "Principal Park — Stadium in Iowa.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Principal_Park",
       "notability": 30
+    },
+    {
+      "id": "iowa-national-mississippi-river-museum-aquarium",
+      "name": "National Mississippi River Museum & Aquarium",
+      "built": 2003,
+      "yearDisplay": "2003",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 42.4968,
+      "lng": -90.6613,
+      "location": "Iowa, Midwest",
+      "condition": "Museum located in Dubuque, Iowa, USA",
+      "summary": "National Mississippi River Museum & Aquarium — Museum located in Dubuque, Iowa, USA in Iowa.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Mississippi_River_Museum_&_Aquarium",
+      "notability": 26
     }
   ]
 }

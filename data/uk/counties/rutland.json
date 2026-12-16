@@ -2,7 +2,7 @@
   "slug": "rutland",
   "name": "Rutland",
   "nation": "England",
-  "tagline": "England · 40 Notable Landmarks",
+  "tagline": "England · 45 Notable Landmarks",
   "description": "Explore 2 historic and modern landmarks across Rutland, England, in 3D terrain.",
   "bbox": [
     -0.82175,
@@ -403,6 +403,40 @@
       "notability": 19
     },
     {
+      "id": "rutland-church-of-all-saints-q17535588",
+      "name": "Church of All Saints",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 52.6773,
+      "lng": -0.495658,
+      "location": "Rutland, England",
+      "condition": "Church in Little Casterton, Rutland, United Kingdom",
+      "summary": "Church of All Saints — Church in Little Casterton, Rutland, United Kingdom in Rutland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/All_Saints'_Church,_Little_Casterton",
+      "notability": 15
+    },
+    {
+      "id": "rutland-church-of-all-saints-q26409335",
+      "name": "Church of All Saints",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 52.71301,
+      "lng": -0.532595,
+      "location": "Rutland, England",
+      "condition": "Church building in Pickworth, Rutland, East Midlands, England, UK",
+      "summary": "Church of All Saints — Church building in Pickworth, Rutland, East Midlands, England, UK in Rutland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/All_Saints'_Church,_Pickworth",
+      "notability": 12
+    },
+    {
       "id": "rutland-church-of-holy-trinity",
       "name": "Church of Holy Trinity",
       "built": 1850,
@@ -437,6 +471,23 @@
       "notability": 17
     },
     {
+      "id": "rutland-church-of-st-john-q17535225",
+      "name": "Church of St John",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 52.5342,
+      "lng": -0.721189,
+      "location": "Rutland, England",
+      "condition": "Church in Caldecott, Rutland, England, UK",
+      "summary": "Church of St John — Church in Caldecott, Rutland, England, UK in Rutland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St_John_the_Evangelist,_Caldecott",
+      "notability": 15
+    },
+    {
       "id": "rutland-church-of-st-john-the-baptist",
       "name": "Church of St John the Baptist",
       "built": 1850,
@@ -452,6 +503,23 @@
       "summary": "Church of St John the Baptist — Church building in Bisbrooke, Rutland, East Midlands, England, UK in Rutland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St_John_the_Baptist,_Bisbrooke",
       "notability": 16
+    },
+    {
+      "id": "rutland-church-of-st-martin",
+      "name": "Church of St Martin",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 52.63,
+      "lng": -0.660878,
+      "location": "Rutland, England",
+      "condition": "Church in Rutland, East Midlands, England, UK",
+      "summary": "Church of St Martin — Church in Rutland, East Midlands, England, UK in Rutland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Martin's_Church,_Lyndon",
+      "notability": 15
     },
     {
       "id": "rutland-church-of-st-mary-q17535195",
@@ -486,6 +554,23 @@
       "summary": "Church of St Mary — Church in Clipsham, Rutland, United Kingdom in Rutland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Mary's_Church,_Clipsham",
       "notability": 17
+    },
+    {
+      "id": "rutland-church-of-st-mary-q17535369",
+      "name": "Church of St Mary",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 52.6327,
+      "lng": -0.700144,
+      "location": "Rutland, England",
+      "condition": "Church in Rutland, United Kingdom",
+      "summary": "Church of St Mary — Church in Rutland, United Kingdom in Rutland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Mary's_Church,_Manton",
+      "notability": 13
     },
     {
       "id": "rutland-church-of-st-mary-and-st-andrew",

@@ -2,7 +2,7 @@
   "slug": "new-caledonia",
   "name": "New Caledonia",
   "nation": "Oceania",
-  "tagline": "Oceania · 0 Notable Landmarks",
+  "tagline": "Oceania · 1 Notable Landmarks",
   "description": "Explore 1 iconic landmarks in New Caledonia (Oceania) in 3D.",
   "bbox": [
     159.9282,
@@ -61,5 +61,23 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "new-caledonia-new-caledonia-barrier-reef",
+      "name": "New Caledonia Barrier Reef",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": -20.411944,
+      "lng": 164.566389,
+      "location": "New Caledonia, Oceania",
+      "condition": "World Heritage site in New Caledonia",
+      "summary": "New Caledonia Barrier Reef — World Heritage site in New Caledonia in New Caledonia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Caledonian_barrier_reef",
+      "notability": 84
+    }
+  ]
 }

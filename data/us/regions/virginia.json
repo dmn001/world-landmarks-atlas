@@ -2,7 +2,7 @@
   "slug": "virginia",
   "name": "Virginia",
   "nation": "South",
-  "tagline": "South · 35 Notable Landmarks",
+  "tagline": "South · 50 Notable Landmarks",
   "description": "Explore 27 landmarks across Virginia, United States, in 3D.",
   "bbox": [
     -83.6733,
@@ -131,6 +131,23 @@
       "notability": 37
     },
     {
+      "id": "virginia-alfred-street-baptist-church",
+      "name": "Alfred Street Baptist Church",
+      "built": 1818,
+      "yearDisplay": "1818",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 38.8044,
+      "lng": -77.05,
+      "location": "Virginia, South",
+      "condition": "Church building in Virginia, United States of America",
+      "summary": "Alfred Street Baptist Church — Church building in Virginia, United States of America in Virginia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alfred_Street_Baptist_Church",
+      "notability": 33
+    },
+    {
       "id": "virginia-fort-wool",
       "name": "Fort Wool",
       "built": 1818,
@@ -146,6 +163,23 @@
       "summary": "Fort Wool — Historic island fortification in Virginia, US in Virginia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Wool",
       "notability": 35
+    },
+    {
+      "id": "virginia-wolf-trap-light",
+      "name": "Wolf Trap Light",
+      "built": 1821,
+      "yearDisplay": "1821",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 37.39,
+      "lng": -76.19,
+      "location": "Virginia, South",
+      "condition": "Lighthouse in Virginia, United States",
+      "summary": "Wolf Trap Light — Lighthouse in Virginia, United States in Virginia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wolf_Trap_Light",
+      "notability": 34
     },
     {
       "id": "virginia-fort-monroe",
@@ -267,6 +301,23 @@
       "notability": 34
     },
     {
+      "id": "virginia-green-spring-gardens-park",
+      "name": "Green Spring Gardens Park",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 38.8167,
+      "lng": -77.15,
+      "location": "Virginia, South",
+      "condition": "Botanical garden in Fairfax County, United States of America",
+      "summary": "Green Spring Gardens Park — Botanical garden in Fairfax County, United States of America in Virginia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Green_Spring_Gardens_Park",
+      "notability": 33
+    },
+    {
       "id": "virginia-monumental-church",
       "name": "Monumental Church",
       "built": 1850,
@@ -318,6 +369,23 @@
       "notability": 35
     },
     {
+      "id": "virginia-saint-paul-s-episcopal-church",
+      "name": "Saint Paul's Episcopal Church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 36.847639,
+      "lng": -76.285306,
+      "location": "Virginia, South",
+      "condition": "Historic church in Norfolk, Virginia",
+      "summary": "Saint Paul's Episcopal Church — Historic church in Norfolk, Virginia in Virginia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Paul's_Episcopal_Church_(Norfolk,_Virginia)",
+      "notability": 32
+    },
+    {
       "id": "virginia-scott-stadium",
       "name": "Scott Stadium",
       "built": 1850,
@@ -352,6 +420,23 @@
       "notability": 43
     },
     {
+      "id": "virginia-st-john-s-episcopal-church-q7588687",
+      "name": "St. John's Episcopal Church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 37.0256,
+      "lng": -76.3466,
+      "location": "Virginia, South",
+      "condition": "Historic church building in Hampton, Virginia",
+      "summary": "St. John's Episcopal Church — Historic church building in Hampton, Virginia in Virginia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._John's_Episcopal_Church_(Hampton,_Virginia)",
+      "notability": 33
+    },
+    {
       "id": "virginia-st-luke-s-church",
       "name": "St. Luke's Church",
       "built": 1850,
@@ -384,6 +469,23 @@
       "summary": "St. Mary's, Whitechapel — Church in Virginia, United States in Virginia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Mary's,_Whitechapel",
       "notability": 37
+    },
+    {
+      "id": "virginia-st-paul-s-episcopal-church",
+      "name": "St. Paul's Episcopal Church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 37.5397,
+      "lng": -77.4353,
+      "location": "Virginia, South",
+      "condition": "Episcopal church in Richmond, Virginia, USA",
+      "summary": "St. Paul's Episcopal Church — Episcopal church in Richmond, Virginia, USA in Virginia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Paul's_Episcopal_Church_(Richmond,_Virginia)",
+      "notability": 32
     },
     {
       "id": "virginia-the-falls-church",
@@ -454,6 +556,23 @@
       "notability": 35
     },
     {
+      "id": "virginia-high-bridge",
+      "name": "High Bridge",
+      "built": 1854,
+      "yearDisplay": "1854",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 37.3114,
+      "lng": -78.3183,
+      "location": "Virginia, South",
+      "condition": "Bridge in United States of America",
+      "summary": "High Bridge — Bridge in United States of America in Virginia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/High_Bridge_(Appomattox_River)",
+      "notability": 34
+    },
+    {
       "id": "virginia-lee-chapel",
       "name": "Lee Chapel",
       "built": 1868,
@@ -469,6 +588,23 @@
       "summary": "Lee Chapel — American chapel and museum on Washington & Lee University campus in Lexington, Virginia USA in Virginia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/University_Chapel",
       "notability": 45
+    },
+    {
+      "id": "virginia-american-civil-war-museum",
+      "name": "American Civil War Museum",
+      "built": 1896,
+      "yearDisplay": "1896",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 37.5408,
+      "lng": -77.4297,
+      "location": "Virginia, South",
+      "condition": "History museum in Richmond, Virginia, United States of America",
+      "summary": "American Civil War Museum — History museum in Richmond, Virginia, United States of America in Virginia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/American_Civil_War_Museum",
+      "notability": 34
     },
     {
       "id": "virginia-city-stadium",
@@ -488,6 +624,23 @@
       "notability": 35
     },
     {
+      "id": "virginia-the-mariners-museum",
+      "name": "The Mariners' Museum",
+      "built": 1930,
+      "yearDisplay": "1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 37.055,
+      "lng": -76.4878,
+      "location": "Virginia, South",
+      "condition": "Museum",
+      "summary": "The Mariners' Museum — Museum in Virginia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mariners'_Museum_and_Park",
+      "notability": 33
+    },
+    {
       "id": "virginia-chrysler-museum-of-art",
       "name": "Chrysler Museum of Art",
       "built": 1933,
@@ -503,6 +656,40 @@
       "summary": "Chrysler Museum of Art — Art museum in Norfolk, Virginia in Virginia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chrysler_Museum_of_Art",
       "notability": 39
+    },
+    {
+      "id": "virginia-kornblau-field-at-s-b-ballard-stadium",
+      "name": "Kornblau Field at S.B. Ballard Stadium",
+      "built": 1936,
+      "yearDisplay": "1936",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 36.8889,
+      "lng": -76.3049,
+      "location": "Virginia, South",
+      "condition": "Multi-purpose stadium on the campus of Old Dominion University in Norfolk, Virginia",
+      "summary": "Kornblau Field at S.B. Ballard Stadium — Multi-purpose stadium on the campus of Old Dominion University in Norfolk, Virginia in Virginia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/S.B._Ballard_Stadium",
+      "notability": 32
+    },
+    {
+      "id": "virginia-crabtree-falls",
+      "name": "Crabtree Falls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 37.8508,
+      "lng": -79.0783,
+      "location": "Virginia, South",
+      "condition": "Waterfall in Nelson County, Virginia, USA",
+      "summary": "Crabtree Falls — Waterfall in Nelson County, Virginia, USA in Virginia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Crabtree_Falls",
+      "notability": 33
     },
     {
       "id": "virginia-great-falls",
@@ -539,6 +726,23 @@
       "notability": 36
     },
     {
+      "id": "virginia-mcafee-knob",
+      "name": "McAfee Knob",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 37.392778,
+      "lng": -80.036667,
+      "location": "Virginia, South",
+      "condition": "Mountain in Virginia, United States of America",
+      "summary": "McAfee Knob — Mountain in Virginia, United States of America in Virginia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/McAfee_Knob",
+      "notability": 31
+    },
+    {
       "id": "virginia-mountain-lake",
       "name": "Mountain Lake",
       "built": 1950,
@@ -573,6 +777,23 @@
       "notability": 39
     },
     {
+      "id": "virginia-shenandoah-mountain",
+      "name": "Shenandoah Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 38.5097,
+      "lng": -79.1842,
+      "location": "Virginia, South",
+      "condition": "Mountain in Virginia and West Virginia, United States",
+      "summary": "Shenandoah Mountain — Mountain in Virginia and West Virginia, United States in Virginia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shenandoah_Mountain",
+      "notability": 33
+    },
+    {
       "id": "virginia-jamestown-settlement",
       "name": "Jamestown Settlement",
       "built": 1957,
@@ -588,6 +809,23 @@
       "summary": "Jamestown Settlement — Non-profit organization in the USA in Virginia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jamestown_Settlement",
       "notability": 37
+    },
+    {
+      "id": "virginia-american-legion-memorial-bridge",
+      "name": "American Legion Memorial Bridge",
+      "built": 1962,
+      "yearDisplay": "1962",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 38.9702,
+      "lng": -77.1796,
+      "location": "Virginia, South",
+      "condition": "Potomac River crossing between the states of Maryland and Virginia, United States",
+      "summary": "American Legion Memorial Bridge — Potomac River crossing between the states of Maryland and Virginia, United States in Virginia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/American_Legion_Memorial_Bridge_(Potomac_River)",
+      "notability": 31
     },
     {
       "id": "virginia-macarthur-memorial",
@@ -622,6 +860,23 @@
       "summary": "Lane Stadium — American football stadium on the Virginia Tech campus in Blacksburg, VA, US in Virginia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lane_Stadium",
       "notability": 43
+    },
+    {
+      "id": "virginia-natural-tunnel-state-park",
+      "name": "Natural Tunnel State Park",
+      "built": 1967,
+      "yearDisplay": "1967",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.703,
+      "lng": -82.743,
+      "location": "Virginia, South",
+      "condition": "Virginia state park",
+      "summary": "Natural Tunnel State Park — Virginia state park in Virginia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Natural_Tunnel_State_Park",
+      "notability": 33
     },
     {
       "id": "virginia-kryptos",

@@ -2,7 +2,7 @@
   "slug": "malawi",
   "name": "Malawi",
   "nation": "Africa",
-  "tagline": "Africa · 20 Notable Landmarks",
+  "tagline": "Africa · 23 Notable Landmarks",
   "description": "Explore 3 iconic landmarks in Malawi (Africa) in 3D.",
   "bbox": [
     32.6704,
@@ -267,6 +267,23 @@
       "notability": 26
     },
     {
+      "id": "malawi-lake-shirwa",
+      "name": "Lake Shirwa",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -15.2,
+      "lng": 35.833333,
+      "location": "Malawi, Africa",
+      "condition": "Lake in Mozambique",
+      "summary": "Lake Shirwa — Lake in Mozambique in Malawi.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Shirwa",
+      "notability": 18
+    },
+    {
       "id": "malawi-mafinga-central",
       "name": "Mafinga Central",
       "built": 1950,
@@ -301,6 +318,23 @@
       "notability": 20
     },
     {
+      "id": "malawi-mwanda-peak",
+      "name": "Mwanda Peak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -10.666667,
+      "lng": 33.583333,
+      "location": "Malawi, Africa",
+      "condition": "Mountain in Zambia",
+      "summary": "Mwanda Peak — Mountain in Zambia in Malawi.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mwanda_Peak",
+      "notability": 16
+    },
+    {
       "id": "malawi-ntchisi-mountain",
       "name": "Ntchisi Mountain",
       "built": 1950,
@@ -316,6 +350,23 @@
       "summary": "Ntchisi Mountain — Mountain in Malawi in Malawi.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ntchisi_Mountain",
       "notability": 18
+    },
+    {
+      "id": "malawi-nyika-national-park-q5965566",
+      "name": "Nyika National Park",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -10.666667,
+      "lng": 33.633333,
+      "location": "Malawi, Africa",
+      "condition": "National park in the northeast of Zambia, on the western edge of the Nyika Plateau",
+      "summary": "Nyika National Park — National park in the northeast of Zambia, on the western edge of the Nyika Plateau in Malawi.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nyika_National_Park,_Zambia",
+      "notability": 22
     },
     {
       "id": "malawi-zomba-massif",

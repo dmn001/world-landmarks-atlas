@@ -2,7 +2,7 @@
   "slug": "wisconsin",
   "name": "Wisconsin",
   "nation": "Midwest",
-  "tagline": "Midwest · 35 Notable Landmarks",
+  "tagline": "Midwest · 50 Notable Landmarks",
   "description": "Explore 11 landmarks across Wisconsin, United States, in 3D.",
   "bbox": [
     -92.8855,
@@ -62,6 +62,23 @@
     }
   ],
   "landmarks": [
+    {
+      "id": "wisconsin-old-st-mary-s-church",
+      "name": "Old St. Mary's Church",
+      "built": 1846,
+      "yearDisplay": "1846",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "frontier",
+      "lat": 43.041389,
+      "lng": -87.907778,
+      "location": "Wisconsin, Midwest",
+      "condition": "Church building in Milwaukee, United States of America",
+      "summary": "Old St. Mary's Church — Church building in Milwaukee, United States of America in Wisconsin.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_St._Mary's_Church_(Milwaukee,_Wisconsin)",
+      "notability": 28
+    },
     {
       "id": "wisconsin-annunciation-greek-orthodox-church",
       "name": "Annunciation Greek Orthodox Church",
@@ -148,6 +165,23 @@
       "notability": 70
     },
     {
+      "id": "wisconsin-lizard-mound-county-park",
+      "name": "Lizard Mound County Park",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "frontier",
+      "lat": 43.4633,
+      "lng": -88.1392,
+      "location": "Wisconsin, Midwest",
+      "condition": "Archaeological site in the United States",
+      "summary": "Lizard Mound County Park — Archaeological site in the United States in Wisconsin.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lizard_Mound_State_Park",
+      "notability": 28
+    },
+    {
       "id": "wisconsin-mitchell-park-horticultural-conservatory",
       "name": "Mitchell Park Horticultural Conservatory",
       "built": 1850,
@@ -197,6 +231,40 @@
       "summary": "Niagara — Side-wheel steamer in Wisconsin.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Niagara_(steamboat)",
       "notability": 30
+    },
+    {
+      "id": "wisconsin-north-point-light",
+      "name": "North Point Light",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 43.0656,
+      "lng": -87.8714,
+      "location": "Wisconsin, Midwest",
+      "condition": "Lighthouse in Wisconsin, United States",
+      "summary": "North Point Light — Lighthouse in Wisconsin, United States in Wisconsin.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/North_Point_Light",
+      "notability": 28
+    },
+    {
+      "id": "wisconsin-olbrich-botanical-gardens",
+      "name": "Olbrich Botanical Gardens",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "frontier",
+      "lat": 43.0925,
+      "lng": -89.335,
+      "location": "Wisconsin, Midwest",
+      "condition": "Botanical garden in Madison, Wisconsin, United States",
+      "summary": "Olbrich Botanical Gardens — Botanical garden in Madison, Wisconsin, United States in Wisconsin.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Olbrich_Botanical_Gardens",
+      "notability": 29
     },
     {
       "id": "wisconsin-rouse-simmons",
@@ -267,6 +335,23 @@
       "notability": 31
     },
     {
+      "id": "wisconsin-wisconsin-gas-building",
+      "name": "Wisconsin Gas Building",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 43.0394,
+      "lng": -87.903,
+      "location": "Wisconsin, Midwest",
+      "condition": "Skyscraper in Milwaukee, Wisconsin, USA",
+      "summary": "Wisconsin Gas Building — Skyscraper in Milwaukee, Wisconsin, USA in Wisconsin.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wisconsin_Gas_Building",
+      "notability": 29
+    },
+    {
       "id": "wisconsin-wisconsin-state-fair-park",
       "name": "Wisconsin State Fair Park",
       "built": 1850,
@@ -333,6 +418,57 @@
       "summary": "Gates of Heaven Synagogue — Historic synagogue in Madison, Wisconsin in Wisconsin.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gates_of_Heaven_Synagogue",
       "notability": 34
+    },
+    {
+      "id": "wisconsin-eagle-bluff-light",
+      "name": "Eagle Bluff Light",
+      "built": 1868,
+      "yearDisplay": "1868",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 45.1683,
+      "lng": -87.2367,
+      "location": "Wisconsin, Midwest",
+      "condition": "Lighthouse in Wisconsin, United States",
+      "summary": "Eagle Bluff Light — Lighthouse in Wisconsin, United States in Wisconsin.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eagle_Bluff_Light",
+      "notability": 28
+    },
+    {
+      "id": "wisconsin-cana-island-light",
+      "name": "Cana Island Light",
+      "built": 1869,
+      "yearDisplay": "1869",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 45.0883,
+      "lng": -87.0467,
+      "location": "Wisconsin, Midwest",
+      "condition": "Lighthouse in Wisconsin, United States",
+      "summary": "Cana Island Light — Lighthouse in Wisconsin, United States in Wisconsin.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cana_Island_Light",
+      "notability": 29
+    },
+    {
+      "id": "wisconsin-milwaukee-pierhead-light",
+      "name": "Milwaukee Pierhead Light",
+      "built": 1872,
+      "yearDisplay": "1872",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "frontier",
+      "lat": 43.026,
+      "lng": -87.8953,
+      "location": "Wisconsin, Midwest",
+      "condition": "Lighthouse in Wisconsin, United States",
+      "summary": "Milwaukee Pierhead Light — Lighthouse in Wisconsin, United States in Wisconsin.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Milwaukee_Pierhead_Light",
+      "notability": 29
     },
     {
       "id": "wisconsin-milwaukee-art-museum",
@@ -420,6 +556,23 @@
       "notability": 44
     },
     {
+      "id": "wisconsin-eagle-point-park",
+      "name": "Eagle Point Park",
+      "built": 1909,
+      "yearDisplay": "1909",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 42.539,
+      "lng": -90.65,
+      "location": "Wisconsin, Midwest",
+      "condition": "Park in Dubuque, Dubuque County, United States of America",
+      "summary": "Eagle Point Park — Park in Dubuque, Dubuque County, United States of America in Wisconsin.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eagle_Point_Park_(Dubuque,_Iowa)",
+      "notability": 28
+    },
+    {
       "id": "wisconsin-camp-randall-stadium",
       "name": "Camp Randall Stadium",
       "built": 1917,
@@ -452,6 +605,40 @@
       "summary": "Wyalusing State Park — State park in Wisconsin, United States in Wisconsin.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wyalusing_State_Park",
       "notability": 32
+    },
+    {
+      "id": "wisconsin-the-history-museum-at-the-castle",
+      "name": "The History Museum at the Castle",
+      "built": 1923,
+      "yearDisplay": "1923",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 44.262222,
+      "lng": -88.401389,
+      "location": "Wisconsin, Midwest",
+      "condition": "Museum in Appleton, Wisconsin",
+      "summary": "The History Museum at the Castle — Museum in Appleton, Wisconsin in Wisconsin.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/History_Museum_at_the_Castle",
+      "notability": 29
+    },
+    {
+      "id": "wisconsin-milwaukee-breakwater-light",
+      "name": "Milwaukee Breakwater Light",
+      "built": 1926,
+      "yearDisplay": "1926",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 43.027,
+      "lng": -87.882,
+      "location": "Wisconsin, Midwest",
+      "condition": "Lighthouse in Wisconsin, United States",
+      "summary": "Milwaukee Breakwater Light — Lighthouse in Wisconsin, United States in Wisconsin.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Milwaukee_Breakwater_Light",
+      "notability": 29
     },
     {
       "id": "wisconsin-tripoli-shrine-temple",
@@ -488,6 +675,23 @@
       "notability": 31
     },
     {
+      "id": "wisconsin-sturgeon-bay-bridge",
+      "name": "Sturgeon Bay Bridge",
+      "built": 1931,
+      "yearDisplay": "1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 44.831944,
+      "lng": -87.381111,
+      "location": "Wisconsin, Midwest",
+      "condition": "Historic bridge in Sturgeon Bay, Wisconsin",
+      "summary": "Sturgeon Bay Bridge — Historic bridge in Sturgeon Bay, Wisconsin in Wisconsin.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sturgeon_Bay_Bridge",
+      "notability": 28
+    },
+    {
       "id": "wisconsin-aztalan-state-park",
       "name": "Aztalan State Park",
       "built": 1947,
@@ -503,6 +707,23 @@
       "summary": "Aztalan State Park — Wisconsin state park in Wisconsin.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aztalan_State_Park",
       "notability": 46
+    },
+    {
+      "id": "wisconsin-castle-rock-lake",
+      "name": "Castle Rock Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 43.9258,
+      "lng": -89.968,
+      "location": "Wisconsin, Midwest",
+      "condition": "Lake in Adams and Juneau counties, Wisconsin, United States of America",
+      "summary": "Castle Rock Lake — Lake in Adams and Juneau counties, Wisconsin, United States of America in Wisconsin.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_Rock_Lake",
+      "notability": 29
     },
     {
       "id": "wisconsin-dells-of-the-wisconsin-river",
@@ -624,6 +845,23 @@
       "notability": 34
     },
     {
+      "id": "wisconsin-rock-lake",
+      "name": "Rock Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 43.083333,
+      "lng": -88.933333,
+      "location": "Wisconsin, Midwest",
+      "condition": "Lake in Jefferson County, Wisconsin, United States",
+      "summary": "Rock Lake — Lake in Jefferson County, Wisconsin, United States in Wisconsin.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rock_Lake_(Wisconsin)",
+      "notability": 30
+    },
+    {
       "id": "wisconsin-first-unitarian-society-of-madison",
       "name": "First Unitarian Society of Madison",
       "built": 1951,
@@ -656,6 +894,23 @@
       "summary": "Copper Culture State Park — Archaeological site and Wisconsin state park in Wisconsin.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Copper_Culture_State_Park",
       "notability": 36
+    },
+    {
+      "id": "wisconsin-elvehjem-museum-of-art",
+      "name": "Elvehjem Museum of Art",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.0739,
+      "lng": -89.3996,
+      "location": "Wisconsin, Midwest",
+      "condition": "Art museum in Madison, Wisconsin",
+      "summary": "Elvehjem Museum of Art — Art museum in Madison, Wisconsin in Wisconsin.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chazen_Museum_of_Art",
+      "notability": 30
     }
   ]
 }
