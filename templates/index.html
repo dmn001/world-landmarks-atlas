@@ -2,8 +2,23 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a1017" />
   <title>3D World Landmarks Atlas</title>
+
+  <script>
+    // Set the theme before first paint: saved choice, otherwise the system preference.
+    (() => {
+      let theme = null;
+      try {
+        theme = JSON.parse(localStorage.getItem("world_atlas_3d_state_v1") || "{}").theme;
+      } catch (_) {}
+      if (theme !== "light" && theme !== "dark") {
+        theme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      }
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -18,22 +33,26 @@
   />
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=12" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=13" />
 </head>
 <body>
-  <div class="app-shell">
-    <!-- Left Sidebar -->
-    <aside class="sidebar" aria-label="3D World Landmarks Atlas">
-      <!-- Top-Level Atlas Mode Switcher -->
-      <nav class="atlas-switcher" role="tablist" aria-label="Choose Atlas">
-        <button class="atlas-tab active" data-atlas="world" data-start="all-world" role="tab">World</button>
-        <button class="atlas-tab" data-atlas="world" data-start="group-europe" role="tab">Europe</button>
-        <button class="atlas-tab" data-atlas="us" data-start="all-us" role="tab">USA</button>
-        <button class="atlas-tab" data-atlas="uk" data-start="all-uk" role="tab">UK</button>
-        <span class="atlas-divider" aria-hidden="true"></span>
-        <button class="atlas-tab atlas-tab-spotlight" data-atlas="vegas" data-start="strip" role="tab" title="Featured Street-Level Deep Dive: Las Vegas Strip (1941–2028)">★ Vegas</button>
-      </nav>
+  <div id="appShell" class="app-shell">
+    <!-- Top-Level Atlas Mode Switcher -->
+    <nav class="atlas-switcher" role="tablist" aria-label="Choose Atlas">
+      <button class="atlas-tab active" data-atlas="world" data-start="all-world" role="tab">World</button>
+      <button class="atlas-tab" data-atlas="world" data-start="group-europe" role="tab">Europe</button>
+      <button class="atlas-tab" data-atlas="us" data-start="all-us" role="tab">USA</button>
+      <button class="atlas-tab" data-atlas="uk" data-start="all-uk" role="tab">UK</button>
+      <span class="atlas-divider" aria-hidden="true"></span>
+      <button class="atlas-tab atlas-tab-spotlight" data-atlas="vegas" data-start="strip" role="tab" title="Featured Street-Level Deep Dive: Las Vegas Strip (1941–2028)">★ Vegas</button>
+    </nav>
 
+    <!-- Left Sidebar -->
+    <aside id="sidebar" class="sidebar" aria-label="Places and filters">
+      <div class="sheet-bar">
+        <span>Places &amp; filters</span>
+        <button id="closeSidebarBtn" class="sheet-close-btn" type="button">Show map</button>
+      </div>
       <header class="sidebar-header">
         <div class="brand-row">
           <div id="brandMark" class="brand-mark" aria-hidden="true">✦</div>
@@ -95,6 +114,7 @@
 
       <div id="landmarkList" class="landmark-list" role="list"></div>
     </aside>
+    <div id="sidebarBackdrop" class="sidebar-backdrop" aria-hidden="true"></div>
 
     <!-- Main 3D Map + Controls + Era-Weighted Timeline -->
     <main class="map-stage">
@@ -102,13 +122,20 @@
 
       <!-- Top Floating Map Bar (Single Row) -->
       <div class="map-top-bar">
+        <button id="sidebarToggleBtn" class="action-btn sidebar-toggle" type="button" aria-controls="sidebar" aria-expanded="true">
+          <span class="sidebar-toggle-icon" aria-hidden="true">☰</span>
+          <span id="sidebarToggleLabel" class="sidebar-toggle-label">Hide list</span>
+        </button>
+
         <div class="map-style-switcher" role="group" aria-label="Map style">
-          <button class="style-btn active" data-style="dark">Dark</button>
+          <button id="baseStyleBtn" class="style-btn active" data-style="dark">Dark</button>
           <button class="style-btn" data-style="road">Topo</button>
           <button class="style-btn" data-style="satellite">Satellite</button>
         </div>
 
-        <div class="map-actions">
+        <button id="mapOptionsBtn" class="action-btn map-options-btn" type="button" aria-controls="mapActions" aria-expanded="false">Options</button>
+
+        <div id="mapActions" class="map-actions">
           <button id="allAtlasBtn" class="action-btn" title="Show all regions in the current atlas">
             All World
           </button>
@@ -135,6 +162,9 @@
           </button>
           <button id="fitBtn" class="action-btn" title="Recenter current region">
             Center
+          </button>
+          <button id="themeBtn" class="action-btn" type="button" title="Switch between light and dark mode">
+            Light mode
           </button>
         </div>
       </div>
@@ -225,6 +255,6 @@
     </main>
   </div>
 
-  <script src="{{ url_for('static', filename='app.js') }}?v=18"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=19"></script>
 </body>
 </html>

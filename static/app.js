@@ -1,6 +1,10 @@
 (() => {
   const STORAGE_KEY = "world_atlas_3d_state_v1";
   const HOVER_DELAY_MS = 200;
+  // Keep in sync with the phone media query in style.css
+  const MOBILE_QUERY = window.matchMedia("(max-width: 900px), (max-height: 500px)");
+  // The single-country atlases, and the world-atlas country each one covers
+  const HOME_COUNTRY = { us: "united-states-of-america", uk: "united-kingdom" };
 
   const COLORS = {
     castle: "#f59e0b",
@@ -80,6 +84,10 @@
     listLimit: 120,
     usingGpuPoints: false,
     styleReady: false,
+    themeChoice: saved.theme === "light" || saved.theme === "dark" ? saved.theme : null,
+    theme: document.documentElement.dataset.theme === "light" ? "light" : "dark",
+    sidebarOpen: saved.sidebarOpen !== false,
+    sheetOpen: false,
     savedRegionSlug: saved.regionSlug || null,
     savedCamera: saved.camera || null,
     savedAtlas: saved.atlas || null,
@@ -87,9 +95,12 @@
 
   let mlMap = null;
   let mlMarkers = new Map();
+  let navSeq = 0; // bumped on every navigation so a slow, superseded load is dropped
   let hoverTimer = null;
   let pendingHoverId = null;
   const wikiImageCache = new Map();
+  const wikiInFlight = new Map();
+  let listObserver = null;
 
   // DOM refs
   const brandMark = document.getElementById("brandMark");
@@ -131,6 +142,15 @@
   const eraChipsEl = document.getElementById("eraChips");
   const timelineMarkersEl = document.getElementById("timelineMarkers");
   const eraSlider = document.getElementById("eraSlider");
+  const appShell = document.getElementById("appShell");
+  const sidebarEl = document.getElementById("sidebar");
+  const sidebarToggleBtn = document.getElementById("sidebarToggleBtn");
+  const sidebarToggleLabel = document.getElementById("sidebarToggleLabel");
+  const mapOptionsBtn = document.getElementById("mapOptionsBtn");
+  const mapActionsEl = document.getElementById("mapActions");
+  const baseStyleBtn = document.getElementById("baseStyleBtn");
+  const themeBtn = document.getElementById("themeBtn");
+  const bottomDockEl = document.getElementById("bottomDock");
   const timelineTicksEl = document.getElementById("timelineTicks");
 
   function savePrefs() {
@@ -140,6 +160,8 @@
         regionSlug: state.region ? state.region.slug : state.savedRegionSlug,
         selectedId: state.selectedId,
         mapStyle: state.mapStyle,
+        theme: state.themeChoice,
+        sidebarOpen: state.sidebarOpen,
         is3D: state.is3D,
         terrainOn: state.terrainOn,
         showLabels: state.showLabels,
@@ -427,45 +449,63 @@
 
   /* ---------------- MAP STYLES & BORDERS ---------------- */
 
-  function buildDarkStyle() {
+  const BASE_PALETTES = {
+    dark: {
+      background: "#0b131a", wood: "#10211d", water: "#091f33", waterway: "#143754",
+      shadeShadow: "#04080c", shadeHighlight: "#2c4955", shadeAccent: "#192e36", shadeAmount: 0.6,
+      roadMinor: "#1d2c38", roadMajor: "#3f5360",
+      buildings: ["#1c2c3a", "#2f4761", "#5a5a75", "#7c6b64"],
+      place: "#94aec0", placeHalo: "#080f14",
+    },
+    light: {
+      background: "#f3f1ec", wood: "#d5e5cf", water: "#b5d3e6", waterway: "#9cc3db",
+      shadeShadow: "#8a949c", shadeHighlight: "#ffffff", shadeAccent: "#b9c1c6", shadeAmount: 0.35,
+      roadMinor: "#dcd8d0", roadMajor: "#c9b998",
+      buildings: ["#e3dfd8", "#d3ccc2", "#c3bbb6", "#b5a99f"],
+      place: "#44566a", placeHalo: "#ffffff",
+    },
+  };
+
+  function buildBaseStyle(theme) {
+    const c = BASE_PALETTES[theme];
     return {
       version: 8,
-      name: "Atlas Dark 3D",
+      name: `Atlas ${theme} 3D`,
       glyphs: "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf",
       sources: {
         openmaptiles: { type: "vector", url: "https://tiles.openfreemap.org/planet" },
         "terrain-dem": TERRAIN_SOURCE,
       },
       layers: [
-        { id: "background", type: "background", paint: { "background-color": "#0b131a" } },
+        { id: "background", type: "background", paint: { "background-color": c.background } },
         {
           id: "landcover-wood",
           type: "fill",
           source: "openmaptiles",
           "source-layer": "landcover",
           filter: ["in", "class", "wood", "grass", "park", "wetland"],
-          paint: { "fill-color": "#10211d", "fill-opacity": 0.6 },
+          paint: { "fill-color": c.wood, "fill-opacity": 0.6 },
         },
         {
           id: "hillshade",
           type: "hillshade",
           source: "terrain-dem",
           paint: {
-            "hillshade-shadow-color": "#04080c",
-            "hillshade-highlight-color": "#2c4955",
-            "hillshade-accent-color": "#192e36",
-            "hillshade-exaggeration": 0.6,
+            "hillshade-shadow-color": c.shadeShadow,
+            "hillshade-highlight-color": c.shadeHighlight,
+            "hillshade-accent-color": c.shadeAccent,
+            "hillshade-exaggeration": c.shadeAmount,
           },
         },
-        { id: "water", type: "fill", source: "openmaptiles", "source-layer": "water", paint: { "fill-color": "#091f33" } },
-        { id: "waterway", type: "line", source: "openmaptiles", "source-layer": "waterway", paint: { "line-color": "#143754", "line-width": 1.2 } },
+        { id: "water", type: "fill", source: "openmaptiles", "source-layer": "water", paint: { "fill-color": c.water } },
+        { id: "waterway", type: "line", source: "openmaptiles", "source-layer": "waterway", paint: { "line-color": c.waterway, "line-width": 1.2 } },
         {
           id: "roads-minor",
           type: "line",
           source: "openmaptiles",
           "source-layer": "transportation",
           filter: ["in", "class", "minor", "service", "secondary", "tertiary"],
-          paint: { "line-color": "#1d2c38", "line-width": ["interpolate", ["linear"], ["zoom"], 8, 0.5, 15, 2.8] },
+          paint: { "line-color": c.roadMinor, "line-width": ["interpolate", ["linear"], ["zoom"], 8, 0.5, 15, 2.8] },
         },
         {
           id: "roads-major",
@@ -473,7 +513,7 @@
           source: "openmaptiles",
           "source-layer": "transportation",
           filter: ["in", "class", "primary", "trunk", "motorway"],
-          paint: { "line-color": "#3f5360", "line-width": ["interpolate", ["linear"], ["zoom"], 5, 0.8, 15, 6] },
+          paint: { "line-color": c.roadMajor, "line-width": ["interpolate", ["linear"], ["zoom"], 5, 0.8, 15, 6] },
         },
         {
           id: "building-3d",
@@ -487,10 +527,10 @@
               "interpolate",
               ["linear"],
               ["coalesce", ["get", "render_height"], 10],
-              0, "#1c2c3a",
-              30, "#2f4761",
-              100, "#5a5a75",
-              200, "#7c6b64",
+              0, c.buildings[0],
+              30, c.buildings[1],
+              100, c.buildings[2],
+              200, c.buildings[3],
             ],
             "fill-extrusion-height": ["coalesce", ["get", "render_height"], 10],
             "fill-extrusion-base": ["coalesce", ["get", "render_min_height"], 0],
@@ -509,7 +549,7 @@
             "text-font": ["Noto Sans Bold"],
             "text-size": ["interpolate", ["linear"], ["zoom"], 4, 9, 11, 13],
           },
-          paint: { "text-color": "#94aec0", "text-halo-color": "#080f14", "text-halo-width": 1.6 },
+          paint: { "text-color": c.place, "text-halo-color": c.placeHalo, "text-halo-width": 1.6 },
         },
       ],
     };
@@ -566,11 +606,16 @@
   function getStyleConfig(style) {
     if (style === "road") return "https://tiles.openfreemap.org/styles/liberty";
     if (style === "satellite") return buildSatelliteStyle();
-    return buildDarkStyle();
+    return buildBaseStyle(state.theme);
+  }
+
+  // "dark" is the stored key of the plain basemap, which follows the app theme
+  function isLightBasemap() {
+    return state.mapStyle === "road" || (state.mapStyle === "dark" && state.theme === "light");
   }
 
   function getBorderPalette() {
-    if (state.mapStyle === "road") {
+    if (isLightBasemap()) {
       return {
         activeDash: "#be123c",
         activeCasing: "#ffffff",
@@ -778,6 +823,7 @@
         },
       });
     }
+    const lightLabels = state.mapStyle === "dark" && state.theme === "light";
     if (!mlMap.getLayer("atlas-gpu-labels")) {
       mlMap.addLayer({
         id: "atlas-gpu-labels",
@@ -801,8 +847,8 @@
           ],
         },
         paint: {
-          "text-color": ["case", ["==", ["get", "selected"], 1], "#f5c451", "#eef4f8"],
-          "text-halo-color": "#091015",
+          "text-color": ["case", ["==", ["get", "selected"], 1], lightLabels ? "#9f1239" : "#f5c451", lightLabels ? "#14212d" : "#eef4f8"],
+          "text-halo-color": lightLabels ? "#ffffff" : "#091015",
           "text-halo-width": 1.6,
         },
       });
@@ -912,6 +958,41 @@
 
   /* ---------------- MAP INIT & 3D/2D CONTROLS ---------------- */
 
+  // Region cameras are authored for a desktop-width map; zoom out to fit narrower ones
+  function fitCamera(camera) {
+    const width = document.getElementById("map").clientWidth || window.innerWidth;
+    if (width >= 800) return camera;
+    return { ...camera, zoom: Math.max(0.6, camera.zoom + Math.log2(width / 800)) };
+  }
+
+  function pointInRing([x, y], ring) {
+    let inside = false;
+    for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+      const [xi, yi] = ring[i];
+      const [xj, yj] = ring[j];
+      if (yi > y !== yj > y && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) inside = !inside;
+    }
+    return inside;
+  }
+
+  function findFeatureAt(featureCollection, lngLat) {
+    const pt = [lngLat.lng, lngLat.lat];
+    return (featureCollection.features || []).find((f) => {
+      const polys = f.geometry.type === "Polygon" ? [f.geometry.coordinates] : f.geometry.coordinates;
+      return polys.some(([outer, ...holes]) => pointInRing(pt, outer) && !holes.some((h) => pointInRing(pt, h)));
+    });
+  }
+
+  // Clicked outside every region of the US/UK atlas: is it another country?
+  async function findForeignCountry(lngLat) {
+    const home = HOME_COUNTRY[state.atlas];
+    if (!home) return null;
+    await ensureAtlasBordersLoaded("world");
+    const borders = state.bordersByAtlas.get("world");
+    const hit = borders && findFeatureAt(borders, lngLat.wrap());
+    return hit && hit.properties.slug !== home ? hit.properties.slug : null;
+  }
+
   function initMap(camera, moveCamera = true) {
     if (mlMap) {
       if (moveCamera) {
@@ -935,7 +1016,7 @@
       bearing: state.is3D && typeof camera.bearing === "number" ? camera.bearing : 0,
       maxPitch: 75,
       antialias: true,
-      dragPan: false,
+      dragPan: false, // mouse drags use setupCustomMouseControls; touch turns this on below
       dragRotate: false,
       boxZoom: false,
     });
@@ -975,11 +1056,14 @@
     });
     mlMap.on("resize", scheduleLabelLayout);
 
-    mlMap.on("click", (e) => {
+    mlMap.on("click", async (e) => {
       if (state.wasDragging) return;
       const lmLayers = ["atlas-gpu-points", "atlas-gpu-labels"].filter((id) => mlMap.getLayer(id));
       if (state.usingGpuPoints && lmLayers.length) {
-        const hitLm = mlMap.queryRenderedFeatures(e.point, { layers: lmLayers });
+        // Fingers are less precise than a cursor, so search a small box around the tap
+        const r = lastPointerType === "touch" ? 11 : 0;
+        const area = [[e.point.x - r, e.point.y - r], [e.point.x + r, e.point.y + r]];
+        const hitLm = mlMap.queryRenderedFeatures(r ? area : e.point, { layers: lmLayers });
         if (hitLm.length && hitLm[0].properties && hitLm[0].properties.id) {
           selectLandmark(hitLm[0].properties.id, false);
           return;
@@ -990,11 +1074,18 @@
         if (hitRegion.length) {
           const clickedSlug = hitRegion[0].properties.slug;
           if (clickedSlug && (!state.region || clickedSlug !== state.region.slug)) {
-            loadRegion(clickedSlug, { keepCamera: true });
+            loadRegion(clickedSlug, { focus: true });
           }
-        } else if (state.meta && state.region && state.region.slug !== state.meta.allSlug) {
-          // Clicking ocean / outside restores all regions in current atlas without moving camera
-          loadRegion(state.meta.allSlug, { keepCamera: true });
+        } else {
+          const seq = navSeq;
+          const foreignSlug = await findForeignCountry(e.lngLat);
+          if (seq !== navSeq) return;
+          if (foreignSlug) {
+            switchAtlas("world", foreignSlug, false, { focus: true });
+          } else if (state.meta && state.region && state.region.slug !== state.meta.allSlug) {
+            // Clicking ocean restores all regions in current atlas without moving camera
+            loadRegion(state.meta.allSlug, { keepCamera: true });
+          }
         }
       }
     });
@@ -1020,8 +1111,25 @@
     updateNorthCompass(mlMap.getBearing());
   }
 
+  let lastPointerType = "mouse";
+
   function setupCustomMouseControls(map) {
     const canvas = map.getCanvas();
+    // One-finger pan for touch; the mouse keeps its own orbit/pan handling below.
+    // pointerdown fires before touchstart/mousedown, so the switch is in place in time.
+    map.getCanvasContainer().addEventListener(
+      "pointerdown",
+      (e) => {
+        lastPointerType = e.pointerType;
+        if (e.pointerType === "touch") {
+          state.wasDragging = false;
+          map.dragPan.enable();
+        } else {
+          map.dragPan.disable();
+        }
+      },
+      { capture: true }
+    );
     const mapEl = document.getElementById("map");
     let dragMode = null;
     let startX = 0, startY = 0, lastX = 0, lastY = 0;
@@ -1119,6 +1227,13 @@
     }
   }
 
+  // On phones the landmark card and dock cover the lower map, so aim above them
+  function mobileFlyOffset() {
+    if (!MOBILE_QUERY.matches || !mlMap) return [0, 0];
+    const { clientWidth: w, clientHeight: h } = mlMap.getContainer();
+    return w > h ? [-w * 0.18, -h * 0.05] : [0, -h * 0.28];
+  }
+
   function flyToLandmark(item) {
     if (state.orbiting) setOrbiting(false);
     if (!mlMap) return;
@@ -1128,6 +1243,7 @@
       zoom: targetZoom,
       pitch: state.is3D ? mlMap.getPitch() : 0,
       bearing: state.is3D ? mlMap.getBearing() : 0,
+      offset: mobileFlyOffset(),
       duration: 900,
     });
   }
@@ -1390,6 +1506,55 @@
     scheduleLabelLayout();
   }
 
+  function thumbImageHtml(item, badge, extraClass = "") {
+    const cached = wikiImageCache.get(item.id);
+    const src = cached && cached.img;
+    return `
+      <div class="thumb-img-wrap ${extraClass} ${src ? "loaded" : ""}">
+        <img class="thumb-img" alt="" loading="lazy" ${src ? `src="${escapeHtml(src)}"` : ""} />
+        <span class="thumb-fallback-dot" style="background:${markerColor(item)}"></span>
+        ${badge ? `<span class="thumb-rank-badge ${badge <= 3 ? "top-three" : ""}">#${badge}</span>` : ""}
+      </div>`;
+  }
+
+  function loadThumbForCard(cardEl, item) {
+    const wrap = cardEl.querySelector(".thumb-img-wrap");
+    const img = cardEl.querySelector(".thumb-img");
+    if (!wrap || !img || wrap.classList.contains("loaded")) return;
+    resolveWikipediaInfo(item).then((res) => {
+      if (res && res.img && cardEl.isConnected) {
+        img.onload = () => wrap.classList.add("loaded");
+        img.src = res.img;
+      }
+    });
+  }
+
+  // Fetch photos only for cards that scroll into view. Returns the new observer.
+  function observeThumbs(previous, root, selector, items, rootMargin) {
+    if (previous) previous.disconnect();
+    const itemById = new Map(items.map((it) => [it.id, it]));
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          observer.unobserve(entry.target);
+          const it = itemById.get(entry.target.dataset.id);
+          if (it) loadThumbForCard(entry.target, it);
+        });
+      },
+      { root: MOBILE_QUERY.matches && root === landmarkListEl ? sidebarEl : root, rootMargin }
+    );
+    root.querySelectorAll(selector).forEach((el) => observer.observe(el));
+    return observer;
+  }
+
+  function pickFromList(id) {
+    // On a phone the sheet covers the map, so close it and show where the place is
+    const onPhone = MOBILE_QUERY.matches;
+    if (onPhone) setSidebarOpen(false);
+    selectLandmark(id, onPhone);
+  }
+
   function renderLandmarkList(visible) {
     visibleCountEl.textContent = `${visible.length.toLocaleString()} site${visible.length === 1 ? "" : "s"}`;
     if (!visible.length) {
@@ -1406,20 +1571,20 @@
         .map((item) => {
           const tag = tagInfo(item);
           const selectedCls = item.id === state.selectedId ? "selected" : "";
-          const regSuffix =
-            state.region && state.region.isOverview && item.regionName ? ` · ${item.regionName}` : "";
+          const sub =
+            state.region && state.region.isOverview && item.regionName
+              ? `${item.yearDisplay} · ${item.regionName}`
+              : item.yearDisplay;
           return `
             <article class="landmark-item ${selectedCls}" data-id="${item.id}" role="listitem" tabindex="0">
-              <div class="landmark-year-col">
-                ${showRankBadge ? `<span class="rank-badge">#${item._displayRank}</span>` : ""}
-                <span class="landmark-year">${escapeHtml(item.yearDisplay)}</span>
-              </div>
+              ${thumbImageHtml(item, showRankBadge ? item._displayRank : null, "landmark-thumb")}
               <div class="landmark-meta">
                 <div class="landmark-title-row">
                   <span class="landmark-name">${escapeHtml(item.name)}</span>
                   <span class="status-tag ${tag.cls}">${tag.text}</span>
                 </div>
-                <p class="landmark-snippet">${escapeHtml(item.summary)}${escapeHtml(regSuffix)}</p>
+                <span class="landmark-year">${escapeHtml(sub)}</span>
+                <p class="landmark-snippet">${escapeHtml(item.summary)}</p>
               </div>
             </article>
           `;
@@ -1432,14 +1597,15 @@
     landmarkListEl.querySelectorAll(".landmark-item").forEach((el) => {
       el.addEventListener("mouseenter", () => previewLandmark(el.dataset.id));
       el.addEventListener("mouseleave", cancelHoverPreview);
-      el.addEventListener("click", () => selectLandmark(el.dataset.id, false));
+      el.addEventListener("click", () => pickFromList(el.dataset.id));
       el.addEventListener("keydown", (e) => {
         if (e.key === "Enter" || e.key === " ") {
           e.preventDefault();
-          selectLandmark(el.dataset.id, false);
+          pickFromList(el.dataset.id);
         }
       });
     });
+    listObserver = observeThumbs(listObserver, landmarkListEl, ".landmark-item", slice, "240px 0px");
 
     const loadMoreBtn = document.getElementById("loadMoreBtn");
     if (loadMoreBtn) {
@@ -1533,8 +1699,15 @@
     }
   }
 
-  async function resolveWikipediaInfo(item) {
-    if (wikiImageCache.has(item.id)) return wikiImageCache.get(item.id);
+  function resolveWikipediaInfo(item) {
+    if (wikiImageCache.has(item.id)) return Promise.resolve(wikiImageCache.get(item.id));
+    if (!wikiInFlight.has(item.id)) {
+      wikiInFlight.set(item.id, fetchWikipediaInfo(item).finally(() => wikiInFlight.delete(item.id)));
+    }
+    return wikiInFlight.get(item.id);
+  }
+
+  async function fetchWikipediaInfo(item) {
     let title = null;
     if (item.wikipediaUrl && item.wikipediaUrl.includes("/wiki/") && !item.wikipediaUrl.includes("Special:Search")) {
       title = decodeURIComponent(item.wikipediaUrl.split("/wiki/")[1]).replace(/_/g, " ");
@@ -1835,7 +2008,8 @@
     regionSelect.innerHTML = overviewHtml + groupsHtml;
   }
 
-  async function switchAtlas(atlas, startRegionSlug = null, isInitialLoad = false) {
+  async function switchAtlas(atlas, startRegionSlug = null, isInitialLoad = false, opts = {}) {
+    const seq = ++navSeq;
     if (state.playing) setPlaying(false);
     cancelHoverPreview();
 
@@ -1853,6 +2027,7 @@
       fetch(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=7`).then((r) => r.json()),
       ensureAtlasBordersLoaded(atlas),
     ]);
+    if (seq !== navSeq) return;
 
     state.meta = meta;
     state.timelineStops = meta.timelineStops || [];
@@ -1891,15 +2066,16 @@
         ? state.savedRegionSlug
         : meta.allSlug;
 
-    await loadRegion(targetSlug, { isInitialLoad });
+    await loadRegion(targetSlug, { ...opts, isInitialLoad });
   }
 
   async function loadRegion(slug, opts = {}) {
+    const seq = ++navSeq;
     const isInitialLoad = Boolean(opts.isInitialLoad);
-    const keepCamera = Boolean(opts.keepCamera);
     const data = await fetch(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=7`).then((r) =>
       r.json()
     );
+    if (seq !== navSeq) return;
     state.region = data;
     state.landmarks = data.landmarks || [];
     state.eras = data.eras || [];
@@ -1918,11 +2094,14 @@
     allAtlasBtn.classList.toggle("is-active", Boolean(state.meta && data.slug === state.meta.allSlug && state.atlas !== "vegas"));
     document.title = `${data.name} — 3D World Landmarks Atlas`;
     updateAtlasTabsUI();
+    updateSidebarToggle();
 
     const cam =
       isInitialLoad && state.savedCamera && state.savedAtlas === state.atlas && state.savedRegionSlug === data.slug
         ? state.savedCamera
-        : { ...data.camera, bearing: 0 };
+        : { ...fitCamera(data.camera), bearing: 0 };
+    // Picking a region on the map focuses it, unless already zoomed in to street level there
+    const keepCamera = Boolean(opts.keepCamera || (opts.focus && mlMap && mlMap.getZoom() > cam.zoom + 1.5));
 
     if (mlMap && state.styleReady) {
       mlMap.setTerrain(state.terrainOn && state.atlas !== "vegas" ? { source: "terrain-dem", exaggeration: 1.35 } : null);
@@ -1970,12 +2149,16 @@
       state.mapStyle = btn.dataset.style;
       document.querySelectorAll(".style-btn").forEach((b) => b.classList.toggle("active", b.dataset.style === state.mapStyle));
       savePrefs();
-      if (mlMap) {
-        state.styleReady = false;
-        mlMap.setStyle(getStyleConfig(state.mapStyle));
-      }
+      reloadMapStyle();
     });
   });
+
+  function reloadMapStyle() {
+    if (!mlMap) return;
+    state.styleReady = false;
+    // diff: false, because a patched style never fires style.load and would lose our overlays
+    mlMap.setStyle(getStyleConfig(state.mapStyle), { diff: false });
+  }
 
   searchInput.addEventListener("input", (e) => {
     state.search = e.target.value.trim();
@@ -2031,7 +2214,7 @@
 
   allAtlasBtn.addEventListener("click", () => {
     if (state.atlas === "vegas") {
-      if (mlMap && state.region) mlMap.flyTo({ ...state.region.camera, pitch: state.is3D ? 58 : 0, bearing: 0, duration: 900 });
+      if (mlMap && state.region) mlMap.flyTo({ ...fitCamera(state.region.camera), pitch: state.is3D ? 58 : 0, bearing: 0, duration: 900 });
     } else if (state.meta) {
       loadRegion(state.meta.allSlug);
     }
@@ -2089,7 +2272,7 @@
   fitBtn.addEventListener("click", () => {
     if (state.orbiting) setOrbiting(false);
     if (!mlMap || !state.region) return;
-    const cam = state.region.camera;
+    const cam = fitCamera(state.region.camera);
     mlMap.flyTo({
       center: cam.center,
       zoom: cam.zoom,
@@ -2204,10 +2387,11 @@
         if (state.atlas !== targetAtlas) {
           await switchAtlas(targetAtlas, targetSlug, false);
         } else if (!state.region || state.region.slug !== targetSlug) {
-          await loadRegion(targetSlug, true);
+          await loadRegion(targetSlug);
         } else {
           renderAll();
         }
+        if (MOBILE_QUERY.matches) setSidebarOpen(false);
         selectLandmark(targetId, true);
       });
     });
@@ -2253,6 +2437,7 @@
       zoom: targetZoom,
       pitch: state.is3D ? Math.max(42, mlMap.getPitch()) : 0,
       bearing: state.is3D ? mlMap.getBearing() : 0,
+      offset: mobileFlyOffset(),
       duration: 2800,
       curve: 1.15,
       essential: true,
@@ -2315,7 +2500,12 @@
   let thumbObserver = null;
 
   function applyDockTab() {
-    const isThumbs = state.dockTab === "thumbnails";
+    // The open desktop sidebar already lists every place with its photo, so showing the
+    // strip too would duplicate it. Collapse the sidebar (or use a phone) to get the strip.
+    const listVisible = !MOBILE_QUERY.matches && state.sidebarOpen;
+    const isThumbs = state.dockTab === "thumbnails" && !listVisible;
+    bottomDockEl.classList.toggle("timeline-only", listVisible);
+    bottomDockEl.classList.toggle("showing-timeline", !isThumbs);
     if (dockPanelThumbnails) dockPanelThumbnails.classList.toggle("hidden", !isThumbs);
     if (dockPanelTimeline) dockPanelTimeline.classList.toggle("hidden", isThumbs);
     if (thumbControlsEl) thumbControlsEl.classList.toggle("hidden", !isThumbs);
@@ -2360,26 +2550,8 @@
     );
   }
 
-  function loadThumbForCard(cardEl, item) {
-    const wrap = cardEl.querySelector(".thumb-img-wrap");
-    const img = cardEl.querySelector(".thumb-img");
-    if (!wrap || !img || cardEl.dataset.thumbLoaded === "1") return;
-    cardEl.dataset.thumbLoaded = "1";
-    resolveWikipediaInfo(item).then((res) => {
-      if (res && res.img && cardEl.isConnected) {
-        img.onload = () => wrap.classList.add("loaded");
-        img.src = res.img;
-      }
-    });
-  }
-
   function renderThumbStrip(visible) {
     if (!thumbStripEl) return;
-    if (thumbObserver) {
-      thumbObserver.disconnect();
-      thumbObserver = null;
-    }
-
     const slice = visible.slice(0, 100);
     if (thumbCountLabel) {
       thumbCountLabel.textContent =
@@ -2393,24 +2565,17 @@
       return;
     }
 
-    const itemById = new Map();
     thumbStripEl.innerHTML = slice
       .map((item, idx) => {
-        itemById.set(item.id, item);
         const num = idx + 1;
         const selectedCls = item.id === state.selectedId ? "selected" : "";
-        const topCls = num <= 3 ? "top-three" : "";
         const sub =
           state.region && state.region.isOverview && item.regionName
             ? `${item.regionName} · ${item.yearDisplay}`
             : item.yearDisplay;
         return `
           <button type="button" class="thumb-card ${selectedCls}" data-id="${item.id}" role="listitem" title="${escapeHtml(item.name)}">
-            <div class="thumb-img-wrap">
-              <img class="thumb-img" alt="${escapeHtml(item.name)}" loading="lazy" />
-              <span class="thumb-fallback-dot" style="background:${markerColor(item)}"></span>
-              <span class="thumb-rank-badge ${topCls}">#${num}</span>
-            </div>
+            ${thumbImageHtml(item, num)}
             <div class="thumb-body">
               <span class="thumb-title">${escapeHtml(item.name)}</span>
               <span class="thumb-meta">${escapeHtml(sub)}</span>
@@ -2420,28 +2585,8 @@
       })
       .join("");
 
-    const cards = thumbStripEl.querySelectorAll(".thumb-card");
-    if ("IntersectionObserver" in window) {
-      thumbObserver = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              const el = entry.target;
-              const it = itemById.get(el.dataset.id);
-              if (it) loadThumbForCard(el, it);
-              if (thumbObserver) thumbObserver.unobserve(el);
-            }
-          });
-        },
-        { root: thumbStripEl, rootMargin: "240px" }
-      );
-    }
-
-    cards.forEach((card) => {
-      const it = itemById.get(card.dataset.id);
-      if (thumbObserver) thumbObserver.observe(card);
-      else if (it) loadThumbForCard(card, it);
-
+    thumbObserver = observeThumbs(thumbObserver, thumbStripEl, ".thumb-card", slice, "0px 240px");
+    thumbStripEl.querySelectorAll(".thumb-card").forEach((card) => {
       card.addEventListener("mouseenter", () => previewLandmark(card.dataset.id));
       card.addEventListener("mouseleave", cancelHoverPreview);
       card.addEventListener("click", () => selectLandmark(card.dataset.id, true));
@@ -2459,7 +2604,6 @@
     });
   }
 
-  const bottomDockEl = document.getElementById("bottomDock");
   const dockResizeHandleEl = document.getElementById("dockResizeHandle");
 
   function applyThumbSize(h) {
@@ -2468,10 +2612,6 @@
     if (bottomDockEl) {
       bottomDockEl.style.setProperty("--thumb-img-h", `${clamped}px`);
       bottomDockEl.style.setProperty("--thumb-card-w", `${Math.round(clamped * 2.06)}px`);
-      if (mouseHintEl) {
-        const dockH = bottomDockEl.offsetHeight || clamped + 62;
-        mouseHintEl.style.bottom = `${dockH + 24}px`;
-      }
     }
   }
 
@@ -2530,7 +2670,88 @@
     });
   }
 
-  applyDockTab();
+  /* ---------------- SIDEBAR / SHEET, OPTIONS MENU & THEME ---------------- */
+
+  function isSidebarShown() {
+    return MOBILE_QUERY.matches ? state.sheetOpen : state.sidebarOpen;
+  }
+
+  function updateSidebarToggle() {
+    const shown = isSidebarShown();
+    sidebarToggleLabel.textContent = shown ? "Hide list" : state.region ? state.region.name : "Places";
+    sidebarToggleBtn.setAttribute("aria-expanded", String(shown));
+    sidebarToggleBtn.title = shown ? "Hide the sidebar" : "Browse places, search and filters";
+  }
+
+  function applySidebar() {
+    const mobile = MOBILE_QUERY.matches;
+    appShell.classList.toggle("sidebar-collapsed", !state.sidebarOpen);
+    appShell.classList.toggle("sheet-open", mobile && state.sheetOpen);
+    updateSidebarToggle();
+    applyDockTab();
+  }
+
+  function setSidebarOpen(open) {
+    if (MOBILE_QUERY.matches) {
+      state.sheetOpen = open;
+    } else {
+      state.sidebarOpen = open;
+      savePrefs();
+    }
+    applySidebar();
+    if (MOBILE_QUERY.matches) (open ? document.getElementById("closeSidebarBtn") : sidebarToggleBtn).focus({ preventScroll: true });
+  }
+
+  function setOptionsOpen(open) {
+    mapActionsEl.classList.toggle("open", open);
+    mapOptionsBtn.classList.toggle("is-active", open);
+    mapOptionsBtn.setAttribute("aria-expanded", String(open));
+  }
+
+  function applyTheme(theme) {
+    const changed = state.theme !== theme;
+    state.theme = theme;
+    document.documentElement.dataset.theme = theme;
+    document.querySelector('meta[name="theme-color"]').content = theme === "light" ? "#e3e9ef" : "#0a1017";
+    themeBtn.textContent = theme === "light" ? "Dark mode" : "Light mode";
+    baseStyleBtn.textContent = theme === "light" ? "Light" : "Dark";
+    // Only the plain basemap follows the theme; Topo and Satellite look the same in both
+    if (changed && state.mapStyle === "dark") reloadMapStyle();
+  }
+
+  sidebarToggleBtn.addEventListener("click", () => setSidebarOpen(!isSidebarShown()));
+  document.getElementById("closeSidebarBtn").addEventListener("click", () => setSidebarOpen(false));
+  document.getElementById("sidebarBackdrop").addEventListener("click", () => setSidebarOpen(false));
+  mapOptionsBtn.addEventListener("click", () => setOptionsOpen(!mapActionsEl.classList.contains("open")));
+  document.addEventListener("pointerdown", (e) => {
+    if (!e.target.closest("#mapActions, #mapOptionsBtn")) setOptionsOpen(false);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape") return;
+    setOptionsOpen(false);
+    if (MOBILE_QUERY.matches && state.sheetOpen) setSidebarOpen(false);
+  });
+  themeBtn.addEventListener("click", () => {
+    state.themeChoice = state.theme === "light" ? "dark" : "light";
+    applyTheme(state.themeChoice);
+    savePrefs();
+  });
+  window.matchMedia("(prefers-color-scheme: light)").addEventListener("change", (e) => {
+    if (!state.themeChoice) applyTheme(e.matches ? "light" : "dark");
+  });
+  MOBILE_QUERY.addEventListener("change", () => {
+    state.sheetOpen = false;
+    applySidebar();
+    if (state.region) renderAll();
+  });
+
+  // Anything stacked above the dock (card, hint, attribution) is positioned from its real height
+  new ResizeObserver(() => {
+    bottomDockEl.parentElement.style.setProperty("--dock-h", `${bottomDockEl.offsetHeight}px`);
+  }).observe(bottomDockEl);
+
+  applyTheme(state.theme);
+  applySidebar();
   applyThumbSize(state.thumbHeight);
 
   /* ---------------- BOOTSTRAP ---------------- */

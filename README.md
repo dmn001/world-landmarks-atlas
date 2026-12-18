@@ -19,6 +19,7 @@ An interactive, zero-API-key **3D map and chronological timeline** exploring his
 - **Interactive 3D Terrain & Buildings** — Powered by **MapLibre GL JS** with **Dark**, **Topo**, and **Satellite** styles, 3D elevation terrain, 3D camera orbit/tilt/compass HUD, smart non-overlapping map labels, and zero API keys required.
 - **Era-Weighted Timeline & Time Machine** — Scrub or animate through history from 3500 BC to the present day to see which landmarks were standing in any era.
 - **Notability Ranking & Tour Mode** — Filter by category, search by name/region/era, or highlight the Top 3 per region / Top 10 / Top 20 / Top 50 landmarks.
+- **Phone-Friendly, Light & Dark** — Full-screen touch map with a slide-up places panel on phones, a collapsible sidebar on desktop, and a light/dark mode that follows the system setting until changed.
 
 ## Quick Start
 
