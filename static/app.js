@@ -1531,7 +1531,7 @@
   /* ---------------- PHOTO PINS (most notable places in view, desktop only) ---------------- */
 
   // Footprint on screen, caption and pointer included. Keep in sync with .photo-pin in style.css
-  const PHOTO_PIN = { width: 84, height: 72, gap: 10, max: 20 };
+  const PHOTO_PIN = { width: 116, height: 94, gap: 6, max: 20 };
   const PHOTO_FETCHES_AT_ONCE = 4;
   const photoPins = new Map();
   let photoTimer = null;
