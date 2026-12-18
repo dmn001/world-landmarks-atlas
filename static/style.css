@@ -724,6 +724,63 @@ html, body {
   pointer-events: none;
 }
 
+/* Ring around the selected place */
+.pick-ring { width: 46px; height: 46px; pointer-events: none; z-index: 5; }
+.pick-ring span, .pick-ring span::after {
+  position: absolute;
+  inset: 0;
+  border: 3px solid var(--accent);
+  border-radius: 50%;
+}
+.pick-ring span { box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.85), inset 0 0 0 2px rgba(255, 255, 255, 0.6); }
+.pick-ring span::after { content: ""; opacity: 0; animation: pick-pulse 1.3s ease-out 4; }
+@keyframes pick-pulse {
+  from { transform: scale(1); opacity: 0.9; }
+  to { transform: scale(2.8); opacity: 0; }
+}
+
+/* Tour controls */
+.tour-bar {
+  position: absolute;
+  left: 50%;
+  bottom: calc(var(--dock-h) + 12px);
+  transform: translateX(-50%);
+  z-index: 560;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  max-width: calc(100% - 16px);
+  padding: 5px;
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+  background: var(--bg-card);
+  box-shadow: var(--shadow);
+}
+.tour-bar.hidden { display: none; }
+.mouse-hint:has(+ .tour-bar:not(.hidden)) { display: none; }
+.tour-bar button, .tour-bar select {
+  flex-shrink: 0;
+  height: 34px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-main);
+  cursor: pointer;
+}
+.tour-bar button { width: 34px; font-size: 1.05rem; line-height: 1; }
+.tour-bar select { padding: 0 4px; border-color: var(--border); background: var(--bg-inset); font-size: 0.76rem; }
+.tour-bar button:hover { background: var(--accent-soft); color: var(--accent); }
+.tour-label {
+  min-width: 0;
+  max-width: 260px;
+  overflow: hidden;
+  padding: 0 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 /* Detail Card */
 .detail-card {
   position: absolute;
@@ -1583,6 +1640,10 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
     padding: 14px;
     overscroll-behavior: contain;
   }
+  /* The open card fills the space above the dock, so the tour controls go to the top */
+  .tour-bar { top: 62px; bottom: auto; }
+  .tour-bar button { width: 40px; height: 40px; }
+  .tour-bar select { height: 40px; font-size: 16px; }
   .detail-photo-wrap { width: calc(100% + 28px); margin: -14px -14px 10px; height: 110px; }
   .close-btn { width: 40px; height: 40px; top: 8px; right: 8px; }
   .detail-title { margin-right: 44px; }
@@ -1669,9 +1730,13 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .close-btn { width: 38px; height: 38px; }
   .map-stage { --hud-top: 100px; --hud-h: 226px; }
   .app-shell:not(.sidebar-collapsed) .map-stage { --hud-top: 62px; }
-  .map-legend, .detail-card { top: 62px; }
+  .map-legend { top: 62px; }
+}
+/* On phones the card has its own place, above the dock */
+@media (hover: none) and (pointer: coarse) and (min-width: 901px) and (min-height: 501px) {
+  .detail-card { top: 62px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .app-shell .sidebar, .sidebar-backdrop, .photo-pin-card { transition: none !important; animation: none !important; }
+  .app-shell .sidebar, .sidebar-backdrop, .photo-pin-card, .pick-ring span::after { transition: none !important; animation: none !important; }
 }

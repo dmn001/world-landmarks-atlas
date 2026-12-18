@@ -67,6 +67,7 @@
     rankMode: VALID_RANK_MODES.includes(saved.rankMode) ? saved.rankMode : "all",
     sortMode: saved.sortMode === "rank" ? "rank" : "chrono",
     viewOnly: Boolean(saved.viewOnly),
+    tourStay: [3, 6, 10, 20].includes(saved.tourStay) ? saved.tourStay : 6, // seconds at each tour stop
     extras: [], // lesser places loaded for the area on screen
     viewIds: null, // ids on screen while viewOnly is on; null means no restriction
     search: "",
@@ -187,6 +188,7 @@
         rankMode: state.rankMode,
         sortMode: state.sortMode,
         viewOnly: state.viewOnly,
+        tourStay: state.tourStay,
         dockTab: state.dockTab,
         thumbHeight: state.thumbHeight,
         timeMachine: state.timeMachine,
@@ -1326,7 +1328,8 @@
       });
     });
 
-    mlMap.on("pitchend", () => {
+    mlMap.on("pitchend", (e) => {
+      if (e.tour) return; // a tour looks straight down on the country, but stays in 3D
       state.is3D = mlMap.getPitch() > 15;
       update3DButton();
       savePrefs();
@@ -1503,7 +1506,7 @@
 
   function startGlide() {
     if (keyPanning || !mlMap) return;
-    stopTour();
+    pauseTour();
     if (state.orbiting) setOrbiting(false);
     mlMap.stop();
     keyPanning = true;
@@ -1550,6 +1553,16 @@
     document.addEventListener("keydown", (e) => {
       shiftHeld = e.shiftKey;
       if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || typing(e.target)) return;
+      if (tourActive && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
+        e.preventDefault();
+        if (!e.repeat) stepTour(e.key === "ArrowLeft" ? -1 : 1);
+        return;
+      }
+      if (tourActive && e.key === " " && !e.target.closest?.("button, summary, a")) {
+        e.preventDefault();
+        if (!e.repeat) toggleTourPause();
+        return;
+      }
       if (ARROWS[e.key]) {
         e.preventDefault();
         arrowsHeld.add(e.key);
@@ -1627,24 +1640,50 @@
 
   // Opening a listed place zooms right in. Keep the list as it was, so the next one can be picked;
   // it follows the map again as soon as the user moves it.
-  function flyKeepingView(item, options) {
+  function flyKeepingView(item, options, eventData = {}) {
     const listed = Boolean(state.viewIds && state.viewIds.has(item.id));
     if (listed) clearTimeout(viewTimer);
-    mlMap.flyTo(options, { keepView: listed });
+    mlMap.flyTo(options, { ...eventData, keepView: listed });
   }
 
-  function flyToLandmark(item) {
+  // Close enough to see where a place is, with its surroundings. "Zoom to site" goes all the way in.
+  const FOCUS_ZOOM = { world: 11, us: 11, uk: 11.5, vegas: 15.6 };
+
+  function flyToLandmark(item, allTheWay = true) {
     if (state.orbiting) setOrbiting(false);
     if (!mlMap) return;
-    const targetZoom = state.atlas === "vegas" ? 16.2 : Math.max(mlMap.getZoom(), 12.8);
+    const siteZoom = state.atlas === "vegas" ? 16.2 : Math.max(mlMap.getZoom(), 12.8);
+    const targetZoom = allTheWay ? siteZoom : Math.max(mlMap.getZoom(), FOCUS_ZOOM[state.atlas]);
     flyKeepingView(item, {
       center: [item.lng, item.lat],
       zoom: targetZoom,
-      pitch: state.is3D ? mlMap.getPitch() : 0,
+      pitch: !state.is3D ? 0 : mlMap.getPitch() > 15 ? mlMap.getPitch() : 50, // a paused tour may be flat
       bearing: state.is3D ? mlMap.getBearing() : 0,
       offset: mobileFlyOffset(),
-      duration: 900,
+      duration: allTheWay ? 900 : 1400,
     });
+  }
+
+  // Ring around the selected place, so it stands out among the other pins
+  let pickRing = null;
+
+  function updatePickRing(item) {
+    if (!mlMap) return;
+    if (!item) {
+      pickRing?.marker.remove();
+      pickRing = null;
+      return;
+    }
+    if (pickRing && pickRing.id === item.id) return;
+    pickRing?.marker.remove();
+    const element = document.createElement("div"); // a new one, so that the pulse starts again
+    element.className = "pick-ring";
+    element.setAttribute("aria-hidden", "true");
+    element.innerHTML = "<span></span>"; // MapLibre positions the outer element, the inner one is animated
+    pickRing = {
+      id: item.id,
+      marker: new maplibregl.Marker({ element, anchor: "center" }).setLngLat([item.lng, item.lat]).addTo(mlMap),
+    };
   }
 
   /* ---------------- RENDERING ---------------- */
@@ -1986,10 +2025,11 @@
     scheduleLabelLayout();
   }
 
-  // Most notable first, skipping places that would overlap a better one or the map controls
+  // The selected place, then the most notable, skipping any that would overlap a better one or the
+  // map controls. A tour shows only its current stop, so that nothing covers the country around it.
   function choosePhotoPins() {
     const mapRect = mlMap.getContainer().getBoundingClientRect();
-    const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".map-legend", ".camera-hud", ".maplibregl-ctrl-top-left", ".mouse-hint", ".timeline-dock"]
+    const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".map-legend", ".camera-hud", ".maplibregl-ctrl-top-left", ".mouse-hint", ".tour-bar", ".timeline-dock"]
       .map((sel) => document.querySelector(sel)?.getBoundingClientRect())
       .filter((r) => r && r.width)
       .map((r) => ({ x1: r.left - mapRect.left, x2: r.right - mapRect.left, y1: r.top - mapRect.top, y2: r.bottom - mapRect.top }));
@@ -1998,11 +2038,14 @@
     const visible = getMapLandmarks();
     const coords = computeDisplayCoords(visible);
     const chosen = [];
+    const isSelected = (item) => item.id === state.selectedId;
+    const candidates = tourActive ? visible.filter(isSelected) : visible;
 
-    for (const item of visible.sort((a, b) => a._viewRank - b._viewRank)) {
+    for (const item of candidates.sort((a, b) => isSelected(b) - isSelected(a) || a._viewRank - b._viewRank)) {
       if (chosen.length >= PHOTO_PIN.max) break;
       const known = wikiImageCache.get(item.id);
-      if (known && !known.img) continue;
+      const noPhoto = known && !known.img;
+      if (noPhoto && !isSelected(item)) continue;
       const { lat, lng } = coords.get(item.id);
       const at = [lng + 360 * Math.round((centerLng - lng) / 360), lat];
       if (!bounds.contains(at)) continue;
@@ -2019,7 +2062,8 @@
           taken.some((t) => boxesOverlap({ x1: b.x1 - g, x2: b.x2 + g, y1: b.y1 - g, y2: b.y2 + g }, t))
       );
       if (blocked) continue;
-      taken.push(...boxes);
+      taken.push(...boxes); // also without a photo, the selected place and its name stay uncovered
+      if (noPhoto) continue;
       chosen.push({ item, at });
     }
     return chosen;
@@ -2152,10 +2196,10 @@
   }
 
   function pickFromList(id) {
-    // On a phone the sheet covers the map, so close it and show where the place is
-    const onPhone = MOBILE_QUERY.matches;
-    if (onPhone) setSidebarOpen(false);
-    selectLandmark(id, onPhone);
+    if (MOBILE_QUERY.matches) setSidebarOpen(false); // on a phone the sheet covers the map
+    selectLandmark(id);
+    const item = findPlace(id);
+    if (item) flyToLandmark(item, false);
   }
 
   function renderLandmarkList(visible) {
@@ -2376,6 +2420,7 @@
   function renderDetailCard() {
     const visible = getFilteredLandmarks();
     const item = visible.find((x) => x.id === state.selectedId) || findPlace(state.selectedId);
+    updatePickRing(item);
     if (!item) {
       detailCard.classList.add("hidden");
       return;
@@ -2543,7 +2588,8 @@
     }
   }
 
-  function selectLandmark(id, shouldFly = false) {
+  function selectLandmark(id, shouldFly = false, fromTour = false) {
+    if (!fromTour) pauseTour();
     cancelHoverPreview();
     state.selectedId = id;
     savePrefs();
@@ -2552,6 +2598,7 @@
     syncThumbStripSelection();
     scheduleLabelLayout();
     renderDetailCard();
+    schedulePhotoPins();
     if (item && shouldFly) flyToLandmark(item);
   }
 
@@ -2701,6 +2748,7 @@
   }
 
   async function loadRegion(slug, opts = {}) {
+    stopTour();
     const seq = ++navSeq;
     const isInitialLoad = Boolean(opts.isInitialLoad);
     const data = await fetch(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=10`).then((r) =>
@@ -3080,84 +3128,191 @@
     if (!e.target.closest(".search-box")) hideGlobalSearch();
   });
 
-  function stopTour() {
-    tourActive = false;
-    if (tourTimer) {
-      clearTimeout(tourTimer);
-      tourTimer = null;
-    }
-    if (tourBtn) {
-      tourBtn.classList.remove("is-active");
-      tourBtn.textContent = "▶ Tour";
-    }
+  /* ---------------- GUIDED TOUR ---------------- */
+
+  // Each stop first pulls back to the whole country, so it is clear where the place is, then eases in.
+  const TOUR_OUT_MS = 2400;
+  const TOUR_HOLD_MS = 900;
+  const TOUR_IN_MS = 4200;
+  const TOUR_ZOOM = { world: 10, us: 10, uk: 10.8, vegas: 16 };
+  const easeInOut = (t) => (1 - Math.cos(Math.PI * t)) / 2;
+
+  const tourBar = document.getElementById("tourBar");
+  const tourLabel = document.getElementById("tourLabel");
+  const tourPauseBtn = document.getElementById("tourPauseBtn");
+  const tourStaySelect = document.getElementById("tourStay");
+  let tourPaused = false;
+  let tourRun = 0; // any change of stop, pause or end makes the older run stop
+
+  function renderTourBar() {
+    tourBar.classList.toggle("hidden", !tourActive);
+    tourBtn.classList.toggle("is-active", tourActive);
+    tourBtn.textContent = tourActive ? "■ Stop Tour" : "▶ Tour";
+    if (!tourActive) return;
+    const item = tourStops[tourIdx];
+    tourLabel.textContent = `${tourIdx + 1}/${tourStops.length} · ${item.name}`;
+    tourPauseBtn.textContent = tourPaused ? "▶" : "⏸";
+    tourPauseBtn.title = tourPaused ? "Continue the tour (Space)" : "Pause the tour (Space)";
+    tourPauseBtn.setAttribute("aria-label", tourPaused ? "Continue the tour" : "Pause the tour");
   }
 
-  function flyToTourStop(item) {
-    if (!mlMap) return;
-    const isOverview = Boolean(state.region && state.region.isOverview);
-    let targetZoom;
-    if (state.atlas === "vegas") {
-      targetZoom = 15.4;
-    } else if (isOverview) {
-      targetZoom = state.atlas === "uk" ? 8.2 : state.atlas === "us" ? 6.6 : 5.6;
-    } else {
-      targetZoom = state.atlas === "uk" ? 9.6 : state.atlas === "us" ? 7.8 : 7.2;
-    }
-    flyKeepingView(item, {
-      center: [item.lng, item.lat],
-      zoom: targetZoom,
-      pitch: state.is3D ? Math.max(42, mlMap.getPitch()) : 0,
-      bearing: state.is3D ? mlMap.getBearing() : 0,
-      offset: mobileFlyOffset(),
-      duration: 2800,
-      curve: 1.15,
-      essential: true,
+  function cancelTourStep() {
+    tourRun += 1;
+    clearTimeout(tourTimer);
+  }
+
+  function stopTour() {
+    if (!tourActive) return;
+    cancelTourStep();
+    tourActive = false;
+    tourPaused = false;
+    renderTourBar();
+    schedulePhotoPins(); // the other photos come back
+    mlMap.stop();
+    if (state.is3D && mlMap.getPitch() <= 15) mlMap.easeTo({ pitch: 50, duration: 600 });
+  }
+
+  function pauseTour() {
+    if (!tourActive || tourPaused) return;
+    cancelTourStep();
+    tourPaused = true;
+    renderTourBar();
+  }
+
+  function waitForTour(ms) {
+    return new Promise((resolve) => {
+      tourTimer = setTimeout(resolve, ms);
     });
   }
 
-  function advanceTourStep() {
-    if (!tourActive || !tourStops.length) {
-      stopTour();
-      return;
-    }
-    if (tourIdx >= tourStops.length) {
-      stopTour();
-      return;
-    }
+  function flyOnTour(item, options) {
+    const bearing = state.is3D ? mlMap.getBearing() : 0;
+    flyKeepingView(item, { bearing, easing: easeInOut, essential: true, ...options }, { tour: true });
+    // Starting a flight ends the previous one, so listen only from here
+    return new Promise((resolve) => mlMap.once("moveend", resolve));
+  }
+
+  // Camera showing the whole country around a place. Only the piece of land it stands on is measured:
+  // a frame around all of France would have to reach South America.
+  async function countryCamera(item) {
+    if (state.atlas === "vegas") return fitCamera({ ...state.region.camera, zoom: 13 }); // the whole Strip
+    await ensureAtlasBordersLoaded("world");
+    const borders = state.bordersByAtlas.get("world");
+    const slug = HOME_COUNTRY[state.atlas] || item.regionSlug;
+    const feature = borders && (borders.features || []).find((f) => f.properties.slug === slug);
+    if (!feature) return null;
+    const { type, coordinates } = feature.geometry;
+    const pieces = (type === "Polygon" ? [coordinates] : coordinates).map(([outer]) => {
+      const lngs = outer.map((pt) => pt[0]);
+      const lats = outer.map((pt) => pt[1]);
+      const box = [Math.min(...lngs), Math.min(...lats), Math.max(...lngs), Math.max(...lats)];
+      const dx = Math.max(box[0] - item.lng, 0, item.lng - box[2]);
+      const dy = Math.max(box[1] - item.lat, 0, item.lat - box[3]);
+      return { box, inside: pointInRing([item.lng, item.lat], outer), away: Math.hypot(dx, dy) };
+    });
+    const piece = pieces.find((x) => x.inside) || pieces.sort((a, b) => a.away - b.away)[0];
+    // Keep the place itself in the frame when it lies off the coast
+    const [west, south, east, north] = piece.box;
+    const bounds = [
+      [Math.min(west, item.lng), Math.min(south, item.lat)],
+      [Math.max(east, item.lng), Math.max(north, item.lat)],
+    ];
+    const { clientWidth: w, clientHeight: h } = mlMap.getContainer();
+    const dock = bottomDockEl.offsetHeight;
+    const cardBelow = MOBILE_QUERY.matches && h > w;
+    const padding = {
+      top: cardBelow ? 110 : 60,
+      bottom: dock + (cardBelow ? h * 0.36 : 60),
+      left: cardBelow ? 24 : 60,
+      right: cardBelow ? 24 : Math.min(380, w * 0.4),
+    };
+    return mlMap.cameraForBounds(bounds, { padding, bearing: 0 }) || null;
+  }
+
+  async function showTourStop() {
+    cancelTourStep();
+    const run = tourRun;
+    const current = () => tourActive && run === tourRun;
     const item = tourStops[tourIdx];
-    tourIdx += 1;
-    if (tourBtn) {
-      tourBtn.textContent = `■ Stop Tour (${tourIdx}/${tourStops.length})`;
+    tourPaused = false;
+    renderTourBar();
+    selectLandmark(item.id, false, true);
+
+    const base = TOUR_ZOOM[state.atlas];
+    const overview = await countryCamera(item).catch(() => null);
+    if (!current()) return;
+    const closeUp = overview ? Math.max(base, Math.min(13, overview.zoom + 2)) : base;
+    if (overview) {
+      // Small countries and islands still need some surroundings to be recognisable
+      const zoom = Math.max(1.6, Math.min(overview.zoom, closeUp - 2, 7.5 + (state.atlas === "vegas" ? 7 : 0)));
+      // When the frame was widened, or is a lone islet, centre it on the place
+      const center = zoom < overview.zoom - 0.5 ? [item.lng, item.lat] : overview.center;
+      await flyOnTour(item, { center, zoom, pitch: 0, bearing: 0, duration: TOUR_OUT_MS, curve: 1.2 });
+      if (!current()) return;
+      await waitForTour(TOUR_HOLD_MS);
+      if (!current()) return;
     }
-    selectLandmark(item.id, false);
-    flyToTourStop(item);
-    tourTimer = setTimeout(advanceTourStep, 7000);
+    await flyOnTour(item, {
+      center: [item.lng, item.lat],
+      zoom: closeUp,
+      pitch: state.is3D ? 50 : 0,
+      offset: mobileFlyOffset(),
+      duration: TOUR_IN_MS,
+      curve: 1.2,
+    });
+    if (!current()) return;
+    await waitForTour(state.tourStay * 1000);
+    if (!current()) return;
+    if (tourIdx + 1 < tourStops.length) {
+      tourIdx += 1;
+      showTourStop();
+    } else {
+      stopTour();
+    }
+  }
+
+  function stepTour(delta) {
+    if (!tourActive) return;
+    tourIdx = (tourIdx + delta + tourStops.length) % tourStops.length;
+    showTourStop();
+  }
+
+  function toggleTourPause() {
+    if (tourPaused) showTourStop();
+    else {
+      pauseTour();
+      mlMap.stop();
+    }
   }
 
   function startTour() {
     const visible = getFilteredLandmarks();
-    if (!visible.length) return;
+    if (!visible.length || !mlMap) return;
     if (state.orbiting) setOrbiting(false);
     if (state.playing) setPlaying(false);
+    setOptionsOpen(false);
     tourStops = [...visible]
       .sort((a, b) => (b.notability || 0) - (a.notability || 0))
       .slice(0, 10);
     tourIdx = 0;
     tourActive = true;
-    if (tourBtn) tourBtn.classList.add("is-active");
-    advanceTourStep();
+    showTourStop();
   }
 
-  if (tourBtn) {
-    tourBtn.addEventListener("click", () => {
-      if (tourActive) stopTour();
-      else startTour();
-    });
-  }
+  tourBtn.addEventListener("click", () => (tourActive ? stopTour() : startTour()));
+  document.getElementById("tourPrevBtn").addEventListener("click", () => stepTour(-1));
+  document.getElementById("tourNextBtn").addEventListener("click", () => stepTour(1));
+  document.getElementById("tourStopBtn").addEventListener("click", stopTour);
+  tourPauseBtn.addEventListener("click", toggleTourPause);
+  tourStaySelect.value = String(state.tourStay);
+  tourStaySelect.addEventListener("change", () => {
+    state.tourStay = Number(tourStaySelect.value);
+    savePrefs();
+    tourStaySelect.blur(); // so that the arrow keys move the tour again
+  });
+  // Touching the map pauses the tour where it is, so it can be looked at and then continued
   ["mousedown", "wheel", "touchstart"].forEach((evt) => {
-    document.getElementById("map").addEventListener(evt, () => {
-      if (tourActive) stopTour();
-    }, { passive: true });
+    document.getElementById("map").addEventListener(evt, pauseTour, { passive: true });
   });
 
   /* ---------------- BOTTOM DOCK TABS & SCROLLABLE THUMBNAILS ---------------- */
@@ -3404,7 +3559,8 @@
     if (e.key !== "Escape") return;
     const optionsOpen = mapActionsEl.classList.contains("open");
     setOptionsOpen(false);
-    if (!optionsOpen && state.selectedId && e.target !== searchInput) closeDetailBtn.click();
+    if (tourActive) stopTour();
+    else if (!optionsOpen && state.selectedId && e.target !== searchInput) closeDetailBtn.click();
     if (MOBILE_QUERY.matches && state.sheetOpen) setSidebarOpen(false);
   });
   themeBtn.addEventListener("click", () => {

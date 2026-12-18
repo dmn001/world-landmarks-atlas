@@ -33,7 +33,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=21" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=22" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -168,7 +168,7 @@
           <button id="toggle3dBtn" class="action-btn is-active" title="Toggle 3D tilt vs 2D Google Maps pan">
             3D View
           </button>
-          <button id="tourBtn" class="action-btn" title="Guided 3D camera tour of top landmarks in current view">
+          <button id="tourBtn" class="action-btn" title="Guided tour of the top 10 places in the list: see where each one is, then fly in">
             ▶ Tour
           </button>
           <button id="orbitBtn" class="action-btn" title="Slowly orbit camera around current view">
@@ -206,6 +206,21 @@
 
       <div id="mouseHint" class="mouse-hint" aria-hidden="true">
         3D Mode · Drag: Rotate &amp; Orbit · Right-drag, Shift+drag or Arrow keys: Pan · Scroll: Zoom
+      </div>
+
+      <!-- Tour controls, shown while a tour runs -->
+      <div id="tourBar" class="tour-bar hidden" role="group" aria-label="Tour controls">
+        <button id="tourPrevBtn" type="button" title="Previous place (Left arrow)" aria-label="Previous place">‹</button>
+        <button id="tourPauseBtn" type="button" title="Pause the tour (Space)" aria-label="Pause the tour">⏸</button>
+        <button id="tourNextBtn" type="button" title="Next place (Right arrow)" aria-label="Next place">›</button>
+        <span id="tourLabel" class="tour-label" aria-live="polite"></span>
+        <select id="tourStay" title="Time at each place" aria-label="Time at each place">
+          <option value="3">3 s</option>
+          <option value="6">6 s</option>
+          <option value="10">10 s</option>
+          <option value="20">20 s</option>
+        </select>
+        <button id="tourStopBtn" type="button" title="End the tour (Esc)" aria-label="End the tour">×</button>
       </div>
 
       <!-- Selected Landmark Detail Card -->
@@ -269,6 +284,6 @@
     </main>
   </div>
 
-  <script src="{{ url_for('static', filename='app.js') }}?v=27"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=28"></script>
 </body>
 </html>
