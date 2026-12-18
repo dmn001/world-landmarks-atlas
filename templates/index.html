@@ -33,7 +33,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=13" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=14" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -148,6 +148,9 @@
           <button id="labelsBtn" class="action-btn is-active" title="Toggle landmark labels">
             Labels
           </button>
+          <button id="photosBtn" class="action-btn is-active" title="Show photos of the most notable places in view">
+            Photos
+          </button>
           <button id="terrainBtn" class="action-btn is-active" title="Toggle 3D terrain elevation">
             Terrain
           </button>
@@ -255,6 +258,6 @@
     </main>
   </div>
 
-  <script src="{{ url_for('static', filename='app.js') }}?v=19"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=20"></script>
 </body>
 </html>

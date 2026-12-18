@@ -72,6 +72,8 @@
     is3D: saved.is3D !== undefined ? Boolean(saved.is3D) : true,
     terrainOn: saved.terrainOn !== undefined ? Boolean(saved.terrainOn) : true,
     showLabels: saved.showLabels !== undefined ? Boolean(saved.showLabels) : true,
+    showPhotos: saved.showPhotos !== false,
+    hintSeen: Boolean(saved.hintSeen),
     showBorders: saved.showBorders !== undefined ? Boolean(saved.showBorders) : true,
     showRegionNames: Boolean(saved.showRegionNames),
     orbiting: false,
@@ -121,6 +123,7 @@
   const regionNamesBtn = document.getElementById("regionNamesBtn");
   const bordersBtn = document.getElementById("bordersBtn");
   const labelsBtn = document.getElementById("labelsBtn");
+  const photosBtn = document.getElementById("photosBtn");
   const terrainBtn = document.getElementById("terrainBtn");
   const toggle3dBtn = document.getElementById("toggle3dBtn");
   const orbitBtn = document.getElementById("orbitBtn");
@@ -165,6 +168,8 @@
         is3D: state.is3D,
         terrainOn: state.terrainOn,
         showLabels: state.showLabels,
+        showPhotos: state.showPhotos,
+        hintSeen: state.hintSeen,
         showBorders: state.showBorders,
         showRegionNames: state.showRegionNames,
         filter: state.filter,
@@ -328,6 +333,7 @@
     bordersBtn.classList.toggle("is-active", state.showBorders);
     regionNamesBtn.classList.toggle("is-active", state.showRegionNames);
     labelsBtn.classList.toggle("is-active", state.showLabels);
+    photosBtn.classList.toggle("is-active", state.showPhotos);
     terrainBtn.classList.toggle("is-active", state.terrainOn);
     document.getElementById("map").classList.toggle("hide-labels", !state.showLabels);
     timeMachineToggle.checked = state.timeMachine;
@@ -1027,6 +1033,7 @@
       state.styleReady = true;
       ensureOverlaysOnMap();
       renderMapMarkers(getFilteredLandmarks());
+      schedulePhotoPins();
     });
 
     setupCustomMouseControls(mlMap);
@@ -1045,6 +1052,7 @@
     mlMap.on("moveend", () => {
       savePrefs();
       layoutMarkerLabels();
+      schedulePhotoPins();
     });
     mlMap.on("rotate", () => {
       updateNorthCompass(mlMap.getBearing());
@@ -1054,7 +1062,10 @@
       updateNorthCompass(mlMap.getBearing());
       scheduleLabelLayout();
     });
-    mlMap.on("resize", scheduleLabelLayout);
+    mlMap.on("resize", () => {
+      scheduleLabelLayout();
+      schedulePhotoPins();
+    });
 
     mlMap.on("click", async (e) => {
       if (state.wasDragging) return;
@@ -1178,6 +1189,12 @@
     const endDrag = () => {
       if (!dragMode) return;
       const wasOrbit = dragMode === "orbit";
+      if (state.wasDragging && !state.hintSeen) {
+        // They have worked out dragging, so give the space back for good
+        state.hintSeen = true;
+        mouseHintEl.classList.add("hidden");
+        savePrefs();
+      }
       dragMode = null;
       mapEl.classList.remove("mode-orbiting", "mode-panning");
       if (wasOrbit && mlMap) {
@@ -1326,6 +1343,7 @@
 
     const entries = [];
     mlMarkerMeta.forEach((meta, id) => {
+      if (photoPins.has(id)) return; // its photo pin carries the name
       const pt = mlMap.project(meta.marker.getLngLat());
       if (pt.x < -margin || pt.x > viewW + margin || pt.y < -margin || pt.y > viewH + margin) {
         return;
@@ -1357,7 +1375,10 @@
       return a.pt.y - b.pt.y || a.pt.x - b.pt.x;
     });
 
-    const placedBoxes = [];
+    const placedBoxes = [...photoPins.values()].map((pin) => {
+      const { x, y } = mlMap.project(pin.marker.getLngLat());
+      return { x1: x - PHOTO_PIN.width / 2, x2: x + PHOTO_PIN.width / 2, y1: y - PHOTO_PIN.height, y2: y };
+    });
 
     for (const entry of entries) {
       const { pt, w, h, meta, isSelected } = entry;
@@ -1503,7 +1524,161 @@
       }
     });
 
+    hidePinsUnderPhotos();
     scheduleLabelLayout();
+  }
+
+  /* ---------------- PHOTO PINS (most notable places in view, desktop only) ---------------- */
+
+  // Footprint on screen, caption and pointer included. Keep in sync with .photo-pin in style.css
+  const PHOTO_PIN = { width: 84, height: 72, gap: 10, max: 20 };
+  const PHOTO_FETCHES_AT_ONCE = 4;
+  const photoPins = new Map();
+  let photoTimer = null;
+  let photoRun = 0; // a newer run makes the older one stop
+
+  function schedulePhotoPins(delay = 220) {
+    clearTimeout(photoTimer);
+    photoTimer = setTimeout(updatePhotoPins, delay);
+  }
+
+  function removePhotoPin(id) {
+    photoPins.get(id).marker.remove();
+    photoPins.delete(id);
+  }
+
+  // Filters and region changes must not leave photos of places that are no longer shown
+  function prunePhotoPins(visible) {
+    if (!photoPins.size) return;
+    const ids = new Set(visible.map((item) => item.id));
+    [...photoPins.keys()].forEach((id) => {
+      if (!ids.has(id)) removePhotoPin(id);
+    });
+    hidePinsUnderPhotos();
+  }
+
+  // A photo pin replaces the normal pin and name label of the same place
+  function hidePinsUnderPhotos() {
+    mlMarkers.forEach((marker, id) => marker.getElement().classList.toggle("has-photo", photoPins.has(id)));
+    if (mlMap && state.styleReady && mlMap.getLayer("atlas-gpu-labels")) {
+      mlMap.setFilter("atlas-gpu-labels", ["!", ["in", ["get", "id"], ["literal", [...photoPins.keys()]]]]);
+    }
+    scheduleLabelLayout();
+  }
+
+  // Most notable first, skipping places that would overlap a better one or the map controls
+  function choosePhotoPins() {
+    const mapRect = mlMap.getContainer().getBoundingClientRect();
+    const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".map-legend", ".camera-hud", ".maplibregl-ctrl-top-left", ".timeline-dock"]
+      .map((sel) => document.querySelector(sel)?.getBoundingClientRect())
+      .filter((r) => r && r.width)
+      .map((r) => ({ x1: r.left - mapRect.left, x2: r.right - mapRect.left, y1: r.top - mapRect.top, y2: r.bottom - mapRect.top }));
+    const bounds = mlMap.getBounds();
+    const centerLng = mlMap.getCenter().lng;
+    const visible = getFilteredLandmarks();
+    const coords = computeDisplayCoords(visible);
+    const chosen = [];
+
+    for (const item of visible.sort((a, b) => a._viewRank - b._viewRank)) {
+      if (chosen.length >= PHOTO_PIN.max) break;
+      const known = wikiImageCache.get(item.id);
+      if (known && !known.img) continue;
+      const { lat, lng } = coords.get(item.id);
+      const at = [lng + 360 * Math.round((centerLng - lng) / 360), lat];
+      if (!bounds.contains(at)) continue;
+      const { x, y } = mlMap.project(at);
+      const box = { x1: x - PHOTO_PIN.width / 2, x2: x + PHOTO_PIN.width / 2, y1: y - PHOTO_PIN.height, y2: y };
+      if (box.x1 < 0 || box.y1 < 0 || box.x2 > mapRect.width || box.y2 > mapRect.height) continue;
+      const g = PHOTO_PIN.gap;
+      if (taken.some((t) => boxesOverlap({ x1: box.x1 - g, x2: box.x2 + g, y1: box.y1 - g, y2: box.y2 + g }, t))) continue;
+      taken.push(box);
+      chosen.push({ item, at });
+    }
+    return chosen;
+  }
+
+  function showPhotoPin({ item, at }, src) {
+    const badge = state.rankMode !== "all" || state.sortMode === "rank" ? `#${item._displayRank}` : "";
+    const existing = photoPins.get(item.id);
+    if (existing) {
+      existing.marker.setLngLat(at);
+      existing.el.querySelector(".photo-pin-badge").textContent = badge;
+      return;
+    }
+    const el = document.createElement("div");
+    el.className = `photo-pin ${item.id === state.selectedId ? "selected" : ""}`;
+    el.style.setProperty("--pin-color", markerColor(item));
+    el.title = `${item.name} (${item.yearDisplay})`;
+    el.innerHTML = `
+      <div class="photo-pin-card">
+        <img src="${escapeHtml(src)}" alt="" draggable="false" />
+        <span class="photo-pin-badge">${badge}</span>
+        <span class="photo-pin-name">${escapeHtml(item.name)}</span>
+      </div>`;
+    el.querySelector("img").addEventListener("error", () => {
+      if (!photoPins.has(item.id)) return;
+      removePhotoPin(item.id);
+      hidePinsUnderPhotos();
+    });
+    el.addEventListener("mouseenter", () => previewLandmark(item.id));
+    el.addEventListener("mouseleave", cancelHoverPreview);
+    el.addEventListener("click", (e) => {
+      e.stopPropagation();
+      selectLandmark(item.id, false);
+    });
+    const marker = new maplibregl.Marker({ element: el, anchor: "bottom", occludedOpacity: 1 }).setLngLat(at).addTo(mlMap);
+    photoPins.set(item.id, { marker, el });
+  }
+
+  async function updatePhotoPins() {
+    clearTimeout(photoTimer);
+    const run = ++photoRun;
+    if (!state.showPhotos || MOBILE_QUERY.matches) {
+      [...photoPins.keys()].forEach(removePhotoPin);
+      hidePinsUnderPhotos();
+      return;
+    }
+    if (!mlMap || !state.styleReady || state.playing) return;
+    if (mlMap.isMoving()) return; // moveend schedules the next run
+
+    // Places without a photo give up their spot, so choose again until the set is settled
+    for (let round = 0; round < 4; round++) {
+      const chosen = choosePhotoPins();
+      const ids = new Set(chosen.map((c) => c.item.id));
+      [...photoPins.keys()].forEach((id) => {
+        if (!ids.has(id)) removePhotoPin(id);
+      });
+      const queue = [];
+      chosen.forEach((c) => {
+        const known = wikiImageCache.get(c.item.id);
+        if (known) showPhotoPin(c, known.img);
+        else queue.push(c);
+      });
+      hidePinsUnderPhotos();
+      if (!queue.length) return;
+
+      let someMissing = false;
+      let refused = false;
+      const worker = async () => {
+        while (queue.length && run === photoRun && !refused) {
+          const c = queue.shift();
+          const res = await resolveWikipediaInfo(c.item);
+          if (run !== photoRun) return;
+          if (res.retry) refused = true;
+          else if (res.img) {
+            showPhotoPin(c, res.img);
+            hidePinsUnderPhotos();
+          } else someMissing = true;
+        }
+      };
+      await Promise.all(Array.from({ length: PHOTO_FETCHES_AT_ONCE }, worker));
+      if (run !== photoRun) return;
+      if (refused) {
+        schedulePhotoPins(30000);
+        return;
+      }
+      if (!someMissing) return;
+    }
   }
 
   function thumbImageHtml(item, badge, extraClass = "") {
@@ -1708,6 +1883,9 @@
   }
 
   async function fetchWikipediaInfo(item) {
+    // Rate limits and outages are not cached, so the photo can still load later
+    const temporaryFailure = { img: null, url: null, extract: null, retry: true };
+    const isTemporary = (res) => res.status === 429 || res.status >= 500;
     let title = null;
     if (item.wikipediaUrl && item.wikipediaUrl.includes("/wiki/") && !item.wikipediaUrl.includes("Special:Search")) {
       title = decodeURIComponent(item.wikipediaUrl.split("/wiki/")[1]).replace(/_/g, " ");
@@ -1727,6 +1905,7 @@
           wikiImageCache.set(item.id, out);
           return out;
         }
+        if (isTemporary(res)) return temporaryFailure;
       }
       const cleanName = item.name.replace(/\s*\([^)]+\)/g, "").trim();
       const q = state.atlas === "vegas" ? `${cleanName} Las Vegas` : `${cleanName} ${item.regionName || ""}`;
@@ -1735,6 +1914,7 @@
           q
         )}&gsrlimit=1&prop=pageimages|info&inprop=url&pithumbsize=640`
       );
+      if (isTemporary(sRes)) return temporaryFailure;
       if (sRes.ok) {
         const sj = await sRes.json();
         const pages = sj.query && sj.query.pages ? Object.values(sj.query.pages) : [];
@@ -1745,7 +1925,9 @@
           return out;
         }
       }
-    } catch (_) {}
+    } catch (_) {
+      return temporaryFailure;
+    }
     const empty = { img: null, url: null, extract: null };
     wikiImageCache.set(item.id, empty);
     return empty;
@@ -1901,6 +2083,7 @@
   }
 
   function updateSelectionVisualsOnly() {
+    photoPins.forEach((pin, id) => pin.el.classList.toggle("selected", id === state.selectedId));
     landmarkListEl.querySelectorAll(".landmark-item").forEach((el) => {
       el.classList.toggle("selected", el.dataset.id === state.selectedId);
     });
@@ -1933,7 +2116,9 @@
     const visible = getFilteredLandmarks();
     renderLandmarkList(visible);
     renderThumbStrip(visible);
+    prunePhotoPins(visible);
     renderMapMarkers(visible);
+    schedulePhotoPins();
     renderEraChips();
     renderTimelineTicksAndDots();
     renderTimelineHeader();
@@ -1947,6 +2132,7 @@
       clearInterval(state.playTimer);
       state.playTimer = null;
     }
+    if (!shouldPlay) schedulePhotoPins();
     if (shouldPlay) {
       if (!state.timeMachine || state.sliderPos >= 1000) {
         state.timeMachine = true;
@@ -2236,6 +2422,13 @@
     bordersBtn.classList.toggle("is-active", state.showBorders);
     updateBordersAndOverlays();
     savePrefs();
+  });
+
+  photosBtn.addEventListener("click", () => {
+    state.showPhotos = !state.showPhotos;
+    photosBtn.classList.toggle("is-active", state.showPhotos);
+    savePrefs();
+    updatePhotoPins();
   });
 
   labelsBtn.addEventListener("click", () => {
@@ -2556,7 +2749,7 @@
     if (thumbCountLabel) {
       thumbCountLabel.textContent =
         visible.length > slice.length
-          ? `Showing ${slice.length} of ${visible.length.toLocaleString()}`
+          ? `${slice.length} of ${visible.length.toLocaleString()}`
           : `${visible.length.toLocaleString()} site${visible.length === 1 ? "" : "s"}`;
     }
 
@@ -2750,6 +2943,7 @@
     bottomDockEl.parentElement.style.setProperty("--dock-h", `${bottomDockEl.offsetHeight}px`);
   }).observe(bottomDockEl);
 
+  mouseHintEl.classList.toggle("hidden", state.hintSeen);
   applyTheme(state.theme);
   applySidebar();
   applyThumbSize(state.thumbHeight);
