@@ -135,15 +135,9 @@ html, body {
 
 /* Desktop: collapsed sidebar hands the full width to the map */
 .app-shell.sidebar-collapsed { grid-template-columns: minmax(0, 1fr); }
+.app-shell.sidebar-collapsed .atlas-switcher,
 .app-shell.sidebar-collapsed .sidebar { display: none; }
-.app-shell.sidebar-collapsed .map-stage { grid-column: 1; grid-row: 2; }
-.app-shell.sidebar-collapsed .atlas-switcher {
-  grid-template-columns: repeat(4, 112px) 1px 112px;
-  justify-content: center;
-  padding-block: 4px;
-  border-right: none;
-}
-.app-shell.sidebar-collapsed .atlas-tab:not(.active) { background: transparent; border-color: transparent; }
+.app-shell.sidebar-collapsed .map-stage { grid-column: 1; }
 
 .atlas-switcher {
   display: grid;
@@ -1587,14 +1581,20 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   }
 }
 
-/* Tablets held upright: compact tabs, and the dock keeps its tabs at the side */
+/* Tablets held upright: the atlas tabs appear above the open list instead of
+   taking a row from the map, and the dock keeps its tabs at the side */
 @media (min-width: 600px) and (max-width: 900px) and (min-height: 501px) {
   .app-shell .atlas-switcher,
   .app-shell.sidebar-collapsed .atlas-switcher {
     grid-template-columns: repeat(4, 112px) 1px 112px;
     justify-content: center;
     gap: 6px;
+    position: fixed;
+    inset: 0 0 auto 0;
+    z-index: 1001;
+    visibility: hidden;
   }
+  .app-shell.sheet-open .atlas-switcher { visibility: visible; }
   .atlas-tab:not(.active) { background: transparent; border-color: transparent; }
   .detail-card { left: auto; width: 420px; }
 
