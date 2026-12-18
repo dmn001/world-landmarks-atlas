@@ -33,7 +33,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=22" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=23" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -180,6 +180,11 @@
           <button id="themeBtn" class="action-btn" type="button" title="Switch between light and dark mode">
             Light mode
           </button>
+          <div class="text-size" role="group" aria-label="Text size of the list and place details">
+            <button id="textSmallerBtn" class="action-btn" type="button" title="Smaller text in the list and place details" aria-label="Smaller text">−</button>
+            <button id="textSizeBtn" class="action-btn" type="button" title="Back to the normal text size">Text 100%</button>
+            <button id="textLargerBtn" class="action-btn" type="button" title="Larger text in the list and place details" aria-label="Larger text">+</button>
+          </div>
         </div>
       </div>
 
@@ -221,6 +226,7 @@
           <option value="20">20 s</option>
         </select>
         <button id="tourStopBtn" type="button" title="End the tour (Esc)" aria-label="End the tour">×</button>
+        <span class="tour-progress" aria-hidden="true"><span id="tourProgress"></span></span>
       </div>
 
       <!-- Selected Landmark Detail Card -->
@@ -284,6 +290,6 @@
     </main>
   </div>
 
-  <script src="{{ url_for('static', filename='app.js') }}?v=28"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=29"></script>
 </body>
 </html>

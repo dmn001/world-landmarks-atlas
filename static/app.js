@@ -67,6 +67,7 @@
     rankMode: VALID_RANK_MODES.includes(saved.rankMode) ? saved.rankMode : "all",
     sortMode: saved.sortMode === "rank" ? "rank" : "chrono",
     viewOnly: Boolean(saved.viewOnly),
+    textSize: saved.textSize >= 80 && saved.textSize <= 160 ? saved.textSize : 100, // percent
     tourStay: [3, 6, 10, 20].includes(saved.tourStay) ? saved.tourStay : 6, // seconds at each tour stop
     extras: [], // lesser places loaded for the area on screen
     viewIds: null, // ids on screen while viewOnly is on; null means no restriction
@@ -188,6 +189,7 @@
         rankMode: state.rankMode,
         sortMode: state.sortMode,
         viewOnly: state.viewOnly,
+        textSize: state.textSize,
         tourStay: state.tourStay,
         dockTab: state.dockTab,
         thumbHeight: state.thumbHeight,
@@ -3130,7 +3132,8 @@
 
   /* ---------------- GUIDED TOUR ---------------- */
 
-  // Each stop first pulls back to the whole country, so it is clear where the place is, then eases in.
+  // Each stop first pulls back to the whole country (the state in the US, the county in the UK), so it
+  // is clear where the place is, then eases in.
   const TOUR_OUT_MS = 2400;
   const TOUR_HOLD_MS = 900;
   const TOUR_IN_MS = 4200;
@@ -3142,6 +3145,7 @@
   const tourPauseBtn = document.getElementById("tourPauseBtn");
   const tourStaySelect = document.getElementById("tourStay");
   let tourPaused = false;
+  let tourProgress = null; // fills while the map rests at a place; when full, the tour moves on
   let tourRun = 0; // any change of stop, pause or end makes the older run stop
 
   function renderTourBar() {
@@ -3159,6 +3163,7 @@
   function cancelTourStep() {
     tourRun += 1;
     clearTimeout(tourTimer);
+    tourProgress?.cancel();
   }
 
   function stopTour() {
@@ -3192,17 +3197,51 @@
     return new Promise((resolve) => mlMap.once("moveend", resolve));
   }
 
-  // Camera showing the whole country around a place. Only the piece of land it stands on is measured:
-  // a frame around all of France would have to reach South America.
-  async function countryCamera(item) {
-    if (state.atlas === "vegas") return fitCamera({ ...state.region.camera, zoom: 13 }); // the whole Strip
+  const outerRings = ({ geometry: { type, coordinates } }) =>
+    (type === "Polygon" ? [coordinates] : coordinates).map(([outer]) => outer);
+
+  // The state or county a place stands in, or the nearest one within a degree: the outlines are
+  // simplified, so places on the shore can fall just outside
+  function partAt({ lng, lat }, parts) {
+    const inside = parts.find((f) => outerRings(f).some((ring) => pointInRing([lng, lat], ring)));
+    if (inside) return inside;
+    let nearest = null;
+    let best = 1;
+    parts.forEach((f) => outerRings(f).flat().forEach(([x, y]) => {
+      const away = Math.hypot((x - lng) * Math.cos((lat * Math.PI) / 180), y - lat);
+      if (away < best) [nearest, best] = [f, away];
+    }));
+    return nearest;
+  }
+
+  // Outline to show around a place: its US state or UK county, otherwise its country
+  async function tourOutline(item) {
+    // The world atlas knows only countries, so a tour of the US or UK there finds the outline by position
+    const home = HOME_COUNTRY[state.atlas]
+      ? state.atlas
+      : Object.keys(HOME_COUNTRY).find((atlas) => HOME_COUNTRY[atlas] === state.region.slug);
+    if (home) {
+      await ensureAtlasBordersLoaded(home);
+      const parts = state.bordersByAtlas.get(home)?.features || [];
+      const part = home === state.atlas ? parts.find((f) => f.properties.slug === item.regionSlug) : partAt(item, parts);
+      if (part) return { feature: part, isPart: true };
+    }
     await ensureAtlasBordersLoaded("world");
-    const borders = state.bordersByAtlas.get("world");
     const slug = HOME_COUNTRY[state.atlas] || item.regionSlug;
-    const feature = borders && (borders.features || []).find((f) => f.properties.slug === slug);
-    if (!feature) return null;
-    const { type, coordinates } = feature.geometry;
-    const pieces = (type === "Polygon" ? [coordinates] : coordinates).map(([outer]) => {
+    const feature = (state.bordersByAtlas.get("world")?.features || []).find((f) => f.properties.slug === slug);
+    return feature ? { feature, isPart: false } : null;
+  }
+
+  // Camera showing the surroundings of a place. Of a country, only the piece of land it stands on is
+  // measured: a frame around all of France would have to reach South America.
+  async function overviewCamera(item) {
+    if (state.atlas === "vegas") {
+      return { ...fitCamera({ ...state.region.camera, zoom: 13 }), maxZoom: 14 }; // the whole Strip
+    }
+    const outline = await tourOutline(item);
+    if (!outline) return null;
+    const rings = outerRings(outline.feature);
+    const pieces = (outline.isPart ? [rings.flat()] : rings).map((outer) => {
       const lngs = outer.map((pt) => pt[0]);
       const lats = outer.map((pt) => pt[1]);
       const box = [Math.min(...lngs), Math.min(...lats), Math.max(...lngs), Math.max(...lats)];
@@ -3226,7 +3265,9 @@
       left: cardBelow ? 24 : 60,
       right: cardBelow ? 24 : Math.min(380, w * 0.4),
     };
-    return mlMap.cameraForBounds(bounds, { padding, bearing: 0 }) || null;
+    const camera = mlMap.cameraForBounds(bounds, { padding, bearing: 0 });
+    // Small countries, islands and city counties still need some surroundings to be recognisable
+    return camera ? { ...camera, maxZoom: outline.isPart ? 9 : 7.5 } : null;
   }
 
   async function showTourStop() {
@@ -3239,12 +3280,11 @@
     selectLandmark(item.id, false, true);
 
     const base = TOUR_ZOOM[state.atlas];
-    const overview = await countryCamera(item).catch(() => null);
+    const overview = await overviewCamera(item).catch(() => null);
     if (!current()) return;
     const closeUp = overview ? Math.max(base, Math.min(13, overview.zoom + 2)) : base;
     if (overview) {
-      // Small countries and islands still need some surroundings to be recognisable
-      const zoom = Math.max(1.6, Math.min(overview.zoom, closeUp - 2, 7.5 + (state.atlas === "vegas" ? 7 : 0)));
+      const zoom = Math.max(1.6, Math.min(overview.zoom, closeUp - 2, overview.maxZoom));
       // When the frame was widened, or is a lone islet, centre it on the place
       const center = zoom < overview.zoom - 0.5 ? [item.lng, item.lat] : overview.center;
       await flyOnTour(item, { center, zoom, pitch: 0, bearing: 0, duration: TOUR_OUT_MS, curve: 1.2 });
@@ -3261,7 +3301,12 @@
       curve: 1.2,
     });
     if (!current()) return;
-    await waitForTour(state.tourStay * 1000);
+    const stay = state.tourStay * 1000;
+    tourProgress = document.getElementById("tourProgress").animate(
+      [{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }],
+      { duration: stay }
+    );
+    await waitForTour(stay);
     if (!current()) return;
     if (tourIdx + 1 < tourStops.length) {
       tourIdx += 1;
@@ -3536,6 +3581,22 @@
     mapOptionsBtn.classList.toggle("is-active", open);
     mapOptionsBtn.setAttribute("aria-expanded", String(open));
   }
+
+  // Text size of the list and the place card
+  function setTextSize(percent) {
+    state.textSize = Math.min(160, Math.max(80, percent));
+    document.documentElement.style.setProperty("--text-scale", state.textSize / 100);
+    document.getElementById("textSizeBtn").textContent = `Text ${state.textSize}%`;
+    document.getElementById("textSmallerBtn").disabled = state.textSize <= 80;
+    document.getElementById("textLargerBtn").disabled = state.textSize >= 160;
+  }
+  [["textSmallerBtn", -10], ["textSizeBtn", 0], ["textLargerBtn", 10]].forEach(([id, step]) => {
+    document.getElementById(id).addEventListener("click", () => {
+      setTextSize(step ? state.textSize + step : 100);
+      savePrefs();
+    });
+  });
+  setTextSize(state.textSize);
 
   function applyTheme(theme) {
     const changed = state.theme !== theme;
