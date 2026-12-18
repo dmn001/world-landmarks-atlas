@@ -70,6 +70,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
+      "themes": [
+        "historic"
+      ],
       "era": "renaissance",
       "lat": 18.0708,
       "lng": -63.0854,
@@ -87,6 +90,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 18.101068,
       "lng": -63.056974,
@@ -104,6 +110,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [],
       "era": "industrial",
       "lat": 18.069363,
       "lng": -63.08411,
@@ -121,6 +128,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 18.075278,
       "lng": -63.06,

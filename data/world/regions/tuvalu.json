@@ -70,6 +70,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": -8.521111,
       "lng": 179.198333,
@@ -87,6 +90,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": -6.2687,
       "lng": 176.3209,
@@ -104,6 +110,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [],
       "era": "modern",
       "lat": -8.5236,
       "lng": 179.1947,
@@ -121,6 +128,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
       "lat": -8.523889,
       "lng": 179.198611,

@@ -58,7 +58,9 @@
     landmarks: [],
     eras: [],
     timelineStops: [],
-    filter: saved.filter || "all",
+    // "natural" was a category pill before the Nature button replaced it
+    filter: saved.filter && saved.filter !== "natural" ? saved.filter : "all",
+    placeGroup: saved.filter === "natural" ? "nature" : saved.placeGroup || "all",
     eraFilter: saved.eraFilter || "all",
     dockTab: saved.dockTab === "timeline" ? "timeline" : "thumbnails",
     thumbHeight: typeof saved.thumbHeight === "number" ? Math.max(52, Math.min(240, saved.thumbHeight)) : 84,
@@ -120,6 +122,7 @@
   const nextRegionBtn = document.getElementById("nextRegionBtn");
   const searchInput = document.getElementById("searchInput");
   const filterPillsEl = document.getElementById("filterPills");
+  const placeGroupsEl = document.getElementById("placeGroups");
   const top3UnitBtn = document.getElementById("top3UnitBtn");
   const timeMachineToggle = document.getElementById("timeMachineToggle");
   const viewOnlyToggle = document.getElementById("viewOnlyToggle");
@@ -179,6 +182,7 @@
         showBorders: state.showBorders,
         showRegionNames: state.showRegionNames,
         filter: state.filter,
+        placeGroup: state.placeGroup,
         eraFilter: state.eraFilter,
         rankMode: state.rankMode,
         sortMode: state.sortMode,
@@ -264,7 +268,7 @@
       if (item.category === "new") return { text: "New", cls: "tag-castle" };
       return { text: "Open", cls: "tag-open" };
     }
-    if (item.status === "ruin") return { text: "Ruin", cls: "tag-ruin" };
+    if (item.status === "ruined") return { text: "Ruin", cls: "tag-ruin" };
     if (item.category === "ancient") return { text: "Ancient", cls: "tag-ancient" };
     if (item.category === "castle") return { text: state.atlas === "us" ? "Fort / Mon." : "Castle", cls: "tag-castle" };
     if (item.category === "estate") return { text: state.atlas === "world" ? "Palace / Sacred" : "Estate", cls: "tag-estate" };
@@ -299,15 +303,16 @@
     } else {
       const castleLabel = state.atlas === "us" ? "Forts & Mon." : "Castles";
       const estateLabel = state.atlas === "world" ? "Palaces & Sacred" : "Estates & Kirks";
-      const pills = [
-        ["all", "All", null],
+      // Nature places are nearly all one category, so there is nothing to narrow down
+      const pills = state.placeGroup === "nature" ? [] : [
         ["castle", castleLabel, "dot-castle"],
         ["ancient", "Ancient", "dot-ancient"],
         ["estate", estateLabel, "dot-estate"],
         ["engineering", "Bridges & Towers", "dot-engineering"],
-        ["natural", "Natural & Modern", "dot-natural"],
+        ["modern", "Modern", "dot-natural"],
         ["ruins", "Ruins", "dot-ruin"],
       ];
+      if (state.filter !== "all" && !pills.some(([k]) => k === state.filter)) state.filter = "all";
       filterPillsEl.innerHTML = pills
         .map(
           ([k, lbl, dot]) =>
@@ -325,15 +330,37 @@
       `;
     }
 
+    placeGroupsEl.classList.toggle("hidden", state.atlas === "vegas");
+    placeGroupsEl.querySelectorAll("button").forEach((b) => {
+      const on = b.dataset.group === state.placeGroup;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-checked", String(on));
+    });
+    filterPillsEl.classList.toggle("hidden", !filterPillsEl.childElementCount);
+
     filterPillsEl.querySelectorAll(".pill").forEach((btn) => {
       btn.addEventListener("click", () => {
-        state.filter = btn.dataset.filter;
+        // Outside Vegas there is no "All" pill: pressing the active one again clears it
+        const clear = state.atlas !== "vegas" && state.filter === btn.dataset.filter;
+        state.filter = clear ? "all" : btn.dataset.filter;
         filterPillsEl.querySelectorAll(".pill").forEach((b) => b.classList.toggle("active", b.dataset.filter === state.filter));
         savePrefs();
         renderAll();
+        refreshExtras();
       });
     });
   }
+
+  placeGroupsEl.querySelectorAll("button").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.placeGroup = btn.dataset.group;
+      state.listLimit = 120;
+      renderAtlasFilterPillsAndLegend();
+      savePrefs();
+      renderAll();
+      refreshExtras();
+    });
+  });
 
   function syncToolbarFromState() {
     document.querySelectorAll(".style-btn").forEach((b) => b.classList.toggle("active", b.dataset.style === state.mapStyle));
@@ -395,7 +422,7 @@
     const cacheKey = `${atlas}/${key}`;
     if (!extraTiles.has(cacheKey)) {
       const regions = new Map(meta.grouped.flatMap((g) => g.items.map((r) => [r.slug, { name: r.name, group: g.group }])));
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=9`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=10`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -451,7 +478,7 @@
       const at = maplibregl.MercatorCoordinate.fromLngLat([item.lng, item.lat]);
       return `${Math.floor(at.x * perWorld)}_${Math.floor(at.y * perWorld)}`;
     };
-    const taken = new Set(state.landmarks.map(square));
+    const taken = new Set(state.landmarks.filter(matchesPlaceFilters).map(square));
     return [...extras]
       .sort((a, b) => b.notability - a.notability || (a.id < b.id ? -1 : 1))
       .filter((item) => {
@@ -465,6 +492,7 @@
   function isInRegion(item) {
     const { region } = state;
     if (!region) return false;
+    if (state.viewOnly) return true;
     if (!region.isOverview) return item.regionSlug === region.slug;
     return !region.groupFilter || item.groupName === region.groupFilter;
   }
@@ -477,7 +505,7 @@
     if (state.atlas !== "vegas" && mlMap.getZoom() >= EXTRA_MIN_ZOOM) {
       const tiles = await Promise.all(extraTileKeysInView().map(loadExtraTile));
       if (run !== extraRun || region !== state.region) return;
-      extras = thinOutExtras(tiles.flat().filter(isInRegion));
+      extras = thinOutExtras(tiles.flat().filter((item) => isInRegion(item) && matchesPlaceFilters(item)));
     }
     const old = state.extras;
     if (old.length === extras.length && extras.every((item, i) => item === old[i])) return;
@@ -488,6 +516,41 @@
     prunePhotoPins(onMap);
     renderMapMarkers(onMap);
     schedulePhotoPins();
+  }
+
+  /* "Current view only" lists whatever is on screen, so it works on the whole atlas: the chosen region
+     then only decides where the map goes. */
+  const wholeAtlases = new Map(); // atlas -> Promise of its landmarks, or null if loading failed
+
+  function loadWholeAtlas() {
+    const { atlas, meta } = state;
+    if (atlas === "vegas" || !meta || meta.atlas !== atlas) return Promise.resolve(null);
+    if (!wholeAtlases.has(atlas)) {
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=10`)
+        .then((r) => {
+          if (!r.ok) throw new Error(`HTTP ${r.status}`);
+          return r.json();
+        })
+        .then((doc) => doc.landmarks)
+        .catch((e) => {
+          wholeAtlases.delete(atlas); // try again next time
+          console.warn("Whole atlas load error:", e);
+          return null;
+        });
+      wholeAtlases.set(atlas, promise);
+    }
+    return wholeAtlases.get(atlas);
+  }
+
+  function spansRegions() {
+    return Boolean(state.region && (state.region.isOverview || (state.viewOnly && state.atlas !== "vegas")));
+  }
+
+  function regionTagline() {
+    const { region, atlas, meta, viewOnly } = state;
+    if (!region) return "";
+    if (!viewOnly || atlas === "vegas" || !meta || region.slug === meta.allSlug) return region.tagline;
+    return `Listing everything on screen, in any ${meta.unit}`;
   }
 
   function allPlaces() {
@@ -563,6 +626,13 @@
 
   // The list covers the whole region, so extra places only join it while it follows the map. The map
   // itself always shows them, without a rank number when the list does not include them.
+  // The Historic / Attractions / Nature buttons and the category pills
+  function matchesPlaceFilters(item) {
+    if (state.placeGroup !== "all" && !(item.themes || []).includes(state.placeGroup)) return false;
+    if (state.filter === "all") return true;
+    return state.filter === "ruins" ? item.status === "ruined" : item.category === state.filter;
+  }
+
   function getFilteredLandmarks(wholeRegionForMap = false) {
     const viewIds = state.viewOnly && !wholeRegionForMap ? state.viewIds : null;
     const matches = (item) => {
@@ -573,16 +643,7 @@
         if (state.filter === "new" && item.category !== "new" && item.built < 2020) return false;
         if (state.filter === "landmark" && !item.isLandmark) return false;
       } else {
-        if (state.filter === "ruins" && item.status !== "ruin") return false;
-        if (state.filter === "natural" && item.category !== "natural" && item.category !== "modern") return false;
-        if (
-          state.filter !== "all" &&
-          state.filter !== "ruins" &&
-          state.filter !== "natural" &&
-          item.category !== state.filter
-        ) {
-          return false;
-        }
+        if (!matchesPlaceFilters(item)) return false;
       }
 
       if (state.eraFilter !== "all" && item.era !== state.eraFilter) return false;
@@ -612,7 +673,9 @@
 
       return true;
     };
-    const base = (state.viewOnly ? allPlaces() : state.landmarks).filter(matches);
+    // While the map flies to a region there is no view yet, so list that region
+    const flying = state.viewOnly && !state.viewIds && !wholeRegionForMap;
+    const base = (flying ? state.region.landmarks : state.viewOnly ? allPlaces() : state.landmarks).filter(matches);
 
     // Rank by notability (Wikipedia sitelinks)
     const byRank = [...base].sort((a, b) => (b.notability || 0) - (a.notability || 0) || a.built - b.built);
@@ -1233,6 +1296,7 @@
       dragPan: false, // mouse drags use setupCustomMouseControls; touch turns this on below
       dragRotate: false,
       boxZoom: false,
+      keyboard: false, // see setupKeyboard
     });
 
     mlMap.addControl(new maplibregl.NavigationControl({ visualizePitch: false, showZoom: true, showCompass: false }), "top-left");
@@ -1268,6 +1332,7 @@
       savePrefs();
     });
     mlMap.on("moveend", (e) => {
+      if (keyPanning) return; // one per frame; the last one comes when the glide ends
       savePrefs();
       // A resize also ends in moveend, but the user has not moved the map
       if (!mapResizing) viewHeld = Boolean(e.keepView);
@@ -1429,6 +1494,93 @@
     window.addEventListener("blur", endDrag);
   }
 
+  /* Hold an arrow key to glide over the map; with Shift it turns and tilts instead. */
+  const ARROWS = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] };
+  const GLIDE_PX_PER_S = 750;
+  const GLIDE_EASE_S = 0.12; // time to get near full speed, and to come to rest
+  const arrowsHeld = new Set();
+  let keyPanning = false;
+
+  function startGlide() {
+    if (keyPanning || !mlMap) return;
+    stopTour();
+    if (state.orbiting) setOrbiting(false);
+    mlMap.stop();
+    keyPanning = true;
+    let last = performance.now();
+    let vx = 0, vy = 0;
+    let turning = false;
+    const frame = (now) => {
+      const dt = Math.min(0.25, Math.max(0, (now - last) / 1000)); // after a long stall, do not leap
+      last = now;
+      let tx = 0, ty = 0;
+      arrowsHeld.forEach((key) => {
+        tx += ARROWS[key][0];
+        ty += ARROWS[key][1];
+      });
+      const length = Math.hypot(tx, ty) || 1;
+      const blend = 1 - Math.exp(-dt / GLIDE_EASE_S);
+      vx += (tx / length - vx) * blend;
+      vy += (ty / length - vy) * blend;
+      if (arrowsHeld.size) turning = shiftHeld;
+      const done = !arrowsHeld.size && Math.hypot(vx, vy) < 0.02;
+      if (done) keyPanning = false; // let the final moveend through
+      if (turning) {
+        mlMap.jumpTo({
+          bearing: mlMap.getBearing() + vx * 90 * dt,
+          pitch: Math.max(0, Math.min(75, mlMap.getPitch() - vy * 60 * dt)),
+        });
+      } else {
+        mlMap.panBy([vx * GLIDE_PX_PER_S * dt, vy * GLIDE_PX_PER_S * dt], { animate: false });
+      }
+      if (!done) {
+        requestAnimationFrame(frame);
+      } else if (turning) {
+        state.is3D = mlMap.getPitch() > 15;
+        update3DButton();
+      }
+    };
+    requestAnimationFrame(frame);
+  }
+
+  let shiftHeld = false;
+
+  function setupKeyboard() {
+    const typing = (el) => el.closest && el.closest('input:not([type="checkbox"]), select, textarea, [contenteditable="true"]');
+    document.addEventListener("keydown", (e) => {
+      shiftHeld = e.shiftKey;
+      if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || typing(e.target)) return;
+      if (ARROWS[e.key]) {
+        e.preventDefault();
+        arrowsHeld.add(e.key);
+        startGlide();
+        return;
+      }
+      if (e.repeat && e.key !== "+" && e.key !== "=" && e.key !== "-") return;
+      const actions = {
+        "+": () => mlMap && mlMap.zoomIn(),
+        "=": () => mlMap && mlMap.zoomIn(),
+        "-": () => mlMap && mlMap.zoomOut(),
+        "/": () => {
+          setSidebarOpen(true);
+          searchInput.focus();
+        },
+        v: () => setViewOnly(!state.viewOnly),
+        l: () => sidebarToggleBtn.click(),
+        n: () => northBtn.click(),
+      };
+      const action = actions[e.key.toLowerCase()];
+      if (!action) return;
+      e.preventDefault();
+      action();
+    });
+    document.addEventListener("keyup", (e) => {
+      shiftHeld = e.shiftKey;
+      arrowsHeld.delete(e.key);
+    });
+    window.addEventListener("blur", () => arrowsHeld.clear()); // keyup would go to the other window
+  }
+
   function updateNorthCompass(bearing) {
     northNeedle.style.transform = `rotate(${-bearing}deg)`;
     const deg = ((Math.round(bearing) % 360) + 360) % 360;
@@ -1439,8 +1591,8 @@
     toggle3dBtn.textContent = state.is3D ? "3D View" : "2D View";
     toggle3dBtn.classList.toggle("is-active", state.is3D);
     mouseHintEl.textContent = state.is3D
-      ? "3D Mode · Drag: Rotate & Orbit · Right-drag or Shift+drag: Pan · Scroll: Zoom"
-      : "2D Mode · Drag: Pan (Google Maps style) · Scroll: Zoom";
+      ? "3D Mode · Drag: Rotate & Orbit · Right-drag, Shift+drag or Arrow keys: Pan · Scroll: Zoom"
+      : "2D Mode · Drag or Arrow keys: Pan · Scroll: Zoom";
   }
 
   function setOrbiting(shouldOrbit) {
@@ -2035,7 +2187,7 @@
           const tag = tagInfo(item);
           const selectedCls = item.id === state.selectedId ? "selected" : "";
           const sub =
-            state.region && state.region.isOverview && item.regionName
+            spansRegions() && item.regionName
               ? `${item.yearDisplay} · ${item.regionName}`
               : item.yearDisplay;
           return `
@@ -2158,7 +2310,7 @@
       const era = state.eraFilter !== "all" ? state.eras.find((e) => e.id === state.eraFilter) : null;
       eraLabel.textContent = era
         ? `${era.name} · ${era.summary}`
-        : `${state.region ? state.region.tagline : ""} · Drag slider or enable Time Machine`;
+        : `${regionTagline()} · Drag slider or enable Time Machine`;
     }
   }
 
@@ -2238,7 +2390,7 @@
         state.atlas === "vegas" ? `${item.name.replace(/\s*\([^)]+\)/g, "")} Las Vegas` : item.name
       )}`;
     const googleUrl = `https://www.google.com/search?q=${encodeURIComponent(`${item.name} ${regName}`)}`;
-    const showRegionJump = Boolean(state.atlas !== "vegas" && state.region && state.region.isOverview && item.regionSlug);
+    const showRegionJump = Boolean(state.atlas !== "vegas" && spansRegions() && item.regionSlug);
     const rankLabel = item._viewRank && state.viewOnly
       ? `#${item._viewRank} in this view`
       : item._unitRank
@@ -2495,6 +2647,7 @@
     state.atlas = atlas;
     if (atlasChanged && !isInitialLoad) {
       state.filter = "all";
+      state.placeGroup = "all";
       state.eraFilter = "all";
       state.selectedId = null;
       state.search = "";
@@ -2502,7 +2655,7 @@
     }
 
     const [meta] = await Promise.all([
-      fetch(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=9`).then((r) => r.json()),
+      fetch(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=10`).then((r) => r.json()),
       ensureAtlasBordersLoaded(atlas),
     ]);
     if (seq !== navSeq) return;
@@ -2550,12 +2703,13 @@
   async function loadRegion(slug, opts = {}) {
     const seq = ++navSeq;
     const isInitialLoad = Boolean(opts.isInitialLoad);
-    const data = await fetch(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=9`).then((r) =>
+    const data = await fetch(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=10`).then((r) =>
       r.json()
     );
+    const whole = state.viewOnly ? await loadWholeAtlas() : null;
     if (seq !== navSeq) return;
     state.region = data;
-    state.landmarks = data.landmarks || [];
+    state.landmarks = (state.viewOnly && whole) || data.landmarks || [];
     state.extras = [];
     state.eras = data.eras || [];
     state.listLimit = 120;
@@ -2569,7 +2723,7 @@
 
     if (state.atlas !== "vegas") regionSelect.value = data.slug;
     regionTitleEl.textContent = data.name;
-    regionTaglineEl.textContent = data.tagline;
+    regionTaglineEl.textContent = regionTagline();
     allAtlasBtn.classList.toggle("is-active", Boolean(state.meta && data.slug === state.meta.allSlug && state.atlas !== "vegas"));
     document.title = `${data.name} — 3D World Landmarks Atlas`;
     updateAtlasTabsUI();
@@ -2675,14 +2829,25 @@
     renderAll();
   });
 
-  function setViewOnly(on) {
+  async function setViewOnly(on) {
     viewHeld = false;
     state.viewOnly = on;
     viewOnlyToggle.checked = on;
+    const region = state.region;
+    if (on) {
+      const whole = await loadWholeAtlas();
+      if (!state.viewOnly || region !== state.region) return; // switched off or moved on meanwhile
+      if (whole) state.landmarks = whole;
+    } else if (region) {
+      state.landmarks = region.landmarks || [];
+      state.extras = [];
+    }
+    regionTaglineEl.textContent = regionTagline();
     state.viewIds = on && mlMap ? findIdsInView() : null;
     state.listLimit = 120;
     savePrefs();
     renderAll();
+    refreshExtras();
   }
 
   viewOnlyToggle.addEventListener("change", (e) => setViewOnly(e.target.checked));
@@ -2824,7 +2989,7 @@
   function ensureGlobalSearchIndex() {
     if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
     if (!globalSearchPromise) {
-      globalSearchPromise = fetch("/api/atlas/search-index?v=9")
+      globalSearchPromise = fetch("/api/atlas/search-index?v=10")
         .then((r) => r.json())
         .then((rows) => {
           globalSearchIndex = Array.isArray(rows) ? rows : [];
@@ -2883,9 +3048,12 @@
         hideGlobalSearch();
         stopTour();
         searchInput.value = "";
-        state.query = "";
+        // Clear every filter, so that the chosen place is not hidden by one
+        state.search = "";
         state.filter = "all";
-        state.era = "all";
+        state.placeGroup = "all";
+        state.eraFilter = "all";
+        renderAtlasFilterPillsAndLegend();
         if (state.atlas !== targetAtlas) {
           await switchAtlas(targetAtlas, targetSlug, false);
         } else if (!state.region || state.region.slug !== targetSlug) {
@@ -3074,7 +3242,7 @@
         const num = idx + 1;
         const selectedCls = item.id === state.selectedId ? "selected" : "";
         const sub =
-          state.region && state.region.isOverview && item.regionName
+          spansRegions() && item.regionName
             ? `${item.regionName} · ${item.yearDisplay}`
             : item.yearDisplay;
         return `
@@ -3234,7 +3402,9 @@
   });
   document.addEventListener("keydown", (e) => {
     if (e.key !== "Escape") return;
+    const optionsOpen = mapActionsEl.classList.contains("open");
     setOptionsOpen(false);
+    if (!optionsOpen && state.selectedId && e.target !== searchInput) closeDetailBtn.click();
     if (MOBILE_QUERY.matches && state.sheetOpen) setSidebarOpen(false);
   });
   themeBtn.addEventListener("click", () => {
@@ -3258,6 +3428,7 @@
     bottomDockEl.parentElement.style.setProperty("--dock-h", `${bottomDockEl.offsetHeight}px`);
   }).observe(bottomDockEl);
 
+  setupKeyboard();
   mouseHintEl.classList.toggle("hidden", state.hintSeen);
   applyTheme(state.theme);
   applySidebar();

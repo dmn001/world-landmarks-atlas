@@ -33,7 +33,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=20" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=21" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -82,6 +82,12 @@
           <div id="globalSearchResults" class="global-search-results hidden" role="listbox" aria-label="Global search results"></div>
         </div>
 
+        <div id="placeGroups" class="place-groups" role="radiogroup" aria-label="Kind of place">
+          <button type="button" data-group="all" role="radio" aria-checked="true" class="active">All</button>
+          <button type="button" data-group="historic" role="radio" aria-checked="false">Historic</button>
+          <button type="button" data-group="attraction" role="radio" aria-checked="false">Attractions</button>
+          <button type="button" data-group="nature" role="radio" aria-checked="false">Nature</button>
+        </div>
         <div id="filterPills" class="filter-pills" role="tablist" aria-label="Filter category"></div>
 
         <div class="notability-bar">
@@ -100,7 +106,7 @@
             <button class="rank-pill" data-rank="top50" role="radio" aria-checked="false">Top 50</button>
             <button class="rank-pill" data-rank="top100" role="radio" aria-checked="false">Top 100</button>
           </div>
-          <label class="toggle-label view-toggle" title="List and rank only the places on screen. Updates when you move the map.">
+          <label class="toggle-label view-toggle" title="List and rank only the places on screen, in any country. Updates when you move the map. Shortcut: V">
             <input type="checkbox" id="viewOnlyToggle" />
             <span class="toggle-track"></span>
             <span>Current view only</span>
@@ -199,7 +205,7 @@
       </div>
 
       <div id="mouseHint" class="mouse-hint" aria-hidden="true">
-        3D Mode · Drag: Rotate &amp; Orbit · Right-drag or Shift+drag: Pan · Scroll: Zoom
+        3D Mode · Drag: Rotate &amp; Orbit · Right-drag, Shift+drag or Arrow keys: Pan · Scroll: Zoom
       </div>
 
       <!-- Selected Landmark Detail Card -->
@@ -263,6 +269,6 @@
     </main>
   </div>
 
-  <script src="{{ url_for('static', filename='app.js') }}?v=26"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=27"></script>
 </body>
 </html>

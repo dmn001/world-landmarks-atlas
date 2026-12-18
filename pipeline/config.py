@@ -402,12 +402,151 @@ VISITABLE_REMAINS_QIDS = {
     "Q160135",    # Majdanek
     "Q152010",    # Treblinka
     "Q155032",    # Jasenovac
+    # Real ruins that is_intact_building in curate.py would take for a standing castle or temple.
+    "Q186312",    # Masada
+    "Q1361820",   # Kuelap
+    "Q471765",    # Shangdu
+    "Q943637",    # Nicopolis
+    "Q739802",    # Sarmizegetusa Regia
+    "Q1486703",   # Taq-i Kisra
+    "Q1002656",   # Buhen
+    "Q906516",    # Margat
+    "Q622438",    # Domus Aurea
+    "Q101583",    # Thebes
+    "Q420810",    # Acrocorinth
+    "Q115253",    # Takht-e Soleyman
+    "Q2456319",   # Hisham's Palace
+    "Q540964",    # Harlech Castle
+    "Q1010980",   # Belvoir Fortress
+    "Q1255597",   # Rock of Cashel
+    "Q593115",    # Great Mosque of Samarra
+    "Q988400",    # Mangup
+    "Q464904",    # Yinxu
+    "Q929072",    # Sanxingdui
+    "Q1149473",   # Qasr al-Hayr al-Sharqi
+    "Q2063779",   # Wat Chaiwatthanaram
+    "Q788982",    # Bakong
+    "Q1092258",   # Preah Ko
+    "Q430246",    # Ta Keo
+    "Q43951417",  # Daorson
+    "Q281330",    # Servian Wall
+    "Q689454",    # Danevirke
+    "Q1422235",   # Pembroke Castle
+    "Q7461875",   # Shahr-e Gholghola
+    "Q16964645",  # Dokki Gel
+    "Q933214",    # Shalfak
+    "Q926195",    # Kumma
+    "Q2662617",   # Qasr ibn Wardan
 }
 
 # Wikidata gives these places no country, which would otherwise drop them.
 COUNTRY_FALLBACK = {
     "Q219821": "Q34",  # Vasa, Stockholm
 }
+
+# The app's Historic / Attractions / Nature buttons. A place can be in several groups, or in none (an office
+# tower). See `themes_for` in curate.py.
+#
+# Places people visit for a day out.
+ATTRACTION_QIDS = {
+    "Q570116",    # tourist attraction
+    "Q6838244",   # Chinese AAAAA-rated tourist attraction
+    "Q2416723",   # theme park
+    "Q194195",    # amusement park
+    "Q3363974",   # animal theme park (SeaWorld, Chessington)
+    "Q2281788",   # public aquarium
+    "Q43501",     # zoo
+    "Q33506",     # museum
+    "Q207694",    # art museum
+    "Q3196771",   # art museum
+    "Q17431399",  # national museum
+    "Q1970365",   # natural history museum
+    "Q3329412",   # archaeological museum
+    "Q24699794",  # museum building
+    "Q1863818",   # maritime museum
+    "Q2398990",   # technology museum
+    "Q588140",    # science museum
+    "Q17455058",  # music museum
+    "Q667018",    # wax museum
+    "Q16735822",  # history museum
+    "Q3844310",   # national gallery
+    "Q2087181",   # historic house museum
+    "Q575727",    # museum ship
+    "Q130326199", # preserved watercraft
+    "Q483110",    # stadium
+    "Q1049757",   # multi-purpose stadium
+    "Q1154710",   # association football venue
+    "Q27951514",  # indoor arena
+    "Q641226",    # arena
+    "Q589481",    # Olympic stadium
+    "Q926439",    # street circuit
+    "Q2338524",   # motorsport racing track
+    "Q1076486",   # sports venue
+    "Q595452",    # baseball venue
+    "Q153562",    # opera house
+    "Q24354",     # theatre building
+    "Q1060829",   # concert hall
+    "Q1763828",   # multi-purpose hall
+    "Q8719053",   # music venue
+    "Q57660343",  # performing arts building
+    "Q22698",     # park
+    "Q22746",     # urban park
+    "Q167346",    # botanical garden
+    "Q1107656",   # garden
+    "Q2994840",   # flower garden
+    "Q174782",    # square
+    "Q483453",    # fountain
+    "Q21000333",  # shopping street
+    "Q11315",     # shopping center
+    "Q216107",    # department store
+    "Q132510",    # market
+    "Q133215",    # casino
+    "Q875157",    # resort
+    "Q1440300",   # observation tower
+    "Q142031",    # funicular
+    "Q863454",    # pier
+    "Q2232001",   # show cave
+    "Q40080",     # beach
+    "Q1779653",   # colossal statue
+}
+
+# Old by nature, even when Wikidata gives no date or heritage listing.
+HISTORIC_QIDS = {
+    "Q143912",    # triumphal arch
+    "Q170980",    # obelisk
+    "Q82117",     # city gate
+    "Q474",       # aqueduct
+    "Q328468",    # Nazi concentration camp
+    "Q153813",    # extermination camp
+    "Q152081",    # concentration camp
+    "Q575727",    # museum ship
+}
+
+# Never called an attraction, however well known.
+NEVER_ATTRACTION_QIDS = {
+    "Q328468",    # Nazi concentration camp
+    "Q153813",    # extermination camp
+    "Q152081",    # concentration camp
+    "Q39614",     # cemetery
+    "Q5003624",   # memorial
+    "Q40357",     # prison
+    "Q949819",    # ship canal
+    "Q12284",     # canal
+    "Q12323",     # dam
+    "Q3497167",   # gravity dam
+    "Q1244922",   # embankment dam
+    "Q357679",    # arch-gravity dam
+    "Q1355334",   # buttress dam
+    "Q890545",    # arch dam
+    "Q1311958",   # railway tunnel
+    "Q1317590",   # undersea tunnel
+    "Q3174082",   # base tunnel
+}
+
+# Estates, engineering works and modern buildings from before this year count as historic.
+HISTORIC_BEFORE_YEAR = 1900
+# Anything man-made scoring this much is a destination in itself (Colosseum, Golden Gate Bridge).
+FAMOUS_ATTRACTION_SCORE = 70.0
 
 # P1435 (heritage designation) score boosts.
 HERITAGE_BOOSTS = {

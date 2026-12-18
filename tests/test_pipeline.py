@@ -12,6 +12,8 @@ from pipeline.curate import (
     is_institution_or_transport,
     is_ordinary_settlement,
     map_category,
+    themes_for,
+    is_intact_building,
 )
 from pipeline.export_atlas import export_atlas
 from pipeline.fill_coordinates import fill_coordinates, parse_coordinates
@@ -240,6 +242,30 @@ class TestOfflinePipeline(unittest.TestCase):
             ],
         }}
         self.assertEqual(parse_coordinates(data, ["Old Name", "Crater", "Nowhere"]), {"Old Name": (1.0, 2.0)})
+
+    def test_archaeological_site_status_alone_does_not_ruin_a_castle(self):
+        self.assertTrue(is_intact_building(["Q839954", "Q23413"], "castle in central London"))
+        self.assertFalse(is_intact_building(["Q839954", "Q23413"], "ruined castle"))
+        self.assertFalse(is_intact_building(["Q839954", "Q109607", "Q23413"], "castle"))
+        self.assertFalse(is_intact_building(["Q839954"], "ancient city"))
+
+    def test_themes_for_the_filter_buttons(self):
+        cases = {
+            "theme park": (("modern", ["Q194195"], [], 1980, False, 40), ["attraction"]),
+            "Colosseum": (("ancient", ["Q7362268"], ["Q9259"], 80, True, 200), ["historic", "attraction"]),
+            "mountain": (("natural", ["Q8502"], [], None, False, 150), ["nature"]),
+            "listed national park": (("natural", ["Q46169"], ["Q9259"], 1872, False, 150), ["nature"]),
+            "show cave": (("natural", ["Q35509", "Q2232001"], [], None, False, 40), ["attraction", "nature"]),
+            "office tower": (("engineering", ["Q11303"], [], 1998, False, 35), []),
+            "famous tower": (("engineering", ["Q11303"], [], 2010, False, 120), ["attraction"]),
+            "old museum": (("modern", ["Q33506"], [], 1753, False, 50), ["historic", "attraction"]),
+            "modern mosque": (("estate", ["Q32815"], [], 1995, False, 35), []),
+            "undated church": (("estate", ["Q16970"], [], None, False, 35), ["historic"]),
+            "concentration camp": (("modern", ["Q328468", "Q33506"], ["Q9259"], 1940, True, 150), ["historic"]),
+        }
+        for name, (args, expected) in cases.items():
+            with self.subTest(name):
+                self.assertEqual(themes_for(*args), expected)
 
     def test_misleading_demolition_dates_do_not_hide_famous_places(self):
         dump = self.root / "p576.json"

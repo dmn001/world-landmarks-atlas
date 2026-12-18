@@ -19,6 +19,7 @@ from dataclasses import asdict, dataclass
 from pathlib import Path
 
 from .config import (
+    ATTRACTION_QIDS,
     BROAD_TYPE_MATCHES,
     CATEGORY_PRIORITY,
     COUNTRY_FALLBACK,
@@ -26,9 +27,14 @@ from .config import (
     DEDUP_PROTECTED_SITELINKS,
     DEFAULT_DEDUP_METERS,
     DEFAULT_HERITAGE_BOOST,
+    FAMOUS_ATTRACTION_SCORE,
     HERITAGE_BOOSTS,
+    HISTORIC_BEFORE_YEAR,
+    HISTORIC_QIDS,
+    NEVER_ATTRACTION_QIDS,
     NOT_LANDMARK_QIDS,
     P31_CATEGORY_MAP,
+    RUIN_OR_ARCHAEOLOGICAL_QIDS,
     SETTLEMENT_QIDS,
     STANDING_DESPITE_P576,
     VISITABLE_REMAINS_QIDS,
@@ -59,6 +65,7 @@ class CuratedLandmark:
     pageviews: int
     heritage_boost: float
     score: float
+    themes: list[str]
     rank_in_country: int = 0
     merged_qids: list[str] | None = None
 
@@ -94,6 +101,37 @@ def is_institution_or_transport(p31_qids: list[str], p1435_qids: list[str]) -> b
     if "Q9259" in p1435_qids or not NOT_LANDMARK_QIDS & set(p31_qids):
         return False
     return {q for q in p31_qids if q in P31_CATEGORY_MAP} <= BROAD_TYPE_MATCHES
+
+
+def is_intact_building(p31_qids: list[str], description: str) -> bool:
+    """A castle, palace or religious building whose only sign of ruin is also being an archaeological site."""
+    types = set(p31_qids)
+    if types & RUIN_OR_ARCHAEOLOGICAL_QIDS != {"Q839954"} or "ruin" in description.lower():
+        return False
+    return any(P31_CATEGORY_MAP.get(q) in ("castle", "estate") for q in types)
+
+
+def themes_for(
+    category: str, p31_qids: list[str], p1435_qids: list[str], built: int | None, is_ruin: bool, score: float
+) -> list[str]:
+    """Which of the app's Historic / Attractions / Nature buttons a place belongs to: several, or none."""
+    types = set(p31_qids)
+    natural_types = {q for q in types if P31_CATEGORY_MAP.get(q) == "natural"} - ATTRACTION_QIDS
+    man_made = category != "natural"
+
+    old = built is not None and built < HISTORIC_BEFORE_YEAR
+    historic = (
+        category in ("ancient", "castle")
+        or is_ruin
+        or bool(types & HISTORIC_QIDS)
+        or (man_made and (old or bool(p1435_qids)))
+        or (category == "estate" and built is None)
+    )
+    attraction = not types & NEVER_ATTRACTION_QIDS and (
+        bool(types & ATTRACTION_QIDS) or (man_made and score >= FAMOUS_ATTRACTION_SCORE)
+    )
+    flags = {"historic": historic, "attraction": attraction, "nature": bool(natural_types)}
+    return [theme for theme, matches in flags.items() if matches]
 
 
 def wikipedia_url(enwiki_title: str) -> str:
@@ -260,6 +298,8 @@ def curate_from_db(
             demolished = None
         is_ruin = bool(is_ruin_int) or qid in VISITABLE_REMAINS_QIDS
         is_demolished = demolished is not None
+        if not is_demolished and qid not in VISITABLE_REMAINS_QIDS and is_intact_building(p31_list, desc):
+            is_ruin = False  # e.g. Tower of London
 
         # Travel / discovery mode filters out non-ruin demolished items (P576)
         if mode == "travel" and is_demolished and not is_ruin:
@@ -294,6 +334,7 @@ def curate_from_db(
                 pageviews=views,
                 heritage_boost=heritage_boost,
                 score=score,
+                themes=themes_for(category, p31_list, p1435_list, inception, is_ruin, score),
             )
         )
 

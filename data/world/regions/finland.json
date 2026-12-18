@@ -70,6 +70,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "medieval",
       "lat": 61.003513,
       "lng": 24.459819,
@@ -87,6 +91,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "medieval",
       "lat": 60.435282,
       "lng": 22.227639,
@@ -104,6 +112,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "medieval",
       "lat": 60.452461,
       "lng": 22.278529,
@@ -121,6 +132,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
+      "themes": [
+        "historic"
+      ],
       "era": "medieval",
       "lat": 59.991667,
       "lng": 23.651111,
@@ -138,6 +152,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "medieval",
       "lat": 61.863713,
       "lng": 28.901238,
@@ -155,6 +173,9 @@
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
+      "themes": [
+        "historic"
+      ],
       "era": "renaissance",
       "lat": 64.229143,
       "lng": 27.732859,
@@ -172,6 +193,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "renaissance",
       "lat": 60.143611,
       "lng": 24.984444,
@@ -189,6 +214,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "renaissance",
       "lat": 62.250137,
       "lng": 25.183945,
@@ -206,6 +235,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "renaissance",
       "lat": 65.014651,
       "lng": 25.47577,
@@ -223,6 +255,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 60.168361,
       "lng": 24.95632,
@@ -240,6 +275,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "industrial",
       "lat": 60.170388,
       "lng": 24.952124,
@@ -257,6 +296,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "industrial",
       "lat": 60.167379,
       "lng": 24.943699,
@@ -274,6 +317,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 60.169444,
       "lng": 24.917778,
@@ -291,6 +337,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "industrial",
       "lat": 60.1675,
       "lng": 24.947778,
@@ -308,6 +358,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 61.912778,
       "lng": 29.285,
@@ -325,6 +378,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 60.16898,
       "lng": 24.948771,
@@ -342,6 +398,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
+      "themes": [],
       "era": "industrial",
       "lat": 59.806111,
       "lng": 24.818056,
@@ -359,6 +416,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [],
       "era": "industrial",
       "lat": 60.168889,
       "lng": 24.94,
@@ -376,6 +434,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "industrial",
       "lat": 60.473056,
       "lng": 22.004722,
@@ -393,6 +454,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "industrial",
       "lat": 61.128269,
       "lng": 21.513215,
@@ -410,6 +475,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 60.992592,
       "lng": 28.489953,
@@ -427,6 +495,9 @@
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 61.117674,
       "lng": 21.775169,
@@ -444,6 +515,9 @@
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 68.938778,
       "lng": 27.292306,
@@ -461,6 +535,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "industrial",
       "lat": 61.061992,
       "lng": 26.640016,
@@ -478,6 +556,10 @@
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
+      "themes": [
+        "historic",
+        "nature"
+      ],
       "era": "industrial",
       "lat": 62.302882,
       "lng": 21.660866,
@@ -495,6 +577,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 60.159194,
       "lng": 24.95432,
@@ -512,6 +597,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 60.168333,
       "lng": 24.96,
@@ -529,6 +617,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 60.184629,
       "lng": 24.905811,
@@ -546,6 +637,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 60.161806,
       "lng": 24.944722,
@@ -563,6 +657,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "industrial",
       "lat": 60.170085,
       "lng": 24.943979,
@@ -580,6 +678,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "industrial",
       "lat": 60.175,
       "lng": 24.984167,
@@ -597,6 +699,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "industrial",
       "lat": 60.163127,
       "lng": 24.947822,
@@ -614,6 +720,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 61.5025,
       "lng": 23.769722,
@@ -631,6 +740,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "industrial",
       "lat": 60.454514,
       "lng": 25.08639,
@@ -648,6 +761,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "industrial",
       "lat": 60.181333,
       "lng": 24.519745,
@@ -665,6 +782,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "industrial",
       "lat": 60.189476,
       "lng": 24.8831,
@@ -682,6 +803,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 60.167562,
       "lng": 24.928492,
@@ -699,6 +823,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "industrial",
       "lat": 59.723436,
       "lng": 22.499276,
@@ -716,6 +844,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "industrial",
       "lat": 60.167576,
       "lng": 24.9515,
@@ -733,6 +864,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "industrial",
       "lat": 60.171048,
       "lng": 24.941449,
@@ -750,6 +885,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "industrial",
       "lat": 60.174979,
       "lng": 24.931561,
@@ -767,6 +906,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 60.184228,
       "lng": 24.949334,
@@ -784,6 +926,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 60.467647,
       "lng": 21.999107,
@@ -801,6 +946,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 60.172598,
       "lng": 24.933001,
@@ -818,6 +966,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "industrial",
       "lat": 60.142544,
       "lng": 24.989664,
@@ -835,6 +987,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "industrial",
       "lat": 60.186894,
       "lng": 24.926062,
@@ -852,6 +1008,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "industrial",
       "lat": 62.884444,
       "lng": 27.670833,
@@ -869,6 +1028,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "attraction"
+      ],
       "era": "industrial",
       "lat": 61.597452,
       "lng": 21.874508,
@@ -886,6 +1048,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 66.397816,
       "lng": 23.725325,
@@ -903,6 +1068,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 62.816667,
       "lng": 27.783333,
@@ -920,6 +1088,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 62.183333,
       "lng": 24.683333,
@@ -937,6 +1108,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 63.094444,
       "lng": 29.808611,
@@ -954,6 +1128,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 60.256389,
       "lng": 24.666667,
@@ -971,6 +1148,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 68.959651,
       "lng": 27.601707,
@@ -988,6 +1168,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 62.933333,
       "lng": 26.033333,
@@ -1005,6 +1188,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
       "lat": 60.188333,
       "lng": 24.940278,
@@ -1022,6 +1208,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 61.566667,
       "lng": 23.766667,
@@ -1039,6 +1228,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 64.333333,
       "lng": 27.25,
@@ -1056,6 +1248,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 63.250979,
       "lng": 29.699375,
@@ -1073,6 +1268,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 61.483333,
       "lng": 23.666667,
@@ -1090,6 +1288,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 61.508119,
       "lng": 25.379106,
@@ -1107,6 +1308,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 61.25,
       "lng": 28.25,
@@ -1124,6 +1328,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "modern",
       "lat": 62.14025,
       "lng": 25.769167,
@@ -1141,6 +1348,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 61.082778,
       "lng": 25.538333,
@@ -1158,6 +1368,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 68.61185,
       "lng": 25.87152,
@@ -1175,6 +1388,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 62.110556,
       "lng": 28.509444,
@@ -1192,6 +1408,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 66.373056,
       "lng": 29.338611,
@@ -1209,6 +1428,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 64.556111,
       "lng": 26.51,
@@ -1226,6 +1448,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "modern",
       "lat": 61.4925,
       "lng": 23.764167,
@@ -1243,6 +1469,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
       "lat": 60.189167,
       "lng": 24.922222,
@@ -1260,6 +1489,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "modern",
       "lat": 60.176057,
       "lng": 24.933465,
@@ -1277,6 +1510,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [],
       "era": "modern",
       "lat": 60.18206,
       "lng": 24.913342,
@@ -1294,6 +1528,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "modern",
       "lat": 60.172985,
       "lng": 24.925238,
@@ -1311,6 +1548,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
       "lat": 61.505278,
       "lng": 23.743889,
@@ -1328,6 +1568,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 62.033333,
       "lng": 23.85,
@@ -1345,6 +1588,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 62.177278,
       "lng": 22.412583,
@@ -1362,6 +1608,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "modern",
       "lat": 60.983056,
       "lng": 25.634167,
@@ -1379,6 +1629,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 63.111389,
       "lng": 30.704444,
@@ -1396,6 +1649,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 66.233333,
       "lng": 28.5,
@@ -1413,6 +1669,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 63.266667,
       "lng": 24.75,
@@ -1430,6 +1689,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 60.0,
       "lng": 22.0,
@@ -1447,6 +1709,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
+      "themes": [
+        "historic"
+      ],
       "era": "modern",
       "lat": 60.277778,
       "lng": 24.894444,
@@ -1464,6 +1729,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 68.33878,
       "lng": 28.34516,
@@ -1481,6 +1749,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
       "lat": 66.54354,
       "lng": 25.846509,
@@ -1498,6 +1769,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
       "lat": 61.495833,
       "lng": 23.781667,
@@ -1515,6 +1789,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
       "lat": 60.456389,
       "lng": 22.186889,
@@ -1532,6 +1809,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "modern",
       "lat": 60.162511,
       "lng": 24.932914,
@@ -1549,6 +1830,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 63.0575,
       "lng": 29.887222,
@@ -1566,6 +1850,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 60.316667,
       "lng": 24.466667,
@@ -1583,6 +1870,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
       "lat": 60.205739,
       "lng": 24.928897,
@@ -1600,6 +1890,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 60.720556,
       "lng": 22.383611,
@@ -1617,6 +1910,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
       "lat": 66.543611,
       "lng": 25.844444,
@@ -1634,6 +1930,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
       "lat": 60.1875,
       "lng": 24.9225,
@@ -1651,6 +1950,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 61.183333,
       "lng": 26.883333,
@@ -1668,6 +1970,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 68.0931,
       "lng": 24.01989,
@@ -1685,6 +1990,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 67.066389,
       "lng": 26.973611,
@@ -1702,6 +2010,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [],
       "era": "modern",
       "lat": 60.16944,
       "lng": 24.93593,
@@ -1719,6 +2028,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
       "lat": 60.171667,
       "lng": 24.936944,
@@ -1736,6 +2048,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [],
       "era": "modern",
       "lat": 60.173824,
       "lng": 24.938064,
@@ -1753,6 +2066,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
       "lat": 61.4936,
       "lng": 23.7739,

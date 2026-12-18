@@ -70,6 +70,9 @@
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
+      "themes": [
+        "historic"
+      ],
       "era": "ancient",
       "lat": 51.665,
       "lng": -3.814,
@@ -87,6 +90,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
+      "themes": [
+        "historic"
+      ],
       "era": "medieval",
       "lat": 51.6204,
       "lng": -3.94111,
@@ -104,6 +110,9 @@
       "ruinedYear": 1539,
       "status": "ruined",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "medieval",
       "lat": 51.660871,
       "lng": -3.826101,
@@ -121,6 +130,9 @@
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
+      "themes": [
+        "historic"
+      ],
       "era": "medieval",
       "lat": 51.576507,
       "lng": -4.102053,
@@ -138,6 +150,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "medieval",
       "lat": 51.6161,
       "lng": -4.23948,
@@ -155,6 +170,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "georgian",
       "lat": 51.5974,
       "lng": -4.00246,
@@ -172,6 +190,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
+      "themes": [
+        "historic"
+      ],
       "era": "georgian",
       "lat": 51.5668,
       "lng": -3.97108,
@@ -189,6 +210,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
+      "themes": [
+        "historic"
+      ],
       "era": "georgian",
       "lat": 51.5628,
       "lng": -3.7254,
@@ -206,6 +230,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.573847,
       "lng": -3.997517,
@@ -223,6 +250,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [],
       "era": "victorian",
       "lat": 51.715,
       "lng": -3.75806,
@@ -240,6 +268,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.622155,
       "lng": -3.928142,
@@ -257,6 +288,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [],
       "era": "victorian",
       "lat": 51.6136,
       "lng": -3.94833,
@@ -274,6 +306,9 @@
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.6254,
       "lng": -3.7979,
@@ -291,6 +326,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "victorian",
       "lat": 51.6626,
       "lng": -3.7869,
@@ -308,6 +346,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.5842,
       "lng": -4.08112,
@@ -323,8 +364,11 @@
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
-      "status": "ruined",
+      "status": "standing",
       "category": "ancient",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.662207,
       "lng": -4.077315,
@@ -342,6 +386,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.6189,
       "lng": -3.93611,
@@ -359,6 +406,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "victorian",
       "lat": 51.5697,
       "lng": -3.98028,
@@ -374,8 +425,11 @@
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
-      "status": "ruined",
+      "status": "standing",
       "category": "ancient",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.6651,
       "lng": -3.80348,
@@ -393,6 +447,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.62,
       "lng": -3.919,
@@ -408,8 +465,11 @@
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
-      "status": "ruined",
+      "status": "standing",
       "category": "ancient",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.5554,
       "lng": -4.16823,
@@ -427,6 +487,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.576995,
       "lng": -4.002707,
@@ -444,6 +507,9 @@
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.5885,
       "lng": -4.11271,
@@ -461,6 +527,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.769121,
       "lng": -3.935545,
@@ -478,6 +547,9 @@
       "ruinedYear": null,
       "status": "ruined",
       "category": "castle",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.575275,
       "lng": -4.170188,
@@ -495,6 +567,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.7246,
       "lng": -3.68298,
@@ -512,6 +587,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
+      "themes": [],
       "era": "victorian",
       "lat": 51.668,
       "lng": -3.588,
@@ -529,6 +605,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.610556,
       "lng": -3.976667,
@@ -546,6 +625,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "victorian",
       "lat": 51.613,
       "lng": -3.9811,
@@ -563,6 +645,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.6131,
       "lng": -3.98833,
@@ -580,6 +665,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.618608,
       "lng": -3.952838,
@@ -597,6 +685,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.7425,
       "lng": -3.6383,
@@ -614,6 +705,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.619,
       "lng": -3.943,
@@ -631,6 +725,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "victorian",
       "lat": 51.616204,
       "lng": -3.942277,
@@ -648,6 +745,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.7328,
       "lng": -3.83129,
@@ -665,6 +765,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "victorian",
       "lat": 51.6178,
       "lng": -3.9381,
@@ -682,6 +785,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "victorian",
       "lat": 51.5903,
       "lng": -3.80222,
@@ -697,8 +803,11 @@
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
-      "status": "ruined",
+      "status": "standing",
       "category": "ancient",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.6128,
       "lng": -4.19928,
@@ -716,6 +825,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.6525,
       "lng": -4.25102,
@@ -733,6 +845,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.615,
       "lng": -3.949,
@@ -750,6 +865,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.6633,
       "lng": -3.92506,
@@ -767,6 +885,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.615,
       "lng": -3.8029,
@@ -784,6 +905,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "victorian",
       "lat": 51.6275,
       "lng": -3.941111,
@@ -801,6 +926,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.632778,
       "lng": -3.943889,
@@ -818,6 +946,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "victorian",
       "lat": 51.618056,
       "lng": -3.947778,
@@ -835,6 +967,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
       "era": "victorian",
       "lat": 51.623889,
       "lng": -3.944444,
@@ -852,6 +988,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "themes": [
+        "historic"
+      ],
       "era": "modern",
       "lat": 51.614,
       "lng": -3.96042,
@@ -869,6 +1008,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
       "lat": 51.5964,
       "lng": -3.82639,
@@ -886,6 +1028,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 51.715919,
       "lng": -3.584969,
@@ -903,6 +1048,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 51.549444,
       "lng": -3.739444,
@@ -920,6 +1068,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 51.5915,
       "lng": -4.21629,
@@ -937,6 +1088,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 51.629167,
       "lng": -3.920278,
@@ -954,6 +1108,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
       "lat": 51.566667,
       "lng": -4.0,
@@ -971,6 +1128,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 51.566667,
       "lng": -3.977222,
@@ -988,6 +1148,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "themes": [
+        "nature"
+      ],
       "era": "modern",
       "lat": 51.565,
       "lng": -4.325278,
@@ -1005,6 +1168,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
       "lat": 51.6217,
       "lng": -3.93861,
@@ -1022,6 +1188,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
       "lat": 51.6422,
       "lng": -3.9351,
@@ -1039,6 +1208,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
       "lat": 51.6125,
       "lng": -3.965556,
@@ -1056,6 +1228,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
       "lat": 51.663469,
       "lng": -3.797161,
@@ -1073,6 +1248,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
       "lat": 51.616389,
       "lng": -3.938611,

@@ -162,6 +162,7 @@ def to_atlas_entry(atlas: str, region_slug: str, region_name: str, nation: str, 
         "ruinedYear": item.demolished,
         "status": item.status,
         "category": item.category,
+        "themes": item.themes,
         "era": era_for_atlas(atlas, yr),
         "lat": item.lat,
         "lng": item.lng,
@@ -176,7 +177,7 @@ def to_atlas_entry(atlas: str, region_slug: str, region_name: str, nation: str, 
 # Fields of an extra place, in the order they are stored in extras.json
 EXTRA_FIELDS = [
     "id", "name", "built", "yearDisplay", "ruinedYear", "status", "category", "era",
-    "lat", "lng", "condition", "wikipediaUrl", "notability", "regionSlug",
+    "lat", "lng", "condition", "wikipediaUrl", "notability", "regionSlug", "themes",
 ]
 
 

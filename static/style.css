@@ -317,6 +317,30 @@ html, body {
 
 .search-box input:focus { border-color: var(--accent); }
 
+.place-groups {
+  display: grid;
+  grid-template-columns: auto repeat(3, 1fr);
+  gap: 2px;
+  margin-bottom: 8px;
+  padding: 2px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--bg-inset);
+}
+.place-groups button {
+  min-height: 28px;
+  padding: 4px 10px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.place-groups button:hover { color: var(--text-main); }
+.place-groups button.active { background: var(--accent-soft); color: var(--accent); }
+
 .filter-pills {
   display: flex;
   gap: 5px;
@@ -408,7 +432,7 @@ html, body {
 
 .rank-pill:hover { color: var(--text-main); border-color: rgba(var(--tint), 0.25); }
 .rank-pill.active { background: var(--accent-soft); color: var(--accent); border-color: var(--border-strong); }
-.rank-pill.hidden { display: none; }
+.rank-pill.hidden, .place-groups.hidden, .filter-pills.hidden { display: none; }
 
 .mode-bar {
   display: flex;
@@ -1503,6 +1527,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
     padding-inline: 15px;
     scrollbar-width: none;
   }
+  .place-groups button { min-height: 38px; font-size: 0.84rem; }
   .pill { flex-shrink: 0; min-height: 36px; padding-inline: 12px; font-size: 0.78rem; }
   .rank-pill { min-height: 36px; font-size: 0.75rem; }
   .sort-chip { min-height: 30px; padding-inline: 11px; font-size: 0.74rem; }

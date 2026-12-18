@@ -83,6 +83,8 @@ These are the settings behind the committed data. Each region is replaced by its
 
 Pass `--keep-existing` to leave current entries unchanged and only add missing ones. Both modes skip ordinary towns (see `SETTLEMENT_QIDS` in `pipeline/config.py`).
 
+Each place also gets `themes`, the Historic / Attractions / Nature buttons it belongs to. `themes_for` in `curate.py` works them out from the type lists in `config.py` (`ATTRACTION_QIDS`, `HISTORIC_QIDS`, `NEVER_ATTRACTION_QIDS`), heritage listing and age. Places with no group, such as office towers and dams, only appear under All.
+
 If a famous place is missing, look up its `p31_qids` in the `entities` table: its type is probably not in `P31_CATEGORY_MAP`. Railway stations, rivers, islands and neighbourhoods are left out on purpose. Types that also cover institutions (a university is a "building complex") belong in `BROAD_TYPE_MATCHES` as well.
 
 When adding a type to `P31_CATEGORY_MAP`, check the QID's label on Wikidata. A wrong QID raises no error; it just drops every landmark of that type.

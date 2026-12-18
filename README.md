@@ -19,7 +19,9 @@ An interactive, zero-API-key **3D map and chronological timeline** exploring his
 - **Interactive 3D Terrain & Buildings** — Powered by **MapLibre GL JS** with **Dark**, **Topo**, and **Satellite** styles, 3D elevation terrain, 3D camera orbit/tilt/compass HUD, smart non-overlapping map labels, and zero API keys required.
 - **Era-Weighted Timeline & Time Machine** — Scrub or animate through history from 3500 BC to the present day to see which landmarks were standing in any era.
 - **Notability Ranking & Tour Mode** — Filter by category, search by name/region/era, or highlight the Top 3 per region / Top 10 / Top 20 / Top 50 / Top 100 landmarks.
-- **Current View Only** — Optionally list and rank just the places on screen. The list follows the map as you move it.
+- **Current View Only** — Optionally list and rank everything on screen, whichever country it is in. The list follows the map as you move it.
+- **Historic / Attractions / Nature** — One tap narrows the map and list to a kind of place. A place can be in several groups: the Colosseum is both historic and an attraction.
+- **Keyboard** — Hold the arrow keys to glide over the map, or add Shift to turn and tilt. `+` / `-` zoom, `/` searches, `V` toggles Current view only, `L` the list, `N` faces north, and `Esc` closes the open place.
 - **More Places As You Zoom In** — Beyond the main landmarks, tens of thousands of lesser-known places load only for the area on screen. Crowded cities stay readable: a place appears once there is free space for it.
 - **Photo Pins** — On desktop, the most notable places in view appear as photos on the map, with more revealed as you zoom in.
 - **Phone-Friendly, Light & Dark** — Full-screen touch map with a slide-up places panel on phones, a collapsible sidebar on desktop, and a light/dark mode that follows the system setting until changed.
