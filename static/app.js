@@ -1375,9 +1375,9 @@
       return a.pt.y - b.pt.y || a.pt.x - b.pt.x;
     });
 
-    const placedBoxes = [...photoPins.values()].map((pin) => {
+    const placedBoxes = [...photoPins.values()].flatMap((pin) => {
       const { x, y } = mlMap.project(pin.marker.getLngLat());
-      return { x1: x - PHOTO_PIN.width / 2, x2: x + PHOTO_PIN.width / 2, y1: y - PHOTO_PIN.height, y2: y };
+      return photoPinBoxes(x, y, pin.name);
     });
 
     for (const entry of entries) {
@@ -1530,8 +1530,9 @@
 
   /* ---------------- PHOTO PINS (most notable places in view, desktop only) ---------------- */
 
-  // Footprint on screen, caption and pointer included. Keep in sync with .photo-pin in style.css
-  const PHOTO_PIN = { width: 116, height: 94, gap: 6, max: 20 };
+  // Photo size, and the room around the name (margin above, pointer below). Keep in sync with
+  // .photo-pin in style.css
+  const PHOTO_PIN = { width: 116, height: 88, nameMargin: 2, pointer: 6, gap: 6, max: 20 };
   const PHOTO_FETCHES_AT_ONCE = 4;
   const photoPins = new Map();
   let photoTimer = null;
@@ -1540,6 +1541,41 @@
   function schedulePhotoPins(delay = 220) {
     clearTimeout(photoTimer);
     photoTimer = setTimeout(updatePhotoPins, delay);
+  }
+
+  // Names differ in width, so measure each one once with the real font
+  const nameSizes = new Map();
+  let nameMeasureEl = null;
+
+  function measurePhotoName(name) {
+    if (!nameSizes.has(name)) {
+      if (!nameMeasureEl) {
+        nameMeasureEl = document.createElement("div");
+        nameMeasureEl.className = "photo-pin-name photo-pin-measure";
+        nameMeasureEl.setAttribute("aria-hidden", "true");
+        nameMeasureEl.appendChild(document.createElement("span"));
+        document.body.appendChild(nameMeasureEl);
+      }
+      nameMeasureEl.firstChild.textContent = name;
+      nameSizes.set(name, { width: nameMeasureEl.offsetWidth, height: nameMeasureEl.offsetHeight });
+    }
+    return nameSizes.get(name);
+  }
+
+  document.fonts.ready.then(() => {
+    nameSizes.clear();
+    schedulePhotoPins();
+  });
+
+  // Screen boxes of a pin whose pointer tip is at x, y: the name (with pointer), then the photo
+  function photoPinBoxes(x, y, name) {
+    const size = measurePhotoName(name);
+    const nameTop = y - PHOTO_PIN.pointer - size.height;
+    const photoBottom = nameTop - PHOTO_PIN.nameMargin;
+    return [
+      { x1: x - size.width / 2, x2: x + size.width / 2, y1: nameTop, y2: y },
+      { x1: x - PHOTO_PIN.width / 2, x2: x + PHOTO_PIN.width / 2, y1: photoBottom - PHOTO_PIN.height, y2: photoBottom },
+    ];
   }
 
   function removePhotoPin(id) {
@@ -1587,11 +1623,19 @@
       const at = [lng + 360 * Math.round((centerLng - lng) / 360), lat];
       if (!bounds.contains(at)) continue;
       const { x, y } = mlMap.project(at);
-      const box = { x1: x - PHOTO_PIN.width / 2, x2: x + PHOTO_PIN.width / 2, y1: y - PHOTO_PIN.height, y2: y };
-      if (box.x1 < 0 || box.y1 < 0 || box.x2 > mapRect.width || box.y2 > mapRect.height) continue;
+      if (x < 0 || y < 0 || x > mapRect.width || y > mapRect.height) continue;
+      // Cheap test first: most places fail on the pointer tip alone, before any measuring
+      const tip = { x1: x - 8, x2: x + 8, y1: y - 16, y2: y };
+      if (taken.some((t) => boxesOverlap(tip, t))) continue;
+      const boxes = photoPinBoxes(x, y, item.name);
       const g = PHOTO_PIN.gap;
-      if (taken.some((t) => boxesOverlap({ x1: box.x1 - g, x2: box.x2 + g, y1: box.y1 - g, y2: box.y2 + g }, t))) continue;
-      taken.push(box);
+      const blocked = boxes.some(
+        (b) =>
+          b.x1 < 0 || b.y1 < 0 || b.x2 > mapRect.width || b.y2 > mapRect.height ||
+          taken.some((t) => boxesOverlap({ x1: b.x1 - g, x2: b.x2 + g, y1: b.y1 - g, y2: b.y2 + g }, t))
+      );
+      if (blocked) continue;
+      taken.push(...boxes);
       chosen.push({ item, at });
     }
     return chosen;
@@ -1613,8 +1657,8 @@
       <div class="photo-pin-card">
         <img src="${escapeHtml(src)}" alt="" draggable="false" />
         <span class="photo-pin-badge">${badge}</span>
-        <span class="photo-pin-name">${escapeHtml(item.name)}</span>
-      </div>`;
+      </div>
+      <div class="photo-pin-name"><span>${escapeHtml(item.name)}</span></div>`;
     el.querySelector("img").addEventListener("error", () => {
       if (!photoPins.has(item.id)) return;
       removePhotoPin(item.id);
@@ -1627,7 +1671,7 @@
       selectLandmark(item.id, false);
     });
     const marker = new maplibregl.Marker({ element: el, anchor: "bottom", occludedOpacity: 1 }).setLngLat(at).addTo(mlMap);
-    photoPins.set(item.id, { marker, el });
+    photoPins.set(item.id, { marker, el, name: item.name });
   }
 
   async function updatePhotoPins() {
