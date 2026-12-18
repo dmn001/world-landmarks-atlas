@@ -33,7 +33,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=18" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=20" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -100,6 +100,11 @@
             <button class="rank-pill" data-rank="top50" role="radio" aria-checked="false">Top 50</button>
             <button class="rank-pill" data-rank="top100" role="radio" aria-checked="false">Top 100</button>
           </div>
+          <label class="toggle-label view-toggle" title="List and rank only the places on screen. Updates when you move the map.">
+            <input type="checkbox" id="viewOnlyToggle" />
+            <span class="toggle-track"></span>
+            <span>Current view only</span>
+          </label>
         </div>
 
         <div class="mode-bar">
@@ -258,6 +263,6 @@
     </main>
   </div>
 
-  <script src="{{ url_for('static', filename='app.js') }}?v=23"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=25"></script>
 </body>
 </html>

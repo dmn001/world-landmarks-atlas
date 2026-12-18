@@ -45,6 +45,15 @@ class TestWorldLandmarksAtlas(unittest.TestCase):
                 self.assertEqual(data["total"], len(data["landmarks"]))
                 self.assertGreater(data["total"], 0)
 
+    def test_extra_places_are_optional(self):
+        for atlas in ("world", "us", "uk", "vegas"):
+            with self.subTest(atlas=atlas):
+                tiles = self.client.get(f"/api/atlas/{atlas}/meta").get_json()["extraTiles"]
+                for key in tiles:
+                    self.assertEqual(self.client.get(f"/api/atlas/{atlas}/extras/{key}").status_code, 200)
+                self.assertEqual(self.client.get(f"/api/atlas/{atlas}/extras/99_99").status_code, 404)
+        self.assertGreater(len(self.client.get("/api/atlas/search-index").get_json()), 0)
+
     def test_unknown_atlas_and_region_return_404(self):
         self.assertEqual(self.client.get("/api/atlas/mars/meta").status_code, 404)
         self.assertEqual(self.client.get("/api/atlas/world/region/atlantis").status_code, 404)

@@ -1,4 +1,5 @@
 import json
+import math
 import os
 import re
 from pathlib import Path
@@ -178,6 +179,27 @@ def load_all_landmarks(atlas):
     return combined
 
 
+# Extra places are served in 5-degree squares. Keep in sync with build-worker-assets.mjs and app.js
+EXTRA_TILE_DEGREES = 5
+
+
+def load_extra_tiles(atlas):
+    """Extra places by tile key; the app fetches a tile only when the map is zoomed in on it."""
+    key = f"extras:{atlas}"
+    if key in _CACHE:
+        return _CACHE[key]
+    path = DATA_DIR / atlas / "extras.json"
+    doc = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"fields": [], "places": []}
+    fields, tiles = doc["fields"], {}
+    for row in doc["places"]:
+        place = dict(zip(fields, row))
+        x = min(71, math.floor((place["lng"] + 180) / EXTRA_TILE_DEGREES))
+        y = min(35, math.floor((place["lat"] + 90) / EXTRA_TILE_DEGREES))
+        tiles.setdefault(f"{x}_{y}", []).append(row)
+    _CACHE[key] = (fields, tiles)
+    return _CACHE[key]
+
+
 def load_vegas_raw():
     path = DATA_DIR / "vegas" / "hotels.json"
     return json.loads(path.read_text(encoding="utf-8"))
@@ -272,6 +294,24 @@ def api_atlas_search_index():
             lm.get("category", ""),
             lm.get("notability", 1),
         ])
+    # The world extras cover the US and UK too. Coordinates tell the app which tile to load.
+    region_names = {r["slug"]: r["name"] for r in get_index_list("world")}
+    fields, tiles = load_extra_tiles("world")
+    for tile in tiles.values():
+        for row in tile:
+            lm = dict(zip(fields, row))
+            rows.append([
+                "world",
+                lm["regionSlug"],
+                region_names.get(lm["regionSlug"], ""),
+                lm["id"],
+                lm["name"],
+                lm["yearDisplay"],
+                lm["category"],
+                lm["notability"],
+                lm["lat"],
+                lm["lng"],
+            ])
     rows.sort(key=lambda r: (-r[7], r[4]))
     _CACHE[key] = rows
     return jsonify(rows)
@@ -306,6 +346,7 @@ def api_atlas_meta(atlas):
         "overviews": overviews,
         "grouped": grouped,
         "timelineStops": cfg["timelineStops"],
+        "extraTiles": sorted(load_extra_tiles(atlas)[1]),
     })
 
 
@@ -317,6 +358,16 @@ def api_atlas_borders(atlas):
     if not path.exists():
         return jsonify({"type": "FeatureCollection", "features": []})
     return send_file(path, mimetype="application/geo+json")
+
+
+@app.route("/api/atlas/<atlas>/extras/<key>")
+def api_atlas_extras(atlas, key):
+    if atlas not in ATLAS_CONFIG:
+        return jsonify({"error": "Unknown atlas"}), 404
+    fields, tiles = load_extra_tiles(atlas)
+    if key not in tiles:
+        return jsonify({"error": "Area not found"}), 404
+    return jsonify({"fields": fields, "places": tiles[key]})
 
 
 @app.route("/api/atlas/<atlas>/region/<slug>")
