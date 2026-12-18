@@ -79,6 +79,24 @@
 
 * { box-sizing: border-box; }
 
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+/* Safari gives buttons wide default padding and its own font, which distorts small ones */
+button {
+  margin: 0;
+  padding: 0;
+  -webkit-appearance: none;
+  appearance: none;
+}
+button, select, input { font-family: inherit; }
+button, a, select, input, .landmark-item, .toggle-label {
+  touch-action: manipulation; /* no double-tap zoom on quick taps */
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Pinned to the visible area: Safari cannot scroll the page and lose the header */
+body { position: fixed; inset: 0; }
+
 html, body {
   margin: 0;
   padding: 0;
@@ -93,8 +111,7 @@ html, body {
   display: grid;
   grid-template-columns: 390px minmax(0, 1fr);
   grid-template-rows: auto minmax(0, 1fr);
-  height: 100vh;
-  height: 100dvh;
+  height: 100%;
   width: 100%;
 }
 
@@ -118,9 +135,15 @@ html, body {
 
 /* Desktop: collapsed sidebar hands the full width to the map */
 .app-shell.sidebar-collapsed { grid-template-columns: minmax(0, 1fr); }
-.app-shell.sidebar-collapsed .atlas-switcher,
 .app-shell.sidebar-collapsed .sidebar { display: none; }
-.app-shell.sidebar-collapsed .map-stage { grid-column: 1; }
+.app-shell.sidebar-collapsed .map-stage { grid-column: 1; grid-row: 2; }
+.app-shell.sidebar-collapsed .atlas-switcher {
+  grid-template-columns: repeat(4, 112px) 1px 112px;
+  justify-content: center;
+  padding-block: 4px;
+  border-right: none;
+}
+.app-shell.sidebar-collapsed .atlas-tab:not(.active) { background: transparent; border-color: transparent; }
 
 .atlas-switcher {
   display: grid;
@@ -373,7 +396,8 @@ html, body {
 
 .sort-chip.active { background: var(--accent-soft); color: var(--accent); }
 
-.rank-pills { display: flex; gap: 4px; flex-wrap: wrap; }
+.rank-pills { display: flex; gap: 3px; flex-wrap: wrap; }
+.rank-pills .rank-pill { padding-inline: 4px; white-space: nowrap; }
 
 .rank-pill {
   flex: 1 1 auto;
@@ -536,6 +560,7 @@ html, body {
   padding: 4px;
   border-radius: 10px;
   box-shadow: var(--shadow);
+  -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
 }
 
@@ -560,6 +585,7 @@ html, body {
   border-color: var(--border);
   color: var(--text-main);
   box-shadow: var(--shadow);
+  -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
 }
 .action-btn:hover { border-color: rgba(var(--tint), 0.28); }
@@ -574,7 +600,25 @@ html, body {
 .sidebar-toggle { display: inline-flex; align-items: center; gap: 6px; pointer-events: auto; min-width: 0; }
 .sidebar-toggle-label { overflow: hidden; text-overflow: ellipsis; max-width: 150px; }
 .map-options-btn { display: none; pointer-events: auto; }
-.map-actions { justify-content: flex-end; margin-left: auto; }
+.map-actions {
+  justify-content: flex-end;
+  margin-left: auto;
+  gap: 2px;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-panel);
+  box-shadow: var(--shadow);
+}
+.map-actions .action-btn {
+  border-color: transparent;
+  background: transparent;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.map-actions .action-btn:hover { background: rgba(var(--tint), 0.07); }
+.map-actions .action-btn.is-active { background: var(--accent-soft); }
 
 .map-legend {
   position: absolute;
@@ -590,6 +634,7 @@ html, body {
   border: 1px solid var(--border);
   font-size: 0.71rem;
   color: var(--text-muted);
+  -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
   box-shadow: var(--shadow);
 }
@@ -609,6 +654,7 @@ html, body {
   border-radius: 10px;
   padding: 4px;
   box-shadow: var(--shadow);
+  -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
 }
 
@@ -651,6 +697,7 @@ html, body {
   border: 1px solid var(--border);
   color: var(--text-muted);
   font-size: 0.7rem;
+  -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
   pointer-events: none;
 }
@@ -661,13 +708,14 @@ html, body {
   top: 52px;
   right: 8px;
   width: 350px;
-  max-height: calc(100vh - var(--dock-h) - 64px);
+  max-height: calc(100% - var(--dock-h) - 64px);
   overflow-y: auto;
   background: var(--bg-card);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius);
   padding: 18px;
   box-shadow: var(--shadow);
+  -webkit-backdrop-filter: blur(14px);
   backdrop-filter: blur(14px);
   z-index: 550;
 }
@@ -702,6 +750,7 @@ html, body {
   line-height: 1;
   cursor: pointer;
   z-index: 5;
+  -webkit-backdrop-filter: blur(6px);
   backdrop-filter: blur(6px);
 }
 .close-btn:hover { background: rgba(var(--tint), 0.16); }
@@ -768,8 +817,9 @@ html, body {
   background: var(--bg-panel);
   border-top: 1px solid var(--border);
   border-radius: 0;
-  padding: 5px 8px 3px;
+  padding: 5px calc(8px + env(safe-area-inset-right)) calc(3px + env(safe-area-inset-bottom)) calc(8px + env(safe-area-inset-left));
   box-shadow: var(--shadow);
+  -webkit-backdrop-filter: blur(14px);
   backdrop-filter: blur(14px);
 }
 .dock-resize-handle {
@@ -830,7 +880,7 @@ body.resizing-dock {
 .era-chip:hover, .era-chip.active { border-color: var(--border-strong); color: var(--accent); background: var(--accent-soft); }
 
 .timeline-track-wrap { position: relative; padding-top: 15px; }
-.timeline-markers { position: absolute; top: 0; left: 8px; right: 8px; height: 15px; }
+.timeline-markers { position: absolute; top: 0; left: 10px; right: 10px; height: 15px; }
 .t-dot {
   position: absolute; top: 3px;
   width: 9px; height: 9px;
@@ -840,11 +890,41 @@ body.resizing-dock {
   cursor: pointer;
 }
 .t-dot:hover, .t-dot.active { transform: translateX(-50%) scale(1.55); z-index: 5; }
-.year-slider { width: 100%; accent-color: var(--accent); cursor: pointer; margin: 0; }
+.year-slider {
+  --thumb: 20px;
+  display: block;
+  width: 100%;
+  height: 22px;
+  margin: 0;
+  background: transparent;
+  -webkit-appearance: none;
+  appearance: none;
+  cursor: pointer;
+}
+.year-slider::-webkit-slider-runnable-track { height: 6px; border-radius: 999px; background: rgba(var(--accent-rgb), 0.35); }
+.year-slider::-moz-range-track { height: 6px; border-radius: 999px; background: rgba(var(--accent-rgb), 0.35); }
+.year-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: var(--thumb);
+  height: var(--thumb);
+  margin-top: calc((6px - var(--thumb)) / 2);
+  border: 3px solid var(--bg-solid);
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+}
+.year-slider::-moz-range-thumb {
+  box-sizing: border-box;
+  width: var(--thumb);
+  height: var(--thumb);
+  border: 3px solid var(--bg-solid);
+  border-radius: 50%;
+  background: var(--accent);
+}
 .timeline-ticks { display: flex; justify-content: space-between; font-size: 0.67rem; color: var(--text-muted); margin-top: 2px; font-variant-numeric: tabular-nums; }
 
 /* MapLibre Controls & Markers */
-.maplibregl-ctrl-top-left { top: calc(var(--hud-top, 86px) + 188px); left: -2px; }
+.maplibregl-ctrl-top-left { top: calc(var(--hud-top, 86px) + var(--hud-h, 188px)); left: -2px; }
 .maplibregl-ctrl-bottom-right { bottom: var(--dock-h); right: 0; }
 .maplibregl-ctrl-group {
   background: var(--bg-panel) !important;
@@ -1294,7 +1374,29 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
 }
 
 /* Not enough room beside the style switcher: fold the actions into an Options menu */
-@container stage (max-width: 1160px) {
+@container stage (max-width: 1240px) {
+  .map-options-btn { display: block; margin-left: auto; }
+  .map-actions {
+    display: none;
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    width: min(300px, 100%);
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    padding: 8px;
+    background: var(--bg-popup);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    z-index: 600;
+  }
+  .map-actions.open { display: grid; }
+  .map-actions .action-btn { box-shadow: none; padding: 9px 8px; }
+}
+
+/* Browsers without container queries (Safari 15 and older) always get the Options menu */
+@supports not (container-type: inline-size) {
   .map-options-btn { display: block; margin-left: auto; }
   .map-actions {
     display: none;
@@ -1323,6 +1425,8 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .app-shell .atlas-switcher,
   .app-shell.sidebar-collapsed .atlas-switcher {
     display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) 1px auto;
+    justify-content: stretch;
     border-right: none;
     padding: calc(6px + env(safe-area-inset-top)) calc(8px + env(safe-area-inset-right)) 6px calc(8px + env(safe-area-inset-left));
   }
@@ -1447,8 +1551,8 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   /* Landmark card sits just above the dock */
   .detail-card {
     top: auto;
-    left: 8px;
-    right: 8px;
+    left: calc(8px + env(safe-area-inset-left));
+    right: calc(8px + env(safe-area-inset-right));
     bottom: calc(var(--dock-h) + 8px);
     width: auto;
     max-height: 40vh;
@@ -1481,6 +1585,62 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
     width: 300px;
     max-height: none;
   }
+}
+
+/* Tablets held upright: compact tabs, and the dock keeps its tabs at the side */
+@media (min-width: 600px) and (max-width: 900px) and (min-height: 501px) {
+  .app-shell .atlas-switcher,
+  .app-shell.sidebar-collapsed .atlas-switcher {
+    grid-template-columns: repeat(4, 112px) 1px 112px;
+    justify-content: center;
+    gap: 6px;
+  }
+  .atlas-tab:not(.active) { background: transparent; border-color: transparent; }
+  .detail-card { left: auto; width: 420px; }
+
+  .timeline-dock {
+    --thumb-img-h: 92px !important;
+    --thumb-card-w: 172px !important;
+    flex-direction: row;
+    gap: 10px;
+    border-radius: 0;
+  }
+  .dock-side-rail { flex-direction: column; align-items: stretch; padding-right: 10px; border-right: 1px solid rgba(var(--tint), 0.08); }
+  .dock-tabs { flex-direction: column; }
+  .dock-tab { min-height: 36px; padding-inline: 12px; }
+  .thumb-controls { justify-content: center; }
+  .dock-panel { flex: 1; }
+  .timeline-header { flex-wrap: nowrap; gap: 12px; }
+  .timeline-controls { width: auto; flex-shrink: 0; }
+  .era-caption { display: none; }
+  .era-chips { flex: 1; min-width: 0; }
+  .timeline-track-wrap { padding-top: 13px; }
+}
+
+/* Touch screens in the desktop layout (iPad on its side): finger-sized, no mouse-only parts */
+@media (hover: none) and (pointer: coarse) {
+  .mouse-hint, .thumb-nav-row { display: none; }
+  .map-top-bar .action-btn, .style-btn { min-height: 38px; padding-inline: 12px; }
+  .map-actions .action-btn { padding-inline: 9px; }
+  .hud-btn { width: 38px; height: 36px; }
+  .north-btn { height: 48px; }
+  .atlas-tab, .dock-tab { min-height: 36px; }
+  .pill, .rank-pill, .era-chip { min-height: 34px; }
+  .rank-pills { flex-wrap: nowrap; gap: 3px; overflow-x: auto; scrollbar-width: none; }
+  .rank-pills::-webkit-scrollbar { display: none; }
+  .rank-pill { padding-inline: 4px; font-size: 0.7rem; white-space: nowrap; }
+  .era-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .era-chips::-webkit-scrollbar { display: none; }
+  .era-chip { flex-shrink: 0; }
+  #sortChronoBtn, #sortRankBtn { min-height: 32px; padding-inline: 10px; }
+  #prevRegionBtn, #nextRegionBtn { min-height: 36px; min-width: 36px; }
+  .play-btn { min-height: 38px; }
+  .thumb-controls { justify-content: center; }
+  .year-slider { --thumb: 26px; height: 30px; }
+  .close-btn { width: 38px; height: 38px; }
+  .map-stage { --hud-top: 100px; --hud-h: 226px; }
+  .app-shell:not(.sidebar-collapsed) .map-stage { --hud-top: 62px; }
+  .map-legend, .detail-card { top: 62px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -3,6 +3,7 @@
   const HOVER_DELAY_MS = 200;
   // Keep in sync with the phone media query in style.css
   const MOBILE_QUERY = window.matchMedia("(max-width: 900px), (max-height: 500px)");
+  const HOVER_QUERY = window.matchMedia("(hover: hover)");
   // The single-country atlases, and the world-atlas country each one covers
   const HOME_COUNTRY = { us: "united-states-of-america", uk: "united-kingdom" };
 
@@ -98,6 +99,7 @@
   let mlMap = null;
   let mlMarkers = new Map();
   let navSeq = 0; // bumped on every navigation so a slow, superseded load is dropped
+  let lastPointerType = "mouse";
   let hoverTimer = null;
   let pendingHoverId = null;
   const wikiImageCache = new Map();
@@ -1038,6 +1040,15 @@
 
     setupCustomMouseControls(mlMap);
 
+    // On phones the open credits cover two lines of map: show them, then fold to the (i) button
+    if (MOBILE_QUERY.matches) {
+      mlMap.once("idle", () => {
+        setTimeout(() => {
+          document.querySelector(".maplibregl-ctrl-attrib.maplibregl-compact-show")?.classList.remove("maplibregl-compact-show");
+        }, 5000);
+      });
+    }
+
     ["touchstart", "wheel"].forEach((evt) => {
       mlMap.on(evt, () => {
         if (state.orbiting) setOrbiting(false);
@@ -1121,8 +1132,6 @@
 
     updateNorthCompass(mlMap.getBearing());
   }
-
-  let lastPointerType = "mouse";
 
   function setupCustomMouseControls(map) {
     const canvas = map.getCanvas();
@@ -1605,7 +1614,7 @@
   // Most notable first, skipping places that would overlap a better one or the map controls
   function choosePhotoPins() {
     const mapRect = mlMap.getContainer().getBoundingClientRect();
-    const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".map-legend", ".camera-hud", ".maplibregl-ctrl-top-left", ".timeline-dock"]
+    const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".map-legend", ".camera-hud", ".maplibregl-ctrl-top-left", ".mouse-hint", ".timeline-dock"]
       .map((sel) => document.querySelector(sel)?.getBoundingClientRect())
       .filter((r) => r && r.width)
       .map((r) => ({ x1: r.left - mapRect.left, x2: r.right - mapRect.left, y1: r.top - mapRect.top, y2: r.bottom - mapRect.top }));
@@ -2105,7 +2114,8 @@
   }
 
   function previewLandmark(id) {
-    if (tourActive) {
+    // Touch taps also fire mouseenter; previewing then makes Safari swallow the first tap
+    if (tourActive || !HOVER_QUERY.matches || lastPointerType === "touch") {
       cancelHoverPreview();
       return;
     }
@@ -2836,7 +2846,8 @@
       const isSel = el.dataset.id === state.selectedId;
       el.classList.toggle("selected", isSel);
       if (isSel && state.dockTab === "thumbnails") {
-        el.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+        // Not scrollIntoView: that may also scroll the page and push the header off screen
+        thumbStripEl.scrollTo({ left: el.offsetLeft - thumbStripEl.offsetLeft - (thumbStripEl.clientWidth - el.offsetWidth) / 2, behavior: "smooth" });
       }
     });
   }
@@ -2983,6 +2994,8 @@
   });
 
   // Anything stacked above the dock (card, hint, attribution) is positioned from its real height
+  document.addEventListener("pointerdown", (e) => (lastPointerType = e.pointerType), { capture: true });
+
   new ResizeObserver(() => {
     bottomDockEl.parentElement.style.setProperty("--dock-h", `${bottomDockEl.offsetHeight}px`);
   }).observe(bottomDockEl);
