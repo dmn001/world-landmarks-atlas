@@ -2,7 +2,7 @@
   "slug": "vatican",
   "name": "Vatican",
   "nation": "Europe",
-  "tagline": "Europe · 0 Notable Landmarks",
+  "tagline": "Europe · 3 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Vatican (Europe) in 3D.",
   "bbox": [
     12.4275,
@@ -61,5 +61,57 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "vatican-tor-san-michele",
+      "name": "Tor San Michele",
+      "built": 1559,
+      "yearDisplay": "1559",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "renaissance",
+      "lat": 41.742486,
+      "lng": 12.252218,
+      "location": "Vatican, Europe",
+      "condition": "Italian watchtower",
+      "summary": "Tor San Michele — Italian watchtower in Vatican.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tor_San_Michele_(Rome)",
+      "notability": 23
+    },
+    {
+      "id": "vatican-isola-sacra",
+      "name": "Isola Sacra",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.75,
+      "lng": 12.25,
+      "location": "Vatican, Europe",
+      "condition": "Island in Italy",
+      "summary": "Isola Sacra — Island in Italy in Vatican.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Isola_Sacra",
+      "notability": 34
+    },
+    {
+      "id": "vatican-centro-habitat-mediterraneo",
+      "name": "Centro Habitat Mediterraneo",
+      "built": 2001,
+      "yearDisplay": "2001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 41.740556,
+      "lng": 12.248333,
+      "location": "Vatican, Europe",
+      "condition": "Protected area in Italy",
+      "summary": "Centro Habitat Mediterraneo — Protected area in Italy in Vatican.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Centro_Habitat_Mediterraneo",
+      "notability": 16
+    }
+  ]
 }

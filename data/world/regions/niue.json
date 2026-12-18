@@ -2,7 +2,7 @@
   "slug": "niue",
   "name": "Niue",
   "nation": "Oceania",
-  "tagline": "Oceania · 1 Notable Landmarks",
+  "tagline": "Oceania · 3 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Niue (Oceania) in 3D.",
   "bbox": [
     -169.9483,
@@ -78,6 +78,40 @@
       "summary": "Niue High School Oval — Notable landmark in Niue.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Niue_High_School_Oval",
       "notability": 18
+    },
+    {
+      "id": "niue-village-park",
+      "name": "Village Park",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -19.1306,
+      "lng": -169.845,
+      "location": "Niue, Oceania",
+      "condition": "Footballer stadium in Alofi, Niue",
+      "summary": "Village Park — Footballer stadium in Alofi, Niue in Niue.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Village_Park_(stadium)",
+      "notability": 12
+    },
+    {
+      "id": "niue-t-oga-niue-museum",
+      "name": "Tāoga Niue Museum",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -19.0522,
+      "lng": -169.9214,
+      "location": "Niue, Oceania",
+      "condition": "National museum and cultural centre in Alofi, Niue",
+      "summary": "Tāoga Niue Museum — National museum and cultural centre in Alofi, Niue in Niue.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tāoga_Niue_Museum",
+      "notability": 21
     }
   ]
 }

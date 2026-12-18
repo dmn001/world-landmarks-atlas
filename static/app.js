@@ -395,7 +395,7 @@
     const cacheKey = `${atlas}/${key}`;
     if (!extraTiles.has(cacheKey)) {
       const regions = new Map(meta.grouped.flatMap((g) => g.items.map((r) => [r.slug, { name: r.name, group: g.group }])));
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=8`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=9`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -2008,7 +2008,9 @@
 
   function renderLandmarkList(visible) {
     const inView = state.viewOnly && state.viewIds;
-    visibleCountEl.textContent = `${visible.length.toLocaleString()} site${visible.length === 1 ? "" : "s"}${inView ? " in view" : ""}`;
+    // The header total also counts places that only load when zoomed in, so say which ones are listed here
+    const kind = !inView && state.meta && state.meta.extraTiles && state.meta.extraTiles.length ? "main " : "";
+    visibleCountEl.textContent = `${visible.length.toLocaleString()} ${kind}site${visible.length === 1 ? "" : "s"}${inView ? " in view" : ""}`;
     if (!visible.length && inView) {
       landmarkListEl.innerHTML = `
         <div class="empty-state">
@@ -2500,7 +2502,7 @@
     }
 
     const [meta] = await Promise.all([
-      fetch(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=8`).then((r) => r.json()),
+      fetch(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=9`).then((r) => r.json()),
       ensureAtlasBordersLoaded(atlas),
     ]);
     if (seq !== navSeq) return;
@@ -2548,7 +2550,7 @@
   async function loadRegion(slug, opts = {}) {
     const seq = ++navSeq;
     const isInitialLoad = Boolean(opts.isInitialLoad);
-    const data = await fetch(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=8`).then((r) =>
+    const data = await fetch(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=9`).then((r) =>
       r.json()
     );
     if (seq !== navSeq) return;
@@ -2822,7 +2824,7 @@
   function ensureGlobalSearchIndex() {
     if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
     if (!globalSearchPromise) {
-      globalSearchPromise = fetch("/api/atlas/search-index?v=8")
+      globalSearchPromise = fetch("/api/atlas/search-index?v=9")
         .then((r) => r.json())
         .then((rows) => {
           globalSearchIndex = Array.isArray(rows) ? rows : [];

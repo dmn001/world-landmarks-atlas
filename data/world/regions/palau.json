@@ -2,7 +2,7 @@
   "slug": "palau",
   "name": "Palau",
   "nation": "Oceania",
-  "tagline": "Oceania · 9 Notable Landmarks",
+  "tagline": "Oceania · 15 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Palau (Oceania) in 3D.",
   "bbox": [
     131.135,
@@ -63,23 +63,6 @@
   ],
   "landmarks": [
     {
-      "id": "palau-jellyfish-lake",
-      "name": "Jellyfish Lake",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "industrial",
-      "lat": 7.161111,
-      "lng": 134.376111,
-      "location": "Palau, Oceania",
-      "condition": "Marine lake located on Eil Malk island in Palau",
-      "summary": "Jellyfish Lake — Marine lake located on Eil Malk island in Palau in Palau.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jellyfish_Lake",
-      "notability": 54
-    },
-    {
       "id": "palau-koror-babeldaob-bridge",
       "name": "Koror–Babeldaob Bridge",
       "built": 1850,
@@ -95,6 +78,23 @@
       "summary": "Koror–Babeldaob Bridge — Bridge in Palau in Palau.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Koror–Babeldaob_Bridge",
       "notability": 39
+    },
+    {
+      "id": "palau-national-stadium",
+      "name": "National Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 7.3432,
+      "lng": 134.4726,
+      "location": "Palau, Oceania",
+      "condition": "Multi-purpose sports stadium in Koror, Palau",
+      "summary": "National Stadium — Multi-purpose sports stadium in Koror, Palau in Palau.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Stadium_(Palau)",
+      "notability": 31
     },
     {
       "id": "palau-ongeluluul",
@@ -148,6 +148,57 @@
       "notability": 30
     },
     {
+      "id": "palau-goby-lake",
+      "name": "Goby Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 7.315278,
+      "lng": 134.501944,
+      "location": "Palau, Oceania",
+      "condition": "Marine lake located on Koror island in Palau",
+      "summary": "Goby Lake — Marine lake located on Koror island in Palau in Palau.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Goby_Lake",
+      "notability": 18
+    },
+    {
+      "id": "palau-imeong-conservation-area",
+      "name": "Imeong Conservation Area",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 7.06,
+      "lng": 134.528611,
+      "location": "Palau, Oceania",
+      "condition": "Tentative World Heritage Site in Palau",
+      "summary": "Imeong Conservation Area — Tentative World Heritage Site in Palau in Palau.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Imeong_Conservation_Area",
+      "notability": 27
+    },
+    {
+      "id": "palau-jellyfish-lake",
+      "name": "Jellyfish Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 7.161111,
+      "lng": 134.376111,
+      "location": "Palau, Oceania",
+      "condition": "Marine lake located on Eil Malk island in Palau",
+      "summary": "Jellyfish Lake — Marine lake located on Eil Malk island in Palau in Palau.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jellyfish_Lake",
+      "notability": 54
+    },
+    {
       "id": "palau-lake-ngardok",
       "name": "Lake Ngardok",
       "built": 1950,
@@ -182,6 +233,23 @@
       "notability": 46
     },
     {
+      "id": "palau-uet-era-ngermeuangel",
+      "name": "Uet era Ngermeuangel",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 7.32361,
+      "lng": 134.509,
+      "location": "Palau, Oceania",
+      "condition": "Marine lake located on Koror island in Palau",
+      "summary": "Uet era Ngermeuangel — Marine lake located on Koror island in Palau in Palau.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Uet_era_Ngermeuangel",
+      "notability": 18
+    },
+    {
       "id": "palau-belau-national-museum",
       "name": "Belau National Museum",
       "built": 1955,
@@ -199,6 +267,23 @@
       "notability": 33
     },
     {
+      "id": "palau-palasia-hotel",
+      "name": "Palasia Hotel",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 7.343306,
+      "lng": 134.480194,
+      "location": "Palau, Oceania",
+      "condition": "Palauan hotel",
+      "summary": "Palasia Hotel — Palauan hotel in Palau.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palasia_Hotel",
+      "notability": 26
+    },
+    {
       "id": "palau-etpison-museum",
       "name": "Etpison Museum",
       "built": 1999,
@@ -214,6 +299,23 @@
       "summary": "Etpison Museum — Museum in Koror City, Palau in Palau.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Etpison_Museum",
       "notability": 21
+    },
+    {
+      "id": "palau-capitol-of-palau",
+      "name": "Capitol of Palau",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 7.500196,
+      "lng": 134.624223,
+      "location": "Palau, Oceania",
+      "condition": "Governemnt building of Palau",
+      "summary": "Capitol of Palau — Governemnt building of Palau in Palau.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Capitol_of_Palau",
+      "notability": 36
     }
   ]
 }

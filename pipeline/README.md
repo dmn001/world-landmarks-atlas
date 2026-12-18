@@ -22,6 +22,8 @@ python -m pipeline.ingest_wikidata \
 
 *(Omit `--filter-known-p31` if you want to keep all geo-located items with English Wikipedia articles so you can freely expand `P31_CATEGORY_MAP` in `pipeline/config.py` without re-streaming the dump.)*
 
+The ingest records its status in the `ingest_meta` table. Curation and export refuse a database whose ingest was killed, was run with `--limit`, or predates the status table, because landmarks would be silently missing from it. Re-run the ingest to the end, or pass `--allow-partial` for experiments.
+
 ### 2. Optional: Join Wikimedia Pageviews via Sitelinks
 Download monthly or daily pageviews dumps from https://dumps.wikimedia.org/other/pageview_complete/ and join only matching titles:
 
@@ -29,6 +31,14 @@ Download monthly or daily pageviews dumps from https://dumps.wikimedia.org/other
 python -m pipeline.join_pageviews \
   --db ./landmarks.sqlite \
   /path/to/pageviews-202601-user.bz2
+```
+
+### 2b. Optional: Recover Places Without Coordinates
+Some landmarks have an English Wikipedia article but no coordinates on Wikidata. Ingest with `--keep-missing-coords` (slower) to record them, then take the coordinates from their articles and refresh the view counts:
+
+```bash
+python -m pipeline.fill_coordinates --db ./landmarks.sqlite
+python -m pipeline.join_pageviews --db ./landmarks.sqlite --replace /path/to/pageviews-202601-user.bz2
 ```
 
 ### 3. Rapid Curation & Per-Country Top N Rankings
@@ -53,3 +63,26 @@ python -m pipeline.curate \
 ```
 
 Pass `--out-parquet ./curated.parquet` if `pyarrow` is installed.
+
+### 4. Export into `data/`
+Preview with `--dry-run` first. `--report` writes the full list of added and removed places.
+
+```bash
+python -m pipeline.export_atlas \
+  --db ./landmarks.sqlite \
+  --top-world 100 --always-world 70 \
+  --top-us 50 --always-us 50 \
+  --top-uk 60 --always-uk 50 \
+  --extras-min-score 30 \
+  --report ./export_report.json
+```
+
+These are the settings behind the committed data. Each region is replaced by its top N, plus every landmark scoring at least the `--always-*` value, so the cap cannot cut famous places from crowded regions such as Italy or London.
+
+`--extras-min-score` writes every other place with at least that score to `data/<atlas>/extras.json`. The app loads these in 5-degree squares once the map is zoomed in, and shows as many as fit. Below a score of 30 the places are mostly minor hills, small dams and local churches with a few dozen views a month.
+
+Pass `--keep-existing` to leave current entries unchanged and only add missing ones. Both modes skip ordinary towns (see `SETTLEMENT_QIDS` in `pipeline/config.py`).
+
+If a famous place is missing, look up its `p31_qids` in the `entities` table: its type is probably not in `P31_CATEGORY_MAP`. Railway stations, rivers, islands and neighbourhoods are left out on purpose. Types that also cover institutions (a university is a "building complex") belong in `BROAD_TYPE_MATCHES` as well.
+
+When adding a type to `P31_CATEGORY_MAP`, check the QID's label on Wikidata. A wrong QID raises no error; it just drops every landmark of that type.

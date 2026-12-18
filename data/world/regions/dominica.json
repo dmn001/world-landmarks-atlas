@@ -2,7 +2,7 @@
   "slug": "dominica",
   "name": "Dominica",
   "nation": "North America",
-  "tagline": "North America · 12 Notable Landmarks",
+  "tagline": "North America · 16 Notable Landmarks",
   "description": "Explore 1 iconic landmarks in Dominica (North America) in 3D.",
   "bbox": [
     -61.4581,
@@ -78,6 +78,40 @@
       "summary": "Benjamin's Park — Stadium in Dominica in Dominica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Benjamin's_Park",
       "notability": 18
+    },
+    {
+      "id": "dominica-fort-shirley",
+      "name": "Fort Shirley",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 15.5834,
+      "lng": -61.4734,
+      "location": "Dominica, North America",
+      "condition": "Fort in Dominica",
+      "summary": "Fort Shirley — Fort in Dominica in Dominica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Shirley_(Dominica)",
+      "notability": 29
+    },
+    {
+      "id": "dominica-stock-farm-prison",
+      "name": "Stock Farm Prison",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 15.3114,
+      "lng": -61.3842,
+      "location": "Dominica, North America",
+      "condition": "Prison in Roseau, Dominica",
+      "summary": "Stock Farm Prison — Prison in Roseau, Dominica in Dominica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stock_Farm_Prison",
+      "notability": 20
     },
     {
       "id": "dominica-windsor-park",
@@ -182,6 +216,23 @@
       "notability": 26
     },
     {
+      "id": "dominica-morne-watt",
+      "name": "Morne Watt",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 15.307,
+      "lng": -61.305,
+      "location": "Dominica, North America",
+      "condition": "Mountain",
+      "summary": "Morne Watt — Mountain in Dominica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Morne_Watt",
+      "notability": 34
+    },
+    {
       "id": "dominica-morne-aux-diables",
       "name": "Morne aux Diables",
       "built": 1950,
@@ -197,6 +248,23 @@
       "summary": "Morne aux Diables — Mountain in Dominica in Dominica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Morne_aux_Diables",
       "notability": 29
+    },
+    {
+      "id": "dominica-fort-young-hotel",
+      "name": "Fort Young Hotel",
+      "built": 1964,
+      "yearDisplay": "1964",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 15.295556,
+      "lng": -61.386389,
+      "location": "Dominica, North America",
+      "condition": "Hotel in Roseau, Dominica",
+      "summary": "Fort Young Hotel — Hotel in Roseau, Dominica in Dominica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Young_Hotel",
+      "notability": 21
     },
     {
       "id": "dominica-morne-trois-pitons-national-park",

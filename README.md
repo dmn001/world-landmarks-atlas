@@ -18,8 +18,9 @@ An interactive, zero-API-key **3D map and chronological timeline** exploring his
 - **★ Featured Deep Dive: Las Vegas Strip (1941–2028)** — Street-level Time Machine showcase demonstrating how the same 3D engine zooms from continents down to individual resort parcels, complete with predecessor/successor lineage.
 - **Interactive 3D Terrain & Buildings** — Powered by **MapLibre GL JS** with **Dark**, **Topo**, and **Satellite** styles, 3D elevation terrain, 3D camera orbit/tilt/compass HUD, smart non-overlapping map labels, and zero API keys required.
 - **Era-Weighted Timeline & Time Machine** — Scrub or animate through history from 3500 BC to the present day to see which landmarks were standing in any era.
-- **Notability Ranking & Tour Mode** — Filter by category, search by name/region/era, or highlight the Top 3 per region / Top 10 / Top 20 / Top 50 landmarks.
+- **Notability Ranking & Tour Mode** — Filter by category, search by name/region/era, or highlight the Top 3 per region / Top 10 / Top 20 / Top 50 / Top 100 landmarks.
 - **Current View Only** — Optionally list and rank just the places on screen. The list follows the map as you move it.
+- **More Places As You Zoom In** — Beyond the main landmarks, tens of thousands of lesser-known places load only for the area on screen. Crowded cities stay readable: a place appears once there is free space for it.
 - **Photo Pins** — On desktop, the most notable places in view appear as photos on the map, with more revealed as you zoom in.
 - **Phone-Friendly, Light & Dark** — Full-screen touch map with a slide-up places panel on phones, a collapsible sidebar on desktop, and a light/dark mode that follows the system setting until changed.
 
@@ -44,7 +45,7 @@ python -m unittest discover -s tests -v
 | --- | --- |
 | `GET /api/atlas/:atlas/meta` | Region index, overview counts, and timeline stops (`world`, `us`, `uk`, `vegas`) |
 | `GET /api/atlas/:atlas/borders` | GeoJSON border polygons for the selected atlas |
-| `GET /api/atlas/:atlas/extras/:tile` | Optional lesser-known places in one 5-degree square, read from `data/<atlas>/extras.json` (not included in this repository) |
+| `GET /api/atlas/:atlas/extras/:tile` | Lesser-known places in one 5-degree square (tiles are listed in `meta`) |
 | `GET /api/atlas/:atlas/region/:slug` | Landmarks, eras, and camera framing for a region, group (`group-*`), or full atlas (`all-*`) |
 
 ## Project Structure
@@ -55,8 +56,9 @@ python -m unittest discover -s tests -v
 ├── data/                      # World, US, UK, and Vegas landmark datasets
 ├── templates/index.html       # Web UI template
 ├── static/                    # CSS & 3D MapLibre client app
+├── pipeline/                  # Rebuilds the datasets from Wikidata and Wikipedia dumps
 ├── scripts/                   # Dataset builder script
-└── tests/test_app.py          # Automated Flask API tests
+└── tests/                     # Automated API and pipeline tests
 ```
 
 ## Data Sources & Attribution

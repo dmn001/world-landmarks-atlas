@@ -2,6 +2,7 @@ import json
 import math
 import os
 import re
+from collections import Counter
 from pathlib import Path
 from flask import Flask, jsonify, render_template, send_file
 
@@ -150,6 +151,9 @@ def get_index_list(atlas):
         return []
     raw = json.loads(idx_file.read_text(encoding="utf-8"))
     items = raw.get("counties") if atlas == "uk" else raw.get("regions", [])
+    # Counts include the extra places that load when the map is zoomed in.
+    extra_counts = count_extras_by_region(atlas)
+    items = [{**r, "count": r.get("count", 0) + extra_counts[r["slug"]]} for r in items]
     _CACHE[key] = items
     return items
 
@@ -198,6 +202,11 @@ def load_extra_tiles(atlas):
         tiles.setdefault(f"{x}_{y}", []).append(row)
     _CACHE[key] = (fields, tiles)
     return _CACHE[key]
+
+
+def count_extras_by_region(atlas):
+    fields, tiles = load_extra_tiles(atlas)
+    return Counter(dict(zip(fields, row))["regionSlug"] for rows in tiles.values() for row in rows)
 
 
 def load_vegas_raw():
@@ -380,6 +389,7 @@ def api_atlas_region(atlas, slug):
     cfg = ATLAS_CONFIG[atlas]
     if slug == cfg["allSlug"]:
         items = load_all_landmarks(atlas)
+        full_count = sum(r["count"] for r in get_index_list(atlas))
         return jsonify({
             "atlas": atlas,
             "slug": slug,
@@ -387,7 +397,7 @@ def api_atlas_region(atlas, slug):
             "group": cfg["title"],
             "isOverview": True,
             "groupFilter": None,
-            "tagline": f"{len(items):,} Landmarks across {cfg['title']}",
+            "tagline": f"{full_count:,} Landmarks across {cfg['title']}",
             "camera": cfg["allCamera"],
             "eras": cfg["eras"],
             "landmarks": items,
@@ -399,6 +409,7 @@ def api_atlas_region(atlas, slug):
         matched_group = next((g for g in cfg["groups"] if g.lower().replace(" ", "-") == target_slug), None)
         if matched_group:
             items = [x for x in load_all_landmarks(atlas) if x["groupName"] == matched_group]
+            full_count = sum(r["count"] for r in get_index_list(atlas) if r.get("nation") == matched_group)
             return jsonify({
                 "atlas": atlas,
                 "slug": slug,
@@ -406,7 +417,7 @@ def api_atlas_region(atlas, slug):
                 "group": matched_group,
                 "isOverview": True,
                 "groupFilter": matched_group,
-                "tagline": f"{len(items):,} Landmarks across {matched_group}",
+                "tagline": f"{full_count:,} Landmarks across {matched_group}",
                 "camera": cfg["groupCameras"].get(matched_group, cfg["allCamera"]),
                 "eras": cfg["eras"],
                 "landmarks": items,
@@ -423,9 +434,10 @@ def api_atlas_region(atlas, slug):
         lm["regionName"] = doc["name"]
         lm["groupName"] = doc.get("nation", "")
     doc["landmarks"].sort(key=lambda x: (x["built"], x["name"]))
+    full_count = len(doc["landmarks"]) + count_extras_by_region(atlas)[doc["slug"]]
     tagline = re.sub(
         r"\b\d[\d,]*\s+Notable\s+Landmarks",
-        f"{len(doc['landmarks']):,} Notable Landmarks",
+        f"{full_count:,} Notable Landmarks",
         doc.get("tagline", ""),
         flags=re.IGNORECASE,
     )

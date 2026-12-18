@@ -2,7 +2,7 @@
   "slug": "kiribati",
   "name": "Kiribati",
   "nation": "Oceania",
-  "tagline": "Oceania · 3 Notable Landmarks",
+  "tagline": "Oceania · 6 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Kiribati (Oceania) in 3D.",
   "bbox": [
     -174.5129,
@@ -112,6 +112,57 @@
       "summary": "Sacred Heart Cathedral — Cathedral in South Tarawa, Kiribati in Kiribati.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacred_Heart_Cathedral,_Kiribati",
       "notability": 25
+    },
+    {
+      "id": "kiribati-te-umanibong",
+      "name": "Te Umanibong",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 1.3665,
+      "lng": 173.12142,
+      "location": "Kiribati, Oceania",
+      "condition": "Museum in Kiribati",
+      "summary": "Te Umanibong — Museum in Kiribati in Kiribati.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Te_Umanibong",
+      "notability": 27
+    },
+    {
+      "id": "kiribati-aeon-point",
+      "name": "Aeon Point",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 1.759,
+      "lng": -157.173,
+      "location": "Kiribati, Oceania",
+      "condition": "Notable landmark",
+      "summary": "Aeon Point — Notable landmark in Kiribati.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aeon_Point",
+      "notability": 16
+    },
+    {
+      "id": "kiribati-phoenix-islands-protected-area",
+      "name": "Phoenix Islands Protected Area",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "modern",
+      "lat": -3.649722,
+      "lng": -172.8575,
+      "location": "Kiribati, Oceania",
+      "condition": "UNESCO World Heritage Site · Large marine protected area in the central pacific",
+      "summary": "Phoenix Islands Protected Area — UNESCO World Heritage Site · Large marine protected area in the central pacific in Kiribati.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Phoenix_Islands_Protected_Area",
+      "notability": 74
     }
   ]
 }

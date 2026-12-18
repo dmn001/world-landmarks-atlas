@@ -53,6 +53,27 @@ CREATE TABLE IF NOT EXISTS pageviews (
     views INTEGER NOT NULL DEFAULT 0
 );
 
+-- Known landmark types that have an English Wikipedia article but no coordinates on Wikidata (for
+-- example Alton Towers). fill_coordinates.py looks the coordinates up and moves them into entities.
+CREATE TABLE IF NOT EXISTS missing_coords (
+    qid TEXT PRIMARY KEY,
+    label TEXT NOT NULL,
+    description TEXT NOT NULL DEFAULT '',
+    enwiki_title TEXT NOT NULL,
+    sitelinks INTEGER NOT NULL DEFAULT 0,
+    country_qid TEXT NOT NULL DEFAULT '',
+    inception_year INTEGER,
+    demolished_year INTEGER,
+    is_ruin INTEGER NOT NULL DEFAULT 0,
+    p31_qids TEXT NOT NULL DEFAULT '',
+    p1435_qids TEXT NOT NULL DEFAULT ''
+);
+
+CREATE TABLE IF NOT EXISTS ingest_meta (
+    key TEXT PRIMARY KEY,
+    value TEXT NOT NULL
+);
+
 CREATE INDEX IF NOT EXISTS idx_entities_country ON entities(country_qid);
 CREATE INDEX IF NOT EXISTS idx_entities_sitelinks ON entities(sitelinks DESC);
 CREATE INDEX IF NOT EXISTS idx_entities_enwiki ON entities(enwiki_title);
@@ -120,9 +141,17 @@ def parse_entity_line(
     min_sitelinks: int = 2,
     require_enwiki: bool = True,
     filter_known_p31: bool = False,
+    keep_missing_coords: bool = False,
 ) -> tuple | None:
+    """Return an `entities` row. With `keep_missing_coords`, known landmark types without coordinates are
+    returned too, with None for latitude and longitude."""
     # Fast byte-level pre-filter: skip non-items and entities lacking coordinates (P625)
-    if b'"P625"' not in raw_line or b'"type":"item"' not in raw_line and b'"type": "item"' not in raw_line:
+    if keep_missing_coords:
+        if b'"P625"' not in raw_line and not (b'"enwiki"' in raw_line and b'"P17"' in raw_line):
+            return None
+    elif b'"P625"' not in raw_line:
+        return None
+    if b'"type":"item"' not in raw_line and b'"type": "item"' not in raw_line:
         return None
 
     line = raw_line.strip()
@@ -155,10 +184,12 @@ def parse_entity_line(
 
     claims = obj.get("claims") or {}
     coord = extract_coord(claims)
-    if coord is None:
-        return None
-
     p31_list = extract_claim_qids(claims, "P31")
+    if coord is None:
+        if not (keep_missing_coords and enwiki_title and set(p31_list) & ALLOWED_P31):
+            return None
+        coord = (None, None)
+
     p1435_list = extract_claim_qids(claims, "P1435")
 
     if filter_known_p31 and not (set(p31_list) & ALLOWED_P31) and not p1435_list:
@@ -200,12 +231,33 @@ def init_db(db_path: Path) -> sqlite3.Connection:
     return conn
 
 
+def save_missing_coords(conn: sqlite3.Connection, rows: list[tuple]) -> None:
+    conn.executemany("INSERT OR REPLACE INTO missing_coords VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)", rows)
+    conn.commit()
+
+
+def set_ingest_status(conn: sqlite3.Connection, status: str) -> None:
+    """Record whether `entities` covers the whole dump ("complete") or only part of it."""
+    conn.execute("INSERT OR REPLACE INTO ingest_meta (key, value) VALUES ('status', ?)", (status,))
+    conn.commit()
+
+
+def get_ingest_status(conn: sqlite3.Connection) -> str:
+    """Return "complete", "running" (also what a killed run leaves behind), "limited" or "unknown"."""
+    try:
+        row = conn.execute("SELECT value FROM ingest_meta WHERE key = 'status'").fetchone()
+    except sqlite3.OperationalError:  # database predates ingest_meta
+        return "unknown"
+    return row[0] if row else "unknown"
+
+
 def iter_dump_rows(
     dump_path: Path,
     min_sitelinks: int = 2,
     require_enwiki: bool = True,
     filter_known_p31: bool = False,
     limit: int | None = None,
+    keep_missing_coords: bool = False,
 ) -> Iterator[tuple]:
     scanned = 0
     matched = 0
@@ -218,6 +270,7 @@ def iter_dump_rows(
                 min_sitelinks=min_sitelinks,
                 require_enwiki=require_enwiki,
                 filter_known_p31=filter_known_p31,
+                keep_missing_coords=keep_missing_coords,
             )
             if row is not None:
                 matched += 1
@@ -242,6 +295,7 @@ def ingest_dump(
     filter_known_p31: bool = False,
     limit: int | None = None,
     batch_size: int = 2000,
+    keep_missing_coords: bool = False,
 ) -> int:
     conn = init_db(db_path)
     insert_sql = """
@@ -252,15 +306,22 @@ def ingest_dump(
         ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
     """
     batch: list[tuple] = []
+    missing: list[tuple] = []
     total = 0
     try:
+        # Stays "running" if the process dies, so curate/export can refuse a half-read dump.
+        set_ingest_status(conn, "running")
         for row in iter_dump_rows(
             dump_path,
             min_sitelinks=min_sitelinks,
             require_enwiki=require_enwiki,
             filter_known_p31=filter_known_p31,
             limit=limit,
+            keep_missing_coords=keep_missing_coords,
         ):
+            if row[5] is None:
+                missing.append(row[:5] + row[7:])
+                continue
             batch.append(row)
             if len(batch) >= batch_size:
                 conn.executemany(insert_sql, batch)
@@ -271,6 +332,8 @@ def ingest_dump(
             conn.executemany(insert_sql, batch)
             conn.commit()
             total += len(batch)
+        save_missing_coords(conn, missing)
+        set_ingest_status(conn, "complete" if limit is None else "limited")
     finally:
         conn.close()
     return total
@@ -287,6 +350,11 @@ def main() -> None:
         action="store_true",
         help="Only store items matching configured P31 landmark classes or having P1435 heritage",
     )
+    parser.add_argument(
+        "--keep-missing-coords",
+        action="store_true",
+        help="Also record landmarks without coordinates, for fill_coordinates.py (slower)",
+    )
     parser.add_argument("--limit", type=int, default=None, help="Stop after N matched entities (for dev testing)")
     args = parser.parse_args()
 
@@ -298,6 +366,7 @@ def main() -> None:
         require_enwiki=not args.allow_non_enwiki,
         filter_known_p31=args.filter_known_p31,
         limit=args.limit,
+        keep_missing_coords=args.keep_missing_coords,
     )
     print(f"Ingested {count:,} geo-located entities into {args.db} in {time.monotonic() - t0:.1f}s")
 

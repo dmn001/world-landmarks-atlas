@@ -12,11 +12,11 @@ import argparse
 import json
 import math
 import re
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
-from .config import DEFAULT_DEDUP_METERS
-from .curate import CuratedLandmark, curate_from_db
+from .config import DEFAULT_DEDUP_METERS, EXTRAS_DEDUP_METERS
+from .curate import CuratedLandmark, curate_from_db, find_excluded_settlements
 
 
 def point_in_ring(x: float, y: float, ring: list[list[float]]) -> bool:
@@ -173,6 +173,45 @@ def to_atlas_entry(atlas: str, region_slug: str, region_name: str, nation: str, 
     }
 
 
+# Fields of an extra place, in the order they are stored in extras.json
+EXTRA_FIELDS = [
+    "id", "name", "built", "yearDisplay", "ruinedYear", "status", "category", "era",
+    "lat", "lng", "condition", "wikipediaUrl", "notability", "regionSlug",
+]
+
+
+def write_extras(path: Path, extras: list[dict]) -> None:
+    """Store extra places as compact arrays, one per line. `summary` and `location` are rebuilt by the app."""
+    rows = sorted(extras, key=lambda x: (x["regionSlug"], x["id"]))
+    lines = ",\n".join(json.dumps([r[f] for f in EXTRA_FIELDS], ensure_ascii=False, separators=(",", ":")) for r in rows)
+    path.write_text(f'{{"fields":{json.dumps(EXTRA_FIELDS)},\n"places":[\n{lines}\n]}}\n', encoding="utf-8")
+
+
+def bucket_by_region(
+    all_items: list[CuratedLandmark], atlas: str, spatial: list[dict], known_slugs: set[str]
+) -> dict[str, list[CuratedLandmark]]:
+    bucketed: dict[str, list[CuratedLandmark]] = defaultdict(list)
+    offshore: list[CuratedLandmark] = []
+    slugs_by_country: dict[str, Counter] = defaultdict(Counter)
+    for it in all_items:
+        if atlas == "uk" and not (49.8 <= it.lat <= 61.0 and -8.8 <= it.lng <= 2.0):
+            continue
+        reg = find_region(it.lng, it.lat, spatial)
+        if reg and reg["slug"] in known_slugs:
+            bucketed[reg["slug"]].append(it)
+            slugs_by_country[it.country_qid][reg["slug"]] += 1
+        elif reg is None:
+            offshore.append(it)
+
+    # Reefs and remote islands (Great Barrier Reef, Easter Island) lie outside every border polygon.
+    # Place them in the region that holds most of their country's other landmarks.
+    if atlas == "world":
+        for it in offshore:
+            if slugs_by_country[it.country_qid]:
+                bucketed[slugs_by_country[it.country_qid].most_common(1)[0][0]].append(it)
+    return bucketed
+
+
 def export_atlas(
     db_path: Path,
     data_dir: Path,
@@ -181,22 +220,41 @@ def export_atlas(
     top_n_per_region: int = 25,
     dedup_meters: float = DEFAULT_DEDUP_METERS,
     dry_run: bool = False,
+    keep_existing: bool = False,
+    allow_partial: bool = False,
+    always_include_score: float | None = None,
+    extras_min_score: float | None = None,
 ) -> dict:
+    """Write curated landmarks into `data/<atlas>`.
+
+    By default each region is replaced by the new top N. With `keep_existing`, entries already in
+    the region files are kept unchanged and only top-N landmarks that are missing get added, so a
+    region can exceed `top_n_per_region`. The one exception is ordinary towns, which are dropped.
+
+    Landmarks scoring at least `always_include_score` are exported whatever their rank, so a fixed
+    cap cannot cut famous places from crowded regions.
+
+    With `extras_min_score`, places below the cap that reach this score go to `extras.json`; the app
+    loads them only for the area on screen once the map is zoomed in.
+    """
     borders_path = data_dir / "uk" / "uk_borders.geojson" if atlas == "uk" else data_dir / atlas / "borders.geojson"
     reg_dir = data_dir / "uk" / "counties" if atlas == "uk" else data_dir / atlas / "regions"
     idx_path = data_dir / "uk" / "counties_index.json" if atlas == "uk" else data_dir / atlas / "regions_index.json"
 
     country_filter = {"Q145"} if atlas == "uk" else ({"Q30"} if atlas == "us" else None)
     # Pull generously per country before spatial bucketing into states/counties
-    per_country_cap = 0 if atlas in ("uk", "us") else top_n_per_region
-    ranked = curate_from_db(
-        db_path=db_path,
-        mode=mode,
-        top_n_per_country=per_country_cap,
-        dedup_meters=dedup_meters,
-        min_sitelinks=2 if atlas in ("uk", "us") else 3,
-        country_filter=country_filter,
-    )
+    no_cap = atlas in ("uk", "us") or always_include_score is not None or extras_min_score is not None
+    per_country_cap = 0 if no_cap else top_n_per_region
+    curate_options = {
+        "db_path": db_path,
+        "mode": mode,
+        "top_n_per_country": per_country_cap,
+        "min_sitelinks": 2 if atlas in ("uk", "us") else 3,
+        "country_filter": country_filter,
+        "allow_partial": allow_partial,
+    }
+    ranked = curate_from_db(dedup_meters=dedup_meters, **curate_options)
+    excluded_urls = find_excluded_settlements(db_path) if keep_existing else set()
     all_items = [it for items in ranked.values() for it in items]
     spatial = build_spatial_index(borders_path)
     docs = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in reg_dir.glob("*.json")}
@@ -209,35 +267,65 @@ def export_atlas(
         for lm in d.get("landmarks", [])
     }
 
-    bucketed: dict[str, list[CuratedLandmark]] = defaultdict(list)
-    for it in all_items:
-        if atlas == "uk" and not (49.8 <= it.lat <= 61.0 and -8.8 <= it.lng <= 2.0):
-            continue
-        reg = find_region(it.lng, it.lat, spatial)
-        if reg and reg["slug"] in docs:
-            bucketed[reg["slug"]].append(it)
+    bucketed = bucket_by_region(all_items, atlas, spatial, set(docs))
+    extra_candidates: dict[str, list[CuratedLandmark]] = {}
+    if extras_min_score is not None:
+        near = curate_from_db(dedup_meters=min(dedup_meters, EXTRAS_DEDUP_METERS), **curate_options)
+        near_items = [it for items in near.values() for it in items if it.score >= extras_min_score]
+        extra_candidates = bucket_by_region(near_items, atlas, spatial, set(docs))
 
     after_total = 0
     after_covered = 0
     after_names: set[str] = set()
-    sample_added: list[str] = []
+    added: list[dict] = []
+    removed: list[dict] = []
+    extras: list[dict] = []
 
     for slug, doc in docs.items():
         items = sorted(bucketed.get(slug, []), key=lambda x: (-x.score, -x.sitelinks, x.name))
         if top_n_per_region > 0:
-            items = items[:top_n_per_region]
+            items = [
+                it
+                for rank, it in enumerate(items)
+                if rank < top_n_per_region or (always_include_score is not None and it.score >= always_include_score)
+            ]
+        previous = doc.get("landmarks", [])
         new_landmarks = []
-        used_ids: set[str] = set()
+        if keep_existing:
+            new_landmarks = [lm for lm in previous if lm.get("wikipediaUrl") not in excluded_urls]
+        used_ids: set[str] = {lm["id"] for lm in new_landmarks}
+        kept_keys = {lm["name"].lower() for lm in new_landmarks} | {lm.get("wikipediaUrl") for lm in new_landmarks}
         for it in items:
+            if keep_existing and (it.name.lower() in kept_keys or it.wikipedia_url in kept_keys):
+                continue
             entry = to_atlas_entry(atlas, slug, doc["name"], doc.get("nation", ""), it)
             if entry["id"] in used_ids:
                 entry["id"] = f"{entry['id']}-{it.qid.lower()}"
             used_ids.add(entry["id"])
             new_landmarks.append(entry)
-            after_names.add(entry["name"].lower())
-            if entry["name"].lower() not in before_names and len(sample_added) < 15:
-                sample_added.append(f"{entry['name']} ({doc['name']})")
 
+        if extras_min_score is not None:
+            shown = {lm.get("wikipediaUrl") or lm["name"].lower() for lm in new_landmarks}
+            for it in sorted(extra_candidates.get(slug, []), key=lambda x: (-x.score, -x.sitelinks, x.name)):
+                if it.score < extras_min_score or (it.wikipedia_url or it.name.lower()) in shown:
+                    continue
+                entry = to_atlas_entry(atlas, slug, doc["name"], doc.get("nation", ""), it)
+                if entry["id"] in used_ids:
+                    entry["id"] = f"{entry['id']}-{it.qid.lower()}"
+                used_ids.add(entry["id"])
+                extras.append({**entry, "regionSlug": slug})
+
+        def key(lm: dict) -> str:
+            return lm.get("wikipediaUrl") or lm["name"].lower()
+
+        old_keys, new_keys = {key(lm) for lm in previous}, {key(lm) for lm in new_landmarks}
+        for group, source, other in ((added, new_landmarks, old_keys), (removed, previous, new_keys)):
+            group.extend(
+                {"region": doc["name"], "name": lm["name"], "notability": lm["notability"]}
+                for lm in source
+                if key(lm) not in other
+            )
+        after_names.update(lm["name"].lower() for lm in new_landmarks)
         new_landmarks.sort(key=lambda x: (x["built"], x["name"]))
         after_total += len(new_landmarks)
         if new_landmarks:
@@ -272,9 +360,13 @@ def export_atlas(
         idx_data[key] = sorted(by_slug.values(), key=lambda x: x["name"])
         idx_path.write_text(json.dumps(idx_data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
+    if extras_min_score is not None and not dry_run:
+        write_extras(reg_dir.parent / "extras.json", extras)
+
     return {
         "atlas": atlas,
         "mode": mode,
+        "extras_total": len(extras),
         "before_total": before_total,
         "after_total": after_total,
         "before_covered": before_covered,
@@ -282,7 +374,8 @@ def export_atlas(
         "total_regions": len(docs),
         "new_unique_names": len(after_names - before_names),
         "removed_unique_names": len(before_names - after_names),
-        "sample_added": sample_added,
+        "added": sorted(added, key=lambda x: (-x["notability"], x["name"])),
+        "removed": sorted(removed, key=lambda x: (-x["notability"], x["name"])),
     }
 
 
@@ -297,9 +390,21 @@ def main() -> None:
     parser.add_argument("--top-uk", type=int, default=40)
     parser.add_argument("--dedup-meters", type=float, default=DEFAULT_DEDUP_METERS)
     parser.add_argument("--dry-run", action="store_true", help="Compute diff report without modifying files")
+    parser.add_argument("--keep-existing", action="store_true", help="Keep current entries and only add missing ones")
+    for name in ("world", "us", "uk"):
+        parser.add_argument(
+            f"--always-{name}", type=float, help=f"Also export every {name} landmark with at least this score"
+        )
+    parser.add_argument(
+        "--extras-min-score", type=float, help="Write other places with at least this score to extras.json"
+    )
+    parser.add_argument("--allow-partial", action="store_true", help="Export even if the ingest did not finish")
+    parser.add_argument("--report", type=Path, help="Write the full added/removed lists to this JSON file")
     args = parser.parse_args()
 
     caps = {"world": args.top_world, "us": args.top_us, "uk": args.top_uk}
+    always = {"world": args.always_world, "us": args.always_us, "uk": args.always_uk}
+    reports = []
     for atlas in args.atlases:
         report = export_atlas(
             db_path=args.db,
@@ -309,8 +414,17 @@ def main() -> None:
             top_n_per_region=caps[atlas],
             dedup_meters=args.dedup_meters,
             dry_run=args.dry_run,
+            keep_existing=args.keep_existing,
+            allow_partial=args.allow_partial,
+            always_include_score=always[atlas],
+            extras_min_score=args.extras_min_score,
         )
-        print(json.dumps(report, indent=2, ensure_ascii=False))
+        reports.append(report)
+        summary = {k: v[:15] if k in ("added", "removed") else v for k, v in report.items()}
+        summary["added_count"], summary["removed_count"] = len(report["added"]), len(report["removed"])
+        print(json.dumps(summary, indent=2, ensure_ascii=False))
+    if args.report:
+        args.report.write_text(json.dumps(reports, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

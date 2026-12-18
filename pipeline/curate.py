@@ -19,12 +19,22 @@ from dataclasses import asdict, dataclass
 from pathlib import Path
 
 from .config import (
+    BROAD_TYPE_MATCHES,
     CATEGORY_PRIORITY,
+    COUNTRY_FALLBACK,
+    DEDUP_PROTECTED_SCORE,
+    DEDUP_PROTECTED_SITELINKS,
     DEFAULT_DEDUP_METERS,
     DEFAULT_HERITAGE_BOOST,
     HERITAGE_BOOSTS,
+    NOT_LANDMARK_QIDS,
     P31_CATEGORY_MAP,
+    SETTLEMENT_QIDS,
+    STANDING_DESPITE_P576,
+    VISITABLE_REMAINS_QIDS,
+    WEAK_SETTLEMENT_MATCHES,
 )
+from .ingest_wikidata import get_ingest_status
 
 EARTH_RADIUS_M = 6_371_000.0
 
@@ -72,6 +82,38 @@ def map_category(p31_qids: list[str], p1435_qids: list[str]) -> str | None:
     return None
 
 
+def is_ordinary_settlement(p31_qids: list[str], p1435_qids: list[str]) -> bool:
+    """True for non-UNESCO towns whose only landmark evidence is a weak type such as "fortress"."""
+    if "Q9259" in p1435_qids or not SETTLEMENT_QIDS & set(p31_qids):
+        return False
+    return {q for q in p31_qids if q in P31_CATEGORY_MAP} <= WEAK_SETTLEMENT_MATCHES
+
+
+def is_institution_or_transport(p31_qids: list[str], p1435_qids: list[str]) -> bool:
+    """True for universities, airports, towns and so on whose only landmark evidence is a broad type."""
+    if "Q9259" in p1435_qids or not NOT_LANDMARK_QIDS & set(p31_qids):
+        return False
+    return {q for q in p31_qids if q in P31_CATEGORY_MAP} <= BROAD_TYPE_MATCHES
+
+
+def wikipedia_url(enwiki_title: str) -> str:
+    return f"https://en.wikipedia.org/wiki/{enwiki_title.replace(' ', '_')}" if enwiki_title else ""
+
+
+def find_excluded_settlements(db_path: Path) -> set[str]:
+    """Wikipedia URLs of every town that `is_ordinary_settlement` rules out."""
+    conn = sqlite3.connect(str(db_path))
+    try:
+        rows = conn.execute("SELECT enwiki_title, p31_qids, p1435_qids FROM entities WHERE enwiki_title != ''")
+        return {
+            wikipedia_url(title)
+            for title, p31, p1435 in rows
+            if is_ordinary_settlement([q for q in p31.split(",") if q], [q for q in p1435.split(",") if q])
+        }
+    finally:
+        conn.close()
+
+
 def compute_heritage_boost(p1435_qids: list[str]) -> float:
     if not p1435_qids:
         return 0.0
@@ -105,7 +147,10 @@ def deduplicate_nearby(
     candidates: list[CuratedLandmark],
     radius_meters: float = DEFAULT_DEDUP_METERS,
 ) -> list[CuratedLandmark]:
-    """Greedy spatial clustering: highest-scoring landmark absorbs nearby sub-entities within `radius_meters`."""
+    """Greedy spatial clustering: highest-scoring landmark absorbs nearby sub-entities within `radius_meters`.
+
+    Landmarks reaching `DEDUP_PROTECTED_SITELINKS` or `DEDUP_PROTECTED_SCORE` are never absorbed.
+    """
     if radius_meters <= 0:
         return candidates
 
@@ -131,7 +176,8 @@ def deduplicate_nearby(
             if duplicate_of is not None:
                 break
 
-        if duplicate_of is not None:
+        protected = item.sitelinks >= DEDUP_PROTECTED_SITELINKS or item.score >= DEDUP_PROTECTED_SCORE
+        if duplicate_of is not None and not protected:
             if duplicate_of.merged_qids is None:
                 duplicate_of.merged_qids = []
             duplicate_of.merged_qids.append(item.qid)
@@ -149,12 +195,19 @@ def curate_from_db(
     dedup_meters: float = DEFAULT_DEDUP_METERS,
     min_sitelinks: int = 2,
     country_filter: set[str] | None = None,
+    allow_partial: bool = False,
 ) -> dict[str, list[CuratedLandmark]]:
     if mode not in ("travel", "historical"):
         raise ValueError(f"Unsupported mode: {mode!r} (expected 'travel' or 'historical')")
 
     conn = sqlite3.connect(str(db_path))
     try:
+        status = get_ingest_status(conn)
+        if status != "complete" and not allow_partial:
+            raise RuntimeError(
+                f"{db_path} is not a finished ingest (status: {status}); landmarks would be silently missing. "
+                "Re-run pipeline.ingest_wikidata to the end, or pass --allow-partial."
+            )
         rows = conn.execute(
             """
             SELECT e.qid, e.label, e.description, e.enwiki_title, e.sitelinks,
@@ -189,6 +242,7 @@ def curate_from_db(
             views,
         ) = row
 
+        country_qid = country_qid or COUNTRY_FALLBACK.get(qid, "")
         if not country_qid:
             continue
         if country_filter and country_qid not in country_filter:
@@ -197,10 +251,14 @@ def curate_from_db(
         p31_list = [q for q in p31_csv.split(",") if q]
         p1435_list = [q for q in p1435_csv.split(",") if q]
         category = map_category(p31_list, p1435_list)
-        if category is None:
+        if category is None or is_ordinary_settlement(p31_list, p1435_list):
+            continue
+        if is_institution_or_transport(p31_list, p1435_list):
             continue
 
-        is_ruin = bool(is_ruin_int)
+        if qid in STANDING_DESPITE_P576:
+            demolished = None
+        is_ruin = bool(is_ruin_int) or qid in VISITABLE_REMAINS_QIDS
         is_demolished = demolished is not None
 
         # Travel / discovery mode filters out non-ruin demolished items (P576)
@@ -214,7 +272,7 @@ def curate_from_db(
 
         heritage_boost = compute_heritage_boost(p1435_list)
         score = score_landmark(sitelinks, views, heritage_boost, inception, mode)
-        wiki_url = f"https://en.wikipedia.org/wiki/{enwiki_title.replace(' ', '_')}" if enwiki_title else ""
+        wiki_url = wikipedia_url(enwiki_title)
 
         by_country[country_qid].append(
             CuratedLandmark(
@@ -270,6 +328,7 @@ def main() -> None:
     parser.add_argument("--dedup-meters", type=float, default=DEFAULT_DEDUP_METERS, help="Spatial dedup radius in meters")
     parser.add_argument("--min-sitelinks", type=int, default=2, help="Minimum sitelinks threshold")
     parser.add_argument("--countries", nargs="*", help="Optional list of Wikidata country QIDs (e.g. Q145 Q30)")
+    parser.add_argument("--allow-partial", action="store_true", help="Curate even if the ingest did not finish")
     parser.add_argument("--out-json", type=Path, help="Output JSON file path")
     parser.add_argument("--out-parquet", type=Path, help="Optional Parquet output path (requires pyarrow)")
     args = parser.parse_args()
@@ -282,6 +341,7 @@ def main() -> None:
         dedup_meters=args.dedup_meters,
         min_sitelinks=args.min_sitelinks,
         country_filter=country_filter,
+        allow_partial=args.allow_partial,
     )
 
     flat_records = [asdict(item) for items in ranked.values() for item in items]

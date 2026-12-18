@@ -2,7 +2,7 @@
   "slug": "east-dunbartonshire",
   "name": "East Dunbartonshire",
   "nation": "Scotland",
-  "tagline": "Scotland · 9 Notable Landmarks",
+  "tagline": "Scotland · 15 Notable Landmarks",
   "description": "Explore 3 historic and modern landmarks across East Dunbartonshire, Scotland, in 3D terrain.",
   "bbox": [
     -4.40205,
@@ -69,7 +69,7 @@
       "yearDisplay": "142",
       "ruinedYear": null,
       "status": "standing",
-      "category": "castle",
+      "category": "ancient",
       "era": "ancient",
       "lat": 55.967,
       "lng": -4.067,
@@ -97,6 +97,23 @@
       "notability": 30
     },
     {
+      "id": "east-dunbartonshire-auld-aisle-cemetery",
+      "name": "Auld Aisle Cemetery",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "victorian",
+      "lat": 55.93124,
+      "lng": -4.13807,
+      "location": "East Dunbartonshire, Scotland",
+      "condition": "Cemetery in East Dunbartonshire, Scotland, UK",
+      "summary": "Auld Aisle Cemetery — Cemetery in East Dunbartonshire, Scotland, UK in East Dunbartonshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Auld_Aisle_Cemetery",
+      "notability": 24
+    },
+    {
       "id": "east-dunbartonshire-bar-hill-roman-fort",
       "name": "Bar Hill Roman fort",
       "built": 1850,
@@ -112,6 +129,57 @@
       "summary": "Bar Hill Roman fort — Site of Roman fort on the Antonine Wall in central Scotland in East Dunbartonshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bar_Hill_Fort",
       "notability": 36
+    },
+    {
+      "id": "east-dunbartonshire-forth-and-clyde-canal",
+      "name": "Forth and Clyde Canal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "victorian",
+      "lat": 55.939615,
+      "lng": -4.15111,
+      "location": "East Dunbartonshire, Scotland",
+      "condition": "Canal in West Dunbartonshire, United Kingdom",
+      "summary": "Forth and Clyde Canal — Canal in West Dunbartonshire, United Kingdom in East Dunbartonshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Forth_and_Clyde_Canal",
+      "notability": 54
+    },
+    {
+      "id": "east-dunbartonshire-huntershill-house",
+      "name": "Huntershill House",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "victorian",
+      "lat": 55.899358,
+      "lng": -4.226256,
+      "location": "East Dunbartonshire, Scotland",
+      "condition": "House in Glasgow, East Dunbartonshire, Scotland, UK",
+      "summary": "Huntershill House — House in Glasgow, East Dunbartonshire, Scotland, UK in East Dunbartonshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Huntershill_House",
+      "notability": 22
+    },
+    {
+      "id": "east-dunbartonshire-lennox-castle",
+      "name": "Lennox Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "victorian",
+      "lat": 55.977361,
+      "lng": -4.235528,
+      "location": "East Dunbartonshire, Scotland",
+      "condition": "Castle and former hospital in East Dunbartonshire, Scotland, UK",
+      "summary": "Lennox Castle — Castle and former hospital in East Dunbartonshire, Scotland, UK in East Dunbartonshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lennox_Castle",
+      "notability": 35
     },
     {
       "id": "east-dunbartonshire-lennoxtown-training-centre",
@@ -182,6 +250,23 @@
       "notability": 21
     },
     {
+      "id": "east-dunbartonshire-kirkintilloch-town-hall",
+      "name": "Kirkintilloch Town Hall",
+      "built": 1906,
+      "yearDisplay": "1906",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "victorian",
+      "lat": 55.9401,
+      "lng": -4.15839,
+      "location": "East Dunbartonshire, Scotland",
+      "condition": "Building in Kirkintilloch, East Dunbartonshire, Scotland, UK",
+      "summary": "Kirkintilloch Town Hall — Building in Kirkintilloch, East Dunbartonshire, Scotland, UK in East Dunbartonshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kirkintilloch_Town_Hall",
+      "notability": 20
+    },
+    {
       "id": "east-dunbartonshire-adamslie-park",
       "name": "Adamslie Park",
       "built": 1926,
@@ -214,6 +299,23 @@
       "summary": "Antermony Loch — Lake in East Dunbartonshire, Scotland, UK, outflows south via a watercourse to River Kelvin in East Dunbartonshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Antermony_Loch",
       "notability": 18
+    },
+    {
+      "id": "east-dunbartonshire-lenzie-moss",
+      "name": "Lenzie Moss",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 55.92098,
+      "lng": -4.16515,
+      "location": "East Dunbartonshire, Scotland",
+      "condition": "Nature reserve in East Dunbartonshire, Scotland, UK",
+      "summary": "Lenzie Moss — Nature reserve in East Dunbartonshire, Scotland, UK in East Dunbartonshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lenzie_Moss",
+      "notability": 17
     }
   ]
 }

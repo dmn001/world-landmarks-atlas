@@ -2,7 +2,7 @@
   "slug": "w-sahara",
   "name": "W. Sahara",
   "nation": "Africa",
-  "tagline": "Africa · 0 Notable Landmarks",
+  "tagline": "Africa · 1 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in W. Sahara (Africa) in 3D.",
   "bbox": [
     -17.0988,
@@ -61,5 +61,23 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "w-sahara-stade-municipal-de-nouadhibou",
+      "name": "Stade Municipal de Nouadhibou",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 20.9132,
+      "lng": -17.0467,
+      "location": "W. Sahara, Africa",
+      "condition": "Stadium in Mauritania",
+      "summary": "Stade Municipal de Nouadhibou — Stadium in Mauritania in W. Sahara.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nouadhibou_Municipal_Stadium",
+      "notability": 25
+    }
+  ]
 }

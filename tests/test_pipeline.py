@@ -4,8 +4,18 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from pipeline.curate import curate_from_db, haversine_meters
-from pipeline.ingest_wikidata import ingest_dump
+from app import app, load_all_landmarks
+from pipeline.config import CATEGORY_PRIORITY, P31_CATEGORY_MAP
+from pipeline.curate import (
+    curate_from_db,
+    haversine_meters,
+    is_institution_or_transport,
+    is_ordinary_settlement,
+    map_category,
+)
+from pipeline.export_atlas import export_atlas
+from pipeline.fill_coordinates import fill_coordinates, parse_coordinates
+from pipeline.ingest_wikidata import ingest_dump, init_db, set_ingest_status
 from pipeline.join_pageviews import join_pageviews
 
 
@@ -77,7 +87,7 @@ class TestOfflinePipeline(unittest.TestCase):
             # 3. Distinct bridge ~450m away (should NOT dedup)
             make_wd_item(
                 "Q1003", "Grand Bascule Bridge", "Grand Bascule Bridge", 50,
-                51.5055, -0.0754, "Q145", ["Q1302299"],
+                51.5055, -0.0754, "Q145", ["Q911663"],
                 inception="+1894-00-00T00:00:00Z",
                 desc="Iconic bascule bridge",
             ),
@@ -157,6 +167,193 @@ class TestOfflinePipeline(unittest.TestCase):
         # Top-N cap
         top2 = curate_from_db(self.db_path, mode="travel", top_n_per_country=2, dedup_meters=150.0)
         self.assertEqual(len(top2["Q145"]), 2)
+
+    def test_unfinished_ingest_is_refused(self):
+        ingest_dump(self.dump_path, self.db_path, min_sitelinks=2, limit=2)
+        with self.assertRaisesRegex(RuntimeError, "limited"):
+            curate_from_db(self.db_path)
+
+        # A killed process leaves the status at "running".
+        conn = init_db(self.db_path)
+        set_ingest_status(conn, "running")
+        with self.assertRaisesRegex(RuntimeError, "running"):
+            curate_from_db(self.db_path)
+        self.assertTrue(curate_from_db(self.db_path, allow_partial=True))
+
+        # A database written before ingest_meta existed cannot be trusted either.
+        conn.execute("DROP TABLE ingest_meta")
+        conn.commit()
+        conn.close()
+        with self.assertRaisesRegex(RuntimeError, "unknown"):
+            curate_from_db(self.db_path)
+
+        ingest_dump(self.dump_path, self.db_path, min_sitelinks=2)
+        self.assertIn("Q145", curate_from_db(self.db_path))
+
+    def test_taxonomy_covers_famous_types_and_skips_ordinary_towns(self):
+        self.assertLessEqual(set(P31_CATEGORY_MAP.values()), set(CATEGORY_PRIORITY))
+        self.assertEqual(map_category(["Q56242215", "Q120560"], []), "estate")  # Notre-Dame de Paris
+        self.assertEqual(map_category(["Q853854", "Q101401"], []), "engineering")  # Big Ben
+        self.assertEqual(map_category(["Q1061151"], []), "natural")  # Mount Kilimanjaro
+        self.assertEqual(map_category(["Q1139493"], []), "natural")  # Uluru
+        self.assertEqual(map_category(["Q1784293", "Q42948"], []), "castle")  # Great Wall of China
+
+        self.assertTrue(is_ordinary_settlement(["Q7930989", "Q57831"], []))  # Krasnodar
+        self.assertTrue(is_ordinary_settlement(["Q1549591", "Q2319498"], ["Q8346700"]))  # Volgograd
+        self.assertFalse(is_ordinary_settlement(["Q515"], ["Q9259"]))  # Verona
+        self.assertFalse(is_ordinary_settlement(["Q515", "Q839954"], []))  # Angkor
+        self.assertFalse(is_ordinary_settlement(["Q57831"], []))  # a fortress that is not a town
+
+    def test_broad_types_keep_places_but_not_institutions(self):
+        self.assertEqual(map_category(["Q3363974"], []), "modern")  # animal theme park, e.g. SeaWorld
+        self.assertTrue(is_institution_or_transport(["Q1497364", "Q3918"], []))  # university campus
+        self.assertFalse(is_institution_or_transport(["Q1497364"], []))
+        self.assertFalse(is_institution_or_transport(["Q1497364", "Q23413", "Q3918"], []))  # also a castle
+        self.assertFalse(is_institution_or_transport(["Q1497364", "Q3918"], ["Q9259"]))
+
+    def test_landmarks_without_coordinates_are_recorded_and_filled(self):
+        dump = self.root / "nocoords.json"
+        park = make_wd_item("Q3001", "Alton Towers", "Alton Towers", 20, None, None, "Q145", ["Q194195"])
+        book = make_wd_item("Q3002", "Some Book", "Some Book", 20, None, None, "Q145", ["Q571"])
+        dump.write_text(json.dumps(park) + "\n" + json.dumps(book) + "\n", encoding="utf-8")
+        db = self.root / "nocoords.sqlite"
+        self.assertEqual(ingest_dump(dump, db), 0)  # skipped by default
+        self.assertEqual(ingest_dump(dump, db, keep_missing_coords=True), 0)
+        asked = []
+
+        def fetch(titles):
+            asked.extend(titles)
+            return {"Alton Towers": (52.9874, -1.8865)}
+
+        self.assertEqual(fill_coordinates(db, fetch=fetch), (1, 1))
+        self.assertEqual(asked, ["Alton Towers"])
+        self.assertEqual([lm.name for lm in curate_from_db(db)["Q145"]], ["Alton Towers"])
+        self.assertEqual(fill_coordinates(db, fetch=fetch), (0, 0))  # nothing left to look up
+
+    def test_wikipedia_coordinates_follow_redirects_and_ignore_other_planets(self):
+        data = {"query": {
+            "redirects": [{"from": "Old Name", "to": "New Name"}],
+            "pages": [
+                {"title": "New Name", "coordinates": [{"lat": 1.0, "lon": 2.0, "primary": True, "globe": "earth"}]},
+                {"title": "Crater", "coordinates": [{"lat": 3.0, "lon": 4.0, "primary": True, "globe": "mars"}]},
+                {"title": "Nowhere"},
+            ],
+        }}
+        self.assertEqual(parse_coordinates(data, ["Old Name", "Crater", "Nowhere"]), {"Old Name": (1.0, 2.0)})
+
+    def test_misleading_demolition_dates_do_not_hide_famous_places(self):
+        dump = self.root / "p576.json"
+        items = [
+            make_wd_item("Q12506", "Hagia Sophia", "Hagia Sophia", 152, 41.0083, 28.98, "Q43", ["Q32815"],
+                         demolished="+0404-00-00T00:00:00Z"),
+            make_wd_item("Q22647", "Troy", "Troy", 123, 39.9575, 26.2389, "Q43", ["Q148837"],
+                         demolished="+0500-00-00T00:00:00Z", p1435=["Q9259"]),
+            make_wd_item("Q1", "Razed Palace", "Razed Palace", 90, 40.0, 30.0, "Q43", ["Q16560"],
+                         demolished="+1900-00-00T00:00:00Z"),
+        ]
+        dump.write_text("\n".join(json.dumps(it) for it in items), encoding="utf-8")
+        ingest_dump(dump, self.db_path, min_sitelinks=2)
+        found = {x.name: (x.status, x.demolished) for x in curate_from_db(self.db_path)["Q43"]}
+        self.assertEqual(found, {"Hagia Sophia": ("standing", None), "Troy": ("ruined", 500)})
+
+    def test_dedup_never_absorbs_famous_neighbours(self):
+        dump = self.root / "athens.json"
+        items = [
+            make_wd_item("Q10288", "Parthenon", "Parthenon", 139, 37.971527, 23.726601, "Q41", ["Q267596"]),
+            make_wd_item("Q131013", "Acropolis of Athens", "Acropolis of Athens", 97, 37.971667, 23.726111, "Q41", ["Q131668"]),
+            make_wd_item("Q3", "Minor Shrine", "Minor Shrine", 12, 37.97208, 23.7265, "Q41", ["Q267596"]),
+            # Under the sitelink limit, but UNESCO status and pageviews lift the score over the limit.
+            make_wd_item("Q4", "Busy Baths", "Busy Baths", 20, 37.9716, 23.7262, "Q41", ["Q839954"], p1435=["Q9259"]),
+        ]
+        dump.write_text("\n".join(json.dumps(it) for it in items), encoding="utf-8")
+        ingest_dump(dump, self.db_path, min_sitelinks=2)
+        views = self.root / "views.txt"
+        views.write_text("en Busy_Baths 100000 0\n", encoding="utf-8")
+        join_pageviews(self.db_path, [views])
+        names = [x.name for x in curate_from_db(self.db_path)["Q41"]]
+        self.assertEqual(names, ["Parthenon", "Acropolis of Athens", "Busy Baths"])
+
+    def test_keep_existing_export_only_adds_missing_landmarks(self):
+        dump = self.root / "towns.json.bz2"
+        town = make_wd_item("Q2001", "Fort Town", "Fort Town", 90, 52.0, -1.0, "Q145", ["Q515", "Q57831"])
+        with bz2.open(self.dump_path) as src, bz2.open(dump, "wb") as dst:
+            dst.write(src.read() + json.dumps(town).encode("utf-8") + b"\n")
+            reef = make_wd_item("Q2002", "Offshore Reef", "Offshore Reef", 30, 58.0, -20.0, "Q145", ["Q11292"])
+            dst.write(json.dumps(reef).encode("utf-8") + b"\n")
+        ingest_dump(dump, self.db_path, min_sitelinks=2)
+
+        def entry(name: str, notability: int) -> dict:
+            url = f"https://en.wikipedia.org/wiki/{name.replace(' ', '_')}"
+            return {"id": f"gb-{name}", "name": name, "built": 1900, "notability": notability, "wikipediaUrl": url}
+
+        local, castle, fort_town = entry("Local Favourite", 3), entry("Royal Castle", 7), entry("Fort Town", 90)
+        world = self.root / "data" / "world"
+        (world / "regions").mkdir(parents=True)
+        ring = [[-9, 49], [2, 49], [2, 61], [-9, 61], [-9, 49]]
+        feature = {
+            "properties": {"slug": "gb", "name": "Britain"},
+            "geometry": {"type": "Polygon", "coordinates": [ring]},
+        }
+        (world / "borders.geojson").write_text(json.dumps({"features": [feature]}), encoding="utf-8")
+        region = {"slug": "gb", "name": "Britain", "nation": "Europe", "landmarks": [local, castle, fort_town]}
+        region_path = world / "regions" / "gb.json"
+        region_path.write_text(json.dumps(region), encoding="utf-8")
+        index = {"regions": [{"slug": "gb", "name": "Britain", "tagline": "", "count": 3}]}
+        index_path = world / "regions_index.json"
+        index_path.write_text(json.dumps(index), encoding="utf-8")
+
+        report = export_atlas(self.db_path, self.root / "data", "world", keep_existing=True)
+
+        landmarks = json.loads(region_path.read_text(encoding="utf-8"))["landmarks"]
+        self.assertIn(local, landmarks)
+        self.assertIn(castle, landmarks)  # unchanged, and not duplicated by the curated copy
+        self.assertEqual(
+            sorted(lm["name"] for lm in landmarks),
+            ["Ancient Abbey Ruins", "Grand Bascule Bridge", "Local Favourite", "Offshore Reef", "Royal Castle"],
+        )
+        self.assertEqual([r["name"] for r in report["removed"]], ["Fort Town"])
+        updated = json.loads(index_path.read_text(encoding="utf-8"))["regions"][0]
+        self.assertEqual(updated["count"], 5)
+        self.assertIn("5 Notable Landmarks", updated["tagline"])
+
+        # A clean export replaces the region: top 1, plus everything above the score threshold.
+        def clean_names(**options) -> list[str]:
+            export_atlas(self.db_path, self.root / "data", "world", top_n_per_region=1, **options)
+            return sorted(lm["name"] for lm in json.loads(region_path.read_text(encoding="utf-8"))["landmarks"])
+
+        self.assertEqual(clean_names(), ["Royal Castle"])
+        self.assertEqual(clean_names(always_include_score=45), ["Ancient Abbey Ruins", "Grand Bascule Bridge", "Royal Castle"])
+
+        # Places below the cap go to extras.json instead, without repeating the main ones.
+        self.assertEqual(clean_names(extras_min_score=20), ["Royal Castle"])
+        extras = json.loads((world / "extras.json").read_text(encoding="utf-8"))
+        rows = [dict(zip(extras["fields"], row)) for row in extras["places"]]
+        self.assertIn("Grand Bascule Bridge", [r["name"] for r in rows])
+        self.assertNotIn("Royal Castle", [r["name"] for r in rows])
+        self.assertTrue(all(r["notability"] >= 20 and r["regionSlug"] == "gb" for r in rows))
+
+
+class ServedExtrasTest(unittest.TestCase):
+    def test_every_listed_tile_is_served_and_ids_are_unique(self):
+        client = app.test_client()
+        for atlas in ("world", "us", "uk"):
+            tiles = client.get(f"/api/atlas/{atlas}/meta").get_json()["extraTiles"]
+            self.assertTrue(tiles)
+            ids = [lm["id"] for lm in load_all_landmarks(atlas)]
+            for key in tiles:
+                doc = client.get(f"/api/atlas/{atlas}/extras/{key}").get_json()
+                lat, lng = doc["fields"].index("lat"), doc["fields"].index("lng")
+                x, y = (int(part) for part in key.split("_"))
+                for row in doc["places"]:
+                    self.assertTrue(x * 5 <= row[lng] + 180 <= (x + 1) * 5 and y * 5 <= row[lat] + 90 <= (y + 1) * 5)
+                    ids.append(row[0])
+            self.assertEqual(len(ids), len(set(ids)), atlas)
+            meta = client.get(f"/api/atlas/{atlas}/meta").get_json()
+            self.assertEqual(meta["totalLandmarks"], len(ids))
+            overview = client.get(f"/api/atlas/{atlas}/region/{meta['allSlug']}").get_json()
+            self.assertTrue(overview["tagline"].startswith(f"{len(ids):,} Landmarks"), overview["tagline"])
+        self.assertEqual(client.get("/api/atlas/world/extras/99_99").status_code, 404)
+        self.assertEqual(client.get("/api/atlas/vegas/meta").get_json()["extraTiles"], [])
 
 
 if __name__ == "__main__":

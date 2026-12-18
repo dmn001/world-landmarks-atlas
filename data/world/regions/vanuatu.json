@@ -2,7 +2,7 @@
   "slug": "vanuatu",
   "name": "Vanuatu",
   "nation": "Oceania",
-  "tagline": "Oceania · 14 Notable Landmarks",
+  "tagline": "Oceania · 21 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Vanuatu (Oceania) in 3D.",
   "bbox": [
     166.5272,
@@ -131,6 +131,23 @@
       "notability": 28
     },
     {
+      "id": "vanuatu-teouma",
+      "name": "Teouma",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -17.7856,
+      "lng": 168.3862,
+      "location": "Vanuatu, Oceania",
+      "condition": "Major archaeological site",
+      "summary": "Teouma — Major archaeological site in Vanuatu.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teouma",
+      "notability": 24
+    },
+    {
       "id": "vanuatu-ambrym",
       "name": "Ambrym",
       "built": 1950,
@@ -163,6 +180,23 @@
       "summary": "Aoba Island — Island in the South Pacific island nation of Vanuatu in Vanuatu.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ambae",
       "notability": 55
+    },
+    {
+      "id": "vanuatu-champagne-beach",
+      "name": "Champagne Beach",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -15.143792,
+      "lng": 167.120381,
+      "location": "Vanuatu, Oceania",
+      "condition": "Beach",
+      "summary": "Champagne Beach — Beach in Vanuatu.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Champagne_Beach_(Vanuatu)",
+      "notability": 26
     },
     {
       "id": "vanuatu-kuwae",
@@ -213,6 +247,40 @@
       "condition": "Mountain",
       "summary": "Lombenben — Mountain in Vanuatu.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Manaro_Voui",
+      "notability": 35
+    },
+    {
+      "id": "vanuatu-lopevi",
+      "name": "Lopevi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -16.833333,
+      "lng": 168.5,
+      "location": "Vanuatu, Oceania",
+      "condition": "Island in Vanuatu",
+      "summary": "Lopevi — Island in Vanuatu in Vanuatu.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lopevi",
+      "notability": 34
+    },
+    {
+      "id": "vanuatu-merelava",
+      "name": "Merelava",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -14.463936,
+      "lng": 168.038292,
+      "location": "Vanuatu, Oceania",
+      "condition": "Island",
+      "summary": "Merelava — Island in Vanuatu.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Merelava",
       "notability": 35
     },
     {
@@ -267,6 +335,23 @@
       "notability": 27
     },
     {
+      "id": "vanuatu-mount-wonvara",
+      "name": "Mount Wonvara",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -13.1611,
+      "lng": 166.562,
+      "location": "Vanuatu, Oceania",
+      "condition": "Mountain in Vanuatu",
+      "summary": "Mount Wonvara — Mountain in Vanuatu in Vanuatu.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Wonvara",
+      "notability": 11
+    },
+    {
       "id": "vanuatu-mount-yasur",
       "name": "Mount Yasur",
       "built": 1950,
@@ -299,6 +384,40 @@
       "summary": "Siri Waterfall — Waterfall in Guau, Vanuatu in Vanuatu.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Siri_Waterfall",
       "notability": 21
+    },
+    {
+      "id": "vanuatu-vanuatu-rain-forests",
+      "name": "Vanuatu rain forests",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -15.33,
+      "lng": 166.92,
+      "location": "Vanuatu, Oceania",
+      "condition": "Terrestrial ecoregion in Vanuatu and Solomon Islands",
+      "summary": "Vanuatu rain forests — Terrestrial ecoregion in Vanuatu and Solomon Islands in Vanuatu.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vanuatu_rain_forests",
+      "notability": 32
+    },
+    {
+      "id": "vanuatu-vanuatu-cultural-centre",
+      "name": "Vanuatu Cultural Centre",
+      "built": 1955,
+      "yearDisplay": "1955",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -17.74521,
+      "lng": 168.31747,
+      "location": "Vanuatu, Oceania",
+      "condition": "National cultural institution of Vanuatu",
+      "summary": "Vanuatu Cultural Centre — National cultural institution of Vanuatu in Vanuatu.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vanuatu_Cultural_Centre",
+      "notability": 27
     }
   ]
 }

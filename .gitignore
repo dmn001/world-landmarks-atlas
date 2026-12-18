@@ -11,3 +11,11 @@ venv/
 .DS_Store
 Thumbs.db
 *.lnk
+
+# Offline data dumps & local stores
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.parquet
+*.bz2
+curated_*.json

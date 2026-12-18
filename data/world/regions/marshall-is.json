@@ -2,7 +2,7 @@
   "slug": "marshall-is",
   "name": "Marshall Is.",
   "nation": "Oceania",
-  "tagline": "Oceania · 2 Notable Landmarks",
+  "tagline": "Oceania · 5 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Marshall Is. (Oceania) in 3D.",
   "bbox": [
     166.8447,
@@ -80,6 +80,40 @@
       "notability": 24
     },
     {
+      "id": "marshall-is-bikini-atoll",
+      "name": "Bikini Atoll",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 11.6,
+      "lng": 165.4,
+      "location": "Marshall Is., Oceania",
+      "condition": "UNESCO World Heritage Site · Atoll of the Marshall Islands, former site of nuclear tests",
+      "summary": "Bikini Atoll — UNESCO World Heritage Site · Atoll of the Marshall Islands, former site of nuclear tests in Marshall Is..",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bikini_Atoll",
+      "notability": 137
+    },
+    {
+      "id": "marshall-is-debrum-house",
+      "name": "Debrum House",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 9.8225,
+      "lng": 169.306389,
+      "location": "Marshall Is., Oceania",
+      "condition": "House in Likiep Atoll, Marshall Islands",
+      "summary": "Debrum House — House in Likiep Atoll, Marshall Islands in Marshall Is..",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Debrum_House",
+      "notability": 28
+    },
+    {
       "id": "marshall-is-sports-stadium",
       "name": "Sports Stadium",
       "built": 1850,
@@ -95,6 +129,23 @@
       "summary": "Sports Stadium — National stadium of the Marshall Islands on Majuro in Marshall Is..",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/ECC_Sports_Stadium",
       "notability": 19
+    },
+    {
+      "id": "marshall-is-cathedral-of-the-assumption-majuro",
+      "name": "Cathedral of the Assumption, Majuro",
+      "built": 1898,
+      "yearDisplay": "1898",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 7.10215,
+      "lng": 171.378525,
+      "location": "Marshall Is., Oceania",
+      "condition": "Church in Delap-Uliga-Djarrit, Marshall Islands",
+      "summary": "Cathedral of the Assumption, Majuro — Church in Delap-Uliga-Djarrit, Marshall Islands in Marshall Is..",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_the_Assumption,_Majuro",
+      "notability": 25
     }
   ]
 }

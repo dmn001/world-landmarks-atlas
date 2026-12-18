@@ -2,7 +2,7 @@
   "slug": "turks-and-caicos-is",
   "name": "Turks and Caicos Is.",
   "nation": "North America",
-  "tagline": "North America · 0 Notable Landmarks",
+  "tagline": "North America · 4 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Turks and Caicos Is. (North America) in 3D.",
   "bbox": [
     -72.3354,
@@ -61,5 +61,74 @@
       "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
     }
   ],
-  "landmarks": []
+  "landmarks": [
+    {
+      "id": "turks-and-caicos-is-our-lady-of-divine-providence-catholic-church-providenciales",
+      "name": "Our Lady of Divine Providence Catholic Church, Providenciales",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 21.782,
+      "lng": -72.2528,
+      "location": "Turks and Caicos Is., North America",
+      "condition": "Church in Turks and Caicos Islands, United Kingdom",
+      "summary": "Our Lady of Divine Providence Catholic Church, Providenciales — Church in Turks and Caicos Islands, United Kingdom in Turks and Caicos Is..",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Divine_Providence_Church,_Providenciales",
+      "notability": 18
+    },
+    {
+      "id": "turks-and-caicos-is-tcifa-national-academy",
+      "name": "TCIFA National Academy",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 21.773,
+      "lng": -72.212,
+      "location": "Turks and Caicos Is., North America",
+      "condition": "Sports venue",
+      "summary": "TCIFA National Academy — Sports venue in Turks and Caicos Is..",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/TCIFA_National_Academy",
+      "notability": 31
+    },
+    {
+      "id": "turks-and-caicos-is-grand-turk-lighthouse",
+      "name": "Grand Turk Lighthouse",
+      "built": 1852,
+      "yearDisplay": "1852",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 21.511611,
+      "lng": -71.1335,
+      "location": "Turks and Caicos Is., North America",
+      "condition": "Lighthouse on Grand Turk Island, Turks and Caicos Islands",
+      "summary": "Grand Turk Lighthouse — Lighthouse on Grand Turk Island, Turks and Caicos Islands in Turks and Caicos Is..",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Turk_Lighthouse",
+      "notability": 25
+    },
+    {
+      "id": "turks-and-caicos-is-blue-hills",
+      "name": "Blue Hills",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 21.8,
+      "lng": -72.283333,
+      "location": "Turks and Caicos Is., North America",
+      "condition": "Mountains in Turks and Caicos Islands",
+      "summary": "Blue Hills — Mountains in Turks and Caicos Islands in Turks and Caicos Is..",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Blue_Hills,_Turks_and_Caicos_Islands",
+      "notability": 25
+    }
+  ]
 }

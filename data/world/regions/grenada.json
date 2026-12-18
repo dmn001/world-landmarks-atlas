@@ -2,7 +2,7 @@
   "slug": "grenada",
   "name": "Grenada",
   "nation": "North America",
-  "tagline": "North America · 5 Notable Landmarks",
+  "tagline": "North America · 10 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Grenada (North America) in 3D.",
   "bbox": [
     -61.7822,
@@ -63,6 +63,23 @@
   ],
   "landmarks": [
     {
+      "id": "grenada-immaculate-conception-cathedral",
+      "name": "Immaculate Conception Cathedral",
+      "built": 1650,
+      "yearDisplay": "1650",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 12.053422,
+      "lng": -61.752123,
+      "location": "Grenada, North America",
+      "condition": "Church in St. George's, Grenada",
+      "summary": "Immaculate Conception Cathedral — Church in St. George's, Grenada in Grenada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Immaculate_Conception_Cathedral,_St._George's",
+      "notability": 26
+    },
+    {
       "id": "grenada-fort-george",
       "name": "Fort George",
       "built": 1850,
@@ -95,6 +112,23 @@
       "summary": "Kirani James Athletic Stadium — Stadium in Grenada in Grenada.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kirani_James_Athletic_Stadium",
       "notability": 38
+    },
+    {
+      "id": "grenada-national-cricket-stadium",
+      "name": "National Cricket Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 12.059056,
+      "lng": -61.752111,
+      "location": "Grenada, North America",
+      "condition": "Cricket stadium in Grenada",
+      "summary": "National Cricket Stadium — Cricket stadium in Grenada in Grenada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Cricket_Stadium_(Grenada)",
+      "notability": 33
     },
     {
       "id": "grenada-grand-etang-lake",
@@ -146,6 +180,57 @@
       "summary": "Tufton Hall Waterfall — Waterfalls in St Mark parish, Grenada in Grenada.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tufton_Hall_Waterfall",
       "notability": 23
+    },
+    {
+      "id": "grenada-grenada-national-museum",
+      "name": "Grenada National Museum",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 12.05,
+      "lng": -61.75,
+      "location": "Grenada, North America",
+      "condition": "Historic building in St George's, Grenada",
+      "summary": "Grenada National Museum — Historic building in St George's, Grenada in Grenada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grenada_National_Museum",
+      "notability": 26
+    },
+    {
+      "id": "grenada-molinere-underwater-sculpture-park",
+      "name": "Molinere Underwater Sculpture Park",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 12.0831,
+      "lng": -61.7631,
+      "location": "Grenada, North America",
+      "condition": "Collection of underwater contemporary art located in the Caribbean",
+      "summary": "Molinere Underwater Sculpture Park — Collection of underwater contemporary art located in the Caribbean in Grenada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Molinere_Underwater_Sculpture_Park",
+      "notability": 32
+    },
+    {
+      "id": "grenada-new-parliament-building",
+      "name": "New Parliament Building",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 12.05384,
+      "lng": -61.74536,
+      "location": "Grenada, North America",
+      "condition": "Home of the Parliament of Grenada",
+      "summary": "New Parliament Building — Home of the Parliament of Grenada in Grenada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Parliament_Building,_Grenada",
+      "notability": 25
     }
   ]
 }
