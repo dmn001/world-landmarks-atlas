@@ -2716,7 +2716,7 @@
     }
     if (state.bordersByAtlas.has(atlas)) return;
     try {
-      const geo = await fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/borders?v=2`);
+      const geo = await fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/borders?v=3`);
       state.bordersByAtlas.set(atlas, geo);
       state.regionLabelsByAtlas.set(atlas, computeRegionLabelGeoJson(geo));
     } catch (e) {

@@ -16,7 +16,7 @@ import urllib.request
 from collections import defaultdict
 from pathlib import Path
 
-from build_world_borders import round_geometry
+from build_borders import COUNTRIES_FILE, SOURCE_URL, STATES_FILE, round_geometry
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
@@ -571,11 +571,11 @@ def build_us():
     reg_dir = us_dir / "regions"
     reg_dir.mkdir(parents=True, exist_ok=True)
 
-    raw = http_get_json("https://raw.githubusercontent.com/PublicaMundi/MappingAPI/master/data/geojson/us-states.json")
+    raw = http_get_json(SOURCE_URL + STATES_FILE)
     states = []
     for f in raw["features"]:
         name = f["properties"]["name"]
-        if name not in US_REGIONS_MAP:
+        if f["properties"]["iso_a2"] != "US" or name not in US_REGIONS_MAP:
             continue
         geom = simplify_geom(f["geometry"], eps=0.01)
         bbox, cam = geom_bbox_and_camera(geom, is_world=False)
@@ -589,7 +589,7 @@ def build_us():
             "group": US_REGIONS_MAP[name],
             "bbox": bbox,
             "camera": cam,
-            "geometry": geom,
+            "geometry": round_geometry(f["geometry"]),
         })
     states.sort(key=lambda s: s["name"])
 
@@ -796,7 +796,7 @@ def build_world():
     reg_dir = world_dir / "regions"
     reg_dir.mkdir(parents=True, exist_ok=True)
 
-    raw = http_get_json("https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_0_countries.geojson")
+    raw = http_get_json(SOURCE_URL + COUNTRIES_FILE)
     valid_conts = {"Europe", "Asia", "Africa", "North America", "South America", "Oceania"}
 
     countries = []

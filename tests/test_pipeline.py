@@ -398,10 +398,16 @@ class ServedExtrasTest(unittest.TestCase):
         self.assertIn("San Siro", found["Giuseppe Meazza Stadium"][10])
         self.assertTrue(all(len(row) in (8, 10, 11) for row in rows))
 
-    def test_country_borders_are_detailed(self) -> None:
-        borders = app.test_client().get("/api/atlas/world/borders").get_json()["features"]
-        shapes = {f["properties"]["slug"]: f["geometry"] for f in borders}
-        self.assertEqual(len(shapes), 233)
+    def test_country_and_state_borders_are_detailed(self) -> None:
+        shapes = {}
+        for atlas, count in (("world", 233), ("us", 51)):
+            borders = app.test_client().get(f"/api/atlas/{atlas}/borders").get_json()["features"]
+            self.assertEqual(len(borders), count)
+            for name, point in (("Michigan", (-87, 43.5)), ("Superior", (-88, 47.8)), ("Victoria", (33, -1))):
+                inside = [f["properties"]["name"] for f in borders if point_in_geom(*point, f["geometry"])]
+                self.assertEqual(inside, [], f"Lake {name} belongs to no {atlas} region")
+            shapes.update({f["properties"]["slug"]: f["geometry"] for f in borders})
+        self.assertGreater(sum(len(ring) for polygon in shapes["delaware"]["coordinates"] for ring in polygon), 100)
         self.assertTrue(point_in_geom(14.5146, 35.8989, shapes["malta"]), "Valletta")
         self.assertGreater(sum(len(ring) for polygon in shapes["hong-kong"]["coordinates"] for ring in polygon), 300)
         for slug, geometry in shapes.items():
