@@ -120,7 +120,7 @@
       "lng": 35.440278,
       "location": "Jordan, Asia",
       "condition": "UNESCO World Heritage Site · Ancient rock-cut historical city in Jordan",
-      "summary": "Petra — UNESCO World Heritage Site · Ancient rock-cut historical city in Jordan in Jordan.",
+      "summary": "Petra — UNESCO World Heritage Site · Ancient rock-cut historical city in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Petra",
       "notability": 190
     },
@@ -140,7 +140,7 @@
       "lng": 35.677841,
       "location": "Jordan, Asia",
       "condition": "Archaeological site in Jordan, former city of the ancient Decapolis",
-      "summary": "Gadara — Archaeological site in Jordan, former city of the ancient Decapolis in Jordan.",
+      "summary": "Gadara — Archaeological site in Jordan, former city of the ancient Decapolis.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gadara",
       "notability": 52
     },
@@ -160,13 +160,14 @@
       "lng": 35.624167,
       "location": "Jordan, Asia",
       "condition": "Hilltop palace in Jordan",
-      "summary": "Machaerus — Hilltop palace in Jordan in Jordan.",
+      "summary": "Machaerus — Hilltop palace in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Machaerus",
       "notability": 63
     },
     {
       "id": "jordan-ad-deir",
       "name": "Ad Deir",
+      "aliases": "Ed-Deir, Petra",
       "built": 100,
       "yearDisplay": "100",
       "ruinedYear": null,
@@ -180,7 +181,7 @@
       "lng": 35.430927,
       "location": "Jordan, Asia",
       "condition": "Building carved out of rock in Petra, Jordan",
-      "summary": "Ad Deir — Building carved out of rock in Petra, Jordan in Jordan.",
+      "summary": "Ad Deir — Building carved out of rock in Petra, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ed-Deir,_Petra",
       "notability": 50
     },
@@ -220,7 +221,7 @@
       "lng": 35.4423,
       "location": "Jordan, Asia",
       "condition": "Temple in Jordan",
-      "summary": "Great Temple — Temple in Jordan in Jordan.",
+      "summary": "Great Temple — Temple in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Temple_(Petra)",
       "notability": 39
     },
@@ -240,7 +241,7 @@
       "lng": 35.442562,
       "location": "Jordan, Asia",
       "condition": "Temple complex located in Petra, Jordan",
-      "summary": "Temple of the Winged Lions — Temple complex located in Petra, Jordan in Jordan.",
+      "summary": "Temple of the Winged Lions — Temple complex located in Petra, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_the_Winged_Lions",
       "notability": 32
     },
@@ -260,7 +261,7 @@
       "lng": 35.891269,
       "location": "Jordan, Asia",
       "condition": "Triumphal arch in Jerash, Jordan",
-      "summary": "Arch of Hadrian — Triumphal arch in Jerash, Jordan in Jordan.",
+      "summary": "Arch of Hadrian — Triumphal arch in Jerash, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Arch_of_Hadrian_(Jerash)",
       "notability": 38
     },
@@ -280,13 +281,14 @@
       "lng": 35.449244,
       "location": "Jordan, Asia",
       "condition": "Tomb in Jordan",
-      "summary": "Palace Tomb (Petra) — Tomb in Jordan in Jordan.",
+      "summary": "Palace Tomb (Petra) — Tomb in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_Tomb",
       "notability": 30
     },
     {
       "id": "jordan-qasr-azraq",
       "name": "Qasr Azraq",
+      "aliases": "Qasr al-Azraq",
       "built": 300,
       "yearDisplay": "300",
       "ruinedYear": null,
@@ -300,13 +302,14 @@
       "lng": 36.827428,
       "location": "Jordan, Asia",
       "condition": "Castle in Jordan",
-      "summary": "Qasr Azraq — Castle in Jordan in Jordan.",
+      "summary": "Qasr Azraq — Castle in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qasr_al-Azraq",
       "notability": 44
     },
     {
       "id": "jordan-qasr-amra",
       "name": "Qasr Amra",
+      "aliases": "Qusayr 'Amra",
       "built": 712,
       "yearDisplay": "712",
       "ruinedYear": null,
@@ -341,7 +344,7 @@
       "lng": 35.560833,
       "location": "Jordan, Asia",
       "condition": "Crusader castle in Shoubak, Jordan",
-      "summary": "Montréal Castle — Crusader castle in Shoubak, Jordan in Jordan.",
+      "summary": "Montréal Castle — Crusader castle in Shoubak, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Montreal_(castle)",
       "notability": 60
     },
@@ -361,13 +364,14 @@
       "lng": 35.701389,
       "location": "Jordan, Asia",
       "condition": "Historical castle in Jordan",
-      "summary": "Kerak Castle — Historical castle in Jordan in Jordan.",
+      "summary": "Kerak Castle — Historical castle in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kerak_Castle",
       "notability": 56
     },
     {
       "id": "jordan-ajlun-castle",
       "name": "Ajlun Castle",
+      "aliases": "Ajloun Castle",
       "built": 1184,
       "yearDisplay": "1184",
       "ruinedYear": null,
@@ -381,7 +385,7 @@
       "lng": 35.727281,
       "location": "Jordan, Asia",
       "condition": "Fortified building in Jordan",
-      "summary": "Ajlun Castle — Fortified building in Jordan in Jordan.",
+      "summary": "Ajlun Castle — Fortified building in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ajloun_Castle",
       "notability": 46
     },
@@ -428,6 +432,7 @@
     {
       "id": "jordan-al-husseini-mosque",
       "name": "Al Husseini Mosque",
+      "aliases": "Grand Husseini Mosque",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -441,7 +446,7 @@
       "lng": 35.934722,
       "location": "Jordan, Asia",
       "condition": "Oldest mosque in Amman, situated in the downtown area on Talal Street",
-      "summary": "Al Husseini Mosque — Oldest mosque in Amman, situated in the downtown area on Talal Street in Jordan.",
+      "summary": "Al Husseini Mosque — Oldest mosque in Amman, situated in the downtown area on Talal Street, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Husseini_Mosque",
       "notability": 36
     },
@@ -462,7 +467,7 @@
       "lng": 35.9343,
       "location": "Jordan, Asia",
       "condition": "Archaeological site in Amman",
-      "summary": "Amman Citadel — Archaeological site in Amman in Jordan.",
+      "summary": "Amman Citadel — Archaeological site in Amman, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Amman_Citadel",
       "notability": 54
     },
@@ -482,7 +487,7 @@
       "lng": 34.999167,
       "location": "Jordan, Asia",
       "condition": "Church building in Aqaba, Jordan",
-      "summary": "Aqaba Church — Church building in Aqaba, Jordan in Jordan.",
+      "summary": "Aqaba Church — Church building in Aqaba, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aqaba_Church",
       "notability": 39
     },
@@ -502,7 +507,7 @@
       "lng": 35.002047,
       "location": "Jordan, Asia",
       "condition": "Mamluk-Ottoman caravanserai and fort in Aqaba, Jordan",
-      "summary": "Aqaba Fortress — Mamluk-Ottoman caravanserai and fort in Aqaba, Jordan in Jordan.",
+      "summary": "Aqaba Fortress — Mamluk-Ottoman caravanserai and fort in Aqaba, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aqaba_Fortress",
       "notability": 36
     },
@@ -522,7 +527,7 @@
       "lng": 35.976,
       "location": "Jordan, Asia",
       "condition": "Archaeological site in Jordan",
-      "summary": "Ayn Ghazal — Archaeological site in Jordan in Jordan.",
+      "summary": "Ayn Ghazal — Archaeological site in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ayn_Ghazal_(archaeological_site)",
       "notability": 55
     },
@@ -543,7 +548,7 @@
       "lng": 35.559306,
       "location": "Jordan, Asia",
       "condition": "Archaeological site in Jordan",
-      "summary": "Ayn al-Zara — Archaeological site in Jordan in Jordan.",
+      "summary": "Ayn al-Zara — Archaeological site in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ayn_al-Zara",
       "notability": 26
     },
@@ -562,8 +567,8 @@
       "lat": 30.413611,
       "lng": 35.461389,
       "location": "Jordan, Asia",
-      "condition": "Ba'ja is the modern name of a neolithic settlement in the Ba'ja-Massif about 14 km North of Petra in Jordan.",
-      "summary": "Ba'ja — Ba'ja is the modern name of a neolithic settlement in the Ba'ja-Massif about 14 km North of Petra in Jordan. in Jordan.",
+      "condition": "Ba'ja is the modern name of a neolithic settlement in the Ba'ja-Massif about 14 km North of Petra in Jordan",
+      "summary": "Ba'ja — Ba'ja is the modern name of a neolithic settlement in the Ba'ja-Massif about 14 km North of Petra in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ba'ja",
       "notability": 29
     },
@@ -583,7 +588,7 @@
       "lng": 35.533333,
       "location": "Jordan, Asia",
       "condition": "Prehistoric archaeological site in Jordan",
-      "summary": "Basta — Prehistoric archaeological site in Jordan in Jordan.",
+      "summary": "Basta — Prehistoric archaeological site in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Basta_(archaeological_site)",
       "notability": 35
     },
@@ -603,7 +608,7 @@
       "lng": 35.447756,
       "location": "Jordan, Asia",
       "condition": "Archaeological site in Jordan",
-      "summary": "Beidha — Archaeological site in Jordan in Jordan.",
+      "summary": "Beidha — Archaeological site in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Beidha_(archaeological_site)",
       "notability": 42
     },
@@ -623,7 +628,7 @@
       "lng": 35.868502,
       "location": "Jordan, Asia",
       "condition": "Human settlement in Jordan",
-      "summary": "Betthorus — Human settlement in Jordan in Jordan.",
+      "summary": "Betthorus — Human settlement in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Betthorus",
       "notability": 26
     },
@@ -643,7 +648,7 @@
       "lng": 35.858417,
       "location": "Jordan, Asia",
       "condition": "Archaeological site in Jordan",
-      "summary": "Capitolias — Archaeological site in Jordan in Jordan.",
+      "summary": "Capitolias — Archaeological site in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Capitolias",
       "notability": 37
     },
@@ -663,7 +668,7 @@
       "lng": 35.451858,
       "location": "Jordan, Asia",
       "condition": "Archaeological site in Jordan",
-      "summary": "Fayfa — Archaeological site in Jordan in Jordan.",
+      "summary": "Fayfa — Archaeological site in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fayfa",
       "notability": 24
     },
@@ -683,7 +688,7 @@
       "lng": 35.8942,
       "location": "Jordan, Asia",
       "condition": "Ancient city in Jordan",
-      "summary": "Gerasa — Ancient city in Jordan in Jordan.",
+      "summary": "Gerasa — Ancient city in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gerasa",
       "notability": 34
     },
@@ -703,13 +708,14 @@
       "lng": 35.346944,
       "location": "Jordan, Asia",
       "condition": "Archaeological site in southern Jordan",
-      "summary": "Humayma — Archaeological site in southern Jordan in Jordan.",
+      "summary": "Humayma — Archaeological site in southern Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Humayma",
       "notability": 34
     },
     {
       "id": "jordan-ja-far-ibn-abi-talib-mosque",
       "name": "Ja'far ibn Abi Talib Mosque",
+      "aliases": "Mausoleum of Ja'far ibn Abi Talib",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -723,13 +729,14 @@
       "lng": 35.695396,
       "location": "Jordan, Asia",
       "condition": "Islamic religious complex in Jordan",
-      "summary": "Ja'far ibn Abi Talib Mosque — Islamic religious complex in Jordan in Jordan.",
+      "summary": "Ja'far ibn Abi Talib Mosque — Islamic religious complex in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Ja'far_ibn_Abi_Talib",
       "notability": 25
     },
     {
       "id": "jordan-jawa",
       "name": "Jawa",
+      "aliases": "Jawa, Jordan",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -743,7 +750,7 @@
       "lng": 37.0033,
       "location": "Jordan, Asia",
       "condition": "Bronze Age archaeological site in Jordan",
-      "summary": "Jawa — Bronze Age archaeological site in Jordan in Jordan.",
+      "summary": "Jawa — Bronze Age archaeological site in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jawa,_Jordan",
       "notability": 30
     },
@@ -761,7 +768,7 @@
       "lng": 35.868889,
       "location": "Jordan, Asia",
       "condition": "Building project in Amman, Jordan",
-      "summary": "Jordan Gate Towers — Building project in Amman, Jordan in Jordan.",
+      "summary": "Jordan Gate Towers — Building project in Amman, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jordan_Gate",
       "notability": 29
     },
@@ -779,7 +786,7 @@
       "lng": 35.575556,
       "location": "Jordan, Asia",
       "condition": "International border crossings between Jordan and Palestine",
-      "summary": "Jordan River Crossing — International border crossings between Jordan and Palestine in Jordan.",
+      "summary": "Jordan River Crossing — International border crossings between Jordan and Palestine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jordan_River_Crossing",
       "notability": 34
     },
@@ -799,7 +806,7 @@
       "lng": 35.664753,
       "location": "Jordan, Asia",
       "condition": "Archaeological site in Jordan",
-      "summary": "Khirbat Ataruz — Archaeological site in Jordan in Jordan.",
+      "summary": "Khirbat Ataruz — Archaeological site in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Khirbat_Ataruz",
       "notability": 28
     },
@@ -819,13 +826,14 @@
       "lng": 35.493647,
       "location": "Jordan, Asia",
       "condition": "Archaeological site in Jordan",
-      "summary": "Khirbat Faynan — Archaeological site in Jordan in Jordan.",
+      "summary": "Khirbat Faynan — Archaeological site in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Khirbat_Faynan",
       "notability": 27
     },
     {
       "id": "jordan-khirbat-en-nahas",
       "name": "Khirbat en-Nahas",
+      "aliases": "Khirbet en-Nahas",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -837,7 +845,7 @@
       "lng": 35.436111,
       "location": "Jordan, Asia",
       "condition": "Copper mine in Jordan",
-      "summary": "Khirbat en-Nahas — Copper mine in Jordan in Jordan.",
+      "summary": "Khirbat en-Nahas — Copper mine in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Khirbet_en-Nahas",
       "notability": 25
     },
@@ -857,7 +865,7 @@
       "lng": 36.1625,
       "location": "Jordan, Asia",
       "condition": "Archaeological site in northern Jordan",
-      "summary": "Khirbet es-Samra — Archaeological site in northern Jordan in Jordan.",
+      "summary": "Khirbet es-Samra — Archaeological site in northern Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Khirbet_es-Samra",
       "notability": 26
     },
@@ -877,7 +885,7 @@
       "lng": 35.706499,
       "location": "Jordan, Asia",
       "condition": "Archaeological site in Jordan",
-      "summary": "Khirbet et-Tannur — Archaeological site in Jordan in Jordan.",
+      "summary": "Khirbet et-Tannur — Archaeological site in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Khirbet_et-Tannur",
       "notability": 31
     },
@@ -895,7 +903,7 @@
       "lng": 35.62922,
       "location": "Jordan, Asia",
       "condition": "Canal in Jordan",
-      "summary": "King Abdullah Canal — Canal in Jordan in Jordan.",
+      "summary": "King Abdullah Canal — Canal in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/King_Abdullah_Canal",
       "notability": 34
     },
@@ -915,7 +923,7 @@
       "lng": 35.451389,
       "location": "Jordan, Asia",
       "condition": "Archaeological site in Jordan",
-      "summary": "Little Petra — Archaeological site in Jordan in Jordan.",
+      "summary": "Little Petra — Archaeological site in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Little_Petra",
       "notability": 43
     },
@@ -935,7 +943,7 @@
       "lng": 35.619526,
       "location": "Jordan, Asia",
       "condition": "Mosque in Deir Alla, Jordan",
-      "summary": "Mosque of Abu Ubaidah Amer ibn al-Jarrah — Mosque in Deir Alla, Jordan in Jordan.",
+      "summary": "Mosque of Abu Ubaidah Amer ibn al-Jarrah — Mosque in Deir Alla, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mosque_of_Abu_Ubaidah_Amer_ibn_al-Jarrah",
       "notability": 29
     },
@@ -955,7 +963,7 @@
       "lng": 35.502295,
       "location": "Jordan, Asia",
       "condition": "Museum in Jordan",
-      "summary": "Museum at the Lowest Place on Earth — Museum in Jordan in Jordan.",
+      "summary": "Museum at the Lowest Place on Earth — Museum in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_at_the_Lowest_Place_on_Earth",
       "notability": 29
     },
@@ -975,13 +983,14 @@
       "lng": 35.529399,
       "location": "Jordan, Asia",
       "condition": "Archaeological site in Jordan",
-      "summary": "Numeira — Archaeological site in Jordan in Jordan.",
+      "summary": "Numeira — Archaeological site in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Numeira",
       "notability": 38
     },
     {
       "id": "jordan-pella",
       "name": "Pella",
+      "aliases": "Pella, Jordan",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -995,7 +1004,7 @@
       "lng": 35.616669,
       "location": "Jordan, Asia",
       "condition": "Human settlement in Jordan",
-      "summary": "Pella — Human settlement in Jordan in Jordan.",
+      "summary": "Pella — Human settlement in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pella,_Jordan",
       "notability": 61
     },
@@ -1015,7 +1024,7 @@
       "lng": 35.903889,
       "location": "Jordan, Asia",
       "condition": "Stadium in Amman, Jordan",
-      "summary": "Petra Stadium — Stadium in Amman, Jordan in Jordan.",
+      "summary": "Petra Stadium — Stadium in Amman, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Petra_Stadium",
       "notability": 25
     },
@@ -1035,7 +1044,7 @@
       "lng": 36.112953,
       "location": "Jordan, Asia",
       "condition": "Multi-use stadium in Zarqa, Jordan",
-      "summary": "Prince Mohammed Stadium — Multi-use stadium in Zarqa, Jordan in Jordan.",
+      "summary": "Prince Mohammed Stadium — Multi-use stadium in Zarqa, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Prince_Mohammed_Stadium",
       "notability": 34
     },
@@ -1133,13 +1142,14 @@
       "lng": 35.7518,
       "location": "Jordan, Asia",
       "condition": "Building in Iraq al-Amir, Jordan",
-      "summary": "Qasr al Abd — Building in Iraq al-Amir, Jordan in Jordan.",
+      "summary": "Qasr al Abd — Building in Iraq al-Amir, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qasr_al-Abd",
       "notability": 37
     },
     {
       "id": "jordan-rajib",
       "name": "Rajib",
+      "aliases": "Al-Rajib",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1173,13 +1183,14 @@
       "lng": 35.9375,
       "location": "Jordan, Asia",
       "condition": "Archaeological site in Jordan",
-      "summary": "Roman Baths, Amman — Archaeological site in Jordan in Jordan.",
+      "summary": "Roman Baths, Amman — Archaeological site in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_baths_(Amman)",
       "notability": 25
     },
     {
       "id": "jordan-roman-theatre-of-amman",
       "name": "Roman Theatre of Amman",
+      "aliases": "Roman Theatre (Amman)",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1193,13 +1204,14 @@
       "lng": 35.939363,
       "location": "Jordan, Asia",
       "condition": "Ancient Roman theatre in Amman, Jordan",
-      "summary": "Roman Theatre of Amman — Ancient Roman theatre in Amman, Jordan in Jordan.",
+      "summary": "Roman Theatre of Amman — Ancient Roman theatre in Amman, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Theatre_(Amman)",
       "notability": 47
     },
     {
       "id": "jordan-salt",
       "name": "Salt",
+      "aliases": "As-Salt",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1214,13 +1226,14 @@
       "lng": 35.727222,
       "location": "Jordan, Asia",
       "condition": "UNESCO World Heritage Site · City in Jordan",
-      "summary": "Salt — UNESCO World Heritage Site · City in Jordan in Jordan.",
+      "summary": "Salt — UNESCO World Heritage Site · City in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/As-Salt",
       "notability": 107
     },
     {
       "id": "jordan-sanctuary-of-agios-lot",
       "name": "Sanctuary of Agios Lot",
+      "aliases": "Monastery of St Lot",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1242,6 +1255,7 @@
     {
       "id": "jordan-tal-hujayrat-al-ghuzlan",
       "name": "Tal Hujayrat Al-Ghuzlan",
+      "aliases": "Tall Hujayrat Al-Ghuzlan",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1255,7 +1269,7 @@
       "lng": 35.034106,
       "location": "Jordan, Asia",
       "condition": "Archaeological site in Jordan",
-      "summary": "Tal Hujayrat Al-Ghuzlan — Archaeological site in Jordan in Jordan.",
+      "summary": "Tal Hujayrat Al-Ghuzlan — Archaeological site in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tall_Hujayrat_Al-Ghuzlan",
       "notability": 31
     },
@@ -1275,7 +1289,7 @@
       "lng": 35.6,
       "location": "Jordan, Asia",
       "condition": "Neolithic and Chalcolithic archaeological site in Jordan",
-      "summary": "Teleilat el Ghassul — Neolithic and Chalcolithic archaeological site in Jordan in Jordan.",
+      "summary": "Teleilat el Ghassul — Neolithic and Chalcolithic archaeological site in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Teleilat_el-Ghassul",
       "notability": 25
     },
@@ -1295,13 +1309,14 @@
       "lng": 35.67368,
       "location": "Jordan, Asia",
       "condition": "Archaeological site in Jordan",
-      "summary": "Tell el-Hammam — Archaeological site in Jordan in Jordan.",
+      "summary": "Tell el-Hammam — Archaeological site in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tell_el-Hammam",
       "notability": 44
     },
     {
       "id": "jordan-temple-of-artemis",
       "name": "Temple of Artemis",
+      "aliases": "Temple of Artemis, Jerash",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1315,7 +1330,7 @@
       "lng": 35.89107,
       "location": "Jordan, Asia",
       "condition": "Roman temple in Jerash, Jordan",
-      "summary": "Temple of Artemis — Roman temple in Jerash, Jordan in Jordan.",
+      "summary": "Temple of Artemis — Roman temple in Jerash, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Artemis,_Jerash",
       "notability": 40
     },
@@ -1335,7 +1350,7 @@
       "lng": 35.933361,
       "location": "Jordan, Asia",
       "condition": "Historic house museum in King Faisal Street",
-      "summary": "The Duke's Diwan — Historic house museum in King Faisal Street in Jordan.",
+      "summary": "The Duke's Diwan — Historic house museum in King Faisal Street, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Duke's_Diwan",
       "notability": 24
     },
@@ -1362,6 +1377,7 @@
     {
       "id": "jordan-tomb-of-joshua",
       "name": "Tomb of Joshua",
+      "aliases": "Maqam Nabi Yusha'",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1375,7 +1391,7 @@
       "lng": 35.7091,
       "location": "Jordan, Asia",
       "condition": "Tomb and shrine in Jordan",
-      "summary": "Tomb of Joshua — Tomb and shrine in Jordan in Jordan.",
+      "summary": "Tomb of Joshua — Tomb and shrine in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Maqam_Nabi_Yusha'",
       "notability": 27
     },
@@ -1395,7 +1411,7 @@
       "lng": 35.444882,
       "location": "Jordan, Asia",
       "condition": "Tomb in Petra",
-      "summary": "Tomb of the Roman Soldier — Tomb in Petra in Jordan.",
+      "summary": "Tomb of the Roman Soldier — Tomb in Petra, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_the_Roman_Soldier",
       "notability": 27
     },
@@ -1437,13 +1453,14 @@
       "lng": 36.369722,
       "location": "Jordan, Asia",
       "condition": "UNESCO World Heritage Site · Human settlement in Jordan",
-      "summary": "Umm el-Jimal — UNESCO World Heritage Site · Human settlement in Jordan in Jordan.",
+      "summary": "Umm el-Jimal — UNESCO World Heritage Site · Human settlement in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Umm_el-Jimal",
       "notability": 77
     },
     {
       "id": "jordan-church-of-petra",
       "name": "church of Petra",
+      "aliases": "Byzantine Church (Petra)",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1457,7 +1474,7 @@
       "lng": 35.444367,
       "location": "Jordan, Asia",
       "condition": "Church building in Petra, Jordan",
-      "summary": "church of Petra — Church building in Petra, Jordan in Jordan.",
+      "summary": "church of Petra — Church building in Petra, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Byzantine_Church_(Petra)",
       "notability": 32
     },
@@ -1475,7 +1492,7 @@
       "lng": 35.949444,
       "location": "Jordan, Asia",
       "condition": "Building in Jordan",
-      "summary": "Raghadan Palace — Building in Jordan in Jordan.",
+      "summary": "Raghadan Palace — Building in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Raghadan_Palace",
       "notability": 42
     },
@@ -1495,13 +1512,14 @@
       "lng": 36.83857,
       "location": "Jordan, Asia",
       "condition": "Wetland reserve in Jordan",
-      "summary": "Azraq Wetland Reserve — Wetland reserve in Jordan in Jordan.",
+      "summary": "Azraq Wetland Reserve — Wetland reserve in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Azraq_Wetland_Reserve",
       "notability": 43
     },
     {
       "id": "jordan-baggir",
       "name": "Baggir",
+      "aliases": "Jabal Ahmad al Baqir",
       "built": 1950,
       "yearDisplay": "Natural Icon",
       "ruinedYear": null,
@@ -1515,7 +1533,7 @@
       "lng": 35.13333,
       "location": "Jordan, Asia",
       "condition": "Mountain in Jordan",
-      "summary": "Baggir — Mountain in Jordan in Jordan.",
+      "summary": "Baggir — Mountain in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jabal_Ahmad_al_Baqir",
       "notability": 28
     },
@@ -1535,7 +1553,7 @@
       "lng": 35.973812,
       "location": "Jordan, Asia",
       "condition": "Cave in Jordan",
-      "summary": "Cave of the Seven Sleepers — Cave in Jordan in Jordan.",
+      "summary": "Cave of the Seven Sleepers — Cave in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cave_of_the_Seven_Sleepers",
       "notability": 40
     },
@@ -1555,7 +1573,7 @@
       "lng": 35.923056,
       "location": "Jordan, Asia",
       "condition": "Mountain in Jordan",
-      "summary": "Jabal Amman — Mountain in Jordan in Jordan.",
+      "summary": "Jabal Amman — Mountain in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jabal_Amman",
       "notability": 34
     },
@@ -1575,7 +1593,7 @@
       "lng": 35.4,
       "location": "Jordan, Asia",
       "condition": "Mountain in Jordan",
-      "summary": "Jabal Ram — Mountain in Jordan in Jordan.",
+      "summary": "Jabal Ram — Mountain in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jabal_Ram",
       "notability": 34
     },
@@ -1595,7 +1613,7 @@
       "lng": 35.429167,
       "location": "Jordan, Asia",
       "condition": "Mountain in Jordan",
-      "summary": "Jabal Umm ad Dami — Mountain in Jordan in Jordan.",
+      "summary": "Jabal Umm ad Dami — Mountain in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jabal_Umm_ad_Dami",
       "notability": 50
     },
@@ -1615,7 +1633,7 @@
       "lng": 35.4475,
       "location": "Jordan, Asia",
       "condition": "Mountain in Jordan",
-      "summary": "Jebel al-Madhbah — Mountain in Jordan in Jordan.",
+      "summary": "Jebel al-Madhbah — Mountain in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jebel_al-Madhbah",
       "notability": 36
     },
@@ -1635,7 +1653,7 @@
       "lng": 35.610463,
       "location": "Jordan, Asia",
       "condition": "Thermal sources in Jordan",
-      "summary": "Ma'in Hot Springs — Thermal sources in Jordan in Jordan.",
+      "summary": "Ma'in Hot Springs — Thermal sources in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ma'in_Hot_Springs",
       "notability": 30
     },
@@ -1655,7 +1673,7 @@
       "lng": 35.406538,
       "location": "Jordan, Asia",
       "condition": "Mountain mentioned in the Bible",
-      "summary": "Mount Hor — Mountain mentioned in the Bible in Jordan.",
+      "summary": "Mount Hor — Mountain mentioned in the Bible, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Hor",
       "notability": 49
     },
@@ -1675,7 +1693,7 @@
       "lng": 35.725556,
       "location": "Jordan, Asia",
       "condition": "Mountain in Jordan",
-      "summary": "Mount Nebo — Mountain in Jordan in Jordan.",
+      "summary": "Mount Nebo — Mountain in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Nebo",
       "notability": 81
     },
@@ -1695,7 +1713,7 @@
       "lng": 35.593855,
       "location": "Jordan, Asia",
       "condition": "Biosphere reserve in Jordan, designated in 2011",
-      "summary": "Mujib Biosphere Reserve — Biosphere reserve in Jordan, designated in 2011 in Jordan.",
+      "summary": "Mujib Biosphere Reserve — Biosphere reserve in Jordan, designated in 2011.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mujib_Biosphere_Reserve",
       "notability": 26
     },
@@ -1735,7 +1753,7 @@
       "lng": 35.419928,
       "location": "Jordan, Asia",
       "condition": "UNESCO World Heritage Site · Valley in southern Jordan",
-      "summary": "Wadi Rum — UNESCO World Heritage Site · Valley in southern Jordan in Jordan.",
+      "summary": "Wadi Rum — UNESCO World Heritage Site · Valley in southern Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wadi_Rum",
       "notability": 125
     },
@@ -1753,7 +1771,7 @@
       "lng": 35.9025,
       "location": "Jordan, Asia",
       "condition": "Palace in Jordan",
-      "summary": "Zahran Palace — Palace in Jordan in Jordan.",
+      "summary": "Zahran Palace — Palace in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zahran_Palace",
       "notability": 33
     },
@@ -1773,7 +1791,7 @@
       "lng": 35.903,
       "location": "Jordan, Asia",
       "condition": "Stadium in Jordan",
-      "summary": "Amman International Stadium — Stadium in Jordan in Jordan.",
+      "summary": "Amman International Stadium — Stadium in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Amman_International_Stadium",
       "notability": 58
     },
@@ -1811,7 +1829,7 @@
       "lng": 35.798278,
       "location": "Jordan, Asia",
       "condition": "Dam in Jordan",
-      "summary": "King Talal Dam — Dam in Jordan in Jordan.",
+      "summary": "King Talal Dam — Dam in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/King_Talal_Dam",
       "notability": 32
     },
@@ -1831,13 +1849,14 @@
       "lng": 35.860278,
       "location": "Jordan, Asia",
       "condition": "Football stadium in Irbid, Jordan",
-      "summary": "Al-Hassan Stadium — Football stadium in Irbid, Jordan in Jordan.",
+      "summary": "Al-Hassan Stadium — Football stadium in Irbid, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Hassan_Stadium",
       "notability": 37
     },
     {
       "id": "jordan-martyrs-memorial-and-museum",
       "name": "Martyrs' Memorial and Museum",
+      "aliases": "Martyrs' Memorial (Amman)",
       "built": 1977,
       "yearDisplay": "1977",
       "ruinedYear": null,
@@ -1850,8 +1869,8 @@
       "lat": 31.98655,
       "lng": 35.9064,
       "location": "Jordan, Asia",
-      "condition": "Memorial and museum in Amman, Jordan.",
-      "summary": "Martyrs' Memorial and Museum — Memorial and museum in Amman, Jordan. in Jordan.",
+      "condition": "Memorial and museum in Amman, Jordan",
+      "summary": "Martyrs' Memorial and Museum — Memorial and museum in Amman, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Martyrs'_Memorial_(Amman)",
       "notability": 26
     },
@@ -1889,7 +1908,7 @@
       "lng": 35.915551,
       "location": "Jordan, Asia",
       "condition": "Art museum in Amman, Jordan",
-      "summary": "Jordan National Gallery of Fine Arts — Art museum in Amman, Jordan in Jordan.",
+      "summary": "Jordan National Gallery of Fine Arts — Art museum in Amman, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jordan_National_Gallery_of_Fine_Arts",
       "notability": 31
     },
@@ -1907,7 +1926,7 @@
       "lng": 35.91312,
       "location": "Jordan, Asia",
       "condition": "Mosque in Jordan",
-      "summary": "King Abdullah I Mosque — Mosque in Jordan in Jordan.",
+      "summary": "King Abdullah I Mosque — Mosque in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/King_Abdullah_I_Mosque",
       "notability": 57
     },
@@ -1927,13 +1946,14 @@
       "lng": 34.971843,
       "location": "Jordan, Asia",
       "condition": "UNESCO World Heritage Site · Marine park in Jordan",
-      "summary": "Aqaba Marine Reserve — UNESCO World Heritage Site · Marine park in Jordan in Jordan.",
+      "summary": "Aqaba Marine Reserve — UNESCO World Heritage Site · Marine park in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aqaba_Marine_Reserve",
       "notability": 60
     },
     {
       "id": "jordan-king-abdullah-stadium",
       "name": "King Abdullah Stadium",
+      "aliases": "King Abdullah II Stadium",
       "built": 1999,
       "yearDisplay": "1999",
       "ruinedYear": null,
@@ -1947,7 +1967,7 @@
       "lng": 35.953056,
       "location": "Jordan, Asia",
       "condition": "Stadium in Amman, Jordan",
-      "summary": "King Abdullah Stadium — Stadium in Amman, Jordan in Jordan.",
+      "summary": "King Abdullah Stadium — Stadium in Amman, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/King_Abdullah_II_Stadium",
       "notability": 44
     },
@@ -1965,13 +1985,14 @@
       "lng": 35.8175,
       "location": "Jordan, Asia",
       "condition": "Dam in the Madaba Governorate of Jordan",
-      "summary": "Mujib Dam — Dam in the Madaba Governorate of Jordan in Jordan.",
+      "summary": "Mujib Dam — Dam in the Madaba Governorate of Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mujib_Dam",
       "notability": 29
     },
     {
       "id": "jordan-king-hussain-mosque",
       "name": "King Hussain Mosque",
+      "aliases": "King Hussein Mosque",
       "built": 2005,
       "yearDisplay": "2005",
       "ruinedYear": null,
@@ -1983,7 +2004,7 @@
       "lng": 35.822861,
       "location": "Jordan, Asia",
       "condition": "Mosque in Amman, Jordan",
-      "summary": "King Hussain Mosque — Mosque in Amman, Jordan in Jordan.",
+      "summary": "King Hussain Mosque — Mosque in Amman, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/King_Hussein_Mosque",
       "notability": 36
     },
@@ -2001,7 +2022,7 @@
       "lng": 35.893911,
       "location": "Jordan, Asia",
       "condition": "Bridge in Amman, Jordan",
-      "summary": "Abdoun Bridge — Bridge in Amman, Jordan in Jordan.",
+      "summary": "Abdoun Bridge — Bridge in Amman, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abdoun_Bridge",
       "notability": 38
     },
@@ -2021,13 +2042,14 @@
       "lng": 35.926515,
       "location": "Jordan, Asia",
       "condition": "Art museum, archaeological museum in Amman, Jordan",
-      "summary": "The Jordan Museum — Art museum, archaeological museum in Amman, Jordan in Jordan.",
+      "summary": "The Jordan Museum — Art museum, archaeological museum in Amman, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jordan_Museum",
       "notability": 41
     },
     {
       "id": "jordan-rotana-hotel-amman",
       "name": "Rotana Hotel Amman",
+      "aliases": "Amman Rotana",
       "built": 2016,
       "yearDisplay": "2016",
       "ruinedYear": null,
@@ -2039,7 +2061,7 @@
       "lng": 35.903111,
       "location": "Jordan, Asia",
       "condition": "Hotel in Abdali, Jordan",
-      "summary": "Rotana Hotel Amman — Hotel in Abdali, Jordan in Jordan.",
+      "summary": "Rotana Hotel Amman — Hotel in Abdali, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Amman_Rotana",
       "notability": 29
     }

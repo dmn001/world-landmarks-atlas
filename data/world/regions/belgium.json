@@ -78,7 +78,7 @@
       "lng": 5.348889,
       "location": "Belgium, Europe",
       "condition": "Monastery in Belgium",
-      "summary": "Orval Abbey — Monastery in Belgium in Belgium.",
+      "summary": "Orval Abbey — Monastery in Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Orval_Abbey",
       "notability": 44
     },
@@ -99,7 +99,7 @@
       "lng": 3.388903,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · Cathedral in Tournai, Belgium",
-      "summary": "Tournai Cathedral — UNESCO World Heritage Site · Cathedral in Tournai, Belgium in Belgium.",
+      "summary": "Tournai Cathedral — UNESCO World Heritage Site · Cathedral in Tournai, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tournai_Cathedral",
       "notability": 102
     },
@@ -119,13 +119,14 @@
       "lng": 4.328806,
       "location": "Belgium, Europe",
       "condition": "Castle in the Flemish town of Meise, Belgium",
-      "summary": "Bouchout Castle — Castle in the Flemish town of Meise, Belgium in Belgium.",
+      "summary": "Bouchout Castle — Castle in the Flemish town of Meise, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bouchout_Castle",
       "notability": 49
     },
     {
       "id": "belgium-st-bavo-s-cathedral",
       "name": "St Bavo's Cathedral",
+      "aliases": "Saint Bavo's Cathedral, Ghent",
       "built": 1150,
       "yearDisplay": "1150",
       "ruinedYear": null,
@@ -139,7 +140,7 @@
       "lng": 3.727059,
       "location": "Belgium, Europe",
       "condition": "Church in Ghent, Belgium",
-      "summary": "St Bavo's Cathedral — Church in Ghent, Belgium in Belgium.",
+      "summary": "St Bavo's Cathedral — Church in Ghent, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Bavo's_Cathedral,_Ghent",
       "notability": 64
     },
@@ -166,6 +167,7 @@
     {
       "id": "belgium-sint-janshospitaal",
       "name": "Sint-Janshospitaal",
+      "aliases": "Old St. John's Hospital",
       "built": 1188,
       "yearDisplay": "1188",
       "ruinedYear": null,
@@ -180,7 +182,7 @@
       "lng": 3.22284,
       "location": "Belgium, Europe",
       "condition": "12th-century hospital in Bruges, Belgium, now museum",
-      "summary": "Sint-Janshospitaal — 12th-century hospital in Bruges, Belgium, now museum in Belgium.",
+      "summary": "Sint-Janshospitaal — 12th-century hospital in Bruges, Belgium, now museum.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_St._John's_Hospital",
       "notability": 43
     },
@@ -200,7 +202,7 @@
       "lng": 4.3975,
       "location": "Belgium, Europe",
       "condition": "Fortress in Antwerp, Belgium",
-      "summary": "Het Steen — Fortress in Antwerp, Belgium in Belgium.",
+      "summary": "Het Steen — Fortress in Antwerp, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Het_Steen",
       "notability": 52
     },
@@ -220,13 +222,14 @@
       "lng": 4.478333,
       "location": "Belgium, Europe",
       "condition": "Cathedral in Mechelen, Belgium",
-      "summary": "St. Rumbold's Cathedral — Cathedral in Mechelen, Belgium in Belgium.",
+      "summary": "St. Rumbold's Cathedral — Cathedral in Mechelen, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Rumbold's_Cathedral",
       "notability": 59
     },
     {
       "id": "belgium-saint-nicholas-church",
       "name": "Saint Nicholas' Church",
+      "aliases": "Saint Nicholas Church, Ghent",
       "built": 1201,
       "yearDisplay": "1201",
       "ruinedYear": null,
@@ -240,13 +243,14 @@
       "lng": 3.722778,
       "location": "Belgium, Europe",
       "condition": "Church in Ghent, Belgium",
-      "summary": "Saint Nicholas' Church — Church in Ghent, Belgium in Belgium.",
+      "summary": "Saint Nicholas' Church — Church in Ghent, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Nicholas_Church,_Ghent",
       "notability": 51
     },
     {
       "id": "belgium-church-of-our-lady",
       "name": "Church of Our Lady",
+      "aliases": "Church of Our Lady, Bruges",
       "built": 1210,
       "yearDisplay": "1210",
       "ruinedYear": null,
@@ -261,7 +265,7 @@
       "lng": 3.22447,
       "location": "Belgium, Europe",
       "condition": "Church in Bruges, Belgium",
-      "summary": "Church of Our Lady — Church in Bruges, Belgium in Belgium.",
+      "summary": "Church of Our Lady — Church in Bruges, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Our_Lady,_Bruges",
       "notability": 68
     },
@@ -282,13 +286,14 @@
       "lng": 4.360278,
       "location": "Belgium, Europe",
       "condition": "Cathedral in Brussels, Belgium",
-      "summary": "Cathedral of St. Michael and St. Gudula — Cathedral in Brussels, Belgium in Belgium.",
+      "summary": "Cathedral of St. Michael and St. Gudula — Cathedral in Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_St._Michael_and_St._Gudula",
       "notability": 74
     },
     {
       "id": "belgium-sint-salvatorskathedraal",
       "name": "Sint-Salvatorskathedraal",
+      "aliases": "St. Salvator's Cathedral",
       "built": 1275,
       "yearDisplay": "1275",
       "ruinedYear": null,
@@ -303,13 +308,14 @@
       "lng": 3.221591,
       "location": "Belgium, Europe",
       "condition": "Roman Catholic cathedral in Bruges, Belgium",
-      "summary": "Sint-Salvatorskathedraal — Roman Catholic cathedral in Bruges, Belgium in Belgium.",
+      "summary": "Sint-Salvatorskathedraal — Roman Catholic cathedral in Bruges, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Salvator's_Cathedral",
       "notability": 50
     },
     {
       "id": "belgium-onze-lieve-vrouwekathedraal",
       "name": "Onze-Lieve-Vrouwekathedraal",
+      "aliases": "Cathedral of Our Lady (Antwerp)",
       "built": 1352,
       "yearDisplay": "1352",
       "ruinedYear": null,
@@ -324,7 +330,7 @@
       "lng": 4.40025,
       "location": "Belgium, Europe",
       "condition": "Roman-Catholic cathedral in Antwerp, Belgium",
-      "summary": "Onze-Lieve-Vrouwekathedraal — Roman-Catholic cathedral in Antwerp, Belgium in Belgium.",
+      "summary": "Onze-Lieve-Vrouwekathedraal — Roman-Catholic cathedral in Antwerp, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_(Antwerp)",
       "notability": 77
     },
@@ -345,7 +351,7 @@
       "lng": 3.22694,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · Town hall of Bruges, Belgium",
-      "summary": "Bruges City Hall — UNESCO World Heritage Site · Town hall of Bruges, Belgium in Belgium.",
+      "summary": "Bruges City Hall — UNESCO World Heritage Site · Town hall of Bruges, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bruges_City_Hall",
       "notability": 69
     },
@@ -365,7 +371,7 @@
       "lng": 5.57167,
       "location": "Belgium, Europe",
       "condition": "Church in Liège, Belgium",
-      "summary": "Liège Cathedral — Church in Liège, Belgium in Belgium.",
+      "summary": "Liège Cathedral — Church in Liège, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Liège_Cathedral",
       "notability": 56
     },
@@ -385,7 +391,7 @@
       "lng": 4.70111,
       "location": "Belgium, Europe",
       "condition": "City hall of Leuven, Belgium",
-      "summary": "Leuven Town Hall — City hall of Leuven, Belgium in Belgium.",
+      "summary": "Leuven Town Hall — City hall of Leuven, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Leuven_Town_Hall",
       "notability": 50
     },
@@ -405,7 +411,7 @@
       "lng": 4.35621,
       "location": "Belgium, Europe",
       "condition": "Church building in Brussels, Belgium",
-      "summary": "Church of Our Lady of Victories at the Sablon — Church building in Brussels, Belgium in Belgium.",
+      "summary": "Church of Our Lady of Victories at the Sablon — Church building in Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_of_Victories_at_the_Sablon",
       "notability": 47
     },
@@ -447,7 +453,7 @@
       "lng": 4.409444,
       "location": "Belgium, Europe",
       "condition": "Museum in Antwerp, Belgium, formerly the home and studio of Peter Paul Rubens",
-      "summary": "Rubenshuis — Museum in Antwerp, Belgium, formerly the home and studio of Peter Paul Rubens in Belgium.",
+      "summary": "Rubenshuis — Museum in Antwerp, Belgium, formerly the home and studio of Peter Paul Rubens.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rubenshuis",
       "notability": 55
     },
@@ -468,7 +474,7 @@
       "lng": 4.349988,
       "location": "Belgium, Europe",
       "condition": "Bronze sculpture and fountain by Jérôme Duquesnoy the Elder in Brussels, Belgium",
-      "summary": "Manneken Pis — Bronze sculpture and fountain by Jérôme Duquesnoy the Elder in Brussels, Belgium in Belgium.",
+      "summary": "Manneken Pis — Bronze sculpture and fountain by Jérôme Duquesnoy the Elder in Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Manneken_Pis",
       "notability": 114
     },
@@ -489,7 +495,7 @@
       "lng": 3.724244,
       "location": "Belgium, Europe",
       "condition": "Museum of fine arts in Ghent, Belgium",
-      "summary": "Museum of Fine Arts Ghent (MSK) — Museum of fine arts in Ghent, Belgium in Belgium.",
+      "summary": "Museum of Fine Arts Ghent (MSK) — Museum of fine arts in Ghent, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_of_Fine_Arts,_Ghent",
       "notability": 51
     },
@@ -510,7 +516,7 @@
       "lng": 4.358238,
       "location": "Belgium, Europe",
       "condition": "Group of art museums in Brussels, Belgium",
-      "summary": "Royal Museums of Fine Arts of Belgium — Group of art museums in Brussels, Belgium in Belgium.",
+      "summary": "Royal Museums of Fine Arts of Belgium — Group of art museums in Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Museums_of_Fine_Arts_of_Belgium",
       "notability": 65
     },
@@ -531,7 +537,7 @@
       "lng": 4.394349,
       "location": "Belgium, Europe",
       "condition": "Arts museum in Antwerp, Belgium",
-      "summary": "Royal Museum of Fine Arts Antwerp — Arts museum in Antwerp, Belgium in Belgium.",
+      "summary": "Royal Museum of Fine Arts Antwerp — Arts museum in Antwerp, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Museum_of_Fine_Arts_Antwerp",
       "notability": 57
     },
@@ -551,7 +557,7 @@
       "lng": 4.442778,
       "location": "Belgium, Europe",
       "condition": "Coal mine at Charleroi",
-      "summary": "Bois du Cazier — Coal mine at Charleroi in Belgium.",
+      "summary": "Bois du Cazier — Coal mine at Charleroi, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bois_du_Cazier",
       "notability": 44
     },
@@ -591,7 +597,7 @@
       "lng": 4.362222,
       "location": "Belgium, Europe",
       "condition": "Palace in Brussels, Belgium",
-      "summary": "Royal Palace of Brussels — Palace in Brussels, Belgium in Belgium.",
+      "summary": "Royal Palace of Brussels — Palace in Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palace_of_Brussels",
       "notability": 69
     },
@@ -611,7 +617,7 @@
       "lng": 4.356389,
       "location": "Belgium, Europe",
       "condition": "National library of Belgium",
-      "summary": "Royal Library of Belgium — National library of Belgium in Belgium.",
+      "summary": "Royal Library of Belgium — National library of Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Library_of_Belgium",
       "notability": 52
     },
@@ -632,7 +638,7 @@
       "lng": 4.423333,
       "location": "Belgium, Europe",
       "condition": "Zoo in Antwerp, Belgium",
-      "summary": "Antwerp Zoo — Zoo in Antwerp, Belgium in Belgium.",
+      "summary": "Antwerp Zoo — Zoo in Antwerp, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Antwerp_Zoo",
       "notability": 46
     },
@@ -650,7 +656,7 @@
       "lng": 5.1907,
       "location": "Belgium, Europe",
       "condition": "Canal in north-eastern Belgium, between Antwerp and Liège",
-      "summary": "Albert Canal — Canal in north-eastern Belgium, between Antwerp and Liège in Belgium.",
+      "summary": "Albert Canal — Canal in north-eastern Belgium, between Antwerp and Liège.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Albert_Canal",
       "notability": 63
     },
@@ -692,7 +698,7 @@
       "lng": 4.0945,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · Group of four hydraulic boat lifts in La Louvière, Belgium",
-      "summary": "Boat Lifts on the Canal du Centre — UNESCO World Heritage Site · Group of four hydraulic boat lifts in La Louvière, Belgium in Belgium.",
+      "summary": "Boat Lifts on the Canal du Centre — UNESCO World Heritage Site · Group of four hydraulic boat lifts in La Louvière, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Boat_Lifts_on_the_Canal_du_Centre",
       "notability": 76
     },
@@ -712,7 +718,7 @@
       "lng": 2.99141,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · Cemetery in Zonnebeke, Belgium",
-      "summary": "Buttes New British Cemetery — UNESCO World Heritage Site · Cemetery in Zonnebeke, Belgium in Belgium.",
+      "summary": "Buttes New British Cemetery — UNESCO World Heritage Site · Cemetery in Zonnebeke, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Buttes_New_British_Cemetery",
       "notability": 47
     },
@@ -730,7 +736,7 @@
       "lng": 4.11,
       "location": "Belgium, Europe",
       "condition": "Canal in Belgium",
-      "summary": "Canal du Centre — Canal in Belgium in Belgium.",
+      "summary": "Canal du Centre — Canal in Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Canal_du_Centre_(Belgium)",
       "notability": 44
     },
@@ -750,7 +756,7 @@
       "lng": 5.533333,
       "location": "Belgium, Europe",
       "condition": "Football stadium in Genk, Belgium",
-      "summary": "Cegeka Arena — Football stadium in Genk, Belgium in Belgium.",
+      "summary": "Cegeka Arena — Football stadium in Genk, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cegeka_Arena",
       "notability": 50
     },
@@ -770,7 +776,7 @@
       "lng": 5.255556,
       "location": "Belgium, Europe",
       "condition": "Motorsport track in Belgium",
-      "summary": "Circuit Zolder — Motorsport track in Belgium in Belgium.",
+      "summary": "Circuit Zolder — Motorsport track in Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_Zolder",
       "notability": 60
     },
@@ -790,7 +796,7 @@
       "lng": 4.86528,
       "location": "Belgium, Europe",
       "condition": "Fortress in Namur, Belgium",
-      "summary": "Citadel of Namur — Fortress in Namur, Belgium in Belgium.",
+      "summary": "Citadel of Namur — Fortress in Namur, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Citadel_of_Namur",
       "notability": 44
     },
@@ -810,7 +816,7 @@
       "lng": 4.47375,
       "location": "Belgium, Europe",
       "condition": "Complex of several UNESCO-protected religious buildings in Flanders, Belgium",
-      "summary": "Flemish Béguinages — Complex of several UNESCO-protected religious buildings in Flanders, Belgium in Belgium.",
+      "summary": "Flemish Béguinages — Complex of several UNESCO-protected religious buildings in Flanders, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Flemish_Béguinages",
       "notability": 67
     },
@@ -828,7 +834,7 @@
       "lng": 3.782389,
       "location": "Belgium, Europe",
       "condition": "Canal in Belgium and the Netherlands",
-      "summary": "Ghent–Terneuzen Canal — Canal in Belgium and the Netherlands in Belgium.",
+      "summary": "Ghent–Terneuzen Canal — Canal in Belgium and the Netherlands.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ghent–Terneuzen_Canal",
       "notability": 45
     },
@@ -849,13 +855,14 @@
       "lng": 4.352538,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · Main square in Brussels, Belgium",
-      "summary": "Grand-Place — UNESCO World Heritage Site · Main square in Brussels, Belgium in Belgium.",
+      "summary": "Grand-Place — UNESCO World Heritage Site · Main square in Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand-Place",
       "notability": 117
     },
     {
       "id": "belgium-grotte-de-spy",
       "name": "Grotte de Spy",
+      "aliases": "Spy Cave",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -870,7 +877,7 @@
       "lng": 4.6745,
       "location": "Belgium, Europe",
       "condition": "Cave in Belgium",
-      "summary": "Grotte de Spy — Cave in Belgium in Belgium.",
+      "summary": "Grotte de Spy — Cave in Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Spy_Cave",
       "notability": 46
     },
@@ -891,7 +898,7 @@
       "lng": 4.32917,
       "location": "Belgium, Europe",
       "condition": "Sports stadium in Forest, Brussels, Belgium",
-      "summary": "Joseph Marien Stadium — Sports stadium in Forest, Brussels, Belgium in Belgium.",
+      "summary": "Joseph Marien Stadium — Sports stadium in Forest, Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Joseph_Marien_Stadium",
       "notability": 52
     },
@@ -911,13 +918,14 @@
       "lng": 2.70106,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · CWGC cemetery in Belgium",
-      "summary": "Lijssenthoek Military Cemetery — UNESCO World Heritage Site · CWGC cemetery in Belgium in Belgium.",
+      "summary": "Lijssenthoek Military Cemetery — UNESCO World Heritage Site · CWGC cemetery in Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lijssenthoek_Military_Cemetery",
       "notability": 54
     },
     {
       "id": "belgium-lone-tree-cemetery",
       "name": "Lone Tree Cemetery",
+      "aliases": "Lone Tree Commonwealth War Graves Commission Cemetery",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -931,7 +939,7 @@
       "lng": 2.86194,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · Graveyard in Belgium",
-      "summary": "Lone Tree Cemetery — UNESCO World Heritage Site · Graveyard in Belgium in Belgium.",
+      "summary": "Lone Tree Cemetery — UNESCO World Heritage Site · Graveyard in Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lone_Tree_Commonwealth_War_Graves_Commission_Cemetery",
       "notability": 48
     },
@@ -952,7 +960,7 @@
       "lng": 3.838333,
       "location": "Belgium, Europe",
       "condition": "World Heritage site in Belgium",
-      "summary": "Major Mining Sites of Wallonia — World Heritage site in Belgium in Belgium.",
+      "summary": "Major Mining Sites of Wallonia — World Heritage site in Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Major_Mining_Sites_of_Wallonia",
       "notability": 72
     },
@@ -973,7 +981,7 @@
       "lng": 4.35,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · Four houses in Brussels, Belgium, designed and built by Art Nouveau architect Victor Horta",
-      "summary": "Major Town Houses of the Architect Victor Horta — UNESCO World Heritage Site · Four houses in Brussels, Belgium, designed and built by Art Nouveau architect Victor Horta in Belgium.",
+      "summary": "Major Town Houses of the Architect Victor Horta — UNESCO World Heritage Site · Four houses in Brussels, Belgium, designed and built by Art Nouveau architect Victor Horta.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Major_town_houses_of_the_architect_Victor_Horta_(Brussels)",
       "notability": 76
     },
@@ -1012,7 +1020,7 @@
       "lng": 3.982575,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · Prehistoric flint mines near Mons, Belgium",
-      "summary": "Neolithic flint mines of Spiennes — UNESCO World Heritage Site · Prehistoric flint mines near Mons, Belgium in Belgium.",
+      "summary": "Neolithic flint mines of Spiennes — UNESCO World Heritage Site · Prehistoric flint mines near Mons, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Neolithic_flint_mines_of_Spiennes",
       "notability": 74
     },
@@ -1052,13 +1060,14 @@
       "lng": 3.0,
       "location": "Belgium, Europe",
       "condition": "City in West Flanders, Belgium",
-      "summary": "Oudenburg — City in West Flanders, Belgium in Belgium.",
+      "summary": "Oudenburg — City in West Flanders, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Oudenburg",
       "notability": 53
     },
     {
       "id": "belgium-palace-of-justice-of-brussels",
       "name": "Palace of Justice of Brussels",
+      "aliases": "Palace of Justice, Brussels",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1072,7 +1081,7 @@
       "lng": 4.351667,
       "location": "Belgium, Europe",
       "condition": "Courthouse in Brussels, Belgium",
-      "summary": "Palace of Justice of Brussels — Courthouse in Brussels, Belgium in Belgium.",
+      "summary": "Palace of Justice of Brussels — Courthouse in Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Justice,_Brussels",
       "notability": 61
     },
@@ -1092,7 +1101,7 @@
       "lng": 2.99068,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · WWI CWGC cemetery in Belgium",
-      "summary": "Polygon Wood Cemetery — UNESCO World Heritage Site · WWI CWGC cemetery in Belgium in Belgium.",
+      "summary": "Polygon Wood Cemetery — UNESCO World Heritage Site · WWI CWGC cemetery in Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Polygon_Wood_Cemetery",
       "notability": 46
     },
@@ -1119,6 +1128,7 @@
     {
       "id": "belgium-ten-wijngaerde",
       "name": "Ten Wijngaerde",
+      "aliases": "Princely Beguinage Ten Wijngaerde, Bruges",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1132,7 +1142,7 @@
       "lng": 3.216667,
       "location": "Belgium, Europe",
       "condition": "Béguinage in Bruges, Belgium",
-      "summary": "Ten Wijngaerde — Béguinage in Bruges, Belgium in Belgium.",
+      "summary": "Ten Wijngaerde — Béguinage in Bruges, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Princely_Beguinage_Ten_Wijngaerde,_Bruges",
       "notability": 47
     },
@@ -1152,7 +1162,7 @@
       "lng": 2.929444,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · War cemetery in Vladslo, Belgium",
-      "summary": "Vladslo German war cemetery — UNESCO World Heritage Site · War cemetery in Vladslo, Belgium in Belgium.",
+      "summary": "Vladslo German war cemetery — UNESCO World Heritage Site · War cemetery in Vladslo, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vladslo_German_war_cemetery",
       "notability": 58
     },
@@ -1172,7 +1182,7 @@
       "lng": 4.355833,
       "location": "Belgium, Europe",
       "condition": "Church in Laeken, Belgium",
-      "summary": "Church of Our Lady of Laeken — Church in Laeken, Belgium in Belgium.",
+      "summary": "Church of Our Lady of Laeken — Church in Laeken, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_of_Laeken",
       "notability": 51
     },
@@ -1193,7 +1203,7 @@
       "lng": 4.377778,
       "location": "Belgium, Europe",
       "condition": "Park in Brussels, Belgium",
-      "summary": "Bois de la Cambre - Ter Kamerenbos — Park in Brussels, Belgium in Belgium.",
+      "summary": "Bois de la Cambre - Ter Kamerenbos — Park in Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bois_de_la_Cambre",
       "notability": 44
     },
@@ -1214,7 +1224,7 @@
       "lng": 4.398164,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · Museum in Antwerp, Belgium",
-      "summary": "Plantin–Moretus Museum — UNESCO World Heritage Site · Museum in Antwerp, Belgium in Belgium.",
+      "summary": "Plantin–Moretus Museum — UNESCO World Heritage Site · Museum in Antwerp, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Plantin–Moretus_Museum",
       "notability": 91
     },
@@ -1235,7 +1245,7 @@
       "lng": 4.392778,
       "location": "Belgium, Europe",
       "condition": "Park in Brussels",
-      "summary": "Cinquantenaire Park — Park in Brussels in Belgium.",
+      "summary": "Cinquantenaire Park — Park in Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cinquantenaire",
       "notability": 58
     },
@@ -1255,7 +1265,7 @@
       "lng": 5.49194,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · 19th-20th century defence for Liège, Belgium",
-      "summary": "Fort de Loncin — UNESCO World Heritage Site · 19th-20th century defence for Liège, Belgium in Belgium.",
+      "summary": "Fort de Loncin — UNESCO World Heritage Site · 19th-20th century defence for Liège, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_de_Loncin",
       "notability": 59
     },
@@ -1275,7 +1285,7 @@
       "lng": 4.362028,
       "location": "Belgium, Europe",
       "condition": "Art Nouveau town house by Victor Horta in Brussels, Belgium",
-      "summary": "Hôtel Tassel — Art Nouveau town house by Victor Horta in Brussels, Belgium in Belgium.",
+      "summary": "Hôtel Tassel — Art Nouveau town house by Victor Horta in Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hôtel_Tassel",
       "notability": 62
     },
@@ -1295,7 +1305,7 @@
       "lng": 4.380389,
       "location": "Belgium, Europe",
       "condition": "Art Nouveau town house by Victor Horta in Brussels, Belgium",
-      "summary": "Hôtel van Eetvelde — Art Nouveau town house by Victor Horta in Brussels, Belgium in Belgium.",
+      "summary": "Hôtel van Eetvelde — Art Nouveau town house by Victor Horta in Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hôtel_van_Eetvelde",
       "notability": 47
     },
@@ -1316,7 +1326,7 @@
       "lng": 4.518497,
       "location": "Belgium, Europe",
       "condition": "Ethnography, natural history and history museum in Tervuren, Belgium",
-      "summary": "Royal Museum for Central Africa — Ethnography, natural history and history museum in Tervuren, Belgium in Belgium.",
+      "summary": "Royal Museum for Central Africa — Ethnography, natural history and history museum in Tervuren, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Museum_for_Central_Africa",
       "notability": 53
     },
@@ -1337,13 +1347,14 @@
       "lng": 4.405316,
       "location": "Belgium, Europe",
       "condition": "Art museum in Antwerp, Belgium",
-      "summary": "Museum Mayer van den Bergh — Art museum in Antwerp, Belgium in Belgium.",
+      "summary": "Museum Mayer van den Bergh — Art museum in Antwerp, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_Mayer_van_den_Bergh",
       "notability": 45
     },
     {
       "id": "belgium-national-basilica-of-the-sacred-heart",
       "name": "National Basilica of the Sacred Heart",
+      "aliases": "Basilica of the Sacred Heart, Brussels",
       "built": 1905,
       "yearDisplay": "1905",
       "ruinedYear": null,
@@ -1355,7 +1366,7 @@
       "lng": 4.317222,
       "location": "Belgium, Europe",
       "condition": "Basilica in Brussels, Belgium",
-      "summary": "National Basilica of the Sacred Heart — Basilica in Brussels, Belgium in Belgium.",
+      "summary": "National Basilica of the Sacred Heart — Basilica in Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_the_Sacred_Heart,_Brussels",
       "notability": 63
     },
@@ -1376,7 +1387,7 @@
       "lng": 4.41625,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · Historic mansion in Woluwe-Saint-Pierre, Brussels, Belgium",
-      "summary": "Stoclet Palace — UNESCO World Heritage Site · Historic mansion in Woluwe-Saint-Pierre, Brussels, Belgium in Belgium.",
+      "summary": "Stoclet Palace — UNESCO World Heritage Site · Historic mansion in Woluwe-Saint-Pierre, Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stoclet_Palace",
       "notability": 103
     },
@@ -1396,7 +1407,7 @@
       "lng": 4.341389,
       "location": "Belgium, Europe",
       "condition": "Military fort which served as a Nazi prison camp in Willebroek, Belgium",
-      "summary": "Fort Breendonk — Military fort which served as a Nazi prison camp in Willebroek, Belgium in Belgium.",
+      "summary": "Fort Breendonk — Military fort which served as a Nazi prison camp in Willebroek, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Breendonk",
       "notability": 57
     },
@@ -1416,7 +1427,7 @@
       "lng": 5.543344,
       "location": "Belgium, Europe",
       "condition": "Football stadium in Liege, Belgium",
-      "summary": "Stade Maurice Dufrasne — Football stadium in Liege, Belgium in Belgium.",
+      "summary": "Stade Maurice Dufrasne — Football stadium in Liege, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Maurice_Dufrasne",
       "notability": 63
     },
@@ -1436,7 +1447,7 @@
       "lng": 2.891417,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · WWI CWGC site in Ypres, Belgium",
-      "summary": "Bedford House Cemetery — UNESCO World Heritage Site · WWI CWGC site in Ypres, Belgium in Belgium.",
+      "summary": "Bedford House Cemetery — UNESCO World Heritage Site · WWI CWGC site in Ypres, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bedford_House_Cemetery",
       "notability": 45
     },
@@ -1456,7 +1467,7 @@
       "lng": 2.87325,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · Burial ground near Ypres, Belgium",
-      "summary": "Essex Farm Cemetery — UNESCO World Heritage Site · Burial ground near Ypres, Belgium in Belgium.",
+      "summary": "Essex Farm Cemetery — UNESCO World Heritage Site · Burial ground near Ypres, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Essex_Farm_Cemetery",
       "notability": 54
     },
@@ -1476,13 +1487,14 @@
       "lng": 2.923444,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · Cemetery located in Belgium",
-      "summary": "Larch Wood (Railway Cutting) Cemetery — UNESCO World Heritage Site · Cemetery located in Belgium in Belgium.",
+      "summary": "Larch Wood (Railway Cutting) Cemetery — UNESCO World Heritage Site · Cemetery located in Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Larch_Wood_(Railway_Cutting)_Cemetery",
       "notability": 47
     },
     {
       "id": "belgium-lotto-park",
       "name": "Lotto Park",
+      "aliases": "Constant Vanden Stock Stadium",
       "built": 1917,
       "yearDisplay": "1917",
       "ruinedYear": null,
@@ -1496,7 +1508,7 @@
       "lng": 4.298333,
       "location": "Belgium, Europe",
       "condition": "Football stadium in Anderlecht, Brussels, Belgium",
-      "summary": "Lotto Park — Football stadium in Anderlecht, Brussels, Belgium in Belgium.",
+      "summary": "Lotto Park — Football stadium in Anderlecht, Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Constant_Vanden_Stock_Stadium",
       "notability": 71
     },
@@ -1517,7 +1529,7 @@
       "lng": 2.998889,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · Cemetery in West Flanders, Belgium",
-      "summary": "Tyne Cot Cemetery — UNESCO World Heritage Site · Cemetery in West Flanders, Belgium in Belgium.",
+      "summary": "Tyne Cot Cemetery — UNESCO World Heritage Site · Cemetery in West Flanders, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tyne_Cot",
       "notability": 71
     },
@@ -1537,7 +1549,7 @@
       "lng": 4.382222,
       "location": "Belgium, Europe",
       "condition": "Football stadium in Antwerp, Belgium",
-      "summary": "Olympisch Stadion Antwerp — Football stadium in Antwerp, Belgium in Belgium.",
+      "summary": "Olympisch Stadion Antwerp — Football stadium in Antwerp, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Olympisch_Stadion_(Antwerp)",
       "notability": 61
     },
@@ -1557,7 +1569,7 @@
       "lng": 4.471667,
       "location": "Belgium, Europe",
       "condition": "Football stadium in Antwerp, Belgium",
-      "summary": "Bosuilstadion — Football stadium in Antwerp, Belgium in Belgium.",
+      "summary": "Bosuilstadion — Football stadium in Antwerp, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bosuilstadion",
       "notability": 54
     },
@@ -1577,13 +1589,14 @@
       "lng": 2.94061,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · War memorial commemorating Canadian military forces in World War I, in Saint Julien, Belgium",
-      "summary": "Saint Julien Memorial — UNESCO World Heritage Site · War memorial commemorating Canadian military forces in World War I, in Saint Julien, Belgium in Belgium.",
+      "summary": "Saint Julien Memorial — UNESCO World Heritage Site · War memorial commemorating Canadian military forces in World War I, in Saint Julien, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Julien_Memorial",
       "notability": 61
     },
     {
       "id": "belgium-spa-francochamps-circuit",
-      "name": "Spa-Francochamps Circuit",
+      "name": "Circuit de Spa-Francorchamps",
+      "aliases": "Spa-Francochamps Circuit",
       "built": 1924,
       "yearDisplay": "1924",
       "ruinedYear": null,
@@ -1597,7 +1610,7 @@
       "lng": 5.971389,
       "location": "Belgium, Europe",
       "condition": "Motorsport race track near Spa, Belgium",
-      "summary": "Spa-Francochamps Circuit — Motorsport race track near Spa, Belgium in Belgium.",
+      "summary": "Circuit de Spa-Francorchamps — Motorsport race track near Spa, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps",
       "notability": 88
     },
@@ -1618,7 +1631,7 @@
       "lng": 2.89107,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · War memorial in Ypres, Belgium",
-      "summary": "Menin Gate — UNESCO World Heritage Site · War memorial in Ypres, Belgium in Belgium.",
+      "summary": "Menin Gate — UNESCO World Heritage Site · War memorial in Ypres, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Menin_Gate",
       "notability": 82
     },
@@ -1658,7 +1671,7 @@
       "lng": 2.75563,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · Memorial in Nieuwpoort, Belgium",
-      "summary": "Nieuport Memorial — UNESCO World Heritage Site · Memorial in Nieuwpoort, Belgium in Belgium.",
+      "summary": "Nieuport Memorial — UNESCO World Heritage Site · Memorial in Nieuwpoort, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nieuport_Memorial",
       "notability": 49
     },
@@ -1678,7 +1691,7 @@
       "lng": 3.226667,
       "location": "Belgium, Europe",
       "condition": "Art museum in Bruges, Belgium",
-      "summary": "Groeningemuseum — Art museum in Bruges, Belgium in Belgium.",
+      "summary": "Groeningemuseum — Art museum in Bruges, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Groeningemuseum",
       "notability": 57
     },
@@ -1698,13 +1711,14 @@
       "lng": 4.334083,
       "location": "Belgium, Europe",
       "condition": "Sports stadium in Laeken, Brussels, Belgium",
-      "summary": "King Baudouin Stadium — Sports stadium in Laeken, Brussels, Belgium in Belgium.",
+      "summary": "King Baudouin Stadium — Sports stadium in Laeken, Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/King_Baudouin_Stadium",
       "notability": 80
     },
     {
       "id": "belgium-yser-tower",
       "name": "Yser Tower",
+      "aliases": "Yser Towers",
       "built": 1930,
       "yearDisplay": "1930",
       "ruinedYear": null,
@@ -1719,7 +1733,7 @@
       "lng": 2.85214,
       "location": "Belgium, Europe",
       "condition": "UNESCO World Heritage Site · WWⅠ monument in Diksmuide, Belgium",
-      "summary": "Yser Tower — UNESCO World Heritage Site · WWⅠ monument in Diksmuide, Belgium in Belgium.",
+      "summary": "Yser Tower — UNESCO World Heritage Site · WWⅠ monument in Diksmuide, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Yser_Towers",
       "notability": 62
     },
@@ -1739,7 +1753,7 @@
       "lng": 4.404083,
       "location": "Belgium, Europe",
       "condition": "Historic office skyscraper in Antwerp, Belgium",
-      "summary": "Boerentoren — Historic office skyscraper in Antwerp, Belgium in Belgium.",
+      "summary": "Boerentoren — Historic office skyscraper in Antwerp, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Boerentoren",
       "notability": 52
     },
@@ -1780,7 +1794,7 @@
       "lng": 4.44111,
       "location": "Belgium, Europe",
       "condition": "Indoor arena in Antwerp, Belgium, known as Sportpaleis until 2025",
-      "summary": "AFAS Dome — Indoor arena in Antwerp, Belgium, known as Sportpaleis until 2025 in Belgium.",
+      "summary": "AFAS Dome — Indoor arena in Antwerp, Belgium, known as Sportpaleis until 2025.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/AFAS_Dome",
       "notability": 48
     },
@@ -1820,7 +1834,7 @@
       "lng": 6.036944,
       "location": "Belgium, Europe",
       "condition": "Hill in the commune of Troisvierges, Luxembourg",
-      "summary": "Kneiff — Hill in the commune of Troisvierges, Luxembourg in Belgium.",
+      "summary": "Kneiff — Hill in the commune of Troisvierges, Luxembourg.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kneiff",
       "notability": 57
     },
@@ -1840,7 +1854,7 @@
       "lng": 3.577778,
       "location": "Belgium, Europe",
       "condition": "Hill in Belgium",
-      "summary": "Koppenberg — Hill in Belgium in Belgium.",
+      "summary": "Koppenberg — Hill in Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Koppenberg",
       "notability": 44
     },
@@ -1860,7 +1874,7 @@
       "lng": 6.093056,
       "location": "Belgium, Europe",
       "condition": "Hill in the High Fens, Belgium",
-      "summary": "Signal de Botrange — Hill in the High Fens, Belgium in Belgium.",
+      "summary": "Signal de Botrange — Hill in the High Fens, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Signal_de_Botrange",
       "notability": 72
     },
@@ -1880,7 +1894,7 @@
       "lng": 4.341389,
       "location": "Belgium, Europe",
       "condition": "Architectural landmark originally constructed as the centerpiece for Expo 58 in Brussels, Belgium",
-      "summary": "Atomium — Architectural landmark originally constructed as the centerpiece for Expo 58 in Brussels, Belgium in Belgium.",
+      "summary": "Atomium — Architectural landmark originally constructed as the centerpiece for Expo 58 in Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Atomium",
       "notability": 92
     },
@@ -1898,7 +1912,7 @@
       "lng": 4.382778,
       "location": "Belgium, Europe",
       "condition": "Seat of the European Commission in Brussels, Belgium",
-      "summary": "Berlaymont building — Seat of the European Commission in Brussels, Belgium in Belgium.",
+      "summary": "Berlaymont building — Seat of the European Commission in Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Berlaymont_building",
       "notability": 64
     },
@@ -1918,7 +1932,7 @@
       "lng": 3.887222,
       "location": "Belgium, Europe",
       "condition": "Zoo and botanical garden in Cambron-Casteau, Brugelette, Wallonia, Belgium",
-      "summary": "Pairi Daiza — Zoo and botanical garden in Cambron-Casteau, Brugelette, Wallonia, Belgium in Belgium.",
+      "summary": "Pairi Daiza — Zoo and botanical garden in Cambron-Casteau, Brugelette, Wallonia, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pairi_Daiza",
       "notability": 45
     },
@@ -1938,7 +1952,7 @@
       "lng": 3.181311,
       "location": "Belgium, Europe",
       "condition": "Football stadium in Bruges, Belgium",
-      "summary": "Jan Breydel Stadium — Football stadium in Bruges, Belgium in Belgium.",
+      "summary": "Jan Breydel Stadium — Football stadium in Bruges, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jan_Breydel_Stadium",
       "notability": 76
     },
@@ -1956,7 +1970,7 @@
       "lng": 4.354167,
       "location": "Belgium, Europe",
       "condition": "Bronze sculpture and fountain by Denis-Adrien Debouvrie in Brussels, Belgium",
-      "summary": "Jeanneke Pis — Bronze sculpture and fountain by Denis-Adrien Debouvrie in Brussels, Belgium in Belgium.",
+      "summary": "Jeanneke Pis — Bronze sculpture and fountain by Denis-Adrien Debouvrie in Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jeanneke_Pis",
       "notability": 68
     },
@@ -1974,7 +1988,7 @@
       "lng": 4.375278,
       "location": "Belgium, Europe",
       "condition": "Seat of the European Parliament in Brussels",
-      "summary": "Espace Léopold — Seat of the European Parliament in Brussels in Belgium.",
+      "summary": "Espace Léopold — Seat of the European Parliament in Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Espace_Léopold",
       "notability": 49
     },
@@ -1992,7 +2006,7 @@
       "lng": 4.345655,
       "location": "Belgium, Europe",
       "condition": "Bronze sculpture by Tom Frantzen in Brussels, Belgium",
-      "summary": "Het Zinneke — Bronze sculpture by Tom Frantzen in Brussels, Belgium in Belgium.",
+      "summary": "Het Zinneke — Bronze sculpture by Tom Frantzen in Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Het_Zinneke",
       "notability": 47
     },
@@ -2032,7 +2046,7 @@
       "lng": 4.404667,
       "location": "Belgium, Europe",
       "condition": "Museum in Antwerp, Belgium",
-      "summary": "Museum aan de Stroom — Museum in Antwerp, Belgium in Belgium.",
+      "summary": "Museum aan de Stroom — Museum in Antwerp, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_aan_de_Stroom",
       "notability": 47
     },
@@ -2052,7 +2066,7 @@
       "lng": 3.734167,
       "location": "Belgium, Europe",
       "condition": "Stadium in Belgium",
-      "summary": "Planet Group arena — Stadium in Belgium in Belgium.",
+      "summary": "Planet Group arena — Stadium in Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Planet_Group_Arena",
       "notability": 50
     },
@@ -2072,7 +2086,7 @@
       "lng": 4.378761,
       "location": "Belgium, Europe",
       "condition": "Museum in Brussels, Belgium",
-      "summary": "House of European History — Museum in Brussels, Belgium in Belgium.",
+      "summary": "House of European History — Museum in Brussels, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/House_of_European_History",
       "notability": 46
     }

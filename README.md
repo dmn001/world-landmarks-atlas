@@ -67,7 +67,7 @@ python -m unittest discover -s tests -v
 
 ## Data Sources & Attribution
 
-- **World borders:** [Natural Earth](https://www.naturalearthdata.com/) (`ne_50m_admin_0_countries`, Public Domain)
+- **World borders:** [Natural Earth](https://www.naturalearthdata.com/) (`ne_10m_admin_0_countries`, Public Domain), written by `scripts/build_world_borders.py`
 - **US state borders:** [PublicaMundi/MappingAPI](https://github.com/PublicaMundi/MappingAPI) (derived from US Census Bureau TIGER/Line, Public Domain / MIT)
 - **UK county borders:** Derived from OS OpenData & ONS Open Geography via `evansd/uk-ceremonial-counties` and `martinjc/UK-GeoJSON`, licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). *Contains OS data © Crown copyright and database right.*
 - **Landmarks metadata & summaries:** [Wikidata](https://www.wikidata.org/) (CC0) and [Wikipedia](https://www.wikipedia.org/) (CC BY-SA 4.0)

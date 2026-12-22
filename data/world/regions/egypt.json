@@ -65,6 +65,7 @@
     {
       "id": "egypt-thebes",
       "name": "Thebes",
+      "aliases": "Thebes, Egypt",
       "built": -3200,
       "yearDisplay": "3200 BC",
       "ruinedYear": null,
@@ -100,7 +101,7 @@
       "lng": 31.171389,
       "location": "Egypt, Africa",
       "condition": "City in Egypt",
-      "summary": "Asyut — City in Egypt in Egypt.",
+      "summary": "Asyut — City in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Asyut",
       "notability": 108
     },
@@ -121,7 +122,7 @@
       "lng": 31.209167,
       "location": "Egypt, Africa",
       "condition": "Ancient tomb in Egypt",
-      "summary": "Bent Pyramid — Ancient tomb in Egypt in Egypt.",
+      "summary": "Bent Pyramid — Ancient tomb in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bent_Pyramid",
       "notability": 80
     },
@@ -142,7 +143,7 @@
       "lng": 31.216667,
       "location": "Egypt, Africa",
       "condition": "Archeological site in Egypt",
-      "summary": "Pyramid of Djoser — Archeological site in Egypt in Egypt.",
+      "summary": "Pyramid of Djoser — Archeological site in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser",
       "notability": 97
     },
@@ -184,7 +185,7 @@
       "lng": 31.233333,
       "location": "Egypt, Africa",
       "condition": "Village in Giza Governorate, Egypt",
-      "summary": "Dahshur — Village in Giza Governorate, Egypt in Egypt.",
+      "summary": "Dahshur — Village in Giza Governorate, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dahshur",
       "notability": 86
     },
@@ -211,7 +212,8 @@
     },
     {
       "id": "egypt-the-great-sphinx",
-      "name": "The Great Sphinx",
+      "name": "Great Sphinx of Giza",
+      "aliases": "The Great Sphinx",
       "built": -2559,
       "yearDisplay": "2559 BC",
       "ruinedYear": null,
@@ -226,7 +228,7 @@
       "lng": 31.13768,
       "location": "Egypt, Africa",
       "condition": "Ancient Egyptian monumental sculpture",
-      "summary": "The Great Sphinx — Ancient Egyptian monumental sculpture in Egypt.",
+      "summary": "Great Sphinx of Giza — Ancient Egyptian monumental sculpture in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
       "notability": 130
     },
@@ -247,7 +249,7 @@
       "lng": 31.128333,
       "location": "Egypt, Africa",
       "condition": "Smallest of the three main Pyramids of Giza, Egypt",
-      "summary": "Pyramid of Menkaure — Smallest of the three main Pyramids of Giza, Egypt in Egypt.",
+      "summary": "Pyramid of Menkaure — Smallest of the three main Pyramids of Giza, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyramid_of_Menkaure",
       "notability": 83
     },
@@ -370,8 +372,8 @@
       "lat": 30.79937,
       "lng": 31.834217,
       "location": "Egypt, Africa",
-      "condition": "The capital city of the ancient Egyptian 19th dynasty.",
-      "summary": "Pi-Ramesses — The capital city of the ancient Egyptian 19th dynasty. in Egypt.",
+      "condition": "The capital city of the ancient Egyptian 19th dynasty",
+      "summary": "Pi-Ramesses — The capital city of the ancient Egyptian 19th dynasty in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pi-Ramesses",
       "notability": 72
     },
@@ -392,7 +394,7 @@
       "lng": 31.625556,
       "location": "Egypt, Africa",
       "condition": "UNESCO World Heritage Site in southern Egypt",
-      "summary": "Abu Simbel — UNESCO World Heritage Site in southern Egypt in Egypt.",
+      "summary": "Abu Simbel — UNESCO World Heritage Site in southern Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abu_Simbel",
       "notability": 141
     },
@@ -412,7 +414,7 @@
       "lng": 29.904722,
       "location": "Egypt, Africa",
       "condition": "Archaeological site in Egypt",
-      "summary": "Catacombs of Kom el Shoqafa — Archaeological site in Egypt in Egypt.",
+      "summary": "Catacombs of Kom el Shoqafa — Archaeological site in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Catacombs_of_Kom_El_Shoqafa",
       "notability": 59
     },
@@ -432,7 +434,7 @@
       "lng": 32.35,
       "location": "Egypt, Africa",
       "condition": "Monastery in Egypt",
-      "summary": "Monastery of Saint Anthony — Monastery in Egypt in Egypt.",
+      "summary": "Monastery of Saint Anthony — Monastery in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Anthony",
       "notability": 61
     },
@@ -453,7 +455,7 @@
       "lng": 29.66349,
       "location": "Egypt, Africa",
       "condition": "UNESCO World Heritage Site · Town, monastery complex and Christian pilgrimage center in Late Antique Egypt. WHS#90",
-      "summary": "Abu Mena — UNESCO World Heritage Site · Town, monastery complex and Christian pilgrimage center in Late Antique Egypt. WHS#90 in Egypt.",
+      "summary": "Abu Mena — UNESCO World Heritage Site · Town, monastery complex and Christian pilgrimage center in Late Antique Egypt. WHS#90.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abu_Mena",
       "notability": 117
     },
@@ -473,7 +475,7 @@
       "lng": 31.230083,
       "location": "Egypt, Africa",
       "condition": "Church in Cairo, Egypt",
-      "summary": "Hanging Church — Church in Cairo, Egypt in Egypt.",
+      "summary": "Hanging Church — Church in Cairo, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hanging_Church",
       "notability": 61
     },
@@ -494,7 +496,7 @@
       "lng": 31.2375,
       "location": "Egypt, Africa",
       "condition": "First capital of Islamic Egypt, in Old Cairo",
-      "summary": "El-Fustat — First capital of Islamic Egypt, in Old Cairo in Egypt.",
+      "summary": "El-Fustat — First capital of Islamic Egypt, in Old Cairo.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fustat",
       "notability": 82
     },
@@ -515,7 +517,7 @@
       "lng": 31.249528,
       "location": "Egypt, Africa",
       "condition": "Mosque in Cairo, Egypt",
-      "summary": "Mosque of Ibn Tulun — Mosque in Cairo, Egypt in Egypt.",
+      "summary": "Mosque of Ibn Tulun — Mosque in Cairo, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mosque_of_Ibn_Tulun",
       "notability": 83
     },
@@ -536,7 +538,7 @@
       "lng": 31.262696,
       "location": "Egypt, Africa",
       "condition": "Mosque in Islamic Cairo, Egypt",
-      "summary": "al-Azhar Mosque — Mosque in Islamic Cairo, Egypt in Egypt.",
+      "summary": "al-Azhar Mosque — Mosque in Islamic Cairo, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
       "notability": 79
     },
@@ -557,13 +559,14 @@
       "lng": 31.2614,
       "location": "Egypt, Africa",
       "condition": "Medieval Islamic-era fortification in Cairo, Egypt",
-      "summary": "Cairo Citadel — Medieval Islamic-era fortification in Cairo, Egypt in Egypt.",
+      "summary": "Cairo Citadel — Medieval Islamic-era fortification in Cairo, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cairo_Citadel",
       "notability": 75
     },
     {
       "id": "egypt-mosque-madrassa-of-sultan-hassan",
       "name": "Mosque-Madrassa of Sultan Hassan",
+      "aliases": "Mosque-Madrasa of Sultan Hasan",
       "built": 1363,
       "yearDisplay": "1363",
       "ruinedYear": null,
@@ -577,7 +580,7 @@
       "lng": 31.2567,
       "location": "Egypt, Africa",
       "condition": "Mosque in Egypt",
-      "summary": "Mosque-Madrassa of Sultan Hassan — Mosque in Egypt in Egypt.",
+      "summary": "Mosque-Madrassa of Sultan Hassan — Mosque in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mosque-Madrasa_of_Sultan_Hasan",
       "notability": 65
     },
@@ -597,7 +600,7 @@
       "lng": 31.259722,
       "location": "Egypt, Africa",
       "condition": "Mosque in Egypt",
-      "summary": "Muhammad Ali Mosque — Mosque in Egypt in Egypt.",
+      "summary": "Muhammad Ali Mosque — Mosque in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Muhammad_Ali_Mosque",
       "notability": 69
     },
@@ -618,13 +621,14 @@
       "lng": 31.203611,
       "location": "Egypt, Africa",
       "condition": "Village in Giza Governorate, Egypt",
-      "summary": "Abusir — Village in Giza Governorate, Egypt in Egypt.",
+      "summary": "Abusir — Village in Giza Governorate, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abusir",
       "notability": 77
     },
     {
       "id": "egypt-abydos",
       "name": "Abydos",
+      "aliases": "Abydos, Egypt",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -639,7 +643,7 @@
       "lng": 31.918889,
       "location": "Egypt, Africa",
       "condition": "City in ancient Egypt",
-      "summary": "Abydos — City in ancient Egypt in Egypt.",
+      "summary": "Abydos — City in ancient Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abydos,_Egypt",
       "notability": 99
     },
@@ -660,7 +664,7 @@
       "lng": 31.746111,
       "location": "Egypt, Africa",
       "condition": "City in the Sohag Governorate of Upper Egypt",
-      "summary": "Akhmim — City in the Sohag Governorate of Upper Egypt in Egypt.",
+      "summary": "Akhmim — City in the Sohag Governorate of Upper Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Akhmim",
       "notability": 73
     },
@@ -680,7 +684,7 @@
       "lng": 30.872778,
       "location": "Egypt, Africa",
       "condition": "Ancient city in Egypt",
-      "summary": "Antinoöpolis — Ancient city in Egypt in Egypt.",
+      "summary": "Antinoöpolis — Ancient city in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Antinoöpolis",
       "notability": 59
     },
@@ -701,13 +705,14 @@
       "lng": 31.82253,
       "location": "Egypt, Africa",
       "condition": "Archaeological site in Egypt",
-      "summary": "Avaris — Archaeological site in Egypt in Egypt.",
+      "summary": "Avaris — Archaeological site in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Avaris",
       "notability": 75
     },
     {
       "id": "egypt-badari-culture",
       "name": "Badari culture",
+      "aliases": "Badarian culture",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -721,7 +726,7 @@
       "lng": 31.41667,
       "location": "Egypt, Africa",
       "condition": "Culture in Upper Egypt during the Predynastic Era",
-      "summary": "Badari culture — Culture in Upper Egypt during the Predynastic Era in Egypt.",
+      "summary": "Badari culture — Culture in Upper Egypt during the Predynastic Era.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Badarian_culture",
       "notability": 66
     },
@@ -741,7 +746,7 @@
       "lng": 30.875281,
       "location": "Egypt, Africa",
       "condition": "Village and archaeological site in Middle Egypt",
-      "summary": "Beni Hasan — Village and archaeological site in Middle Egypt in Egypt.",
+      "summary": "Beni Hasan — Village and archaeological site in Middle Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Beni_Hasan",
       "notability": 68
     },
@@ -761,7 +766,7 @@
       "lng": 35.489444,
       "location": "Egypt, Africa",
       "condition": "Ancient port in Egypt",
-      "summary": "Berenice Troglodytica — Ancient port in Egypt in Egypt.",
+      "summary": "Berenice Troglodytica — Ancient port in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Berenice_Troglodytica",
       "notability": 63
     },
@@ -782,7 +787,7 @@
       "lng": 31.51,
       "location": "Egypt, Africa",
       "condition": "Archaeological site in Egypt",
-      "summary": "Bubastis — Archaeological site in Egypt in Egypt.",
+      "summary": "Bubastis — Archaeological site in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bubastis",
       "notability": 77
     },
@@ -822,7 +827,7 @@
       "lng": 30.744722,
       "location": "Egypt, Africa",
       "condition": "Archaeological site in Egypt",
-      "summary": "Buto — Archaeological site in Egypt in Egypt.",
+      "summary": "Buto — Archaeological site in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Buto",
       "notability": 63
     },
@@ -847,6 +852,7 @@
     {
       "id": "egypt-canopus",
       "name": "Canopus",
+      "aliases": "Canopus, Egypt",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -881,7 +887,7 @@
       "lng": 32.610556,
       "location": "Egypt, Africa",
       "condition": "Two Ancient Egyptian statues near Luxor",
-      "summary": "Colossi of Memnon — Two Ancient Egyptian statues near Luxor in Egypt.",
+      "summary": "Colossi of Memnon — Two Ancient Egyptian statues near Luxor, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Colossi_of_Memnon",
       "notability": 80
     },
@@ -923,7 +929,7 @@
       "lng": 32.601389,
       "location": "Egypt, Africa",
       "condition": "Ancient Egyptian village in the Valley of the Kings",
-      "summary": "Deir el-Medina — Ancient Egyptian village in the Valley of the Kings in Egypt.",
+      "summary": "Deir el-Medina — Ancient Egyptian village in the Valley of the Kings, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Deir_el-Medina",
       "notability": 73
     },
@@ -944,7 +950,7 @@
       "lng": 32.669722,
       "location": "Egypt, Africa",
       "condition": "Village in Qena Governorate, Egypt",
-      "summary": "Dendera — Village in Qena Governorate, Egypt in Egypt.",
+      "summary": "Dendera — Village in Qena Governorate, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dendera",
       "notability": 80
     },
@@ -972,6 +978,7 @@
     {
       "id": "egypt-el-quseir",
       "name": "El-Quseir",
+      "aliases": "El Qoseir",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -985,7 +992,7 @@
       "lng": 34.275997,
       "location": "Egypt, Africa",
       "condition": "City in Red Sea, Egypt",
-      "summary": "El-Quseir — City in Red Sea, Egypt in Egypt.",
+      "summary": "El-Quseir — City in Red Sea, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Qoseir",
       "notability": 61
     },
@@ -1006,7 +1013,7 @@
       "lng": 32.556389,
       "location": "Egypt, Africa",
       "condition": "City in Egypt",
-      "summary": "Esna — City in Egypt in Egypt.",
+      "summary": "Esna — City in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Esna",
       "notability": 81
     },
@@ -1026,7 +1033,7 @@
       "lng": 31.891667,
       "location": "Egypt, Africa",
       "condition": "City in Egypt",
-      "summary": "Girga — City in Egypt in Egypt.",
+      "summary": "Girga — City in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Girga",
       "notability": 69
     },
@@ -1047,7 +1054,7 @@
       "lng": 31.133333,
       "location": "Egypt, Africa",
       "condition": "Part of the archaeological site on the Giza plateau, near Cairo, Egypt",
-      "summary": "Giza Necropolis — Part of the archaeological site on the Giza plateau, near Cairo, Egypt in Egypt.",
+      "summary": "Giza Necropolis — Part of the archaeological site on the Giza plateau, near Cairo, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Giza_Necropolis",
       "notability": 117
     },
@@ -1068,7 +1075,7 @@
       "lng": 31.132778,
       "location": "Egypt, Africa",
       "condition": "Archaeological site on the Giza Plateau, Egypt",
-      "summary": "Giza pyramid complex — Archaeological site on the Giza Plateau, Egypt in Egypt.",
+      "summary": "Giza pyramid complex — Archaeological site on the Giza Plateau, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
       "notability": 139
     },
@@ -1089,7 +1096,7 @@
       "lng": 31.288889,
       "location": "Egypt, Africa",
       "condition": "City of ancient Egypt",
-      "summary": "Heliopolis — City of ancient Egypt in Egypt.",
+      "summary": "Heliopolis — City of ancient Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Heliopolis_(ancient_Egypt)",
       "notability": 101
     },
@@ -1109,13 +1116,14 @@
       "lng": 30.100556,
       "location": "Egypt, Africa",
       "condition": "Ancient Egyptian city, now submerged, near Abukir",
-      "summary": "Heracleion — Ancient Egyptian city, now submerged, near Abukir in Egypt.",
+      "summary": "Heracleion — Ancient Egyptian city, now submerged, near Abukir, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Heracleion",
       "notability": 61
     },
     {
       "id": "egypt-herakleopolis-magna",
       "name": "Herakleopolis Magna",
+      "aliases": "Heracleopolis Magna",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1130,7 +1138,7 @@
       "lng": 30.934444,
       "location": "Egypt, Africa",
       "condition": "Archaeological site in Egypt",
-      "summary": "Herakleopolis Magna — Archaeological site in Egypt in Egypt.",
+      "summary": "Herakleopolis Magna — Archaeological site in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Heracleopolis_Magna",
       "notability": 71
     },
@@ -1151,7 +1159,7 @@
       "lng": 30.801111,
       "location": "Egypt, Africa",
       "condition": "Major city in antiquity and village in Minya Governorate, Egypt",
-      "summary": "Hermopolis — Major city in antiquity and village in Minya Governorate, Egypt in Egypt.",
+      "summary": "Hermopolis — Major city in antiquity and village in Minya Governorate, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hermopolis",
       "notability": 75
     },
@@ -1179,6 +1187,7 @@
     {
       "id": "egypt-kv17",
       "name": "KV17",
+      "aliases": "Tomb of Seti I",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1212,7 +1221,7 @@
       "lng": 31.1344,
       "location": "Egypt, Africa",
       "condition": "Intact vessel from Ancient Egypt",
-      "summary": "Khufu ship — Intact vessel from Ancient Egypt in Egypt.",
+      "summary": "Khufu ship — Intact vessel from Ancient Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Khufu_ship",
       "notability": 70
     },
@@ -1232,7 +1241,7 @@
       "lng": 31.231111,
       "location": "Egypt, Africa",
       "condition": "Village in Giza Governorate, Egypt",
-      "summary": "Lisht — Village in Giza Governorate, Egypt in Egypt.",
+      "summary": "Lisht — Village in Giza Governorate, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lisht",
       "notability": 58
     },
@@ -1252,7 +1261,7 @@
       "lng": 32.600833,
       "location": "Egypt, Africa",
       "condition": "Archaeological locality situated near the foot of the Theban Hills on the West Bank of the River Nile opposite the modern city of Luxor, Egypt",
-      "summary": "Medinet Habu — Archaeological locality situated near the foot of the Theban Hills on the West Bank of the River Nile opposite the modern city of Luxor, Egypt in Egypt.",
+      "summary": "Medinet Habu — Archaeological locality situated near the foot of the Theban Hills on the West Bank of the River Nile opposite the modern city of Luxor, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Medinet_Habu",
       "notability": 62
     },
@@ -1272,13 +1281,14 @@
       "lng": 31.172034,
       "location": "Egypt, Africa",
       "condition": "Village in Beni Suef Governorate, Egypt",
-      "summary": "Meidum — Village in Beni Suef Governorate, Egypt in Egypt.",
+      "summary": "Meidum — Village in Beni Suef Governorate, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Meidum",
       "notability": 69
     },
     {
       "id": "egypt-memphis",
       "name": "Memphis",
+      "aliases": "Memphis, Egypt",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1293,7 +1303,7 @@
       "lng": 31.250917,
       "location": "Egypt, Africa",
       "condition": "Ancient capital of Egypt",
-      "summary": "Memphis — Ancient capital of Egypt in Egypt.",
+      "summary": "Memphis — Ancient capital of Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Memphis,_Egypt",
       "notability": 134
     },
@@ -1313,13 +1323,14 @@
       "lng": 31.5172,
       "location": "Egypt, Africa",
       "condition": "Village and archaeological site in Egypt",
-      "summary": "Mendes — Village and archaeological site in Egypt in Egypt.",
+      "summary": "Mendes — Village and archaeological site in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mendes",
       "notability": 59
     },
     {
       "id": "egypt-mosque-of-amr-ibn-al-as",
       "name": "Mosque of Amr ibn al-As",
+      "aliases": "Amr ibn al-As Mosque",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1333,7 +1344,7 @@
       "lng": 31.233161,
       "location": "Egypt, Africa",
       "condition": "Mosque in Egypt",
-      "summary": "Mosque of Amr ibn al-As — Mosque in Egypt in Egypt.",
+      "summary": "Mosque of Amr ibn al-As — Mosque in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Amr_ibn_al-As_Mosque",
       "notability": 65
     },
@@ -1353,7 +1364,7 @@
       "lng": 32.724167,
       "location": "Egypt, Africa",
       "condition": "Town in Egypt",
-      "summary": "Naqada — Town in Egypt in Egypt.",
+      "summary": "Naqada — Town in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Naqada",
       "notability": 62
     },
@@ -1373,13 +1384,14 @@
       "lng": 30.616667,
       "location": "Egypt, Africa",
       "condition": "City of Ancient Egypt, on the Canopic branch of the Nile river",
-      "summary": "Naucratis — City of Ancient Egypt, on the Canopic branch of the Nile river in Egypt.",
+      "summary": "Naucratis — City of Ancient Egypt, on the Canopic branch of the Nile river.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Naucratis",
       "notability": 67
     },
     {
       "id": "egypt-nekhen",
       "name": "Nekhen",
+      "aliases": "Hierakonpolis",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1394,7 +1406,7 @@
       "lng": 32.779444,
       "location": "Egypt, Africa",
       "condition": "Religious and political capital of Upper Egypt in Ancient Egypt",
-      "summary": "Nekhen — Religious and political capital of Upper Egypt in Ancient Egypt in Egypt.",
+      "summary": "Nekhen — Religious and political capital of Upper Egypt in Ancient Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hierakonpolis",
       "notability": 75
     },
@@ -1415,7 +1427,7 @@
       "lng": 30.655556,
       "location": "Egypt, Africa",
       "condition": "City in Ptolemaic/Roman Egypt",
-      "summary": "Oxyrhynchus — City in Ptolemaic/Roman Egypt in Egypt.",
+      "summary": "Oxyrhynchus — City in Ptolemaic/Roman Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Oxyrhynchus",
       "notability": 73
     },
@@ -1462,6 +1474,7 @@
     {
       "id": "egypt-pyramid-of-amenemhat-iii",
       "name": "Pyramid of Amenemhat III",
+      "aliases": "Black Pyramid",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1474,8 +1487,8 @@
       "lat": 29.791667,
       "lng": 31.223611,
       "location": "Egypt, Africa",
-      "condition": "Smooth-sided pyramid; The Black Pyramid was built by King Amenemhat III during the Middle Kingdom of Egypt. It is one of the five remaining pyramids of the original eleven pyramids at Dahshur in Egypt.",
-      "summary": "Pyramid of Amenemhat III — Smooth-sided pyramid; The Black Pyramid was built by King Amenemhat III during the Middle Kingdom of Egypt. It is one of the five remaining pyramids of the original eleven pyramids at Dahshur in Egypt. in Egypt.",
+      "condition": "Smooth-sided pyramid; The Black Pyramid was built by King Amenemhat III during the Middle Kingdom of Egypt. It is one of the five remaining pyramids of the original eleven pyramids at Dahshur in Egypt",
+      "summary": "Pyramid of Amenemhat III — Smooth-sided pyramid; The Black Pyramid was built by King Amenemhat III during the Middle Kingdom of Egypt. It is one of the five remaining pyramids of the original eleven pyramids at Dahshur in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Black_Pyramid",
       "notability": 59
     },
@@ -1496,7 +1509,7 @@
       "lng": 31.130972,
       "location": "Egypt, Africa",
       "condition": "Smooth-sided pyramid in Giza, Egypt",
-      "summary": "Pyramid of Khafre — Smooth-sided pyramid in Giza, Egypt in Egypt.",
+      "summary": "Pyramid of Khafre — Smooth-sided pyramid in Giza, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyramid_of_Khafre",
       "notability": 92
     },
@@ -1536,7 +1549,7 @@
       "lng": 32.816667,
       "location": "Egypt, Africa",
       "condition": "Town in Egypt",
-      "summary": "Qift — Town in Egypt in Egypt.",
+      "summary": "Qift — Town in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qift",
       "notability": 60
     },
@@ -1563,7 +1576,8 @@
     },
     {
       "id": "egypt-saint-catherine-monastery",
-      "name": "Saint Catherine Monastery",
+      "name": "Saint Catherine's Monastery",
+      "aliases": "Saint Catherine Monastery",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1578,13 +1592,14 @@
       "lng": 33.975561,
       "location": "Egypt, Africa",
       "condition": "Greek Orthodox monastery (the oldest) at the foot of Mount Sinai, Egypt",
-      "summary": "Saint Catherine Monastery — Greek Orthodox monastery (the oldest) at the foot of Mount Sinai, Egypt in Egypt.",
+      "summary": "Saint Catherine's Monastery — Greek Orthodox monastery (the oldest) at the foot of Mount Sinai, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Catherine's_Monastery",
       "notability": 117
     },
     {
       "id": "egypt-sais",
       "name": "Sais",
+      "aliases": "Sais, Egypt",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1599,7 +1614,7 @@
       "lng": 30.768333,
       "location": "Egypt, Africa",
       "condition": "Village in Gharbia Governorate, Egypt",
-      "summary": "Sais — Village in Gharbia Governorate, Egypt in Egypt.",
+      "summary": "Sais — Village in Gharbia Governorate, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sais,_Egypt",
       "notability": 83
     },
@@ -1620,7 +1635,7 @@
       "lng": 31.233333,
       "location": "Egypt, Africa",
       "condition": "Village in Giza Governorate, Egypt",
-      "summary": "Saqqara — Village in Giza Governorate, Egypt in Egypt.",
+      "summary": "Saqqara — Village in Giza Governorate, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Saqqara",
       "notability": 105
     },
@@ -1638,7 +1653,7 @@
       "lng": 32.344167,
       "location": "Egypt, Africa",
       "condition": "Artificial sea-level waterway in Egypt",
-      "summary": "Suez Canal — Artificial sea-level waterway in Egypt in Egypt.",
+      "summary": "Suez Canal — Artificial sea-level waterway in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Suez_Canal",
       "notability": 224
     },
@@ -1658,7 +1673,7 @@
       "lng": 31.235833,
       "location": "Egypt, Africa",
       "condition": "Public town square in Downtown Cairo, Egypt",
-      "summary": "Tahrir Square — Public town square in Downtown Cairo, Egypt in Egypt.",
+      "summary": "Tahrir Square — Public town square in Downtown Cairo, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tahrir_Square",
       "notability": 88
     },
@@ -1679,7 +1694,7 @@
       "lng": 31.88,
       "location": "Egypt, Africa",
       "condition": "Village and ancient city in Sharqia Governorate, Egypt",
-      "summary": "Tanis — Village and ancient city in Sharqia Governorate, Egypt in Egypt.",
+      "summary": "Tanis — Village and ancient city in Sharqia Governorate, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tanis",
       "notability": 84
     },
@@ -1700,7 +1715,7 @@
       "lng": 32.873333,
       "location": "Egypt, Africa",
       "condition": "Ancient Egyptian temple, located on the west bank of the Nile in Edfu, Upper Egypt",
-      "summary": "Temple of Edfu — Ancient Egyptian temple, located on the west bank of the Nile in Edfu, Upper Egypt in Egypt.",
+      "summary": "Temple of Edfu — Ancient Egyptian temple, located on the west bank of the Nile in Edfu, Upper Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Edfu",
       "notability": 83
     },
@@ -1720,7 +1735,7 @@
       "lng": 32.928056,
       "location": "Egypt, Africa",
       "condition": "Building in Egypt",
-      "summary": "Temple of Kom Ombo — Building in Egypt in Egypt.",
+      "summary": "Temple of Kom Ombo — Building in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo",
       "notability": 64
     },
@@ -1741,7 +1756,7 @@
       "lng": 32.6,
       "location": "Egypt, Africa",
       "condition": "Area in Egypt, west of the Nile near Thebes",
-      "summary": "Theban Necropolis — Area in Egypt, west of the Nile near Thebes in Egypt.",
+      "summary": "Theban Necropolis — Area in Egypt, west of the Nile near Thebes.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Theban_Necropolis",
       "notability": 81
     },
@@ -1782,7 +1797,7 @@
       "lng": 32.602358,
       "location": "Egypt, Africa",
       "condition": "Necropolis in ancient Egypt",
-      "summary": "Valley of the Kings — Necropolis in ancient Egypt in Egypt.",
+      "summary": "Valley of the Kings — Necropolis in ancient Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
       "notability": 136
     },
@@ -1844,7 +1859,7 @@
       "lng": 31.2483,
       "location": "Egypt, Africa",
       "condition": "Palace of Cairo, Egypt",
-      "summary": "Abdeen Palace — Palace of Cairo, Egypt in Egypt.",
+      "summary": "Abdeen Palace — Palace of Cairo, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abdeen_Palace",
       "notability": 58
     },
@@ -1864,7 +1879,7 @@
       "lng": 31.233333,
       "location": "Egypt, Africa",
       "condition": "Museum in Cairo",
-      "summary": "Egyptian Museum — Museum in Cairo in Egypt.",
+      "summary": "Egyptian Museum — Museum in Cairo, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Egyptian_Museum",
       "notability": 101
     },
@@ -1884,7 +1899,7 @@
       "lng": 32.3825,
       "location": "Egypt, Africa",
       "condition": "Salt water lake that is part of the Suez Canal in Egypt",
-      "summary": "Great Bitter Lake — Salt water lake that is part of the Suez Canal in Egypt in Egypt.",
+      "summary": "Great Bitter Lake — Salt water lake that is part of the Suez Canal in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Bitter_Lake",
       "notability": 72
     },
@@ -1904,7 +1919,7 @@
       "lng": 30.614167,
       "location": "Egypt, Africa",
       "condition": "Lake in Egypt",
-      "summary": "Lake Moeris — Lake in Egypt in Egypt.",
+      "summary": "Lake Moeris — Lake in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Moeris",
       "notability": 71
     },
@@ -1924,7 +1939,7 @@
       "lng": 31.86,
       "location": "Egypt, Africa",
       "condition": "Reservoir in Southern Egypt and northern Sudan",
-      "summary": "Lake Nasser — Reservoir in Southern Egypt and northern Sudan in Egypt.",
+      "summary": "Lake Nasser — Reservoir in Southern Egypt and northern Sudan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Nasser",
       "notability": 98
     },
@@ -1944,7 +1959,7 @@
       "lng": 33.955278,
       "location": "Egypt, Africa",
       "condition": "Highest mountain in Egypt",
-      "summary": "Mount Catherine — Highest mountain in Egypt in Egypt.",
+      "summary": "Mount Catherine — Highest mountain in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Catherine",
       "notability": 71
     },
@@ -1964,7 +1979,7 @@
       "lng": 33.9752,
       "location": "Egypt, Africa",
       "condition": "Mountain in the Sinai Peninsula of Egypt",
-      "summary": "Mount Sinai — Mountain in the Sinai Peninsula of Egypt in Egypt.",
+      "summary": "Mount Sinai — Mountain in the Sinai Peninsula of Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Sinai",
       "notability": 134
     },
@@ -1984,13 +1999,14 @@
       "lng": 30.043889,
       "location": "Egypt, Africa",
       "condition": "UNESCO World Heritage Site · Paleontological site in the Faiyum Governorate of Egypt",
-      "summary": "Wadi Al-Hitan — UNESCO World Heritage Site · Paleontological site in the Faiyum Governorate of Egypt in Egypt.",
+      "summary": "Wadi Al-Hitan — UNESCO World Heritage Site · Paleontological site in the Faiyum Governorate of Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wadi_al_Hitan",
       "notability": 107
     },
     {
       "id": "egypt-aswan-dam",
       "name": "Aswan Dam",
+      "aliases": "Aswan High Dam",
       "built": 1960,
       "yearDisplay": "1960",
       "ruinedYear": null,
@@ -2002,7 +2018,7 @@
       "lng": 32.880192,
       "location": "Egypt, Africa",
       "condition": "Dam in Aswan, Egypt",
-      "summary": "Aswan Dam — Dam in Aswan, Egypt in Egypt.",
+      "summary": "Aswan Dam — Dam in Aswan, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aswan_High_Dam",
       "notability": 140
     },
@@ -2022,7 +2038,7 @@
       "lng": 31.312333,
       "location": "Egypt, Africa",
       "condition": "Football Stadium in Cairo, Egypt",
-      "summary": "Cairo International Stadium — Football Stadium in Cairo, Egypt in Egypt.",
+      "summary": "Cairo International Stadium — Football Stadium in Cairo, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cairo_International_Stadium",
       "notability": 69
     },
@@ -2040,7 +2056,7 @@
       "lng": 31.224444,
       "location": "Egypt, Africa",
       "condition": "Free-standing concrete tower in Zamalek, Cairo, Egypt",
-      "summary": "Cairo Tower — Free-standing concrete tower in Zamalek, Cairo, Egypt in Egypt.",
+      "summary": "Cairo Tower — Free-standing concrete tower in Zamalek, Cairo, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cairo_Tower",
       "notability": 61
     },
@@ -2060,7 +2076,7 @@
       "lng": 34.209722,
       "location": "Egypt, Africa",
       "condition": "Egyptian national park in South Sinai",
-      "summary": "Ras Muhammad National Park — Egyptian national park in South Sinai in Egypt.",
+      "summary": "Ras Muhammad National Park — Egyptian national park in South Sinai, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ras_Muhammad_National_Park",
       "notability": 66
     },
@@ -2080,7 +2096,7 @@
       "lng": 29.909167,
       "location": "Egypt, Africa",
       "condition": "Major library and cultural center in Alexandria, Egypt",
-      "summary": "Bibliotheca Alexandrina — Major library and cultural center in Alexandria, Egypt in Egypt.",
+      "summary": "Bibliotheca Alexandrina — Major library and cultural center in Alexandria, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bibliotheca_Alexandrina",
       "notability": 86
     },
@@ -2100,7 +2116,7 @@
       "lng": 31.119722,
       "location": "Egypt, Africa",
       "condition": "Museum located in Giza, Egypt",
-      "summary": "Grand Egyptian Museum — Museum located in Giza, Egypt in Egypt.",
+      "summary": "Grand Egyptian Museum — Museum located in Giza, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum",
       "notability": 87
     }

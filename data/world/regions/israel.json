@@ -78,13 +78,14 @@
       "lng": 35.652,
       "location": "Israel, Asia",
       "condition": "Ancient city in northern Israel",
-      "summary": "Dan — Ancient city in northern Israel in Israel.",
+      "summary": "Dan — Ancient city in northern Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dan_(ancient_city)",
       "notability": 64
     },
     {
       "id": "israel-acre",
       "name": "Acre",
+      "aliases": "Acre, Israel",
       "built": -1500,
       "yearDisplay": "1500 BC",
       "ruinedYear": null,
@@ -99,7 +100,7 @@
       "lng": 35.083889,
       "location": "Israel, Asia",
       "condition": "UNESCO World Heritage Site · City in Israel",
-      "summary": "Acre — UNESCO World Heritage Site · City in Israel in Israel.",
+      "summary": "Acre — UNESCO World Heritage Site · City in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Acre,_Israel",
       "notability": 171
     },
@@ -161,13 +162,14 @@
       "lng": 35.195139,
       "location": "Israel, Asia",
       "condition": "UNESCO World Heritage Site · Ruins of the Crusader Cathedral in Tyre, Lebanon",
-      "summary": "Cathedral of the Holy Cross, Tyre — UNESCO World Heritage Site · Ruins of the Crusader Cathedral in Tyre, Lebanon in Israel.",
+      "summary": "Cathedral of the Holy Cross, Tyre — UNESCO World Heritage Site · Ruins of the Crusader Cathedral in Tyre, Lebanon.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_the_Holy_Cross,_Tyre",
       "notability": 56
     },
     {
       "id": "israel-belvoir-fortress",
       "name": "Belvoir Fortress",
+      "aliases": "Belvoir Castle (Israel)",
       "built": 1168,
       "yearDisplay": "1168",
       "ruinedYear": null,
@@ -182,7 +184,7 @@
       "lng": 35.521389,
       "location": "Israel, Asia",
       "condition": "Crusader castle in Israel",
-      "summary": "Belvoir Fortress — Crusader castle in Israel in Israel.",
+      "summary": "Belvoir Fortress — Crusader castle in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Belvoir_Castle_(Israel)",
       "notability": 48
     },
@@ -202,13 +204,14 @@
       "lng": 35.226111,
       "location": "Israel, Asia",
       "condition": "Ruined crusader castle in the Upper Galilee region in northern Israel",
-      "summary": "Montfort Castle — Ruined crusader castle in the Upper Galilee region in northern Israel in Israel.",
+      "summary": "Montfort Castle — Ruined crusader castle in the Upper Galilee region in northern Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Montfort_Castle",
       "notability": 52
     },
     {
       "id": "israel-white-mosque",
       "name": "White mosque",
+      "aliases": "White Mosque of Ramle",
       "built": 1268,
       "yearDisplay": "1268",
       "ruinedYear": null,
@@ -222,7 +225,7 @@
       "lng": 34.866,
       "location": "Israel, Asia",
       "condition": "Mosque in Ramla, Israel",
-      "summary": "White mosque — Mosque in Ramla, Israel in Israel.",
+      "summary": "White mosque — Mosque in Ramla, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/White_Mosque_of_Ramle",
       "notability": 44
     },
@@ -242,13 +245,14 @@
       "lng": 35.301592,
       "location": "Israel, Asia",
       "condition": "Church building in Nazareth, Israel",
-      "summary": "Greek Orthodox Church of the Annunciation — Church building in Nazareth, Israel in Israel.",
+      "summary": "Greek Orthodox Church of the Annunciation — Church building in Nazareth, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Greek_Orthodox_Church_of_the_Annunciation",
       "notability": 45
     },
     {
       "id": "israel-jezzar-pasha-mosque",
       "name": "Jezzar Pasha Mosque",
+      "aliases": "El-Jazzar Mosque",
       "built": 1781,
       "yearDisplay": "1781",
       "ruinedYear": null,
@@ -262,7 +266,7 @@
       "lng": 35.070314,
       "location": "Israel, Asia",
       "condition": "Mosque in Acre, Northern Israel",
-      "summary": "Jezzar Pasha Mosque — Mosque in Acre, Northern Israel in Israel.",
+      "summary": "Jezzar Pasha Mosque — Mosque in Acre, Northern Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/El-Jazzar_Mosque",
       "notability": 47
     },
@@ -282,13 +286,14 @@
       "lng": 34.970278,
       "location": "Israel, Asia",
       "condition": "Monastery in Haifa, Israel",
-      "summary": "Stella Maris Monastery — Monastery in Haifa, Israel in Israel.",
+      "summary": "Stella Maris Monastery — Monastery in Haifa, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stella_Maris_Monastery",
       "notability": 49
     },
     {
       "id": "israel-abdah",
       "name": "Abdah",
+      "aliases": "Avdat",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -309,6 +314,7 @@
     {
       "id": "israel-akhziv-national-park",
       "name": "Akhziv National Park",
+      "aliases": "Achziv",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -322,7 +328,7 @@
       "lng": 35.102652,
       "location": "Israel, Asia",
       "condition": "National park in Israel",
-      "summary": "Akhziv National Park — National park in Israel in Israel.",
+      "summary": "Akhziv National Park — National park in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Achziv",
       "notability": 47
     },
@@ -362,13 +368,14 @@
       "lng": 34.824086,
       "location": "Israel, Asia",
       "condition": "Former waste dump located southeast of Tel Aviv, Israel",
-      "summary": "Ariel Sharon Park — Former waste dump located southeast of Tel Aviv, Israel in Israel.",
+      "summary": "Ariel Sharon Park — Former waste dump located southeast of Tel Aviv, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ariel_Sharon_Park",
       "notability": 44
     },
     {
       "id": "israel-arsuf",
       "name": "Arsuf",
+      "aliases": "Apollonia–Arsuf",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -389,6 +396,7 @@
     {
       "id": "israel-bah-world-centre-buildings",
       "name": "Bahá'í World Centre buildings",
+      "aliases": "Baháʼí World Centre buildings",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -403,7 +411,7 @@
       "lng": 34.98655,
       "location": "Israel, Asia",
       "condition": "UNESCO World Heritage Site · Buildings that are part of the Baháʼí World Centre in Haifa, Israel",
-      "summary": "Bahá'í World Centre buildings — UNESCO World Heritage Site · Buildings that are part of the Baháʼí World Centre in Haifa, Israel in Israel.",
+      "summary": "Bahá'í World Centre buildings — UNESCO World Heritage Site · Buildings that are part of the Baháʼí World Centre in Haifa, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Baháʼí_World_Centre_buildings",
       "notability": 72
     },
@@ -423,7 +431,7 @@
       "lng": 35.693889,
       "location": "Israel, Asia",
       "condition": "Archaeological site in the Golan Heights",
-      "summary": "Banias — Archaeological site in the Golan Heights in Israel.",
+      "summary": "Banias — Archaeological site in the Golan Heights, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Banias",
       "notability": 58
     },
@@ -444,7 +452,7 @@
       "lng": 35.630536,
       "location": "Israel, Asia",
       "condition": "Archaeological site in Israel",
-      "summary": "Bethsaida — Archaeological site in Israel in Israel.",
+      "summary": "Bethsaida — Archaeological site in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bethsaida",
       "notability": 86
     },
@@ -464,7 +472,7 @@
       "lng": 34.76148,
       "location": "Israel, Asia",
       "condition": "Football stadium in Tel Aviv, Israel",
-      "summary": "Bloomfield Stadium — Football stadium in Tel Aviv, Israel in Israel.",
+      "summary": "Bloomfield Stadium — Football stadium in Tel Aviv, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bloomfield_Stadium",
       "notability": 60
     },
@@ -502,13 +510,14 @@
       "lng": 35.628286,
       "location": "Israel, Asia",
       "condition": "Bridge in Israel",
-      "summary": "Daughters of Jacob Bridge — Bridge in Israel in Israel.",
+      "summary": "Daughters of Jacob Bridge — Bridge in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Daughters_of_Jacob_Bridge",
       "notability": 44
     },
     {
       "id": "israel-dora",
       "name": "Dora",
+      "aliases": "Tel Dor",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -543,7 +552,7 @@
       "lng": 34.851111,
       "location": "Israel, Asia",
       "condition": "Archaeological site in Israel",
-      "summary": "Ekron — Archaeological site in Israel in Israel.",
+      "summary": "Ekron — Archaeological site in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ekron",
       "notability": 64
     },
@@ -611,6 +620,7 @@
     {
       "id": "israel-haluza",
       "name": "Haluza",
+      "aliases": "Elusa (Haluza)",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -624,7 +634,7 @@
       "lng": 34.652,
       "location": "Israel, Asia",
       "condition": "Archaeological site in Israel",
-      "summary": "Haluza — Archaeological site in Israel in Israel.",
+      "summary": "Haluza — Archaeological site in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Elusa_(Haluza)",
       "notability": 47
     },
@@ -644,7 +654,7 @@
       "lng": 35.665397,
       "location": "Israel, Asia",
       "condition": "Human settlement in the Golan Heights",
-      "summary": "Hamat Gader — Human settlement in the Golan Heights in Israel.",
+      "summary": "Hamat Gader — Human settlement in the Golan Heights, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hamat_Gader",
       "notability": 46
     },
@@ -664,7 +674,7 @@
       "lng": 35.659444,
       "location": "Israel, Asia",
       "condition": "Ancient city in Golan Heights",
-      "summary": "Hippos — Ancient city in Golan Heights in Israel.",
+      "summary": "Hippos — Ancient city in Golan Heights, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hippos_(ancient_site)",
       "notability": 49
     },
@@ -706,7 +716,7 @@
       "lng": 34.936672,
       "location": "Israel, Asia",
       "condition": "Cave in Israel",
-      "summary": "Kebara Cave — Cave in Israel in Israel.",
+      "summary": "Kebara Cave — Cave in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kebara_Cave",
       "notability": 50
     },
@@ -726,7 +736,7 @@
       "lng": 35.529517,
       "location": "Israel, Asia",
       "condition": "Archeological site in Israel",
-      "summary": "Kedesh — Archeological site in Israel in Israel.",
+      "summary": "Kedesh — Archeological site in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kedesh",
       "notability": 44
     },
@@ -753,6 +763,7 @@
     {
       "id": "israel-lachish",
       "name": "Lachish",
+      "aliases": "Tel Lachish",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": 587,
@@ -766,13 +777,14 @@
       "lng": 34.849167,
       "location": "Israel, Asia",
       "condition": "Archaeological site in Israel",
-      "summary": "Lachish — Archaeological site in Israel in Israel.",
+      "summary": "Lachish — Archaeological site in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tel_Lachish",
       "notability": 60
     },
     {
       "id": "israel-mamshit",
       "name": "Mamshit",
+      "aliases": "Mampsis",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -787,7 +799,7 @@
       "lng": 35.063889,
       "location": "Israel, Asia",
       "condition": "Archeological site in Israel",
-      "summary": "Mamshit — Archeological site in Israel in Israel.",
+      "summary": "Mamshit — Archeological site in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mampsis",
       "notability": 50
     },
@@ -808,7 +820,7 @@
       "lng": 34.898241,
       "location": "Israel, Asia",
       "condition": "Ancient city and archaeological site (tell) in Southern District, Israel",
-      "summary": "Maresha — Ancient city and archaeological site (tell) in Southern District, Israel in Israel.",
+      "summary": "Maresha — Ancient city and archaeological site (tell) in Southern District, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Maresha",
       "notability": 49
     },
@@ -829,7 +841,7 @@
       "lng": 35.353889,
       "location": "Israel, Asia",
       "condition": "UNESCO World Heritage Site · Archaeological site in southeastern Israel",
-      "summary": "Masada — UNESCO World Heritage Site · Archaeological site in southeastern Israel in Israel.",
+      "summary": "Masada — UNESCO World Heritage Site · Archaeological site in southeastern Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Masada",
       "notability": 139
     },
@@ -850,13 +862,14 @@
       "lng": 34.966111,
       "location": "Israel, Asia",
       "condition": "UNESCO World Heritage Site · Protected area in northern Israel",
-      "summary": "Nahal Me'arot Nature Reserve — UNESCO World Heritage Site · Protected area in northern Israel in Israel.",
+      "summary": "Nahal Me'arot Nature Reserve — UNESCO World Heritage Site · Protected area in northern Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nahal_Me'arot_Nature_Reserve",
       "notability": 75
     },
     {
       "id": "israel-nimrod-fortress",
       "name": "Nimrod Fortress",
+      "aliases": "Nimrod Castle",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -878,6 +891,7 @@
     {
       "id": "israel-ohalo",
       "name": "Ohalo",
+      "aliases": "Ohalo II",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -891,7 +905,7 @@
       "lng": 35.572143,
       "location": "Israel, Asia",
       "condition": "Early Epipalaeolithic archaeological site in Israel",
-      "summary": "Ohalo — Early Epipalaeolithic archaeological site in Israel in Israel.",
+      "summary": "Ohalo — Early Epipalaeolithic archaeological site in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ohalo_II",
       "notability": 45
     },
@@ -912,13 +926,14 @@
       "lng": 35.317998,
       "location": "Israel, Asia",
       "condition": "Cave in Palestine",
-      "summary": "Qafzeh Cave — Cave in Palestine in Israel.",
+      "summary": "Qafzeh Cave — Cave in Palestine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qafzeh_Cave",
       "notability": 45
     },
     {
       "id": "israel-rehov",
       "name": "Rehov",
+      "aliases": "Tel Rehov",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -933,7 +948,7 @@
       "lng": 35.498242,
       "location": "Israel, Asia",
       "condition": "Tel in northern Israel",
-      "summary": "Rehov — Tel in northern Israel in Israel.",
+      "summary": "Rehov — Tel in northern Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tel_Rehov",
       "notability": 45
     },
@@ -953,7 +968,7 @@
       "lng": 35.801111,
       "location": "Israel, Asia",
       "condition": "Monument in the Golan Heights",
-      "summary": "Rujm el-Hiri — Monument in the Golan Heights in Israel.",
+      "summary": "Rujm el-Hiri — Monument in the Golan Heights, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rujm_el-Hiri",
       "notability": 48
     },
@@ -974,7 +989,7 @@
       "lng": 35.279167,
       "location": "Israel, Asia",
       "condition": "Ancient city in Israel",
-      "summary": "Sepphoris — Ancient city in Israel in Israel.",
+      "summary": "Sepphoris — Ancient city in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sepphoris",
       "notability": 64
     },
@@ -992,7 +1007,7 @@
       "lng": 34.769772,
       "location": "Israel, Asia",
       "condition": "Government, Commercial, Residential in Tel Aviv, Israel",
-      "summary": "Shalom Meir Tower — Government, Commercial, Residential in Tel Aviv, Israel in Israel.",
+      "summary": "Shalom Meir Tower — Government, Commercial, Residential in Tel Aviv, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shalom_Meir_Tower",
       "notability": 46
     },
@@ -1012,13 +1027,14 @@
       "lng": 34.63,
       "location": "Israel, Asia",
       "condition": "Archeological site in Israel",
-      "summary": "Shivta — Archeological site in Israel in Israel.",
+      "summary": "Shivta — Archeological site in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shivta",
       "notability": 55
     },
     {
       "id": "israel-shrine-of-bah-u-ll-h",
       "name": "Shrine of Bahá'u'lláh",
+      "aliases": "Shrine of Baháʼu'lláh",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1032,7 +1048,7 @@
       "lng": 35.091877,
       "location": "Israel, Asia",
       "condition": "Tomb of the founder of the Báhá'í Faith in Bahjí near Acre, Israel",
-      "summary": "Shrine of Bahá'u'lláh — Tomb of the founder of the Báhá'í Faith in Bahjí near Acre, Israel in Israel.",
+      "summary": "Shrine of Bahá'u'lláh — Tomb of the founder of the Báhá'í Faith in Bahjí near Acre, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shrine_of_Baháʼu'lláh",
       "notability": 55
     },
@@ -1053,7 +1069,7 @@
       "lng": 34.958519,
       "location": "Israel, Asia",
       "condition": "Cave in northern Israel",
-      "summary": "Skhul Cave — Cave in northern Israel in Israel.",
+      "summary": "Skhul Cave — Cave in northern Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Skhul_Cave",
       "notability": 47
     },
@@ -1073,7 +1089,7 @@
       "lng": 35.125,
       "location": "Israel, Asia",
       "condition": "Archaeological site west of the Dead Sea, Israel",
-      "summary": "Tel Arad — Archaeological site west of the Dead Sea, Israel in Israel.",
+      "summary": "Tel Arad — Archaeological site west of the Dead Sea, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tel_Arad",
       "notability": 52
     },
@@ -1094,7 +1110,7 @@
       "lng": 34.840833,
       "location": "Israel, Asia",
       "condition": "Archaeological site in Israel",
-      "summary": "Tel Be'er Sheva — Archaeological site in Israel in Israel.",
+      "summary": "Tel Be'er Sheva — Archaeological site in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tel_Be'er_Sheva",
       "notability": 57
     },
@@ -1115,7 +1131,7 @@
       "lng": 35.569167,
       "location": "Israel, Asia",
       "condition": "Archeological site in Israel",
-      "summary": "Tel Hazor — Archeological site in Israel in Israel.",
+      "summary": "Tel Hazor — Archeological site in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tel_Hazor",
       "notability": 80
     },
@@ -1136,7 +1152,7 @@
       "lng": 35.327953,
       "location": "Israel, Asia",
       "condition": "Archaeological site in Israel",
-      "summary": "Tel Jezreel — Archaeological site in Israel in Israel.",
+      "summary": "Tel Jezreel — Archaeological site in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tel_Jezreel",
       "notability": 47
     },
@@ -1157,7 +1173,7 @@
       "lng": 35.184444,
       "location": "Israel, Asia",
       "condition": "Site of an ancient city in northern Israel's Jezreel valley",
-      "summary": "Tel Megiddo — Site of an ancient city in northern Israel's Jezreel valley in Israel.",
+      "summary": "Tel Megiddo — Site of an ancient city in northern Israel's Jezreel valley.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tel_Megiddo",
       "notability": 99
     },
@@ -1178,13 +1194,14 @@
       "lng": 34.988889,
       "location": "Israel, Asia",
       "condition": "Archaeological sites in Israel",
-      "summary": "Timna valley — Archaeological sites in Israel in Israel.",
+      "summary": "Timna valley — Archaeological sites in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Timna_Valley",
       "notability": 67
     },
     {
       "id": "israel-white-city",
       "name": "White City",
+      "aliases": "White City, Tel Aviv",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1199,7 +1216,7 @@
       "lng": 34.773889,
       "location": "Israel, Asia",
       "condition": "UNESCO World Heritage Site · Neighborhood of Tel Aviv, Israel",
-      "summary": "White City — UNESCO World Heritage Site · Neighborhood of Tel Aviv, Israel in Israel.",
+      "summary": "White City — UNESCO World Heritage Site · Neighborhood of Tel Aviv, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/White_City,_Tel_Aviv",
       "notability": 93
     },
@@ -1219,7 +1236,7 @@
       "lng": 34.899471,
       "location": "Israel, Asia",
       "condition": "Church building in Lod, Israel",
-      "summary": "Church of Saint George — Church building in Lod, Israel in Israel.",
+      "summary": "Church of Saint George — Church building in Lod, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Saint_George_(Lod)",
       "notability": 47
     },
@@ -1239,7 +1256,7 @@
       "lng": 34.770033,
       "location": "Israel, Asia",
       "condition": "Historic cemetery on Trumpeldor Street in Tel Aviv, Israel",
-      "summary": "Trumpeldor cemetery — Historic cemetery on Trumpeldor Street in Tel Aviv, Israel in Israel.",
+      "summary": "Trumpeldor cemetery — Historic cemetery on Trumpeldor Street in Tel Aviv, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Trumpeldor_Cemetery",
       "notability": 45
     },
@@ -1257,7 +1274,7 @@
       "lng": 34.756111,
       "location": "Israel, Asia",
       "condition": "Building in Jaffa",
-      "summary": "Jaffa Clock Tower — Building in Jaffa in Israel.",
+      "summary": "Jaffa Clock Tower — Building in Jaffa, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jaffa_Clock_Tower",
       "notability": 43
     },
@@ -1275,7 +1292,7 @@
       "lng": 34.763492,
       "location": "Israel, Asia",
       "condition": "Mosque in Tel Aviv, Israel",
-      "summary": "Hassan Bek Mosque — Mosque in Tel Aviv, Israel in Israel.",
+      "summary": "Hassan Bek Mosque — Mosque in Tel Aviv, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hassan_Bek_Mosque",
       "notability": 48
     },
@@ -1295,7 +1312,7 @@
       "lng": 34.779,
       "location": "Israel, Asia",
       "condition": "National theatre of Israel",
-      "summary": "Habima Theatre — National theatre of Israel in Israel.",
+      "summary": "Habima Theatre — National theatre of Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Habima_Theatre",
       "notability": 55
     },
@@ -1316,7 +1333,7 @@
       "lng": 34.770833,
       "location": "Israel, Asia",
       "condition": "Building in Tel Aviv, Israel",
-      "summary": "Independence Hall — Building in Tel Aviv, Israel in Israel.",
+      "summary": "Independence Hall — Building in Tel Aviv, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Independence_Hall_(Israel)",
       "notability": 45
     },
@@ -1334,7 +1351,7 @@
       "lng": 34.808611,
       "location": "Israel, Asia",
       "condition": "Convention center in Tel Aviv, Israel",
-      "summary": "Expo Tel Aviv — Convention center in Tel Aviv, Israel in Israel.",
+      "summary": "Expo Tel Aviv — Convention center in Tel Aviv, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Expo_Tel_Aviv",
       "notability": 55
     },
@@ -1381,6 +1398,7 @@
     {
       "id": "israel-beit-she-arim-national-park",
       "name": "Beit She'arim National Park",
+      "aliases": "Beit She'arim necropolis",
       "built": 1936,
       "yearDisplay": "1936",
       "ruinedYear": null,
@@ -1396,7 +1414,7 @@
       "lng": 35.128056,
       "location": "Israel, Asia",
       "condition": "UNESCO World Heritage Site · Archaeological site and national park in Israel",
-      "summary": "Beit She'arim National Park — UNESCO World Heritage Site · Archaeological site and national park in Israel in Israel.",
+      "summary": "Beit She'arim National Park — UNESCO World Heritage Site · Archaeological site and national park in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Beit_She'arim_necropolis",
       "notability": 82
     },
@@ -1414,7 +1432,7 @@
       "lng": 35.555792,
       "location": "Israel, Asia",
       "condition": "Church building in Tabgha, Israel",
-      "summary": "Church of the Beatitudes — Church building in Tabgha, Israel in Israel.",
+      "summary": "Church of the Beatitudes — Church building in Tabgha, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_the_Beatitudes",
       "notability": 47
     },
@@ -1434,7 +1452,7 @@
       "lng": 35.176944,
       "location": "Israel, Asia",
       "condition": "Zoo in Jerusalem",
-      "summary": "Jerusalem Biblical Zoo — Zoo in Jerusalem in Israel.",
+      "summary": "Jerusalem Biblical Zoo — Zoo in Jerusalem, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jerusalem_Biblical_Zoo",
       "notability": 45
     },
@@ -1452,13 +1470,14 @@
       "lng": 34.879622,
       "location": "Israel, Asia",
       "condition": "Prison in Ramla, Israel",
-      "summary": "Ayalon Prison — Prison in Ramla, Israel in Israel.",
+      "summary": "Ayalon Prison — Prison in Ramla, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ayalon_Prison",
       "notability": 45
     },
     {
       "id": "israel-banyas",
       "name": "Banyas",
+      "aliases": "Banias River",
       "built": 1950,
       "yearDisplay": "Natural Icon",
       "ruinedYear": null,
@@ -1479,6 +1498,7 @@
     {
       "id": "israel-beit-guvrin-national-park",
       "name": "Beit Guvrin National Park",
+      "aliases": "Beit Guvrin-Maresha National Park",
       "built": 1950,
       "yearDisplay": "Natural Icon",
       "ruinedYear": null,
@@ -1492,7 +1512,7 @@
       "lng": 34.898333,
       "location": "Israel, Asia",
       "condition": "UNESCO World Heritage Site · National park in Israel",
-      "summary": "Beit Guvrin National Park — UNESCO World Heritage Site · National park in Israel in Israel.",
+      "summary": "Beit Guvrin National Park — UNESCO World Heritage Site · National park in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Beit_Guvrin-Maresha_National_Park",
       "notability": 75
     },
@@ -1512,7 +1532,7 @@
       "lng": 35.4845,
       "location": "Israel, Asia",
       "condition": "Lake with no outflow (sea) in Western Asia",
-      "summary": "Dead Sea — Lake with no outflow (sea) in Western Asia in Israel.",
+      "summary": "Dead Sea — Lake with no outflow (sea) in Western Asia, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dead_Sea",
       "notability": 209
     },
@@ -1532,7 +1552,7 @@
       "lng": 35.061111,
       "location": "Israel, Asia",
       "condition": "Forest in Israel",
-      "summary": "Forest of the Martyrs — Forest in Israel in Israel.",
+      "summary": "Forest of the Martyrs — Forest in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Forest_of_the_Martyrs",
       "notability": 45
     },
@@ -1557,26 +1577,6 @@
       "notability": 48
     },
     {
-      "id": "israel-meron",
-      "name": "Meron",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 32.9975,
-      "lng": 35.412222,
-      "location": "Israel, Asia",
-      "condition": "Mountain in the Upper Galilee in Israel",
-      "summary": "Meron — Mountain in the Upper Galilee in Israel in Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Meron",
-      "notability": 75
-    },
-    {
       "id": "israel-mount-arbel",
       "name": "Mount Arbel",
       "built": 1950,
@@ -1592,7 +1592,7 @@
       "lng": 35.507,
       "location": "Israel, Asia",
       "condition": "Israeli mountain in The Lower Galilee near Tiberias",
-      "summary": "Mount Arbel — Israeli mountain in The Lower Galilee near Tiberias in Israel.",
+      "summary": "Mount Arbel — Israeli mountain in The Lower Galilee near Tiberias, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Arbel",
       "notability": 51
     },
@@ -1612,9 +1612,30 @@
       "lng": 35.85,
       "location": "Israel, Asia",
       "condition": "Mountain range in Syria and Lebanon",
-      "summary": "Mount Hermon — Mountain range in Syria and Lebanon in Israel.",
+      "summary": "Mount Hermon — Mountain range in Syria and Lebanon, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Hermon",
       "notability": 106
+    },
+    {
+      "id": "israel-meron",
+      "name": "Mount Meron",
+      "aliases": "Meron",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 32.9975,
+      "lng": 35.412222,
+      "location": "Israel, Asia",
+      "condition": "Mountain in the Upper Galilee in Israel",
+      "summary": "Mount Meron — Mountain in the Upper Galilee in Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Meron",
+      "notability": 75
     },
     {
       "id": "israel-mount-precipice",
@@ -1632,7 +1653,7 @@
       "lng": 35.301111,
       "location": "Israel, Asia",
       "condition": "Mountain south of Nazareth in Israel",
-      "summary": "Mount Precipice — Mountain south of Nazareth in Israel in Israel.",
+      "summary": "Mount Precipice — Mountain south of Nazareth in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Precipice",
       "notability": 44
     },
@@ -1652,7 +1673,7 @@
       "lng": 35.382778,
       "location": "Israel, Asia",
       "condition": "Mountain in Israel",
-      "summary": "Mount Sodom — Mountain in Israel in Israel.",
+      "summary": "Mount Sodom — Mountain in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Sodom",
       "notability": 56
     },
@@ -1672,7 +1693,7 @@
       "lng": 35.392917,
       "location": "Israel, Asia",
       "condition": "Mountain in northern Israel traditionally believed to be the scene of the Transfiguration of Jesus",
-      "summary": "Mount Tabor — Mountain in northern Israel traditionally believed to be the scene of the Transfiguration of Jesus in Israel.",
+      "summary": "Mount Tabor — Mountain in northern Israel traditionally believed to be the scene of the Transfiguration of Jesus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Tabor",
       "notability": 95
     },
@@ -1692,7 +1713,7 @@
       "lng": 35.555819,
       "location": "Israel, Asia",
       "condition": "Mountain in Israel, near Lake Galilee",
-      "summary": "Mount of Beatitudes — Mountain in Israel, near Lake Galilee in Israel.",
+      "summary": "Mount of Beatitudes — Mountain in Israel, near Lake Galilee.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_of_Beatitudes",
       "notability": 58
     },
@@ -1712,7 +1733,7 @@
       "lng": 35.590033,
       "location": "Israel, Asia",
       "condition": "Largest freshwater lake in Israel",
-      "summary": "Sea of Galilee — Largest freshwater lake in Israel in Israel.",
+      "summary": "Sea of Galilee — Largest freshwater lake in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
       "notability": 140
     },
@@ -1732,7 +1753,7 @@
       "lng": 34.824167,
       "location": "Israel, Asia",
       "condition": "Football stadium in the Tel Aviv District, Israel",
-      "summary": "Ramat Gan Stadium — Football stadium in the Tel Aviv District, Israel in Israel.",
+      "summary": "Ramat Gan Stadium — Football stadium in the Tel Aviv District, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramat_Gan_Stadium",
       "notability": 56
     },
@@ -1772,7 +1793,7 @@
       "lng": 34.796417,
       "location": "Israel, Asia",
       "condition": "Historical and archeological museum in Tel Aviv, Israel",
-      "summary": "Eretz Israel Museum — Historical and archeological museum in Tel Aviv, Israel in Israel.",
+      "summary": "Eretz Israel Museum — Historical and archeological museum in Tel Aviv, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Eretz_Israel_Museum",
       "notability": 51
     },
@@ -1792,7 +1813,7 @@
       "lng": 34.99241,
       "location": "Israel, Asia",
       "condition": "An underground funicular railway in Haifa, Israel",
-      "summary": "Carmelit — An underground funicular railway in Haifa, Israel in Israel.",
+      "summary": "Carmelit — An underground funicular railway in Haifa, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Carmelit",
       "notability": 59
     },
@@ -1810,7 +1831,7 @@
       "lng": 34.791333,
       "location": "Israel, Asia",
       "condition": "Multi-purpose sports indoor arena in Tel Aviv",
-      "summary": "Menora Mivtachim Arena — Multi-purpose sports indoor arena in Tel Aviv in Israel.",
+      "summary": "Menora Mivtachim Arena — Multi-purpose sports indoor arena in Tel Aviv, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Menora_Mivtachim_Arena",
       "notability": 54
     },
@@ -1830,7 +1851,7 @@
       "lng": 34.780556,
       "location": "Israel, Asia",
       "condition": "Public city square in the center of Tel Aviv, Israel",
-      "summary": "Rabin Square — Public city square in the center of Tel Aviv, Israel in Israel.",
+      "summary": "Rabin Square — Public city square in the center of Tel Aviv, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rabin_Square",
       "notability": 50
     },
@@ -1868,13 +1889,14 @@
       "lng": 34.81,
       "location": "Israel, Asia",
       "condition": "Public urban park in Tel Aviv, Israel",
-      "summary": "Yarkon Park — Public urban park in Tel Aviv, Israel in Israel.",
+      "summary": "Yarkon Park — Public urban park in Tel Aviv, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Yarkon_Park",
       "notability": 49
     },
     {
       "id": "israel-museum-of-the-jewish-people-at-beit-hatfutsot",
       "name": "Museum of the Jewish People at Beit Hatfutsot",
+      "aliases": "Anu – Museum of the Jewish People",
       "built": 1978,
       "yearDisplay": "1978",
       "ruinedYear": null,
@@ -1888,7 +1910,7 @@
       "lng": 34.805261,
       "location": "Israel, Asia",
       "condition": "Museum in Israel",
-      "summary": "Museum of the Jewish People at Beit Hatfutsot — Museum in Israel in Israel.",
+      "summary": "Museum of the Jewish People at Beit Hatfutsot — Museum in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Anu_–_Museum_of_the_Jewish_People",
       "notability": 55
     },
@@ -1926,7 +1948,7 @@
       "lng": 34.642058,
       "location": "Israel, Asia",
       "condition": "Museum in Israel",
-      "summary": "Museum of Philistine Culture — Museum in Israel in Israel.",
+      "summary": "Museum of Philistine Culture — Museum in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_of_Philistine_Culture",
       "notability": 81
     },
@@ -1946,7 +1968,7 @@
       "lng": 35.190617,
       "location": "Israel, Asia",
       "condition": "Football stadium in Jerusalem, Israel",
-      "summary": "Teddy Stadium — Football stadium in Jerusalem, Israel in Israel.",
+      "summary": "Teddy Stadium — Football stadium in Jerusalem, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Teddy_Stadium",
       "notability": 62
     },
@@ -1964,7 +1986,7 @@
       "lng": 34.792081,
       "location": "Israel, Asia",
       "condition": "Skyscraper and mall complex in Tel Aviv",
-      "summary": "Azrieli Center — Skyscraper and mall complex in Tel Aviv in Israel.",
+      "summary": "Azrieli Center — Skyscraper and mall complex in Tel Aviv, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Azrieli_Center",
       "notability": 57
     },
@@ -1982,7 +2004,7 @@
       "lng": 34.803889,
       "location": "Israel, Asia",
       "condition": "Skyscraper in Ramat Gan, Israel",
-      "summary": "Moshe Aviv Tower — Skyscraper in Ramat Gan, Israel in Israel.",
+      "summary": "Moshe Aviv Tower — Skyscraper in Ramat Gan, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Moshe_Aviv_Tower",
       "notability": 49
     },
@@ -2002,7 +2024,7 @@
       "lng": 34.864433,
       "location": "Israel, Asia",
       "condition": "Football stadium in Netanya, Israel",
-      "summary": "Netanya Stadium — Football stadium in Netanya, Israel in Israel.",
+      "summary": "Netanya Stadium — Football stadium in Netanya, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Netanya_Stadium",
       "notability": 48
     },
@@ -2022,7 +2044,7 @@
       "lng": 34.965167,
       "location": "Israel, Asia",
       "condition": "Football stadium in Haifa, Israel",
-      "summary": "Sammy Ofer Stadium — Football stadium in Haifa, Israel in Israel.",
+      "summary": "Sammy Ofer Stadium — Football stadium in Haifa, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sammy_Ofer_Stadium",
       "notability": 55
     },
@@ -2042,7 +2064,7 @@
       "lng": 34.7794,
       "location": "Israel, Asia",
       "condition": "Football stadium in Be'er Sheva, Israel",
-      "summary": "Turner Stadium — Football stadium in Be'er Sheva, Israel in Israel.",
+      "summary": "Turner Stadium — Football stadium in Be'er Sheva, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Turner_Stadium",
       "notability": 49
     },
@@ -2060,7 +2082,7 @@
       "lng": 34.788889,
       "location": "Israel, Asia",
       "condition": "Skyscraper in Israel",
-      "summary": "Azrieli Sarona Tower — Skyscraper in Israel in Israel.",
+      "summary": "Azrieli Sarona Tower — Skyscraper in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Azrieli_Sarona_Tower",
       "notability": 44
     }

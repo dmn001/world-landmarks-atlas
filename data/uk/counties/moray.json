@@ -78,7 +78,7 @@
       "lng": -3.32968,
       "location": "Moray, Scotland",
       "condition": "Church in Elgin, Scotland",
-      "summary": "Birnie Kirk — Church in Elgin, Scotland in Moray.",
+      "summary": "Birnie Kirk — Church in Elgin, Moray, Scotland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Birnie_Kirk",
       "notability": 30
     },
@@ -98,7 +98,7 @@
       "lng": -3.36139,
       "location": "Moray, Scotland",
       "condition": "Castle in Moray, Scotland, UK",
-      "summary": "Duffus Castle — Castle in Moray, Scotland, UK in Moray.",
+      "summary": "Duffus Castle — Castle in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Duffus_Castle",
       "notability": 44
     },
@@ -118,7 +118,7 @@
       "lng": -3.29139,
       "location": "Moray, Scotland",
       "condition": "Ruined castle in Moray, Scotland, UK",
-      "summary": "Spynie Palace — Ruined castle in Moray, Scotland, UK in Moray.",
+      "summary": "Spynie Palace — Ruined castle in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Spynie_Palace",
       "notability": 30
     },
@@ -138,7 +138,7 @@
       "lng": -3.438333,
       "location": "Moray, Scotland",
       "condition": "Benedictine monastery in Moray, Scotland, UK",
-      "summary": "Pluscarden Abbey — Benedictine monastery in Moray, Scotland, UK in Moray.",
+      "summary": "Pluscarden Abbey — Benedictine monastery in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pluscarden_Abbey",
       "notability": 38
     },
@@ -158,7 +158,7 @@
       "lng": -3.305556,
       "location": "Moray, Scotland",
       "condition": "Historic ruin in Elgin, Scotland, United Kingdom",
-      "summary": "Elgin Cathedral — Historic ruin in Elgin, Scotland, United Kingdom in Moray.",
+      "summary": "Elgin Cathedral — Historic ruin in Elgin, Moray, Scotland, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Elgin_Cathedral",
       "notability": 55
     },
@@ -178,7 +178,7 @@
       "lng": -3.30985,
       "location": "Moray, Scotland",
       "condition": "Monastery in Moray, Scotland, UK",
-      "summary": "Greyfriars Sisters of Mercy Convent in Elgin — Monastery in Moray, Scotland, UK in Moray.",
+      "summary": "Greyfriars Sisters of Mercy Convent in Elgin — Monastery in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Greyfriars_Sisters_of_Mercy_Convent_in_Elgin",
       "notability": 22
     },
@@ -198,7 +198,7 @@
       "lng": -3.708958,
       "location": "Moray, Scotland",
       "condition": "Castle in Moray, Scotland, UK",
-      "summary": "Brodie Castle — Castle in Moray, Scotland, UK in Moray.",
+      "summary": "Brodie Castle — Castle in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Brodie_Castle",
       "notability": 43
     },
@@ -218,7 +218,7 @@
       "lng": -2.93807,
       "location": "Moray, Scotland",
       "condition": "Bridge in Moray, Scotland",
-      "summary": "Craigmin Bridge — Bridge in Moray, Scotland in Moray.",
+      "summary": "Craigmin Bridge — Bridge in Moray, Scotland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Craigmin_Bridge",
       "notability": 26
     },
@@ -238,7 +238,7 @@
       "lng": -3.193879,
       "location": "Moray, Scotland",
       "condition": "Cast-iron bridge in Moray, Scotland",
-      "summary": "Craigellachie Bridge — Cast-iron bridge in Moray, Scotland in Moray.",
+      "summary": "Craigellachie Bridge — Cast-iron bridge in Moray, Scotland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Craigellachie_Bridge",
       "notability": 35
     },
@@ -258,7 +258,7 @@
       "lng": -3.3385,
       "location": "Moray, Scotland",
       "condition": "Lighthouse near Lossiemouth, Moray, Scotland, UK",
-      "summary": "Covesea Skerries Lighthouse — Lighthouse near Lossiemouth, Moray, Scotland, UK in Moray.",
+      "summary": "Covesea Skerries Lighthouse — Lighthouse near Lossiemouth, Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Covesea_Skerries_Lighthouse",
       "notability": 34
     },
@@ -278,7 +278,7 @@
       "lng": -3.185846,
       "location": "Moray, Scotland",
       "condition": "House in Moray, Scotland, UK",
-      "summary": "Arndilly House — House in Moray, Scotland, UK in Moray.",
+      "summary": "Arndilly House — House in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Arndilly_House",
       "notability": 24
     },
@@ -298,7 +298,7 @@
       "lng": -3.362314,
       "location": "Moray, Scotland",
       "condition": "Castle in Moray, Scotland, UK",
-      "summary": "Ballindalloch Castle — Castle in Moray, Scotland, UK in Moray.",
+      "summary": "Ballindalloch Castle — Castle in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ballindalloch_Castle",
       "notability": 41
     },
@@ -318,13 +318,14 @@
       "lng": -3.124,
       "location": "Moray, Scotland",
       "condition": "Ruined castle in Moray, Scotland, UK",
-      "summary": "Balvenie Castle — Ruined castle in Moray, Scotland, UK in Moray.",
+      "summary": "Balvenie Castle — Ruined castle in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Balvenie_Castle",
       "notability": 38
     },
     {
       "id": "moray-bridge-of-carron",
       "name": "Bridge of Carron",
+      "aliases": "Carron Bridge (River Spey)",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -338,7 +339,7 @@
       "lng": -3.294015,
       "location": "Moray, Scotland",
       "condition": "Bridge in Moray, Scotland",
-      "summary": "Bridge of Carron — Bridge in Moray, Scotland in Moray.",
+      "summary": "Bridge of Carron — Bridge in Moray, Scotland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Carron_Bridge_(River_Spey)",
       "notability": 22
     },
@@ -358,13 +359,14 @@
       "lng": -3.49672,
       "location": "Moray, Scotland",
       "condition": "Hillfort in Moray, Scotland, UK",
-      "summary": "Burghead Fort — Hillfort in Moray, Scotland, UK in Moray.",
+      "summary": "Burghead Fort — Hillfort in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Burghead_Fort",
       "notability": 30
     },
     {
       "id": "moray-castra-alata",
       "name": "Castra Alata",
+      "aliases": "Pinnata Castra",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -385,6 +387,7 @@
     {
       "id": "moray-cauddwell-castle",
       "name": "Cauddwell Castle",
+      "aliases": "Gauldwell Castle",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -398,13 +401,14 @@
       "lng": -3.151152,
       "location": "Moray, Scotland",
       "condition": "Architectural structure in Moray, Scotland, UK",
-      "summary": "Cauddwell Castle — Architectural structure in Moray, Scotland, UK in Moray.",
+      "summary": "Cauddwell Castle — Architectural structure in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gauldwell_Castle",
       "notability": 23
     },
     {
       "id": "moray-clock-tower-the-square-dufftown",
       "name": "Clock Tower, The Square, Dufftown",
+      "aliases": "Dufftown Clock Tower",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -418,7 +422,7 @@
       "lng": -3.12837,
       "location": "Moray, Scotland",
       "condition": "Clock tower in Moray, Scotland, UK",
-      "summary": "Clock Tower, The Square, Dufftown — Clock tower in Moray, Scotland, UK in Moray.",
+      "summary": "Clock Tower, The Square, Dufftown — Clock tower in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dufftown_Clock_Tower",
       "notability": 27
     },
@@ -438,7 +442,7 @@
       "lng": -2.82915,
       "location": "Moray, Scotland",
       "condition": "House in Moray, Scotland, UK",
-      "summary": "Cullen House — House in Moray, Scotland, UK in Moray.",
+      "summary": "Cullen House — House in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cullen_House",
       "notability": 38
     },
@@ -458,13 +462,14 @@
       "lng": -3.68305,
       "location": "Moray, Scotland",
       "condition": "Castle in Moray, Scotland, UK",
-      "summary": "Darnaway Castle — Castle in Moray, Scotland, UK in Moray.",
+      "summary": "Darnaway Castle — Castle in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Darnaway_Castle",
       "notability": 38
     },
     {
       "id": "moray-deskford-church",
       "name": "Deskford Church",
+      "aliases": "Old Church of St John",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -478,7 +483,7 @@
       "lng": -2.824378,
       "location": "Moray, Scotland",
       "condition": "Church building in Moray, Scotland, UK",
-      "summary": "Deskford Church — Church building in Moray, Scotland, UK in Moray.",
+      "summary": "Deskford Church — Church building in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Church_of_St_John",
       "notability": 21
     },
@@ -498,7 +503,7 @@
       "lng": -3.659165,
       "location": "Moray, Scotland",
       "condition": "Castle in Moray, Scotland, UK",
-      "summary": "Dunphail Castle — Castle in Moray, Scotland, UK in Moray.",
+      "summary": "Dunphail Castle — Castle in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dunphail_Castle",
       "notability": 22
     },
@@ -518,7 +523,7 @@
       "lng": -3.65392,
       "location": "Moray, Scotland",
       "condition": "House in Moray, Scotland, UK",
-      "summary": "Dunphail House — House in Moray, Scotland, UK in Moray.",
+      "summary": "Dunphail House — House in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dunphail_House",
       "notability": 23
     },
@@ -538,7 +543,7 @@
       "lng": -3.69177,
       "location": "Moray, Scotland",
       "condition": "Church building in Dyke, Moray, Scotland, UK",
-      "summary": "Dyke Parish Church — Church building in Dyke, Moray, Scotland, UK in Moray.",
+      "summary": "Dyke Parish Church — Church building in Dyke, Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dyke_Parish_Church",
       "notability": 21
     },
@@ -558,7 +563,7 @@
       "lng": -3.3224,
       "location": "Moray, Scotland",
       "condition": "12th-century castle near Elgin, Moray, Scotland, UK",
-      "summary": "Elgin Castle — 12th-century castle near Elgin, Moray, Scotland, UK in Moray.",
+      "summary": "Elgin Castle — 12th-century castle near Elgin, Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Elgin_Castle",
       "notability": 33
     },
@@ -578,7 +583,7 @@
       "lng": -3.31135,
       "location": "Moray, Scotland",
       "condition": "Architectural structure in Moray, Scotland, UK",
-      "summary": "Elgin Sheriff Court, High Street, Elgin — Architectural structure in Moray, Scotland, UK in Moray.",
+      "summary": "Elgin Sheriff Court, High Street, Elgin — Architectural structure in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Elgin_Sheriff_Court",
       "notability": 20
     },
@@ -598,13 +603,14 @@
       "lng": -2.91499,
       "location": "Moray, Scotland",
       "condition": "Castle and tower house in Scotland, UK",
-      "summary": "Findochty Castle — Castle and tower house in Scotland, UK in Moray.",
+      "summary": "Findochty Castle — Castle and tower house in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Findochty_Castle",
       "notability": 25
     },
     {
       "id": "moray-fochabers-bridge",
       "name": "Fochabers Bridge",
+      "aliases": "Old Spey Bridge, Fochabers",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -618,7 +624,7 @@
       "lng": -3.10659,
       "location": "Moray, Scotland",
       "condition": "Bridge in Moray, Scotland",
-      "summary": "Fochabers Bridge — Bridge in Moray, Scotland in Moray.",
+      "summary": "Fochabers Bridge — Bridge in Moray, Scotland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Spey_Bridge,_Fochabers",
       "notability": 22
     },
@@ -638,13 +644,14 @@
       "lng": -3.088699,
       "location": "Moray, Scotland",
       "condition": "Castle in Moray, Scotland, UK",
-      "summary": "Gordon Castle — Castle in Moray, Scotland, UK in Moray.",
+      "summary": "Gordon Castle — Castle in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gordon_Castle",
       "notability": 39
     },
     {
       "id": "moray-gordon-episcopal-chapel-and-parsonage-fochabers",
       "name": "Gordon Episcopal Chapel and Parsonage, Fochabers",
+      "aliases": "Gordon Chapel",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -658,7 +665,7 @@
       "lng": -3.096448,
       "location": "Moray, Scotland",
       "condition": "Church building in Fochabers, Moray, Scotland, UK",
-      "summary": "Gordon Episcopal Chapel and Parsonage, Fochabers — Church building in Fochabers, Moray, Scotland, UK in Moray.",
+      "summary": "Gordon Episcopal Chapel and Parsonage, Fochabers — Church building in Fochabers, Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gordon_Chapel",
       "notability": 22
     },
@@ -678,7 +685,7 @@
       "lng": -3.303411,
       "location": "Moray, Scotland",
       "condition": "Castle in Scotland, United Kingdom",
-      "summary": "Kinneddar Castle — Castle in Scotland, United Kingdom in Moray.",
+      "summary": "Kinneddar Castle — Castle in Moray, Scotland, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kinneddar",
       "notability": 24
     },
@@ -698,7 +705,7 @@
       "lng": -2.92922,
       "location": "Moray, Scotland",
       "condition": "House in Moray, Scotland, UK",
-      "summary": "Letterfourie House — House in Moray, Scotland, UK in Moray.",
+      "summary": "Letterfourie House — House in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Letterfourie_House",
       "notability": 24
     },
@@ -718,7 +725,7 @@
       "lng": -3.661205,
       "location": "Moray, Scotland",
       "condition": "House in Moray, Scotland, UK",
-      "summary": "Logie House — House in Moray, Scotland, UK in Moray.",
+      "summary": "Logie House — House in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Logie_House",
       "notability": 26
     },
@@ -738,7 +745,7 @@
       "lng": -3.52282,
       "location": "Moray, Scotland",
       "condition": "Architectural structure in Moray, Scotland, UK",
-      "summary": "Milton Brodie House — Architectural structure in Moray, Scotland, UK in Moray.",
+      "summary": "Milton Brodie House — Architectural structure in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Milton_Brodie_House",
       "notability": 23
     },
@@ -758,13 +765,14 @@
       "lng": -3.12805,
       "location": "Moray, Scotland",
       "condition": "Parish church in Mortlach, Moray, Scotland, UK",
-      "summary": "Mortlach Parish Church — Parish church in Mortlach, Moray, Scotland, UK in Moray.",
+      "summary": "Mortlach Parish Church — Parish church in Mortlach, Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mortlach_Parish_Church",
       "notability": 24
     },
     {
       "id": "moray-moy-house",
       "name": "Moy House",
+      "aliases": "Moy House, Moray",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -778,7 +786,7 @@
       "lng": -3.650353,
       "location": "Moray, Scotland",
       "condition": "House in Moray, Scotland, UK",
-      "summary": "Moy House — House in Moray, Scotland, UK in Moray.",
+      "summary": "Moy House — House in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Moy_House,_Moray",
       "notability": 24
     },
@@ -798,7 +806,7 @@
       "lng": -3.30121,
       "location": "Moray, Scotland",
       "condition": "Catholic church in Moray, Scotland, UK",
-      "summary": "Roman Catholic Church of The Incarnation, Tombae — Catholic church in Moray, Scotland, UK in Moray.",
+      "summary": "Roman Catholic Church of The Incarnation, Tombae — Catholic church in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_The_Incarnation,_Tombae",
       "notability": 21
     },
@@ -818,7 +826,7 @@
       "lng": -3.25048,
       "location": "Moray, Scotland",
       "condition": "Ruined 18th century Catholic seminary in Moray, Scotland, UK",
-      "summary": "Scalan — Ruined 18th century Catholic seminary in Moray, Scotland, UK in Moray.",
+      "summary": "Scalan — Ruined 18th century Catholic seminary in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Scalan",
       "notability": 30
     },
@@ -839,13 +847,14 @@
       "lng": -3.38654,
       "location": "Moray, Scotland",
       "condition": "Cave and archaeological site in Moray, Scotland, UK",
-      "summary": "Sculptor’s Cave — Cave and archaeological site in Moray, Scotland, UK in Moray.",
+      "summary": "Sculptor’s Cave — Cave and archaeological site in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sculptor's_Cave",
       "notability": 39
     },
     {
       "id": "moray-st-giles-church-of-scotland-high-street-elgin",
       "name": "St Giles' Church of Scotland, High Street, Elgin",
+      "aliases": "St Giles' Church, Elgin",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -859,7 +868,7 @@
       "lng": -3.31551,
       "location": "Moray, Scotland",
       "condition": "Church building in Elgin, Moray, Scotland, UK",
-      "summary": "St Giles' Church of Scotland, High Street, Elgin — Church building in Elgin, Moray, Scotland, UK in Moray.",
+      "summary": "St Giles' Church of Scotland, High Street, Elgin — Church building in Elgin, Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Giles'_Church,_Elgin",
       "notability": 26
     },
@@ -879,13 +888,14 @@
       "lng": -2.989866,
       "location": "Moray, Scotland",
       "condition": "Architectural structure in Moray, Scotland, UK",
-      "summary": "St Gregory's Church, Preshome — Architectural structure in Moray, Scotland, UK in Moray.",
+      "summary": "St Gregory's Church, Preshome — Architectural structure in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Gregory's_Church,_Preshome",
       "notability": 23
     },
     {
       "id": "moray-st-margaret-s-episcopal-church-and-burial-ground-aberlour",
       "name": "St Margaret's Episcopal Church and Burial Ground, Aberlour",
+      "aliases": "St Margaret's Church, Aberlour",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -899,7 +909,7 @@
       "lng": -3.21568,
       "location": "Moray, Scotland",
       "condition": "Church building in Moray, Scotland, UK",
-      "summary": "St Margaret's Episcopal Church and Burial Ground, Aberlour — Church building in Moray, Scotland, UK in Moray.",
+      "summary": "St Margaret's Episcopal Church and Burial Ground, Aberlour — Church building in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Margaret's_Church,_Aberlour",
       "notability": 24
     },
@@ -919,7 +929,7 @@
       "lng": -3.042,
       "location": "Moray, Scotland",
       "condition": "Architectural structure in Moray, Scotland, UK",
-      "summary": "St Ninian's Church, Tynet — Architectural structure in Moray, Scotland, UK in Moray.",
+      "summary": "St Ninian's Church, Tynet — Architectural structure in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Ninian's_Church,_Tynet",
       "notability": 26
     },
@@ -939,13 +949,14 @@
       "lng": -2.953889,
       "location": "Moray, Scotland",
       "condition": "Church building in Moray, Scotland, UK",
-      "summary": "St Rufus Church, Keith — Church building in Moray, Scotland, UK in Moray.",
+      "summary": "St Rufus Church, Keith — Church building in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Rufus_Church",
       "notability": 24
     },
     {
       "id": "moray-st-thomas-catholic-church-chapel-street-keith",
       "name": "St Thomas' Catholic Church, Chapel Street, Keith",
+      "aliases": "St Thomas's Church, Keith",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -959,13 +970,14 @@
       "lng": -2.95407,
       "location": "Moray, Scotland",
       "condition": "Church building in Moray, Scotland, UK",
-      "summary": "St Thomas' Catholic Church, Chapel Street, Keith — Church building in Moray, Scotland, UK in Moray.",
+      "summary": "St Thomas' Catholic Church, Chapel Street, Keith — Church building in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Thomas's_Church,_Keith",
       "notability": 23
     },
     {
       "id": "moray-town-hall-north-street-elgin",
       "name": "Town Hall, North Street, Elgin",
+      "aliases": "Elgin Town Hall",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -979,7 +991,7 @@
       "lng": -3.315995,
       "location": "Moray, Scotland",
       "condition": "City hall in Elgin, Moray, Scotland, UK",
-      "summary": "Town Hall, North Street, Elgin — City hall in Elgin, Moray, Scotland, UK in Moray.",
+      "summary": "Town Hall, North Street, Elgin — City hall in Elgin, Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Elgin_Town_Hall",
       "notability": 21
     },
@@ -999,7 +1011,7 @@
       "lng": -3.0925,
       "location": "Moray, Scotland",
       "condition": "Architectural structure in Moray, Scotland, UK",
-      "summary": "Tugnet Ice House — Architectural structure in Moray, Scotland, UK in Moray.",
+      "summary": "Tugnet Ice House — Architectural structure in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tugnet_Ice_House",
       "notability": 23
     },
@@ -1019,13 +1031,14 @@
       "lng": -3.23168,
       "location": "Moray, Scotland",
       "condition": "Bridge in Moray, Scotland",
-      "summary": "Victoria Bridge, Aberlour — Bridge in Moray, Scotland in Moray.",
+      "summary": "Victoria Bridge, Aberlour — Bridge in Moray, Scotland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Victoria_Bridge,_Aberlour",
       "notability": 21
     },
     {
       "id": "moray-victoria-park",
       "name": "Victoria Park",
+      "aliases": "Victoria Park, Buckie",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1039,13 +1052,14 @@
       "lng": -2.96625,
       "location": "Moray, Scotland",
       "condition": "Football stadium in Buckie, Scotland",
-      "summary": "Victoria Park — Football stadium in Buckie, Scotland in Moray.",
+      "summary": "Victoria Park — Football stadium in Buckie, Moray, Scotland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Victoria_Park,_Buckie",
       "notability": 24
     },
     {
       "id": "moray-st-peter-s-roman-catholic-church-st-andrew-s-square-buckie",
       "name": "St Peter's Roman Catholic Church, St Andrew's Square, Buckie",
+      "aliases": "St Peter's Roman Catholic Church, Buckie",
       "built": 1851,
       "yearDisplay": "1851",
       "ruinedYear": null,
@@ -1059,7 +1073,7 @@
       "lng": -2.9757,
       "location": "Moray, Scotland",
       "condition": "Church building in Moray, Scotland, UK",
-      "summary": "St Peter's Roman Catholic Church, St Andrew's Square, Buckie — Church building in Moray, Scotland, UK in Moray.",
+      "summary": "St Peter's Roman Catholic Church, St Andrew's Square, Buckie — Church building in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Peter's_Roman_Catholic_Church,_Buckie",
       "notability": 23
     },
@@ -1079,7 +1093,7 @@
       "lng": -3.32092,
       "location": "Moray, Scotland",
       "condition": "Stadium in Moray, Scotland, UK",
-      "summary": "Borough Briggs — Stadium in Moray, Scotland, UK in Moray.",
+      "summary": "Borough Briggs — Stadium in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Borough_Briggs",
       "notability": 33
     },
@@ -1099,7 +1113,7 @@
       "lng": -3.611464,
       "location": "Moray, Scotland",
       "condition": "1182m high mountain in Highland, Scotland, UK",
-      "summary": "Beinn Mheadhoin — 1182m high mountain in Highland, Scotland, UK in Moray.",
+      "summary": "Beinn Mheadhoin — 1182m high mountain in Highland, Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Beinn_Mheadhoin_(Cairngorms)",
       "notability": 28
     },
@@ -1119,7 +1133,7 @@
       "lng": -3.499366,
       "location": "Moray, Scotland",
       "condition": "Munro in the Cairngorm mountain range of Scotland",
-      "summary": "Beinn a' Bhùird — Munro in the Cairngorm mountain range of Scotland in Moray.",
+      "summary": "Beinn a' Bhùird — Munro in the Cairngorm mountain range of Scotland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Beinn_a'_Bhùird",
       "notability": 32
     },
@@ -1139,7 +1153,7 @@
       "lng": -3.1537,
       "location": "Moray, Scotland",
       "condition": "Hill in Moray, Scotland, UK",
-      "summary": "Ben Aigan — Hill in Moray, Scotland, UK in Moray.",
+      "summary": "Ben Aigan — Hill in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ben_Aigan",
       "notability": 21
     },
@@ -1159,7 +1173,7 @@
       "lng": -3.435961,
       "location": "Moray, Scotland",
       "condition": "Mountain in Aberdeenshire and Moray, Scotland, UK",
-      "summary": "Ben Avon — Mountain in Aberdeenshire and Moray, Scotland, UK in Moray.",
+      "summary": "Ben Avon — Mountain in Aberdeenshire and Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ben_Avon",
       "notability": 34
     },
@@ -1179,7 +1193,7 @@
       "lng": -3.2415,
       "location": "Moray, Scotland",
       "condition": "Mountain in Moray, Scotland, UK",
-      "summary": "Ben Rinnes — Mountain in Moray, Scotland, UK in Moray.",
+      "summary": "Ben Rinnes — Mountain in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ben_Rinnes",
       "notability": 33
     },
@@ -1206,6 +1220,7 @@
     {
       "id": "moray-loch-avon",
       "name": "Loch Avon",
+      "aliases": "Loch A'an",
       "built": 1950,
       "yearDisplay": "Natural Icon",
       "ruinedYear": null,
@@ -1219,7 +1234,7 @@
       "lng": -3.633333,
       "location": "Moray, Scotland",
       "condition": "Lake in Moray, Scotland, UK, outflows north-east to the River Avon",
-      "summary": "Loch Avon — Lake in Moray, Scotland, UK, outflows north-east to the River Avon in Moray.",
+      "summary": "Loch Avon — Lake in Moray, Scotland, UK, outflows north-east to the River Avon.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Loch_A'an",
       "notability": 27
     },
@@ -1239,7 +1254,7 @@
       "lng": -3.283333,
       "location": "Moray, Scotland",
       "condition": "Lake in Moray, Scotland, UK",
-      "summary": "Loch Spynie — Lake in Moray, Scotland, UK in Moray.",
+      "summary": "Loch Spynie — Lake in Moray, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Loch_Spynie",
       "notability": 24
     },
@@ -1259,7 +1274,7 @@
       "lng": -3.66667,
       "location": "Moray, Scotland",
       "condition": "National park in Scotland, United Kingdom",
-      "summary": "Cairngorms National Park — National park in Scotland, United Kingdom in Moray.",
+      "summary": "Cairngorms National Park — National park in Moray, Scotland, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cairngorms_National_Park",
       "notability": 69
     }

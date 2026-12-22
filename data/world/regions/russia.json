@@ -79,7 +79,7 @@
       "lng": 36.974881,
       "location": "Russia, Europe",
       "condition": "Ancient Greek settlement in Russia",
-      "summary": "Phanagoria — Ancient Greek settlement in Russia in Russia.",
+      "summary": "Phanagoria — Ancient Greek settlement in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Phanagoria",
       "notability": 71
     },
@@ -121,7 +121,7 @@
       "lng": 39.341389,
       "location": "Russia, Europe",
       "condition": "Ancient Greek city in the Don river delta, Russia",
-      "summary": "Tanais — Ancient Greek city in the Don river delta, Russia in Russia.",
+      "summary": "Tanais — Ancient Greek city in the Don river delta, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tanais",
       "notability": 71
     },
@@ -142,7 +142,7 @@
       "lng": 33.801389,
       "location": "Russia, Europe",
       "condition": "Medieval cave town and former capital of the Principality of Theodoro in Crimea",
-      "summary": "Mangup — Medieval cave town and former capital of the Principality of Theodoro in Crimea in Russia.",
+      "summary": "Mangup — Medieval cave town and former capital of the Principality of Theodoro in Crimea, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mangup",
       "notability": 72
     },
@@ -163,7 +163,7 @@
       "lng": 48.288889,
       "location": "Russia, Europe",
       "condition": "UNESCO World Heritage Site · City in Dagestan, Russia",
-      "summary": "Derbent — UNESCO World Heritage Site · City in Dagestan, Russia in Russia.",
+      "summary": "Derbent — UNESCO World Heritage Site · City in Dagestan, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Derbent",
       "notability": 164
     },
@@ -184,7 +184,7 @@
       "lng": 33.924467,
       "location": "Russia, Europe",
       "condition": "Historic fortress in Crimea",
-      "summary": "Chufut-Kale — Historic fortress in Crimea in Russia.",
+      "summary": "Chufut-Kale — Historic fortress in Crimea, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chufut-Kale",
       "notability": 71
     },
@@ -226,7 +226,7 @@
       "lng": 20.511667,
       "location": "Russia, Europe",
       "condition": "Cathedral in Kaliningrad, Russia",
-      "summary": "Königsberg Cathedral — Cathedral in Kaliningrad, Russia in Russia.",
+      "summary": "Königsberg Cathedral — Cathedral in Kaliningrad, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Königsberg_Cathedral",
       "notability": 71
     },
@@ -268,7 +268,7 @@
       "lng": 38.5675,
       "location": "Russia, Europe",
       "condition": "UNESCO World Heritage Site · Monastery in Vologda Oblast, Russia",
-      "summary": "Ferapontov Monastery — UNESCO World Heritage Site · Monastery in Vologda Oblast, Russia in Russia.",
+      "summary": "Ferapontov Monastery — UNESCO World Heritage Site · Monastery in Vologda Oblast, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ferapontov_Monastery",
       "notability": 90
     },
@@ -289,7 +289,7 @@
       "lng": 35.710556,
       "location": "Russia, Europe",
       "condition": "Monastery on the Solovetsky Islands, Russia",
-      "summary": "Solovetsky Monastery — Monastery on the Solovetsky Islands, Russia in Russia.",
+      "summary": "Solovetsky Monastery — Monastery on the Solovetsky Islands, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Solovetsky_Monastery",
       "notability": 72
     },
@@ -310,13 +310,14 @@
       "lng": 37.617778,
       "location": "Russia, Europe",
       "condition": "Fortified complex in Moscow, Russia",
-      "summary": "Kremlin — Fortified complex in Moscow, Russia in Russia.",
+      "summary": "Kremlin — Fortified complex in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kremlin",
       "notability": 147
     },
     {
       "id": "russia-dormition-cathedral",
       "name": "Dormition Cathedral",
+      "aliases": "Dormition Cathedral, Moscow",
       "built": 1475,
       "yearDisplay": "1475",
       "ruinedYear": null,
@@ -331,7 +332,7 @@
       "lng": 37.617053,
       "location": "Russia, Europe",
       "condition": "Russian Orthodox church in Moscow Kremlin in Russia",
-      "summary": "Dormition Cathedral — Russian Orthodox church in Moscow Kremlin in Russia in Russia.",
+      "summary": "Dormition Cathedral — Russian Orthodox church in Moscow Kremlin in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dormition_Cathedral,_Moscow",
       "notability": 79
     },
@@ -352,9 +353,31 @@
       "lng": 37.62,
       "location": "Russia, Europe",
       "condition": "The main square in Moscow, Russia",
-      "summary": "Red Square — The main square in Moscow, Russia in Russia.",
+      "summary": "Red Square — The main square in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Red_Square",
       "notability": 147
+    },
+    {
+      "id": "russia-khan-s-palace",
+      "name": "Bakhchysarai Palace",
+      "aliases": "Khan's Palace",
+      "built": 1501,
+      "yearDisplay": "1501",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 44.748611,
+      "lng": 33.881944,
+      "location": "Russia, Europe",
+      "condition": "Former residence of the Crimean Khans in Bakhchysarai",
+      "summary": "Bakhchysarai Palace — Former residence of the Crimean Khans in Bakhchysarai, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bakhchysarai_Palace",
+      "notability": 74
     },
     {
       "id": "russia-cathedral-of-the-archangel",
@@ -373,30 +396,9 @@
       "lng": 37.617778,
       "location": "Russia, Europe",
       "condition": "Church in Moscow, Russia",
-      "summary": "Cathedral of the Archangel — Church in Moscow, Russia in Russia.",
+      "summary": "Cathedral of the Archangel — Church in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_the_Archangel",
       "notability": 72
-    },
-    {
-      "id": "russia-khan-s-palace",
-      "name": "Khan's Palace",
-      "built": 1501,
-      "yearDisplay": "1501",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 44.748611,
-      "lng": 33.881944,
-      "location": "Russia, Europe",
-      "condition": "Former residence of the Crimean Khans in Bakhchysarai",
-      "summary": "Khan's Palace — Former residence of the Crimean Khans in Bakhchysarai in Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bakhchysarai_Palace",
-      "notability": 74
     },
     {
       "id": "russia-novodevichy-cemetery",
@@ -414,7 +416,7 @@
       "lng": 37.554167,
       "location": "Russia, Europe",
       "condition": "Cemetery in Moscow, Russia",
-      "summary": "Novodevichy Cemetery — Cemetery in Moscow, Russia in Russia.",
+      "summary": "Novodevichy Cemetery — Cemetery in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Novodevichy_Cemetery",
       "notability": 89
     },
@@ -435,7 +437,7 @@
       "lng": 37.556583,
       "location": "Russia, Europe",
       "condition": "Convent and UNESCO World Heritage Site in Moscow, Russia",
-      "summary": "Novodevichy Convent — Convent and UNESCO World Heritage Site in Moscow, Russia in Russia.",
+      "summary": "Novodevichy Convent — Convent and UNESCO World Heritage Site in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Novodevichy_Convent",
       "notability": 103
     },
@@ -456,13 +458,14 @@
       "lng": 37.66657,
       "location": "Russia, Europe",
       "condition": "Old royal estate in Moscow",
-      "summary": "Kolomenskoye — Old royal estate in Moscow in Russia.",
+      "summary": "Kolomenskoye — Old royal estate in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kolomenskoye",
       "notability": 80
     },
     {
       "id": "russia-st-basil-s-cathedral",
       "name": "St. Basil's Cathedral",
+      "aliases": "Saint Basil's Cathedral",
       "built": 1555,
       "yearDisplay": "1555",
       "ruinedYear": null,
@@ -477,7 +480,7 @@
       "lng": 37.623056,
       "location": "Russia, Europe",
       "condition": "Church in Moscow",
-      "summary": "St. Basil's Cathedral — Church in Moscow in Russia.",
+      "summary": "St. Basil's Cathedral — Church in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Basil's_Cathedral",
       "notability": 126
     },
@@ -519,13 +522,14 @@
       "lng": 30.316667,
       "location": "Russia, Europe",
       "condition": "Original citadel of St. Petersburg, Russia",
-      "summary": "Peter and Paul Fortress — Original citadel of St. Petersburg, Russia in Russia.",
+      "summary": "Peter and Paul Fortress — Original citadel of St. Petersburg, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Peter_and_Paul_Fortress",
       "notability": 93
     },
     {
       "id": "russia-peterhof-palaces-and-complex",
-      "name": "Peterhof Palaces and complex",
+      "name": "Peterhof Palace",
+      "aliases": "Peterhof Palaces and complex",
       "built": 1711,
       "yearDisplay": "1711",
       "ruinedYear": null,
@@ -541,13 +545,14 @@
       "lng": 29.909722,
       "location": "Russia, Europe",
       "condition": "Peterhof Palace & Park ensemble",
-      "summary": "Peterhof Palaces and complex — Peterhof Palace & Park ensemble in Russia.",
+      "summary": "Peterhof Palace — Peterhof Palace & Park ensemble in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Peterhof_Palace",
       "notability": 91
     },
     {
       "id": "russia-peter-and-paul-cathedral",
       "name": "Peter and Paul Cathedral",
+      "aliases": "Saints Peter and Paul Cathedral, Saint Petersburg",
       "built": 1712,
       "yearDisplay": "1712",
       "ruinedYear": null,
@@ -562,7 +567,7 @@
       "lng": 30.316667,
       "location": "Russia, Europe",
       "condition": "Russian Orthodox cathedral located inside the Peter and Paul Fortress in St. Petersburg, Russia",
-      "summary": "Peter and Paul Cathedral — Russian Orthodox cathedral located inside the Peter and Paul Fortress in St. Petersburg, Russia in Russia.",
+      "summary": "Peter and Paul Cathedral — Russian Orthodox cathedral located inside the Peter and Paul Fortress in St. Petersburg, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Saints_Peter_and_Paul_Cathedral,_Saint_Petersburg",
       "notability": 86
     },
@@ -583,7 +588,7 @@
       "lng": 35.22345,
       "location": "Russia, Europe",
       "condition": "UNESCO World Heritage Site · Museum in Russia",
-      "summary": "Kizhi Pogost — UNESCO World Heritage Site · Museum in Russia in Russia.",
+      "summary": "Kizhi Pogost — UNESCO World Heritage Site · Museum in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kizhi_Pogost",
       "notability": 91
     },
@@ -604,7 +609,7 @@
       "lng": 30.395556,
       "location": "Russia, Europe",
       "condition": "Palace near St. Petersburg",
-      "summary": "Catherine Palace — Palace near St. Petersburg in Russia.",
+      "summary": "Catherine Palace — Palace near St. Petersburg, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Catherine_Palace",
       "notability": 98
     },
@@ -625,7 +630,7 @@
       "lng": 37.618333,
       "location": "Russia, Europe",
       "condition": "Bell on display in Moscow Kremlin",
-      "summary": "Tsar Bell — Bell on display in Moscow Kremlin in Russia.",
+      "summary": "Tsar Bell — Bell on display in Moscow Kremlin, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tsar_Bell",
       "notability": 82
     },
@@ -646,7 +651,7 @@
       "lng": 30.313889,
       "location": "Russia, Europe",
       "condition": "Former imperial palace in Saint Petersburg, Russia",
-      "summary": "Winter Palace — Former imperial palace in Saint Petersburg, Russia in Russia.",
+      "summary": "Winter Palace — Former imperial palace in Saint Petersburg, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Winter_Palace",
       "notability": 123
     },
@@ -667,7 +672,7 @@
       "lng": 30.29,
       "location": "Russia, Europe",
       "condition": "Art school in Saint Petersburg, Russia",
-      "summary": "Imperial Academy of Arts — Art school in Saint Petersburg, Russia in Russia.",
+      "summary": "Imperial Academy of Arts — Art school in Saint Petersburg, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Imperial_Academy_of_Arts",
       "notability": 72
     },
@@ -688,7 +693,7 @@
       "lng": 30.313611,
       "location": "Russia, Europe",
       "condition": "Museum in Saint Petersburg, Russia",
-      "summary": "Hermitage Museum — Museum in Saint Petersburg, Russia in Russia.",
+      "summary": "Hermitage Museum — Museum in Saint Petersburg, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hermitage_Museum",
       "notability": 131
     },
@@ -709,7 +714,7 @@
       "lng": 37.618611,
       "location": "Russia, Europe",
       "condition": "Historic theatre in Moscow, Russia",
-      "summary": "Bolshoi Theatre — Historic theatre in Moscow, Russia in Russia.",
+      "summary": "Bolshoi Theatre — Historic theatre in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bolshoi_Theatre",
       "notability": 114
     },
@@ -730,7 +735,7 @@
       "lng": 30.296111,
       "location": "Russia, Europe",
       "condition": "Opera company in Saint Petersburg, Russia",
-      "summary": "Mariinsky Theatre — Opera company in Saint Petersburg, Russia in Russia.",
+      "summary": "Mariinsky Theatre — Opera company in Saint Petersburg, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mariinsky_Theatre",
       "notability": 86
     },
@@ -751,13 +756,14 @@
       "lng": 30.335611,
       "location": "Russia, Europe",
       "condition": "One of the national libraries in Saint Petersburg, Russia",
-      "summary": "National Library of Russia — One of the national libraries in Saint Petersburg, Russia in Russia.",
+      "summary": "National Library of Russia — One of the national libraries in Saint Petersburg, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Library_of_Russia",
       "notability": 85
     },
     {
       "id": "russia-kazan-cathedral",
       "name": "Kazan Cathedral",
+      "aliases": "Kazan Cathedral, Saint Petersburg",
       "built": 1801,
       "yearDisplay": "1801",
       "ruinedYear": null,
@@ -772,7 +778,7 @@
       "lng": 30.324594,
       "location": "Russia, Europe",
       "condition": "Cathedral of the Russian Orthodox Church on the Nevsky Prospekt in St. Petersburg",
-      "summary": "Kazan Cathedral — Cathedral of the Russian Orthodox Church on the Nevsky Prospekt in St. Petersburg in Russia.",
+      "summary": "Kazan Cathedral — Cathedral of the Russian Orthodox Church on the Nevsky Prospekt in St. Petersburg, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kazan_Cathedral,_Saint_Petersburg",
       "notability": 82
     },
@@ -793,7 +799,7 @@
       "lng": 30.30595,
       "location": "Russia, Europe",
       "condition": "Russian Orthodox cathedral in St. Petersburg, Russia",
-      "summary": "Saint Isaac's Cathedral — Russian Orthodox cathedral in St. Petersburg, Russia in Russia.",
+      "summary": "Saint Isaac's Cathedral — Russian Orthodox cathedral in St. Petersburg, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Isaac's_Cathedral",
       "notability": 97
     },
@@ -835,13 +841,14 @@
       "lng": 30.326111,
       "location": "Russia, Europe",
       "condition": "Observatory in Russia",
-      "summary": "Pulkovo Observatory — Observatory in Russia in Russia.",
+      "summary": "Pulkovo Observatory — Observatory in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pulkovo_Observatory",
       "notability": 70
     },
     {
       "id": "russia-aurora",
       "name": "Aurora",
+      "aliases": "Russian cruiser Aurora",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -906,6 +913,7 @@
     {
       "id": "russia-derbent-wall",
       "name": "Derbent Wall",
+      "aliases": "Fortifications of Derbent",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -920,7 +928,7 @@
       "lng": 48.258756,
       "location": "Russia, Europe",
       "condition": "UNESCO World Heritage Site · Old structure in Derbent, Russia",
-      "summary": "Derbent Wall — UNESCO World Heritage Site · Old structure in Derbent, Russia in Russia.",
+      "summary": "Derbent Wall — UNESCO World Heritage Site · Old structure in Derbent, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fortifications_of_Derbent",
       "notability": 72
     },
@@ -941,7 +949,7 @@
       "lng": 28.201389,
       "location": "Russia, Europe",
       "condition": "Castle in Narva, Estonia",
-      "summary": "Hermann Castle — Castle in Narva, Estonia in Russia.",
+      "summary": "Hermann Castle — Castle in Narva, Estonia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hermann_Castle",
       "notability": 75
     },
@@ -962,7 +970,7 @@
       "lng": 30.315556,
       "location": "Russia, Europe",
       "condition": "World Heritage site in Russia",
-      "summary": "Historic Centre of Saint Petersburg and Related Groups of Monuments — World Heritage site in Russia in Russia.",
+      "summary": "Historic Centre of Saint Petersburg and Related Groups of Monuments — World Heritage site in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Centre_of_Saint_Petersburg_and_Related_Groups_of_Monuments",
       "notability": 84
     },
@@ -983,7 +991,7 @@
       "lng": 31.285556,
       "location": "Russia, Europe",
       "condition": "World Heritage site in Russia",
-      "summary": "Historic Monuments of Novgorod and Surroundings — World Heritage site in Russia in Russia.",
+      "summary": "Historic Monuments of Novgorod and Surroundings — World Heritage site in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Monuments_of_Novgorod_and_Surroundings",
       "notability": 72
     },
@@ -1004,7 +1012,7 @@
       "lng": 49.10724,
       "location": "Russia, Europe",
       "condition": "UNESCO World Heritage Site · Historic citadel in Tatarstan",
-      "summary": "Kazan Kremlin — UNESCO World Heritage Site · Historic citadel in Tatarstan in Russia.",
+      "summary": "Kazan Kremlin — UNESCO World Heritage Site · Historic citadel in Tatarstan, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kazan_Kremlin",
       "notability": 106
     },
@@ -1024,7 +1032,7 @@
       "lng": 37.628595,
       "location": "Russia, Europe",
       "condition": "Popular name for the headquarters of the KGB and affiliated prison on Lubyanka Square in Moscow, Russia",
-      "summary": "Lubyanka Building — Popular name for the headquarters of the KGB and affiliated prison on Lubyanka Square in Moscow, Russia in Russia.",
+      "summary": "Lubyanka Building — Popular name for the headquarters of the KGB and affiliated prison on Lubyanka Square in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lubyanka_Building",
       "notability": 84
     },
@@ -1064,7 +1072,7 @@
       "lng": 37.536944,
       "location": "Russia, Europe",
       "condition": "Commercial district in central Moscow, Russia",
-      "summary": "Moscow International Business Center — Commercial district in central Moscow, Russia in Russia.",
+      "summary": "Moscow International Business Center — Commercial district in central Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Moscow_International_Business_Center",
       "notability": 98
     },
@@ -1084,13 +1092,14 @@
       "lng": 43.963333,
       "location": "Russia, Europe",
       "condition": "Association football stadium in Nizhny Novgorod, Russia",
-      "summary": "Nizhny Novgorod Stadium — Association football stadium in Nizhny Novgorod, Russia in Russia.",
+      "summary": "Nizhny Novgorod Stadium — Association football stadium in Nizhny Novgorod, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nizhny_Novgorod_Stadium",
       "notability": 78
     },
     {
       "id": "russia-rostec-arena",
       "name": "Rostec Arena",
+      "aliases": "Kaliningrad Stadium",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1104,7 +1113,7 @@
       "lng": 20.533889,
       "location": "Russia, Europe",
       "condition": "Football stadium in Kaliningrad, Russia",
-      "summary": "Rostec Arena — Football stadium in Kaliningrad, Russia in Russia.",
+      "summary": "Rostec Arena — Football stadium in Kaliningrad, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaliningrad_Stadium",
       "notability": 85
     },
@@ -1124,7 +1133,7 @@
       "lng": 39.7378,
       "location": "Russia, Europe",
       "condition": "Association football stadium in Rostov-on-Don, Russia",
-      "summary": "Rostov Arena — Association football stadium in Rostov-on-Don, Russia in Russia.",
+      "summary": "Rostov Arena — Association football stadium in Rostov-on-Don, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rostov_Arena",
       "notability": 86
     },
@@ -1145,7 +1154,7 @@
       "lng": 35.710556,
       "location": "Russia, Europe",
       "condition": "UNESCO World Heritage Site · Archipelago in White Sea, Russia",
-      "summary": "Solovetsky Islands — UNESCO World Heritage Site · Archipelago in White Sea, Russia in Russia.",
+      "summary": "Solovetsky Islands — UNESCO World Heritage Site · Archipelago in White Sea, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Solovetsky_Islands",
       "notability": 117
     },
@@ -1166,7 +1175,7 @@
       "lng": 30.415833,
       "location": "Russia, Europe",
       "condition": "Palace and World Heritage Site in Pushkin, Russia",
-      "summary": "Tsarskoye Selo — Palace and World Heritage Site in Pushkin, Russia in Russia.",
+      "summary": "Tsarskoye Selo — Palace and World Heritage Site in Pushkin, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tsarskoye_Selo",
       "notability": 71
     },
@@ -1186,7 +1195,7 @@
       "lng": 43.7876,
       "location": "Russia, Europe",
       "condition": "Canal in Volgograd and Rostov Oblasts, Russia",
-      "summary": "Volga–Don Canal — Canal in Volgograd and Rostov Oblasts, Russia in Russia.",
+      "summary": "Volga–Don Canal — Canal in Volgograd and Rostov Oblasts, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Volga–Don_Canal",
       "notability": 87
     },
@@ -1206,7 +1215,7 @@
       "lng": 44.5481,
       "location": "Russia, Europe",
       "condition": "Stadium in Volgograd, Russia",
-      "summary": "Volgograd Arena — Stadium in Volgograd, Russia in Russia.",
+      "summary": "Volgograd Arena — Stadium in Volgograd, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Volgograd_Arena",
       "notability": 82
     },
@@ -1227,7 +1236,7 @@
       "lng": 40.4167,
       "location": "Russia, Europe",
       "condition": "UNESCO World Heritage Site · Group of buildings in Russia",
-      "summary": "White Monuments of Vladimir and Suzdal — UNESCO World Heritage Site · Group of buildings in Russia in Russia.",
+      "summary": "White Monuments of Vladimir and Suzdal — UNESCO World Heritage Site · Group of buildings in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/White_Monuments_of_Vladimir_and_Suzdal",
       "notability": 86
     },
@@ -1248,7 +1257,7 @@
       "lng": 37.620864,
       "location": "Russia, Europe",
       "condition": "Art museum in Moscow, Russia",
-      "summary": "Tretyakov Gallery — Art museum in Moscow, Russia in Russia.",
+      "summary": "Tretyakov Gallery — Art museum in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tretyakov_Gallery",
       "notability": 99
     },
@@ -1269,7 +1278,7 @@
       "lng": 37.608996,
       "location": "Russia, Europe",
       "condition": "National public library in Moscow, Russia",
-      "summary": "Russian State Library — National public library in Moscow, Russia in Russia.",
+      "summary": "Russian State Library — National public library in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Russian_State_Library",
       "notability": 92
     },
@@ -1290,7 +1299,7 @@
       "lng": 37.604331,
       "location": "Russia, Europe",
       "condition": "Higher musical education institution in Moscow",
-      "summary": "Moscow Conservatory — Higher musical education institution in Moscow in Russia.",
+      "summary": "Moscow Conservatory — Higher musical education institution in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Moscow_Conservatory",
       "notability": 86
     },
@@ -1311,7 +1320,7 @@
       "lng": 37.618056,
       "location": "Russia, Europe",
       "condition": "National history museum in Moscow, Russia",
-      "summary": "State Historical Museum — National history museum in Moscow, Russia in Russia.",
+      "summary": "State Historical Museum — National history museum in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/State_Historical_Museum",
       "notability": 76
     },
@@ -1353,7 +1362,7 @@
       "lng": 30.332221,
       "location": "Russia, Europe",
       "condition": "Art museum in Saint Petersburg, Russia",
-      "summary": "Russian Museum — Art museum in Saint Petersburg, Russia in Russia.",
+      "summary": "Russian Museum — Art museum in Saint Petersburg, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Russian_Museum",
       "notability": 85
     },
@@ -1374,7 +1383,7 @@
       "lng": 30.328611,
       "location": "Russia, Europe",
       "condition": "Cathedral in St. Petersburg, Russia",
-      "summary": "Church of the Savior on Blood — Cathedral in St. Petersburg, Russia in Russia.",
+      "summary": "Church of the Savior on Blood — Cathedral in St. Petersburg, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_the_Savior_on_Blood",
       "notability": 86
     },
@@ -1395,7 +1404,7 @@
       "lng": 34.143611,
       "location": "Russia, Europe",
       "condition": "Palace on the Crimea",
-      "summary": "Livadia Palace — Palace on the Crimea in Russia.",
+      "summary": "Livadia Palace — Palace on the Crimea, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Livadia_Palace",
       "notability": 86
     },
@@ -1416,7 +1425,7 @@
       "lng": 37.606029,
       "location": "Russia, Europe",
       "condition": "Museum of European art in Moscow",
-      "summary": "Pushkin Museum of Fine Arts — Museum of European art in Moscow in Russia.",
+      "summary": "Pushkin Museum of Fine Arts — Museum of European art in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pushkin_Museum",
       "notability": 85
     },
@@ -1478,7 +1487,7 @@
       "lng": 37.637272,
       "location": "Russia, Europe",
       "condition": "Film school in Moscow, Russia",
-      "summary": "Gerasimov Institute of Cinematography — Film school in Moscow, Russia in Russia.",
+      "summary": "Gerasimov Institute of Cinematography — Film school in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gerasimov_Institute_of_Cinematography",
       "notability": 72
     },
@@ -1499,7 +1508,7 @@
       "lng": 30.323889,
       "location": "Russia, Europe",
       "condition": "Mosque in Russia",
-      "summary": "Saint Petersburg Mosque — Mosque in Russia in Russia.",
+      "summary": "Saint Petersburg Mosque — Mosque in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Petersburg_Mosque",
       "notability": 74
     },
@@ -1541,7 +1550,7 @@
       "lng": 37.604637,
       "location": "Russia, Europe",
       "condition": "Amusement park in Moscow, Russia",
-      "summary": "Gorky Park — Amusement park in Moscow, Russia in Russia.",
+      "summary": "Gorky Park — Amusement park in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gorky_Park_(Moscow)",
       "notability": 74
     },
@@ -1562,7 +1571,7 @@
       "lng": 37.619722,
       "location": "Russia, Europe",
       "condition": "Architectural structure in Red Square, Moscow, Russia",
-      "summary": "Lenin's Mausoleum — Architectural structure in Red Square, Moscow, Russia in Russia.",
+      "summary": "Lenin's Mausoleum — Architectural structure in Red Square, Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lenin's_Mausoleum",
       "notability": 110
     },
@@ -1580,7 +1589,7 @@
       "lng": 34.8,
       "location": "Russia, Europe",
       "condition": "Canal in Russia",
-      "summary": "White Sea – Baltic Canal — Canal in Russia in Russia.",
+      "summary": "White Sea – Baltic Canal — Canal in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/White_Sea–Baltic_Canal",
       "notability": 87
     },
@@ -1600,7 +1609,7 @@
       "lng": 37.133333,
       "location": "Russia, Europe",
       "condition": "Waterway in Russia",
-      "summary": "Moscow Canal — Waterway in Russia in Russia.",
+      "summary": "Moscow Canal — Waterway in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Moscow_Canal",
       "notability": 76
     },
@@ -1642,7 +1651,7 @@
       "lng": 37.632222,
       "location": "Russia, Europe",
       "condition": "Trade show in Moscow, Russia",
-      "summary": "Exhibition of achievements of national economy — Trade show in Moscow, Russia in Russia.",
+      "summary": "Exhibition of achievements of national economy — Trade show in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Exhibition_of_Achievements_of_National_Economy",
       "notability": 76
     },
@@ -1682,7 +1691,7 @@
       "lng": 86.589722,
       "location": "Russia, Europe",
       "condition": "Mountain on the border of Russia and Kazakhstan",
-      "summary": "Belukha Mountain — Mountain on the border of Russia and Kazakhstan in Russia.",
+      "summary": "Belukha Mountain — Mountain on the border of Russia and Kazakhstan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Belukha_Mountain",
       "notability": 87
     },
@@ -1702,7 +1711,7 @@
       "lng": 104.3,
       "location": "Russia, Europe",
       "condition": "Cape in arctic Russia",
-      "summary": "Cape Chelyuskin — Cape in arctic Russia in Russia.",
+      "summary": "Cape Chelyuskin — Cape in arctic Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Chelyuskin",
       "notability": 79
     },
@@ -1742,7 +1751,7 @@
       "lng": 43.131667,
       "location": "Russia, Europe",
       "condition": "Mountain in Greater Caucasus",
-      "summary": "Dykh-Tau — Mountain in Greater Caucasus in Russia.",
+      "summary": "Dykh-Tau — Mountain in Greater Caucasus, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dykh-Tau",
       "notability": 80
     },
@@ -1762,49 +1771,9 @@
       "lng": 86.0,
       "location": "Russia, Europe",
       "condition": "UNESCO World Heritage Site in Russia",
-      "summary": "Golden Mountains of Altai — UNESCO World Heritage Site in Russia in Russia.",
+      "summary": "Golden Mountains of Altai — UNESCO World Heritage Site in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Golden_Mountains_of_Altai",
       "notability": 93
-    },
-    {
-      "id": "russia-ilmen",
-      "name": "Ilmen",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 58.266667,
-      "lng": 31.283333,
-      "location": "Russia, Europe",
-      "condition": "Lake in Novgorod Oblast, Russia",
-      "summary": "Ilmen — Lake in Novgorod Oblast, Russia in Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Ilmen",
-      "notability": 81
-    },
-    {
-      "id": "russia-khanka",
-      "name": "Khanka",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 45.016667,
-      "lng": 132.416667,
-      "location": "Russia, Europe",
-      "condition": "Freshwater lake located on the border between Primorsky Krai, Russia and Heilongjiang province, Northeast China",
-      "summary": "Khanka — Freshwater lake located on the border between Primorsky Krai, Russia and Heilongjiang province, Northeast China in Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Khanka",
-      "notability": 92
     },
     {
       "id": "russia-klyuchevskaya-sopka",
@@ -1822,7 +1791,7 @@
       "lng": 160.633333,
       "location": "Russia, Europe",
       "condition": "Active volcano located on the peninsula of Kamchatka in Russia",
-      "summary": "Klyuchevskaya Sopka — Active volcano located on the peninsula of Kamchatka in Russia in Russia.",
+      "summary": "Klyuchevskaya Sopka — Active volcano located on the peninsula of Kamchatka in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Klyuchevskaya_Sopka",
       "notability": 97
     },
@@ -1842,7 +1811,7 @@
       "lng": 158.683333,
       "location": "Russia, Europe",
       "condition": "Active volcano located on the peninsula of Kamchatka in Russia",
-      "summary": "Koryaksky — Active volcano located on the peninsula of Kamchatka in Russia in Russia.",
+      "summary": "Koryaksky — Active volcano located on the peninsula of Kamchatka in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Koryaksky",
       "notability": 75
     },
@@ -1862,9 +1831,30 @@
       "lng": 108.004722,
       "location": "Russia, Europe",
       "condition": "UNESCO World Heritage Site · Freshwater rift lake in southern Siberia, Russia; the greatest mountain lake in Asia and the most voluminous freshwater lake in the world",
-      "summary": "Lake Baikal — UNESCO World Heritage Site · Freshwater rift lake in southern Siberia, Russia; the greatest mountain lake in Asia and the most voluminous freshwater lake in the world in Russia.",
+      "summary": "Lake Baikal — UNESCO World Heritage Site · Freshwater rift lake in southern Siberia, Russia; the greatest mountain lake in Asia and the most voluminous freshwater lake in the world.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Baikal",
       "notability": 261
+    },
+    {
+      "id": "russia-ilmen",
+      "name": "Lake Ilmen",
+      "aliases": "Ilmen",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 58.266667,
+      "lng": 31.283333,
+      "location": "Russia, Europe",
+      "condition": "Lake in Novgorod Oblast, Russia",
+      "summary": "Lake Ilmen — Lake in Novgorod Oblast, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Ilmen",
+      "notability": 81
     },
     {
       "id": "russia-lake-karachay",
@@ -1882,9 +1872,30 @@
       "lng": 60.799444,
       "location": "Russia, Europe",
       "condition": "Former lake in the southern Ural mountains in Russia, used as a disposal site for high-radioactive waste",
-      "summary": "Lake Karachay — Former lake in the southern Ural mountains in Russia, used as a disposal site for high-radioactive waste in Russia.",
+      "summary": "Lake Karachay — Former lake in the southern Ural mountains in Russia, used as a disposal site for high-radioactive waste.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Karachay",
       "notability": 75
+    },
+    {
+      "id": "russia-khanka",
+      "name": "Lake Khanka",
+      "aliases": "Khanka",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 45.016667,
+      "lng": 132.416667,
+      "location": "Russia, Europe",
+      "condition": "Freshwater lake located on the border between Primorsky Krai, Russia and Heilongjiang province, Northeast China",
+      "summary": "Lake Khanka — Freshwater lake located on the border between Primorsky Krai, Russia and Heilongjiang province, Northeast China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Khanka",
+      "notability": 92
     },
     {
       "id": "russia-lake-ladoga",
@@ -1902,7 +1913,7 @@
       "lng": 31.459722,
       "location": "Russia, Europe",
       "condition": "Freshwater lake in Russia and largest lake entirely in Europe",
-      "summary": "Lake Ladoga — Freshwater lake in Russia and largest lake entirely in Europe in Russia.",
+      "summary": "Lake Ladoga — Freshwater lake in Russia and largest lake entirely in Europe.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Ladoga",
       "notability": 138
     },
@@ -1922,7 +1933,7 @@
       "lng": 35.655556,
       "location": "Russia, Europe",
       "condition": "Freshwater lake in Russia, second largest in Europe",
-      "summary": "Lake Onega — Freshwater lake in Russia, second largest in Europe in Russia.",
+      "summary": "Lake Onega — Freshwater lake in Russia, second largest in Europe.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Onega",
       "notability": 117
     },
@@ -1942,9 +1953,30 @@
       "lng": 27.491667,
       "location": "Russia, Europe",
       "condition": "Lake in Estonia and Russia, including Lake Pihkva",
-      "summary": "Lake Peipus — Lake in Estonia and Russia, including Lake Pihkva in Russia.",
+      "summary": "Lake Peipus — Lake in Estonia and Russia, including Lake Pihkva.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Peipus",
       "notability": 101
+    },
+    {
+      "id": "russia-taymyr",
+      "name": "Lake Taymyr",
+      "aliases": "Taymyr",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 74.533333,
+      "lng": 101.633333,
+      "location": "Russia, Europe",
+      "condition": "Lake in Krasnoyarsk Krai, Russia",
+      "summary": "Lake Taymyr — Lake in Krasnoyarsk Krai, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Taymyr",
+      "notability": 74
     },
     {
       "id": "russia-mount-elbrus",
@@ -1962,7 +1994,7 @@
       "lng": 42.437875,
       "location": "Russia, Europe",
       "condition": "Highest mountain of the Caucasus and highest mountain in Europe",
-      "summary": "Mount Elbrus — Highest mountain of the Caucasus and highest mountain in Europe in Russia.",
+      "summary": "Mount Elbrus — Highest mountain of the Caucasus and highest mountain in Europe, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Elbrus",
       "notability": 156
     },
@@ -1982,7 +2014,7 @@
       "lng": 60.116667,
       "location": "Russia, Europe",
       "condition": "Mountain in Russia",
-      "summary": "Mount Narodnaya — Mountain in Russia in Russia.",
+      "summary": "Mount Narodnaya — Mountain in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Narodnaya",
       "notability": 75
     },
@@ -2002,7 +2034,7 @@
       "lng": 93.0,
       "location": "Russia, Europe",
       "condition": "UNESCO World Heritage Site · Mountain range in Krasnoyarsk Krai, Russia",
-      "summary": "Putorana Plateau — UNESCO World Heritage Site · Mountain range in Krasnoyarsk Krai, Russia in Russia.",
+      "summary": "Putorana Plateau — UNESCO World Heritage Site · Mountain range in Krasnoyarsk Krai, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Putorana_Plateau",
       "notability": 106
     },
@@ -2022,33 +2054,14 @@
       "lng": 161.362967,
       "location": "Russia, Europe",
       "condition": "Active volcano located on the peninsula of Kamchatka in Russia",
-      "summary": "Shiveluch — Active volcano located on the peninsula of Kamchatka in Russia in Russia.",
+      "summary": "Shiveluch — Active volcano located on the peninsula of Kamchatka in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shiveluch",
       "notability": 70
     },
     {
-      "id": "russia-taymyr",
-      "name": "Taymyr",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 74.533333,
-      "lng": 101.633333,
-      "location": "Russia, Europe",
-      "condition": "Lake in Krasnoyarsk Krai, Russia",
-      "summary": "Taymyr — Lake in Krasnoyarsk Krai, Russia in Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Taymyr",
-      "notability": 74
-    },
-    {
       "id": "russia-teletskoye",
       "name": "Teletskoye",
+      "aliases": "Lake Teletskoye",
       "built": 1950,
       "yearDisplay": "Natural Icon",
       "ruinedYear": null,
@@ -2062,7 +2075,7 @@
       "lng": 87.714722,
       "location": "Russia, Europe",
       "condition": "Lake in Altai Republic, Russia",
-      "summary": "Teletskoye — Lake in Altai Republic, Russia in Russia.",
+      "summary": "Teletskoye — Lake in Altai Republic, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Teletskoye",
       "notability": 70
     },
@@ -2082,7 +2095,7 @@
       "lng": 33.5,
       "location": "Russia, Europe",
       "condition": "Upland region in Russia",
-      "summary": "Valdai Hills — Upland region in Russia in Russia.",
+      "summary": "Valdai Hills — Upland region in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Valdai_Hills",
       "notability": 82
     },
@@ -2103,7 +2116,7 @@
       "lng": 37.553611,
       "location": "Russia, Europe",
       "condition": "Football stadium in Moscow, Russia",
-      "summary": "Luzhniki Stadium — Football stadium in Moscow, Russia in Russia.",
+      "summary": "Luzhniki Stadium — Football stadium in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Luzhniki_Stadium",
       "notability": 109
     },
@@ -2124,7 +2137,7 @@
       "lng": 60.57358,
       "location": "Russia, Europe",
       "condition": "Stadium in Yekaterinburg, Russia",
-      "summary": "Central Stadium Yekaterinburg — Stadium in Yekaterinburg, Russia in Russia.",
+      "summary": "Central Stadium Yekaterinburg — Stadium in Yekaterinburg, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Central_Stadium_(Yekaterinburg)",
       "notability": 88
     },
@@ -2166,7 +2179,7 @@
       "lng": 37.611667,
       "location": "Russia, Europe",
       "condition": "Television and radio tower in Moscow, Russia",
-      "summary": "Ostankino Tower — Television and radio tower in Moscow, Russia in Russia.",
+      "summary": "Ostankino Tower — Television and radio tower in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ostankino_Tower",
       "notability": 105
     },
@@ -2188,7 +2201,7 @@
       "lng": 57.063889,
       "location": "Russia, Europe",
       "condition": "UNESCO World Heritage Site · Cave in Bashkortostan, Russia",
-      "summary": "Shulgan-Tash Cave — UNESCO World Heritage Site · Cave in Bashkortostan, Russia in Russia.",
+      "summary": "Shulgan-Tash Cave — UNESCO World Heritage Site · Cave in Bashkortostan, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shulgan-Tash_Cave",
       "notability": 90
     },
@@ -2208,7 +2221,7 @@
       "lng": 44.535278,
       "location": "Russia, Europe",
       "condition": "Historical hill in Russia",
-      "summary": "Mamayev Kurgan — Historical hill in Russia in Russia.",
+      "summary": "Mamayev Kurgan — Historical hill in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mamayev_Kurgan",
       "notability": 83
     },
@@ -2229,7 +2242,7 @@
       "lng": 37.572968,
       "location": "Russia, Europe",
       "condition": "Government building in Moscow",
-      "summary": "White House — Government building in Moscow in Russia.",
+      "summary": "White House — Government building in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/White_House_(Moscow)",
       "notability": 80
     },
@@ -2250,7 +2263,7 @@
       "lng": 127.361667,
       "location": "Russia, Europe",
       "condition": "UNESCO World Heritage Site · Protected area of Russia",
-      "summary": "Lena Pillars — UNESCO World Heritage Site · Protected area of Russia in Russia.",
+      "summary": "Lena Pillars — UNESCO World Heritage Site · Protected area of Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lena_Pillars",
       "notability": 103
     },
@@ -2270,13 +2283,14 @@
       "lng": 60.15,
       "location": "Russia, Europe",
       "condition": "UNESCO World Heritage Site · Protected area of Russia",
-      "summary": "Virgin Komi Forests — UNESCO World Heritage Site · Protected area of Russia in Russia.",
+      "summary": "Virgin Komi Forests — UNESCO World Heritage Site · Protected area of Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Virgin_Komi_Forests",
       "notability": 102
     },
     {
       "id": "russia-qol-rif-mosque",
-      "name": "Qol Şärif Mosque",
+      "name": "Kul Sharif Mosque",
+      "aliases": "Qol Şärif Mosque",
       "built": 1996,
       "yearDisplay": "1996",
       "ruinedYear": null,
@@ -2290,7 +2304,7 @@
       "lng": 49.1052,
       "location": "Russia, Europe",
       "condition": "Mosque in Qazan Kremlin, Qazan, Tatarstan",
-      "summary": "Qol Şärif Mosque — Mosque in Qazan Kremlin, Qazan, Tatarstan in Russia.",
+      "summary": "Kul Sharif Mosque — Mosque in Qazan Kremlin, Qazan, Tatarstan, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kul_Sharif_Mosque",
       "notability": 77
     },
@@ -2311,7 +2325,7 @@
       "lng": 37.605556,
       "location": "Russia, Europe",
       "condition": "Russian Orthodox cathedral in Moscow, Russia",
-      "summary": "Cathedral of Christ the Saviour — Russian Orthodox cathedral in Moscow, Russia in Russia.",
+      "summary": "Cathedral of Christ the Saviour — Russian Orthodox cathedral in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Saviour",
       "notability": 106
     },
@@ -2331,7 +2345,7 @@
       "lng": 58.102,
       "location": "Russia, Europe",
       "condition": "Mountain in the Ural Mountains, Bashkortostan, Russia",
-      "summary": "Mount Yamantau — Mountain in the Ural Mountains, Bashkortostan, Russia in Russia.",
+      "summary": "Mount Yamantau — Mountain in the Ural Mountains, Bashkortostan, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Yamantau",
       "notability": 85
     },
@@ -2351,7 +2365,7 @@
       "lng": 38.205207,
       "location": "Russia, Europe",
       "condition": "Palace in Russia, believed to be built for Vladimir Putin",
-      "summary": "Putin's Palace — Palace in Russia, believed to be built for Vladimir Putin in Russia.",
+      "summary": "Putin's Palace — Palace in Russia, believed to be built for Vladimir Putin.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Putin's_Palace",
       "notability": 71
     },
@@ -2371,7 +2385,7 @@
       "lng": 37.4403,
       "location": "Russia, Europe",
       "condition": "Football stadium in Russia",
-      "summary": "Lukoil Arena — Football stadium in Russia in Russia.",
+      "summary": "Lukoil Arena — Football stadium in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lukoil_Arena",
       "notability": 93
     },
@@ -2391,7 +2405,7 @@
       "lng": 131.908056,
       "location": "Russia, Europe",
       "condition": "Cable-stayed bridge, Russia",
-      "summary": "Russky Bridge — Cable-stayed bridge, Russia in Russia.",
+      "summary": "Russky Bridge — Cable-stayed bridge, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Russky_Bridge",
       "notability": 72
     },
@@ -2411,7 +2425,7 @@
       "lng": 49.161,
       "location": "Russia, Europe",
       "condition": "Football stadium in Kazan, Russia",
-      "summary": "Ak Bars Arena — Football stadium in Kazan, Russia in Russia.",
+      "summary": "Ak Bars Arena — Football stadium in Kazan, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ak_Bars_Arena",
       "notability": 88
     },
@@ -2430,8 +2444,8 @@
       "lat": 55.750556,
       "lng": 37.539444,
       "location": "Russia, Europe",
-      "condition": "Skyscraper in Moscow",
-      "summary": "Mercury City Tower — Skyscraper in Moscow in Russia.",
+      "condition": "Skyscraper in Moscow",
+      "summary": "Mercury City Tower — Skyscraper in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mercury_City_Tower",
       "notability": 74
     },
@@ -2451,7 +2465,7 @@
       "lng": 36.5061,
       "location": "Russia, Europe",
       "condition": "Bridge connecting Russia's Krasnodar Krai with Crimea",
-      "summary": "Crimean Bridge — Bridge connecting Russia's Krasnodar Krai with Crimea in Russia.",
+      "summary": "Crimean Bridge — Bridge connecting Russia's Krasnodar Krai with Crimea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Crimean_Bridge",
       "notability": 121
     },
@@ -2478,6 +2492,7 @@
     {
       "id": "russia-gazprom-arena",
       "name": "Gazprom Arena",
+      "aliases": "Krestovsky Stadium",
       "built": 2017,
       "yearDisplay": "2017",
       "ruinedYear": null,
@@ -2491,13 +2506,14 @@
       "lng": 30.220533,
       "location": "Russia, Europe",
       "condition": "Association football stadium in Saint Petersburg, Russia",
-      "summary": "Gazprom Arena — Association football stadium in Saint Petersburg, Russia in Russia.",
+      "summary": "Gazprom Arena — Association football stadium in Saint Petersburg, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Krestovsky_Stadium",
       "notability": 97
     },
     {
       "id": "russia-lakhta-centre",
       "name": "Lakhta Centre",
+      "aliases": "Lakhta Center",
       "built": 2018,
       "yearDisplay": "2018",
       "ruinedYear": null,
@@ -2511,13 +2527,14 @@
       "lng": 30.17814,
       "location": "Russia, Europe",
       "condition": "Skyscraper in Saint-Petersburg, Russia",
-      "summary": "Lakhta Centre — Skyscraper in Saint-Petersburg, Russia in Russia.",
+      "summary": "Lakhta Centre — Skyscraper in Saint-Petersburg, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lakhta_Center",
       "notability": 84
     },
     {
       "id": "russia-samara-arena",
       "name": "Samara Arena",
+      "aliases": "Solidarnost Samara Arena",
       "built": 2018,
       "yearDisplay": "2018",
       "ruinedYear": null,
@@ -2531,7 +2548,7 @@
       "lng": 50.23769,
       "location": "Russia, Europe",
       "condition": "Stadium in Russia",
-      "summary": "Samara Arena — Stadium in Russia in Russia.",
+      "summary": "Samara Arena — Stadium in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Solidarnost_Samara_Arena",
       "notability": 82
     }

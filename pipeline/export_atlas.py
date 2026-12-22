@@ -17,6 +17,7 @@ from pathlib import Path
 
 from .config import DEFAULT_DEDUP_METERS, EXTRAS_DEDUP_METERS
 from .curate import CuratedLandmark, curate_from_db, find_excluded_settlements
+from .naming import other_names, place_name, place_text, summary, tidy_condition
 
 
 def point_in_ring(x: float, y: float, ring: list[list[float]]) -> bool:
@@ -153,10 +154,12 @@ def to_atlas_entry(atlas: str, region_slug: str, region_name: str, nation: str, 
     cond = desc[0].upper() + desc[1:]
     if item.is_unesco and "unesco" not in cond.lower() and "world heritage" not in cond.lower():
         cond = f"UNESCO World Heritage Site · {cond}"
-    summary = f"{item.name} — {cond} in {region_name}."
+    name = place_name(item.name, item.wikipedia_url)
+    aliases = other_names(name, item.wikipedia_url)
     return {
         "id": f"{region_slug}-{slugify(item.name)}",
-        "name": item.name,
+        "name": name,
+        **({"aliases": aliases} if aliases else {}),
         "built": yr,
         "yearDisplay": yr_disp,
         "ruinedYear": item.demolished,
@@ -167,8 +170,8 @@ def to_atlas_entry(atlas: str, region_slug: str, region_name: str, nation: str, 
         "lat": item.lat,
         "lng": item.lng,
         "location": f"{region_name}, {nation}".strip(", "),
-        "condition": cond,
-        "summary": summary,
+        "condition": tidy_condition(cond),
+        "summary": summary(name, place_text(cond, region_name, atlas)),
         "wikipediaUrl": item.wikipedia_url,
         "notability": int(round(item.score)),
     }
@@ -177,12 +180,13 @@ def to_atlas_entry(atlas: str, region_slug: str, region_name: str, nation: str, 
 # Fields of an extra place, in the order they are stored in extras.json
 EXTRA_FIELDS = [
     "id", "name", "built", "yearDisplay", "ruinedYear", "status", "category", "era",
-    "lat", "lng", "condition", "wikipediaUrl", "notability", "regionSlug", "themes",
+    "lat", "lng", "condition", "wikipediaUrl", "notability", "regionSlug", "themes", "aliases",
 ]
 
 
 def write_extras(path: Path, extras: list[dict]) -> None:
-    """Store extra places as compact arrays, one per line. `summary` and `location` are rebuilt by the app."""
+    """Store extra places as compact arrays, one per line. `location` and `summary` (from the name and
+    the condition, which here includes the region) are rebuilt by the app."""
     rows = sorted(extras, key=lambda x: (x["regionSlug"], x["id"]))
     lines = ",\n".join(json.dumps([r[f] for f in EXTRA_FIELDS], ensure_ascii=False, separators=(",", ":")) for r in rows)
     path.write_text(f'{{"fields":{json.dumps(EXTRA_FIELDS)},\n"places":[\n{lines}\n]}}\n', encoding="utf-8")
@@ -314,7 +318,8 @@ def export_atlas(
                 if entry["id"] in used_ids:
                     entry["id"] = f"{entry['id']}-{it.qid.lower()}"
                 used_ids.add(entry["id"])
-                extras.append({**entry, "regionSlug": slug})
+                condition = place_text(entry["condition"], doc["name"], atlas)
+                extras.append({"aliases": "", **entry, "condition": condition, "regionSlug": slug})
 
         def key(lm: dict) -> str:
             return lm.get("wikipediaUrl") or lm["name"].lower()
@@ -421,9 +426,9 @@ def main() -> None:
             extras_min_score=args.extras_min_score,
         )
         reports.append(report)
-        summary = {k: v[:15] if k in ("added", "removed") else v for k, v in report.items()}
-        summary["added_count"], summary["removed_count"] = len(report["added"]), len(report["removed"])
-        print(json.dumps(summary, indent=2, ensure_ascii=False))
+        shown = {k: v[:15] if k in ("added", "removed") else v for k, v in report.items()}
+        shown["added_count"], shown["removed_count"] = len(report["added"]), len(report["removed"])
+        print(json.dumps(shown, indent=2, ensure_ascii=False))
     if args.report:
         args.report.write_text(json.dumps(reports, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 

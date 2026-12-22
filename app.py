@@ -291,6 +291,7 @@ def api_atlas_search_index():
                 lm.get("yearDisplay", str(lm.get("built", ""))),
                 lm.get("category", ""),
                 lm.get("notability", 1),
+                *([None, None, lm["aliases"]] if lm.get("aliases") else []),
             ])
     for lm in load_vegas_region()["landmarks"]:
         rows.append([
@@ -320,6 +321,7 @@ def api_atlas_search_index():
                 lm["notability"],
                 lm["lat"],
                 lm["lng"],
+                *([lm["aliases"]] if lm.get("aliases") else []),
             ])
     rows.sort(key=lambda r: (-r[7], r[4]))
     _CACHE[key] = rows

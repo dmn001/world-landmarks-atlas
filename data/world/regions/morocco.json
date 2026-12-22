@@ -119,7 +119,7 @@
       "lng": -5.562687,
       "location": "Morocco, Africa",
       "condition": "UNESCO World Heritage Site · Archaeological site in Morocco",
-      "summary": "Volubilis — UNESCO World Heritage Site · Archaeological site in Morocco in Morocco.",
+      "summary": "Volubilis — UNESCO World Heritage Site · Archaeological site in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Volubilis",
       "notability": 115
     },
@@ -146,6 +146,7 @@
     {
       "id": "morocco-andalusian-mosque",
       "name": "Andalusian Mosque",
+      "aliases": "Mosque of the Andalusians",
       "built": 859,
       "yearDisplay": "859",
       "ruinedYear": null,
@@ -159,7 +160,7 @@
       "lng": -4.96814,
       "location": "Morocco, Africa",
       "condition": "Mosque in Fez, Morocco",
-      "summary": "Andalusian Mosque — Mosque in Fez, Morocco in Morocco.",
+      "summary": "Andalusian Mosque — Mosque in Fez, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mosque_of_the_Andalusians",
       "notability": 43
     },
@@ -179,7 +180,7 @@
       "lng": -6.8275,
       "location": "Morocco, Africa",
       "condition": "Mosque in Salé, Morocco",
-      "summary": "The Great Mosque of Salé — Mosque in Salé, Morocco in Morocco.",
+      "summary": "The Great Mosque of Salé — Mosque in Salé, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Mosque_of_Salé",
       "notability": 56
     },
@@ -200,13 +201,14 @@
       "lng": -6.841389,
       "location": "Morocco, Africa",
       "condition": "UNESCO World Heritage Site · Capital city of Morocco",
-      "summary": "Rabat — UNESCO World Heritage Site · Capital city of Morocco in Morocco.",
+      "summary": "Rabat — UNESCO World Heritage Site · Capital city of Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rabat",
       "notability": 259
     },
     {
       "id": "morocco-koutoubia-mosque",
       "name": "Koutoubia Mosque",
+      "aliases": "Kutubiyya Mosque",
       "built": 1147,
       "yearDisplay": "1147",
       "ruinedYear": null,
@@ -221,13 +223,14 @@
       "lng": -7.993541,
       "location": "Morocco, Africa",
       "condition": "Mosque in Marrakesh, Morocco",
-      "summary": "Koutoubia Mosque — Mosque in Marrakesh, Morocco in Morocco.",
+      "summary": "Koutoubia Mosque — Mosque in Marrakesh, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kutubiyya_Mosque",
       "notability": 82
     },
     {
       "id": "morocco-great-mosque-of-tinmal",
       "name": "Great Mosque of Tinmal",
+      "aliases": "Tinmal Mosque",
       "built": 1153,
       "yearDisplay": "1153",
       "ruinedYear": null,
@@ -241,7 +244,7 @@
       "lng": -8.228336,
       "location": "Morocco, Africa",
       "condition": "Mosque in Tinmel, Morocco",
-      "summary": "Great Mosque of Tinmal — Mosque in Tinmel, Morocco in Morocco.",
+      "summary": "Great Mosque of Tinmal — Mosque in Tinmel, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tinmal_Mosque",
       "notability": 45
     },
@@ -261,13 +264,14 @@
       "lng": -7.990667,
       "location": "Morocco, Africa",
       "condition": "City gate of Marrakesh, Morocco",
-      "summary": "Bab Agnaou — City gate of Marrakesh, Morocco in Morocco.",
+      "summary": "Bab Agnaou — City gate of Marrakesh, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bab_Agnaou",
       "notability": 51
     },
     {
       "id": "morocco-the-great-mosque-of-new-fez",
       "name": "The Great Mosque of New Fez",
+      "aliases": "Great Mosque of Fes el-Jdid",
       "built": 1276,
       "yearDisplay": "1276",
       "ruinedYear": null,
@@ -281,7 +285,7 @@
       "lng": -4.991628,
       "location": "Morocco, Africa",
       "condition": "UNESCO World Heritage Site · Mosque in Fez, Morocco",
-      "summary": "The Great Mosque of New Fez — UNESCO World Heritage Site · Mosque in Fez, Morocco in Morocco.",
+      "summary": "The Great Mosque of New Fez — UNESCO World Heritage Site · Mosque in Fez, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Mosque_of_Fes_el-Jdid",
       "notability": 53
     },
@@ -301,7 +305,7 @@
       "lng": -5.366466,
       "location": "Morocco, Africa",
       "condition": "World heritage site in Morocco",
-      "summary": "Medina of Tétouan — World heritage site in Morocco in Morocco.",
+      "summary": "Medina of Tétouan — World heritage site in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Medina_of_Tétouan",
       "notability": 54
     },
@@ -321,13 +325,14 @@
       "lng": -4.9824,
       "location": "Morocco, Africa",
       "condition": "Building in Morocco",
-      "summary": "Dar al-Magana — Building in Morocco in Morocco.",
+      "summary": "Dar al-Magana — Building in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dar_al-Magana",
       "notability": 41
     },
     {
       "id": "morocco-kasbah-of-agadir",
       "name": "Kasbah of Agadir",
+      "aliases": "Agadir Oufla",
       "built": 1540,
       "yearDisplay": "1540",
       "ruinedYear": null,
@@ -408,6 +413,7 @@
     {
       "id": "morocco-cathedral-of-st-mary-of-the-assumption",
       "name": "Cathedral of St Mary of the Assumption",
+      "aliases": "Ceuta Cathedral",
       "built": 1686,
       "yearDisplay": "1686",
       "ruinedYear": null,
@@ -421,7 +427,7 @@
       "lng": -5.316667,
       "location": "Morocco, Africa",
       "condition": "Cultural property in Ceuta, Spain",
-      "summary": "Cathedral of St Mary of the Assumption — Cultural property in Ceuta, Spain in Morocco.",
+      "summary": "Cathedral of St Mary of the Assumption — Cultural property in Ceuta, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ceuta_Cathedral",
       "notability": 45
     },
@@ -441,13 +447,14 @@
       "lng": -5.563315,
       "location": "Morocco, Africa",
       "condition": "Building in Africa",
-      "summary": "Mausoleum of Moulay Ismail — Building in Africa in Morocco.",
+      "summary": "Mausoleum of Moulay Ismail — Building in Africa, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Moulay_Ismail",
       "notability": 41
     },
     {
       "id": "morocco-bab-mansour",
       "name": "Bab Mansour",
+      "aliases": "Bab Mansur al-'Alj",
       "built": 1732,
       "yearDisplay": "1732",
       "ruinedYear": null,
@@ -468,6 +475,7 @@
     {
       "id": "morocco-the-great-mosque-of-tangier",
       "name": "The Great Mosque of Tangier",
+      "aliases": "Grand Mosque of Tangier",
       "built": 1820,
       "yearDisplay": "1820",
       "ruinedYear": null,
@@ -481,7 +489,7 @@
       "lng": -5.82365,
       "location": "Morocco, Africa",
       "condition": "Mosque in Tangier, Morocco",
-      "summary": "The Great Mosque of Tangier — Mosque in Tangier, Morocco in Morocco.",
+      "summary": "The Great Mosque of Tangier — Mosque in Tangier, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Mosque_of_Tangier",
       "notability": 40
     },
@@ -522,13 +530,14 @@
       "lng": -7.801111,
       "location": "Morocco, Africa",
       "condition": "Archeological site in Morocco",
-      "summary": "Aghmat — Archeological site in Morocco in Morocco.",
+      "summary": "Aghmat — Archeological site in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aghmat",
       "notability": 44
     },
     {
       "id": "morocco-ahl-fez-mosque",
       "name": "Ahl Fez Mosque",
+      "aliases": "Ahl Fas Mosque",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -542,7 +551,7 @@
       "lng": -6.83486,
       "location": "Morocco, Africa",
       "condition": "Mosque in Rabat, Morocco",
-      "summary": "Ahl Fez Mosque — Mosque in Rabat, Morocco in Morocco.",
+      "summary": "Ahl Fez Mosque — Mosque in Rabat, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ahl_Fas_Mosque",
       "notability": 38
     },
@@ -582,7 +591,7 @@
       "lng": -7.63756,
       "location": "Morocco, Africa",
       "condition": "Dam in Settat",
-      "summary": "Al Massira Dam — Dam in Settat in Morocco.",
+      "summary": "Al Massira Dam — Dam in Settat, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Massira_Dam",
       "notability": 39
     },
@@ -603,7 +612,7 @@
       "lng": -7.133333,
       "location": "Morocco, Africa",
       "condition": "UNESCO World Heritage Site · Historical village in southeastern Morocco",
-      "summary": "Aït Benhaddou — UNESCO World Heritage Site · Historical village in southeastern Morocco in Morocco.",
+      "summary": "Aït Benhaddou — UNESCO World Heritage Site · Historical village in southeastern Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aït_Benhaddou",
       "notability": 132
     },
@@ -630,6 +639,7 @@
     {
       "id": "morocco-bab-el-baradeiyin-mosque",
       "name": "Bab El-Baradeiyin Mosque",
+      "aliases": "Bab Berdieyinne Mosque",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -643,7 +653,7 @@
       "lng": -5.5675,
       "location": "Morocco, Africa",
       "condition": "Mosque in Meknes, Morocco",
-      "summary": "Bab El-Baradeiyin Mosque — Mosque in Meknes, Morocco in Morocco.",
+      "summary": "Bab El-Baradeiyin Mosque — Mosque in Meknes, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bab_Berdieyinne_Mosque",
       "notability": 41
     },
@@ -683,13 +693,14 @@
       "lng": -7.986111,
       "location": "Morocco, Africa",
       "condition": "Motorsport track in Morocco",
-      "summary": "Circuit International Automobile Moulay El Hassan — Motorsport track in Morocco in Morocco.",
+      "summary": "Circuit International Automobile Moulay El Hassan — Motorsport track in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_International_Automobile_Moulay_El_Hassan",
       "notability": 47
     },
     {
       "id": "morocco-dar-al-makhzen-fez",
       "name": "Dar al-Makhzen Fez",
+      "aliases": "Royal Palace of Fez",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -703,13 +714,14 @@
       "lng": -4.99363,
       "location": "Morocco, Africa",
       "condition": "Building in Fez, Morocco",
-      "summary": "Dar al-Makhzen Fez — Building in Fez, Morocco in Morocco.",
+      "summary": "Dar al-Makhzen Fez — Building in Fez, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palace_of_Fez",
       "notability": 44
     },
     {
       "id": "morocco-dar-el-makhzen-tangier",
       "name": "Dar el Makhzen (Tangier)",
+      "aliases": "Kasbah Palace, Tangier",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -730,6 +742,7 @@
     {
       "id": "morocco-funduq-al-najjariyyin",
       "name": "Funduq al-Najjariyyin",
+      "aliases": "Funduq al-Najjarin",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -764,7 +777,7 @@
       "lng": -7.274333,
       "location": "Morocco, Africa",
       "condition": "Football stadium to be built in Benslimane, Morocco will be open in 2028",
-      "summary": "Hassan II Stadium — Football stadium to be built in Benslimane, Morocco will be open in 2028 in Morocco.",
+      "summary": "Hassan II Stadium — Football stadium to be built in Benslimane, Morocco will be open in 2028.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hassan_II_Stadium",
       "notability": 52
     },
@@ -786,7 +799,7 @@
       "lng": -8.872506,
       "location": "Morocco, Africa",
       "condition": "Archaeological site in Morocco",
-      "summary": "Jebel Irhoud — Archaeological site in Morocco in Morocco.",
+      "summary": "Jebel Irhoud — Archaeological site in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jebel_Irhoud",
       "notability": 72
     },
@@ -885,13 +898,14 @@
       "lng": -9.768904,
       "location": "Morocco, Africa",
       "condition": "World Heritage site in Morocco",
-      "summary": "Medina of Essaouira — World Heritage site in Morocco in Morocco.",
+      "summary": "Medina of Essaouira — World Heritage site in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Medina_of_Essaouira",
       "notability": 64
     },
     {
       "id": "morocco-medina-of-marrakech",
       "name": "Medina of Marrakech",
+      "aliases": "Medina of Marrakesh",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -912,6 +926,7 @@
     {
       "id": "morocco-meknes-grand-mosque",
       "name": "Meknes Grand Mosque",
+      "aliases": "Grand Mosque of Meknes",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -925,7 +940,7 @@
       "lng": -5.565833,
       "location": "Morocco, Africa",
       "condition": "Mosque in Meknes, Morocco",
-      "summary": "Meknes Grand Mosque — Mosque in Meknes, Morocco in Morocco.",
+      "summary": "Meknes Grand Mosque — Mosque in Meknes, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Mosque_of_Meknes",
       "notability": 40
     },
@@ -985,13 +1000,14 @@
       "lng": -6.80513,
       "location": "Morocco, Africa",
       "condition": "Skyscraper in Sale, Morocco",
-      "summary": "Mohammed VI Tower — Skyscraper in Sale, Morocco in Morocco.",
+      "summary": "Mohammed VI Tower — Skyscraper in Sale, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mohammed_VI_Tower",
       "notability": 41
     },
     {
       "id": "morocco-notre-dame-de-lourdes-church",
       "name": "Notre-Dame-de-Lourdes Church",
+      "aliases": "Notre-Dame de Lourdes Church (Casablanca)",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1012,6 +1028,7 @@
     {
       "id": "morocco-parque-hern-ndez",
       "name": "Parque Hernández",
+      "aliases": "Hernandez Park",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1026,13 +1043,14 @@
       "lng": -2.940833,
       "location": "Morocco, Africa",
       "condition": "Park in Melilla, Spain",
-      "summary": "Parque Hernández — Park in Melilla, Spain in Morocco.",
+      "summary": "Parque Hernández — Park in Melilla, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hernandez_Park",
       "notability": 38
     },
     {
       "id": "morocco-royal-walls",
       "name": "Royal Walls",
+      "aliases": "Royal Walls of Ceuta",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1066,7 +1084,7 @@
       "lng": -7.982385,
       "location": "Morocco, Africa",
       "condition": "Synagogue in Marrakesh, Morocco",
-      "summary": "Slat Al Azama Synagogue — Synagogue in Marrakesh, Morocco in Morocco.",
+      "summary": "Slat Al Azama Synagogue — Synagogue in Marrakesh, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Slat_al-Azama_Synagogue",
       "notability": 38
     },
@@ -1087,13 +1105,14 @@
       "lng": -2.408333,
       "location": "Morocco, Africa",
       "condition": "Cave and archaeological site in Morocco",
-      "summary": "Taforalt Cave — Cave and archaeological site in Morocco in Morocco.",
+      "summary": "Taforalt Cave — Cave and archaeological site in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Taforalt",
       "notability": 51
     },
     {
       "id": "morocco-tangier-cathedral",
       "name": "Tangier Cathedral",
+      "aliases": "Roman Catholic Cathedral of Tangier",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1127,13 +1146,14 @@
       "lng": -4.018889,
       "location": "Morocco, Africa",
       "condition": "Mosque in Taza, Morocco",
-      "summary": "The Great Mosque of Taza — Mosque in Taza, Morocco in Morocco.",
+      "summary": "The Great Mosque of Taza — Mosque in Taza, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Mosque_of_Taza",
       "notability": 43
     },
     {
       "id": "morocco-dar-al-makhzen",
       "name": "Dar al-Makhzen",
+      "aliases": "Royal Palace of Rabat",
       "built": 1864,
       "yearDisplay": "1864",
       "ruinedYear": null,
@@ -1147,7 +1167,7 @@
       "lng": -6.83414,
       "location": "Morocco, Africa",
       "condition": "Official residence of the king of Morocco",
-      "summary": "Dar al-Makhzen — Official residence of the king of Morocco in Morocco.",
+      "summary": "Dar al-Makhzen — Official residence of the king of Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palace_of_Rabat",
       "notability": 47
     },
@@ -1168,7 +1188,7 @@
       "lng": -7.982231,
       "location": "Morocco, Africa",
       "condition": "Palace and museum in Marrakesh, Morocco",
-      "summary": "Bahia Palace — Palace and museum in Marrakesh, Morocco in Morocco.",
+      "summary": "Bahia Palace — Palace and museum in Marrakesh, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bahia_Palace",
       "notability": 56
     },
@@ -1210,7 +1230,7 @@
       "lng": -7.983611,
       "location": "Morocco, Africa",
       "condition": "Museum in Morocco",
-      "summary": "Dar Si Said Museum — Museum in Morocco in Morocco.",
+      "summary": "Dar Si Said Museum — Museum in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dar_Si_Said",
       "notability": 36
     },
@@ -1230,7 +1250,7 @@
       "lng": -7.992193,
       "location": "Morocco, Africa",
       "condition": "Historic house museum in Marrakech, Morocco",
-      "summary": "Dar el Bacha — Historic house museum in Marrakech, Morocco in Morocco.",
+      "summary": "Dar el Bacha — Historic house museum in Marrakech, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dar_el_Bacha",
       "notability": 37
     },
@@ -1271,7 +1291,7 @@
       "lng": -8.0029,
       "location": "Morocco, Africa",
       "condition": "Art museum garden in Marrakesh, Morocco",
-      "summary": "Majorelle Garden — Art museum garden in Marrakesh, Morocco in Morocco.",
+      "summary": "Majorelle Garden — Art museum garden in Marrakesh, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Majorelle_Garden",
       "notability": 71
     },
@@ -1311,7 +1331,7 @@
       "lng": -4.121583,
       "location": "Morocco, Africa",
       "condition": "National park in Morocco",
-      "summary": "Al Hoceima National Park — National park in Morocco in Morocco.",
+      "summary": "Al Hoceima National Park — National park in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Hoceima_National_Park",
       "notability": 40
     },
@@ -1331,7 +1351,7 @@
       "lng": -7.83333,
       "location": "Morocco, Africa",
       "condition": "National park in Morocco",
-      "summary": "Toubkal National Park — National park in Morocco in Morocco.",
+      "summary": "Toubkal National Park — National park in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Toubkal_National_Park",
       "notability": 47
     },
@@ -1351,7 +1371,7 @@
       "lng": -14.499167,
       "location": "Morocco, Africa",
       "condition": "Cape in Western Sahara",
-      "summary": "Cape Bojador — Cape in Western Sahara in Morocco.",
+      "summary": "Cape Bojador — Cape in Western Sahara.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Bojador",
       "notability": 64
     },
@@ -1411,7 +1431,7 @@
       "lng": -5.906111,
       "location": "Morocco, Africa",
       "condition": "Promontory on the northwestern tip of Morocco",
-      "summary": "Cape Spartel — Promontory on the northwestern tip of Morocco in Morocco.",
+      "summary": "Cape Spartel — Promontory on the northwestern tip of Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Spartel",
       "notability": 56
     },
@@ -1431,7 +1451,7 @@
       "lng": -2.975325,
       "location": "Morocco, Africa",
       "condition": "Cape in northern Morocco",
-      "summary": "Cape Three Forks — Cape in northern Morocco in Morocco.",
+      "summary": "Cape Three Forks — Cape in northern Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Three_Forks",
       "notability": 47
     },
@@ -1471,7 +1491,7 @@
       "lng": -5.9,
       "location": "Morocco, Africa",
       "condition": "Series of wadi gorges in Morocco",
-      "summary": "Dadès Gorges — Series of wadi gorges in Morocco in Morocco.",
+      "summary": "Dadès Gorges — Series of wadi gorges in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dades_Gorges",
       "notability": 39
     },
@@ -1491,7 +1511,7 @@
       "lng": -4.400556,
       "location": "Morocco, Africa",
       "condition": "Rock formation in Morocco",
-      "summary": "Gara Medouar — Rock formation in Morocco in Morocco.",
+      "summary": "Gara Medouar — Rock formation in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gara_Medouar",
       "notability": 36
     },
@@ -1511,7 +1531,7 @@
       "lng": -5.64412,
       "location": "Morocco, Africa",
       "condition": "Mountain in Morocco",
-      "summary": "Jbel Saghro — Mountain in Morocco in Morocco.",
+      "summary": "Jbel Saghro — Mountain in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Saghro",
       "notability": 36
     },
@@ -1531,13 +1551,14 @@
       "lng": -7.916111,
       "location": "Morocco, Africa",
       "condition": "Mountain in Morocco",
-      "summary": "Jbel Toubkal — Mountain in Morocco in Morocco.",
+      "summary": "Jbel Toubkal — Mountain in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Toubkal",
       "notability": 91
     },
     {
       "id": "morocco-jebel-ayachi",
       "name": "Jebel Ayachi",
+      "aliases": "Jbel Ayachi",
       "built": 1950,
       "yearDisplay": "Natural Icon",
       "ruinedYear": null,
@@ -1551,13 +1572,14 @@
       "lng": -4.926944,
       "location": "Morocco, Africa",
       "condition": "Mountain in Morocco",
-      "summary": "Jebel Ayachi — Mountain in Morocco in Morocco.",
+      "summary": "Jebel Ayachi — Mountain in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jbel_Ayachi",
       "notability": 40
     },
     {
       "id": "morocco-jebel-moussa",
       "name": "Jebel Moussa",
+      "aliases": "Jebel Musa (Morocco)",
       "built": 1950,
       "yearDisplay": "Natural Icon",
       "ruinedYear": null,
@@ -1591,7 +1613,7 @@
       "lng": -7.65,
       "location": "Morocco, Africa",
       "condition": "Mountain in Morocco",
-      "summary": "Jebel Yagour — Mountain in Morocco in Morocco.",
+      "summary": "Jebel Yagour — Mountain in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jebel_Yagour",
       "notability": 38
     },
@@ -1611,7 +1633,7 @@
       "lng": -6.44,
       "location": "Morocco, Africa",
       "condition": "Mountain in Morocco",
-      "summary": "M'Goun — Mountain in Morocco in Morocco.",
+      "summary": "M'Goun — Mountain in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/M'Goun",
       "notability": 43
     },
@@ -1631,7 +1653,7 @@
       "lng": -5.286742,
       "location": "Morocco, Africa",
       "condition": "Mountain in Ceuta",
-      "summary": "Monte Hacho — Mountain in Ceuta in Morocco.",
+      "summary": "Monte Hacho — Mountain in Ceuta, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_Hacho",
       "notability": 56
     },
@@ -1651,7 +1673,7 @@
       "lng": -7.947222,
       "location": "Morocco, Africa",
       "condition": "Mountain in Morocco",
-      "summary": "Ouanoukrim — Mountain in Morocco in Morocco.",
+      "summary": "Ouanoukrim — Mountain in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ouanoukrim",
       "notability": 39
     },
@@ -1691,7 +1713,7 @@
       "lng": -4.14624,
       "location": "Morocco, Africa",
       "condition": "National park in Morocco",
-      "summary": "Tazekka National Park — National park in Morocco in Morocco.",
+      "summary": "Tazekka National Park — National park in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tazekka_National_Park",
       "notability": 40
     },
@@ -1731,7 +1753,7 @@
       "lng": -5.5934,
       "location": "Morocco, Africa",
       "condition": "Canyon in Morocco",
-      "summary": "Todgha Gorge — Canyon in Morocco in Morocco.",
+      "summary": "Todgha Gorge — Canyon in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Todgha_Gorge",
       "notability": 46
     },
@@ -1749,13 +1771,14 @@
       "lng": -6.463889,
       "location": "Morocco, Africa",
       "condition": "Building in Morocco",
-      "summary": "Bin el Ouidane Dam — Building in Morocco in Morocco.",
+      "summary": "Bin el Ouidane Dam — Building in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bin_el_Ouidane_Dam",
       "notability": 38
     },
     {
       "id": "morocco-st-francis-of-assisi-cathedral",
       "name": "St. Francis of Assisi Cathedral",
+      "aliases": "St. Francis of Assisi Cathedral, Laayoune",
       "built": 1954,
       "yearDisplay": "1954",
       "ruinedYear": null,
@@ -1767,13 +1790,14 @@
       "lng": -13.205556,
       "location": "Morocco, Africa",
       "condition": "Cathedral in Laayoune, Western Sahara",
-      "summary": "St. Francis of Assisi Cathedral — Cathedral in Laayoune, Western Sahara in Morocco.",
+      "summary": "St. Francis of Assisi Cathedral — Cathedral in Laayoune, Western Sahara.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Francis_of_Assisi_Cathedral,_Laayoune",
       "notability": 36
     },
     {
       "id": "morocco-mohammed-v-stadium",
       "name": "Mohammed V Stadium",
+      "aliases": "Stade Mohammed V",
       "built": 1955,
       "yearDisplay": "1955",
       "ruinedYear": null,
@@ -1787,7 +1811,7 @@
       "lng": -7.646817,
       "location": "Morocco, Africa",
       "condition": "Association football stadium in Casablanca, Morocco",
-      "summary": "Mohammed V Stadium — Association football stadium in Casablanca, Morocco in Morocco.",
+      "summary": "Mohammed V Stadium — Association football stadium in Casablanca, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Mohammed_V",
       "notability": 59
     },
@@ -1807,7 +1831,7 @@
       "lng": -9.67,
       "location": "Morocco, Africa",
       "condition": "National park in Morocco",
-      "summary": "Souss-Massa National Park — National park in Morocco in Morocco.",
+      "summary": "Souss-Massa National Park — National park in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Souss-Massa_National_Park",
       "notability": 55
     },
@@ -1827,7 +1851,7 @@
       "lng": -7.632561,
       "location": "Morocco, Africa",
       "condition": "Mosque in Casablanca, Morocco",
-      "summary": "Hassan II Mosque — Mosque in Casablanca, Morocco in Morocco.",
+      "summary": "Hassan II Mosque — Mosque in Casablanca, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hassan_II_Mosque",
       "notability": 92
     },
@@ -1847,7 +1871,7 @@
       "lng": -6.517253,
       "location": "Morocco, Africa",
       "condition": "National park in Morocco",
-      "summary": "Iriqui National Park — National park in Morocco in Morocco.",
+      "summary": "Iriqui National Park — National park in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Iriqui_National_Park",
       "notability": 42
     },
@@ -1887,7 +1911,7 @@
       "lng": -7.642356,
       "location": "Morocco, Africa",
       "condition": "Museum for Jewish cultures in Casablanca, Morocco",
-      "summary": "Museum of Moroccan Judaism — Museum for Jewish cultures in Casablanca, Morocco in Morocco.",
+      "summary": "Museum of Moroccan Judaism — Museum for Jewish cultures in Casablanca, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_of_Moroccan_Judaism",
       "notability": 38
     },
@@ -1907,7 +1931,7 @@
       "lng": -9.540425,
       "location": "Morocco, Africa",
       "condition": "Football stadium in Agadir, Morocco, inaugurated in 2013",
-      "summary": "Adrar Stadium — Football stadium in Agadir, Morocco, inaugurated in 2013 in Morocco.",
+      "summary": "Adrar Stadium — Football stadium in Agadir, Morocco, inaugurated in 2013.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Adrar_Stadium",
       "notability": 56
     },
@@ -1927,7 +1951,7 @@
       "lng": -7.980556,
       "location": "Morocco, Africa",
       "condition": "Football stadium in Marrakesh, Morocco, inaugurated in 2011",
-      "summary": "Marrakesh Stadium — Football stadium in Marrakesh, Morocco, inaugurated in 2011 in Morocco.",
+      "summary": "Marrakesh Stadium — Football stadium in Marrakesh, Morocco, inaugurated in 2011.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Marrakesh_Stadium",
       "notability": 59
     },
@@ -1947,7 +1971,7 @@
       "lng": -5.130161,
       "location": "Morocco, Africa",
       "condition": "National park in the Moyen Atlas mountain range, Morocco",
-      "summary": "Ifrane National Park — National park in the Moyen Atlas mountain range, Morocco in Morocco.",
+      "summary": "Ifrane National Park — National park in the Moyen Atlas mountain range, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ifrane_National_Park",
       "notability": 44
     },
@@ -1967,7 +1991,7 @@
       "lng": -5.235231,
       "location": "Morocco, Africa",
       "condition": "National park in Morocco",
-      "summary": "Talassemtane National Park — National park in Morocco in Morocco.",
+      "summary": "Talassemtane National Park — National park in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Talassemtane_National_Park",
       "notability": 44
     },
@@ -1987,7 +2011,7 @@
       "lng": -12.37,
       "location": "Morocco, Africa",
       "condition": "National park in Morocco",
-      "summary": "Khenifiss National Park — National park in Morocco in Morocco.",
+      "summary": "Khenifiss National Park — National park in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Khenifiss_National_Park",
       "notability": 51
     },
@@ -2007,7 +2031,7 @@
       "lng": -4.968851,
       "location": "Morocco, Africa",
       "condition": "Football stadium in Fez, Morocco, inaugurated in 2007",
-      "summary": "Fez Stadium — Football stadium in Fez, Morocco, inaugurated in 2007 in Morocco.",
+      "summary": "Fez Stadium — Football stadium in Fez, Morocco, inaugurated in 2007.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fez_Stadium",
       "notability": 49
     },
@@ -2027,7 +2051,7 @@
       "lng": -5.858105,
       "location": "Morocco, Africa",
       "condition": "Football stadium in Tangier, Morocco",
-      "summary": "Tangier Grand Stadium — Football stadium in Tangier, Morocco in Morocco.",
+      "summary": "Tangier Grand Stadium — Football stadium in Tangier, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tangier_Grand_Stadium",
       "notability": 51
     },
@@ -2047,7 +2071,7 @@
       "lng": -6.824167,
       "location": "Morocco, Africa",
       "condition": "Football stadium in Rabat, Morocco",
-      "summary": "Moulay El Hassan Stadium — Football stadium in Rabat, Morocco in Morocco.",
+      "summary": "Moulay El Hassan Stadium — Football stadium in Rabat, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Moulay_El_Hassan_Stadium",
       "notability": 41
     },
@@ -2067,7 +2091,7 @@
       "lng": -6.889111,
       "location": "Morocco, Africa",
       "condition": "Football stadium in Rabat, Morocco",
-      "summary": "Prince Moulay Abdellah Stadium — Football stadium in Rabat, Morocco in Morocco.",
+      "summary": "Prince Moulay Abdellah Stadium — Football stadium in Rabat, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Prince_Moulay_Abdellah_Stadium",
       "notability": 54
     }

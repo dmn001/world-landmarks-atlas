@@ -79,7 +79,7 @@
       "lng": -77.520278,
       "location": "Peru, South America",
       "condition": "UNESCO World Heritage Site · Archaeological site in Peru",
-      "summary": "Caral — UNESCO World Heritage Site · Archaeological site in Peru in Peru.",
+      "summary": "Caral — UNESCO World Heritage Site · Archaeological site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Caral",
       "notability": 108
     },
@@ -100,13 +100,14 @@
       "lng": -77.178453,
       "location": "Peru, South America",
       "condition": "UNESCO World Heritage Site · Archaeological site in Peru",
-      "summary": "Chavin de Huantar — UNESCO World Heritage Site · Archaeological site in Peru in Peru.",
+      "summary": "Chavin de Huantar — UNESCO World Heritage Site · Archaeological site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chavín_de_Huántar",
       "notability": 101
     },
     {
       "id": "peru-chankillo",
       "name": "Chankillo",
+      "aliases": "Chanquillo",
       "built": -300,
       "yearDisplay": "300 BC",
       "ruinedYear": null,
@@ -141,13 +142,14 @@
       "lng": -75.135,
       "location": "Peru, South America",
       "condition": "UNESCO World Heritage Site · Large geoglyphs made in the soil of the Nazca Desert in Peru",
-      "summary": "Nazca Lines — UNESCO World Heritage Site · Large geoglyphs made in the soil of the Nazca Desert in Peru in Peru.",
+      "summary": "Nazca Lines — UNESCO World Heritage Site · Large geoglyphs made in the soil of the Nazca Desert in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nazca_lines",
       "notability": 137
     },
     {
       "id": "peru-piquillacta",
       "name": "Piquillacta",
+      "aliases": "Pikillaqta",
       "built": 500,
       "yearDisplay": "500",
       "ruinedYear": 1200,
@@ -161,7 +163,7 @@
       "lng": -71.714722,
       "location": "Peru, South America",
       "condition": "Cultural heritage site in Peru",
-      "summary": "Piquillacta — Cultural heritage site in Peru in Peru.",
+      "summary": "Piquillacta — Cultural heritage site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pikillaqta",
       "notability": 40
     },
@@ -181,7 +183,7 @@
       "lng": -79.8442,
       "location": "Peru, South America",
       "condition": "Cultural heritage site in Peru",
-      "summary": "Túcume — Cultural heritage site in Peru in Peru.",
+      "summary": "Túcume — Cultural heritage site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Túcume",
       "notability": 48
     },
@@ -202,7 +204,7 @@
       "lng": -79.075,
       "location": "Peru, South America",
       "condition": "UNESCO World Heritage Site · Archaeological site in Peru",
-      "summary": "Chan Chan — UNESCO World Heritage Site · Archaeological site in Peru in Peru.",
+      "summary": "Chan Chan — UNESCO World Heritage Site · Archaeological site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chan_Chan",
       "notability": 111
     },
@@ -243,7 +245,7 @@
       "lng": -71.978611,
       "location": "Peru, South America",
       "condition": "UNESCO World Heritage Site · Historic city of Peru, capital of the Department of Cusco",
-      "summary": "Cusco — UNESCO World Heritage Site · Historic city of Peru, capital of the Department of Cusco in Peru.",
+      "summary": "Cusco — UNESCO World Heritage Site · Historic city of Peru, capital of the Department of Cusco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cusco",
       "notability": 186
     },
@@ -264,7 +266,7 @@
       "lng": -72.545556,
       "location": "Peru, South America",
       "condition": "15th-century Inca citadel in the Peruvian Andes and UNESCO World Heritage Site",
-      "summary": "Machu Picchu — 15th-century Inca citadel in the Peruvian Andes and UNESCO World Heritage Site in Peru.",
+      "summary": "Machu Picchu — 15th-century Inca citadel in the Peruvian Andes and UNESCO World Heritage Site, Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Machu_Picchu",
       "notability": 205
     },
@@ -291,6 +293,7 @@
     {
       "id": "peru-cathedral-of-lima",
       "name": "Cathedral of Lima",
+      "aliases": "Metropolitan Cathedral of Lima",
       "built": 1535,
       "yearDisplay": "1535",
       "ruinedYear": null,
@@ -304,7 +307,7 @@
       "lng": -77.030036,
       "location": "Peru, South America",
       "condition": "16th century Roman Catholic cathedral in Lima, Peru",
-      "summary": "Cathedral of Lima — 16th century Roman Catholic cathedral in Lima, Peru in Peru.",
+      "summary": "Cathedral of Lima — 16th century Roman Catholic cathedral in Lima, Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Metropolitan_Cathedral_of_Lima",
       "notability": 54
     },
@@ -331,6 +334,7 @@
     {
       "id": "peru-vilcabamba",
       "name": "Vilcabamba",
+      "aliases": "Vilcabamba, Peru",
       "built": 1539,
       "yearDisplay": "1539",
       "ruinedYear": 1572,
@@ -352,6 +356,7 @@
     {
       "id": "peru-monastery-of-san-francisco",
       "name": "Monastery of San Francisco",
+      "aliases": "Basilica and Convent of San Francisco, Lima",
       "built": 1546,
       "yearDisplay": "1546",
       "ruinedYear": null,
@@ -365,13 +370,14 @@
       "lng": -77.027394,
       "location": "Peru, South America",
       "condition": "UNESCO World Heritage Site · Cultural heritage site in Peru",
-      "summary": "Monastery of San Francisco — UNESCO World Heritage Site · Cultural heritage site in Peru in Peru.",
+      "summary": "Monastery of San Francisco — UNESCO World Heritage Site · Cultural heritage site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_and_Convent_of_San_Francisco,_Lima",
       "notability": 64
     },
     {
       "id": "peru-basilica-and-convent-of-santo-domingo",
       "name": "Basilica and Convent of Santo Domingo",
+      "aliases": "Basilica and Convent of Santo Domingo, Lima",
       "built": 1550,
       "yearDisplay": "1550",
       "ruinedYear": null,
@@ -385,7 +391,7 @@
       "lng": -77.031928,
       "location": "Peru, South America",
       "condition": "Cultural heritage site in Peru",
-      "summary": "Basilica and Convent of Santo Domingo — Cultural heritage site in Peru in Peru.",
+      "summary": "Basilica and Convent of Santo Domingo — Cultural heritage site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_and_Convent_of_Santo_Domingo,_Lima",
       "notability": 40
     },
@@ -413,6 +419,7 @@
     {
       "id": "peru-santa-catalina-monastery",
       "name": "Santa Catalina Monastery",
+      "aliases": "Monastery of Santa Catalina de Siena, Arequipa",
       "built": 1579,
       "yearDisplay": "1579",
       "ruinedYear": null,
@@ -433,6 +440,7 @@
     {
       "id": "peru-st-peter-s-church",
       "name": "St. Peter's Church",
+      "aliases": "Basilica and Convent of San Pedro, Lima",
       "built": 1638,
       "yearDisplay": "1638",
       "ruinedYear": null,
@@ -446,7 +454,7 @@
       "lng": -77.029008,
       "location": "Peru, South America",
       "condition": "UNESCO World Heritage Site · Cultural heritage site in Peru",
-      "summary": "St. Peter's Church — UNESCO World Heritage Site · Cultural heritage site in Peru in Peru.",
+      "summary": "St. Peter's Church — UNESCO World Heritage Site · Cultural heritage site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_and_Convent_of_San_Pedro,_Lima",
       "notability": 55
     },
@@ -466,7 +474,7 @@
       "lng": -77.0233,
       "location": "Peru, South America",
       "condition": "UNESCO World Heritage Site · Cultural heritage site in Peru",
-      "summary": "Plaza de toros de Acho — UNESCO World Heritage Site · Cultural heritage site in Peru in Peru.",
+      "summary": "Plaza de toros de Acho — UNESCO World Heritage Site · Cultural heritage site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Plaza_de_toros_de_Acho",
       "notability": 59
     },
@@ -506,7 +514,7 @@
       "lng": -77.741,
       "location": "Peru, South America",
       "condition": "Cultural heritage site in Peru",
-      "summary": "Aspero — Cultural heritage site in Peru in Peru.",
+      "summary": "Aspero — Cultural heritage site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aspero",
       "notability": 44
     },
@@ -526,7 +534,7 @@
       "lng": -71.5364,
       "location": "Peru, South America",
       "condition": "Church in Arequipa, province of Arequipa, Peru",
-      "summary": "Basilica Cathedral of Arequipa — Church in Arequipa, province of Arequipa, Peru in Peru.",
+      "summary": "Basilica Cathedral of Arequipa — Church in Arequipa, province of Arequipa, Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_Cathedral_of_Arequipa",
       "notability": 39
     },
@@ -567,7 +575,7 @@
       "lng": -71.97688,
       "location": "Peru, South America",
       "condition": "UNESCO World Heritage Site · Cultural heritage site in Peru",
-      "summary": "Casa Concha — UNESCO World Heritage Site · Cultural heritage site in Peru in Peru.",
+      "summary": "Casa Concha — UNESCO World Heritage Site · Cultural heritage site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Casa_Concha",
       "notability": 45
     },
@@ -587,7 +595,7 @@
       "lng": -78.256667,
       "location": "Peru, South America",
       "condition": "Cultural heritage site in Peru",
-      "summary": "Cerro Sechín — Cultural heritage site in Peru in Peru.",
+      "summary": "Cerro Sechín — Cultural heritage site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cerro_Sechín",
       "notability": 41
     },
@@ -607,7 +615,7 @@
       "lng": -74.9263,
       "location": "Peru, South America",
       "condition": "Cultural heritage site in Peru",
-      "summary": "Chauchilla Cemetery — Cultural heritage site in Peru in Peru.",
+      "summary": "Chauchilla Cemetery — Cultural heritage site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chauchilla_Cemetery",
       "notability": 43
     },
@@ -648,13 +656,14 @@
       "lng": -79.305486,
       "location": "Peru, South America",
       "condition": "Archaeological complex near Trujillo, Peru",
-      "summary": "El Brujo — Archaeological complex near Trujillo, Peru in Peru.",
+      "summary": "El Brujo — Archaeological complex near Trujillo, Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Brujo",
       "notability": 38
     },
     {
       "id": "peru-el-para-so",
       "name": "El Paraíso",
+      "aliases": "El Paraíso, Peru",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -668,13 +677,14 @@
       "lng": -77.11838,
       "location": "Peru, South America",
       "condition": "Cultural heritage site in Peru",
-      "summary": "El Paraíso — Cultural heritage site in Peru in Peru.",
+      "summary": "El Paraíso — Cultural heritage site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Paraíso,_Peru",
       "notability": 40
     },
     {
       "id": "peru-garcilaso-de-la-vega-s-house",
       "name": "Garcilaso de la Vega's House",
+      "aliases": "Casa de Garcilaso de la Vega",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -689,7 +699,7 @@
       "lng": -71.980313,
       "location": "Peru, South America",
       "condition": "UNESCO World Heritage Site · Cultural heritage site in Peru",
-      "summary": "Garcilaso de la Vega's House — UNESCO World Heritage Site · Cultural heritage site in Peru in Peru.",
+      "summary": "Garcilaso de la Vega's House — UNESCO World Heritage Site · Cultural heritage site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Casa_de_Garcilaso_de_la_Vega",
       "notability": 40
     },
@@ -709,7 +719,7 @@
       "lng": -77.17,
       "location": "Peru, South America",
       "condition": "Archaeological site in Peru",
-      "summary": "Gran Pajáten — Archaeological site in Peru in Peru.",
+      "summary": "Gran Pajáten — Archaeological site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gran_Pajatén",
       "notability": 38
     },
@@ -750,7 +760,7 @@
       "lng": -71.533333,
       "location": "Peru, South America",
       "condition": "World Heritage Site in Peru",
-      "summary": "Historic Centre of Arequipa — World Heritage Site in Peru in Peru.",
+      "summary": "Historic Centre of Arequipa — World Heritage Site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Centre_of_Arequipa",
       "notability": 57
     },
@@ -771,7 +781,7 @@
       "lng": -77.043056,
       "location": "Peru, South America",
       "condition": "UNESCO World Heritage Site · Urban core of the city of Lima, Peru",
-      "summary": "Historic Centre of Lima — UNESCO World Heritage Site · Urban core of the city of Lima, Peru in Peru.",
+      "summary": "Historic Centre of Lima — UNESCO World Heritage Site · Urban core of the city of Lima, Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Centre_of_Lima",
       "notability": 70
     },
@@ -791,7 +801,7 @@
       "lng": -71.978056,
       "location": "Peru, South America",
       "condition": "World Heritage Site in Peru",
-      "summary": "Historic centre of Cusco — World Heritage Site in Peru in Peru.",
+      "summary": "Historic centre of Cusco — World Heritage Site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Centre_of_Cusco",
       "notability": 53
     },
@@ -852,7 +862,7 @@
       "lng": -78.991389,
       "location": "Peru, South America",
       "condition": "Archaeological site in Peru",
-      "summary": "Huaca de la Luna — Archaeological site in Peru in Peru.",
+      "summary": "Huaca de la Luna — Archaeological site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Huaca_de_la_Luna",
       "notability": 44
     },
@@ -893,7 +903,7 @@
       "lng": -72.2633,
       "location": "Peru, South America",
       "condition": "Ancient trail in Peru",
-      "summary": "Inca Trail to Machu Picchu — Ancient trail in Peru in Peru.",
+      "summary": "Inca Trail to Machu Picchu — Ancient trail in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Inca_Trail_to_Machu_Picchu",
       "notability": 50
     },
@@ -913,7 +923,7 @@
       "lng": -76.279444,
       "location": "Peru, South America",
       "condition": "Archaeological site near the town of Huánuco, Peru",
-      "summary": "Kotosh — Archaeological site near the town of Huánuco, Peru in Peru.",
+      "summary": "Kotosh — Archaeological site near the town of Huánuco, Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kotosh",
       "notability": 43
     },
@@ -953,13 +963,14 @@
       "lng": -72.196442,
       "location": "Peru, South America",
       "condition": "Archaeological site in Peru, Place of the Incas",
-      "summary": "Moray — Archaeological site in Peru, Place of the Incas in Peru.",
+      "summary": "Moray — Archaeological site in Peru, Place of the Incas.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Moray_(Inca_ruin)",
       "notability": 53
     },
     {
       "id": "peru-national-stadium-of-peru",
       "name": "National Stadium of Peru",
+      "aliases": "Estadio Nacional (Lima)",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -973,7 +984,7 @@
       "lng": -77.033722,
       "location": "Peru, South America",
       "condition": "Sports stadium in Lima, Peru",
-      "summary": "National Stadium of Peru — Sports stadium in Lima, Peru in Peru.",
+      "summary": "National Stadium of Peru — Sports stadium in Lima, Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Nacional_(Lima)",
       "notability": 51
     },
@@ -993,13 +1004,14 @@
       "lng": -76.90619,
       "location": "Peru, South America",
       "condition": "Archaeological site in Peru",
-      "summary": "Pachacámac — Archaeological site in Peru in Peru.",
+      "summary": "Pachacámac — Archaeological site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pachacamac",
       "notability": 61
     },
     {
       "id": "peru-patallaqta",
       "name": "Patallaqta",
+      "aliases": "Patallacta",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1014,7 +1026,7 @@
       "lng": -72.424788,
       "location": "Peru, South America",
       "condition": "Archaeological site in Peru",
-      "summary": "Patallaqta — Archaeological site in Peru in Peru.",
+      "summary": "Patallaqta — Archaeological site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Patallacta",
       "notability": 43
     },
@@ -1034,7 +1046,7 @@
       "lng": -71.961807,
       "location": "Peru, South America",
       "condition": "Cultural heritage site in Peru",
-      "summary": "Puka Pukara — Cultural heritage site in Peru in Peru.",
+      "summary": "Puka Pukara — Cultural heritage site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Puka_Pukara",
       "notability": 47
     },
@@ -1054,13 +1066,14 @@
       "lng": -74.9436,
       "location": "Peru, South America",
       "condition": "Cultural heritage site in Peru",
-      "summary": "Puquios — Cultural heritage site in Peru in Peru.",
+      "summary": "Puquios — Cultural heritage site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Puquios",
       "notability": 47
     },
     {
       "id": "peru-q-inqu",
       "name": "Q'inqu",
+      "aliases": "Qenko",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1081,6 +1094,7 @@
     {
       "id": "peru-saqsaywaman",
       "name": "Saqsaywaman",
+      "aliases": "Sacsayhuamán",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1102,6 +1116,7 @@
     {
       "id": "peru-sarcophagi-of-karaj-a",
       "name": "Sarcophagi of Karajía",
+      "aliases": "Sarcophagi of Carajía",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1115,7 +1130,7 @@
       "lng": -78.021361,
       "location": "Peru, South America",
       "condition": "Cultural heritage site in Peru",
-      "summary": "Sarcophagi of Karajía — Cultural heritage site in Peru in Peru.",
+      "summary": "Sarcophagi of Karajía — Cultural heritage site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarcophagi_of_Carajía",
       "notability": 46
     },
@@ -1135,7 +1150,7 @@
       "lng": -72.802778,
       "location": "Peru, South America",
       "condition": "Cultural heritage site in Peru",
-      "summary": "Sayhuite — Cultural heritage site in Peru in Peru.",
+      "summary": "Sayhuite — Cultural heritage site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sayhuite",
       "notability": 42
     },
@@ -1155,13 +1170,14 @@
       "lng": -70.158333,
       "location": "Peru, South America",
       "condition": "Cultural heritage site in Peru",
-      "summary": "Sillustani — Cultural heritage site in Peru in Peru.",
+      "summary": "Sillustani — Cultural heritage site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sillustani",
       "notability": 45
     },
     {
       "id": "peru-st-mary-s-cathedral",
       "name": "St. Mary's Cathedral",
+      "aliases": "St. Mary's Cathedral, Chiclayo",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1175,7 +1191,7 @@
       "lng": -79.837641,
       "location": "Peru, South America",
       "condition": "Cathedral in Chiclayo, Peru, serving as the seat of the Roman Catholic Diocese of Chiclayo",
-      "summary": "St. Mary's Cathedral — Cathedral in Chiclayo, Peru, serving as the seat of the Roman Catholic Diocese of Chiclayo in Peru.",
+      "summary": "St. Mary's Cathedral — Cathedral in Chiclayo, Peru, serving as the seat of the Roman Catholic Diocese of Chiclayo.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Mary's_Cathedral,_Chiclayo",
       "notability": 46
     },
@@ -1195,7 +1211,7 @@
       "lng": -71.964722,
       "location": "Peru, South America",
       "condition": "Archaeological site in Peru",
-      "summary": "Tambomachay — Archaeological site in Peru in Peru.",
+      "summary": "Tambomachay — Archaeological site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tambomachay",
       "notability": 47
     },
@@ -1215,7 +1231,7 @@
       "lng": -71.783056,
       "location": "Peru, South America",
       "condition": "Cultural heritage site in Peru",
-      "summary": "Tipón — Cultural heritage site in Peru in Peru.",
+      "summary": "Tipón — Cultural heritage site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tipón",
       "notability": 44
     },
@@ -1256,7 +1272,7 @@
       "lng": -72.536389,
       "location": "Peru, South America",
       "condition": "Cultural heritage site in Peru",
-      "summary": "Wiñay Wayna — Cultural heritage site in Peru in Peru.",
+      "summary": "Wiñay Wayna — Cultural heritage site in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wiñay_Wayna",
       "notability": 43
     },
@@ -1276,7 +1292,7 @@
       "lng": -77.070862,
       "location": "Peru, South America",
       "condition": "Archaeological museum in Lima, Peru",
-      "summary": "Larco Museum — Archaeological museum in Lima, Peru in Peru.",
+      "summary": "Larco Museum — Archaeological museum in Lima, Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Larco_Museum",
       "notability": 47
     },
@@ -1296,7 +1312,7 @@
       "lng": -77.653333,
       "location": "Peru, South America",
       "condition": "Mountain in Peru",
-      "summary": "Alpamayo — Mountain in Peru in Peru.",
+      "summary": "Alpamayo — Mountain in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Alpamayo",
       "notability": 62
     },
@@ -1336,7 +1352,7 @@
       "lng": -77.633333,
       "location": "Peru, South America",
       "condition": "Mountain in the Peruvian Andes",
-      "summary": "Artesonraju — Mountain in the Peruvian Andes in Peru.",
+      "summary": "Artesonraju — Mountain in the Peruvian Andes, Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Artesonraju",
       "notability": 54
     },
@@ -1356,7 +1372,7 @@
       "lng": -71.231111,
       "location": "Peru, South America",
       "condition": "Mountain in Peru",
-      "summary": "Ausangate — Mountain in Peru in Peru.",
+      "summary": "Ausangate — Mountain in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ausangate",
       "notability": 55
     },
@@ -1376,7 +1392,7 @@
       "lng": -71.531667,
       "location": "Peru, South America",
       "condition": "Volcano in Peru",
-      "summary": "Chachani — Volcano in Peru in Peru.",
+      "summary": "Chachani — Volcano in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chachani",
       "notability": 48
     },
@@ -1396,7 +1412,7 @@
       "lng": -77.614975,
       "location": "Peru, South America",
       "condition": "Mountain in Peru",
-      "summary": "Chacraraju — Mountain in Peru in Peru.",
+      "summary": "Chacraraju — Mountain in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chacraraju",
       "notability": 43
     },
@@ -1416,7 +1432,7 @@
       "lng": -77.573889,
       "location": "Peru, South America",
       "condition": "Mountain in Peru",
-      "summary": "Chopicalqui — Mountain in Peru in Peru.",
+      "summary": "Chopicalqui — Mountain in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chopicalqui",
       "notability": 40
     },
@@ -1456,7 +1472,7 @@
       "lng": -78.5,
       "location": "Peru, South America",
       "condition": "Mountain range in South America",
-      "summary": "Cordillera del Cóndor — Mountain range in South America in Peru.",
+      "summary": "Cordillera del Cóndor — Mountain range in South America, Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cordillera_del_Cóndor",
       "notability": 39
     },
@@ -1476,7 +1492,7 @@
       "lng": -72.657222,
       "location": "Peru, South America",
       "condition": "Volcano in Peru",
-      "summary": "Coropuna — Volcano in Peru in Peru.",
+      "summary": "Coropuna — Volcano in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Coropuna",
       "notability": 58
     },
@@ -1496,7 +1512,7 @@
       "lng": -77.887222,
       "location": "Peru, South America",
       "condition": "Waterfall in Peru",
-      "summary": "Gocta Cataracts — Waterfall in Peru in Peru.",
+      "summary": "Gocta Cataracts — Waterfall in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gocta_Cataracts",
       "notability": 54
     },
@@ -1516,7 +1532,7 @@
       "lng": -71.860556,
       "location": "Peru, South America",
       "condition": "Volcano in Peru",
-      "summary": "Hualca Hualca — Volcano in Peru in Peru.",
+      "summary": "Hualca Hualca — Volcano in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hualca_Hualca",
       "notability": 38
     },
@@ -1536,7 +1552,7 @@
       "lng": -77.665556,
       "location": "Peru, South America",
       "condition": "Mountain in Peru",
-      "summary": "Huandoy — Mountain in Peru in Peru.",
+      "summary": "Huandoy — Mountain in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Huandoy",
       "notability": 47
     },
@@ -1576,7 +1592,7 @@
       "lng": -72.547222,
       "location": "Peru, South America",
       "condition": "Mountain in Peru",
-      "summary": "Huayna Picchu — Mountain in Peru in Peru.",
+      "summary": "Huayna Picchu — Mountain in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Huayna_Picchu",
       "notability": 65
     },
@@ -1596,7 +1612,7 @@
       "lng": -70.849722,
       "location": "Peru, South America",
       "condition": "Volcano in Peru",
-      "summary": "Huaynaputina — Volcano in Peru in Peru.",
+      "summary": "Huaynaputina — Volcano in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Huaynaputina",
       "notability": 69
     },
@@ -1636,7 +1652,7 @@
       "lng": -76.1075,
       "location": "Peru, South America",
       "condition": "Lake in Peru",
-      "summary": "Lake Junín — Lake in Peru in Peru.",
+      "summary": "Lake Junín — Lake in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Junin",
       "notability": 55
     },
@@ -1656,7 +1672,7 @@
       "lng": -71.410556,
       "location": "Peru, South America",
       "condition": "Stratovolcano in Peru",
-      "summary": "Misti — Stratovolcano in Peru in Peru.",
+      "summary": "Misti — Stratovolcano in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Misti",
       "notability": 68
     },
@@ -1676,7 +1692,7 @@
       "lng": -71.690833,
       "location": "Peru, South America",
       "condition": "Mountain peak of volcanic origin in the Chila mountain range in the Andes of Peru",
-      "summary": "Nevado Mismi — Mountain peak of volcanic origin in the Chila mountain range in the Andes of Peru in Peru.",
+      "summary": "Nevado Mismi — Mountain peak of volcanic origin in the Chila mountain range in the Andes of Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mismi",
       "notability": 56
     },
@@ -1696,7 +1712,7 @@
       "lng": -71.240389,
       "location": "Peru, South America",
       "condition": "Volcano in Peru",
-      "summary": "Pichu Pichu — Volcano in Peru in Peru.",
+      "summary": "Pichu Pichu — Volcano in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pichu_Pichu",
       "notability": 46
     },
@@ -1716,7 +1732,7 @@
       "lng": -77.631139,
       "location": "Peru, South America",
       "condition": "Mountain in Peru",
-      "summary": "Pisco — Mountain in Peru in Peru.",
+      "summary": "Pisco — Mountain in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pisco_(mountain)",
       "notability": 41
     },
@@ -1796,7 +1812,7 @@
       "lng": -73.449361,
       "location": "Peru, South America",
       "condition": "Volcano in Peru",
-      "summary": "Sara Sara — Volcano in Peru in Peru.",
+      "summary": "Sara Sara — Volcano in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sara_Sara",
       "notability": 39
     },
@@ -1836,7 +1852,7 @@
       "lng": -70.5997,
       "location": "Peru, South America",
       "condition": "Volcano in Peru",
-      "summary": "Ticsani — Volcano in Peru in Peru.",
+      "summary": "Ticsani — Volcano in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ticsani",
       "notability": 41
     },
@@ -1856,7 +1872,7 @@
       "lng": -73.648056,
       "location": "Peru, South America",
       "condition": "Waterfall in Junin, Peru; third tallest waterfall in the world",
-      "summary": "Tres Hermanas Falls — Waterfall in Junin, Peru; third tallest waterfall in the world in Peru.",
+      "summary": "Tres Hermanas Falls — Waterfall in Junin, Peru; third tallest waterfall in the world.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tres_Hermanas_Falls",
       "notability": 39
     },
@@ -1876,7 +1892,7 @@
       "lng": -70.371667,
       "location": "Peru, South America",
       "condition": "Volcano in Peru",
-      "summary": "Tutupaca — Volcano in Peru in Peru.",
+      "summary": "Tutupaca — Volcano in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tutupaca",
       "notability": 42
     },
@@ -1896,7 +1912,7 @@
       "lng": -70.902222,
       "location": "Peru, South America",
       "condition": "Volcano in Peru",
-      "summary": "Ubinas — Volcano in Peru in Peru.",
+      "summary": "Ubinas — Volcano in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ubinas",
       "notability": 52
     },
@@ -1916,7 +1932,7 @@
       "lng": -71.30296,
       "location": "Peru, South America",
       "condition": "Rainbow mountain of Peru, touristic venue",
-      "summary": "Vinicunca — Rainbow mountain of Peru, touristic venue in Peru.",
+      "summary": "Vinicunca — Rainbow mountain of Peru, touristic venue.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vinicunca",
       "notability": 66
     },
@@ -1956,7 +1972,7 @@
       "lng": -77.9012,
       "location": "Peru, South America",
       "condition": "Waterfall in Amazonas, Peru",
-      "summary": "Yumbilla Falls — Waterfall in Amazonas, Peru in Peru.",
+      "summary": "Yumbilla Falls — Waterfall in Amazonas, Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Yumbilla_Falls",
       "notability": 42
     },
@@ -1997,7 +2013,7 @@
       "lng": -71.66,
       "location": "Peru, South America",
       "condition": "World Heritage Site and national park in Peru",
-      "summary": "Manu National Park — World Heritage Site and national park in Peru in Peru.",
+      "summary": "Manu National Park — World Heritage Site and national park in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Manu_National_Park",
       "notability": 101
     },
@@ -2018,13 +2034,14 @@
       "lng": -77.4,
       "location": "Peru, South America",
       "condition": "World Heritage Site and national park in Peru",
-      "summary": "Huascarán National Park — World Heritage Site and national park in Peru in Peru.",
+      "summary": "Huascarán National Park — World Heritage Site and national park in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Huascarán_National_Park",
       "notability": 94
     },
     {
       "id": "peru-paracas-national-reservation",
       "name": "Paracas National Reservation",
+      "aliases": "Paracas National Reserve",
       "built": 1975,
       "yearDisplay": "1975",
       "ruinedYear": null,
@@ -2038,7 +2055,7 @@
       "lng": -76.2,
       "location": "Peru, South America",
       "condition": "Natural reserve in Peru",
-      "summary": "Paracas National Reservation — Natural reserve in Peru in Peru.",
+      "summary": "Paracas National Reservation — Natural reserve in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Paracas_National_Reserve",
       "notability": 50
     },
@@ -2058,7 +2075,7 @@
       "lng": -72.583333,
       "location": "Peru, South America",
       "condition": "UNESCO World Heritage Site in Latin America and the Caribbean",
-      "summary": "Historic Sanctuary of Machu Picchu — UNESCO World Heritage Site in Latin America and the Caribbean in Peru.",
+      "summary": "Historic Sanctuary of Machu Picchu — UNESCO World Heritage Site in Latin America and the Caribbean, Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Sanctuary_of_Machu_Picchu",
       "notability": 65
     },
@@ -2079,7 +2096,7 @@
       "lng": -77.25,
       "location": "Peru, South America",
       "condition": "World Heritage Site and national park in Peru",
-      "summary": "Río Abiseo National Park — World Heritage Site and national park in Peru in Peru.",
+      "summary": "Río Abiseo National Park — World Heritage Site and national park in Peru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rio_Abiseo_National_Park",
       "notability": 85
     }

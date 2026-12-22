@@ -1,6 +1,6 @@
 """
 Build unified 3D World Landmarks Atlas datasets in ./data/:
-  1. World (all sovereign countries across 6 continents, Natural Earth 50m + Wikidata/UNESCO)
+  1. World (all sovereign countries across 6 continents, Natural Earth 10m + Wikidata/UNESCO)
   2. United States (50 states + DC, PublicaMundi GeoJSON + Wikidata US landmarks)
   3. United Kingdom (93 counties + landmarks from optional UK_DATA_SRC)
   4. Las Vegas Strip (resorts & landmarks from optional VEGAS_DATA_SRC)
@@ -15,6 +15,8 @@ import urllib.parse
 import urllib.request
 from collections import defaultdict
 from pathlib import Path
+
+from build_world_borders import round_geometry
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
@@ -794,7 +796,7 @@ def build_world():
     reg_dir = world_dir / "regions"
     reg_dir.mkdir(parents=True, exist_ok=True)
 
-    raw = http_get_json("https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson")
+    raw = http_get_json("https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_0_countries.geojson")
     valid_conts = {"Europe", "Asia", "Africa", "North America", "South America", "Oceania"}
 
     countries = []
@@ -826,7 +828,7 @@ def build_world():
             "continent": cont,
             "bbox": bbox,
             "camera": cam,
-            "geometry": geom,
+            "geometry": round_geometry(f["geometry"]),
         })
     countries.sort(key=lambda c: c["name"])
     print(f"Prepared {len(countries)} world countries/territories.", flush=True)

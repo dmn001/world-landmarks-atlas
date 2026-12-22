@@ -100,7 +100,7 @@
       "lng": 19.935417,
       "location": "Poland, Europe",
       "condition": "Cathedral in Kraków, Poland",
-      "summary": "Wawel Cathedral — Cathedral in Kraków, Poland in Poland.",
+      "summary": "Wawel Cathedral — Cathedral in Kraków, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wawel_Cathedral",
       "notability": 85
     },
@@ -120,7 +120,7 @@
       "lng": 17.046581,
       "location": "Poland, Europe",
       "condition": "Historic catholic church in Poland",
-      "summary": "Wrocław Cathedral — Historic catholic church in Poland in Poland.",
+      "summary": "Wrocław Cathedral — Historic catholic church in Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wrocław_Cathedral",
       "notability": 54
     },
@@ -140,7 +140,7 @@
       "lng": 20.4175,
       "location": "Poland, Europe",
       "condition": "Salt mine (Bochnia, Poland)",
-      "summary": "Bochnia Salt Mine — Salt mine (Bochnia, Poland) in Poland.",
+      "summary": "Bochnia Salt Mine — Salt mine (Bochnia, Poland).",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bochnia_Salt_Mine",
       "notability": 68
     },
@@ -161,7 +161,7 @@
       "lng": 19.027778,
       "location": "Poland, Europe",
       "condition": "UNESCO World Heritage Site · Castle built in Prussia (now Poland) by the Teutonic Knights",
-      "summary": "Malbork Castle — UNESCO World Heritage Site · Castle built in Prussia (now Poland) by the Teutonic Knights in Poland.",
+      "summary": "Malbork Castle — UNESCO World Heritage Site · Castle built in Prussia (now Poland) by the Teutonic Knights.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Malbork_Castle",
       "notability": 124
     },
@@ -182,7 +182,7 @@
       "lng": 16.291667,
       "location": "Poland, Europe",
       "condition": "Castle in Poland",
-      "summary": "Książ Castle and park complex — Castle in Poland in Poland.",
+      "summary": "Książ Castle and park complex — Castle in Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Książ_Castle",
       "notability": 73
     },
@@ -203,13 +203,14 @@
       "lng": 20.055655,
       "location": "Poland, Europe",
       "condition": "Salt mine (Wieliczka, Poland)",
-      "summary": "Wieliczka Salt Mine — Salt mine (Wieliczka, Poland) in Poland.",
+      "summary": "Wieliczka Salt Mine — Salt mine (Wieliczka, Poland).",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wieliczka_Salt_Mine",
       "notability": 94
     },
     {
       "id": "poland-st-mary-s-basilica-in-gda-sk",
       "name": "St. Mary's Basilica in Gdańsk",
+      "aliases": "St. Mary's Church, Gdańsk",
       "built": 1343,
       "yearDisplay": "1343",
       "ruinedYear": null,
@@ -223,7 +224,7 @@
       "lng": 18.653497,
       "location": "Poland, Europe",
       "condition": "Church building in Gdańsk, Poland",
-      "summary": "St. Mary's Basilica in Gdańsk — Church building in Gdańsk, Poland in Poland.",
+      "summary": "St. Mary's Basilica in Gdańsk — Church building in Gdańsk, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Mary's_Church,_Gdańsk",
       "notability": 67
     },
@@ -244,13 +245,14 @@
       "lng": 19.097222,
       "location": "Poland, Europe",
       "condition": "Historic Catholic shrine and pilgrimage site in Częstochowa, Poland",
-      "summary": "Jasna Góra Monastery — Historic Catholic shrine and pilgrimage site in Częstochowa, Poland in Poland.",
+      "summary": "Jasna Góra Monastery — Historic Catholic shrine and pilgrimage site in Częstochowa, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jasna_Góra_Monastery",
       "notability": 73
     },
     {
       "id": "poland-st-mary-s-basilica-in-krak-w",
       "name": "St. Mary's Basilica in Kraków",
+      "aliases": "Basilica of the Assumption of the Blessed Virgin Mary, Kraków",
       "built": 1400,
       "yearDisplay": "1400",
       "ruinedYear": null,
@@ -265,13 +267,14 @@
       "lng": 19.939167,
       "location": "Poland, Europe",
       "condition": "Church (Kraków, Poland)",
-      "summary": "St. Mary's Basilica in Kraków — Church (Kraków, Poland) in Poland.",
+      "summary": "St. Mary's Basilica in Kraków — Church (Kraków, Poland).",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_the_Assumption_of_the_Blessed_Virgin_Mary,_Kraków",
       "notability": 73
     },
     {
       "id": "poland-r-dmie-cie",
       "name": "Śródmieście",
+      "aliases": "Downtown, Gdynia",
       "built": 1400,
       "yearDisplay": "1400",
       "ruinedYear": null,
@@ -285,7 +288,7 @@
       "lng": 18.53891,
       "location": "Poland, Europe",
       "condition": "UNESCO World Heritage Site · Centre of Gdynia, Poland",
-      "summary": "Śródmieście — UNESCO World Heritage Site · Centre of Gdynia, Poland in Poland.",
+      "summary": "Śródmieście — UNESCO World Heritage Site · Centre of Gdynia, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Downtown,_Gdynia",
       "notability": 60
     },
@@ -312,6 +315,7 @@
     {
       "id": "poland-old-city-of-zamo",
       "name": "Old City of Zamość",
+      "aliases": "Old City (Zamość)",
       "built": 1580,
       "yearDisplay": "1580",
       "ruinedYear": null,
@@ -325,13 +329,14 @@
       "lng": 23.258611,
       "location": "Poland, Europe",
       "condition": "World Heritage site in Poland",
-      "summary": "Old City of Zamość — World Heritage site in Poland in Poland.",
+      "summary": "Old City of Zamość — World Heritage site in Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_City_(Zamość)",
       "notability": 67
     },
     {
       "id": "poland-royal-castle-in-warsaw",
       "name": "Royal Castle in Warsaw",
+      "aliases": "Royal Castle, Warsaw",
       "built": 1598,
       "yearDisplay": "1598",
       "ruinedYear": null,
@@ -346,13 +351,14 @@
       "lng": 21.014167,
       "location": "Poland, Europe",
       "condition": "Castle residency in Warsaw, Poland",
-      "summary": "Royal Castle in Warsaw — Castle residency in Warsaw, Poland in Poland.",
+      "summary": "Royal Castle in Warsaw — Castle residency in Warsaw, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Castle,_Warsaw",
       "notability": 82
     },
     {
       "id": "poland-presidential-palace",
       "name": "Presidential Palace",
+      "aliases": "Presidential Palace, Warsaw",
       "built": 1643,
       "yearDisplay": "1643",
       "ruinedYear": null,
@@ -366,7 +372,7 @@
       "lng": 21.015833,
       "location": "Poland, Europe",
       "condition": "Palace in Warsaw and official residence of the President of the Republic of Poland",
-      "summary": "Presidential Palace — Palace in Warsaw and official residence of the President of the Republic of Poland in Poland.",
+      "summary": "Presidential Palace — Palace in Warsaw and official residence of the President of the Republic of Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Presidential_Palace,_Warsaw",
       "notability": 61
     },
@@ -386,7 +392,7 @@
       "lng": 21.027778,
       "location": "Poland, Europe",
       "condition": "Palace in Warsaw and official residence of the President of the Republic of Poland",
-      "summary": "Belweder — Palace in Warsaw and official residence of the President of the Republic of Poland in Poland.",
+      "summary": "Belweder — Palace in Warsaw and official residence of the President of the Republic of Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Belweder",
       "notability": 59
     },
@@ -414,6 +420,7 @@
     {
       "id": "poland-azienki-palace",
       "name": "Łazienki Palace",
+      "aliases": "Palace on the Isle",
       "built": 1689,
       "yearDisplay": "1689",
       "ruinedYear": null,
@@ -428,13 +435,14 @@
       "lng": 21.03582,
       "location": "Poland, Europe",
       "condition": "Palace in Warszaw, Poland",
-      "summary": "Łazienki Palace — Palace in Warszaw, Poland in Poland.",
+      "summary": "Łazienki Palace — Palace in Warszaw, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_on_the_Isle",
       "notability": 60
     },
     {
       "id": "poland-holy-cross-church",
       "name": "Holy Cross Church",
+      "aliases": "Holy Cross Church, Warsaw",
       "built": 1757,
       "yearDisplay": "1757",
       "ruinedYear": null,
@@ -448,7 +456,7 @@
       "lng": 21.016667,
       "location": "Poland, Europe",
       "condition": "Roman Catholic church in Warsaw, Poland",
-      "summary": "Holy Cross Church — Roman Catholic church in Warsaw, Poland in Poland.",
+      "summary": "Holy Cross Church — Roman Catholic church in Warsaw, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Cross_Church,_Warsaw",
       "notability": 56
     },
@@ -468,7 +476,7 @@
       "lng": 20.972778,
       "location": "Poland, Europe",
       "condition": "Cemetery located in the Wola district, western part of Warsaw, Poland",
-      "summary": "Powązki Cemetery — Cemetery located in the Wola district, western part of Warsaw, Poland in Poland.",
+      "summary": "Powązki Cemetery — Cemetery located in the Wola district, western part of Warsaw, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Powązki_Cemetery",
       "notability": 56
     },
@@ -489,7 +497,7 @@
       "lng": 19.939967,
       "location": "Poland, Europe",
       "condition": "Art museum in Kraków, Poland",
-      "summary": "Czartoryski Museum — Art museum in Kraków, Poland in Poland.",
+      "summary": "Czartoryski Museum — Art museum in Kraków, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Czartoryski_Museum",
       "notability": 66
     },
@@ -509,13 +517,14 @@
       "lng": 20.681944,
       "location": "Poland, Europe",
       "condition": "Fortress in Poland",
-      "summary": "Modlin Fortress — Fortress in Poland in Poland.",
+      "summary": "Modlin Fortress — Fortress in Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Modlin_Fortress",
       "notability": 52
     },
     {
       "id": "poland-grand-theatre",
       "name": "Grand Theatre",
+      "aliases": "Grand Theatre, Warsaw",
       "built": 1833,
       "yearDisplay": "1833",
       "ruinedYear": null,
@@ -529,7 +538,7 @@
       "lng": 21.011,
       "location": "Poland, Europe",
       "condition": "Opera company in Warsaw, Poland",
-      "summary": "Grand Theatre — Opera company in Warsaw, Poland in Poland.",
+      "summary": "Grand Theatre — Opera company in Warsaw, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Theatre,_Warsaw",
       "notability": 64
     },
@@ -549,7 +558,7 @@
       "lng": 22.966667,
       "location": "Poland, Europe",
       "condition": "Canal in Poland and Belarus",
-      "summary": "Augustów Canal — Canal in Poland and Belarus in Poland.",
+      "summary": "Augustów Canal — Canal in Poland and Belarus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Augustów_Canal",
       "notability": 61
     },
@@ -589,13 +598,14 @@
       "lng": 23.4575,
       "location": "Poland, Europe",
       "condition": "Nazi German death camp in occupied Poland",
-      "summary": "Belzec extermination camp — Nazi German death camp in occupied Poland in Poland.",
+      "summary": "Belzec extermination camp — Nazi German death camp in occupied Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Belzec_extermination_camp",
       "notability": 85
     },
     {
       "id": "poland-bia-ystok-city-stadium",
       "name": "Białystok City Stadium",
+      "aliases": "Stadion Miejski (Białystok)",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -609,7 +619,7 @@
       "lng": 23.148889,
       "location": "Poland, Europe",
       "condition": "Football stadium in Białystok, Poland",
-      "summary": "Białystok City Stadium — Football stadium in Białystok, Poland in Poland.",
+      "summary": "Białystok City Stadium — Football stadium in Białystok, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadion_Miejski_(Białystok)",
       "notability": 53
     },
@@ -649,13 +659,14 @@
       "lng": 19.493056,
       "location": "Poland, Europe",
       "condition": "Castle in the Lesser Poland part of the Silesian Voivodeship, Poland",
-      "summary": "Bobolice Castle — Castle in the Lesser Poland part of the Silesian Voivodeship, Poland in Poland.",
+      "summary": "Bobolice Castle — Castle in the Lesser Poland part of the Silesian Voivodeship, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bobolice_Castle",
       "notability": 53
     },
     {
       "id": "poland-branicki-palace",
       "name": "Branicki Palace",
+      "aliases": "Branicki Palace, Białystok",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -669,7 +680,7 @@
       "lng": 23.165,
       "location": "Poland, Europe",
       "condition": "Building in Białystok, Poland",
-      "summary": "Branicki Palace — Building in Białystok, Poland in Poland.",
+      "summary": "Branicki Palace — Building in Białystok, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Branicki_Palace,_Białystok",
       "notability": 54
     },
@@ -689,7 +700,7 @@
       "lng": 19.129144,
       "location": "Poland, Europe",
       "condition": "Building in Będzin, Poland",
-      "summary": "Będzin Castle — Building in Będzin, Poland in Poland.",
+      "summary": "Będzin Castle — Building in Będzin, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Będzin_Castle",
       "notability": 51
     },
@@ -709,7 +720,7 @@
       "lng": 18.723056,
       "location": "Poland, Europe",
       "condition": "German extermination camp in occupied Poland",
-      "summary": "Chełmno extermination camp — German extermination camp in occupied Poland in Poland.",
+      "summary": "Chełmno extermination camp — German extermination camp in occupied Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chełmno_extermination_camp",
       "notability": 86
     },
@@ -730,7 +741,7 @@
       "lng": 16.189041,
       "location": "Poland, Europe",
       "condition": "World Heritage site in Poland",
-      "summary": "Churches of Peace — World Heritage site in Poland in Poland.",
+      "summary": "Churches of Peace — World Heritage site in Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Churches_of_Peace",
       "notability": 91
     },
@@ -770,7 +781,7 @@
       "lng": 16.2777,
       "location": "Poland, Europe",
       "condition": "German Nazi concentration camp in Lower Silesia, now Poland",
-      "summary": "Gross-Rosen concentration camp — German Nazi concentration camp in Lower Silesia, now Poland in Poland.",
+      "summary": "Gross-Rosen concentration camp — German Nazi concentration camp in Lower Silesia, now Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gross-Rosen_concentration_camp",
       "notability": 69
     },
@@ -810,7 +821,7 @@
       "lng": 19.95844,
       "location": "Poland, Europe",
       "condition": "Kurgan of mythical founder of Kraków in Poland",
-      "summary": "Krakus Mound — Kurgan of mythical founder of Kraków in Poland in Poland.",
+      "summary": "Krakus Mound — Kurgan of mythical founder of Kraków in Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Krakus'_Mound",
       "notability": 53
     },
@@ -831,7 +842,7 @@
       "lng": 19.93688,
       "location": "Poland, Europe",
       "condition": "UNESCO World Heritage Site · Old town of Kraków, Poland",
-      "summary": "Kraków Old Town — UNESCO World Heritage Site · Old town of Kraków, Poland in Poland.",
+      "summary": "Kraków Old Town — UNESCO World Heritage Site · Old town of Kraków, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kraków_Old_Town",
       "notability": 91
     },
@@ -851,7 +862,7 @@
       "lng": 19.9618,
       "location": "Poland, Europe",
       "condition": "Nazi forced labour and concentration camp in Cracow, Poland (1940-1944)",
-      "summary": "Kraków-Płaszów concentration camp — Nazi forced labour and concentration camp in Cracow, Poland (1940-1944) in Poland.",
+      "summary": "Kraków-Płaszów concentration camp — Nazi forced labour and concentration camp in Cracow, Poland (1940-1944).",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kraków-Płaszów_concentration_camp",
       "notability": 72
     },
@@ -889,7 +900,7 @@
       "lng": 18.566675,
       "location": "Poland, Europe",
       "condition": "Building in Sopot, Poland",
-      "summary": "Krzywy Domek — Building in Sopot, Poland in Poland.",
+      "summary": "Krzywy Domek — Building in Sopot, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Krzywy_Domek",
       "notability": 54
     },
@@ -909,7 +920,7 @@
       "lng": 22.571733,
       "location": "Poland, Europe",
       "condition": "Medieval castle and prison in the city of Lublin in eastern Poland",
-      "summary": "Lublin Castle — Medieval castle and prison in the city of Lublin in eastern Poland in Poland.",
+      "summary": "Lublin Castle — Medieval castle and prison in the city of Lublin in eastern Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lublin_Castle",
       "notability": 52
     },
@@ -929,7 +940,7 @@
       "lng": 18.604722,
       "location": "Poland, Europe",
       "condition": "UNESCO World Heritage Site · Oldest historic district in Toruń, Poland",
-      "summary": "Medieval Town of Toruń — UNESCO World Heritage Site · Oldest historic district in Toruń, Poland in Poland.",
+      "summary": "Medieval Town of Toruń — UNESCO World Heritage Site · Oldest historic district in Toruń, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Medieval_Town_of_Toruń",
       "notability": 70
     },
@@ -990,7 +1001,7 @@
       "lng": 16.9352,
       "location": "Poland, Europe",
       "condition": "Set of fortifications in the city of Poznań in western Poland",
-      "summary": "Poznań Fortress — Set of fortifications in the city of Poznań in western Poland in Poland.",
+      "summary": "Poznań Fortress — Set of fortifications in the city of Poznań in western Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Poznań_Fortress",
       "notability": 52
     },
@@ -1010,7 +1021,7 @@
       "lng": 23.594136,
       "location": "Poland, Europe",
       "condition": "Nazi extermination camp in south-eastern Poland",
-      "summary": "Sobibór Extermination Camp — Nazi extermination camp in south-eastern Poland in Poland.",
+      "summary": "Sobibór Extermination Camp — Nazi extermination camp in south-eastern Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sobibor_extermination_camp",
       "notability": 98
     },
@@ -1050,7 +1061,7 @@
       "lng": 21.011389,
       "location": "Poland, Europe",
       "condition": "Grave (Warsaw, Poland)",
-      "summary": "Tomb of the Unknown Soldier, Warsaw — Grave (Warsaw, Poland) in Poland.",
+      "summary": "Tomb of the Unknown Soldier, Warsaw — Grave (Warsaw, Poland).",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_the_Unknown_Soldier,_Warsaw",
       "notability": 55
     },
@@ -1070,7 +1081,7 @@
       "lng": 22.053056,
       "location": "Poland, Europe",
       "condition": "Nazi extermination camp in eastern occupied Poland",
-      "summary": "Treblinka extermination camp — Nazi extermination camp in eastern occupied Poland in Poland.",
+      "summary": "Treblinka extermination camp — Nazi extermination camp in eastern occupied Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Treblinka_extermination_camp",
       "notability": 109
     },
@@ -1098,6 +1109,7 @@
     {
       "id": "poland-warsaw-old-town",
       "name": "Warsaw Old Town",
+      "aliases": "Old Town, Warsaw",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1112,7 +1124,7 @@
       "lng": 21.012222,
       "location": "Poland, Europe",
       "condition": "UNESCO World Heritage Site · Old town of Warsaw, Poland",
-      "summary": "Warsaw Old Town — UNESCO World Heritage Site · Old town of Warsaw, Poland in Poland.",
+      "summary": "Warsaw Old Town — UNESCO World Heritage Site · Old town of Warsaw, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Town,_Warsaw",
       "notability": 100
     },
@@ -1153,7 +1165,7 @@
       "lng": 19.935278,
       "location": "Poland, Europe",
       "condition": "Hill in Kraków, Poland",
-      "summary": "Wawel — Hill in Kraków, Poland in Poland.",
+      "summary": "Wawel — Hill in Kraków, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wawel",
       "notability": 68
     },
@@ -1174,7 +1186,7 @@
       "lng": 21.0322,
       "location": "Poland, Europe",
       "condition": "World Heritage Site in Poland and Ukraine",
-      "summary": "Wooden Tserkvas of the Carpathian Region in Poland and Ukraine — World Heritage Site in Poland and Ukraine in Poland.",
+      "summary": "Wooden Tserkvas of the Carpathian Region in Poland and Ukraine — World Heritage Site in Poland and Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wooden_Tserkvas_of_the_Carpathian_Region_in_Poland_and_Ukraine",
       "notability": 96
     },
@@ -1195,13 +1207,14 @@
       "lng": 21.186051,
       "location": "Poland, Europe",
       "condition": "World Heritage site in Poland",
-      "summary": "Wooden churches of Southern Lesser Poland — World Heritage site in Poland in Poland.",
+      "summary": "Wooden churches of Southern Lesser Poland — World Heritage site in Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wooden_churches_of_Southern_Lesser_Poland",
       "notability": 88
     },
     {
       "id": "poland-wroc-aw-main-railway-station",
       "name": "Wrocław Main Railway Station",
+      "aliases": "Wrocław Główny railway station",
       "built": 1856,
       "yearDisplay": "1856",
       "ruinedYear": null,
@@ -1215,7 +1228,7 @@
       "lng": 17.0365,
       "location": "Poland, Europe",
       "condition": "Railway station in Wrocław, Poland",
-      "summary": "Wrocław Main Railway Station — Railway station in Wrocław, Poland in Poland.",
+      "summary": "Wrocław Main Railway Station — Railway station in Wrocław, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wrocław_Główny_railway_station",
       "notability": 51
     },
@@ -1235,7 +1248,7 @@
       "lng": 19.597778,
       "location": "Poland, Europe",
       "condition": "Canal in Poland",
-      "summary": "Elbląg Canal — Canal in Poland in Poland.",
+      "summary": "Elbląg Canal — Canal in Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Elbląg_Canal",
       "notability": 55
     },
@@ -1256,7 +1269,7 @@
       "lng": 21.024722,
       "location": "Poland, Europe",
       "condition": "National museum in Warsaw, Poland",
-      "summary": "National Museum in Warsaw — National museum in Warsaw, Poland in Poland.",
+      "summary": "National Museum in Warsaw — National museum in Warsaw, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Museum_in_Warsaw",
       "notability": 67
     },
@@ -1277,7 +1290,7 @@
       "lng": 19.923889,
       "location": "Poland, Europe",
       "condition": "Museum in Krakow, Poland",
-      "summary": "National Museum in Kraków — Museum in Krakow, Poland in Poland.",
+      "summary": "National Museum in Kraków — Museum in Krakow, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Museum_in_Kraków",
       "notability": 59
     },
@@ -1297,7 +1310,7 @@
       "lng": 22.643889,
       "location": "Poland, Europe",
       "condition": "19th century Russian Empire fortress in Poland",
-      "summary": "Osowiec Fortress — 19th century Russian Empire fortress in Poland in Poland.",
+      "summary": "Osowiec Fortress — 19th century Russian Empire fortress in Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Osowiec_Fortress",
       "notability": 53
     },
@@ -1318,7 +1331,7 @@
       "lng": 17.077222,
       "location": "Poland, Europe",
       "condition": "UNESCO World Heritage Site · Multi-purpose hall in Wrocław, Poland",
-      "summary": "Centennial Hall — UNESCO World Heritage Site · Multi-purpose hall in Wrocław, Poland in Poland.",
+      "summary": "Centennial Hall — UNESCO World Heritage Site · Multi-purpose hall in Wrocław, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Centennial_Hall_(Wrocław)",
       "notability": 106
     },
@@ -1339,7 +1352,7 @@
       "lng": 21.032778,
       "location": "Poland, Europe",
       "condition": "Park in Warsaw",
-      "summary": "Łazienki Park — Park in Warsaw in Poland.",
+      "summary": "Łazienki Park — Park in Warsaw, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Łazienki_Park",
       "notability": 63
     },
@@ -1380,7 +1393,7 @@
       "lng": 21.022222,
       "location": "Poland, Europe",
       "condition": "Zoo in Poland",
-      "summary": "Warsaw Zoo — Zoo in Poland in Poland.",
+      "summary": "Warsaw Zoo — Zoo in Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Warsaw_Zoo",
       "notability": 53
     },
@@ -1420,7 +1433,7 @@
       "lng": 23.866667,
       "location": "Poland, Europe",
       "condition": "National park in Poland",
-      "summary": "Białowieża National Park — National park in Poland in Poland.",
+      "summary": "Białowieża National Park — National park in Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Białowieża_National_Park",
       "notability": 73
     },
@@ -1440,13 +1453,14 @@
       "lng": 18.688778,
       "location": "Poland, Europe",
       "condition": "Transmission station in the Szobiszowice district of Gliwice, Upper Silesia, Poland",
-      "summary": "Gliwice Radio Tower — Transmission station in the Szobiszowice district of Gliwice, Upper Silesia, Poland in Poland.",
+      "summary": "Gliwice Radio Tower — Transmission station in the Szobiszowice district of Gliwice, Upper Silesia, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gliwice_Radio_Tower",
       "notability": 53
     },
     {
       "id": "poland-auschwitz",
       "name": "Auschwitz",
+      "aliases": "Auschwitz concentration camp",
       "built": 1940,
       "yearDisplay": "1940",
       "ruinedYear": 1945,
@@ -1460,7 +1474,7 @@
       "lng": 19.178333,
       "location": "Poland, Europe",
       "condition": "UNESCO World Heritage Site · German network of concentration and extermination camps in occupied Poland during World War II",
-      "summary": "Auschwitz — UNESCO World Heritage Site · German network of concentration and extermination camps in occupied Poland during World War II in Poland.",
+      "summary": "Auschwitz — UNESCO World Heritage Site · German network of concentration and extermination camps in occupied Poland during World War II.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Auschwitz_concentration_camp",
       "notability": 203
     },
@@ -1480,7 +1494,7 @@
       "lng": 22.598611,
       "location": "Poland, Europe",
       "condition": "Nazi concentration and extermination camp near Lublin in eastern Poland",
-      "summary": "Lublin-Majdanek concentration camp — Nazi concentration and extermination camp near Lublin in eastern Poland in Poland.",
+      "summary": "Lublin-Majdanek concentration camp — Nazi concentration and extermination camp near Lublin in eastern Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Majdanek_concentration_camp",
       "notability": 96
     },
@@ -1521,7 +1535,7 @@
       "lng": 19.530556,
       "location": "Poland, Europe",
       "condition": "Mountain on Poland–Slovakia border",
-      "summary": "Babia Góra — Mountain on Poland–Slovakia border in Poland.",
+      "summary": "Babia Góra — Mountain on Poland–Slovakia border.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Babia_Góra",
       "notability": 58
     },
@@ -1541,7 +1555,7 @@
       "lng": 19.512753,
       "location": "Poland, Europe",
       "condition": "Desert, protected area, south Poland",
-      "summary": "Błędów Desert — Desert, protected area, south Poland in Poland.",
+      "summary": "Błędów Desert — Desert, protected area, south Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Błędów_Desert",
       "notability": 76
     },
@@ -1561,7 +1575,7 @@
       "lng": 14.475,
       "location": "Poland, Europe",
       "condition": "Forest of crooked pines in Poland",
-      "summary": "Crooked Forest — Forest of crooked pines in Poland in Poland.",
+      "summary": "Crooked Forest — Forest of crooked pines in Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Crooked_Forest",
       "notability": 65
     },
@@ -1581,7 +1595,7 @@
       "lng": 18.781389,
       "location": "Poland, Europe",
       "condition": "Sand bar peninsula in northern Poland",
-      "summary": "Hel Peninsula — Sand bar peninsula in northern Poland in Poland.",
+      "summary": "Hel Peninsula — Sand bar peninsula in northern Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hel_Peninsula",
       "notability": 77
     },
@@ -1601,7 +1615,7 @@
       "lng": 19.981667,
       "location": "Poland, Europe",
       "condition": "Peak in the Western Tatras between Slovakia and Poland",
-      "summary": "Kasprowy Wierch — Peak in the Western Tatras between Slovakia and Poland in Poland.",
+      "summary": "Kasprowy Wierch — Peak in the Western Tatras between Slovakia and Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kasprowy_Wierch",
       "notability": 54
     },
@@ -1641,7 +1655,7 @@
       "lng": 15.740278,
       "location": "Poland, Europe",
       "condition": "Highest mountain of the Giant Mountains at the border of the Czech Republic and Poland",
-      "summary": "Sněžka — Highest mountain of the Giant Mountains at the border of the Czech Republic and Poland in Poland.",
+      "summary": "Sněžka — Highest mountain of the Giant Mountains at the border of the Czech Republic and Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sněžka",
       "notability": 91
     },
@@ -1661,7 +1675,7 @@
       "lng": 21.716667,
       "location": "Poland, Europe",
       "condition": "Lake in Poland",
-      "summary": "Śniardwy — Lake in Poland in Poland.",
+      "summary": "Śniardwy — Lake in Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Śniardwy",
       "notability": 70
     },
@@ -1681,13 +1695,14 @@
       "lng": 19.911944,
       "location": "Poland, Europe",
       "condition": "Football stadium in Kraków, Poland",
-      "summary": "Henryk Reyman Municipal Stadium — Football stadium in Kraków, Poland in Poland.",
+      "summary": "Henryk Reyman Municipal Stadium — Football stadium in Kraków, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Henryk_Reyman_Municipal_Stadium",
       "notability": 53
     },
     {
       "id": "poland-tatra-national-park",
       "name": "Tatra National Park",
+      "aliases": "Tatra National Park, Poland",
       "built": 1954,
       "yearDisplay": "1954",
       "ruinedYear": null,
@@ -1701,7 +1716,7 @@
       "lng": 19.933333,
       "location": "Poland, Europe",
       "condition": "National park in Poland",
-      "summary": "Tatra National Park — National park in Poland in Poland.",
+      "summary": "Tatra National Park — National park in Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tatra_National_Park,_Poland",
       "notability": 65
     },
@@ -1722,7 +1737,7 @@
       "lng": 21.006389,
       "location": "Poland, Europe",
       "condition": "High-rise building and house of culture in Warsaw, Poland",
-      "summary": "Palace of Culture and Science — High-rise building and house of culture in Warsaw, Poland in Poland.",
+      "summary": "Palace of Culture and Science — High-rise building and house of culture in Warsaw, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Culture_and_Science",
       "notability": 93
     },
@@ -1742,7 +1757,7 @@
       "lng": 19.829167,
       "location": "Poland, Europe",
       "condition": "National park of Poland",
-      "summary": "Ojców National Park — National park of Poland in Poland.",
+      "summary": "Ojców National Park — National park of Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ojców_National_Park",
       "notability": 54
     },
@@ -1762,7 +1777,7 @@
       "lng": 18.973056,
       "location": "Poland, Europe",
       "condition": "Polish national athletics stadium in Chorzów, Poland",
-      "summary": "Silesian Stadium — Polish national athletics stadium in Chorzów, Poland in Poland.",
+      "summary": "Silesian Stadium — Polish national athletics stadium in Chorzów, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Silesian_Stadium",
       "notability": 60
     },
@@ -1782,7 +1797,7 @@
       "lng": 20.566667,
       "location": "Poland, Europe",
       "condition": "National park of Poland",
-      "summary": "Kampinos National Park — National park of Poland in Poland.",
+      "summary": "Kampinos National Park — National park of Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kampinos_National_Park",
       "notability": 54
     },
@@ -1802,13 +1817,14 @@
       "lng": 14.507516,
       "location": "Poland, Europe",
       "condition": "National park of Poland",
-      "summary": "Wolin National Park — National park of Poland in Poland.",
+      "summary": "Wolin National Park — National park of Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wolin_National_Park",
       "notability": 53
     },
     {
       "id": "poland-s-owi-ski-national-park",
       "name": "Słowiński National Park",
+      "aliases": "Slovincian National Park",
       "built": 1967,
       "yearDisplay": "1967",
       "ruinedYear": null,
@@ -1822,7 +1838,7 @@
       "lng": 17.3069,
       "location": "Poland, Europe",
       "condition": "National park of Poland",
-      "summary": "Słowiński National Park — National park of Poland in Poland.",
+      "summary": "Słowiński National Park — National park of Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Slovincian_National_Park",
       "notability": 65
     },
@@ -1843,7 +1859,7 @@
       "lng": 19.025278,
       "location": "Poland, Europe",
       "condition": "Event venue in Katowice",
-      "summary": "Spodek — Event venue in Katowice in Poland.",
+      "summary": "Spodek — Event venue in Katowice, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Spodek",
       "notability": 65
     },
@@ -1863,13 +1879,14 @@
       "lng": 22.664722,
       "location": "Poland, Europe",
       "condition": "National park of Poland",
-      "summary": "Bieszczady National Park — National park of Poland in Poland.",
+      "summary": "Bieszczady National Park — National park of Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bieszczady_National_Park",
       "notability": 58
     },
     {
       "id": "poland-enea-stadion",
       "name": "Enea Stadion",
+      "aliases": "Poznań Stadium",
       "built": 1980,
       "yearDisplay": "1980",
       "ruinedYear": null,
@@ -1883,7 +1900,7 @@
       "lng": 16.858056,
       "location": "Poland, Europe",
       "condition": "Association football stadium in Poznań, Poland",
-      "summary": "Enea Stadion — Association football stadium in Poznań, Poland in Poland.",
+      "summary": "Enea Stadion — Association football stadium in Poznań, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Poznań_Stadium",
       "notability": 78
     },
@@ -1903,13 +1920,14 @@
       "lng": 23.05,
       "location": "Poland, Europe",
       "condition": "National park of Poland",
-      "summary": "Wigry National Park — National park of Poland in Poland.",
+      "summary": "Wigry National Park — National park of Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wigry_National_Park",
       "notability": 52
     },
     {
       "id": "poland-polesie-national-park",
       "name": "Polesie National Park",
+      "aliases": "Polesian National Park",
       "built": 1990,
       "yearDisplay": "1990",
       "ruinedYear": null,
@@ -1923,7 +1941,7 @@
       "lng": 23.173333,
       "location": "Poland, Europe",
       "condition": "National park of Poland",
-      "summary": "Polesie National Park — National park of Poland in Poland.",
+      "summary": "Polesie National Park — National park of Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Polesian_National_Park",
       "notability": 51
     },
@@ -1943,7 +1961,7 @@
       "lng": 22.6613,
       "location": "Poland, Europe",
       "condition": "National park in Podlaskie Voivodeship, Poland",
-      "summary": "Biebrza National Park — National park in Podlaskie Voivodeship, Poland in Poland.",
+      "summary": "Biebrza National Park — National park in Podlaskie Voivodeship, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Biebrza_National_Park",
       "notability": 59
     },
@@ -1968,6 +1986,7 @@
     {
       "id": "poland-museum-of-the-history-of-polish-jews",
       "name": "Museum of the History of Polish Jews",
+      "aliases": "POLIN Museum of the History of Polish Jews",
       "built": 2005,
       "yearDisplay": "2005",
       "ruinedYear": null,
@@ -1981,13 +2000,14 @@
       "lng": 20.993056,
       "location": "Poland, Europe",
       "condition": "Museum founded in 2005 in Warsaw",
-      "summary": "Museum of the History of Polish Jews — Museum founded in 2005 in Warsaw in Poland.",
+      "summary": "Museum of the History of Polish Jews — Museum founded in 2005 in Warsaw, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/POLIN_Museum_of_the_History_of_Polish_Jews",
       "notability": 58
     },
     {
       "id": "poland-gda-sk-arena",
       "name": "Gdańsk Arena",
+      "aliases": "Gdańsk Stadium",
       "built": 2011,
       "yearDisplay": "2011",
       "ruinedYear": null,
@@ -2001,13 +2021,14 @@
       "lng": 18.640278,
       "location": "Poland, Europe",
       "condition": "Stadium in Gdańsk, Poland",
-      "summary": "Gdańsk Arena — Stadium in Gdańsk, Poland in Poland.",
+      "summary": "Gdańsk Arena — Stadium in Gdańsk, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gdańsk_Stadium",
       "notability": 80
     },
     {
       "id": "poland-kazimierz-g-rski-national-stadium",
       "name": "Kazimierz Górski National Stadium",
+      "aliases": "Stadion Narodowy",
       "built": 2011,
       "yearDisplay": "2011",
       "ruinedYear": null,
@@ -2021,13 +2042,14 @@
       "lng": 21.045556,
       "location": "Poland, Europe",
       "condition": "Football stadium located in Warsaw, Poland",
-      "summary": "Kazimierz Górski National Stadium — Football stadium located in Warsaw, Poland in Poland.",
+      "summary": "Kazimierz Górski National Stadium — Football stadium located in Warsaw, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadion_Narodowy",
       "notability": 87
     },
     {
       "id": "poland-tarczy-ski-arena-wroc-aw",
       "name": "Tarczyński Arena Wrocław",
+      "aliases": "Wrocław Stadium",
       "built": 2011,
       "yearDisplay": "2011",
       "ruinedYear": null,
@@ -2041,7 +2063,7 @@
       "lng": 16.943611,
       "location": "Poland, Europe",
       "condition": "Football stadium in Wrocław, Poland",
-      "summary": "Tarczyński Arena Wrocław — Football stadium in Wrocław, Poland in Poland.",
+      "summary": "Tarczyński Arena Wrocław — Football stadium in Wrocław, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wrocław_Stadium",
       "notability": 78
     },
@@ -2061,7 +2083,7 @@
       "lng": 19.991694,
       "location": "Poland, Europe",
       "condition": "Indoor arena in Kraków, Poland",
-      "summary": "Arena Kraków — Indoor arena in Kraków, Poland in Poland.",
+      "summary": "Arena Kraków — Indoor arena in Kraków, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_Kraków",
       "notability": 53
     },
@@ -2079,7 +2101,7 @@
       "lng": 20.999175,
       "location": "Poland, Europe",
       "condition": "Skyscraper in Warsaw",
-      "summary": "Varso — Skyscraper in Warsaw in Poland.",
+      "summary": "Varso — Skyscraper in Warsaw, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Varso",
       "notability": 62
     }

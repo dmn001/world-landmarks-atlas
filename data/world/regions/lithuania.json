@@ -78,13 +78,14 @@
       "lng": 21.128889,
       "location": "Lithuania, Europe",
       "condition": "Castle in Lithuania",
-      "summary": "Klaipėda Castle — Castle in Lithuania in Lithuania.",
+      "summary": "Klaipėda Castle — Castle in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Klaipėda_Castle",
       "notability": 37
     },
     {
       "id": "lithuania-gediminas-tower",
       "name": "Gediminas' Tower",
+      "aliases": "Gediminas's Tower",
       "built": 1301,
       "yearDisplay": "1301",
       "ruinedYear": null,
@@ -98,13 +99,14 @@
       "lng": 25.290685,
       "location": "Lithuania, Europe",
       "condition": "Castle in Vilnius, Lithuania",
-      "summary": "Gediminas' Tower — Castle in Vilnius, Lithuania in Lithuania.",
+      "summary": "Gediminas' Tower — Castle in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gediminas's_Tower",
       "notability": 59
     },
     {
       "id": "lithuania-st-nicholas-church-vilnius",
       "name": "St. Nicholas Church, Vilnius",
+      "aliases": "Church of Saint Nicholas, Vilnius",
       "built": 1301,
       "yearDisplay": "1301",
       "ruinedYear": null,
@@ -125,6 +127,7 @@
     {
       "id": "lithuania-st-paraskeva-church",
       "name": "St. Paraskeva Church",
+      "aliases": "Church of St. Paraskeva, Vilnius",
       "built": 1345,
       "yearDisplay": "1345",
       "ruinedYear": null,
@@ -138,7 +141,7 @@
       "lng": 25.289358,
       "location": "Lithuania, Europe",
       "condition": "Church building in Vilnius, Lithuania",
-      "summary": "St. Paraskeva Church — Church building in Vilnius, Lithuania in Lithuania.",
+      "summary": "St. Paraskeva Church — Church building in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St._Paraskeva,_Vilnius",
       "notability": 33
     },
@@ -158,7 +161,7 @@
       "lng": 25.292222,
       "location": "Lithuania, Europe",
       "condition": "Eastern Orthodox cathedral in Vilnius, Lithuania",
-      "summary": "Cathedral of the Theotokos, Vilnius — Eastern Orthodox cathedral in Vilnius, Lithuania in Lithuania.",
+      "summary": "Cathedral of the Theotokos, Vilnius — Eastern Orthodox cathedral in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_the_Theotokos,_Vilnius",
       "notability": 40
     },
@@ -178,13 +181,14 @@
       "lng": 25.287878,
       "location": "Lithuania, Europe",
       "condition": "Cathedral in Lithuania",
-      "summary": "Vilnius Cathedral — Cathedral in Lithuania in Lithuania.",
+      "summary": "Vilnius Cathedral — Cathedral in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vilnius_Cathedral",
       "notability": 70
     },
     {
       "id": "lithuania-presidential-palace-of-lithuania",
       "name": "Presidential Palace of Lithuania",
+      "aliases": "Presidential Palace, Vilnius",
       "built": 1400,
       "yearDisplay": "1400",
       "ruinedYear": null,
@@ -198,7 +202,7 @@
       "lng": 25.285871,
       "location": "Lithuania, Europe",
       "condition": "Building in Vilnius Old Town",
-      "summary": "Presidential Palace of Lithuania — Building in Vilnius Old Town in Lithuania.",
+      "summary": "Presidential Palace of Lithuania — Building in Vilnius Old Town, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Presidential_Palace,_Vilnius",
       "notability": 53
     },
@@ -218,7 +222,7 @@
       "lng": 23.886608,
       "location": "Lithuania, Europe",
       "condition": "Church building in Kaunas, Lithuania",
-      "summary": "Church of Vytautas the Great, Kaunas — Church building in Kaunas, Lithuania in Lithuania.",
+      "summary": "Church of Vytautas the Great, Kaunas — Church building in Kaunas, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Vytautas_the_Great",
       "notability": 37
     },
@@ -238,13 +242,14 @@
       "lng": 25.442,
       "location": "Lithuania, Europe",
       "condition": "Former castle in Dubingiai, Lithuania",
-      "summary": "Dubingiai Castle — Former castle in Dubingiai, Lithuania in Lithuania.",
+      "summary": "Dubingiai Castle — Former castle in Dubingiai, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dubingiai_Castle",
       "notability": 30
     },
     {
       "id": "lithuania-kaunas-cathedral-basilica",
       "name": "Kaunas Cathedral Basilica",
+      "aliases": "Kaunas Archcathedral Basilica",
       "built": 1413,
       "yearDisplay": "1413",
       "ruinedYear": null,
@@ -258,7 +263,7 @@
       "lng": 23.889,
       "location": "Lithuania, Europe",
       "condition": "Roman Catholic cathedral basilica in Kaunas, Lithuania",
-      "summary": "Kaunas Cathedral Basilica — Roman Catholic cathedral basilica in Kaunas, Lithuania in Lithuania.",
+      "summary": "Kaunas Cathedral Basilica — Roman Catholic cathedral basilica in Kaunas, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaunas_Archcathedral_Basilica",
       "notability": 43
     },
@@ -278,7 +283,7 @@
       "lng": 25.293333,
       "location": "Lithuania, Europe",
       "condition": "Church in Vilnius, Lithuania",
-      "summary": "Church of St. Anne, Vilnius — Church in Vilnius, Lithuania in Lithuania.",
+      "summary": "Church of St. Anne, Vilnius — Church in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St._Anne,_Vilnius",
       "notability": 55
     },
@@ -298,7 +303,7 @@
       "lng": 25.290861,
       "location": "Lithuania, Europe",
       "condition": "Church building in Vilnius, Lithuania",
-      "summary": "Orthodox Church of the Holy Spirit, Vilnius — Church building in Vilnius, Lithuania in Lithuania.",
+      "summary": "Orthodox Church of the Holy Spirit, Vilnius — Church building in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Orthodox_Church_of_the_Holy_Spirit,_Vilnius",
       "notability": 34
     },
@@ -318,7 +323,7 @@
       "lng": 25.288542,
       "location": "Lithuania, Europe",
       "condition": "Catholic church in Vilnius, Lithuania",
-      "summary": "Church of St. Casimir, Vilnius — Catholic church in Vilnius, Lithuania in Lithuania.",
+      "summary": "Church of St. Casimir, Vilnius — Catholic church in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St._Casimir,_Vilnius",
       "notability": 43
     },
@@ -358,13 +363,14 @@
       "lng": 25.284133,
       "location": "Lithuania, Europe",
       "condition": "Church building in Vilnius, Lithuania",
-      "summary": "Church of All Saints, Vilnius — Church building in Vilnius, Lithuania in Lithuania.",
+      "summary": "Church of All Saints, Vilnius — Church building in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_All_Saints,_Vilnius",
       "notability": 36
     },
     {
       "id": "lithuania-church-of-st-catherine",
       "name": "Church of St. Catherine",
+      "aliases": "Church of St. Catherine, Vilnius",
       "built": 1625,
       "yearDisplay": "1625",
       "ruinedYear": null,
@@ -378,7 +384,7 @@
       "lng": 25.281064,
       "location": "Lithuania, Europe",
       "condition": "Church in Vilnius",
-      "summary": "Church of St. Catherine — Church in Vilnius in Lithuania.",
+      "summary": "Church of St. Catherine — Church in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St._Catherine,_Vilnius",
       "notability": 35
     },
@@ -398,7 +404,7 @@
       "lng": 24.022,
       "location": "Lithuania, Europe",
       "condition": "Monastery complex in Lithuania",
-      "summary": "Pažaislis Monastery — Monastery complex in Lithuania in Lithuania.",
+      "summary": "Pažaislis Monastery — Monastery complex in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pažaislis_Monastery",
       "notability": 42
     },
@@ -418,13 +424,14 @@
       "lng": 25.3124,
       "location": "Lithuania, Europe",
       "condition": "Church building in Vilnius, Lithuania",
-      "summary": "Church of Jesus the Redeemer, Vilnius — Church building in Vilnius, Lithuania in Lithuania.",
+      "summary": "Church of Jesus the Redeemer, Vilnius — Church building in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Jesus_the_Redeemer,_Vilnius",
       "notability": 30
     },
     {
       "id": "lithuania-church-of-st-peter-and-st-paul-vilnius",
       "name": "Church of St. Peter and St. Paul, Vilnius",
+      "aliases": "Church of Sts. Peter and Paul, Vilnius",
       "built": 1701,
       "yearDisplay": "1701",
       "ruinedYear": null,
@@ -458,7 +465,7 @@
       "lng": 22.246209,
       "location": "Lithuania, Europe",
       "condition": "Cathedral in Telšiai, Lithuania",
-      "summary": "Telšiai Cathedral — Cathedral in Telšiai, Lithuania in Lithuania.",
+      "summary": "Telšiai Cathedral — Cathedral in Telšiai, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Telšiai_Cathedral",
       "notability": 32
     },
@@ -478,7 +485,7 @@
       "lng": 25.304444,
       "location": "Lithuania, Europe",
       "condition": "Cemetery in Vilnius, Lithuania",
-      "summary": "Rasos Cemetery — Cemetery in Vilnius, Lithuania in Lithuania.",
+      "summary": "Rasos Cemetery — Cemetery in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rasos_Cemetery",
       "notability": 38
     },
@@ -496,7 +503,7 @@
       "lng": 25.320954,
       "location": "Lithuania, Europe",
       "condition": "Cemetery in Vilnius, Lithuania",
-      "summary": "Antakalnis Cemetery — Cemetery in Vilnius, Lithuania in Lithuania.",
+      "summary": "Antakalnis Cemetery — Cemetery in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Antakalnis_Cemetery",
       "notability": 37
     },
@@ -516,7 +523,7 @@
       "lng": 21.655556,
       "location": "Lithuania, Europe",
       "condition": "Village in Skuodas district municipality, Lithuania",
-      "summary": "Apuolė — Village in Skuodas district municipality, Lithuania in Lithuania.",
+      "summary": "Apuolė — Village in Skuodas district municipality, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Apuolė",
       "notability": 39
     },
@@ -536,7 +543,7 @@
       "lng": 24.75,
       "location": "Lithuania, Europe",
       "condition": "Castle in Lithuania",
-      "summary": "Biržai Castle — Castle in Lithuania in Lithuania.",
+      "summary": "Biržai Castle — Castle in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Biržai_Castle",
       "notability": 39
     },
@@ -556,7 +563,7 @@
       "lng": 25.288333,
       "location": "Lithuania, Europe",
       "condition": "Church building in Vilnius, Lithuania",
-      "summary": "Church of St. Johns, Vilnius — Church building in Vilnius, Lithuania in Lithuania.",
+      "summary": "Church of St. Johns, Vilnius — Church building in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St._Johns,_Vilnius",
       "notability": 40
     },
@@ -577,7 +584,7 @@
       "lng": 20.970833,
       "location": "Lithuania, Europe",
       "condition": "UNESCO World Heritage Site · Dune spit in Lithuania and Russia",
-      "summary": "Curonian Spit — UNESCO World Heritage Site · Dune spit in Lithuania and Russia in Lithuania.",
+      "summary": "Curonian Spit — UNESCO World Heritage Site · Dune spit in Lithuania and Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Curonian_Spit",
       "notability": 127
     },
@@ -597,7 +604,7 @@
       "lng": 25.284578,
       "location": "Lithuania, Europe",
       "condition": "Church in Vilnius",
-      "summary": "Dominican Church of the Holy Spirit — Church in Vilnius in Lithuania.",
+      "summary": "Dominican Church of the Holy Spirit — Church in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dominican_Church_of_the_Holy_Spirit",
       "notability": 34
     },
@@ -638,13 +645,14 @@
       "lng": 23.416667,
       "location": "Lithuania, Europe",
       "condition": "Pilgrimage site in northern Lithuania",
-      "summary": "Hill of Crosses — Pilgrimage site in northern Lithuania in Lithuania.",
+      "summary": "Hill of Crosses — Pilgrimage site in northern Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hill_of_Crosses",
       "notability": 85
     },
     {
       "id": "lithuania-ix-fort",
       "name": "IX Fort",
+      "aliases": "Ninth Fort",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -658,7 +666,7 @@
       "lng": 23.870556,
       "location": "Lithuania, Europe",
       "condition": "Historic fort and temporary Nazi concentration camp in Kaunas, Lithuania",
-      "summary": "IX Fort — Historic fort and temporary Nazi concentration camp in Kaunas, Lithuania in Lithuania.",
+      "summary": "IX Fort — Historic fort and temporary Nazi concentration camp in Kaunas, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ninth_Fort",
       "notability": 56
     },
@@ -678,7 +686,7 @@
       "lng": 23.885,
       "location": "Lithuania, Europe",
       "condition": "Medieval Gothic castle in Kaunas, Lithuania",
-      "summary": "Kaunas Castle — Medieval Gothic castle in Kaunas, Lithuania in Lithuania.",
+      "summary": "Kaunas Castle — Medieval Gothic castle in Kaunas, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaunas_Castle",
       "notability": 47
     },
@@ -698,7 +706,7 @@
       "lng": 23.928056,
       "location": "Lithuania, Europe",
       "condition": "Sunni mosque in Kaunas, Lithuania",
-      "summary": "Kaunas Mosque — Sunni mosque in Kaunas, Lithuania in Lithuania.",
+      "summary": "Kaunas Mosque — Sunni mosque in Kaunas, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaunas_Mosque",
       "notability": 37
     },
@@ -719,7 +727,7 @@
       "lng": 24.85,
       "location": "Lithuania, Europe",
       "condition": "City in Lithuania",
-      "summary": "Kernavė — City in Lithuania in Lithuania.",
+      "summary": "Kernavė — City in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kernavė",
       "notability": 78
     },
@@ -737,7 +745,7 @@
       "lng": 23.913611,
       "location": "Lithuania, Europe",
       "condition": "Street in Kaunas, Lithuania",
-      "summary": "Laisvės alėja — Street in Kaunas, Lithuania in Lithuania.",
+      "summary": "Laisvės alėja — Street in Kaunas, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Laisvės_alėja",
       "notability": 32
     },
@@ -757,7 +765,7 @@
       "lng": 25.2578,
       "location": "Lithuania, Europe",
       "condition": "Unfinished stadium in Vilnius, Lithuania",
-      "summary": "Lithuania National Stadium — Unfinished stadium in Vilnius, Lithuania in Lithuania.",
+      "summary": "Lithuania National Stadium — Unfinished stadium in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lithuania_National_Stadium",
       "notability": 35
     },
@@ -777,7 +785,7 @@
       "lng": 25.270829,
       "location": "Lithuania, Europe",
       "condition": "Square in Vilnius, Lithuania",
-      "summary": "Lukiškės Square — Square in Vilnius, Lithuania in Lithuania.",
+      "summary": "Lukiškės Square — Square in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lukiškės_Square",
       "notability": 32
     },
@@ -797,13 +805,14 @@
       "lng": 25.64997,
       "location": "Lithuania, Europe",
       "condition": "Medieval castle in Vilnius district, Lithuania",
-      "summary": "Medininkai Castle — Medieval castle in Vilnius district, Lithuania in Lithuania.",
+      "summary": "Medininkai Castle — Medieval castle in Vilnius district, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Medininkai_Castle",
       "notability": 40
     },
     {
       "id": "lithuania-modernist-kaunas-architecture-of-optimism-1919-1939",
       "name": "Modernist Kaunas: Architecture of Optimism, 1919-1939",
+      "aliases": "Modern architecture of Kaunas",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -817,7 +826,7 @@
       "lng": 23.929167,
       "location": "Lithuania, Europe",
       "condition": "World Heritage site in Lithuania",
-      "summary": "Modernist Kaunas: Architecture of Optimism, 1919-1939 — World Heritage site in Lithuania in Lithuania.",
+      "summary": "Modernist Kaunas: Architecture of Optimism, 1919-1939 — World Heritage site in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Modern_architecture_of_Kaunas",
       "notability": 56
     },
@@ -853,7 +862,7 @@
       "lng": 25.289444,
       "location": "Lithuania, Europe",
       "condition": "Street in Vilnius, Lithuania",
-      "summary": "Pilies Street — Street in Vilnius, Lithuania in Lithuania.",
+      "summary": "Pilies Street — Street in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pilies_Street",
       "notability": 37
     },
@@ -873,7 +882,7 @@
       "lng": 24.090278,
       "location": "Lithuania, Europe",
       "condition": "Fortress in medieval Lithuania",
-      "summary": "Pilėnai — Fortress in medieval Lithuania in Lithuania.",
+      "summary": "Pilėnai — Fortress in medieval Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pilėnai",
       "notability": 36
     },
@@ -893,7 +902,7 @@
       "lng": 24.1879,
       "location": "Lithuania, Europe",
       "condition": "Mosque in Alytus County, Lithuania",
-      "summary": "Raižiai Mosque — Mosque in Alytus County, Lithuania in Lithuania.",
+      "summary": "Raižiai Mosque — Mosque in Alytus County, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Raižiai_Mosque",
       "notability": 30
     },
@@ -913,13 +922,14 @@
       "lng": 22.284167,
       "location": "Lithuania, Europe",
       "condition": "Castle in Tauragė, Lithuania",
-      "summary": "Tauragė Castle — Castle in Tauragė, Lithuania in Lithuania.",
+      "summary": "Tauragė Castle — Castle in Tauragė, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tauragė_Castle",
       "notability": 32
     },
     {
       "id": "lithuania-town-hall",
       "name": "Town Hall",
+      "aliases": "Town Hall, Kaunas",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -933,7 +943,7 @@
       "lng": 23.886194,
       "location": "Lithuania, Europe",
       "condition": "Historic structure in Kaunas, Lithuania",
-      "summary": "Town Hall — Historic structure in Kaunas, Lithuania in Lithuania.",
+      "summary": "Town Hall — Historic structure in Kaunas, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Town_Hall,_Kaunas",
       "notability": 33
     },
@@ -954,7 +964,7 @@
       "lng": 24.933056,
       "location": "Lithuania, Europe",
       "condition": "Island castle in Trakai, Lithuania",
-      "summary": "Trakai Island Castle — Island castle in Trakai, Lithuania in Lithuania.",
+      "summary": "Trakai Island Castle — Island castle in Trakai, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Trakai_Island_Castle",
       "notability": 71
     },
@@ -974,7 +984,7 @@
       "lng": 24.937,
       "location": "Lithuania, Europe",
       "condition": "Castle in Trakai, Lithuania",
-      "summary": "Trakai Peninsula Castle — Castle in Trakai, Lithuania in Lithuania.",
+      "summary": "Trakai Peninsula Castle — Castle in Trakai, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Trakai_Peninsula_Castle",
       "notability": 36
     },
@@ -994,7 +1004,7 @@
       "lng": 25.2925,
       "location": "Lithuania, Europe",
       "condition": "Building in Lithuania",
-      "summary": "Verkiai Palace — Building in Lithuania in Lithuania.",
+      "summary": "Verkiai Palace — Building in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Verkiai_Palace",
       "notability": 31
     },
@@ -1015,7 +1025,7 @@
       "lng": 25.283333,
       "location": "Lithuania, Europe",
       "condition": "UNESCO World Heritage Site in Vilnius, Lithuania",
-      "summary": "Vilnius Old Town — UNESCO World Heritage Site in Vilnius, Lithuania in Lithuania.",
+      "summary": "Vilnius Old Town — UNESCO World Heritage Site in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vilnius_Old_Town",
       "notability": 92
     },
@@ -1035,7 +1045,7 @@
       "lng": 25.2397,
       "location": "Lithuania, Europe",
       "condition": "Park in Vilnius, Lithuania",
-      "summary": "Vingis Park — Park in Vilnius, Lithuania in Lithuania.",
+      "summary": "Vingis Park — Park in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vingis_Park",
       "notability": 36
     },
@@ -1055,7 +1065,7 @@
       "lng": 25.138611,
       "location": "Lithuania, Europe",
       "condition": "Purported historical capital of Lithuania",
-      "summary": "Voruta — Purported historical capital of Lithuania in Lithuania.",
+      "summary": "Voruta — Purported historical capital of Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Voruta",
       "notability": 45
     },
@@ -1075,7 +1085,7 @@
       "lng": 23.9505,
       "location": "Lithuania, Europe",
       "condition": "Railway tunnel in Lithuania",
-      "summary": "Kaunas Railway Tunnel — Railway tunnel in Lithuania in Lithuania.",
+      "summary": "Kaunas Railway Tunnel — Railway tunnel in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaunas_Railway_Tunnel",
       "notability": 35
     },
@@ -1095,13 +1105,14 @@
       "lng": 23.903626,
       "location": "Lithuania, Europe",
       "condition": "Synagogue in Lithuania",
-      "summary": "Kaunas Synagogue — Synagogue in Lithuania in Lithuania.",
+      "summary": "Kaunas Synagogue — Synagogue in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaunas_Synagogue",
       "notability": 34
     },
     {
       "id": "lithuania-st-michael-the-archangel-church",
       "name": "St. Michael the Archangel Church",
+      "aliases": "Church of St. Michael the Archangel, Kaunas",
       "built": 1895,
       "yearDisplay": "1895",
       "ruinedYear": null,
@@ -1115,13 +1126,14 @@
       "lng": 23.921111,
       "location": "Lithuania, Europe",
       "condition": "Church in Kaunas, Lithuania",
-      "summary": "St. Michael the Archangel Church — Church in Kaunas, Lithuania in Lithuania.",
+      "summary": "St. Michael the Archangel Church — Church in Kaunas, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St._Michael_the_Archangel,_Kaunas",
       "notability": 38
     },
     {
       "id": "lithuania-choral-synagogue-of-vilnius",
       "name": "Choral Synagogue of Vilnius",
+      "aliases": "Choral Synagogue (Vilnius)",
       "built": 1903,
       "yearDisplay": "1903",
       "ruinedYear": null,
@@ -1133,7 +1145,7 @@
       "lng": 25.281389,
       "location": "Lithuania, Europe",
       "condition": "Synagogue in Vilnius, Lithuania",
-      "summary": "Choral Synagogue of Vilnius — Synagogue in Vilnius, Lithuania in Lithuania.",
+      "summary": "Choral Synagogue of Vilnius — Synagogue in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Choral_Synagogue_(Vilnius)",
       "notability": 40
     },
@@ -1151,7 +1163,7 @@
       "lng": 25.297546,
       "location": "Lithuania, Europe",
       "condition": "Monument in Lithuania",
-      "summary": "Three Crosses — Monument in Lithuania in Lithuania.",
+      "summary": "Three Crosses — Monument in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Three_Crosses",
       "notability": 46
     },
@@ -1188,8 +1200,8 @@
       "lat": 54.8972,
       "lng": 23.9369,
       "location": "Lithuania, Europe",
-      "condition": "Football stadium in Kaunas, Lithuania",
-      "summary": "Darius and Girėnas Stadium — Football stadium in Kaunas, Lithuania in Lithuania.",
+      "condition": "Football stadium in Kaunas, Lithuania",
+      "summary": "Darius and Girėnas Stadium — Football stadium in Kaunas, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Darius_and_Girėnas_Stadium",
       "notability": 55
     },
@@ -1227,7 +1239,7 @@
       "lng": 23.951389,
       "location": "Lithuania, Europe",
       "condition": "Animal park in Kaunas, Lithuania",
-      "summary": "Lithuanian Zoo — Animal park in Kaunas, Lithuania in Lithuania.",
+      "summary": "Lithuanian Zoo — Animal park in Kaunas, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lithuanian_Zoo",
       "notability": 38
     },
@@ -1247,7 +1259,7 @@
       "lng": 25.509396,
       "location": "Lithuania, Europe",
       "condition": "Lake in Lithuania",
-      "summary": "Asveja — Lake in Lithuania in Lithuania.",
+      "summary": "Asveja — Lake in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Asveja",
       "notability": 40
     },
@@ -1267,7 +1279,7 @@
       "lng": 25.634444,
       "location": "Lithuania, Europe",
       "condition": "Hill in Lithuania",
-      "summary": "Aukštojas Hill — Hill in Lithuania in Lithuania.",
+      "summary": "Aukštojas Hill — Hill in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aukštojas_Hill",
       "notability": 58
     },
@@ -1287,7 +1299,7 @@
       "lng": 24.5,
       "location": "Lithuania, Europe",
       "condition": "Forest in Lithuania",
-      "summary": "Dainava Forest — Forest in Lithuania in Lithuania.",
+      "summary": "Dainava Forest — Forest in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dainava_Forest",
       "notability": 32
     },
@@ -1307,7 +1319,7 @@
       "lng": 20.862,
       "location": "Lithuania, Europe",
       "condition": "Unusual pine forest in Kaliningrad Oblast, Russia",
-      "summary": "Dancing Forest — Unusual pine forest in Kaliningrad Oblast, Russia in Lithuania.",
+      "summary": "Dancing Forest — Unusual pine forest in Kaliningrad Oblast, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dancing_Forest",
       "notability": 40
     },
@@ -1327,7 +1339,7 @@
       "lng": 23.695278,
       "location": "Lithuania, Europe",
       "condition": "Lake in Lithuania",
-      "summary": "Dusia — Lake in Lithuania in Lithuania.",
+      "summary": "Dusia — Lake in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dusia",
       "notability": 32
     },
@@ -1347,13 +1359,14 @@
       "lng": 24.933333,
       "location": "Lithuania, Europe",
       "condition": "Lake in Lithuania",
-      "summary": "Galvė — Lake in Lithuania in Lithuania.",
+      "summary": "Galvė — Lake in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Galvė",
       "notability": 37
     },
     {
       "id": "lithuania-plateliai",
       "name": "Plateliai",
+      "aliases": "Plateliai Lake",
       "built": 1950,
       "yearDisplay": "Natural Icon",
       "ruinedYear": null,
@@ -1367,7 +1380,7 @@
       "lng": 21.873056,
       "location": "Lithuania, Europe",
       "condition": "Lake in Lithuania",
-      "summary": "Plateliai — Lake in Lithuania in Lithuania.",
+      "summary": "Plateliai — Lake in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Plateliai_Lake",
       "notability": 46
     },
@@ -1387,13 +1400,14 @@
       "lng": 22.021111,
       "location": "Lithuania, Europe",
       "condition": "Hill in Lithuania",
-      "summary": "Rambynas — Hill in Lithuania in Lithuania.",
+      "summary": "Rambynas — Hill in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rambynas",
       "notability": 35
     },
     {
       "id": "lithuania-r-kyvos",
       "name": "Rėkyvos",
+      "aliases": "Lake Rėkyva",
       "built": 1950,
       "yearDisplay": "Natural Icon",
       "ruinedYear": null,
@@ -1407,7 +1421,7 @@
       "lng": 23.302778,
       "location": "Lithuania, Europe",
       "condition": "Lake in Šiauliai County, Lithuania",
-      "summary": "Rėkyvos — Lake in Šiauliai County, Lithuania in Lithuania.",
+      "summary": "Rėkyvos — Lake in Šiauliai County, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Rėkyva",
       "notability": 31
     },
@@ -1467,7 +1481,7 @@
       "lng": 21.2,
       "location": "Lithuania, Europe",
       "condition": "Cape in Šilutė District Municipality, Lithuania",
-      "summary": "Ventė Cape — Cape in Šilutė District Municipality, Lithuania in Lithuania.",
+      "summary": "Ventė Cape — Cape in Šilutė District Municipality, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ventė_Cape",
       "notability": 35
     },
@@ -1487,7 +1501,7 @@
       "lng": 23.628611,
       "location": "Lithuania, Europe",
       "condition": "Lake in Lithuania",
-      "summary": "Žuvintas Lake — Lake in Lithuania in Lithuania.",
+      "summary": "Žuvintas Lake — Lake in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Žuvintas",
       "notability": 33
     },
@@ -1505,7 +1519,7 @@
       "lng": 25.28,
       "location": "Lithuania, Europe",
       "condition": "Road bridge in Vilnius, Lithuania",
-      "summary": "Green Bridge — Road bridge in Vilnius, Lithuania in Lithuania.",
+      "summary": "Green Bridge — Road bridge in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Green_Bridge_(Vilnius)",
       "notability": 36
     },
@@ -1525,13 +1539,14 @@
       "lng": 25.289167,
       "location": "Lithuania, Europe",
       "condition": "Museum in Vilnius, Lithuania",
-      "summary": "National Museum of Lithuania — Museum in Vilnius, Lithuania in Lithuania.",
+      "summary": "National Museum of Lithuania — Museum in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Museum_of_Lithuania",
       "notability": 42
     },
     {
       "id": "lithuania-fk-algiris-home-stadium",
       "name": "FK Žalgiris Home Stadium",
+      "aliases": "LFF Stadium",
       "built": 1957,
       "yearDisplay": "1957",
       "ruinedYear": null,
@@ -1545,7 +1560,7 @@
       "lng": 25.2947,
       "location": "Lithuania, Europe",
       "condition": "Football stadium in Vilnius, Lithuania",
-      "summary": "FK Žalgiris Home Stadium — Football stadium in Vilnius, Lithuania in Lithuania.",
+      "summary": "FK Žalgiris Home Stadium — Football stadium in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/LFF_Stadium",
       "notability": 51
     },
@@ -1565,7 +1580,7 @@
       "lng": 24.167222,
       "location": "Lithuania, Europe",
       "condition": "Reservoir in Lithuania",
-      "summary": "Kaunas Reservoir — Reservoir in Lithuania in Lithuania.",
+      "summary": "Kaunas Reservoir — Reservoir in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaunas_Reservoir",
       "notability": 39
     },
@@ -1585,7 +1600,7 @@
       "lng": 24.3594,
       "location": "Lithuania, Europe",
       "condition": "Football stadium in Panevėžys, Lithuania",
-      "summary": "Aukštaitija Stadium — Football stadium in Panevėžys, Lithuania in Lithuania.",
+      "summary": "Aukštaitija Stadium — Football stadium in Panevėžys, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aukštaitija_Stadium",
       "notability": 35
     },
@@ -1605,7 +1620,7 @@
       "lng": 23.910556,
       "location": "Lithuania, Europe",
       "condition": "Museum in Kaunas, Lithuania dedicated to devil sculptures",
-      "summary": "Žmuidzinavičius Museum — Museum in Kaunas, Lithuania dedicated to devil sculptures in Lithuania.",
+      "summary": "Žmuidzinavičius Museum — Museum in Kaunas, Lithuania dedicated to devil sculptures.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Žmuidzinavičius_Museum",
       "notability": 48
     },
@@ -1625,7 +1640,7 @@
       "lng": 25.291111,
       "location": "Lithuania, Europe",
       "condition": "Building in Vilnius, Lithuania",
-      "summary": "Vilnius Palace of Concerts and Sports — Building in Vilnius, Lithuania in Lithuania.",
+      "summary": "Vilnius Palace of Concerts and Sports — Building in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vilnius_Palace_of_Concerts_and_Sports",
       "notability": 35
     },
@@ -1645,7 +1660,7 @@
       "lng": 26.057,
       "location": "Lithuania, Europe",
       "condition": "National park in Lithuania",
-      "summary": "Aukštaitija National Park — National park in Lithuania in Lithuania.",
+      "summary": "Aukštaitija National Park — National park in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aukštaitija_National_Park",
       "notability": 55
     },
@@ -1665,7 +1680,7 @@
       "lng": 24.517,
       "location": "Lithuania, Europe",
       "condition": "Nature reserve in Lithuania",
-      "summary": "Čepkeliai Marsh — Nature reserve in Lithuania in Lithuania.",
+      "summary": "Čepkeliai Marsh — Nature reserve in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Čepkeliai_Marsh",
       "notability": 40
     },
@@ -1701,7 +1716,7 @@
       "lng": 25.214611,
       "location": "Lithuania, Europe",
       "condition": "Tower in the Karoliniškės microdistrict of Vilnius, Lithuania",
-      "summary": "Vilnius TV Tower — Tower in the Karoliniškės microdistrict of Vilnius, Lithuania in Lithuania.",
+      "summary": "Vilnius TV Tower — Tower in the Karoliniškės microdistrict of Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vilnius_TV_Tower",
       "notability": 50
     },
@@ -1721,7 +1736,7 @@
       "lng": 20.8,
       "location": "Lithuania, Europe",
       "condition": "National park in Russia",
-      "summary": "Curonian Spit National Park — National park in Russia in Lithuania.",
+      "summary": "Curonian Spit National Park — National park in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Curonian_Spit_National_Park_(Russia)",
       "notability": 40
     },
@@ -1741,7 +1756,7 @@
       "lng": 21.097,
       "location": "Lithuania, Europe",
       "condition": "National park in Neringa, Lithuania",
-      "summary": "Curonian Spit National Park — National park in Neringa, Lithuania in Lithuania.",
+      "summary": "Curonian Spit National Park — National park in Neringa, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Curonian_Spit_National_Park_(Lithuania)",
       "notability": 49
     },
@@ -1761,7 +1776,7 @@
       "lng": 24.376667,
       "location": "Lithuania, Europe",
       "condition": "National park in Lithuania",
-      "summary": "Dzūkija National Park — National park in Lithuania in Lithuania.",
+      "summary": "Dzūkija National Park — National park in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dzūkija_National_Park",
       "notability": 48
     },
@@ -1781,7 +1796,7 @@
       "lng": 21.889,
       "location": "Lithuania, Europe",
       "condition": "National park in Lithuania",
-      "summary": "Žemaitija National Park — National park in Lithuania in Lithuania.",
+      "summary": "Žemaitija National Park — National park in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Žemaitija_National_Park",
       "notability": 43
     },
@@ -1801,7 +1816,7 @@
       "lng": 25.270592,
       "location": "Lithuania, Europe",
       "condition": "Museum in Vilnius, Lithuania",
-      "summary": "Museum of Occupations and Freedom Fights — Museum in Vilnius, Lithuania in Lithuania.",
+      "summary": "Museum of Occupations and Freedom Fights — Museum in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_of_Occupations_and_Freedom_Fights",
       "notability": 43
     },
@@ -1821,7 +1836,7 @@
       "lng": 24.9361,
       "location": "Lithuania, Europe",
       "condition": "National park in Lithuania",
-      "summary": "Trakai Historical National Park — National park in Lithuania in Lithuania.",
+      "summary": "Trakai Historical National Park — National park in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Trakai_Historical_National_Park",
       "notability": 57
     },
@@ -1841,7 +1856,7 @@
       "lng": 24.079722,
       "location": "Lithuania, Europe",
       "condition": "Sculpture garden in Lithuania",
-      "summary": "Grūtas Park — Sculpture garden in Lithuania in Lithuania.",
+      "summary": "Grūtas Park — Sculpture garden in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Grūtas_Park",
       "notability": 53
     },
@@ -1859,7 +1874,7 @@
       "lng": 25.288333,
       "location": "Lithuania, Europe",
       "condition": "Bridge in Vilnius, Lithuania",
-      "summary": "Mindaugas Bridge — Bridge in Vilnius, Lithuania in Lithuania.",
+      "summary": "Mindaugas Bridge — Bridge in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mindaugas_Bridge",
       "notability": 34
     },
@@ -1879,7 +1894,7 @@
       "lng": 25.279944,
       "location": "Lithuania, Europe",
       "condition": "Sports arena in Vilnius",
-      "summary": "Arena Vilnius — Sports arena in Vilnius in Lithuania.",
+      "summary": "Arena Vilnius — Sports arena in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_Vilnius",
       "notability": 56
     },
@@ -1904,6 +1919,7 @@
     {
       "id": "lithuania-christ-s-resurrection-church",
       "name": "Christ's Resurrection Church",
+      "aliases": "Christ's Resurrection Basilica, Kaunas",
       "built": 2005,
       "yearDisplay": "2005",
       "ruinedYear": null,
@@ -1915,7 +1931,7 @@
       "lng": 23.916921,
       "location": "Lithuania, Europe",
       "condition": "Roman Catholic church in Kaunas, Lithuania",
-      "summary": "Christ's Resurrection Church — Roman Catholic church in Kaunas, Lithuania in Lithuania.",
+      "summary": "Christ's Resurrection Church — Roman Catholic church in Kaunas, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Christ's_Resurrection_Basilica,_Kaunas",
       "notability": 36
     },
@@ -1942,6 +1958,7 @@
     {
       "id": "lithuania-arvi-football-arena",
       "name": "ARVI Football Arena",
+      "aliases": "Mantinga Football Arena",
       "built": 2008,
       "yearDisplay": "2008",
       "ruinedYear": null,
@@ -1955,7 +1972,7 @@
       "lng": 23.3654,
       "location": "Lithuania, Europe",
       "condition": "Mixed-use playground in Lithuania",
-      "summary": "ARVI Football Arena — Mixed-use playground in Lithuania in Lithuania.",
+      "summary": "ARVI Football Arena — Mixed-use playground in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mantinga_Football_Arena",
       "notability": 35
     },
@@ -1975,7 +1992,7 @@
       "lng": 24.339266,
       "location": "Lithuania, Europe",
       "condition": "Sports venue in Panevėžys, Lithuania",
-      "summary": "Kalnapilio Arena — Sports venue in Panevėžys, Lithuania in Lithuania.",
+      "summary": "Kalnapilio Arena — Sports venue in Panevėžys, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kalnapilio_Arena",
       "notability": 42
     },
@@ -2035,7 +2052,7 @@
       "lng": 23.914444,
       "location": "Lithuania, Europe",
       "condition": "Multi-purpose indoor arena in Kaunas",
-      "summary": "Žalgiris Arena — Multi-purpose indoor arena in Kaunas in Lithuania.",
+      "summary": "Žalgiris Arena — Multi-purpose indoor arena in Kaunas, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Žalgiris_Arena",
       "notability": 61
     }

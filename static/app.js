@@ -229,7 +229,7 @@
 
   function itemSearchText(item) {
     if (!itemSearchTexts.has(item)) {
-      const parts = [item.name, item.summary, item.location, item.condition, item.yearDisplay, item.regionName, item.groupName];
+      const parts = [item.name, item.aliases, item.summary, item.location, item.condition, item.yearDisplay, item.regionName, item.groupName];
       itemSearchTexts.set(item, searchText(parts.map((part) => part || "").join(" ")));
     }
     return itemSearchTexts.get(item);
@@ -453,7 +453,7 @@
     const cacheKey = `${atlas}/${key}`;
     if (!extraTiles.has(cacheKey)) {
       const regions = new Map(meta.grouped.flatMap((g) => g.items.map((r) => [r.slug, { name: r.name, group: g.group }])));
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=10`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=11`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -466,7 +466,7 @@
             item.regionName = region.name;
             item.groupName = region.group;
             item.location = [region.name, region.group].filter(Boolean).join(", ");
-            item.summary = `${item.name} — ${item.condition}${region.name ? ` in ${region.name}` : ""}.`;
+            item.summary = `${item.name} — ${item.condition}${item.condition.endsWith(".") ? "" : "."}`;
             loadedExtras.set(`${atlas}/${item.id}`, item);
             return item;
           })
@@ -557,7 +557,7 @@
     const { atlas, meta } = state;
     if (atlas === "vegas" || !meta || meta.atlas !== atlas) return Promise.resolve(null);
     if (!wholeAtlases.has(atlas)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=10`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=11`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -964,15 +964,21 @@
           bestRing = p[0];
         }
       }
-      let sx = 0, sy = 0;
-      const n = bestRing.length > 1 ? bestRing.length - 1 : bestRing.length;
-      for (let i = 0; i < n; i++) {
-        sx += bestRing[i][0];
-        sy += bestRing[i][1];
+      // Centre of the area: an average of the points would lean towards jagged coasts
+      const [x0, y0] = bestRing[0];
+      let sx = 0, sy = 0, twiceArea = 0;
+      for (let i = 0; i < bestRing.length - 1; i++) {
+        const ax = bestRing[i][0] - x0, ay = bestRing[i][1] - y0;
+        const bx = bestRing[i + 1][0] - x0, by = bestRing[i + 1][1] - y0;
+        const cross = ax * by - bx * ay;
+        sx += (ax + bx) * cross;
+        sy += (ay + by) * cross;
+        twiceArea += cross;
       }
+      const center = twiceArea ? [x0 + sx / (3 * twiceArea), y0 + sy / (3 * twiceArea)] : [x0, y0];
       return {
         type: "Feature",
-        geometry: { type: "Point", coordinates: [sx / n, sy / n] },
+        geometry: { type: "Point", coordinates: center },
         properties: {
           slug: f.properties.slug,
           name: f.properties.name,
@@ -994,6 +1000,23 @@
       return;
     }
     mlMap.setTerrain(wanted ? { source: "terrain-dem", exaggeration: 1.35 } : null);
+  }
+
+  // Sending the borders to the map again takes a while, so skip it when nothing changed
+  const sentToSource = new WeakMap();
+
+  function setSourceData(id, data) {
+    const source = mlMap.getSource(id);
+    if (!source) mlMap.addSource(id, { type: "geojson", data });
+    else if (sentToSource.get(source) !== data) source.setData(data);
+    sentToSource.set(mlMap.getSource(id), data);
+  }
+
+  const NO_FEATURES = { type: "FeatureCollection", features: [] };
+
+  function sendBordersToMap() {
+    setSourceData("atlas-borders", state.bordersByAtlas.get(state.atlas) || NO_FEATURES);
+    setSourceData("atlas-region-labels", state.regionLabelsByAtlas.get(state.atlas) || NO_FEATURES);
   }
 
   function ensureOverlaysOnMap() {
@@ -1021,19 +1044,7 @@
 
     // Borders + Region Labels
     const emptyFc = { type: "FeatureCollection", features: [] };
-    const bordersFc = state.bordersByAtlas.get(state.atlas) || emptyFc;
-    const labelsFc = state.regionLabelsByAtlas.get(state.atlas) || emptyFc;
-
-    if (!mlMap.getSource("atlas-borders")) {
-      mlMap.addSource("atlas-borders", { type: "geojson", data: bordersFc });
-    } else {
-      mlMap.getSource("atlas-borders").setData(bordersFc);
-    }
-    if (!mlMap.getSource("atlas-region-labels")) {
-      mlMap.addSource("atlas-region-labels", { type: "geojson", data: labelsFc });
-    } else {
-      mlMap.getSource("atlas-region-labels").setData(labelsFc);
-    }
+    sendBordersToMap();
 
     const pal = getBorderPalette();
     if (!mlMap.getLayer("atlas-borders-fill")) {
@@ -1196,10 +1207,7 @@
       mlMap.setLayoutProperty("vegas-strip-core", "visibility", state.atlas === "vegas" ? "visible" : "none");
     }
 
-    const bordersFc = state.bordersByAtlas.get(state.atlas) || { type: "FeatureCollection", features: [] };
-    const labelsFc = state.regionLabelsByAtlas.get(state.atlas) || { type: "FeatureCollection", features: [] };
-    if (mlMap.getSource("atlas-borders")) mlMap.getSource("atlas-borders").setData(bordersFc);
-    if (mlMap.getSource("atlas-region-labels")) mlMap.getSource("atlas-region-labels").setData(labelsFc);
+    sendBordersToMap();
 
     const isVegas = state.atlas === "vegas";
     const isOverview = Boolean(state.region && state.region.isOverview);
@@ -2708,7 +2716,7 @@
     }
     if (state.bordersByAtlas.has(atlas)) return;
     try {
-      const geo = await fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/borders`);
+      const geo = await fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/borders?v=2`);
       state.bordersByAtlas.set(atlas, geo);
       state.regionLabelsByAtlas.set(atlas, computeRegionLabelGeoJson(geo));
     } catch (e) {
@@ -2760,7 +2768,7 @@
     let meta;
     try {
       [meta] = await Promise.all([
-        fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=10`),
+        fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=11`),
         ensureAtlasBordersLoaded(atlas),
       ]);
     } catch (e) {
@@ -2826,7 +2834,7 @@
     const isInitialLoad = Boolean(opts.isInitialLoad);
     let data;
     try {
-      data = await fetchJson(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=10`);
+      data = await fetchJson(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=11`);
     } catch (e) {
       if (seq !== navSeq) return;
       if (state.region && state.atlas !== "vegas") regionSelect.value = state.region.slug;
@@ -3115,9 +3123,14 @@
   function ensureGlobalSearchIndex() {
     if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
     if (!globalSearchPromise) {
-      globalSearchPromise = fetchJson("/api/atlas/search-index?v=10")
+      globalSearchPromise = fetchJson("/api/atlas/search-index?v=11")
         .then((rows) => {
-          globalSearchIndex = rows.map((row) => ({ row, name: searchText(row[4]), region: searchText(row[2]) }));
+          globalSearchIndex = rows.map((row) => ({
+            row,
+            name: searchText(row[4]),
+            region: searchText(row[2]),
+            aliases: (row[10] || "").split("; ").map((alias) => ({ alias, text: searchText(alias) })),
+          }));
           return globalSearchIndex;
         })
         .catch((e) => {
@@ -3145,8 +3158,10 @@
     if (searchInput.value !== typed) return; // changed or cleared while the index loaded
     const matches = [];
     for (let i = 0; i < rows.length && matches.length < 8; i++) {
-      const { row, name, region } = rows[i];
-      if (name.includes(q) || region.includes(q)) matches.push(row);
+      const { row, name, region, aliases } = rows[i];
+      // Say which other name matched, or the result looks unrelated to what was typed
+      const other = name.includes(q) ? null : aliases.find(({ text }) => text.includes(q));
+      if (other || name.includes(q) || region.includes(q)) matches.push({ row, other: other?.alias });
     }
     if (!matches.length) {
       hideGlobalSearch();
@@ -3157,11 +3172,11 @@
       `<div class="global-search-header">Jump to Landmark Worldwide</div>` +
       matches
         .map(
-          (r, idx) => `
+          ({ row: r, other }, idx) => `
           <button type="button" class="global-search-item" data-idx="${idx}" role="option">
             <span class="global-search-main">
               <span class="global-search-name">${escapeHtml(r[4])}</span>
-              <span class="global-search-sub">${escapeHtml(r[2])}${r[5] ? ` · ${escapeHtml(r[5])}` : ""}</span>
+              <span class="global-search-sub">${other ? `${escapeHtml(other)} · ` : ""}${escapeHtml(r[2])}${r[5] ? ` · ${escapeHtml(r[5])}` : ""}</span>
             </span>
             <span class="global-search-badge">${atlasLabels[r[0]] || r[0]}</span>
           </button>`
@@ -3173,7 +3188,7 @@
       btn.addEventListener("click", async () => {
         const hit = matches[Number(btn.dataset.idx)];
         if (!hit) return;
-        const [targetAtlas, targetSlug, , targetId, , , , , lat, lng] = hit;
+        const [targetAtlas, targetSlug, , targetId, , , , , lat, lng] = hit.row;
         hideGlobalSearch();
         stopTour();
         searchInput.value = "";
@@ -3198,7 +3213,7 @@
         }
         const arrived = () => state.atlas === targetAtlas && state.region?.slug === targetSlug;
         if (!arrived()) return; // loading failed, or the user went elsewhere meanwhile
-        if (lat !== undefined) await loadExtraTile(extraTileKey(lng, lat));
+        if (typeof lat === "number") await loadExtraTile(extraTileKey(lng, lat));
         if (!arrived()) return;
         if (MOBILE_QUERY.matches) setSidebarOpen(false);
         selectLandmark(targetId, true);

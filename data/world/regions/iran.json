@@ -79,7 +79,7 @@
       "lng": 48.256111,
       "location": "Iran, Asia",
       "condition": "Ancient city in Iran, World Heritage site in Iran",
-      "summary": "Susa — Ancient city in Iran, World Heritage site in Iran in Iran.",
+      "summary": "Susa — Ancient city in Iran, World Heritage site in Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Susa",
       "notability": 145
     },
@@ -142,7 +142,7 @@
       "lng": 53.167188,
       "location": "Iran, Asia",
       "condition": "Tomb in Pasargadae, Iran",
-      "summary": "Tomb of Cyrus the Great — Tomb in Pasargadae, Iran in Iran.",
+      "summary": "Tomb of Cyrus the Great — Tomb in Pasargadae, Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Cyrus_the_Great",
       "notability": 85
     },
@@ -170,6 +170,7 @@
     {
       "id": "iran-bam-citadel",
       "name": "Bam Citadel",
+      "aliases": "Arg-e Bam",
       "built": -500,
       "yearDisplay": "500 BC",
       "ruinedYear": null,
@@ -184,7 +185,7 @@
       "lng": 58.368475,
       "location": "Iran, Asia",
       "condition": "UNESCO World Heritage Site · Citadel in Bam, Iran",
-      "summary": "Bam Citadel — UNESCO World Heritage Site · Citadel in Bam, Iran in Iran.",
+      "summary": "Bam Citadel — UNESCO World Heritage Site · Citadel in Bam, Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Arg-e_Bam",
       "notability": 103
     },
@@ -224,7 +225,7 @@
       "lng": 54.076552,
       "location": "Iran, Asia",
       "condition": "Series of ancient defensive fortifications in northeastern Iran",
-      "summary": "Great Wall of Gorgan — Series of ancient defensive fortifications in northeastern Iran in Iran.",
+      "summary": "Great Wall of Gorgan — Series of ancient defensive fortifications in northeastern Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Wall_of_Gorgan",
       "notability": 58
     },
@@ -315,6 +316,7 @@
     {
       "id": "iran-blue-mosque",
       "name": "Blue Mosque",
+      "aliases": "Blue Mosque, Tabriz",
       "built": 1465,
       "yearDisplay": "1465",
       "ruinedYear": null,
@@ -479,6 +481,7 @@
     {
       "id": "iran-ardashir-palace",
       "name": "Ardashir Palace",
+      "aliases": "Palace of Ardashir",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -512,7 +515,7 @@
       "lng": 51.275528,
       "location": "Iran, Asia",
       "condition": "Football stadium in Tehran, Iran",
-      "summary": "Azadi Stadium — Football stadium in Tehran, Iran in Iran.",
+      "summary": "Azadi Stadium — Football stadium in Tehran, Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Azadi_Stadium",
       "notability": 76
     },
@@ -540,6 +543,7 @@
     {
       "id": "iran-bam",
       "name": "Bam",
+      "aliases": "Bam, Iran",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -554,13 +558,14 @@
       "lng": 58.356944,
       "location": "Iran, Asia",
       "condition": "UNESCO World Heritage Site · City in Kerman Province, Iran",
-      "summary": "Bam — UNESCO World Heritage Site · City in Kerman Province, Iran in Iran.",
+      "summary": "Bam — UNESCO World Heritage Site · City in Kerman Province, Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bam,_Iran",
       "notability": 123
     },
     {
       "id": "iran-chehel-sotun",
       "name": "Chehel Sotun",
+      "aliases": "Chehel Sotoun",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -595,13 +600,14 @@
       "lng": 48.520833,
       "location": "Iran, Asia",
       "condition": "UNESCO World Heritage Site · Complex in Khuzestan Province, Iran",
-      "summary": "Chogha Zanbil — UNESCO World Heritage Site · Complex in Khuzestan Province, Iran in Iran.",
+      "summary": "Chogha Zanbil — UNESCO World Heritage Site · Complex in Khuzestan Province, Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chogha_Zanbil",
       "notability": 128
     },
     {
       "id": "iran-church-of-saint-thaddeus",
       "name": "Church of Saint Thaddeus",
+      "aliases": "Monastery of Saint Thaddeus",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -623,6 +629,7 @@
     {
       "id": "iran-cultural-landscape-of-hawraman-uramanat",
       "name": "Cultural Landscape of Hawraman/Uramanat",
+      "aliases": "Cultural Landscape of Uramanat",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -636,13 +643,14 @@
       "lng": 46.47785,
       "location": "Iran, Asia",
       "condition": "World Heritage site in Iran",
-      "summary": "Cultural Landscape of Hawraman/Uramanat — World Heritage site in Iran in Iran.",
+      "summary": "Cultural Landscape of Hawraman/Uramanat — World Heritage site in Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cultural_Landscape_of_Uramanat",
       "notability": 61
     },
     {
       "id": "iran-dasht-e-lut",
       "name": "Dasht-e Lut",
+      "aliases": "Lut Desert",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -657,13 +665,14 @@
       "lng": 59.241111,
       "location": "Iran, Asia",
       "condition": "UNESCO World Heritage Site · Desert in Iran",
-      "summary": "Dasht-e Lut — UNESCO World Heritage Site · Desert in Iran in Iran.",
+      "summary": "Dasht-e Lut — UNESCO World Heritage Site · Desert in Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lut_Desert",
       "notability": 125
     },
     {
       "id": "iran-dzordzor-chapel",
       "name": "Dzordzor Chapel",
+      "aliases": "Chapel of Dzordzor",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -677,7 +686,7 @@
       "lng": 44.476222,
       "location": "Iran, Asia",
       "condition": "A church in West Azerbaijan, registered as a national monument of Iran, UNESCO World Heritage Site",
-      "summary": "Dzordzor Chapel — A church in West Azerbaijan, registered as a national monument of Iran, UNESCO World Heritage Site in Iran.",
+      "summary": "Dzordzor Chapel — A church in West Azerbaijan, registered as a national monument of Iran, UNESCO World Heritage Site.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chapel_of_Dzordzor",
       "notability": 51
     },
@@ -725,6 +734,7 @@
     {
       "id": "iran-ferdowsi-mausoleum",
       "name": "Ferdowsi Mausoleum",
+      "aliases": "Tomb of Ferdowsi",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -806,6 +816,7 @@
     {
       "id": "iran-hecatompylos",
       "name": "Hecatompylos",
+      "aliases": "Qumis, Iran",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -819,7 +830,7 @@
       "lng": 54.103672,
       "location": "Iran, Asia",
       "condition": "Former city in Persia",
-      "summary": "Hecatompylos — Former city in Persia in Iran.",
+      "summary": "Hecatompylos — Former city in Persia, Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qumis,_Iran",
       "notability": 50
     },
@@ -840,7 +851,7 @@
       "lng": 52.909444,
       "location": "Iran, Asia",
       "condition": "An ancient city in Fars Province, Iran, a monument registered in the National Monuments List of Iran",
-      "summary": "Istakhr — An ancient city in Fars Province, Iran, a monument registered in the National Monuments List of Iran in Iran.",
+      "summary": "Istakhr — An ancient city in Fars Province, Iran, a monument registered in the National Monuments List of Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Istakhr",
       "notability": 71
     },
@@ -881,7 +892,7 @@
       "lng": 50.914722,
       "location": "Iran, Asia",
       "condition": "Mosque in Qom County, Iran",
-      "summary": "Jamkaran Mosque — Mosque in Qom County, Iran in Iran.",
+      "summary": "Jamkaran Mosque — Mosque in Qom County, Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jamkaran_Mosque",
       "notability": 56
     },
@@ -901,13 +912,14 @@
       "lng": 57.766667,
       "location": "Iran, Asia",
       "condition": "Early Bronze Age culture in Iran",
-      "summary": "Jiroft culture — Early Bronze Age culture in Iran in Iran.",
+      "summary": "Jiroft culture — Early Bronze Age culture in Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jiroft_culture",
       "notability": 60
     },
     {
       "id": "iran-karim-khan-citadel",
       "name": "Karim Khan Citadel",
+      "aliases": "Arg of Karim Khan",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -961,13 +973,14 @@
       "lng": 48.989722,
       "location": "Iran, Asia",
       "condition": "City in Gilan Province, Iran",
-      "summary": "Masuleh — City in Gilan Province, Iran in Iran.",
+      "summary": "Masuleh — City in Gilan Province, Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Masuleh",
       "notability": 67
     },
     {
       "id": "iran-maymand",
       "name": "Maymand",
+      "aliases": "Meymand, Kerman",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1002,13 +1015,14 @@
       "lng": 51.375333,
       "location": "Iran, Asia",
       "condition": "Tower in Tehran, Iran",
-      "summary": "Milad Tower — Tower in Tehran, Iran in Iran.",
+      "summary": "Milad Tower — Tower in Tehran, Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Milad_Tower",
       "notability": 85
     },
     {
       "id": "iran-nader-shah-mausoleum",
       "name": "Nader Shah Mausoleum",
+      "aliases": "Tomb of Nader Shah",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1029,6 +1043,7 @@
     {
       "id": "iran-naqsh-e-rustam",
       "name": "Naqsh-e Rustam",
+      "aliases": "Naqsh-e Rostam",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1061,7 +1076,7 @@
       "lng": 51.434167,
       "location": "Iran, Asia",
       "condition": "National library in Tehran, Iran",
-      "summary": "National Library and Archives of Iran — National library in Tehran, Iran in Iran.",
+      "summary": "National Library and Archives of Iran — National library in Tehran, Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Library_and_Archives_of_Iran",
       "notability": 51
     },
@@ -1089,6 +1104,7 @@
     {
       "id": "iran-omar-khayyam-mausoleum",
       "name": "Omar Khayyam Mausoleum",
+      "aliases": "Mausoleum of Omar Khayyám",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1122,7 +1138,7 @@
       "lng": 48.248889,
       "location": "Iran, Asia",
       "condition": "Palace in Shush, Iran",
-      "summary": "Palace of Darius in Susa — Palace in Shush, Iran in Iran.",
+      "summary": "Palace of Darius in Susa — Palace in Shush, Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Darius_in_Susa",
       "notability": 52
     },
@@ -1150,6 +1166,7 @@
     {
       "id": "iran-persian-caravanserai",
       "name": "Persian Caravanserai",
+      "aliases": "The Persian Caravanserai",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1163,7 +1180,7 @@
       "lng": 51.420136,
       "location": "Iran, Asia",
       "condition": "UNESCO World Heritage Site in Iran",
-      "summary": "Persian Caravanserai — UNESCO World Heritage Site in Iran in Iran.",
+      "summary": "Persian Caravanserai — UNESCO World Heritage Site in Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Persian_Caravanserai",
       "notability": 66
     },
@@ -1183,7 +1200,7 @@
       "lng": 58.654444,
       "location": "Iran, Asia",
       "condition": "UNESCO World Heritage Site in Iran",
-      "summary": "Persian Qanat — UNESCO World Heritage Site in Iran in Iran.",
+      "summary": "Persian Qanat — UNESCO World Heritage Site in Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Persian_Qanat",
       "notability": 54
     },
@@ -1201,7 +1218,7 @@
       "lng": 51.420833,
       "location": "Iran, Asia",
       "condition": "Office building in Tehran, Iran",
-      "summary": "Plasco Building — Office building in Tehran, Iran in Iran.",
+      "summary": "Plasco Building — Office building in Tehran, Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Plasco_Building",
       "notability": 56
     },
@@ -1228,6 +1245,7 @@
     {
       "id": "iran-sa-dabad-palace",
       "name": "Sa'dabad Palace",
+      "aliases": "Sa'dabad Complex",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1249,6 +1267,7 @@
     {
       "id": "iran-saadi-mausoleum",
       "name": "Saadi Mausoleum",
+      "aliases": "Tomb of Saadi",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1269,6 +1288,7 @@
     {
       "id": "iran-saint-john-church",
       "name": "Saint John Church",
+      "aliases": "Saint John Church of Sohrol",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1323,7 +1343,7 @@
       "lng": 51.57045,
       "location": "Iran, Asia",
       "condition": "UNESCO World Heritage Site in Iran",
-      "summary": "Sassanid Archaeological Landscape of Fars Region — UNESCO World Heritage Site in Iran in Iran.",
+      "summary": "Sassanid Archaeological Landscape of Fars Region — UNESCO World Heritage Site in Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sassanid_Archaeological_Landscape_of_Fars_Region",
       "notability": 71
     },
@@ -1364,13 +1384,14 @@
       "lng": 61.331944,
       "location": "Iran, Asia",
       "condition": "UNESCO World Heritage Site · Archaeological site in Sistan and Baluchistan Province, Iran",
-      "summary": "Shahr-e Sukhteh — UNESCO World Heritage Site · Archaeological site in Sistan and Baluchistan Province, Iran in Iran.",
+      "summary": "Shahr-e Sukhteh — UNESCO World Heritage Site · Archaeological site in Sistan and Baluchistan Province, Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shahr-e_Sukhteh",
       "notability": 108
     },
     {
       "id": "iran-shushtar-historical-hydraulic-system",
       "name": "Shushtar Historical Hydraulic System",
+      "aliases": "Shoushtar Historical Hydraulic System",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1406,13 +1427,14 @@
       "lng": 48.7975,
       "location": "Iran, Asia",
       "condition": "UNESCO World Heritage Site · City in Zanjan Province, Iran",
-      "summary": "Soltaniyeh — UNESCO World Heritage Site · City in Zanjan Province, Iran in Iran.",
+      "summary": "Soltaniyeh — UNESCO World Heritage Site · City in Zanjan Province, Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Soltaniyeh",
       "notability": 110
     },
     {
       "id": "iran-soltaniyeh-dome",
       "name": "Soltaniyeh Dome",
+      "aliases": "Dome of Soltaniyeh",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1433,6 +1455,7 @@
     {
       "id": "iran-tabriz-bazaar",
       "name": "Tabriz Bazaar",
+      "aliases": "Bazaar of Tabriz",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1548,7 +1571,7 @@
       "lng": 48.512861,
       "location": "Iran, Asia",
       "condition": "Mausoleum in Hamadan, Iran",
-      "summary": "Tomb of Esther and Mordechai — Mausoleum in Hamadan, Iran in Iran.",
+      "summary": "Tomb of Esther and Mordechai — Mausoleum in Hamadan, Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Esther_and_Mordechai",
       "notability": 52
     },
@@ -1569,13 +1592,14 @@
       "lng": 51.398333,
       "location": "Iran, Asia",
       "condition": "UNESCO World Heritage Site · Railway in Iran",
-      "summary": "Trans-Iranian railway — UNESCO World Heritage Site · Railway in Iran in Iran.",
+      "summary": "Trans-Iranian railway — UNESCO World Heritage Site · Railway in Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Trans-Iranian_Railway",
       "notability": 85
     },
     {
       "id": "iran-tughrul-tower",
       "name": "Tughrul Tower",
+      "aliases": "Toghrol Tower",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1628,14 +1652,15 @@
       "lat": 38.026667,
       "lng": 46.295833,
       "location": "Iran, Asia",
-      "condition": "Multi-purpose stadium in Tabriz, Iran",
-      "summary": "Yadegar-e Emam Stadium — Multi-purpose stadium in Tabriz, Iran in Iran.",
+      "condition": "Multi-purpose stadium in Tabriz, Iran",
+      "summary": "Yadegar-e Emam Stadium — Multi-purpose stadium in Tabriz, Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Yadegar-e_Emam_Stadium_(Tabriz)",
       "notability": 49
     },
     {
       "id": "iran-zendan-e-soleyman",
       "name": "Zendan-e Soleyman",
+      "aliases": "Prison of Solomon",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1751,7 +1776,7 @@
       "lng": 51.414611,
       "location": "Iran, Asia",
       "condition": "Museum in Tehran, Iran",
-      "summary": "National Museum of Iran — Museum in Tehran, Iran in Iran.",
+      "summary": "National Museum of Iran — Museum in Tehran, Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Museum_of_Iran",
       "notability": 63
     },
@@ -1771,7 +1796,7 @@
       "lng": 48.486667,
       "location": "Iran, Asia",
       "condition": "Mountain in Iran",
-      "summary": "Alvand — Mountain in Iran in Iran.",
+      "summary": "Alvand — Mountain in Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Alvand",
       "notability": 49
     },
@@ -1791,7 +1816,7 @@
       "lng": 46.7,
       "location": "Iran, Asia",
       "condition": "Mountainous area in Iran, biosphere reserve",
-      "summary": "Arasbaran — Mountainous area in Iran, biosphere reserve in Iran.",
+      "summary": "Arasbaran — Mountainous area in Iran, biosphere reserve.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Arasbaran",
       "notability": 49
     },
@@ -1831,13 +1856,14 @@
       "lng": 44.91861,
       "location": "Iran, Asia",
       "condition": "Mountain on the Iraq–Iran border",
-      "summary": "Cheekha Dar — Mountain on the Iraq–Iran border in Iran.",
+      "summary": "Cheekha Dar — Mountain on the Iraq–Iran border.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cheekha_Dar",
       "notability": 55
     },
     {
       "id": "iran-cypress-of-abarkuh",
       "name": "Cypress of Abarkuh",
+      "aliases": "Sarv-e Abarkuh",
       "built": 1950,
       "yearDisplay": "Natural Icon",
       "ruinedYear": null,
@@ -1871,13 +1897,14 @@
       "lng": 52.109167,
       "location": "Iran, Asia",
       "condition": "Potentially active stratovolcano, the highest peak in Iran",
-      "summary": "Mount Damavand — Potentially active stratovolcano, the highest peak in Iran in Iran.",
+      "summary": "Mount Damavand — Potentially active stratovolcano, the highest peak in Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Damavand",
       "notability": 122
     },
     {
       "id": "iran-mount-taftan",
       "name": "Mount Taftan",
+      "aliases": "Taftan (volcano)",
       "built": 1950,
       "yearDisplay": "Natural Icon",
       "ruinedYear": null,
@@ -1891,7 +1918,7 @@
       "lng": 61.133333,
       "location": "Iran, Asia",
       "condition": "Volcano mountain in Iran",
-      "summary": "Mount Taftan — Volcano mountain in Iran in Iran.",
+      "summary": "Mount Taftan — Volcano mountain in Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Taftan_(volcano)",
       "notability": 58
     },
@@ -1911,7 +1938,7 @@
       "lng": 51.880556,
       "location": "Iran, Asia",
       "condition": "Salt lake in Iran",
-      "summary": "Namak Lake — Salt lake in Iran in Iran.",
+      "summary": "Namak Lake — Salt lake in Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Namak_Lake",
       "notability": 54
     },
@@ -1931,7 +1958,7 @@
       "lng": 51.708056,
       "location": "Iran, Asia",
       "condition": "Mountain in Natanz County, Iran",
-      "summary": "Pickaxe Mountain — Mountain in Natanz County, Iran in Iran.",
+      "summary": "Pickaxe Mountain — Mountain in Natanz County, Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pickaxe_Mountain",
       "notability": 60
     },
@@ -1951,7 +1978,7 @@
       "lng": 47.836944,
       "location": "Iran, Asia",
       "condition": "Mountain in Iran",
-      "summary": "Sabalan — Mountain in Iran in Iran.",
+      "summary": "Sabalan — Mountain in Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sabalan",
       "notability": 70
     },
@@ -1971,13 +1998,14 @@
       "lng": 46.5,
       "location": "Iran, Asia",
       "condition": "Stratovolcano in Iran",
-      "summary": "Sahand — Stratovolcano in Iran in Iran.",
+      "summary": "Sahand — Stratovolcano in Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sahand",
       "notability": 56
     },
     {
       "id": "iran-urmia-lake",
       "name": "Urmia Lake",
+      "aliases": "Lake Urmia",
       "built": 1950,
       "yearDisplay": "Natural Icon",
       "ruinedYear": null,
@@ -1991,7 +2019,7 @@
       "lng": 45.405,
       "location": "Iran, Asia",
       "condition": "Salt lake in Iran",
-      "summary": "Urmia Lake — Salt lake in Iran in Iran.",
+      "summary": "Urmia Lake — Salt lake in Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Urmia",
       "notability": 121
     },
@@ -2011,7 +2039,7 @@
       "lng": 50.0775,
       "location": "Iran, Asia",
       "condition": "Mountain in Iran",
-      "summary": "Zard Kuh — Mountain in Iran in Iran.",
+      "summary": "Zard Kuh — Mountain in Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zard-Kuh",
       "notability": 48
     },
@@ -2049,7 +2077,7 @@
       "lng": 51.384,
       "location": "Iran, Asia",
       "condition": "Prison in Tehran, Iran",
-      "summary": "Evin Prison — Prison in Tehran, Iran in Iran.",
+      "summary": "Evin Prison — Prison in Tehran, Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Evin_Prison",
       "notability": 65
     },
@@ -2067,13 +2095,14 @@
       "lng": 51.370183,
       "location": "Iran, Asia",
       "condition": "Cemetery in metropolitan Tehran, Iran",
-      "summary": "Behesht-e Zahra — Cemetery in metropolitan Tehran, Iran in Iran.",
+      "summary": "Behesht-e Zahra — Cemetery in metropolitan Tehran, Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Behesht-e_Zahra",
       "notability": 47
     },
     {
       "id": "iran-imam-khomeini-mausoleum",
       "name": "imam Khomeini Mausoleum",
+      "aliases": "Mausoleum of Ruhollah Khomeini",
       "built": 1989,
       "yearDisplay": "1989",
       "ruinedYear": null,
@@ -2085,7 +2114,7 @@
       "lng": 51.3665,
       "location": "Iran, Asia",
       "condition": "Mausoleum in metropolitan Tehran, Iran",
-      "summary": "imam Khomeini Mausoleum — Mausoleum in metropolitan Tehran, Iran in Iran.",
+      "summary": "imam Khomeini Mausoleum — Mausoleum in metropolitan Tehran, Iran.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Ruhollah_Khomeini",
       "notability": 67
     }

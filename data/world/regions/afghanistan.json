@@ -78,7 +78,7 @@
       "lng": 69.195,
       "location": "Afghanistan, Asia",
       "condition": "A coin hoard discovered in the vicinity of Kabul, Afghanistan in 1933 that contained numerous Achaemenid coins as well as many Greek coins from the 5th and 4th centuries BCE",
-      "summary": "Kabul hoard — A coin hoard discovered in the vicinity of Kabul, Afghanistan in 1933 that contained numerous Achaemenid coins as well as many Greek coins from the 5th and 4th centuries BCE in Afghanistan.",
+      "summary": "Kabul hoard — A coin hoard discovered in the vicinity of Kabul, Afghanistan in 1933 that contained numerous Achaemenid coins as well as many Greek coins from the 5th and 4th centuries BCE.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kabul_hoard",
       "notability": 32
     },
@@ -98,7 +98,7 @@
       "lng": 66.885233,
       "location": "Afghanistan, Asia",
       "condition": "Ruined mosque in Balkh Province, Afghanistan",
-      "summary": "Haji Piyada Mosque — Ruined mosque in Balkh Province, Afghanistan in Afghanistan.",
+      "summary": "Haji Piyada Mosque — Ruined mosque in Balkh Province, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Haji_Piyada_Mosque",
       "notability": 44
     },
@@ -118,7 +118,7 @@
       "lng": 62.191333,
       "location": "Afghanistan, Asia",
       "condition": "Bridge in Afghanistan",
-      "summary": "Malan bridge — Bridge in Afghanistan in Afghanistan.",
+      "summary": "Malan bridge — Bridge in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Malan_Bridge",
       "notability": 30
     },
@@ -138,13 +138,14 @@
       "lng": 68.442493,
       "location": "Afghanistan, Asia",
       "condition": "Palace ruins in Ghazni, Afghanistan",
-      "summary": "Palace of Sultan Mas'ud III — Palace ruins in Ghazni, Afghanistan in Afghanistan.",
+      "summary": "Palace of Sultan Mas'ud III — Palace ruins in Ghazni, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Sultan_Mas'ud_III",
       "notability": 30
     },
     {
       "id": "afghanistan-shad-i-mashhad",
       "name": "Shad-i Mashhad",
+      "aliases": "Shah-e Mashhad",
       "built": 1150,
       "yearDisplay": "1150",
       "ruinedYear": null,
@@ -158,7 +159,7 @@
       "lng": 63.992778,
       "location": "Afghanistan, Asia",
       "condition": "Archaeological site in Afghanistan",
-      "summary": "Shad-i Mashhad — Archaeological site in Afghanistan in Afghanistan.",
+      "summary": "Shad-i Mashhad — Archaeological site in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shah-e_Mashhad",
       "notability": 26
     },
@@ -179,13 +180,14 @@
       "lng": 64.515888,
       "location": "Afghanistan, Asia",
       "condition": "Minaret in Afghanistan",
-      "summary": "Minaret of Jam — Minaret in Afghanistan in Afghanistan.",
+      "summary": "Minaret of Jam — Minaret in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Minaret_of_Jam",
       "notability": 115
     },
     {
       "id": "afghanistan-friday-mosque-of-herat",
       "name": "Friday Mosque of Herat",
+      "aliases": "Great Mosque of Herat",
       "built": 1200,
       "yearDisplay": "1200",
       "ruinedYear": null,
@@ -199,7 +201,7 @@
       "lng": 62.195833,
       "location": "Afghanistan, Asia",
       "condition": "Mosque in Afghanistan",
-      "summary": "Friday Mosque of Herat — Mosque in Afghanistan in Afghanistan.",
+      "summary": "Friday Mosque of Herat — Mosque in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Mosque_of_Herat",
       "notability": 63
     },
@@ -219,7 +221,7 @@
       "lng": 64.350822,
       "location": "Afghanistan, Asia",
       "condition": "Archeological site in Kandahar, Afghanistan",
-      "summary": "Lashkari Bazar — Archeological site in Kandahar, Afghanistan in Afghanistan.",
+      "summary": "Lashkari Bazar — Archeological site in Kandahar, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lashkari_Bazar",
       "notability": 34
     },
@@ -246,6 +248,7 @@
     {
       "id": "afghanistan-green-mosque",
       "name": "Green Mosque",
+      "aliases": "Green Mosque, Balkh",
       "built": 1421,
       "yearDisplay": "1421",
       "ruinedYear": null,
@@ -259,13 +262,14 @@
       "lng": 66.896701,
       "location": "Afghanistan, Asia",
       "condition": "Mosque in Balkh",
-      "summary": "Green Mosque — Mosque in Balkh in Afghanistan.",
+      "summary": "Green Mosque — Mosque in Balkh, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Green_Mosque,_Balkh",
       "notability": 49
     },
     {
       "id": "afghanistan-khwaja-abdullah-ansari-mausoleum",
       "name": "Khwaja Abdullah Ansari Mausoleum",
+      "aliases": "Shrine of Khwaja Abdullah",
       "built": 1425,
       "yearDisplay": "1425",
       "ruinedYear": null,
@@ -279,13 +283,14 @@
       "lng": 62.240472,
       "location": "Afghanistan, Asia",
       "condition": "Sufi funerary compound near Herat, Afghanistan",
-      "summary": "Khwaja Abdullah Ansari Mausoleum — Sufi funerary compound near Herat, Afghanistan in Afghanistan.",
+      "summary": "Khwaja Abdullah Ansari Mausoleum — Sufi funerary compound near Herat, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shrine_of_Khwaja_Abdullah",
       "notability": 35
     },
     {
       "id": "afghanistan-mousallah-complex",
       "name": "Mousallah Complex",
+      "aliases": "Musalla complex",
       "built": 1437,
       "yearDisplay": "1437",
       "ruinedYear": null,
@@ -306,6 +311,7 @@
     {
       "id": "afghanistan-blue-mosque",
       "name": "Blue Mosque",
+      "aliases": "Mausoleum of Imam Ali",
       "built": 1481,
       "yearDisplay": "1481",
       "ruinedYear": null,
@@ -320,7 +326,7 @@
       "lng": 67.110833,
       "location": "Afghanistan, Asia",
       "condition": "Mosque and mausoleum in Mazar-i-Sharif, Afghanistan",
-      "summary": "Blue Mosque — Mosque and mausoleum in Mazar-i-Sharif, Afghanistan in Afghanistan.",
+      "summary": "Blue Mosque — Mosque and mausoleum in Mazar-i-Sharif, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Imam_Ali",
       "notability": 76
     },
@@ -341,13 +347,14 @@
       "lng": 69.16,
       "location": "Afghanistan, Asia",
       "condition": "Park in Kabul, Afghanistan",
-      "summary": "Gardens of Babur — Park in Kabul, Afghanistan in Afghanistan.",
+      "summary": "Gardens of Babur — Park in Kabul, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gardens_of_Babur",
       "notability": 72
     },
     {
       "id": "afghanistan-tomb-of-timur-shah-durrani",
       "name": "Tomb of Timur Shah Durrani",
+      "aliases": "Mausoleum of Timur Shah Durrani",
       "built": 1815,
       "yearDisplay": "1815",
       "ruinedYear": null,
@@ -361,7 +368,7 @@
       "lng": 69.175368,
       "location": "Afghanistan, Asia",
       "condition": "Monument in Kabul, Afghanistan",
-      "summary": "Tomb of Timur Shah Durrani — Monument in Kabul, Afghanistan in Afghanistan.",
+      "summary": "Tomb of Timur Shah Durrani — Monument in Kabul, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Timur_Shah_Durrani",
       "notability": 25
     },
@@ -382,7 +389,7 @@
       "lng": 69.410833,
       "location": "Afghanistan, Asia",
       "condition": "Ruined Hellenistic city in Afghanistan",
-      "summary": "Ai-Khanoum — Ruined Hellenistic city in Afghanistan in Afghanistan.",
+      "summary": "Ai-Khanoum — Ruined Hellenistic city in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ai-Khanoum",
       "notability": 74
     },
@@ -402,13 +409,14 @@
       "lng": 67.25,
       "location": "Afghanistan, Asia",
       "condition": "Heritage site in Uzbekistan",
-      "summary": "Ak Astana-Baba — Heritage site in Uzbekistan in Afghanistan.",
+      "summary": "Ak Astana-Baba — Heritage site in Uzbekistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ak_Astana-Baba",
       "notability": 25
     },
     {
       "id": "afghanistan-al-khakim-at-termezi-mavsoleum",
       "name": "Al-Khakim at-Termezi mavsoleum",
+      "aliases": "Hakim at-Termizi Mausoleum",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -422,13 +430,14 @@
       "lng": 67.189121,
       "location": "Afghanistan, Asia",
       "condition": "Mausoleum in Uzbekistan",
-      "summary": "Al-Khakim at-Termezi mavsoleum — Mausoleum in Uzbekistan in Afghanistan.",
+      "summary": "Al-Khakim at-Termezi mavsoleum — Mausoleum in Uzbekistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hakim_at-Termizi_Mausoleum",
       "notability": 31
     },
     {
       "id": "afghanistan-alexandria-on-the-caucasus",
       "name": "Alexandria on the Caucasus",
+      "aliases": "Alexandria in the Caucasus",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -449,6 +458,7 @@
     {
       "id": "afghanistan-arg",
       "name": "Arg",
+      "aliases": "Arg, Kabul",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -460,13 +470,14 @@
       "lng": 69.1789,
       "location": "Afghanistan, Asia",
       "condition": "Presidential palace in Kabul, Afghanistan",
-      "summary": "Arg — Presidential palace in Kabul, Afghanistan in Afghanistan.",
+      "summary": "Arg — Presidential palace in Kabul, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Arg,_Kabul",
       "notability": 59
     },
     {
       "id": "afghanistan-bagram-hoard",
       "name": "Bagram Hoard",
+      "aliases": "Treasure of Begram",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -480,13 +491,14 @@
       "lng": 69.3,
       "location": "Afghanistan, Asia",
       "condition": "Ancient carvings from Afghanistan",
-      "summary": "Bagram Hoard — Ancient carvings from Afghanistan in Afghanistan.",
+      "summary": "Bagram Hoard — Ancient carvings from Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Treasure_of_Begram",
       "notability": 35
     },
     {
       "id": "afghanistan-bala-hissar",
       "name": "Bala Hissar",
+      "aliases": "Bala Hissar, Kabul",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -500,13 +512,14 @@
       "lng": 69.191667,
       "location": "Afghanistan, Asia",
       "condition": "Fort in Kabul, Afghanistan",
-      "summary": "Bala Hissar — Fort in Kabul, Afghanistan in Afghanistan.",
+      "summary": "Bala Hissar — Fort in Kabul, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bala_Hissar,_Kabul",
       "notability": 54
     },
     {
       "id": "afghanistan-band-e-qarghah",
       "name": "Band-e Qarghah",
+      "aliases": "Qargha Dam",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -518,7 +531,7 @@
       "lng": 69.03442,
       "location": "Afghanistan, Asia",
       "condition": "Dam in Afghanistan",
-      "summary": "Band-e Qarghah — Dam in Afghanistan in Afghanistan.",
+      "summary": "Band-e Qarghah — Dam in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qargha_Dam",
       "notability": 26
     },
@@ -539,7 +552,7 @@
       "lng": 67.826803,
       "location": "Afghanistan, Asia",
       "condition": "Sculptures in Afghanistan before 2001",
-      "summary": "Buddhas of Bamiyan — Sculptures in Afghanistan before 2001 in Afghanistan.",
+      "summary": "Buddhas of Bamiyan — Sculptures in Afghanistan before 2001.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Buddhas_of_Bamiyan",
       "notability": 135
     },
@@ -559,7 +572,7 @@
       "lng": 69.151944,
       "location": "Afghanistan, Asia",
       "condition": "Palace in Kabul, Afghanistan",
-      "summary": "Chihil Sutun — Palace in Kabul, Afghanistan in Afghanistan.",
+      "summary": "Chihil Sutun — Palace in Kabul, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chihil_Sutun",
       "notability": 32
     },
@@ -619,7 +632,7 @@
       "lng": 66.8736,
       "location": "Afghanistan, Asia",
       "condition": "Ancient Achaemenid city in Central Asia",
-      "summary": "Cyropolis — Ancient Achaemenid city in Central Asia in Afghanistan.",
+      "summary": "Cyropolis — Ancient Achaemenid city in Central Asia, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cyropolis",
       "notability": 39
     },
@@ -637,7 +650,7 @@
       "lng": 65.89241,
       "location": "Afghanistan, Asia",
       "condition": "Dam in Afghanistan",
-      "summary": "Dahla Dam — Dam in Afghanistan in Afghanistan.",
+      "summary": "Dahla Dam — Dam in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dahla_Dam",
       "notability": 31
     },
@@ -658,7 +671,7 @@
       "lng": 70.0,
       "location": "Afghanistan, Asia",
       "condition": "Cave and archaeological site in Afghanistan",
-      "summary": "Darra-e Kur — Cave and archaeological site in Afghanistan in Afghanistan.",
+      "summary": "Darra-e Kur — Cave and archaeological site in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Darra-e_Kur",
       "notability": 30
     },
@@ -676,13 +689,14 @@
       "lng": 70.363333,
       "location": "Afghanistan, Asia",
       "condition": "Dam in Afghanistan",
-      "summary": "Darunta Dam — Dam in Afghanistan in Afghanistan.",
+      "summary": "Darunta Dam — Dam in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Darunta_Dam",
       "notability": 34
     },
     {
       "id": "afghanistan-emchi-tepe",
       "name": "Emchi-Tepe",
+      "aliases": "Yemshi Tepe",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -716,13 +730,14 @@
       "lng": 62.11211,
       "location": "Afghanistan, Asia",
       "condition": "Citadel in Farah, Afghanistan",
-      "summary": "Farah Citadel — Citadel in Farah, Afghanistan in Afghanistan.",
+      "summary": "Farah Citadel — Citadel in Farah, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Farah_Citadel",
       "notability": 27
     },
     {
       "id": "afghanistan-fondukistan-monestary",
       "name": "Fondukistan Monestary",
+      "aliases": "Fondukistan monastery",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -736,7 +751,7 @@
       "lng": 68.881672,
       "location": "Afghanistan, Asia",
       "condition": "Archeological site in Ghorband Valley in Afghanistan",
-      "summary": "Fondukistan Monestary — Archeological site in Ghorband Valley in Afghanistan in Afghanistan.",
+      "summary": "Fondukistan Monestary — Archeological site in Ghorband Valley in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fondukistan_monastery",
       "notability": 31
     },
@@ -756,13 +771,14 @@
       "lng": 62.18525,
       "location": "Afghanistan, Asia",
       "condition": "Mausoleum in Herat, Afghanistan",
-      "summary": "Gawhar Shad Mausoleum — Mausoleum in Herat, Afghanistan in Afghanistan.",
+      "summary": "Gawhar Shad Mausoleum — Mausoleum in Herat, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gawhar_Shad_Mausoleum",
       "notability": 34
     },
     {
       "id": "afghanistan-ghazi-amanullah-khan-international-cricket-stadium",
       "name": "Ghazi Amanullah Khan International Cricket Stadium",
+      "aliases": "Ghazi Amanullah International Cricket Stadium",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -796,7 +812,7 @@
       "lng": 69.166667,
       "location": "Afghanistan, Asia",
       "condition": "Place in Kabul Province, Afghanistan",
-      "summary": "Guldara stupa — Place in Kabul Province, Afghanistan in Afghanistan.",
+      "summary": "Guldara stupa — Place in Kabul Province, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Guldara_stupa",
       "notability": 25
     },
@@ -816,13 +832,14 @@
       "lng": 62.188611,
       "location": "Afghanistan, Asia",
       "condition": "Historic citadel in Herat, Afghanistan",
-      "summary": "Herat Citadel — Historic citadel in Herat, Afghanistan in Afghanistan.",
+      "summary": "Herat Citadel — Historic citadel in Herat, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Herat_Citadel",
       "notability": 46
     },
     {
       "id": "afghanistan-id-gah-mosque",
       "name": "Id Gah Mosque",
+      "aliases": "Eidgah Mosque",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -836,13 +853,14 @@
       "lng": 69.19,
       "location": "Afghanistan, Asia",
       "condition": "Mosque in Afghanistan",
-      "summary": "Id Gah Mosque — Mosque in Afghanistan in Afghanistan.",
+      "summary": "Id Gah Mosque — Mosque in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Eidgah_Mosque",
       "notability": 39
     },
     {
       "id": "afghanistan-kabul-national-cricket-stadium",
       "name": "Kabul National Cricket Stadium",
+      "aliases": "Kabul International Cricket Stadium",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -876,7 +894,7 @@
       "lng": 69.1729,
       "location": "Afghanistan, Asia",
       "condition": "Abandoned synagogue in Afghanistan",
-      "summary": "Kabul synagogue — Abandoned synagogue in Afghanistan in Afghanistan.",
+      "summary": "Kabul synagogue — Abandoned synagogue in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kabul_synagogue",
       "notability": 38
     },
@@ -894,7 +912,7 @@
       "lng": 61.916667,
       "location": "Afghanistan, Asia",
       "condition": "Dam in Chahar Burjak District, Nimruz Province",
-      "summary": "Kamal Khan Dam — Dam in Chahar Burjak District, Nimruz Province in Afghanistan.",
+      "summary": "Kamal Khan Dam — Dam in Chahar Burjak District, Nimruz Province, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kamal_Khan_Dam",
       "notability": 26
     },
@@ -934,7 +952,7 @@
       "lng": 69.10902,
       "location": "Afghanistan, Asia",
       "condition": "Archaeological site near Kabul, Afghanistan",
-      "summary": "Khair Khaneh — Archaeological site near Kabul, Afghanistan in Afghanistan.",
+      "summary": "Khair Khaneh — Archaeological site near Kabul, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Khair_Khaneh",
       "notability": 28
     },
@@ -954,7 +972,7 @@
       "lng": 69.916944,
       "location": "Afghanistan, Asia",
       "condition": "Mosque Afghanistan",
-      "summary": "Khost Mosque — Mosque Afghanistan in Afghanistan.",
+      "summary": "Khost Mosque — Mosque Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Khost_Mosque",
       "notability": 31
     },
@@ -974,7 +992,7 @@
       "lng": 64.370156,
       "location": "Afghanistan, Asia",
       "condition": "Mosque in Lashkargah, Afghanistan",
-      "summary": "Lashkar Gah Mosque — Mosque in Lashkargah, Afghanistan in Afghanistan.",
+      "summary": "Lashkar Gah Mosque — Mosque in Lashkargah, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lashkargah_Mosque",
       "notability": 25
     },
@@ -1014,7 +1032,7 @@
       "lng": 65.25,
       "location": "Afghanistan, Asia",
       "condition": "Archaeological site in Kandahar province in Afghanistan",
-      "summary": "Mundigak — Archaeological site in Kandahar province in Afghanistan in Afghanistan.",
+      "summary": "Mundigak — Archaeological site in Kandahar province in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mundigak",
       "notability": 46
     },
@@ -1034,7 +1052,7 @@
       "lng": 69.177686,
       "location": "Afghanistan, Asia",
       "condition": "Church in Kabul, Afghanistan",
-      "summary": "Our Lady of Divine Providence Chapel, Kabul — Church in Kabul, Afghanistan in Afghanistan.",
+      "summary": "Our Lady of Divine Providence Chapel, Kabul — Church in Kabul, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Divine_Providence_Chapel,_Kabul",
       "notability": 31
     },
@@ -1052,7 +1070,7 @@
       "lng": 68.971633,
       "location": "Afghanistan, Asia",
       "condition": "Palace in Afghanistan",
-      "summary": "Paghman Hill Castle — Palace in Afghanistan in Afghanistan.",
+      "summary": "Paghman Hill Castle — Palace in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Paghman_Hill_Castle",
       "notability": 26
     },
@@ -1072,13 +1090,14 @@
       "lng": 69.180278,
       "location": "Afghanistan, Asia",
       "condition": "Mosque in Afghanistan",
-      "summary": "Pul-e Khishti Mosque — Mosque in Afghanistan in Afghanistan.",
+      "summary": "Pul-e Khishti Mosque — Mosque in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pul-e_Khishti_Mosque",
       "notability": 43
     },
     {
       "id": "afghanistan-qala-e-bost",
       "name": "Qala-e-Bost",
+      "aliases": "Fort of Bost",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1092,7 +1111,7 @@
       "lng": 64.356667,
       "location": "Afghanistan, Asia",
       "condition": "Fort in Bost, Afghanistan",
-      "summary": "Qala-e-Bost — Fort in Bost, Afghanistan in Afghanistan.",
+      "summary": "Qala-e-Bost — Fort in Bost, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_of_Bost",
       "notability": 33
     },
@@ -1112,7 +1131,7 @@
       "lng": 66.983333,
       "location": "Afghanistan, Asia",
       "condition": "Fortress in Afghanistan",
-      "summary": "Qala-i-Jangi — Fortress in Afghanistan in Afghanistan.",
+      "summary": "Qala-i-Jangi — Fortress in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qala-i-Jangi",
       "notability": 44
     },
@@ -1130,13 +1149,14 @@
       "lng": 67.773767,
       "location": "Afghanistan, Asia",
       "condition": "Canal being dug in Afghanistan",
-      "summary": "Qosh Tepa Canal — Canal being dug in Afghanistan in Afghanistan.",
+      "summary": "Qosh Tepa Canal — Canal being dug in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qosh_Tepa_Canal",
       "notability": 46
     },
     {
       "id": "afghanistan-sakhi-shrine",
       "name": "Sakhi Shrine",
+      "aliases": "Blue Mosque, Kabul",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1150,7 +1170,7 @@
       "lng": 69.146667,
       "location": "Afghanistan, Asia",
       "condition": "Shrine and mosque in Kabul, Afghqnistan",
-      "summary": "Sakhi Shrine — Shrine and mosque in Kabul, Afghqnistan in Afghanistan.",
+      "summary": "Sakhi Shrine — Shrine and mosque in Kabul, Afghqnistan, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Blue_Mosque,_Kabul",
       "notability": 36
     },
@@ -1168,13 +1188,14 @@
       "lng": 63.825278,
       "location": "Afghanistan, Asia",
       "condition": "Hydroelectric and irrigation dam project in Afganistan",
-      "summary": "Salma Dam — Hydroelectric and irrigation dam project in Afganistan in Afghanistan.",
+      "summary": "Salma Dam — Hydroelectric and irrigation dam project in Afganistan, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Salma_Dam",
       "notability": 35
     },
     {
       "id": "afghanistan-sarposa-prison",
       "name": "Sarposa prison",
+      "aliases": "Kandahar Central Jail",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1186,7 +1207,7 @@
       "lng": 65.668056,
       "location": "Afghanistan, Asia",
       "condition": "Prison in Kandahar, Afghanistan",
-      "summary": "Sarposa prison — Prison in Kandahar, Afghanistan in Afghanistan.",
+      "summary": "Sarposa prison — Prison in Kandahar, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kandahar_Central_Jail",
       "notability": 25
     },
@@ -1206,7 +1227,7 @@
       "lng": 69.171444,
       "location": "Afghanistan, Asia",
       "condition": "Mosque in Afghanistan",
-      "summary": "Shah-Do Shamshira Mosque — Mosque in Afghanistan in Afghanistan.",
+      "summary": "Shah-Do Shamshira Mosque — Mosque in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shah-Do_Shamshira_Mosque",
       "notability": 46
     },
@@ -1226,7 +1247,7 @@
       "lng": 67.838889,
       "location": "Afghanistan, Asia",
       "condition": "Human settlement in Afghanistan",
-      "summary": "Shahr-e Gholghola — Human settlement in Afghanistan in Afghanistan.",
+      "summary": "Shahr-e Gholghola — Human settlement in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shahr-e-Gholghola",
       "notability": 43
     },
@@ -1245,14 +1266,15 @@
       "lat": 30.576667,
       "lng": 62.090556,
       "location": "Afghanistan, Asia",
-      "condition": "Shahr-i Gholghola (city of Screams) is a historical, archaeological site located in Nimroz Province, Afghanistan.",
-      "summary": "Shahr-i Gholghola — Shahr-i Gholghola (city of Screams) is a historical, archaeological site located in Nimroz Province, Afghanistan. in Afghanistan.",
+      "condition": "Shahr-i Gholghola (city of Screams) is a historical, archaeological site located in Nimroz Province, Afghanistan",
+      "summary": "Shahr-i Gholghola — Shahr-i Gholghola (city of Screams) is a historical, archaeological site located in Nimroz Province, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shahr-i_Gholghola",
       "notability": 25
     },
     {
       "id": "afghanistan-sherpur-cantonment",
       "name": "Sherpur Cantonment",
+      "aliases": "British Cemetery, Kabul",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1264,7 +1286,7 @@
       "lng": 69.17392,
       "location": "Afghanistan, Asia",
       "condition": "Cemetery in Kabul, Afghanistan",
-      "summary": "Sherpur Cantonment — Cemetery in Kabul, Afghanistan in Afghanistan.",
+      "summary": "Sherpur Cantonment — Cemetery in Kabul, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/British_Cemetery,_Kabul",
       "notability": 26
     },
@@ -1284,13 +1306,14 @@
       "lng": 69.525,
       "location": "Afghanistan, Asia",
       "condition": "Archaeological site in Takhar, Afghanistan",
-      "summary": "Shortugai — Archaeological site in Takhar, Afghanistan in Afghanistan.",
+      "summary": "Shortugai — Archaeological site in Takhar, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shortugai",
       "notability": 44
     },
     {
       "id": "afghanistan-shrine-of-the-cloak",
       "name": "Shrine of the Cloak",
+      "aliases": "Cloak of Muhammad",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1324,7 +1347,7 @@
       "lng": 68.566667,
       "location": "Afghanistan, Asia",
       "condition": "Archaeological site in Afghanistan",
-      "summary": "Surkh Kotal — Archaeological site in Afghanistan in Afghanistan.",
+      "summary": "Surkh Kotal — Archaeological site in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Surkh_Kotal",
       "notability": 40
     },
@@ -1344,7 +1367,7 @@
       "lng": 67.30397,
       "location": "Afghanistan, Asia",
       "condition": "Stadium in Termez",
-      "summary": "Surkhon Arena — Stadium in Termez in Afghanistan.",
+      "summary": "Surkhon Arena — Stadium in Termez, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Surkhon_Arena",
       "notability": 25
     },
@@ -1364,7 +1387,7 @@
       "lng": 68.033333,
       "location": "Afghanistan, Asia",
       "condition": "Archaeological site in Afghanistan",
-      "summary": "Takht-e Rostam — Archaeological site in Afghanistan in Afghanistan.",
+      "summary": "Takht-e Rostam — Archaeological site in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Takht-e_Rostam",
       "notability": 30
     },
@@ -1384,7 +1407,7 @@
       "lng": 70.468981,
       "location": "Afghanistan, Asia",
       "condition": "Buddhist monastery located in near Hadda, Afghanistan",
-      "summary": "Tapa Shotor — Buddhist monastery located in near Hadda, Afghanistan in Afghanistan.",
+      "summary": "Tapa Shotor — Buddhist monastery located in near Hadda, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tapa_Shotor",
       "notability": 38
     },
@@ -1402,7 +1425,7 @@
       "lng": 68.958481,
       "location": "Afghanistan, Asia",
       "condition": "Triumphal arch in Paghman, Afghanistan",
-      "summary": "Taq-e Zafar — Triumphal arch in Paghman, Afghanistan in Afghanistan.",
+      "summary": "Taq-e Zafar — Triumphal arch in Paghman, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Taq-e_Zafar",
       "notability": 29
     },
@@ -1442,7 +1465,7 @@
       "lng": 67.0999,
       "location": "Afghanistan, Asia",
       "condition": "Buddhist stupa in Uzbekistan",
-      "summary": "Zurmala Stupa — Buddhist stupa in Uzbekistan in Afghanistan.",
+      "summary": "Zurmala Stupa — Buddhist stupa in Uzbekistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zurmala_Stupa",
       "notability": 30
     },
@@ -1462,7 +1485,7 @@
       "lng": 69.129933,
       "location": "Afghanistan, Asia",
       "condition": "Palace in Kabul, Afghanistan",
-      "summary": "Bagh-e Bala Palace — Palace in Kabul, Afghanistan in Afghanistan.",
+      "summary": "Bagh-e Bala Palace — Palace in Kabul, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bagh-e_Bala_Palace",
       "notability": 33
     },
@@ -1480,7 +1503,7 @@
       "lng": 69.113344,
       "location": "Afghanistan, Asia",
       "condition": "Palace in Kabul, Afghanistan",
-      "summary": "Tajbeg Palace — Palace in Kabul, Afghanistan in Afghanistan.",
+      "summary": "Tajbeg Palace — Palace in Kabul, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tajbeg_Palace",
       "notability": 50
     },
@@ -1545,6 +1568,7 @@
     {
       "id": "afghanistan-kabul-serena-hotel",
       "name": "Kabul Serena Hotel",
+      "aliases": "Kabul Grand Hotel",
       "built": 1945,
       "yearDisplay": "1945",
       "ruinedYear": null,
@@ -1556,7 +1580,7 @@
       "lng": 69.178056,
       "location": "Afghanistan, Asia",
       "condition": "Luxury hotel in Kabul, Afghanistan",
-      "summary": "Kabul Serena Hotel — Luxury hotel in Kabul, Afghanistan in Afghanistan.",
+      "summary": "Kabul Serena Hotel — Luxury hotel in Kabul, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kabul_Grand_Hotel",
       "notability": 35
     },
@@ -1576,7 +1600,7 @@
       "lng": 67.906944,
       "location": "Afghanistan, Asia",
       "condition": "Lake of Afghanistan",
-      "summary": "Ab-i Istada — Lake of Afghanistan in Afghanistan.",
+      "summary": "Ab-i Istada — Lake of Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ab-i_Istada",
       "notability": 35
     },
@@ -1596,13 +1620,14 @@
       "lng": 74.176944,
       "location": "Afghanistan, Asia",
       "condition": "Lake in Badakhshan, Afghanistan",
-      "summary": "Chaqmaqtin Lake — Lake in Badakhshan, Afghanistan in Afghanistan.",
+      "summary": "Chaqmaqtin Lake — Lake in Badakhshan, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chaqmaqtin_Lake",
       "notability": 33
     },
     {
       "id": "afghanistan-gowd-e-zerah",
       "name": "Gowd-e Zerah",
+      "aliases": "Godzareh Depression",
       "built": 1950,
       "yearDisplay": "Natural Icon",
       "ruinedYear": null,
@@ -1616,7 +1641,7 @@
       "lng": 61.941667,
       "location": "Afghanistan, Asia",
       "condition": "Lake in Afghanistan",
-      "summary": "Gowd-e Zerah — Lake in Afghanistan in Afghanistan.",
+      "summary": "Gowd-e Zerah — Lake in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Godzareh_Depression",
       "notability": 35
     },
@@ -1636,7 +1661,7 @@
       "lng": 69.200833,
       "location": "Afghanistan, Asia",
       "condition": "Lake and protected area in Kabul, Afghanistan",
-      "summary": "Hashmat Khan Lake — Lake and protected area in Kabul, Afghanistan in Afghanistan.",
+      "summary": "Hashmat Khan Lake — Lake and protected area in Kabul, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hashmat_Khan_Lake",
       "notability": 26
     },
@@ -1656,7 +1681,7 @@
       "lng": 71.900338,
       "location": "Afghanistan, Asia",
       "condition": "Mountain in the Afghanistani Hindu Kush",
-      "summary": "Koh-e Keshni Khan — Mountain in the Afghanistani Hindu Kush in Afghanistan.",
+      "summary": "Koh-e Keshni Khan — Mountain in the Afghanistani Hindu Kush, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Koh-e_Keshni_Khan",
       "notability": 25
     },
@@ -1676,7 +1701,7 @@
       "lng": 70.983333,
       "location": "Afghanistan, Asia",
       "condition": "Mountain in Afghanistan",
-      "summary": "Kuh-e Bandaka — Mountain in Afghanistan in Afghanistan.",
+      "summary": "Kuh-e Bandaka — Mountain in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kuh-e_Bandaka",
       "notability": 40
     },
@@ -1696,7 +1721,7 @@
       "lng": 71.0794,
       "location": "Afghanistan, Asia",
       "condition": "Mountain in Afghanistan",
-      "summary": "Kuh-e Shashgal — Mountain in Afghanistan in Afghanistan.",
+      "summary": "Kuh-e Shashgal — Mountain in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kuh-e_Shashgal",
       "notability": 25
     },
@@ -1736,7 +1761,7 @@
       "lng": 70.164571,
       "location": "Afghanistan, Asia",
       "condition": "Mountain in the Hindu Kush in Afghanistan",
-      "summary": "Mir Samir — Mountain in the Hindu Kush in Afghanistan in Afghanistan.",
+      "summary": "Mir Samir — Mountain in the Hindu Kush in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mir_Samir",
       "notability": 33
     },
@@ -1756,7 +1781,7 @@
       "lng": 69.9025,
       "location": "Afghanistan, Asia",
       "condition": "Mountain in Pakistan",
-      "summary": "Mount Sikaram — Mountain in Pakistan in Afghanistan.",
+      "summary": "Mount Sikaram — Mountain in Pakistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Sikaram",
       "notability": 38
     },
@@ -1776,7 +1801,7 @@
       "lng": 70.7,
       "location": "Afghanistan, Asia",
       "condition": "National Park in Afghanistan",
-      "summary": "Nuristan National Park — National Park in Afghanistan in Afghanistan.",
+      "summary": "Nuristan National Park — National Park in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nuristan_National_Park",
       "notability": 29
     },
@@ -1796,7 +1821,7 @@
       "lng": 69.2138,
       "location": "Afghanistan, Asia",
       "condition": "High mountain located in the Arma Mountains of southeastern Afghanistan",
-      "summary": "Takur Ghar — High mountain located in the Arma Mountains of southeastern Afghanistan in Afghanistan.",
+      "summary": "Takur Ghar — High mountain located in the Arma Mountains of southeastern Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Takur_Ghar",
       "notability": 31
     },
@@ -1815,14 +1840,15 @@
       "lat": 36.8,
       "lng": 72.3,
       "location": "Afghanistan, Asia",
-      "condition": "National park in Afghanistan.",
-      "summary": "Wakhan National Park — National park in Afghanistan. in Afghanistan.",
+      "condition": "National park in Afghanistan",
+      "summary": "Wakhan National Park — National park in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wakhan_National_Park",
       "notability": 42
     },
     {
       "id": "afghanistan-mount-asmai",
       "name": "mount Asmai",
+      "aliases": "Koh-e Asamai",
       "built": 1950,
       "yearDisplay": "Natural Icon",
       "ruinedYear": null,
@@ -1854,7 +1880,7 @@
       "lng": 65.118472,
       "location": "Afghanistan, Asia",
       "condition": "Hydroelectric power dam of Helmand province in Afghanistan",
-      "summary": "Kajaki Dam — Hydroelectric power dam of Helmand province in Afghanistan in Afghanistan.",
+      "summary": "Kajaki Dam — Hydroelectric power dam of Helmand province in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kajaki_Dam",
       "notability": 43
     },
@@ -1872,7 +1898,7 @@
       "lng": 69.716944,
       "location": "Afghanistan, Asia",
       "condition": "Dam in Afghanistan",
-      "summary": "Naghlu Dam — Dam in Afghanistan in Afghanistan.",
+      "summary": "Naghlu Dam — Dam in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Naghlu_Dam",
       "notability": 34
     },
@@ -1910,7 +1936,7 @@
       "lng": 69.125278,
       "location": "Afghanistan, Asia",
       "condition": "Five stars hotel located in Kabul, Afghanistan",
-      "summary": "Hotel Inter-Continental Kabul — Five stars hotel located in Kabul, Afghanistan in Afghanistan.",
+      "summary": "Hotel Inter-Continental Kabul — Five stars hotel located in Kabul, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hotel_Inter-Continental_Kabul",
       "notability": 41
     },
@@ -1928,7 +1954,7 @@
       "lng": 69.3476,
       "location": "Afghanistan, Asia",
       "condition": "Maximum security prison located in Kabul, Afghanistan",
-      "summary": "Pul-e-Charkhi prison — Maximum security prison located in Kabul, Afghanistan in Afghanistan.",
+      "summary": "Pul-e-Charkhi prison — Maximum security prison located in Kabul, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pul-e-Charkhi_prison",
       "notability": 41
     },
@@ -1946,7 +1972,7 @@
       "lng": 71.5035,
       "location": "Afghanistan, Asia",
       "condition": "Bridge in Tajikistan / Shughnan, Afghanistan",
-      "summary": "Tajik–Afghan bridge at Tem-Demogan — Bridge in Tajikistan / Shughnan, Afghanistan in Afghanistan.",
+      "summary": "Tajik–Afghan bridge at Tem-Demogan — Bridge in Tajikistan / Shughnan, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tajik–Afghan_bridge_at_Tem-Demogan",
       "notability": 29
     },
@@ -1966,7 +1992,7 @@
       "lng": 69.165556,
       "location": "Afghanistan, Asia",
       "condition": "Shopping mall in Kabul, Afghanistan",
-      "summary": "Kabul City Center — Shopping mall in Kabul, Afghanistan in Afghanistan.",
+      "summary": "Kabul City Center — Shopping mall in Kabul, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kabul_City_Center",
       "notability": 30
     },
@@ -1984,7 +2010,7 @@
       "lng": 69.174306,
       "location": "Afghanistan, Asia",
       "condition": "Mosque in Kabul, Afghanistan",
-      "summary": "Abdul Rahman Mosque — Mosque in Kabul, Afghanistan in Afghanistan.",
+      "summary": "Abdul Rahman Mosque — Mosque in Kabul, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abdul_Rahman_Mosque",
       "notability": 42
     },
@@ -2004,7 +2030,7 @@
       "lng": 67.230833,
       "location": "Afghanistan, Asia",
       "condition": "National park in Afghanistan",
-      "summary": "Band-e Amir National Park — National park in Afghanistan in Afghanistan.",
+      "summary": "Band-e Amir National Park — National park in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Band-e_Amir_National_Park",
       "notability": 77
     },

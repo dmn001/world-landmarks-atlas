@@ -78,13 +78,14 @@
       "lng": 44.218056,
       "location": "Yemen, Asia",
       "condition": "Oriental Orthodox church building in Sanaa, Yemen",
-      "summary": "Al-Qalis Church — Oriental Orthodox church building in Sanaa, Yemen in Yemen.",
+      "summary": "Al-Qalis Church — Oriental Orthodox church building in Sanaa, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Qalis_Church",
       "notability": 35
     },
     {
       "id": "yemen-jennad-mosque",
       "name": "Jennad Mosque",
+      "aliases": "Al-Janad Mosque",
       "built": 627,
       "yearDisplay": "627",
       "ruinedYear": null,
@@ -98,7 +99,7 @@
       "lng": 44.166458,
       "location": "Yemen, Asia",
       "condition": "Mosque in Yemen",
-      "summary": "Jennad Mosque — Mosque in Yemen in Yemen.",
+      "summary": "Jennad Mosque — Mosque in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Janad_Mosque",
       "notability": 37
     },
@@ -138,7 +139,7 @@
       "lng": 44.214928,
       "location": "Yemen, Asia",
       "condition": "Mosque in Sanaa, Yemen",
-      "summary": "Great Mosque of Sana'a — Mosque in Sanaa, Yemen in Yemen.",
+      "summary": "Great Mosque of Sana'a — Mosque in Sanaa, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Mosque_of_Sanaa",
       "notability": 52
     },
@@ -158,7 +159,7 @@
       "lng": 43.765019,
       "location": "Yemen, Asia",
       "condition": "Mosque located in Sa'da - Yemen",
-      "summary": "Al-Hadi Mosque — Mosque located in Sa'da - Yemen in Yemen.",
+      "summary": "Al-Hadi Mosque — Mosque located in Sa'da - Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Hadi_Mosque",
       "notability": 35
     },
@@ -178,7 +179,7 @@
       "lng": 43.312583,
       "location": "Yemen, Asia",
       "condition": "Mosque in Zabid, Yemen",
-      "summary": "Great Mosque of Zabid — Mosque in Zabid, Yemen in Yemen.",
+      "summary": "Great Mosque of Zabid — Mosque in Zabid, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Mosque_of_Zabid",
       "notability": 24
     },
@@ -198,7 +199,7 @@
       "lng": 44.1459,
       "location": "Yemen, Asia",
       "condition": "Historic mosque in Jiblah, Yemen",
-      "summary": "Queen Arwa Mosque — Historic mosque in Jiblah, Yemen in Yemen.",
+      "summary": "Queen Arwa Mosque — Historic mosque in Jiblah, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Queen_Arwa_Mosque",
       "notability": 35
     },
@@ -218,13 +219,14 @@
       "lng": 44.010582,
       "location": "Yemen, Asia",
       "condition": "Mosque in Taiz, Yemen",
-      "summary": "Mudhaffar Mosque — Mosque in Taiz, Yemen in Yemen.",
+      "summary": "Mudhaffar Mosque — Mosque in Taiz, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mudhaffar_Mosque",
       "notability": 31
     },
     {
       "id": "yemen-al-ashrafiya-madrasa",
       "name": "Al-Ashrafiya Madrasa",
+      "aliases": "Ashrafiya Mosque",
       "built": 1397,
       "yearDisplay": "1397",
       "ruinedYear": null,
@@ -238,8 +240,8 @@
       "lat": 13.569373,
       "lng": 44.010899,
       "location": "Yemen, Asia",
-      "condition": "A historic Islamic school, mosque, and Khanqah in the city of Taiz. It was built by the seventh king of the Rasulid dynasty, Sultan Al-Malik Al-Ashraf Ismail ibn Al-Abbas, in the year 800 AH (corresponding to 1397 AD).",
-      "summary": "Al-Ashrafiya Madrasa — A historic Islamic school, mosque, and Khanqah in the city of Taiz. It was built by the seventh king of the Rasulid dynasty, Sultan Al-Malik Al-Ashraf Ismail ibn Al-Abbas, in the year 800 AH (corresponding to 1397 AD). in Yemen.",
+      "condition": "A historic Islamic school, mosque, and Khanqah in the city of Taiz. It was built by the seventh king of the Rasulid dynasty, Sultan Al-Malik Al-Ashraf Ismail ibn Al-Abbas, in the year 800 AH (corresponding to 1397 AD)",
+      "summary": "Al-Ashrafiya Madrasa — A historic Islamic school, mosque, and Khanqah in the city of Taiz. It was built by the seventh king of the Rasulid dynasty, Sultan Al-Malik Al-Ashraf Ismail ibn Al-Abbas, in the year 800 AH (corresponding to 1397 AD) in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ashrafiya_Mosque",
       "notability": 34
     },
@@ -259,7 +261,7 @@
       "lng": 48.998379,
       "location": "Yemen, Asia",
       "condition": "Historic mosque in Tarim, Yemen",
-      "summary": "Al-Muhdhar Mosque — Historic mosque in Tarim, Yemen in Yemen.",
+      "summary": "Al-Muhdhar Mosque — Historic mosque in Tarim, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Muhdhar_Mosque",
       "notability": 36
     },
@@ -280,13 +282,14 @@
       "lng": 48.626667,
       "location": "Yemen, Asia",
       "condition": "UNESCO World Heritage Site · Town in Yemen",
-      "summary": "Shibam — UNESCO World Heritage Site · Town in Yemen in Yemen.",
+      "summary": "Shibam — UNESCO World Heritage Site · Town in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shibam",
       "notability": 132
     },
     {
       "id": "yemen-fort-al-ghwayzi",
       "name": "Fort Al-Ghwayzi",
+      "aliases": "Al-Ghwayzi Fortress",
       "built": 1716,
       "yearDisplay": "1716",
       "ruinedYear": null,
@@ -300,13 +303,14 @@
       "lng": 49.13646,
       "location": "Yemen, Asia",
       "condition": "Historical fort in Mukalla",
-      "summary": "Fort Al-Ghwayzi — Historical fort in Mukalla in Yemen.",
+      "summary": "Fort Al-Ghwayzi — Historical fort in Mukalla, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Ghwayzi_Fortress",
       "notability": 26
     },
     {
       "id": "yemen-al-mahdi-mosque",
       "name": "Al-Mahdi Mosque",
+      "aliases": "Al-Mahdi Mosque, Sanaa",
       "built": 1750,
       "yearDisplay": "1750",
       "ruinedYear": null,
@@ -320,7 +324,7 @@
       "lng": 44.2092,
       "location": "Yemen, Asia",
       "condition": "Mosque in Sanaa, Yemen",
-      "summary": "Al-Mahdi Mosque — Mosque in Sanaa, Yemen in Yemen.",
+      "summary": "Al-Mahdi Mosque — Mosque in Sanaa, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Mahdi_Mosque,_Sanaa",
       "notability": 27
     },
@@ -340,7 +344,7 @@
       "lng": 44.2125,
       "location": "Yemen, Asia",
       "condition": "Mosque in Yemen",
-      "summary": "Talha Mosque — Mosque in Yemen in Yemen.",
+      "summary": "Talha Mosque — Mosque in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Talha_Mosque",
       "notability": 24
     },
@@ -360,7 +364,7 @@
       "lng": 44.007964,
       "location": "Yemen, Asia",
       "condition": "Destroyed mosque in the city of Taiz, Yemen",
-      "summary": "Abdulhadi as-Soudi Mosque — Destroyed mosque in the city of Taiz, Yemen in Yemen.",
+      "summary": "Abdulhadi as-Soudi Mosque — Destroyed mosque in the city of Taiz, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abdulhadi_as-Soudi_Mosque",
       "notability": 31
     },
@@ -380,13 +384,14 @@
       "lng": 45.0364,
       "location": "Yemen, Asia",
       "condition": "Mosque in Crater, Aden, Yemen",
-      "summary": "Aidrus Mosque — Mosque in Crater, Aden, Yemen in Yemen.",
+      "summary": "Aidrus Mosque — Mosque in Crater, Aden, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aidrus_Mosque",
       "notability": 26
     },
     {
       "id": "yemen-al-abbas-mosque",
       "name": "Al Abbas Mosque",
+      "aliases": "Al-Abbas Mosque (Yemen)",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -400,7 +405,7 @@
       "lng": 44.431141,
       "location": "Yemen, Asia",
       "condition": "Historic mosque in Yemen",
-      "summary": "Al Abbas Mosque — Historic mosque in Yemen in Yemen.",
+      "summary": "Al Abbas Mosque — Historic mosque in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Abbas_Mosque_(Yemen)",
       "notability": 21
     },
@@ -420,7 +425,7 @@
       "lng": 44.215833,
       "location": "Yemen, Asia",
       "condition": "Mosque in Sana'a, Yemen",
-      "summary": "Al Shohada Mosque — Mosque in Sana'a, Yemen in Yemen.",
+      "summary": "Al Shohada Mosque — Mosque in Sana'a, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Shohada_Mosque_(Sanaa)",
       "notability": 16
     },
@@ -440,7 +445,7 @@
       "lng": 44.226944,
       "location": "Yemen, Asia",
       "condition": "Mosque in Yemen",
-      "summary": "Al Tawheed Mosque — Mosque in Yemen in Yemen.",
+      "summary": "Al Tawheed Mosque — Mosque in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Tawheed_Mosque",
       "notability": 18
     },
@@ -460,7 +465,7 @@
       "lng": 45.054167,
       "location": "Yemen, Asia",
       "condition": "Building in Yemen",
-      "summary": "Al-Maashiq Palace — Building in Yemen in Yemen.",
+      "summary": "Al-Maashiq Palace — Building in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Maashiq_Palace",
       "notability": 35
     },
@@ -480,7 +485,7 @@
       "lng": 43.24751,
       "location": "Yemen, Asia",
       "condition": "Mosque in Mokha, Yemen",
-      "summary": "Al-Shadhili Mosque — Mosque in Mokha, Yemen in Yemen.",
+      "summary": "Al-Shadhili Mosque — Mosque in Mokha, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Shadhili_Mosque",
       "notability": 17
     },
@@ -500,7 +505,7 @@
       "lng": 44.208056,
       "location": "Yemen, Asia",
       "condition": "Mosque in Sana'a, Yemen",
-      "summary": "Alansar Mosque — Mosque in Sana'a, Yemen in Yemen.",
+      "summary": "Alansar Mosque — Mosque in Sana'a, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Alansar_Mosque",
       "notability": 18
     },
@@ -520,7 +525,7 @@
       "lng": 44.210556,
       "location": "Yemen, Asia",
       "condition": "Mosque in Sanaa, Yemen",
-      "summary": "Albolaily Mosque — Mosque in Sanaa, Yemen in Yemen.",
+      "summary": "Albolaily Mosque — Mosque in Sanaa, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Albolaily_Mosque",
       "notability": 16
     },
@@ -540,7 +545,7 @@
       "lng": 44.225556,
       "location": "Yemen, Asia",
       "condition": "Mosque in Sana'a, Yemen",
-      "summary": "Alemaan Mosque — Mosque in Sana'a, Yemen in Yemen.",
+      "summary": "Alemaan Mosque — Mosque in Sana'a, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Alemaan_Mosque",
       "notability": 17
     },
@@ -560,7 +565,7 @@
       "lng": 44.1925,
       "location": "Yemen, Asia",
       "condition": "Building in Sana'a, Yemen",
-      "summary": "Aljabowbi Castle — Building in Sana'a, Yemen in Yemen.",
+      "summary": "Aljabowbi Castle — Building in Sana'a, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Jabowbi_Castle",
       "notability": 11
     },
@@ -580,13 +585,14 @@
       "lng": 49.121616,
       "location": "Yemen, Asia",
       "condition": "Stadium in Mukalla, Yemen",
-      "summary": "Baradem Mukalla Stadium — Stadium in Mukalla, Yemen in Yemen.",
+      "summary": "Baradem Mukalla Stadium — Stadium in Mukalla, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Baradem_Mukalla_Stadium",
       "notability": 22
     },
     {
       "id": "yemen-barran-temple",
       "name": "Barran Temple",
+      "aliases": "Bar'an Temple",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -600,7 +606,7 @@
       "lng": 45.343122,
       "location": "Yemen, Asia",
       "condition": "Sabean temple in Yemen",
-      "summary": "Barran Temple — Sabean temple in Yemen in Yemen.",
+      "summary": "Barran Temple — Sabean temple in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bar'an_Temple",
       "notability": 39
     },
@@ -618,13 +624,14 @@
       "lng": 44.983333,
       "location": "Yemen, Asia",
       "condition": "Clock tower in Aden, Yemen",
-      "summary": "Big Ben Aden — Clock tower in Aden, Yemen in Yemen.",
+      "summary": "Big Ben Aden — Clock tower in Aden, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Big_Ben_Aden",
       "notability": 31
     },
     {
       "id": "yemen-cairo-castle",
       "name": "Cairo Castle",
+      "aliases": "Al-Qahira Castle",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -674,7 +681,7 @@
       "lng": 44.199167,
       "location": "Yemen, Asia",
       "condition": "Mosque in Sana'a, Yemen",
-      "summary": "Hanzal Mosque — Mosque in Sana'a, Yemen in Yemen.",
+      "summary": "Hanzal Mosque — Mosque in Sana'a, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hanzal_Mosque",
       "notability": 21
     },
@@ -701,6 +708,7 @@
     {
       "id": "yemen-kathiri-palace",
       "name": "Kathiri Palace",
+      "aliases": "Seiyun Palace",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -714,13 +722,14 @@
       "lng": 48.783333,
       "location": "Yemen, Asia",
       "condition": "Royal residence in Yemen",
-      "summary": "Kathiri Palace — Royal residence in Yemen in Yemen.",
+      "summary": "Kathiri Palace — Royal residence in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Seiyun_Palace",
       "notability": 32
     },
     {
       "id": "yemen-landmarks-of-the-ancient-kingdom-of-saba",
       "name": "Landmarks of the Ancient Kingdom of Saba",
+      "aliases": "Landmarks of the Ancient Kingdom of Saba, Marib",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -734,13 +743,14 @@
       "lng": 45.335228,
       "location": "Yemen, Asia",
       "condition": "World Heritage Site in Yemen",
-      "summary": "Landmarks of the Ancient Kingdom of Saba — World Heritage Site in Yemen in Yemen.",
+      "summary": "Landmarks of the Ancient Kingdom of Saba — World Heritage Site in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Landmarks_of_the_Ancient_Kingdom_of_Saba,_Marib",
       "notability": 68
     },
     {
       "id": "yemen-may-22-stadium",
       "name": "May 22 Stadium",
+      "aliases": "22 May Stadium",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -754,7 +764,7 @@
       "lng": 45.0125,
       "location": "Yemen, Asia",
       "condition": "Sports venue in Aden, Yemen",
-      "summary": "May 22 Stadium — Sports venue in Aden, Yemen in Yemen.",
+      "summary": "May 22 Stadium — Sports venue in Aden, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/22_May_Stadium",
       "notability": 30
     },
@@ -772,13 +782,14 @@
       "lng": 44.2025,
       "location": "Yemen, Asia",
       "condition": "National library of Yemen",
-      "summary": "National Library of Yemen — National library of Yemen in Yemen.",
+      "summary": "National Library of Yemen — National library of Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Library_of_Yemen",
       "notability": 25
     },
     {
       "id": "yemen-old-sana-a",
       "name": "Old Sana'a",
+      "aliases": "Old City of Sana'a",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -792,7 +803,7 @@
       "lng": 44.2145,
       "location": "Yemen, Asia",
       "condition": "UNESCO World Heritage Site · Fortified city in Yemen",
-      "summary": "Old Sana'a — UNESCO World Heritage Site · Fortified city in Yemen in Yemen.",
+      "summary": "Old Sana'a — UNESCO World Heritage Site · Fortified city in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_City_of_Sana'a",
       "notability": 49
     },
@@ -811,14 +822,15 @@
       "lat": 13.923611,
       "lng": 44.147222,
       "location": "Yemen, Asia",
-      "condition": "Historic site in Yemen, Yemen",
-      "summary": "Palace of Queen Arwa — Historic site in Yemen, Yemen in Yemen.",
+      "condition": "Historic site in Yemen",
+      "summary": "Palace of Queen Arwa — Historic site in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Queen_Arwa",
       "notability": 34
     },
     {
       "id": "yemen-presidential-palace-yemen",
       "name": "Presidential Palace (Yemen)",
+      "aliases": "Presidential Palace of Yemen",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -832,13 +844,14 @@
       "lng": 44.213619,
       "location": "Yemen, Asia",
       "condition": "Building in Sanaa, Yemen",
-      "summary": "Presidential Palace (Yemen) — Building in Sanaa, Yemen in Yemen.",
+      "summary": "Presidential Palace (Yemen) — Building in Sanaa, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Presidential_Palace_of_Yemen",
       "notability": 27
     },
     {
       "id": "yemen-qu-aiti-palace",
       "name": "Qu'aiti palace",
+      "aliases": "Qu'aiti Sultan Palace",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -852,7 +865,7 @@
       "lng": 49.1277,
       "location": "Yemen, Asia",
       "condition": "Building in Al-Mukalla, Yemen",
-      "summary": "Qu'aiti palace — Building in Al-Mukalla, Yemen in Yemen.",
+      "summary": "Qu'aiti palace — Building in Al-Mukalla, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qu'aiti_Sultan_Palace",
       "notability": 23
     },
@@ -877,6 +890,7 @@
     {
       "id": "yemen-saint-mary-help-of-christians-church",
       "name": "Saint Mary Help of Christians Church",
+      "aliases": "St. Mary Help of Christians Church, Sanaa",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -890,7 +904,7 @@
       "lng": 44.125261,
       "location": "Yemen, Asia",
       "condition": "Roman Catholic church in Sana'a, Yemen",
-      "summary": "Saint Mary Help of Christians Church — Roman Catholic church in Sana'a, Yemen in Yemen.",
+      "summary": "Saint Mary Help of Christians Church — Roman Catholic church in Sana'a, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Mary_Help_of_Christians_Church,_Sanaa",
       "notability": 19
     },
@@ -910,7 +924,7 @@
       "lng": 47.023611,
       "location": "Yemen, Asia",
       "condition": "Ancient city in Yemen; former capital of the Kingdom of Hadramaut",
-      "summary": "Shabwa — Ancient city in Yemen; former capital of the Kingdom of Hadramaut in Yemen.",
+      "summary": "Shabwa — Ancient city in Yemen; former capital of the Kingdom of Hadramaut.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shabwa",
       "notability": 45
     },
@@ -928,7 +942,7 @@
       "lng": 43.6973,
       "location": "Yemen, Asia",
       "condition": "Bridge in Yemen",
-      "summary": "Shaharah Bridge — Bridge in Yemen in Yemen.",
+      "summary": "Shaharah Bridge — Bridge in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shaharah_Bridge",
       "notability": 32
     },
@@ -968,7 +982,7 @@
       "lng": 45.018117,
       "location": "Yemen, Asia",
       "condition": "Ancient city in Yemen",
-      "summary": "Sirwah — Ancient city in Yemen in Yemen.",
+      "summary": "Sirwah — Ancient city in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sirwah",
       "notability": 42
     },
@@ -989,13 +1003,14 @@
       "lng": 53.4,
       "location": "Yemen, Asia",
       "condition": "UNESCO World Heritage Site · Yemeni Archipelago in the Indian Ocean",
-      "summary": "Socotra Archipelago — UNESCO World Heritage Site · Yemeni Archipelago in the Indian Ocean in Yemen.",
+      "summary": "Socotra Archipelago — UNESCO World Heritage Site · Yemeni Archipelago in the Indian Ocean, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Socotra_Archipelago",
       "notability": 80
     },
     {
       "id": "yemen-st-francis-of-assisi-church-aden",
       "name": "St. Francis of Assisi Church, Aden",
+      "aliases": "Proto-Cathedral St. Francis of Assisi, Aden",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1009,7 +1024,7 @@
       "lng": 44.9796,
       "location": "Yemen, Asia",
       "condition": "Church in Aden, Yemen",
-      "summary": "St. Francis of Assisi Church, Aden — Church in Aden, Yemen in Yemen.",
+      "summary": "St. Francis of Assisi Church, Aden — Church in Aden, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Proto-Cathedral_St._Francis_of_Assisi,_Aden",
       "notability": 27
     },
@@ -1029,7 +1044,7 @@
       "lng": 44.888024,
       "location": "Yemen, Asia",
       "condition": "Historic mosque in the city of Lahij, Yemen",
-      "summary": "Sufyan Mosque — Historic mosque in the city of Lahij, Yemen in Yemen.",
+      "summary": "Sufyan Mosque — Historic mosque in the city of Lahij, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sufyan_Mosque",
       "notability": 20
     },
@@ -1049,13 +1064,14 @@
       "lng": 45.355844,
       "location": "Yemen, Asia",
       "condition": "Archaeological site in Yemen",
-      "summary": "Temple of Awwam — Archaeological site in Yemen in Yemen.",
+      "summary": "Temple of Awwam — Archaeological site in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Awwam",
       "notability": 49
     },
     {
       "id": "yemen-turkish-memorial-cemetery-of-sana-a",
       "name": "Turkish Memorial Cemetery of Sana'a",
+      "aliases": "Sanaa Turkish Memorial Cemetery",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1067,7 +1083,7 @@
       "lng": 44.210056,
       "location": "Yemen, Asia",
       "condition": "Cemetery in Sana'a, Yemen",
-      "summary": "Turkish Memorial Cemetery of Sana'a — Cemetery in Sana'a, Yemen in Yemen.",
+      "summary": "Turkish Memorial Cemetery of Sana'a — Cemetery in Sana'a, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanaa_Turkish_Memorial_Cemetery",
       "notability": 18
     },
@@ -1088,13 +1104,14 @@
       "lng": 43.316667,
       "location": "Yemen, Asia",
       "condition": "UNESCO World Heritage Site · City in Yemen",
-      "summary": "Zabid — UNESCO World Heritage Site · City in Yemen in Yemen.",
+      "summary": "Zabid — UNESCO World Heritage Site · City in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zabid",
       "notability": 113
     },
     {
       "id": "yemen-zafar",
       "name": "Zafar",
+      "aliases": "Zafar, Yemen",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1108,7 +1125,7 @@
       "lng": 44.402874,
       "location": "Yemen, Asia",
       "condition": "Human settlement in Yemen",
-      "summary": "Zafar — Human settlement in Yemen in Yemen.",
+      "summary": "Zafar — Human settlement in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zafar,_Yemen",
       "notability": 49
     },
@@ -1148,7 +1165,7 @@
       "lng": 46.12,
       "location": "Yemen, Asia",
       "condition": "Mountain in Yemen",
-      "summary": "Harra es-Sawad — Mountain in Yemen in Yemen.",
+      "summary": "Harra es-Sawad — Mountain in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Harra_es-Sawad",
       "notability": 21
     },
@@ -1168,7 +1185,7 @@
       "lng": 44.046111,
       "location": "Yemen, Asia",
       "condition": "Mountain in Yemen",
-      "summary": "Harra of Arhab — Mountain in Yemen in Yemen.",
+      "summary": "Harra of Arhab — Mountain in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Harra_of_Arhab",
       "notability": 22
     },
@@ -1188,7 +1205,7 @@
       "lng": 44.401667,
       "location": "Yemen, Asia",
       "condition": "Mountain in Yemen",
-      "summary": "Harras of Dhamar — Mountain in Yemen in Yemen.",
+      "summary": "Harras of Dhamar — Mountain in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Harras_of_Dhamar",
       "notability": 31
     },
@@ -1208,7 +1225,7 @@
       "lng": 54.35425,
       "location": "Yemen, Asia",
       "condition": "Cave of the island of Socotra (Yemen)",
-      "summary": "Hoq cave — Cave of the island of Socotra (Yemen) in Yemen.",
+      "summary": "Hoq cave — Cave of the island of Socotra (Yemen).",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hoq_Cave",
       "notability": 33
     },
@@ -1228,7 +1245,7 @@
       "lng": 43.497167,
       "location": "Yemen, Asia",
       "condition": "Mountain in Yemen",
-      "summary": "Jabal Bura — Mountain in Yemen in Yemen.",
+      "summary": "Jabal Bura — Mountain in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jabal_Bura",
       "notability": 26
     },
@@ -1248,13 +1265,14 @@
       "lng": 43.75,
       "location": "Yemen, Asia",
       "condition": "Mountain in Yemen",
-      "summary": "Jabal Haraz — Mountain in Yemen in Yemen.",
+      "summary": "Jabal Haraz — Mountain in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jabal_Haraz",
       "notability": 51
     },
     {
       "id": "yemen-jabal-ji-f",
       "name": "Jabal Jiḩāf",
+      "aliases": "Jabal Jahaf",
       "built": 1950,
       "yearDisplay": "Natural Icon",
       "ruinedYear": null,
@@ -1268,7 +1286,7 @@
       "lng": 44.676667,
       "location": "Yemen, Asia",
       "condition": "Mountain in Jahaf District, Yemen",
-      "summary": "Jabal Jiḩāf — Mountain in Jahaf District, Yemen in Yemen.",
+      "summary": "Jabal Jiḩāf — Mountain in Jahaf District, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jabal_Jahaf",
       "notability": 17
     },
@@ -1288,7 +1306,7 @@
       "lng": 44.25265,
       "location": "Yemen, Asia",
       "condition": "Mountain in Yemen",
-      "summary": "Jabal Nuqm — Mountain in Yemen in Yemen.",
+      "summary": "Jabal Nuqm — Mountain in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jabal_Nuqm",
       "notability": 19
     },
@@ -1308,7 +1326,7 @@
       "lng": 44.55,
       "location": "Yemen, Asia",
       "condition": "Mountain in Yemen",
-      "summary": "Jabal Tiyal — Mountain in Yemen in Yemen.",
+      "summary": "Jabal Tiyal — Mountain in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jabal_Tiyal",
       "notability": 25
     },
@@ -1368,7 +1386,7 @@
       "lng": 41.83,
       "location": "Yemen, Asia",
       "condition": "Volcano island in Red Sea",
-      "summary": "Jabal al-Tair Island — Volcano island in Red Sea in Yemen.",
+      "summary": "Jabal al-Tair Island — Volcano island in Red Sea, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jabal_al-Tair_Island",
       "notability": 47
     },
@@ -1395,6 +1413,7 @@
     {
       "id": "yemen-jabal-an-nahdayn",
       "name": "Jabal an Nahdayn",
+      "aliases": "Al-Nahdayn Mountain",
       "built": 1950,
       "yearDisplay": "Natural Icon",
       "ruinedYear": null,
@@ -1408,13 +1427,14 @@
       "lng": 44.21135,
       "location": "Yemen, Asia",
       "condition": "Mountain in As Sabain District, Yemen",
-      "summary": "Jabal an Nahdayn — Mountain in As Sabain District, Yemen in Yemen.",
+      "summary": "Jabal an Nahdayn — Mountain in As Sabain District, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Nahdayn_Mountain",
       "notability": 19
     },
     {
       "id": "yemen-jebel-saber",
       "name": "Jebel Saber",
+      "aliases": "Jabal Sabir",
       "built": 1950,
       "yearDisplay": "Natural Icon",
       "ruinedYear": null,
@@ -1428,7 +1448,7 @@
       "lng": 44.0517,
       "location": "Yemen, Asia",
       "condition": "Mountain in Yemen",
-      "summary": "Jebel Saber — Mountain in Yemen in Yemen.",
+      "summary": "Jebel Saber — Mountain in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jabal_Sabir",
       "notability": 34
     },
@@ -1448,7 +1468,7 @@
       "lng": 43.702732,
       "location": "Yemen, Asia",
       "condition": "Village in Shaharah District, Yemen",
-      "summary": "Shaharah — Village in Shaharah District, Yemen in Yemen.",
+      "summary": "Shaharah — Village in Shaharah District, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shaharah",
       "notability": 39
     },
@@ -1468,7 +1488,7 @@
       "lng": 52.443889,
       "location": "Yemen, Asia",
       "condition": "Sink hole in Yemen",
-      "summary": "Well of Barhout — Sink hole in Yemen in Yemen.",
+      "summary": "Well of Barhout — Sink hole in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Well_of_Barhout",
       "notability": 44
     },
@@ -1488,7 +1508,7 @@
       "lng": 42.741944,
       "location": "Yemen, Asia",
       "condition": "Island in the Red Sea",
-      "summary": "Zuqar Island — Island in the Red Sea in Yemen.",
+      "summary": "Zuqar Island — Island in the Red Sea, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zuqar_Island",
       "notability": 49
     },
@@ -1508,7 +1528,7 @@
       "lng": 44.20606,
       "location": "Yemen, Asia",
       "condition": "An Archaeological & Cultural museum in Sana'a, in Yemen",
-      "summary": "National Museum of Yemen — An Archaeological & Cultural museum in Sana'a, in Yemen in Yemen.",
+      "summary": "National Museum of Yemen — An Archaeological & Cultural museum in Sana'a, in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Museum_of_Yemen",
       "notability": 35
     },
@@ -1546,7 +1566,7 @@
       "lng": 45.24374,
       "location": "Yemen, Asia",
       "condition": "Dam in Yemen",
-      "summary": "Marib Dam — Dam in Yemen in Yemen.",
+      "summary": "Marib Dam — Dam in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Marib_Dam",
       "notability": 56
     },
@@ -1566,7 +1586,7 @@
       "lng": 49.709758,
       "location": "Yemen, Asia",
       "condition": "National park in Madagascar",
-      "summary": "Mananara-Nord National Park — National park in Madagascar in Yemen.",
+      "summary": "Mananara-Nord National Park — National park in Madagascar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mananara-Nord_National_Park",
       "notability": 19
     },
@@ -1586,7 +1606,7 @@
       "lng": 44.199444,
       "location": "Yemen, Asia",
       "condition": "Museum in Yemen",
-      "summary": "House of Folklore — Museum in Yemen in Yemen.",
+      "summary": "House of Folklore — Museum in Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/House_of_Folklore",
       "notability": 17
     },
@@ -1604,7 +1624,7 @@
       "lng": 44.2077,
       "location": "Yemen, Asia",
       "condition": "Mosque in Sana'a, Yemen",
-      "summary": "Al Saleh Mosque — Mosque in Sana'a, Yemen in Yemen.",
+      "summary": "Al Saleh Mosque — Mosque in Sana'a, Yemen.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Saleh_Mosque",
       "notability": 45
     }

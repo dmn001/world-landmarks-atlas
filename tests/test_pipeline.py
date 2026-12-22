@@ -15,9 +15,10 @@ from pipeline.curate import (
     themes_for,
     is_intact_building,
 )
-from pipeline.export_atlas import export_atlas
+from pipeline.export_atlas import export_atlas, point_in_geom
 from pipeline.fill_coordinates import fill_coordinates, parse_coordinates
 from pipeline.ingest_wikidata import ingest_dump, init_db, set_ingest_status
+from pipeline.naming import other_names, place_name, place_text, summary, tidy_condition
 from pipeline.join_pageviews import join_pageviews
 
 
@@ -389,6 +390,52 @@ class ServedExtrasTest(unittest.TestCase):
                 doc = json.loads(path.read_text(encoding="utf-8"))
                 eras = {era["id"] for era in doc["eras"]}
                 self.assertLessEqual({place["era"] for place in doc["landmarks"]}, eras, path.name)
+
+    def test_other_names_are_in_the_search_index(self) -> None:
+        rows = app.test_client().get("/api/atlas/search-index").get_json()
+        found = {row[4]: row for row in rows if row[0] == "world"}
+        self.assertEqual(found["Sagrada Família"][8:], [None, None, "Basilica and Expiatory Church of the Holy Family"])
+        self.assertIn("San Siro", found["Giuseppe Meazza Stadium"][10])
+        self.assertTrue(all(len(row) in (8, 10, 11) for row in rows))
+
+    def test_country_borders_are_detailed(self) -> None:
+        borders = app.test_client().get("/api/atlas/world/borders").get_json()["features"]
+        shapes = {f["properties"]["slug"]: f["geometry"] for f in borders}
+        self.assertEqual(len(shapes), 233)
+        self.assertTrue(point_in_geom(14.5146, 35.8989, shapes["malta"]), "Valletta")
+        self.assertGreater(sum(len(ring) for polygon in shapes["hong-kong"]["coordinates"] for ring in polygon), 300)
+        for slug, geometry in shapes.items():
+            for polygon in geometry["coordinates"]:
+                self.assertTrue(all(len(ring) >= 4 and ring[0] == ring[-1] for ring in polygon), slug)
+
+
+class NamingTest(unittest.TestCase):
+    def test_names(self) -> None:
+        wiki = "https://en.wikipedia.org/wiki/"
+        self.assertEqual(place_name("Harmandir Sahib", wiki + "Golden_Temple"), "Golden Temple")
+        self.assertEqual(other_names("Golden Temple", wiki + "Golden_Temple"), "Harmandir Sahib")
+        self.assertEqual(place_name("Temple of Kukulcan", wiki + "El_Castillo,_Chichen_Itza"), "Temple of Kukulcan")
+        self.assertEqual(other_names("Temple of Kukulcan", wiki + "El_Castillo,_Chichen_Itza"), "El Castillo, Chichen Itza")
+        self.assertEqual(other_names("Mosque of Omar", wiki + "Mosque_of_Omar_(Jerusalem)"), "")
+
+    def test_descriptions_name_the_region_once(self) -> None:
+        for condition, region, atlas, expected in (
+            ("Ancient city in northern Israel", "Israel", "world", "Ancient city in northern Israel"),
+            ("Palace", "South Korea", "world", "Palace in South Korea"),
+            ("Municipal building", "United States of America", "world", "Municipal building in the United States"),
+            ("Dam in Ngawa, Sichuan,", "China", "world", "Dam in Ngawa, Sichuan, China"),
+            ("Church building in Jerusalem, Israel", "Palestine", "world", "Church building in Jerusalem, Israel"),
+            ("Lake in United States of America", "Oregon", "us", "Lake in Oregon, United States of America"),
+            ("Church in Birmingham, UK", "West Midlands", "uk", "Church in Birmingham, West Midlands, UK"),
+            ("Hotel in New York City", "New York", "us", "Hotel in New York City"),
+            ("Stadium in in Prague, Czech Republic.", "Czechia", "world", "Stadium in Prague, Czech Republic"),
+        ):
+            text = place_text(condition, region, atlas)
+            self.assertEqual(text, expected)
+            self.assertEqual(place_text(text, region, atlas), text, "a second run changes nothing")
+        self.assertEqual(tidy_condition("Park in Ohio, USA, USA, USA"), "Park in Ohio, USA")
+        self.assertEqual(tidy_condition("Street in Luxembourg, Luxembourg"), "Street in Luxembourg, Luxembourg")
+        self.assertEqual(summary("Fort", "Fort in the U.S."), "Fort — Fort in the U.S.")
 
 
 if __name__ == "__main__":
