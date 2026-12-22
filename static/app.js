@@ -984,6 +984,18 @@
     return { type: "FeatureCollection", features };
   }
 
+  // Turning terrain on while the map moves makes MapLibre 4.7 fail on every later frame, without any
+  // message: the map stays frozen or blank. So wait for the move to end.
+  function applyTerrain() {
+    if (!mlMap || !state.styleReady) return; // style.load runs this again
+    const wanted = state.terrainOn && state.atlas !== "vegas";
+    if (wanted && !mlMap.getTerrain() && mlMap.isMoving()) {
+      mlMap.once("moveend", applyTerrain);
+      return;
+    }
+    mlMap.setTerrain(wanted ? { source: "terrain-dem", exaggeration: 1.35 } : null);
+  }
+
   function ensureOverlaysOnMap() {
     if (!mlMap) return;
     if (!mlMap.getSource("terrain-dem")) {
@@ -1005,8 +1017,7 @@
       mlMap.setLayerZoomRange("building-3d", 12.5, 24);
     }
 
-    const useTerrain = state.terrainOn && state.atlas !== "vegas";
-    mlMap.setTerrain(useTerrain ? { source: "terrain-dem", exaggeration: 1.35 } : null);
+    applyTerrain();
 
     // Borders + Region Labels
     const emptyFc = { type: "FeatureCollection", features: [] };
@@ -2854,7 +2865,7 @@
     const keepCamera = Boolean(opts.keepCamera || (opts.focus && mlMap && mlMap.getZoom() > cam.zoom + 1.5));
 
     if (mlMap && state.styleReady) {
-      mlMap.setTerrain(state.terrainOn && state.atlas !== "vegas" ? { source: "terrain-dem", exaggeration: 1.35 } : null);
+      applyTerrain();
       updateBordersAndOverlays();
     }
     initMap(cam, !keepCamera);
@@ -3036,9 +3047,7 @@
   terrainBtn.addEventListener("click", () => {
     state.terrainOn = !state.terrainOn;
     terrainBtn.classList.toggle("is-active", state.terrainOn);
-    if (mlMap && state.atlas !== "vegas") {
-      mlMap.setTerrain(state.terrainOn ? { source: "terrain-dem", exaggeration: 1.35 } : null);
-    }
+    applyTerrain();
     savePrefs();
   });
 
