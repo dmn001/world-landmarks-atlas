@@ -734,6 +734,8 @@ html, body {
 .quiz-panel strong { color: var(--text-main); }
 .quiz-panel .quiz-question { font-size: 1.12rem; }
 .quiz-progress { font-size: 0.75rem; }
+.quiz-keep { display: flex; align-items: center; gap: 6px; width: max-content; margin-top: 7px; font-size: 0.75rem; cursor: pointer; }
+.quiz-keep input { margin: 0; accent-color: var(--accent); }
 .quiz-points { color: var(--accent); }
 .quiz-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .quiz-row .action-btn { flex-shrink: 0; padding: 7px 13px; font-size: 0.8rem; }
@@ -769,6 +771,13 @@ html, body {
 }
 .quiz-name.maplibregl-marker-anchor-top { margin-top: 10px; }
 .quiz-name.maplibregl-marker-anchor-bottom { margin-top: -5px; }
+
+/* Answers to earlier questions, below the latest one */
+.quiz-pin, .quiz-city, .quiz-name { z-index: 2; }
+.quiz-pin.is-past, .quiz-city.is-past, .quiz-name.is-past { z-index: 1; }
+.quiz-pin.is-past { font-size: 1.15rem; }
+.quiz-city.is-past { width: 10px; height: 10px; }
+.quiz-name.is-past { padding: 1px 6px; font-size: 0.68rem; background: rgba(21, 128, 61, 0.8); }
 
 /* 3D Camera HUD */
 .camera-hud {

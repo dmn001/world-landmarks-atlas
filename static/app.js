@@ -111,6 +111,7 @@
     showBorders: saved.showBorders !== undefined ? Boolean(saved.showBorders) : true,
     showRegionNames: Boolean(saved.showRegionNames), // of the countries in the world atlas
     showPartNames: saved.showPartNames !== false, // of the states or provinces in a country
+    quizKeepsAnswers: saved.quizKeepsAnswers !== false, // earlier guesses stay on the map
     orbiting: false,
     orbitRaf: null,
     playing: false,
@@ -211,6 +212,7 @@
         showBorders: state.showBorders,
         showRegionNames: state.showRegionNames,
         showPartNames: state.showPartNames,
+        quizKeepsAnswers: state.quizKeepsAnswers,
         filter: state.filter,
         placeGroup: state.placeGroup,
         eraFilter: state.eraFilter,
@@ -1444,6 +1446,7 @@
       update3DButton();
       savePrefs();
     });
+    mlMap.on("zoomend", () => quizRunning() && drawQuizAnswer()); // names fit inside more or fewer areas
     mlMap.on("moveend", (e) => {
       if (keyPanning) return; // one per frame; the last one comes when the glide ends
       if (e.orbit) {
@@ -3714,7 +3717,7 @@
     const { items, scaleKm } = quizPool(kind, slug, borders, capitals);
     const bounds = quizBounds(items, slug);
     const heightKm = 111 * (bounds[1][1] - bounds[0][1]);
-    Object.assign(run, { borders, bounds, scaleKm: Math.max(scaleKm, heightKm / 10), questions: shuffled(items).slice(0, QUIZ_QUESTIONS), at: -1, points: 0, exact: 0 });
+    Object.assign(run, { borders, bounds, scaleKm: Math.max(scaleKm, heightKm / 10), questions: shuffled(items).slice(0, QUIZ_QUESTIONS), at: -1, points: 0, exact: 0, answers: [] });
     applyQuizToMap();
     nextQuestion();
   }
@@ -3756,7 +3759,7 @@
 
   function showQuizArea() {
     const side = MOBILE_QUERY.matches ? 14 : 60;
-    mlMap.fitBounds(quiz.bounds, { padding: { top: 60, bottom: 160, left: side, right: side }, pitch: 0, bearing: 0, duration: 700 });
+    mlMap.fitBounds(quiz.bounds, { padding: { top: 60, bottom: 185, left: side, right: side }, pitch: 0, bearing: 0, duration: 700 });
   }
 
   // The same place in the copy of the world on screen
@@ -3774,6 +3777,7 @@
     const points = exact ? 100 : Math.min(95, Math.round(100 * Math.exp(-km / quiz.scaleKm)));
     const clicked = findFeatureAt({ features: quiz.borders }, { lng, lat });
     quiz.result = { from, to, km, exact, points, clicked: clicked && clicked !== feature ? fullName(clicked.properties) : "" };
+    quiz.answers.push({ question, ...quiz.result });
     quiz.points += points;
     if (exact) quiz.exact += 1;
     quiz.phase = "answered";
@@ -3794,11 +3798,11 @@
     const { clientWidth, clientHeight } = mlMap.getContainer();
     const seen = points.every((pt) => {
       const { x, y } = mlMap.project(pt);
-      return x > 40 && x < clientWidth - 40 && y > 70 && y < clientHeight - 170;
+      return x > 40 && x < clientWidth - 40 && y > 70 && y < clientHeight - 195;
     });
     if (seen) return;
     const bounds = points.reduce((box, pt) => box.extend(pt), new maplibregl.LngLatBounds(points[0], points[0]));
-    mlMap.fitBounds(bounds, { padding: { top: 80, bottom: 190, left: 60, right: 60 }, maxZoom: mlMap.getZoom(), pitch: 0, duration: 700 });
+    mlMap.fitBounds(bounds, { padding: { top: 80, bottom: 210, left: 60, right: 60 }, maxZoom: mlMap.getZoom(), pitch: 0, duration: 700 });
   }
 
   function addQuizMarker(className, at, text, anchor) {
@@ -3808,30 +3812,34 @@
     quizMarkers.push(new maplibregl.Marker({ element, anchor }).setLngLat(at).addTo(mlMap));
   }
 
-  // The right answer, the pin that was dropped, and a line between them
+  // For each answer so far: the right place, the pin that was dropped, and a line between them.
+  // Earlier ones stay on the map, fainter than the latest, unless they are switched off.
   function drawQuizAnswer() {
     quizMarkers.forEach((marker) => marker.remove());
     quizMarkers = [];
     const shapes = [];
-    if (quiz?.phase === "answered") {
-      const { feature, city, name } = quiz.questions[quiz.at];
-      const { from, to, exact } = quiz.result;
-      shapes.push({ type: "Feature", properties: {}, geometry: feature.geometry });
+    (quizRunning() ? quiz.answers || [] : []).forEach(({ question, from, to, exact }, i) => {
+      const { feature, city, name } = question;
+      const past = quiz.phase !== "answered" || i < quiz.at;
+      if (past && !state.quizKeepsAnswers) return;
+      const faded = past ? " is-past" : "";
+      const properties = { past };
+      shapes.push({ type: "Feature", properties, geometry: feature.geometry });
       if (!exact) {
         // The short way round, also across the Pacific
         const lng = to[0] - 360 * Math.round((to[0] - from[0]) / 360);
-        shapes.push({ type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: [from, [lng, to[1]]] } });
+        shapes.push({ type: "Feature", properties, geometry: { type: "LineString", coordinates: [from, [lng, to[1]]] } });
       }
-      if (city) addQuizMarker("quiz-city", city, "", "center");
+      if (city) addQuizMarker("quiz-city" + faded, city, "", "center");
       // Above the area when it is too small to hold the name
       const [west, south, east, north] = mainBox(feature);
       const [a, b] = [mlMap.project([west, north]), mlMap.project([east, south])];
-      const fits = b.x - a.x > 25 + 8 * name.length && b.y - a.y > 45;
-      if (city) addQuizMarker("quiz-name", city, name, "top");
-      else if (fits) addQuizMarker("quiz-name", labelPointOf(feature), name, "center");
-      else addQuizMarker("quiz-name", [(west + east) / 2, north], name, "bottom");
-      addQuizMarker("quiz-pin", from, "📍", "bottom");
-    }
+      const fits = b.x - a.x > 25 + (past ? 6 : 8) * name.length && b.y - a.y > (past ? 32 : 45);
+      if (city) addQuizMarker("quiz-name" + faded, city, name, "top");
+      else if (fits) addQuizMarker("quiz-name" + faded, labelPointOf(feature), name, "center");
+      else addQuizMarker("quiz-name" + faded, [(west + east) / 2, north], name, "bottom");
+      addQuizMarker("quiz-pin" + faded, from, "📍", "bottom");
+    });
     if (mlMap && state.styleReady) setSourceData("quiz-answer", { type: "FeatureCollection", features: shapes });
   }
 
@@ -3844,14 +3852,17 @@
         mlMap.setLayoutProperty(id, "visibility", "none");
         quizHiddenLayers.push(id);
       });
-      const { activeDash } = getBorderPalette();
       if (!mlMap.getSource("quiz-answer")) {
+        // Unlike the borders, which are gold, or red on the light map
+        const onLight = isLightBasemap();
+        const byAge = (past, latest) => ["case", ["get", "past"], past, latest];
         mlMap.addSource("quiz-answer", { type: "geojson", data: NO_FEATURES });
         const areas = ["==", ["geometry-type"], "Polygon"];
         const line = ["==", ["geometry-type"], "LineString"];
-        mlMap.addLayer({ id: "quiz-area", type: "fill", source: "quiz-answer", filter: areas, paint: { "fill-color": "#22c55e", "fill-opacity": 0.38 } });
-        mlMap.addLayer({ id: "quiz-outline", type: "line", source: "quiz-answer", filter: areas, paint: { "line-color": "#22c55e", "line-width": 2 } });
-        mlMap.addLayer({ id: "quiz-line", type: "line", source: "quiz-answer", filter: line, paint: { "line-color": activeDash, "line-width": 2.5, "line-dasharray": [2, 1.5] } });
+        mlMap.addLayer({ id: "quiz-area", type: "fill", source: "quiz-answer", filter: areas, paint: { "fill-color": "#22c55e", "fill-opacity": byAge(0.2, 0.42) } });
+        mlMap.addLayer({ id: "quiz-outline", type: "line", source: "quiz-answer", filter: areas, paint: { "line-color": "#22c55e", "line-width": byAge(1.2, 2), "line-opacity": byAge(0.7, 1) } });
+        mlMap.addLayer({ id: "quiz-line-edge", type: "line", source: "quiz-answer", filter: line, paint: { "line-color": onLight ? "#ffffff" : "#04121f", "line-width": byAge(3.5, 6), "line-opacity": byAge(0.45, 0.85) } });
+        mlMap.addLayer({ id: "quiz-line", type: "line", source: "quiz-answer", filter: line, paint: { "line-color": onLight ? "#6d28d9" : "#22d3ee", "line-width": byAge(1.6, 3), "line-opacity": byAge(0.65, 1), "line-dasharray": [2, 1.5] } });
       }
     } else {
       quizHiddenLayers.forEach((id) => mlMap.getLayer(id) && mlMap.setLayoutProperty(id, "visibility", "visible"));
@@ -3896,6 +3907,7 @@
     if (!quiz) return;
     const { phase } = quiz;
     const button = (action, text, main = true) => `<button type="button" class="action-btn${main ? " is-active" : ""}" data-quiz="${action}">${text}</button>`;
+    const keep = `<label class="quiz-keep"><input type="checkbox"${state.quizKeepsAnswers ? " checked" : ""} /> Show previous guesses</label>`;
     let html = "";
     if (phase === "setup") {
       html = `<strong>What do you want to be tested on?</strong>
@@ -3915,7 +3927,7 @@
         ? `<div class="quiz-row"><span><b class="quiz-points">+${result.points}</b> ${escapeHtml(resultText())}</span>${button("next", at + 1 < questions.length ? "Next" : "See score")}</div>`
         : "<span>Click where you think it is. Drag to move the map.</span>";
     }
-    quizPanel.innerHTML = `<div aria-live="polite">${html}</div><button type="button" class="quiz-close" data-quiz="stop" title="End the quiz (Esc)" aria-label="End the quiz">×</button>`;
+    quizPanel.innerHTML = `<div aria-live="polite">${html}</div>${phase === "setup" || phase === "loading" ? "" : keep}<button type="button" class="quiz-close" data-quiz="stop" title="End the quiz (Esc)" aria-label="End the quiz">×</button>`;
     if (phase === "setup") document.getElementById("quizSet").value = quiz.set;
     quizPanel.querySelector(".action-btn")?.focus({ preventScroll: true }); // so that Enter goes on
   }
@@ -3927,6 +3939,13 @@
     if (action === "setup") openQuizSetup();
     if (action === "next") nextQuestion();
     if (action === "stop") stopQuiz();
+  });
+  quizPanel.addEventListener("change", (e) => {
+    if (!e.target.closest(".quiz-keep")) return;
+    state.quizKeepsAnswers = e.target.checked;
+    savePrefs();
+    drawQuizAnswer();
+    quizPanel.querySelector(".action-btn")?.focus({ preventScroll: true }); // so that Enter still goes on
   });
 
   /* ---------------- BOTTOM DOCK TABS & SCROLLABLE THUMBNAILS ---------------- */
