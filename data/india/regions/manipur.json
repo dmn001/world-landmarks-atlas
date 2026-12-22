@@ -1,0 +1,164 @@
+{
+  "slug": "manipur",
+  "name": "Manipur",
+  "nation": "Northeast India",
+  "tagline": "Northeast India · 7 Notable Landmarks",
+  "bbox": [
+    92.9779,
+    23.8416,
+    94.7138,
+    25.6876
+  ],
+  "camera": {
+    "center": [
+      93.8459,
+      24.7646
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "manipur-ima-market",
+      "name": "Ima Market",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 24.808,
+      "lng": 93.935,
+      "condition": "Neighbourhood in Imphal West, Manipur, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ima_Market",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Manipur, Northeast India",
+      "summary": "Ima Market — Neighbourhood in Imphal West, Manipur, India."
+    },
+    {
+      "id": "manipur-kangla-fort",
+      "name": "Kangla Fort",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 24.808,
+      "lng": 93.94,
+      "condition": "Foremost fortified capital city of Kangleipak (Manipur) in India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kangla_Fort",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Manipur, Northeast India",
+      "summary": "Kangla Fort — Foremost fortified capital city of Kangleipak (Manipur) in India."
+    },
+    {
+      "id": "manipur-shree-govindajee-temps",
+      "name": "Shree Govindajee Temps",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 24.7978,
+      "lng": 93.9485,
+      "condition": "Radha Krishna temple in Imphal, Manipur, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shree_Govindajee_Temple",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Shree Govindajee Temple",
+      "location": "Manipur, Northeast India",
+      "summary": "Shree Govindajee Temps — Radha Krishna temple in Imphal, Manipur, India."
+    },
+    {
+      "id": "manipur-loktak-lake",
+      "name": "Loktak Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 24.55,
+      "lng": 93.783333,
+      "condition": "Lake in Manipur, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Loktak_Lake",
+      "notability": 61,
+      "themes": [
+        "nature"
+      ],
+      "location": "Manipur, Northeast India",
+      "summary": "Loktak Lake — Lake in Manipur, India."
+    },
+    {
+      "id": "manipur-keibul-lamjao-national-park",
+      "name": "Keibul Lamjao National Park",
+      "built": 1977,
+      "yearDisplay": "1977",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 24.4856,
+      "lng": 93.8402,
+      "condition": "National park in Manipur, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Keibul_Lamjao_National_Park",
+      "notability": 63,
+      "themes": [
+        "nature"
+      ],
+      "location": "Manipur, Northeast India",
+      "summary": "Keibul Lamjao National Park — National park in Manipur, India."
+    },
+    {
+      "id": "manipur-shirui-national-park",
+      "name": "Shirui National Park",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 24.230833,
+      "lng": 94.230833,
+      "condition": "National park in Manipur, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shirui_National_Park",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Manipur, Northeast India",
+      "summary": "Shirui National Park — National park in Manipur, India."
+    },
+    {
+      "id": "manipur-imphal-peace-museum",
+      "name": "Imphal Peace Museum",
+      "built": 2019,
+      "yearDisplay": "2019",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 24.705175,
+      "lng": 93.817445,
+      "condition": "WWII museum in Manipur, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Imphal_Peace_Museum",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Manipur, Northeast India",
+      "summary": "Imphal Peace Museum — WWII museum in Manipur, India."
+    }
+  ]
+}

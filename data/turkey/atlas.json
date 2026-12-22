@@ -1,0 +1,90 @@
+{
+  "title": "Turkey",
+  "unit": "province",
+  "unitPlural": "Provinces",
+  "allSlug": "all-turkey",
+  "allName": "All Turkey",
+  "allCamera": {
+    "center": [
+      35.4652,
+      38.9474
+    ],
+    "zoom": 4.8,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "groups": [
+    "Marmara",
+    "Aegean",
+    "Mediterranean",
+    "Central Anatolia",
+    "Black Sea",
+    "Eastern Anatolia",
+    "Southeastern Anatolia"
+  ],
+  "groupCameras": {
+    "Marmara": {
+      "center": [
+        28.3125,
+        40.574
+      ],
+      "zoom": 6.2,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Aegean": {
+      "center": [
+        28.9783,
+        38.1085
+      ],
+      "zoom": 6.2,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Mediterranean": {
+      "center": [
+        33.5217,
+        37.2224
+      ],
+      "zoom": 5.5,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Central Anatolia": {
+      "center": [
+        34.4489,
+        38.7677
+      ],
+      "zoom": 5.5,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Black Sea": {
+      "center": [
+        36.5669,
+        40.9934
+      ],
+      "zoom": 5.5,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Eastern Anatolia": {
+      "center": [
+        41.0165,
+        39.2788
+      ],
+      "zoom": 6.2,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Southeastern Anatolia": {
+      "center": [
+        39.9306,
+        37.6795
+      ],
+      "zoom": 6.2,
+      "pitch": 40,
+      "bearing": 0
+    }
+  }
+}

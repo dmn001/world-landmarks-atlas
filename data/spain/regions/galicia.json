@@ -1,0 +1,1046 @@
+{
+  "slug": "galicia",
+  "name": "Galicia",
+  "nation": "Northern Spain",
+  "tagline": "Northern Spain · 50 Notable Landmarks",
+  "bbox": [
+    -9.292,
+    41.806,
+    -6.7357,
+    43.7934
+  ],
+  "camera": {
+    "center": [
+      -8.0138,
+      42.7997
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "galicia-castro-of-san-cibrao-de-las",
+      "name": "Castro of San Cibrao de Las",
+      "built": -200,
+      "yearDisplay": "200 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 42.36,
+      "lng": -8.03194,
+      "condition": "Hillfort between San Amaro and Punxín (Spain)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castro_of_San_Cibrao_de_Las",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Castro of San Cibrao de Las — Hillfort between San Amaro and Punxín (Spain)."
+    },
+    {
+      "id": "galicia-tower-of-hercules",
+      "name": "Tower of Hercules",
+      "built": 100,
+      "yearDisplay": "100",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 43.385833,
+      "lng": -8.406389,
+      "location": "Galicia, Northern Spain",
+      "condition": "UNESCO World Heritage Site · Ancient lighthouse in A Coruña, Galicia, Spain",
+      "summary": "Tower of Hercules — UNESCO World Heritage Site · Ancient lighthouse in A Coruña, Galicia, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tower_of_Hercules",
+      "notability": 116
+    },
+    {
+      "id": "galicia-santiago-de-compostela-cathedral",
+      "name": "Santiago de Compostela Cathedral",
+      "built": 801,
+      "yearDisplay": "801",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 42.880556,
+      "lng": -8.544444,
+      "location": "Galicia, Northern Spain",
+      "condition": "Roman Catholic cathedral of the archdiocese of Santiago de Compostela in Galicia, Spain",
+      "summary": "Santiago de Compostela Cathedral — Roman Catholic cathedral of the archdiocese of Santiago de Compostela in Galicia, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santiago_de_Compostela_Cathedral",
+      "notability": 111
+    },
+    {
+      "id": "galicia-san-marti-o-pinario-monastery",
+      "name": "San Martiño Pinario monastery",
+      "built": 1000,
+      "yearDisplay": "1000",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.881944,
+      "lng": -8.544444,
+      "condition": "Building in A Coruña Province, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_San_Martiño_Pinario",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Monastery of San Martiño Pinario",
+      "location": "Galicia, Northern Spain",
+      "summary": "San Martiño Pinario monastery — Building in A Coruña Province, Galicia, Spain."
+    },
+    {
+      "id": "galicia-catedral-de-santa-mar-a-de-tuy",
+      "name": "Catedral de Santa María de Tuy",
+      "built": 1100,
+      "yearDisplay": "1100",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.046166,
+      "lng": -8.644304,
+      "condition": "Cathedral in Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tui_Cathedral",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Tui Cathedral",
+      "location": "Galicia, Northern Spain",
+      "summary": "Catedral de Santa María de Tuy — Cathedral in Galicia, Spain."
+    },
+    {
+      "id": "galicia-lugo-cathedral",
+      "name": "Lugo Cathedral",
+      "built": 1129,
+      "yearDisplay": "1129",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 43.0092,
+      "lng": -7.5583,
+      "condition": "UNESCO World Heritage Site · Cultural property in Lugo, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lugo_Cathedral",
+      "notability": 68,
+      "themes": [
+        "historic"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Lugo Cathedral — UNESCO World Heritage Site · Cultural property in Lugo, Galicia, Spain."
+    },
+    {
+      "id": "galicia-ourense-cathedral",
+      "name": "Ourense Cathedral",
+      "built": 1160,
+      "yearDisplay": "1160",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.336444,
+      "lng": -7.862861,
+      "condition": "Cathedral in Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ourense_Cathedral",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Ourense Cathedral — Cathedral in Galicia, Spain."
+    },
+    {
+      "id": "galicia-catedral-de-mondo-edo",
+      "name": "Catedral de Mondoñedo",
+      "built": 1219,
+      "yearDisplay": "1219",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 43.4281,
+      "lng": -7.36278,
+      "condition": "Cultural property in Mondoñedo, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mondoñedo_Cathedral",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Mondoñedo Cathedral",
+      "location": "Galicia, Northern Spain",
+      "summary": "Catedral de Mondoñedo — Cultural property in Mondoñedo, Galicia, Spain."
+    },
+    {
+      "id": "galicia-basilica-of-santa-mar-a-la-mayor",
+      "name": "Basilica of Santa María la Mayor",
+      "built": 1500,
+      "yearDisplay": "1500",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.433788,
+      "lng": -8.647516,
+      "condition": "Gothic and renaissance basilica in Pontevedra, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Saint_Mary_Major_(Pontevedra)",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Basilica of Saint Mary Major (Pontevedra)",
+      "location": "Galicia, Northern Spain",
+      "summary": "Basilica of Santa María la Mayor — Gothic and renaissance basilica in Pontevedra, Galicia, Spain."
+    },
+    {
+      "id": "galicia-hospital-de-los-reyes-cat-licos",
+      "name": "Hospital de los Reyes Católicos",
+      "built": 1511,
+      "yearDisplay": "1511",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 42.881389,
+      "lng": -8.545833,
+      "condition": "Old hospital converted into a hotel. Building protected as a Site of Cultural Interest in Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hostal_dos_Reis_Católicos",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Hostal dos Reis Católicos",
+      "location": "Galicia, Northern Spain",
+      "summary": "Hospital de los Reyes Católicos — Old hospital converted into a hotel. Building protected as a Site of Cultural Interest in Galicia, Spain."
+    },
+    {
+      "id": "galicia-castro-fortress",
+      "name": "Castro fortress",
+      "built": 1665,
+      "yearDisplay": "1665",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 42.232194,
+      "lng": -8.727439,
+      "condition": "Fortress in Vigo, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castro_fortress",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Castro fortress — Fortress in Vigo, Galicia, Spain."
+    },
+    {
+      "id": "galicia-ferrol-naval-base",
+      "name": "Ferrol Naval Base",
+      "built": 1740,
+      "yearDisplay": "1740",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 43.4797,
+      "lng": -8.2371,
+      "condition": "Cultural property in Ferrol, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ferrol_Naval_Base",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Ferrol Naval Base — Cultural property in Ferrol, Galicia, Spain."
+    },
+    {
+      "id": "galicia-church-of-the-pilgrim-virgin",
+      "name": "Church of the Pilgrim Virgin",
+      "built": 1779,
+      "yearDisplay": "1779",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 42.4308,
+      "lng": -8.64361,
+      "condition": "Baroque church in Pontevedra, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_the_Pilgrim_Virgin",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Church of the Pilgrim Virgin — Baroque church in Pontevedra, Galicia, Spain."
+    },
+    {
+      "id": "galicia-concatedral-de-santa-mar-a-de-vigo",
+      "name": "Concatedral de Santa María de Vigo",
+      "built": 1816,
+      "yearDisplay": "1816",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 42.239444,
+      "lng": -8.726111,
+      "condition": "Church in Vigo, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Co-Cathedral_of_Santa_María,_Vigo",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Co-Cathedral of Santa María, Vigo",
+      "location": "Galicia, Northern Spain",
+      "summary": "Concatedral de Santa María de Vigo — Church in Vigo, Galicia, Spain."
+    },
+    {
+      "id": "galicia-abanca-bala-dos-stadium",
+      "name": "Abanca Balaídos Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 42.211861,
+      "lng": -8.740328,
+      "location": "Galicia, Northern Spain",
+      "condition": "Football stadium in Vigo, Galicia, Spain",
+      "summary": "Abanca Balaídos Stadium — Football stadium in Vigo, Galicia, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Balaídos_Stadium",
+      "notability": 72
+    },
+    {
+      "id": "galicia-aquis-querquennis",
+      "name": "Aquis Querquennis",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.974214,
+      "lng": -7.980532,
+      "condition": "Archaeological site in Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aquis_Querquennis",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Aquis Querquennis — Archaeological site in Galicia, Spain."
+    },
+    {
+      "id": "galicia-as-burgas",
+      "name": "As Burgas",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 42.334611,
+      "lng": -7.865308,
+      "condition": "Hot springs in Ourense, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/As_Burgas",
+      "notability": 36,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "As Burgas — Hot springs in Ourense, Galicia, Spain."
+    },
+    {
+      "id": "galicia-basilica-of-saint-martin-de-mondo-edo",
+      "name": "Basilica of Saint Martin de Mondoñedo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.561667,
+      "lng": -7.303333,
+      "condition": "Cultural property in Foz, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_San_Martiño_de_Mondoñedo",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Basilica of San Martiño de Mondoñedo",
+      "location": "Galicia, Northern Spain",
+      "summary": "Basilica of Saint Martin de Mondoñedo — Cultural property in Foz, Galicia, Spain."
+    },
+    {
+      "id": "galicia-way-of-saint-james",
+      "name": "Camino de Santiago",
+      "aliases": "Way of Saint James",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 42.880561,
+      "lng": -8.543889,
+      "location": "Galicia, Northern Spain",
+      "condition": "Catholic pilgrimage to Santiago de Compostela, Galicia, Spain",
+      "summary": "Camino de Santiago — Catholic pilgrimage to Santiago de Compostela, Galicia, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Camino_de_Santiago",
+      "notability": 133
+    },
+    {
+      "id": "galicia-castle-da-rocha-forte",
+      "name": "Castle da Rocha Forte",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 42.860833,
+      "lng": -8.573056,
+      "condition": "Ruined fort in Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rocha_Forte_Castle",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Rocha Forte Castle",
+      "location": "Galicia, Northern Spain",
+      "summary": "Castle da Rocha Forte — Ruined fort in Galicia, Spain."
+    },
+    {
+      "id": "galicia-castle-of-nogueirosa",
+      "name": "Castle of Nogueirosa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 43.391422,
+      "lng": -8.135867,
+      "condition": "Cultural property in Puentedeume, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Andrade",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Castle of Andrade",
+      "location": "Galicia, Northern Spain",
+      "summary": "Castle of Nogueirosa — Cultural property in Puentedeume, Galicia, Spain."
+    },
+    {
+      "id": "galicia-castle-of-soutomaior",
+      "name": "Castle of Soutomaior",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 42.329347,
+      "lng": -8.568111,
+      "condition": "Cultural property in Soutomaior (Spain)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Soutomaior",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Castle of Soutomaior — Cultural property in Soutomaior (Spain)."
+    },
+    {
+      "id": "galicia-castro-de-elvi-a",
+      "name": "Castro de Elviña",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 43.329444,
+      "lng": -8.415278,
+      "condition": "Cultural property in La Coruña, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castro_de_Elviña",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Castro de Elviña — Cultural property in La Coruña, Galicia, Spain."
+    },
+    {
+      "id": "galicia-castro-of-santa-trega",
+      "name": "Castro of Santa Trega",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.89275,
+      "lng": -8.869808,
+      "condition": "Cultural property in A Guardia (Spain)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castro_of_Santa_Trega",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Castro of Santa Trega — Cultural property in A Guardia (Spain)."
+    },
+    {
+      "id": "galicia-iglesia-de-santiago",
+      "name": "Iglesia de Santiago",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.369444,
+      "lng": -8.393889,
+      "condition": "Church building in La Coruña, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Santiago_(A_Coruña)",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Church of Santiago (A Coruña)",
+      "location": "Galicia, Northern Spain",
+      "summary": "Iglesia de Santiago — Church building in La Coruña, Galicia, Spain."
+    },
+    {
+      "id": "galicia-monasterio-de-san-juli-n-de-samos",
+      "name": "Monasterio de San Julián de Samos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 42.731944,
+      "lng": -7.326111,
+      "condition": "Cultural property in Samos, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_San_Xulián_de_Samos",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Monastery of San Xulián de Samos",
+      "location": "Galicia, Northern Spain",
+      "summary": "Monasterio de San Julián de Samos — Cultural property in Samos, Galicia, Spain."
+    },
+    {
+      "id": "galicia-monastery-of-carboeiro",
+      "name": "Monastery of Carboeiro",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 42.755025,
+      "lng": -8.246761,
+      "condition": "Cultural property in Silleda, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_Carboeiro",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Monastery of Carboeiro — Cultural property in Silleda, Galicia, Spain."
+    },
+    {
+      "id": "galicia-plaza-del-obradoiro",
+      "name": "Plaza del Obradoiro",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 42.880464,
+      "lng": -8.545741,
+      "condition": "Square in Santiago di Compostela in Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Plaza_del_Obradoiro",
+      "notability": 39,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Plaza del Obradoiro — Square in Santiago di Compostela in Galicia, Spain."
+    },
+    {
+      "id": "galicia-ponte-vella",
+      "name": "Ponte Vella",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 42.345452,
+      "lng": -7.868764,
+      "condition": "Cultural property in Ourense, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ponte_Vella",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Ponte Vella — Cultural property in Ourense, Galicia, Spain."
+    },
+    {
+      "id": "galicia-roman-walls-of-lugo",
+      "name": "Roman walls of Lugo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 43.014194,
+      "lng": -7.559889,
+      "location": "Galicia, Northern Spain",
+      "condition": "UNESCO World Heritage Site · Cultural property in Lugo, Galicia, Spain",
+      "summary": "Roman walls of Lugo — UNESCO World Heritage Site · Cultural property in Lugo, Galicia, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_walls_of_Lugo",
+      "notability": 87
+    },
+    {
+      "id": "galicia-ruins-of-san-domingos-convent",
+      "name": "Ruins of San Domingos Convent",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 42.431198,
+      "lng": -8.646964,
+      "condition": "Ruins of a gothic convent in Pontevedra, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ruins_of_San_Domingos",
+      "notability": 40,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Ruins of San Domingos Convent — Ruins of a gothic convent in Pontevedra, Galicia, Spain."
+    },
+    {
+      "id": "galicia-pazo-de-meir-s",
+      "name": "Pazo de Meirás",
+      "built": 1900,
+      "yearDisplay": "1900",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.3575,
+      "lng": -8.296111,
+      "condition": "Cultural property in Sada, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pazo_de_Meirás",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Pazo de Meirás — Cultural property in Sada, Galicia, Spain."
+    },
+    {
+      "id": "galicia-estadio-municipal-de-abanca-riazor",
+      "name": "Estadio Municipal de Abanca Riazor",
+      "aliases": "Estadio Riazor",
+      "built": 1944,
+      "yearDisplay": "1944",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 43.368667,
+      "lng": -8.417372,
+      "location": "Galicia, Northern Spain",
+      "condition": "Multi-purpose stadium in A Coruña, Galicia, Spain",
+      "summary": "Estadio Municipal de Abanca Riazor — Multi-purpose stadium in A Coruña, Galicia, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Riazor",
+      "notability": 73
+    },
+    {
+      "id": "galicia-as-catedrais-beach",
+      "name": "As Catedrais beach",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.553889,
+      "lng": -7.157222,
+      "condition": "Beach in Aguas Santas, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/As_Catedrais_beach",
+      "notability": 43,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "As Catedrais beach — Beach in Aguas Santas, Galicia, Spain."
+    },
+    {
+      "id": "galicia-cabo-touri-n",
+      "name": "Cabo Touriñán",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.053056,
+      "lng": -9.298889,
+      "condition": "Extreme westerly point of Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cabo_Touriñán",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Cabo Touriñán — Extreme westerly point of Spain."
+    },
+    {
+      "id": "galicia-cape-finisterre",
+      "name": "Cape Finisterre",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.8825,
+      "lng": -9.272222,
+      "condition": "Cabo Fisterra in Coruña, northwest of the Iberian Peninsula in Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Finisterre",
+      "notability": 59,
+      "themes": [
+        "nature"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Cape Finisterre — Cabo Fisterra in Coruña, northwest of the Iberian Peninsula in Galicia, Spain."
+    },
+    {
+      "id": "galicia-cape-villano",
+      "name": "Cape Villano",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.16124,
+      "lng": -9.21289,
+      "condition": "Cape in Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Vilan",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Cape Vilan",
+      "location": "Galicia, Northern Spain",
+      "summary": "Cape Villano — Cape in Galicia, Spain."
+    },
+    {
+      "id": "galicia-monte-do-gozo",
+      "name": "Monte do Gozo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.889328,
+      "lng": -8.493661,
+      "condition": "Mountain near Santiago de Compostela (Spain)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_do_Gozo",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Monte do Gozo — Mountain near Santiago de Compostela (Spain)."
+    },
+    {
+      "id": "galicia-trevinca",
+      "name": "Trevinca",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.2427,
+      "lng": -6.796,
+      "condition": "Mountain in Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trevinca",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Trevinca — Mountain in Galicia, Spain."
+    },
+    {
+      "id": "galicia-pasar-n-stadium",
+      "name": "Pasarón Stadium",
+      "built": 1965,
+      "yearDisplay": "1965",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 42.438,
+      "lng": -8.641,
+      "condition": "Football stadium in Pontevedra, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Municipal_de_Pasarón",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Estadio Municipal de Pasarón",
+      "location": "Galicia, Northern Spain",
+      "summary": "Pasarón Stadium — Football stadium in Pontevedra, Galicia, Spain."
+    },
+    {
+      "id": "galicia-estadio-anxo-carro",
+      "name": "Estadio Anxo Carro",
+      "built": 1974,
+      "yearDisplay": "1974",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.003333,
+      "lng": -7.570833,
+      "condition": "Football stadium in Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Anxo_Carro",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Estadio Anxo Carro — Football stadium in Galicia, Spain."
+    },
+    {
+      "id": "galicia-rande-bridge",
+      "name": "Rande Bridge",
+      "built": 1978,
+      "yearDisplay": "1978",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 42.28808,
+      "lng": -8.66051,
+      "condition": "Cable-stayed bridge in Pontevedra province, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rande_Bridge",
+      "notability": 35,
+      "themes": [],
+      "location": "Galicia, Northern Spain",
+      "summary": "Rande Bridge — Cable-stayed bridge in Pontevedra province, Galicia, Spain."
+    },
+    {
+      "id": "galicia-estadio-multiusos-de-san-l-zaro",
+      "name": "Estadio Multiusos de San Lázaro",
+      "built": 1993,
+      "yearDisplay": "1993",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 42.882767,
+      "lng": -8.516014,
+      "condition": "Football stadium in Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Verónica_Boquete_de_San_Lázaro",
+      "notability": 54,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Estadio Verónica Boquete de San Lázaro",
+      "location": "Galicia, Northern Spain",
+      "summary": "Estadio Multiusos de San Lázaro — Football stadium in Galicia, Spain."
+    },
+    {
+      "id": "galicia-fragas-do-eume-natural-park",
+      "name": "Fragas do Eume Natural Park",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.4175,
+      "lng": -8.068333,
+      "condition": "Natural park of Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fragas_do_Eume",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Fragas do Eume Natural Park — Natural park of Spain."
+    },
+    {
+      "id": "galicia-multiusos-fontes-do-sar",
+      "name": "Multiusos Fontes do Sar",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 42.876191,
+      "lng": -8.530752,
+      "condition": "Multi-purpose sports arena in Santiago de Compostela, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pavillón_Multiusos_Fontes_do_Sar",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Pavillón Multiusos Fontes do Sar",
+      "location": "Galicia, Northern Spain",
+      "summary": "Multiusos Fontes do Sar — Multi-purpose sports arena in Santiago de Compostela, Galicia, Spain."
+    },
+    {
+      "id": "galicia-atlantic-islands-of-galicia-national-park",
+      "name": "Atlantic Islands of Galicia National Park",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.380556,
+      "lng": -8.933333,
+      "condition": "National park in Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Atlantic_Islands_of_Galicia_National_Park",
+      "notability": 57,
+      "themes": [
+        "nature"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Atlantic Islands of Galicia National Park — National park in Galicia, Spain."
+    },
+    {
+      "id": "galicia-c-es-islands",
+      "name": "Cíes Islands",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.233333,
+      "lng": -8.9,
+      "condition": "Protected archipelago located in Vigo, Province of Pontevedra, Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cíes_Islands",
+      "notability": 52,
+      "themes": [
+        "nature"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Cíes Islands — Protected archipelago located in Vigo, Province of Pontevedra, Galicia, Spain."
+    },
+    {
+      "id": "galicia-estaca-de-bares",
+      "name": "Estaca de Bares",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.790278,
+      "lng": -7.687778,
+      "condition": "Cape and special area of conservation in Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Punta_de_Estaca_de_Bares",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Punta de Estaca de Bares",
+      "location": "Galicia, Northern Spain",
+      "summary": "Estaca de Bares — Cape and special area of conservation in Galicia, Spain."
+    },
+    {
+      "id": "galicia-mount-pindo",
+      "name": "Mount Pindo",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.893883,
+      "lng": -9.119814,
+      "condition": "Mountain in Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Pindo",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Mount Pindo — Mountain in Galicia, Spain."
+    },
+    {
+      "id": "galicia-sil-canyon",
+      "name": "Sil Canyon",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.401389,
+      "lng": -7.416111,
+      "condition": "Gorge and special area of conservation in Galicia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sil_Canyon",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Galicia, Northern Spain",
+      "summary": "Sil Canyon — Gorge and special area of conservation in Galicia, Spain."
+    }
+  ]
+}

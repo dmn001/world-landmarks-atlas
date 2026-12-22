@@ -1,0 +1,304 @@
+{
+  "slug": "nuevo-leon",
+  "name": "Nuevo León",
+  "nation": "Northern Mexico",
+  "tagline": "Northern Mexico · 14 Notable Landmarks",
+  "bbox": [
+    -101.2157,
+    23.1896,
+    -98.4457,
+    27.7935
+  ],
+  "camera": {
+    "center": [
+      -99.8307,
+      25.4916
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "nuevo-leon-monterrey-cathedral",
+      "name": "Monterrey Cathedral",
+      "built": 1791,
+      "yearDisplay": "1791",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 25.665667,
+      "lng": -100.309611,
+      "condition": "Church in Monterrey, Nuevo León, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monterrey_Cathedral",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nuevo León, Northern Mexico",
+      "summary": "Monterrey Cathedral — Church in Monterrey, Nuevo León, Mexico."
+    },
+    {
+      "id": "nuevo-leon-torre-rise",
+      "name": "Torre Rise",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 25.671349,
+      "lng": -100.346634,
+      "condition": "Skyscraper in Nuevo Leon, Nuevo León, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Torre_Rise",
+      "notability": 44,
+      "themes": [],
+      "location": "Nuevo León, Northern Mexico",
+      "summary": "Torre Rise — Skyscraper in Nuevo Leon, Nuevo León, Mexico."
+    },
+    {
+      "id": "nuevo-leon-cerro-el-potos",
+      "name": "Cerro El Potosí",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 24.871667,
+      "lng": -100.2325,
+      "condition": "Mountain in Nuevo Leon, Nuevo León, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cerro_Potosí",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Cerro Potosí",
+      "location": "Nuevo León, Northern Mexico",
+      "summary": "Cerro El Potosí — Mountain in Nuevo Leon, Nuevo León, Mexico."
+    },
+    {
+      "id": "nuevo-leon-cerro-de-la-silla",
+      "name": "Cerro de la Silla",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 25.627778,
+      "lng": -100.239054,
+      "condition": "Mountain in Nuevo Leon, Nuevo León, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cerro_de_la_Silla",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nuevo León, Northern Mexico",
+      "summary": "Cerro de la Silla — Mountain in Nuevo Leon, Nuevo León, Mexico."
+    },
+    {
+      "id": "nuevo-leon-cerro-del-topo-chico",
+      "name": "Cerro del Topo Chico",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 25.77344,
+      "lng": -100.3498,
+      "condition": "Mountain in Nuevo León, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cerro_del_Topo_Chico",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nuevo León, Northern Mexico",
+      "summary": "Cerro del Topo Chico — Mountain in Nuevo León, Mexico."
+    },
+    {
+      "id": "nuevo-leon-cola-de-caballo",
+      "name": "Cola de Caballo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 25.362317,
+      "lng": -100.163467,
+      "condition": "Waterfall in Nuevo León, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cola_de_Caballo",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nuevo León, Northern Mexico",
+      "summary": "Cola de Caballo — Waterfall in Nuevo León, Mexico."
+    },
+    {
+      "id": "nuevo-leon-estadio-universitario",
+      "name": "Estadio Universitario",
+      "built": 1967,
+      "yearDisplay": "1967",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 25.722806,
+      "lng": -100.312056,
+      "location": "Nuevo León, Northern Mexico",
+      "condition": "(soccer) stadium at the UANL campus, Monterrey, Nuevo León, Mexico",
+      "summary": "Estadio Universitario — (soccer) stadium at the UANL campus, Monterrey, Nuevo León, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Universitario_(UANL)",
+      "notability": 55
+    },
+    {
+      "id": "nuevo-leon-macroplaza",
+      "name": "Macroplaza",
+      "built": 1984,
+      "yearDisplay": "1984",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 25.668611,
+      "lng": -100.309722,
+      "condition": "Square in Monterrey, Nuevo León, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Macroplaza",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Nuevo León, Northern Mexico",
+      "summary": "Macroplaza — Square in Monterrey, Nuevo León, Mexico."
+    },
+    {
+      "id": "nuevo-leon-fundidora-park",
+      "name": "Fundidora park",
+      "built": 1988,
+      "yearDisplay": "1988",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 25.678056,
+      "lng": -100.283333,
+      "condition": "Public space in Monterrey, México, Nuevo León, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fundidora_Park",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Nuevo León, Northern Mexico",
+      "summary": "Fundidora park — Public space in Monterrey, México, Nuevo León, Mexico."
+    },
+    {
+      "id": "nuevo-leon-estadio-de-b-isbol-monterrey",
+      "name": "Estadio de Béisbol Monterrey",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 25.718517,
+      "lng": -100.31575,
+      "condition": "Stadium in Nuevo León, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Walmart_Park",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Walmart Park",
+      "location": "Nuevo León, Northern Mexico",
+      "summary": "Estadio de Béisbol Monterrey — Stadium in Nuevo León, Mexico."
+    },
+    {
+      "id": "nuevo-leon-monterrey-arena",
+      "name": "Monterrey Arena",
+      "built": 2003,
+      "yearDisplay": "2003",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 25.680842,
+      "lng": -100.288233,
+      "condition": "Arena in Monterrey, Nuevo León, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_Monterrey",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Arena Monterrey",
+      "location": "Nuevo León, Northern Mexico",
+      "summary": "Monterrey Arena — Arena in Monterrey, Nuevo León, Mexico."
+    },
+    {
+      "id": "nuevo-leon-estadio-monterrey",
+      "name": "Estadio Monterrey",
+      "aliases": "Estadio BBVA",
+      "built": 2015,
+      "yearDisplay": "2015",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 25.670172,
+      "lng": -100.2437,
+      "location": "Nuevo León, Northern Mexico",
+      "condition": "Football stadium in Monterrey, Nuevo León, Mexico, home venue for CF Monterrey",
+      "summary": "Estadio Monterrey — Football stadium in Monterrey, Nuevo León, Mexico, home venue for CF Monterrey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_BBVA",
+      "notability": 77
+    },
+    {
+      "id": "nuevo-leon-torre-koi",
+      "name": "Torre KOI",
+      "built": 2017,
+      "yearDisplay": "2017",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 25.642235,
+      "lng": -100.322469,
+      "condition": "Building in San Pedro Garza Garcia, Nuevo León, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Torre_KOI",
+      "notability": 34,
+      "themes": [],
+      "location": "Nuevo León, Northern Mexico",
+      "summary": "Torre KOI — Building in San Pedro Garza Garcia, Nuevo León, Mexico."
+    },
+    {
+      "id": "nuevo-leon-estadio-borregos",
+      "name": "Estadio Borregos",
+      "built": 2019,
+      "yearDisplay": "2019",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 25.654139,
+      "lng": -100.284694,
+      "condition": "Multi-purpose stadium in Monterrey, Nuevo León, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Banorte_(Monterrey)",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Estadio Banorte (Monterrey)",
+      "location": "Nuevo León, Northern Mexico",
+      "summary": "Estadio Borregos — Multi-purpose stadium in Monterrey, Nuevo León, Mexico."
+    }
+  ]
+}

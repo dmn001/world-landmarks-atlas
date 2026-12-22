@@ -1,0 +1,60 @@
+{
+  "title": "Germany",
+  "unit": "state",
+  "unitPlural": "States",
+  "allSlug": "all-germany",
+  "allName": "All Germany",
+  "allCamera": {
+    "center": [
+      10.437,
+      51.0911
+    ],
+    "zoom": 5.5,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "groups": [
+    "Northern Germany",
+    "Western Germany",
+    "Eastern Germany",
+    "Southern Germany"
+  ],
+  "groupCameras": {
+    "Northern Germany": {
+      "center": [
+        10.5254,
+        53.1779
+      ],
+      "zoom": 6.2,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Western Germany": {
+      "center": [
+        8.0427,
+        50.7412
+      ],
+      "zoom": 6.2,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Eastern Germany": {
+      "center": [
+        12.4499,
+        51.8523
+      ],
+      "zoom": 7.0,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Southern Germany": {
+      "center": [
+        10.6644,
+        48.917
+      ],
+      "zoom": 6.2,
+      "pitch": 40,
+      "bearing": 0
+    }
+  }
+}

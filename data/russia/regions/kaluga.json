@@ -1,0 +1,84 @@
+{
+  "slug": "kaluga",
+  "name": "Kaluga",
+  "nation": "Central Russia",
+  "tagline": "Central Russia · 3 Notable Landmarks",
+  "bbox": [
+    33.4242,
+    53.2705,
+    37.259,
+    55.3197
+  ],
+  "camera": {
+    "center": [
+      35.3416,
+      54.2951
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "kaluga-optina-pustyn",
+      "name": "Optina Pustyn",
+      "built": 1401,
+      "yearDisplay": "1401",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 54.053333,
+      "lng": 35.831944,
+      "condition": "Eastern Orthodox monastery for men near Kozelsk in Kaluga, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Optina_Monastery",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Optina Monastery",
+      "location": "Kaluga, Central Russia",
+      "summary": "Optina Pustyn — Eastern Orthodox monastery for men near Kozelsk in Kaluga, Russia."
+    },
+    {
+      "id": "kaluga-tsiolkovsky-state-museum-of-the-history-of-cosmonautics",
+      "name": "Tsiolkovsky State Museum of the History of Cosmonautics",
+      "built": 1961,
+      "yearDisplay": "1961",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 54.5172,
+      "lng": 36.2306,
+      "condition": "First museum of space exploration (1967) in Kaluga, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tsiolkovsky_State_Museum_of_the_History_of_Cosmonautics",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Kaluga, Central Russia",
+      "summary": "Tsiolkovsky State Museum of the History of Cosmonautics — First museum of space exploration (1967) in Kaluga, Russia."
+    },
+    {
+      "id": "kaluga-ugra-national-park",
+      "name": "Ugra National Park",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 54.02,
+      "lng": 35.34,
+      "condition": "National park in Kaluga, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ugra_National_Park",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kaluga, Central Russia",
+      "summary": "Ugra National Park — National park in Kaluga, Russia."
+    }
+  ]
+}

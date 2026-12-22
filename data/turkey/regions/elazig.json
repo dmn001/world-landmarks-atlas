@@ -1,0 +1,121 @@
+{
+  "slug": "elazig",
+  "name": "Elazığ",
+  "nation": "Eastern Anatolia",
+  "tagline": "Eastern Anatolia · 5 Notable Landmarks",
+  "bbox": [
+    38.3489,
+    38.326,
+    40.3916,
+    39.2294
+  ],
+  "camera": {
+    "center": [
+      39.3702,
+      38.7777
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "elazig-karamagara-bridge",
+      "name": "Karamagara Bridge",
+      "built": 600,
+      "yearDisplay": "600",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "medieval",
+      "lat": 38.924961,
+      "lng": 38.658486,
+      "condition": "Bridge in Elazığ, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karamagara_Bridge",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Elazığ, Eastern Anatolia",
+      "summary": "Karamagara Bridge — Bridge in Elazığ, Turkey."
+    },
+    {
+      "id": "elazig-arsamosata",
+      "name": "Arsamosata",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.660866,
+      "lng": 39.510917,
+      "condition": "Ancient city of Sophene in Elazığ, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arsamosata",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Elazığ, Eastern Anatolia",
+      "summary": "Arsamosata — Ancient city of Sophene in Elazığ, Turkey."
+    },
+    {
+      "id": "elazig-kharpoot",
+      "name": "Kharpoot",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.703889,
+      "lng": 39.25,
+      "condition": "Ancient city in Elazığ, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Harpoot",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Elazığ, Eastern Anatolia",
+      "summary": "Kharpoot — Ancient city in Elazığ, Turkey."
+    },
+    {
+      "id": "elazig-lake-hazar",
+      "name": "Lake Hazar",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.4845,
+      "lng": 39.4047,
+      "condition": "Rift lake in the Taurus Mountains, Elazığ, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Hazar",
+      "notability": 49,
+      "themes": [
+        "nature"
+      ],
+      "location": "Elazığ, Eastern Anatolia",
+      "summary": "Lake Hazar — Rift lake in the Taurus Mountains, Elazığ, Turkey."
+    },
+    {
+      "id": "elazig-keban-dam",
+      "name": "Keban Dam",
+      "built": 1966,
+      "yearDisplay": "1966",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 38.806944,
+      "lng": 38.756944,
+      "condition": "Dam in Keban, Elazığ, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Keban_Dam",
+      "notability": 51,
+      "themes": [],
+      "location": "Elazığ, Eastern Anatolia",
+      "summary": "Keban Dam — Dam in Keban, Elazığ, Turkey."
+    }
+  ]
+}

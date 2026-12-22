@@ -1,0 +1,634 @@
+{
+  "slug": "shanxi",
+  "name": "Shanxi",
+  "nation": "North China",
+  "tagline": "North China · 30 Notable Landmarks",
+  "bbox": [
+    110.2374,
+    34.5837,
+    114.5409,
+    40.7426
+  ],
+  "camera": {
+    "center": [
+      112.3892,
+      37.6632
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "shanxi-xuankong-temple",
+      "name": "Hanging Temple",
+      "aliases": "Xuankong Temple",
+      "built": 491,
+      "yearDisplay": "491",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 39.659557,
+      "lng": 113.708363,
+      "location": "Shanxi, North China",
+      "condition": "Temple built into a cliff in Shanxi province, China",
+      "summary": "Hanging Temple — Temple built into a cliff in Shanxi province, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hanging_Temple",
+      "notability": 73
+    },
+    {
+      "id": "shanxi-mengshan-giant-buddha",
+      "name": "Mengshan Giant Buddha",
+      "built": 560,
+      "yearDisplay": "560",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 37.781667,
+      "lng": 112.438056,
+      "condition": "Buddha statue in Taiyuan, Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mengshan_Giant_Buddha",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "Mengshan Giant Buddha — Buddha statue in Taiyuan, Shanxi, China."
+    },
+    {
+      "id": "shanxi-pagoda-of-fogong-temple",
+      "name": "Pagoda of Fogong Temple",
+      "built": 1056,
+      "yearDisplay": "1056",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 39.565278,
+      "lng": 113.181944,
+      "condition": "Pagoda in Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pagoda_of_Fogong_Temple",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "Pagoda of Fogong Temple — Pagoda in Shanxi, China."
+    },
+    {
+      "id": "shanxi-foguang-temple",
+      "name": "Foguang Temple",
+      "built": 1137,
+      "yearDisplay": "1137",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 38.869167,
+      "lng": 113.387778,
+      "condition": "Buddhist temple in Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Foguang_Temple",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "Foguang Temple — Buddhist temple in Shanxi, China."
+    },
+    {
+      "id": "shanxi-huayan-temple",
+      "name": "Huayan Temple",
+      "built": 1140,
+      "yearDisplay": "1140",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.091389,
+      "lng": 113.288056,
+      "condition": "Building in Datong, Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Huayan_Temple_(Datong)",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "Huayan Temple — Building in Datong, Shanxi, China."
+    },
+    {
+      "id": "shanxi-dazhai",
+      "name": "Dazhai",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 37.571389,
+      "lng": 113.719444,
+      "condition": "Village in Xiyang, Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dazhai",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "Dazhai — Village in Xiyang, Shanxi, China."
+    },
+    {
+      "id": "shanxi-guangsheng-temple",
+      "name": "Guangsheng Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.30293,
+      "lng": 111.808788,
+      "condition": "Building in Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guangsheng_Temple",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "Guangsheng Temple — Building in Shanxi, China."
+    },
+    {
+      "id": "shanxi-haizhou-guandi-temple",
+      "name": "Haizhou Guandi Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 34.910556,
+      "lng": 110.843333,
+      "condition": "Temple in Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Haizhou_Emperor_Guan_Temple",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Haizhou Emperor Guan Temple",
+      "location": "Shanxi, North China",
+      "summary": "Haizhou Guandi Temple — Temple in Shanxi, China."
+    },
+    {
+      "id": "shanxi-house-of-the-huangcheng-chancellor",
+      "name": "House of the Huangcheng Chancellor",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 35.514444,
+      "lng": 112.577639,
+      "condition": "Walled estate comprising Huangcheng in Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/House_of_the_Huangcheng_Chancellor",
+      "notability": 31,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "House of the Huangcheng Chancellor — Walled estate comprising Huangcheng in Shanxi, China."
+    },
+    {
+      "id": "shanxi-jinci-temple",
+      "name": "Jinci Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.708318,
+      "lng": 112.43579,
+      "condition": "Temple in Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jinci",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "Jinci Temple — Temple in Shanxi, China."
+    },
+    {
+      "id": "shanxi-mass-grave-of-the-datong-coal-miners",
+      "name": "Mass Grave of the Datong Coal Miners",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.0245,
+      "lng": 113.1327,
+      "condition": "Chinese coal mine pit mass grave in Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Datong_Mass_Grave_Memorial",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Datong Mass Grave Memorial",
+      "location": "Shanxi, North China",
+      "summary": "Mass Grave of the Datong Coal Miners — Chinese coal mine pit mass grave in Shanxi, China."
+    },
+    {
+      "id": "shanxi-mount-wutai",
+      "name": "Mount Wutai",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "era": "industrial",
+      "lat": 39.081389,
+      "lng": 113.566944,
+      "location": "Shanxi, North China",
+      "condition": "UNESCO World Heritage Site · Mountain in Shanxi, China",
+      "summary": "Mount Wutai — UNESCO World Heritage Site · Mountain in Shanxi, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Wutai",
+      "notability": 106
+    },
+    {
+      "id": "shanxi-nanchan-temple",
+      "name": "Nanchan Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 38.701256,
+      "lng": 113.113825,
+      "condition": "Building in Nanchan Temple (Wutai), Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nanchan_Temple",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "Nanchan Temple — Building in Nanchan Temple (Wutai), Shanxi, China."
+    },
+    {
+      "id": "shanxi-qiao-s-compound",
+      "name": "Qiao's Compound",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 37.406072,
+      "lng": 112.429981,
+      "condition": "Courtyard house in Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qiao_Family_Compound",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Qiao Family Compound",
+      "location": "Shanxi, North China",
+      "summary": "Qiao's Compound — Courtyard house in Shanxi, China."
+    },
+    {
+      "id": "shanxi-rishengchang",
+      "name": "Rishengchang",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 37.204444,
+      "lng": 112.177222,
+      "condition": "First draft bank in Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rishengchang",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "Rishengchang — First draft bank in Shanxi, China."
+    },
+    {
+      "id": "shanxi-shanhua-temple",
+      "name": "Shanhua Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.085833,
+      "lng": 113.293611,
+      "condition": "Building in Datong, Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shanhua_Temple",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "Shanhua Temple — Building in Datong, Shanxi, China."
+    },
+    {
+      "id": "shanxi-shuanglin-temple",
+      "name": "Shuanglin Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 37.170833,
+      "lng": 112.125,
+      "condition": "Building in Pingyao County, Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shuanglin_Temple",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "Shuanglin Temple — Building in Pingyao County, Shanxi, China."
+    },
+    {
+      "id": "shanxi-taosi",
+      "name": "Taosi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 35.892861,
+      "lng": 111.490056,
+      "condition": "Archaeological site in Xiangfen, Linfen, Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taosi",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "Taosi — Archaeological site in Xiangfen, Linfen, Shanxi, China."
+    },
+    {
+      "id": "shanxi-tianlongshan-grottoes",
+      "name": "Tianlongshan Grottoes",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.737231,
+      "lng": 112.378697,
+      "condition": "Archeological site in Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tianlongshan_Grottoes",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "Tianlongshan Grottoes — Archeological site in Shanxi, China."
+    },
+    {
+      "id": "shanxi-twin-pagoda-temple",
+      "name": "Twin Pagoda Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 37.846826,
+      "lng": 112.590339,
+      "condition": "Buddhist temples in Taiyuan, Shanxi Province, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Twin_Pagoda_Temple",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "Twin Pagoda Temple — Buddhist temples in Taiyuan, Shanxi Province, China."
+    },
+    {
+      "id": "shanxi-wang-family-compound",
+      "name": "Wang Family Compound",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.896111,
+      "lng": 111.867778,
+      "condition": "Historic building complex in Lingshi County, Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wang_Family_Compound",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "Wang Family Compound — Historic building complex in Lingshi County, Shanxi, China."
+    },
+    {
+      "id": "shanxi-xianshen-lou",
+      "name": "Xianshen Lou",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.034167,
+      "lng": 111.924444,
+      "condition": "Temple in Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xianshenlou",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "Xianshen Lou — Temple in Shanxi, China."
+    },
+    {
+      "id": "shanxi-xiantong-temple",
+      "name": "Xiantong Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 39.009039,
+      "lng": 113.589861,
+      "condition": "Building in Wutai County, Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xiantong_Temple",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "Xiantong Temple — Building in Wutai County, Shanxi, China."
+    },
+    {
+      "id": "shanxi-xihoudu",
+      "name": "Xihoudu",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 34.696342,
+      "lng": 110.300066,
+      "condition": "Paleolithic site in Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xihoudu",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "Xihoudu — Paleolithic site in Shanxi, China."
+    },
+    {
+      "id": "shanxi-yanmen-pass",
+      "name": "Yanmen Pass",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 39.193503,
+      "lng": 112.870306,
+      "condition": "Mountain pass in China which includes three fortified gatehouses along the Great Wall",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yanmen_Pass",
+      "notability": 49,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "Yanmen Pass — Mountain pass in China which includes three fortified gatehouses along the Great Wall."
+    },
+    {
+      "id": "shanxi-yongle-temple",
+      "name": "Yongle Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 34.723333,
+      "lng": 110.6875,
+      "condition": "Daoist Temple in Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yongle_Gong",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Yongle Gong",
+      "location": "Shanxi, North China",
+      "summary": "Yongle Temple — Daoist Temple in Shanxi, China."
+    },
+    {
+      "id": "shanxi-yungang-grottoes",
+      "name": "Yungang Grottoes",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.109722,
+      "lng": 113.122222,
+      "location": "Shanxi, North China",
+      "condition": "UNESCO World Heritage Site · Ancient Chinese Buddhist temple grottoes in Shanxi",
+      "summary": "Yungang Grottoes — UNESCO World Heritage Site · Ancient Chinese Buddhist temple grottoes in Shanxi.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yungang_Grottoes",
+      "notability": 111
+    },
+    {
+      "id": "shanxi-zhenguo-temple",
+      "name": "Zhenguo Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 37.2856,
+      "lng": 112.271,
+      "condition": "Building in Pingyao County, Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zhenguo_Temple",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "Zhenguo Temple — Building in Pingyao County, Shanxi, China."
+    },
+    {
+      "id": "shanxi-mount-heng-q1323539",
+      "name": "Mount Heng",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.67169,
+      "lng": 113.72596,
+      "condition": "Mountain range in Shanxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Heng_(Shanxi)",
+      "notability": 54,
+      "themes": [
+        "nature"
+      ],
+      "location": "Shanxi, North China",
+      "summary": "Mount Heng — Mountain range in Shanxi, China."
+    },
+    {
+      "id": "shanxi-pingyao",
+      "name": "Pingyao",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 37.198889,
+      "lng": 112.176667,
+      "location": "Shanxi, North China",
+      "condition": "Town in central Shanxi, China, preserving Ming and Qing era architecture",
+      "summary": "Pingyao — Town in central Shanxi, China, preserving Ming and Qing era architecture.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pingyao",
+      "notability": 85
+    }
+  ]
+}

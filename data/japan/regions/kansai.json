@@ -1,0 +1,1050 @@
+{
+  "slug": "kansai",
+  "name": "Kansai",
+  "nation": "Central Japan",
+  "tagline": "Central Japan · 50 Notable Landmarks",
+  "bbox": [
+    134.2568,
+    33.4333,
+    136.9258,
+    35.7723
+  ],
+  "camera": {
+    "center": [
+      135.5913,
+      34.6028
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "kansai-ise-jing",
+      "name": "Ise Jingū",
+      "aliases": "Ise Shrine",
+      "built": -4,
+      "yearDisplay": "4 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 34.455,
+      "lng": 136.725833,
+      "location": "Kansai, Central Japan",
+      "condition": "Shinto shrine in Mie Prefecture, Kansai, Japan",
+      "summary": "Ise Jingū — Shinto shrine in Mie Prefecture, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ise_Shrine",
+      "notability": 90
+    },
+    {
+      "id": "kansai-shitenn-ji-temple",
+      "name": "Shitennō-ji Temple",
+      "built": 593,
+      "yearDisplay": "593",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 34.6539,
+      "lng": 135.51645,
+      "location": "Kansai, Central Japan",
+      "condition": "Built in 593 A.D., this famous Buddhist temple features a five-story pagoda, statues and turtle ponds in Kansai",
+      "summary": "Shitennō-ji Temple — Built in 593 A.D., this famous Buddhist temple features a five-story pagoda, statues and turtle ponds in Kansai.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shitennō-ji",
+      "notability": 64
+    },
+    {
+      "id": "kansai-h-ry-ji-temple",
+      "name": "Hōryū-ji Temple",
+      "built": 607,
+      "yearDisplay": "607",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 34.614444,
+      "lng": 135.734167,
+      "location": "Kansai, Central Japan",
+      "condition": "Buddhist temple in Nara Prefecture, Kansai, Japan",
+      "summary": "Hōryū-ji Temple — Buddhist temple in Nara Prefecture, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hōryū-ji",
+      "notability": 99
+    },
+    {
+      "id": "kansai-yasaka-shrine",
+      "name": "Yasaka Shrine",
+      "built": 656,
+      "yearDisplay": "656",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 35.003645,
+      "lng": 135.778529,
+      "location": "Kansai, Central Japan",
+      "condition": "Shinto shrine in Kyoto, Kansai, Japan",
+      "summary": "Yasaka Shrine — Shinto shrine in Kyoto, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yasaka_Shrine",
+      "notability": 64
+    },
+    {
+      "id": "kansai-t-ji-temple",
+      "name": "Tō-ji Temple",
+      "built": 676,
+      "yearDisplay": "676",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 34.980556,
+      "lng": 135.747778,
+      "location": "Kansai, Central Japan",
+      "condition": "Building in Kyoto Prefecture, Kansai, Japan",
+      "summary": "Tō-ji Temple — Building in Kyoto Prefecture, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tō-ji",
+      "notability": 72
+    },
+    {
+      "id": "kansai-yakushi-ji-temple",
+      "name": "Yakushi-ji Temple",
+      "built": 680,
+      "yearDisplay": "680",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 34.668356,
+      "lng": 135.784311,
+      "location": "Kansai, Central Japan",
+      "condition": "Buddhist temple in Nara Prefecture, Kansai, Japan",
+      "summary": "Yakushi-ji Temple — Buddhist temple in Nara Prefecture, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yakushi-ji",
+      "notability": 66
+    },
+    {
+      "id": "kansai-k-fuku-ji-temple",
+      "name": "Kōfuku-ji Temple",
+      "built": 710,
+      "yearDisplay": "710",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 34.683207,
+      "lng": 135.831302,
+      "location": "Kansai, Central Japan",
+      "condition": "Buddhist temple in Nara Prefecture, Kansai, Japan",
+      "summary": "Kōfuku-ji Temple — Buddhist temple in Nara Prefecture, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kōfuku-ji",
+      "notability": 69
+    },
+    {
+      "id": "kansai-fushimi-inari-taisha",
+      "name": "Fushimi Inari-taisha",
+      "built": 711,
+      "yearDisplay": "711",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 34.967202,
+      "lng": 135.773386,
+      "location": "Kansai, Central Japan",
+      "condition": "Shinto shrines in Kyoto, Kansai, Japan",
+      "summary": "Fushimi Inari-taisha — Shinto shrines in Kyoto, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fushimi_Inari-taisha",
+      "notability": 86
+    },
+    {
+      "id": "kansai-t-dai-ji-temple",
+      "name": "Tōdai-ji Temple",
+      "built": 752,
+      "yearDisplay": "752",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 34.689167,
+      "lng": 135.839722,
+      "location": "Kansai, Central Japan",
+      "condition": "Japanese Buddhist temple in Nara, Kansai",
+      "summary": "Tōdai-ji Temple — Japanese Buddhist temple in Nara, Kansai.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tōdai-ji",
+      "notability": 92
+    },
+    {
+      "id": "kansai-kasuga-taisha",
+      "name": "Kasuga-taisha",
+      "built": 768,
+      "yearDisplay": "768",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 34.681336,
+      "lng": 135.848348,
+      "location": "Kansai, Central Japan",
+      "condition": "Shinto shrine in Nara Prefecture, Kansai, Japan",
+      "summary": "Kasuga-taisha — Shinto shrine in Nara Prefecture, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kasuga-taisha",
+      "notability": 68
+    },
+    {
+      "id": "kansai-kiyomizu-dera",
+      "name": "Kiyomizu-dera",
+      "built": 778,
+      "yearDisplay": "778",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 34.994831,
+      "lng": 135.785003,
+      "location": "Kansai, Central Japan",
+      "condition": "Buddhist temple in Higashiyama-ku, Kyoto, Kansai",
+      "summary": "Kiyomizu-dera — Buddhist temple in Higashiyama-ku, Kyoto, Kansai.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kiyomizu-dera",
+      "notability": 125
+    },
+    {
+      "id": "kansai-enryaku-ji-temple",
+      "name": "Enryaku-ji Temple",
+      "built": 788,
+      "yearDisplay": "788",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 35.070556,
+      "lng": 135.841111,
+      "location": "Kansai, Central Japan",
+      "condition": "Buddhist temple in Shiga Prefecture, Kansai, Japan",
+      "summary": "Enryaku-ji Temple — Buddhist temple in Shiga Prefecture, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Enryaku-ji",
+      "notability": 73
+    },
+    {
+      "id": "kansai-mount-k-ya",
+      "name": "Mount Kōya",
+      "built": 810,
+      "yearDisplay": "810",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 34.217778,
+      "lng": 135.583333,
+      "location": "Kansai, Central Japan",
+      "condition": "Buddhist temple complex and settlement in Wakayama Prefecture, Kansai, Japan",
+      "summary": "Mount Kōya — Buddhist temple complex and settlement in Wakayama Prefecture, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Kōya",
+      "notability": 77
+    },
+    {
+      "id": "kansai-daigo-ji-temple",
+      "name": "Daigo-ji Temple",
+      "built": 874,
+      "yearDisplay": "874",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 34.951111,
+      "lng": 135.819444,
+      "condition": "Shingon Buddhist temple in Fushimi-ku, Kyoto, Kansai, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Daigo-ji",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kansai, Central Japan",
+      "summary": "Daigo-ji Temple — Shingon Buddhist temple in Fushimi-ku, Kyoto, Kansai, Japan."
+    },
+    {
+      "id": "kansai-ninna-ji-temple",
+      "name": "Ninna-ji Temple",
+      "built": 888,
+      "yearDisplay": "888",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 35.031111,
+      "lng": 135.713889,
+      "condition": "Buddhist temple in Kyoto, Kansai, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ninna-ji",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kansai, Central Japan",
+      "summary": "Ninna-ji Temple — Buddhist temple in Kyoto, Kansai, Japan."
+    },
+    {
+      "id": "kansai-by-d-in-temple",
+      "name": "Byōdō-in Temple",
+      "built": 1052,
+      "yearDisplay": "1052",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 34.889444,
+      "lng": 135.807778,
+      "location": "Kansai, Central Japan",
+      "condition": "Buddhist temple in Kyoto Prefecture, Kansai, Japan",
+      "summary": "Byōdō-in Temple — Buddhist temple in Kyoto Prefecture, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Byōdō-in",
+      "notability": 80
+    },
+    {
+      "id": "kansai-sanj-sangen-d-temple",
+      "name": "Sanjūsangen-dō Temple",
+      "built": 1165,
+      "yearDisplay": "1165",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 34.987885,
+      "lng": 135.771713,
+      "location": "Kansai, Central Japan",
+      "condition": "Buddhist temple in Kyoto, Kansai, Japan",
+      "summary": "Sanjūsangen-dō Temple — Buddhist temple in Kyoto, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanjūsangen-dō",
+      "notability": 64
+    },
+    {
+      "id": "kansai-t-fuku-ji-temple",
+      "name": "Tōfuku-ji Temple",
+      "built": 1236,
+      "yearDisplay": "1236",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 34.975707,
+      "lng": 135.773676,
+      "condition": "Buddhist temple in Kyoto Prefecture, Kansai, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tōfuku-ji",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kansai, Central Japan",
+      "summary": "Tōfuku-ji Temple — Buddhist temple in Kyoto Prefecture, Kansai, Japan."
+    },
+    {
+      "id": "kansai-nanzen-ji-temple",
+      "name": "Nanzen-ji Temple",
+      "built": 1291,
+      "yearDisplay": "1291",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 35.011111,
+      "lng": 135.794167,
+      "condition": "Building in Kyoto Prefecture, Kansai, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nanzen-ji",
+      "notability": 61,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kansai, Central Japan",
+      "summary": "Nanzen-ji Temple — Building in Kyoto Prefecture, Kansai, Japan."
+    },
+    {
+      "id": "kansai-daitoku-ji-temple",
+      "name": "Daitoku-ji Temple",
+      "built": 1315,
+      "yearDisplay": "1315",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 35.043889,
+      "lng": 135.746111,
+      "condition": "Zen Buddhist temple in Kyoto, Kansai, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Daitoku-ji",
+      "notability": 59,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kansai, Central Japan",
+      "summary": "Daitoku-ji Temple — Zen Buddhist temple in Kyoto, Kansai, Japan."
+    },
+    {
+      "id": "kansai-kyoto-imperial-palace",
+      "name": "Kyoto Imperial Palace",
+      "built": 1337,
+      "yearDisplay": "1337",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 35.025278,
+      "lng": 135.762222,
+      "location": "Kansai, Central Japan",
+      "condition": "Former imperial palace in Kansai",
+      "summary": "Kyoto Imperial Palace — Former imperial palace in Kansai.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kyoto_Imperial_Palace",
+      "notability": 70
+    },
+    {
+      "id": "kansai-himeji-castle",
+      "name": "Himeji Castle",
+      "built": 1347,
+      "yearDisplay": "1347",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 34.839444,
+      "lng": 134.693611,
+      "location": "Kansai, Central Japan",
+      "condition": "UNESCO World Heritage Site · Japanese castle complex in Kansai",
+      "summary": "Himeji Castle — UNESCO World Heritage Site · Japanese castle complex in Kansai.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Himeji_Castle",
+      "notability": 147
+    },
+    {
+      "id": "kansai-kinkaku-ji-temple",
+      "name": "Kinkaku-ji Temple",
+      "built": 1397,
+      "yearDisplay": "1397",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 35.0395,
+      "lng": 135.7285,
+      "location": "Kansai, Central Japan",
+      "condition": "Zen Buddhist temple in Kyoto, Kansai, Japan",
+      "summary": "Kinkaku-ji Temple — Zen Buddhist temple in Kyoto, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kinkaku-ji",
+      "notability": 109
+    },
+    {
+      "id": "kansai-ry-an-ji-temple",
+      "name": "Ryōan-ji Temple",
+      "built": 1450,
+      "yearDisplay": "1450",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 35.034444,
+      "lng": 135.718333,
+      "location": "Kansai, Central Japan",
+      "condition": "Temple in Kyoto, Kansai, Japan",
+      "summary": "Ryōan-ji Temple — Temple in Kyoto, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ryōan-ji",
+      "notability": 70
+    },
+    {
+      "id": "kansai-ginkaku-ji-temple",
+      "name": "Ginkaku-ji Temple",
+      "built": 1465,
+      "yearDisplay": "1465",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 35.026667,
+      "lng": 135.798333,
+      "location": "Kansai, Central Japan",
+      "condition": "Temple in Sakyo ward of Kyoto, Kansai, Japan",
+      "summary": "Ginkaku-ji Temple — Temple in Sakyo ward of Kyoto, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ginkaku-ji",
+      "notability": 74
+    },
+    {
+      "id": "kansai-osaka-castle",
+      "name": "Osaka Castle",
+      "built": 1583,
+      "yearDisplay": "1583",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 34.687222,
+      "lng": 135.525833,
+      "location": "Kansai, Central Japan",
+      "condition": "Japanese castle in Chūō-ku, Osaka, Kansai, Japan",
+      "summary": "Osaka Castle — Japanese castle in Chūō-ku, Osaka, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Osaka_Castle",
+      "notability": 97
+    },
+    {
+      "id": "kansai-fushimi-castle",
+      "name": "Fushimi Castle",
+      "built": 1594,
+      "yearDisplay": "1594",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 34.939501,
+      "lng": 135.77686,
+      "condition": "Japanese castle in Kansai, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fushimi_Castle",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kansai, Central Japan",
+      "summary": "Fushimi Castle — Japanese castle in Kansai, Japan."
+    },
+    {
+      "id": "kansai-nij-castle",
+      "name": "Nijō Castle",
+      "built": 1601,
+      "yearDisplay": "1601",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 35.014167,
+      "lng": 135.7475,
+      "location": "Kansai, Central Japan",
+      "condition": "Castle in Kyoto, Kansai, Japan",
+      "summary": "Nijō Castle — Castle in Kyoto, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nijō_Castle",
+      "notability": 75
+    },
+    {
+      "id": "kansai-hikone-castle",
+      "name": "Hikone Castle",
+      "built": 1603,
+      "yearDisplay": "1603",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 35.276389,
+      "lng": 136.251667,
+      "location": "Kansai, Central Japan",
+      "condition": "Castle in Kansai",
+      "summary": "Hikone Castle — Castle in Kansai.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hikone_Castle",
+      "notability": 68
+    },
+    {
+      "id": "kansai-ancient-capitals-of-asuka-and-fujiwara",
+      "name": "Ancient Capitals of Asuka and Fujiwara",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 34.470278,
+      "lng": 135.823611,
+      "condition": "World Heritage Site in Nara Prefecture, Kansai, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ancient_Capitals_of_Asuka_and_Fujiwara",
+      "notability": 61,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kansai, Central Japan",
+      "summary": "Ancient Capitals of Asuka and Fujiwara — World Heritage Site in Nara Prefecture, Kansai, Japan."
+    },
+    {
+      "id": "kansai-buddhist-monuments-in-the-h-ry-ji-area",
+      "name": "Buddhist Monuments in the Hōryū-ji Area",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 34.614275,
+      "lng": 135.734236,
+      "location": "Kansai, Central Japan",
+      "condition": "World Heritage Site in Nara Prefecture, Kansai, Japan",
+      "summary": "Buddhist Monuments in the Hōryū-ji Area — World Heritage Site in Nara Prefecture, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Buddhist_Monuments_in_the_Hōryū-ji_Area",
+      "notability": 76
+    },
+    {
+      "id": "kansai-historic-monuments-of-ancient-kyoto",
+      "name": "Historic Monuments of Ancient Kyoto",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 35.060278,
+      "lng": 135.752778,
+      "location": "Kansai, Central Japan",
+      "condition": "World Heritage Site in Kyoto, Uji and Ōtsu, Kansai, Japan",
+      "summary": "Historic Monuments of Ancient Kyoto — World Heritage Site in Kyoto, Uji and Ōtsu, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Monuments_of_Ancient_Kyoto_(Kyoto,_Uji_and_Otsu_Cities)",
+      "notability": 97
+    },
+    {
+      "id": "kansai-historic-monuments-of-ancient-nara",
+      "name": "Historic Monuments of Ancient Nara",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 34.67556,
+      "lng": 135.83944,
+      "location": "Kansai, Central Japan",
+      "condition": "UNESCO World Heritage Site · Complex of eight historical sites in Nara, Kansai, Japan",
+      "summary": "Historic Monuments of Ancient Nara — UNESCO World Heritage Site · Complex of eight historical sites in Nara, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Monuments_of_Ancient_Nara",
+      "notability": 90
+    },
+    {
+      "id": "kansai-nara-park",
+      "name": "Nara Park",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 34.685453,
+      "lng": 135.843411,
+      "condition": "Park in Kansai, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nara_Park",
+      "notability": 61,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Kansai, Central Japan",
+      "summary": "Nara Park — Park in Kansai, Japan."
+    },
+    {
+      "id": "kansai-sacred-sites-and-pilgrimage-routes-in-the-kii-mountain-range",
+      "name": "Sacred Sites and Pilgrimage Routes in the Kii Mountain Range",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 33.83694,
+      "lng": 135.77639,
+      "location": "Kansai, Central Japan",
+      "condition": "UNESCO World Heritage Site in Kansai, Japan",
+      "summary": "Sacred Sites and Pilgrimage Routes in the Kii Mountain Range — UNESCO World Heritage Site in Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacred_Sites_and_Pilgrimage_Routes_in_the_Kii_Mountain_Range",
+      "notability": 85
+    },
+    {
+      "id": "kansai-shimogamo-shrine",
+      "name": "Shimogamo Shrine",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 35.039069,
+      "lng": 135.773012,
+      "condition": "Shinto shrine in Sakyō-ku, Kyōto, Kansai, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shimogamo_Shrine",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kansai, Central Japan",
+      "summary": "Shimogamo Shrine — Shinto shrine in Sakyō-ku, Kyōto, Kansai, Japan."
+    },
+    {
+      "id": "kansai-kyoto-prefecture",
+      "name": "Kyoto Prefecture",
+      "built": 1868,
+      "yearDisplay": "1868",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 35.021028,
+      "lng": 135.755583,
+      "location": "Kansai, Central Japan",
+      "condition": "UNESCO World Heritage Site · Prefecture of Japan",
+      "summary": "Kyoto Prefecture — UNESCO World Heritage Site · Prefecture of Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kyoto_Prefecture",
+      "notability": 169
+    },
+    {
+      "id": "kansai-heian-jing",
+      "name": "Heian Jingū",
+      "built": 1895,
+      "yearDisplay": "1895",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 35.016667,
+      "lng": 135.782222,
+      "condition": "Shinto shrine in Kyoto Prefecture, Kansai, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Heian_Shrine",
+      "notability": 62,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Heian Shrine",
+      "location": "Kansai, Central Japan",
+      "summary": "Heian Jingū — Shinto shrine in Kyoto Prefecture, Kansai, Japan."
+    },
+    {
+      "id": "kansai-koshien-stadium",
+      "name": "Koshien Stadium",
+      "built": 1924,
+      "yearDisplay": "1924",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 34.721389,
+      "lng": 135.361667,
+      "location": "Kansai, Central Japan",
+      "condition": "Baseball park in Nishinomiya, Kansai, Japan",
+      "summary": "Koshien Stadium — Baseball park in Nishinomiya, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Koshien_Stadium",
+      "notability": 67
+    },
+    {
+      "id": "kansai-arashiyama",
+      "name": "Arashiyama",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 35.009583,
+      "lng": 135.666389,
+      "location": "Kansai, Central Japan",
+      "condition": "Human settlement in Kansai, Japan",
+      "summary": "Arashiyama — Human settlement in Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arashiyama",
+      "notability": 74
+    },
+    {
+      "id": "kansai-lake-biwa",
+      "name": "Lake Biwa",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 35.255,
+      "lng": 136.08,
+      "location": "Kansai, Central Japan",
+      "condition": "Freshwater lake in Kansai, Japan",
+      "summary": "Lake Biwa — Freshwater lake in Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Biwa",
+      "notability": 108
+    },
+    {
+      "id": "kansai-mount-hiei",
+      "name": "Mount Hiei",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 35.066667,
+      "lng": 135.838333,
+      "location": "Kansai, Central Japan",
+      "condition": "Mountain in Kyōto, Kyōto prefefecture and Ōtsu, Shiga Prefectures, Kansai, Japan",
+      "summary": "Mount Hiei — Mountain in Kyōto, Kyōto prefefecture and Ōtsu, Shiga Prefectures, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Hiei",
+      "notability": 73
+    },
+    {
+      "id": "kansai-ts-tenkaku",
+      "name": "Tsūtenkaku",
+      "built": 1955,
+      "yearDisplay": "1955",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 34.652222,
+      "lng": 135.506111,
+      "condition": "Observation tower in Kansai, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tsūtenkaku",
+      "notability": 61,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Kansai, Central Japan",
+      "summary": "Tsūtenkaku — Observation tower in Kansai, Japan."
+    },
+    {
+      "id": "kansai-suzuka-circuit",
+      "name": "Suzuka Circuit",
+      "built": 1962,
+      "yearDisplay": "1962",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 34.841667,
+      "lng": 136.538889,
+      "location": "Kansai, Central Japan",
+      "condition": "Motorsport track in Kansai, Japan",
+      "summary": "Suzuka Circuit — Motorsport track in Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Suzuka_Circuit",
+      "notability": 86
+    },
+    {
+      "id": "kansai-yanmar-stadium-nagai",
+      "name": "Yanmar Stadium Nagai",
+      "built": 1964,
+      "yearDisplay": "1964",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 34.613889,
+      "lng": 135.518333,
+      "condition": "Building in Higashisumiyoshi-ku, Osaka Prefecture, Kansai, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nagai_Stadium",
+      "notability": 63,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Nagai Stadium",
+      "location": "Kansai, Central Japan",
+      "summary": "Yanmar Stadium Nagai — Building in Higashisumiyoshi-ku, Osaka Prefecture, Kansai, Japan."
+    },
+    {
+      "id": "kansai-kyocera-dome-osaka",
+      "name": "Kyocera Dome Osaka",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 34.6693,
+      "lng": 135.476103,
+      "condition": "Baseball stadium in Osaka, Kansai, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kyocera_Dome_Osaka",
+      "notability": 58,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Kansai, Central Japan",
+      "summary": "Kyocera Dome Osaka — Baseball stadium in Osaka, Kansai, Japan."
+    },
+    {
+      "id": "kansai-akashi-kaiky-bridge",
+      "name": "Akashi Kaikyō Bridge",
+      "built": 1996,
+      "yearDisplay": "1996",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 34.616389,
+      "lng": 135.020278,
+      "location": "Kansai, Central Japan",
+      "condition": "Suspension bridge in Kobe, Kansai, Japan",
+      "summary": "Akashi Kaikyō Bridge — Suspension bridge in Kobe, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge",
+      "notability": 108
+    },
+    {
+      "id": "kansai-wing-stadium-kobe",
+      "name": "Wing Stadium Kobe",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 34.656667,
+      "lng": 135.168889,
+      "condition": "Multisports venue in Kōbe, Kansai, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Noevir_Stadium_Kobe",
+      "notability": 63,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Noevir Stadium Kobe",
+      "location": "Kansai, Central Japan",
+      "summary": "Wing Stadium Kobe — Multisports venue in Kōbe, Kansai, Japan."
+    },
+    {
+      "id": "kansai-universal-studios-japan",
+      "name": "Universal Studios Japan",
+      "built": 2001,
+      "yearDisplay": "2001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 34.6647,
+      "lng": 135.433,
+      "location": "Kansai, Central Japan",
+      "condition": "Theme park in Osaka, Kansai, Japan",
+      "summary": "Universal Studios Japan — Theme park in Osaka, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Universal_Studios_Japan",
+      "notability": 69
+    },
+    {
+      "id": "kansai-abeno-harukas",
+      "name": "Abeno Harukas",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 34.645947,
+      "lng": 135.514267,
+      "location": "Kansai, Central Japan",
+      "condition": "Skyscraper in Osaka, Kansai",
+      "summary": "Abeno Harukas — Skyscraper in Osaka, Kansai.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abeno_Harukas",
+      "notability": 98
+    }
+  ]
+}

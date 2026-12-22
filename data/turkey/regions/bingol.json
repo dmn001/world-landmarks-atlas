@@ -1,0 +1,44 @@
+{
+  "slug": "bingol",
+  "name": "Bingöl",
+  "nation": "Eastern Anatolia",
+  "tagline": "Eastern Anatolia · 1 Notable Landmarks",
+  "bbox": [
+    40.0151,
+    38.478,
+    41.2769,
+    39.581
+  ],
+  "camera": {
+    "center": [
+      40.646,
+      39.0295
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "bingol-saint-karapet-monastery-mu",
+      "name": "Saint Karapet Monastery, Muş",
+      "built": 301,
+      "yearDisplay": "301",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 38.961068,
+      "lng": 41.191697,
+      "condition": "Former Armenian monastery in Bingöl, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Surb_Karapet_Monastery",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Surb Karapet Monastery",
+      "location": "Bingöl, Eastern Anatolia",
+      "summary": "Saint Karapet Monastery, Muş — Former Armenian monastery in Bingöl, Turkey."
+    }
+  ]
+}

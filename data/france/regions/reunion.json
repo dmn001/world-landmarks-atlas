@@ -1,0 +1,144 @@
+{
+  "slug": "reunion",
+  "name": "Réunion",
+  "nation": "Overseas France",
+  "tagline": "Overseas France · 6 Notable Landmarks",
+  "bbox": [
+    55.2254,
+    -21.3708,
+    55.8545,
+    -20.8614
+  ],
+  "camera": {
+    "center": [
+      55.54,
+      -21.1161
+    ],
+    "zoom": 9.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "reunion-st-denis-cathedral-r-union",
+      "name": "St. Denis Cathedral, Réunion",
+      "built": 1829,
+      "yearDisplay": "1829",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": -20.8772,
+      "lng": 55.4487,
+      "condition": "Cathedral located in La Réunion, in France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint-Denis_Cathedral,_Réunion",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Saint-Denis Cathedral, Réunion",
+      "location": "Réunion, Overseas France",
+      "summary": "St. Denis Cathedral, Réunion — Cathedral located in La Réunion, in France."
+    },
+    {
+      "id": "reunion-l-me-de-la-france",
+      "name": "L'Âme de la France",
+      "built": 1921,
+      "yearDisplay": "1921",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -21.064611,
+      "lng": 55.521194,
+      "condition": "Sculpture by Carlo Sarrabezolles in Réunion, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/L'Âme_de_la_France",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Réunion, Overseas France",
+      "summary": "L'Âme de la France — Sculpture by Carlo Sarrabezolles in Réunion, France."
+    },
+    {
+      "id": "reunion-piton-de-la-fournaise",
+      "name": "Piton de la Fournaise",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -21.243116,
+      "lng": 55.707236,
+      "location": "Réunion, Overseas France",
+      "condition": "Volcano in Reunion, Réunion",
+      "summary": "Piton de la Fournaise — Volcano in Reunion, Réunion.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Piton_de_la_Fournaise",
+      "notability": 70
+    },
+    {
+      "id": "reunion-piton-des-neiges",
+      "name": "Piton des Neiges",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -21.098889,
+      "lng": 55.478889,
+      "condition": "Mountain in Reunion, Réunion, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Piton_des_Neiges",
+      "notability": 61,
+      "themes": [
+        "nature"
+      ],
+      "location": "Réunion, Overseas France",
+      "summary": "Piton des Neiges — Mountain in Reunion, Réunion, France."
+    },
+    {
+      "id": "reunion-trou-de-fer",
+      "name": "Trou de Fer",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -21.040278,
+      "lng": 55.556944,
+      "condition": "Canyon on Reunion Island, Réunion, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trou_de_Fer",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Réunion, Overseas France",
+      "summary": "Trou de Fer — Canyon on Reunion Island, Réunion, France."
+    },
+    {
+      "id": "reunion-r-union-national-park",
+      "name": "Réunion National Park",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -21.15,
+      "lng": 55.5,
+      "condition": "National park of France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Réunion_National_Park",
+      "notability": 58,
+      "themes": [
+        "nature"
+      ],
+      "location": "Réunion, Overseas France",
+      "summary": "Réunion National Park — National park of France."
+    }
+  ]
+}

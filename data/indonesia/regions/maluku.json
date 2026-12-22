@@ -1,0 +1,145 @@
+{
+  "slug": "maluku",
+  "name": "Maluku",
+  "nation": "Maluku and Papua",
+  "tagline": "Maluku and Papua · 6 Notable Landmarks",
+  "bbox": [
+    125.7742,
+    -8.3513,
+    134.8882,
+    -2.78
+  ],
+  "camera": {
+    "center": [
+      129.3593,
+      -3.3244
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "maluku-wapauwe-old-mosque",
+      "name": "Wapauwe Old Mosque",
+      "built": 1414,
+      "yearDisplay": "1414",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": -3.585226,
+      "lng": 128.084243,
+      "condition": "Mosque in Maluku, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wapauwe_Old_Mosque",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Maluku, Maluku and Papua",
+      "summary": "Wapauwe Old Mosque — Mosque in Maluku, Indonesia."
+    },
+    {
+      "id": "maluku-fort-belgica",
+      "name": "Fort Belgica",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": -4.52662,
+      "lng": 129.89869,
+      "condition": "17th-century fort in Banda Neira, Maluku, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Belgica",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Maluku, Maluku and Papua",
+      "summary": "Fort Belgica — 17th-century fort in Banda Neira, Maluku, Indonesia."
+    },
+    {
+      "id": "maluku-fort-of-our-lady-of-the-annunciation",
+      "name": "Fort of Our Lady of the Annunciation",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": -3.692567,
+      "lng": 128.182349,
+      "condition": "Fortress on Ambon Island, Maluku, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Victoria_(Ambon)",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Fort Victoria (Ambon)",
+      "location": "Maluku, Maluku and Papua",
+      "summary": "Fort of Our Lady of the Annunciation — Fortress on Ambon Island, Maluku, Indonesia."
+    },
+    {
+      "id": "maluku-gunung-binaiya",
+      "name": "Gunung Binaiya",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -3.173333,
+      "lng": 129.455,
+      "condition": "Mountain in Maluku, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Binaiya",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Mount Binaiya",
+      "location": "Maluku, Maluku and Papua",
+      "summary": "Gunung Binaiya — Mountain in Maluku, Indonesia."
+    },
+    {
+      "id": "maluku-manuk",
+      "name": "Manuk",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -5.543611,
+      "lng": 130.305831,
+      "condition": "Volcanic island Central Maluku Regency, Maluku Province, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Manuk",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Maluku, Maluku and Papua",
+      "summary": "Manuk — Volcanic island Central Maluku Regency, Maluku Province, Indonesia."
+    },
+    {
+      "id": "maluku-manusela-national-park",
+      "name": "Manusela National Park",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -3.05,
+      "lng": 129.433333,
+      "condition": "National park in Maluku, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Manusela_National_Park",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "location": "Maluku, Maluku and Papua",
+      "summary": "Manusela National Park — National park in Maluku, Indonesia."
+    }
+  ]
+}

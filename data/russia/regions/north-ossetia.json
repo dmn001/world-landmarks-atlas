@@ -1,0 +1,144 @@
+{
+  "slug": "north-ossetia",
+  "name": "North Ossetia",
+  "nation": "North Caucasus",
+  "tagline": "North Caucasus · 6 Notable Landmarks",
+  "bbox": [
+    43.3862,
+    42.5522,
+    44.9444,
+    43.8308
+  ],
+  "camera": {
+    "center": [
+      44.1653,
+      43.1915
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "north-ossetia-tree-of-sadness",
+      "name": "Tree of Sadness",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.1913,
+      "lng": 44.5663,
+      "condition": "Monument in Beslan, North Ossetia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tree_of_Sorrow_(monument)",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Tree of Sorrow (monument)",
+      "location": "North Ossetia, North Caucasus",
+      "summary": "Tree of Sadness — Monument in Beslan, North Ossetia, Russia."
+    },
+    {
+      "id": "north-ossetia-mukhtarov-mosque",
+      "name": "Mukhtarov Mosque",
+      "built": 1908,
+      "yearDisplay": "1908",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.025833,
+      "lng": 44.675833,
+      "condition": "Mosque in Vladikavkaz, North Ossetia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mukhtarov_Mosque",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "North Ossetia, North Caucasus",
+      "summary": "Mukhtarov Mosque — Mosque in Vladikavkaz, North Ossetia, Russia."
+    },
+    {
+      "id": "north-ossetia-darial-gorge",
+      "name": "Darial Gorge",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.744722,
+      "lng": 44.6225,
+      "condition": "Mountain gorge in North Ossetia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Darial_Gorge",
+      "notability": 67,
+      "themes": [
+        "nature"
+      ],
+      "location": "North Ossetia, North Caucasus",
+      "summary": "Darial Gorge — Mountain gorge in North Ossetia, Russia."
+    },
+    {
+      "id": "north-ossetia-mount-khalatsa",
+      "name": "Mount Khalatsa",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.598889,
+      "lng": 43.836667,
+      "condition": "Mountain on the border of Georgia and Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Khalatsa",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "North Ossetia, North Caucasus",
+      "summary": "Mount Khalatsa — Mountain on the border of Georgia and Russia."
+    },
+    {
+      "id": "north-ossetia-republican-spartak-stadium",
+      "name": "Republican Spartak Stadium",
+      "built": 1962,
+      "yearDisplay": "1962",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.023056,
+      "lng": 44.695,
+      "condition": "Football stadium in North Ossetia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Republican_Spartak_Stadium",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "location": "North Ossetia, North Caucasus",
+      "summary": "Republican Spartak Stadium — Football stadium in North Ossetia, Russia."
+    },
+    {
+      "id": "north-ossetia-alaniya-national-park",
+      "name": "Alaniya National Park",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.9,
+      "lng": 43.733333,
+      "condition": "Russian national park in North Ossetia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alaniya_National_Park",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "North Ossetia, North Caucasus",
+      "summary": "Alaniya National Park — Russian national park in North Ossetia, Russia."
+    }
+  ]
+}

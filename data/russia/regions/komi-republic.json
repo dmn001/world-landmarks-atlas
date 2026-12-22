@@ -1,0 +1,103 @@
+{
+  "slug": "komi-republic",
+  "name": "Komi Republic",
+  "nation": "Northwest Russia",
+  "tagline": "Northwest Russia · 4 Notable Landmarks",
+  "bbox": [
+    45.4271,
+    59.2084,
+    66.2095,
+    68.4313
+  ],
+  "camera": {
+    "center": [
+      55.8183,
+      63.8198
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "komi-republic-manaraga",
+      "name": "Manaraga",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 65.047778,
+      "lng": 59.762778,
+      "condition": "Mountain in Komi, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Manaraga",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Komi Republic, Northwest Russia",
+      "summary": "Manaraga — Mountain in Komi, Russia."
+    },
+    {
+      "id": "komi-republic-manpupuner-rock-formations",
+      "name": "Manpupuner rock formations",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 62.2579,
+      "lng": 59.298,
+      "condition": "Set of seven gigantic stone pillars in Komi Republic, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Manpupuner_rock_formations",
+      "notability": 61,
+      "themes": [
+        "nature"
+      ],
+      "location": "Komi Republic, Northwest Russia",
+      "summary": "Manpupuner rock formations — Set of seven gigantic stone pillars in Komi Republic, Russia."
+    },
+    {
+      "id": "komi-republic-yugyd-va-national-park",
+      "name": "Yugyd Va National Park",
+      "built": 1994,
+      "yearDisplay": "1994",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 64.4631,
+      "lng": 59.0123,
+      "condition": "National park of Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yugyd_Va_National_Park",
+      "notability": 64,
+      "themes": [
+        "nature"
+      ],
+      "location": "Komi Republic, Northwest Russia",
+      "summary": "Yugyd Va National Park — National park of Russia."
+    },
+    {
+      "id": "komi-republic-virgin-komi-forests",
+      "name": "Virgin Komi Forests",
+      "built": 1995,
+      "yearDisplay": "1995",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 65.066667,
+      "lng": 60.15,
+      "location": "Komi Republic, Northwest Russia",
+      "condition": "UNESCO World Heritage Site · Protected area of Russia",
+      "summary": "Virgin Komi Forests — UNESCO World Heritage Site · Protected area of Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Virgin_Komi_Forests",
+      "notability": 102
+    }
+  ]
+}

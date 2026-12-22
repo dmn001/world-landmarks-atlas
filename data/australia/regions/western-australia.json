@@ -1,0 +1,1023 @@
+{
+  "slug": "western-australia",
+  "name": "Western Australia",
+  "nation": "Central and West Australia",
+  "tagline": "Central and West Australia · 50 Notable Landmarks",
+  "bbox": [
+    112.9194,
+    -35.1379,
+    129.0001,
+    -13.7236
+  ],
+  "camera": {
+    "center": [
+      121.0786,
+      -24.4307
+    ],
+    "zoom": 4.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "western-australia-round-house",
+      "name": "Round House",
+      "built": 1830,
+      "yearDisplay": "1830",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -32.056118,
+      "lng": 115.741271,
+      "condition": "Former gaol and oldest extant building in Fremantle, Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Round_House_(Western_Australia)",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Round House — Former gaol and oldest extant building in Fremantle, Western Australia."
+    },
+    {
+      "id": "western-australia-argyle-diamond-mine",
+      "name": "Argyle diamond mine",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -16.712222,
+      "lng": 128.3975,
+      "condition": "Former diamond mine in Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Argyle_diamond_mine",
+      "notability": 43,
+      "themes": [],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Argyle diamond mine — Former diamond mine in Western Australia."
+    },
+    {
+      "id": "western-australia-australia-ii",
+      "name": "Australia II",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -32.05478,
+      "lng": 115.73874,
+      "condition": "Australian America's Cup yacht in Western Australia, Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Australia_II",
+      "notability": 39,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Australia II — Australian America's Cup yacht in Western Australia, Australia."
+    },
+    {
+      "id": "western-australia-cape-leeuwin-lighthouse",
+      "name": "Cape Leeuwin Lighthouse",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": -34.375031,
+      "lng": 115.136357,
+      "condition": "Lighthouse at the most south-western point of Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Leeuwin_Lighthouse",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Cape Leeuwin Lighthouse — Lighthouse at the most south-western point of Australia."
+    },
+    {
+      "id": "western-australia-government-house-and-grounds",
+      "name": "Government House and Grounds",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -31.957808,
+      "lng": 115.862221,
+      "condition": "Building and grounds in Perth, Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Government_House,_Perth",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Government House, Perth",
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Government House and Grounds — Building and grounds in Perth, Western Australia."
+    },
+    {
+      "id": "western-australia-monkey-mia",
+      "name": "Monkey Mia",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -25.7947,
+      "lng": 113.717,
+      "condition": "Tourist resort and locality in Shark Bay world heritage area, Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monkey_Mia",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Monkey Mia — Tourist resort and locality in Shark Bay world heritage area, Western Australia."
+    },
+    {
+      "id": "western-australia-perth-observatory",
+      "name": "Perth Observatory",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": -32.007811,
+      "lng": 116.135788,
+      "condition": "Observatory in Bickley, Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Perth_Observatory",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Perth Observatory — Observatory in Bickley, Western Australia."
+    },
+    {
+      "id": "western-australia-perth-rectangular-stadium",
+      "name": "Perth Rectangular Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": -31.945751,
+      "lng": 115.869924,
+      "location": "Western Australia, Central and West Australia",
+      "condition": "Stadium in Vincent, Western Australia",
+      "summary": "Perth Rectangular Stadium — Stadium in Vincent, Western Australia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Perth_Rectangular_Stadium",
+      "notability": 60
+    },
+    {
+      "id": "western-australia-super-pit-gold-mine",
+      "name": "Super Pit gold mine",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -30.7747,
+      "lng": 121.509,
+      "condition": "Gold mine in Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Super_Pit_gold_mine",
+      "notability": 46,
+      "themes": [],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Super Pit gold mine — Gold mine in Western Australia."
+    },
+    {
+      "id": "western-australia-wanneroo-raceway",
+      "name": "Wanneroo Raceway",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -31.6628,
+      "lng": 115.79,
+      "condition": "Motorsport track in Perth, Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wanneroo_Raceway",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Wanneroo Raceway — Motorsport track in Perth, Western Australia."
+    },
+    {
+      "id": "western-australia-fremantle-prison",
+      "name": "Fremantle Prison",
+      "built": 1855,
+      "yearDisplay": "1855",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": -32.055,
+      "lng": 115.753611,
+      "location": "Western Australia, Central and West Australia",
+      "condition": "Former prison in Fremantle, Western Australia",
+      "summary": "Fremantle Prison — Former prison in Fremantle, Western Australia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fremantle_Prison",
+      "notability": 66
+    },
+    {
+      "id": "western-australia-st-mary-s-cathedral-perth",
+      "name": "St Mary's Cathedral, Perth",
+      "built": 1865,
+      "yearDisplay": "1865",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": -31.955368,
+      "lng": 115.866437,
+      "condition": "Cathedral in Perth, Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Mary's_Cathedral,_Perth",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "St Mary's Cathedral, Perth — Cathedral in Perth, Western Australia."
+    },
+    {
+      "id": "western-australia-kings-park",
+      "name": "Kings Park",
+      "built": 1890,
+      "yearDisplay": "1890",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -31.962135,
+      "lng": 115.831712,
+      "condition": "Park and botanical gardens in Perth, Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kings_Park,_Western_Australia",
+      "notability": 43,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Kings Park, Western Australia",
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Kings Park — Park and botanical gardens in Perth, Western Australia."
+    },
+    {
+      "id": "western-australia-art-gallery-of-western-australia",
+      "name": "Art Gallery of Western Australia",
+      "built": 1895,
+      "yearDisplay": "1895",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -31.950588,
+      "lng": 115.860943,
+      "condition": "Art gallery in Perth, Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Art_Gallery_of_Western_Australia",
+      "notability": 38,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Art Gallery of Western Australia — Art gallery in Perth, Western Australia."
+    },
+    {
+      "id": "western-australia-perth-zoo",
+      "name": "Perth Zoo",
+      "built": 1898,
+      "yearDisplay": "1898",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -31.975561,
+      "lng": 115.852216,
+      "condition": "Zoo in Perth, Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Perth_Zoo",
+      "notability": 39,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Perth Zoo — Zoo in Perth, Western Australia."
+    },
+    {
+      "id": "western-australia-goldfields-water-supply-scheme",
+      "name": "Goldfields Water Supply Scheme",
+      "built": 1903,
+      "yearDisplay": "1903",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -30.953,
+      "lng": 121.164,
+      "condition": "Pipeline and dam project in Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Goldfields_Water_Supply_Scheme",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Goldfields Water Supply Scheme — Pipeline and dam project in Western Australia."
+    },
+    {
+      "id": "western-australia-stirling-range-national-park",
+      "name": "Stirling Range National Park",
+      "built": 1913,
+      "yearDisplay": "1913",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": -34.397718,
+      "lng": 118.047177,
+      "condition": "National park in Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stirling_Range_National_Park",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Stirling Range National Park — National park in Western Australia."
+    },
+    {
+      "id": "western-australia-bluff-knoll",
+      "name": "Bluff Knoll",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -34.375556,
+      "lng": 118.256111,
+      "condition": "Mountain in Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bluff_Knoll",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Bluff Knoll — Mountain in Western Australia."
+    },
+    {
+      "id": "western-australia-cape-leeuwin",
+      "name": "Cape Leeuwin",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -34.376389,
+      "lng": 115.136389,
+      "location": "Western Australia, Central and West Australia",
+      "condition": "Cape at south west corner of Western Australia",
+      "summary": "Cape Leeuwin — Cape at south west corner of Western Australia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Leeuwin",
+      "notability": 54
+    },
+    {
+      "id": "western-australia-cottesloe-beach",
+      "name": "Cottesloe Beach",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -31.99583,
+      "lng": 115.7506,
+      "condition": "Beach in Perth, Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cottesloe_Beach",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Cottesloe Beach — Beach in Perth, Western Australia."
+    },
+    {
+      "id": "western-australia-hutt-lagoon",
+      "name": "Hutt Lagoon",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -28.1333,
+      "lng": 114.217,
+      "condition": "Lake in Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hutt_Lagoon",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Hutt Lagoon — Lake in Western Australia."
+    },
+    {
+      "id": "western-australia-jack-hills",
+      "name": "Jack Hills",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -26.1167,
+      "lng": 117.15,
+      "condition": "Range of hills in Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jack_Hills",
+      "notability": 48,
+      "themes": [
+        "nature"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Jack Hills — Range of hills in Western Australia."
+    },
+    {
+      "id": "western-australia-kumpupintil-lake",
+      "name": "Kumpupintil Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -23.5,
+      "lng": 122.833333,
+      "location": "Western Australia, Central and West Australia",
+      "condition": "Lake in Western Australia",
+      "summary": "Kumpupintil Lake — Lake in Western Australia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kumpupintil_Lake",
+      "notability": 53
+    },
+    {
+      "id": "western-australia-lake-argyle",
+      "name": "Lake Argyle",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -16.335485,
+      "lng": 128.743509,
+      "location": "Western Australia, Central and West Australia",
+      "condition": "Lake in Western Australia",
+      "summary": "Lake Argyle — Lake in Western Australia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Argyle",
+      "notability": 50
+    },
+    {
+      "id": "western-australia-lake-hillier",
+      "name": "Lake Hillier",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -34.095833,
+      "lng": 123.202778,
+      "location": "Western Australia, Central and West Australia",
+      "condition": "Lake in Western Australia",
+      "summary": "Lake Hillier — Lake in Western Australia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Hillier",
+      "notability": 75
+    },
+    {
+      "id": "western-australia-lake-mackay",
+      "name": "Lake Mackay",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -22.5,
+      "lng": 128.583333,
+      "location": "Western Australia, Central and West Australia",
+      "condition": "Ephemeral salt lake in Western Australia and Northern Territory, Australia",
+      "summary": "Lake Mackay — Ephemeral salt lake in Western Australia and Northern Territory, Australia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Mackay",
+      "notability": 58
+    },
+    {
+      "id": "western-australia-mount-augustus",
+      "name": "Mount Augustus",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -24.325,
+      "lng": 116.841667,
+      "location": "Western Australia, Central and West Australia",
+      "condition": "Mountain in Western Australia",
+      "summary": "Mount Augustus — Mountain in Western Australia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Augustus_(Western_Australia)",
+      "notability": 55
+    },
+    {
+      "id": "western-australia-mount-meharry",
+      "name": "Mount Meharry",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -22.966667,
+      "lng": 118.583333,
+      "condition": "Highest mountain in Western Australia (,249 m) (4,098 ft)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Meharry",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Mount Meharry — Highest mountain in Western Australia (,249 m) (4,098 ft)."
+    },
+    {
+      "id": "western-australia-pink-lake",
+      "name": "Pink Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -33.8453,
+      "lng": 121.828,
+      "condition": "Salt lake in the Goldfields-Esperance region, Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pink_Lake_(Western_Australia)",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Pink Lake — Salt lake in the Goldfields-Esperance region, Western Australia."
+    },
+    {
+      "id": "western-australia-steep-point",
+      "name": "Steep Point",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -26.152283,
+      "lng": 113.156064,
+      "condition": "Headland in Western Australia and westernmost point of the Australian mainland",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Steep_Point",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Steep Point — Headland in Western Australia and westernmost point of the Australian mainland."
+    },
+    {
+      "id": "western-australia-wave-rock",
+      "name": "Wave Rock",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -32.443889,
+      "lng": 118.898278,
+      "location": "Western Australia, Central and West Australia",
+      "condition": "Rock formation in Western Australia",
+      "summary": "Wave Rock — Rock formation in Western Australia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wave_Rock",
+      "notability": 54
+    },
+    {
+      "id": "western-australia-porongurup-national-park",
+      "name": "Porongurup National Park",
+      "built": 1957,
+      "yearDisplay": "1957",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -34.6853,
+      "lng": 117.8866,
+      "condition": "National park in Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Porongurup_National_Park",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Porongurup National Park — National park in Western Australia."
+    },
+    {
+      "id": "western-australia-kalbarri-national-park",
+      "name": "Kalbarri National Park",
+      "built": 1963,
+      "yearDisplay": "1963",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -27.7847,
+      "lng": 114.246,
+      "condition": "National park in Western Australia, Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kalbarri_National_Park",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Kalbarri National Park — National park in Western Australia, Australia."
+    },
+    {
+      "id": "western-australia-cape-range-national-park",
+      "name": "Cape Range National Park",
+      "built": 1965,
+      "yearDisplay": "1965",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -22.1233,
+      "lng": 113.921,
+      "condition": "National park in Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Range_National_Park",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Cape Range National Park — National park in Western Australia."
+    },
+    {
+      "id": "western-australia-cape-le-grand-national-park",
+      "name": "Cape Le Grand National Park",
+      "built": 1966,
+      "yearDisplay": "1966",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -33.9469,
+      "lng": 122.156,
+      "condition": "National park in Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Le_Grand_National_Park",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Cape Le Grand National Park — National park in Western Australia."
+    },
+    {
+      "id": "western-australia-nambung-national-park",
+      "name": "Nambung National Park",
+      "built": 1968,
+      "yearDisplay": "1968",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -30.576111,
+      "lng": 115.17,
+      "location": "Western Australia, Central and West Australia",
+      "condition": "National park in Western Australia, Australia",
+      "summary": "Nambung National Park — National park in Western Australia, Australia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nambung_National_Park",
+      "notability": 50
+    },
+    {
+      "id": "western-australia-cape-arid-national-park",
+      "name": "Cape Arid National Park",
+      "built": 1969,
+      "yearDisplay": "1969",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -33.7039,
+      "lng": 123.369,
+      "condition": "National park in Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Arid_National_Park",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Cape Arid National Park — National park in Western Australia."
+    },
+    {
+      "id": "western-australia-karijini-national-park",
+      "name": "Karijini National Park",
+      "built": 1969,
+      "yearDisplay": "1969",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -22.2506,
+      "lng": 117.976,
+      "condition": "National park in the Pilbara region of Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karijini_National_Park",
+      "notability": 47,
+      "themes": [
+        "nature"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Karijini National Park — National park in the Pilbara region of Western Australia."
+    },
+    {
+      "id": "western-australia-wolfe-creek-crater",
+      "name": "Wolfe Creek Crater",
+      "built": 1969,
+      "yearDisplay": "1969",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -19.171667,
+      "lng": 127.795556,
+      "location": "Western Australia, Central and West Australia",
+      "condition": "Impact crater in Western Australia",
+      "summary": "Wolfe Creek Crater — Impact crater in Western Australia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wolfe_Creek_Crater",
+      "notability": 54
+    },
+    {
+      "id": "western-australia-avon-valley-national-park",
+      "name": "Avon Valley National Park",
+      "built": 1970,
+      "yearDisplay": "1970",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -31.625,
+      "lng": 116.183611,
+      "condition": "National park in Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Avon_Valley_National_Park",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Avon Valley National Park — National park in Western Australia."
+    },
+    {
+      "id": "western-australia-fitzgerald-river-national-park",
+      "name": "Fitzgerald River National Park",
+      "built": 1973,
+      "yearDisplay": "1973",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -33.9475,
+      "lng": 119.615,
+      "condition": "National park in Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fitzgerald_River_National_Park",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Fitzgerald River National Park — National park in Western Australia."
+    },
+    {
+      "id": "western-australia-crown-perth",
+      "name": "Crown Perth",
+      "built": 1985,
+      "yearDisplay": "1985",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -31.960831,
+      "lng": 115.895561,
+      "condition": "Resort and casino in Burswood, Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Crown_Perth",
+      "notability": 37,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Crown Perth — Resort and casino in Burswood, Western Australia."
+    },
+    {
+      "id": "western-australia-purnululu-national-park",
+      "name": "Purnululu National Park",
+      "built": 1987,
+      "yearDisplay": "1987",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -17.448789,
+      "lng": 128.546055,
+      "location": "Western Australia, Central and West Australia",
+      "condition": "UNESCO World Heritage Site · National park in the Kimberley region of Western Australia",
+      "summary": "Purnululu National Park — UNESCO World Heritage Site · National park in the Kimberley region of Western Australia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Purnululu_National_Park",
+      "notability": 101
+    },
+    {
+      "id": "western-australia-eighty-mile-beach",
+      "name": "Eighty Mile Beach",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -19.2697,
+      "lng": 121.397,
+      "condition": "Beach on the north-west coast of Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eighty_Mile_Beach",
+      "notability": 41,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Eighty Mile Beach — Beach on the north-west coast of Western Australia."
+    },
+    {
+      "id": "western-australia-casuarina-prison",
+      "name": "Casuarina Prison",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -32.240556,
+      "lng": 115.878056,
+      "condition": "Maximum-security prison in Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Casuarina_Prison",
+      "notability": 41,
+      "themes": [],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Casuarina Prison — Maximum-security prison in Western Australia."
+    },
+    {
+      "id": "western-australia-central-park",
+      "name": "Central Park",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": -31.953667,
+      "lng": 115.855611,
+      "condition": "Skyscraper in Perth, Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Central_Park_(skyscraper)",
+      "notability": 46,
+      "themes": [],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Central Park — Skyscraper in Perth, Western Australia."
+    },
+    {
+      "id": "western-australia-ningaloo-reef",
+      "name": "Ningaloo Reef",
+      "aliases": "Ningaloo Coast",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -22.739,
+      "lng": 113.628,
+      "location": "Western Australia, Central and West Australia",
+      "condition": "UNESCO World Heritage Site · Coral reef in Western Australia",
+      "summary": "Ningaloo Reef — UNESCO World Heritage Site · Coral reef in Western Australia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ningaloo_Coast",
+      "notability": 92
+    },
+    {
+      "id": "western-australia-perth-arena",
+      "name": "Perth Arena",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -31.948333,
+      "lng": 115.851944,
+      "condition": "Stadium in Perth, Western Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Perth_Arena",
+      "notability": 47,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Western Australia, Central and West Australia",
+      "summary": "Perth Arena — Stadium in Perth, Western Australia."
+    },
+    {
+      "id": "western-australia-murujuga-national-park",
+      "name": "Murujuga National Park",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -20.583333,
+      "lng": 116.833333,
+      "location": "Western Australia, Central and West Australia",
+      "condition": "UNESCO World Heritage Site · National park in Western Australia, Australia",
+      "summary": "Murujuga National Park — UNESCO World Heritage Site · National park in Western Australia, Australia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Murujuga_National_Park",
+      "notability": 54
+    },
+    {
+      "id": "western-australia-perth-stadium",
+      "name": "Perth Stadium",
+      "built": 2017,
+      "yearDisplay": "2017",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -31.9511,
+      "lng": 115.8891,
+      "location": "Western Australia, Central and West Australia",
+      "condition": "Stadium in Perth, Western Australia",
+      "summary": "Perth Stadium — Stadium in Perth, Western Australia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Perth_Stadium",
+      "notability": 59
+    }
+  ]
+}

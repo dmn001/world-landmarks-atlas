@@ -1,0 +1,698 @@
+{
+  "slug": "marche",
+  "name": "Marche",
+  "nation": "Central Italy",
+  "tagline": "Central Italy · 33 Notable Landmarks",
+  "bbox": [
+    12.1935,
+    42.6877,
+    13.9055,
+    43.9724
+  ],
+  "camera": {
+    "center": [
+      13.0495,
+      43.33
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "marche-gilt-bronzes-from-cartoceto-di-pergola",
+      "name": "Gilt Bronzes from Cartoceto di Pergola",
+      "built": 100,
+      "yearDisplay": "100",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "ancient",
+      "lat": 43.557531,
+      "lng": 12.836891,
+      "condition": "Sculpture in Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gilt_Bronzes_from_Cartoceto_di_Pergola",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Gilt Bronzes from Cartoceto di Pergola — Sculpture in Marche, Italy."
+    },
+    {
+      "id": "marche-san-vittore-alle-chiuse",
+      "name": "San Vittore alle Chiuse",
+      "built": 1001,
+      "yearDisplay": "1001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 43.40231,
+      "lng": 12.97058,
+      "condition": "Church in Genga, Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Vittore_alle_Chiuse",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "San Vittore alle Chiuse — Church in Genga, Marche, Italy."
+    },
+    {
+      "id": "marche-cathedral-basilica-of-st-cyriacus",
+      "name": "cathedral Basilica of St. Cyriacus",
+      "built": 1001,
+      "yearDisplay": "1001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 43.625241,
+      "lng": 13.509918,
+      "condition": "Church building in Ancona, Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ancona_Cathedral",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Ancona Cathedral",
+      "location": "Marche, Central Italy",
+      "summary": "cathedral Basilica of St. Cyriacus — Church building in Ancona, Marche, Italy."
+    },
+    {
+      "id": "marche-gradara-castle",
+      "name": "Gradara Castle",
+      "built": 1150,
+      "yearDisplay": "1150",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 43.942778,
+      "lng": 12.774444,
+      "condition": "Building in Gradara, Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gradara_Castle",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Gradara Castle — Building in Gradara, Marche, Italy."
+    },
+    {
+      "id": "marche-san-catervo",
+      "name": "San Catervo",
+      "built": 1201,
+      "yearDisplay": "1201",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 43.2096,
+      "lng": 13.28719,
+      "condition": "Building in Tolentino, Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Catervo,_Tolentino",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "San Catervo, Tolentino",
+      "location": "Marche, Central Italy",
+      "summary": "San Catervo — Building in Tolentino, Marche, Italy."
+    },
+    {
+      "id": "marche-fermo-cathedral",
+      "name": "Fermo Cathedral",
+      "built": 1227,
+      "yearDisplay": "1227",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 43.1611,
+      "lng": 13.7164,
+      "condition": "Church building in Fermo, Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fermo_Cathedral",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Fermo Cathedral — Church building in Fermo, Marche, Italy."
+    },
+    {
+      "id": "marche-pontifical-basilica-of-the-holy-house-of-loreto",
+      "name": "Pontifical basilica of the Holy House of Loreto",
+      "built": 1468,
+      "yearDisplay": "1468",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 43.44093,
+      "lng": 13.61092,
+      "condition": "Catholic place of pilgrimage in Loreto, Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_della_Santa_Casa",
+      "notability": 67,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Basilica della Santa Casa",
+      "location": "Marche, Central Italy",
+      "summary": "Pontifical basilica of the Holy House of Loreto — Catholic place of pilgrimage in Loreto, Marche, Italy."
+    },
+    {
+      "id": "marche-palazzo-ducale",
+      "name": "Palazzo Ducale",
+      "built": 1472,
+      "yearDisplay": "1472",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 43.724235,
+      "lng": 12.635989,
+      "condition": "Building in Urbino, Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ducal_Palace,_Urbino",
+      "notability": 58,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Ducal Palace, Urbino",
+      "location": "Marche, Central Italy",
+      "summary": "Palazzo Ducale — Building in Urbino, Marche, Italy."
+    },
+    {
+      "id": "marche-cathedral-of-urbino",
+      "name": "Cathedral of Urbino",
+      "built": 1801,
+      "yearDisplay": "1801",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.725,
+      "lng": 12.636389,
+      "condition": "Church building in Urbino, Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Urbino_Cathedral",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Urbino Cathedral",
+      "location": "Marche, Central Italy",
+      "summary": "Cathedral of Urbino — Church building in Urbino, Marche, Italy."
+    },
+    {
+      "id": "marche-sferisterio-di-macerata",
+      "name": "Sferisterio di Macerata",
+      "built": 1829,
+      "yearDisplay": "1829",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.299306,
+      "lng": 13.45625,
+      "condition": "Former ball game stadium, now an opera open-air theatre in the city of Macerata (Italy)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sferisterio_di_Macerata",
+      "notability": 33,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Sferisterio di Macerata — Former ball game stadium, now an opera open-air theatre in the city of Macerata (Italy)."
+    },
+    {
+      "id": "marche-arch-of-trajan-q1509102",
+      "name": "Arch of Trajan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 43.625278,
+      "lng": 13.5065,
+      "condition": "Arch of Roman emperor Trajan in Ancona (Italy)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arch_of_Trajan_(Ancona)",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Arch of Trajan — Arch of Roman emperor Trajan in Ancona (Italy)."
+    },
+    {
+      "id": "marche-archaeological-park-of-urbs-salvia",
+      "name": "Archaeological Park of Urbs Salvia",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.1981,
+      "lng": 13.3853,
+      "condition": "Archaeological site in Urbisaglia, Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Archaeological_Park_of_Urbs_Salvia",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Archaeological Park of Urbs Salvia — Archaeological site in Urbisaglia, Marche, Italy."
+    },
+    {
+      "id": "marche-ascoli-piceno-cathedral",
+      "name": "Ascoli Piceno Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 42.8535,
+      "lng": 13.5783,
+      "condition": "Church building in Ascoli Piceno, Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ascoli_Piceno_Cathedral",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Ascoli Piceno Cathedral — Church building in Ascoli Piceno, Marche, Italy."
+    },
+    {
+      "id": "marche-basilica-of-saint-nicholas-of-tolentino",
+      "name": "Basilica of Saint Nicholas of Tolentino",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.208156,
+      "lng": 13.285711,
+      "condition": "Church in Tolentino, Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Saint_Nicholas_of_Tolentino",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Basilica of Saint Nicholas of Tolentino — Church in Tolentino, Marche, Italy."
+    },
+    {
+      "id": "marche-ducal-palace-of-pesaro",
+      "name": "Ducal Palace of Pesaro",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.910118,
+      "lng": 12.912099,
+      "condition": "Building in Pesaro, Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ducal_Palace_of_Pesaro",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Ducal Palace of Pesaro — Building in Pesaro, Marche, Italy."
+    },
+    {
+      "id": "marche-monastery-of-fonte-avellana",
+      "name": "Monastery of Fonte Avellana",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.47136,
+      "lng": 12.72657,
+      "condition": "Roman Catholic hermitage in Fonte Avellana, Serra Sant'Abbondio, Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fonte_Avellana",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Monastery of Fonte Avellana — Roman Catholic hermitage in Fonte Avellana, Serra Sant'Abbondio, Marche, Italy."
+    },
+    {
+      "id": "marche-osimo-cathedral",
+      "name": "Osimo Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.486387,
+      "lng": 13.480405,
+      "condition": "Church building in Osimo, Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Osimo_Cathedral",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Osimo Cathedral — Church building in Osimo, Marche, Italy."
+    },
+    {
+      "id": "marche-paper-and-watermark-museum-fabriano",
+      "name": "Paper and Watermark Museum Fabriano",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.3333,
+      "lng": 12.90268,
+      "condition": "Museum of traditional paper production in Fabriano, Ancona, Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paper_and_Watermark_Museum",
+      "notability": 33,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Paper and Watermark Museum Fabriano — Museum of traditional paper production in Fabriano, Ancona, Marche, Italy."
+    },
+    {
+      "id": "marche-pesaro-cathedral",
+      "name": "Pesaro Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.911,
+      "lng": 12.9143,
+      "condition": "Church building in Pesaro, Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pesaro_Cathedral",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Pesaro Cathedral — Church building in Pesaro, Marche, Italy."
+    },
+    {
+      "id": "marche-potentia",
+      "name": "Potentia",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 43.4141,
+      "lng": 13.67118,
+      "condition": "Human settlement in Porto Recanati, Province of Macerata, Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Potentia_(ancient_city)",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Potentia — Human settlement in Porto Recanati, Province of Macerata, Marche, Italy."
+    },
+    {
+      "id": "marche-ricina",
+      "name": "Ricina",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 43.327956,
+      "lng": 13.424089,
+      "condition": "Archaeological site in Macerata, Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ricina",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Ricina — Archaeological site in Macerata, Marche, Italy."
+    },
+    {
+      "id": "marche-san-giuseppe-da-copertino",
+      "name": "San Giuseppe da Copertino",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.486531,
+      "lng": 13.483378,
+      "condition": "Church building in Osimo, Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Giuseppe_da_Copertino,_Osimo",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "San Giuseppe da Copertino, Osimo",
+      "location": "Marche, Central Italy",
+      "summary": "San Giuseppe da Copertino — Church building in Osimo, Marche, Italy."
+    },
+    {
+      "id": "marche-sentinum",
+      "name": "Sentinum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 43.41846,
+      "lng": 12.85235,
+      "condition": "Human settlement in Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sentinum",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Sentinum — Human settlement in Marche, Italy."
+    },
+    {
+      "id": "marche-teatro-dell-aquila",
+      "name": "Teatro dell'Aquila",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.160382,
+      "lng": 13.71767,
+      "condition": "Theatre in Fermo, Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teatro_dell'Aquila,_Fermo",
+      "notability": 33,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Teatro dell'Aquila, Fermo",
+      "location": "Marche, Central Italy",
+      "summary": "Teatro dell'Aquila — Theatre in Fermo, Marche, Italy."
+    },
+    {
+      "id": "marche-frasassi-caves",
+      "name": "Frasassi Caves",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.430556,
+      "lng": 12.935833,
+      "condition": "Cave in Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Frasassi_Caves",
+      "notability": 61,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Frasassi Caves — Cave in Marche, Italy."
+    },
+    {
+      "id": "marche-monte-catria",
+      "name": "Monte Catria",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.461667,
+      "lng": 12.704444,
+      "condition": "Mountain in Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_Catria",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Monte Catria — Mountain in Marche, Italy."
+    },
+    {
+      "id": "marche-monte-conero",
+      "name": "Monte Conero",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.5515,
+      "lng": 13.6052,
+      "condition": "Mountain in central Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_Conero",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Monte Conero — Mountain in central Italy."
+    },
+    {
+      "id": "marche-monte-vettore",
+      "name": "Monte Vettore",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.816667,
+      "lng": 13.266667,
+      "condition": "Mountain in Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_Vettore",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Monte Vettore — Mountain in Marche, Italy."
+    },
+    {
+      "id": "marche-stadio-cino-e-lillo-del-duca",
+      "name": "Stadio Cino e Lillo Del Duca",
+      "built": 1955,
+      "yearDisplay": "1955",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 42.861111,
+      "lng": 13.594167,
+      "condition": "Multi-purpose stadium in Ascoli Piceno, Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Cino_e_Lillo_Del_Duca",
+      "notability": 50,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Stadio Cino e Lillo Del Duca — Multi-purpose stadium in Ascoli Piceno, Marche, Italy."
+    },
+    {
+      "id": "marche-stadio-riviera-delle-palme",
+      "name": "Stadio Riviera delle Palme",
+      "built": 1985,
+      "yearDisplay": "1985",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 42.930556,
+      "lng": 13.884722,
+      "condition": "Football stadium in Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Riviera_delle_Palme",
+      "notability": 30,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Stadio Riviera delle Palme — Football stadium in Marche, Italy."
+    },
+    {
+      "id": "marche-sibillini-mountains-national-park",
+      "name": "Sibillini Mountains National Park",
+      "built": 1988,
+      "yearDisplay": "1988",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.906,
+      "lng": 13.195,
+      "condition": "Protected area in Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monti_Sibillini_National_Park",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Monti Sibillini National Park",
+      "location": "Marche, Central Italy",
+      "summary": "Sibillini Mountains National Park — Protected area in Marche, Italy."
+    },
+    {
+      "id": "marche-stadio-del-conero",
+      "name": "Stadio del Conero",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.564254,
+      "lng": 13.526144,
+      "condition": "Football stadium in Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_del_Conero",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Stadio del Conero — Football stadium in Marche, Italy."
+    },
+    {
+      "id": "marche-vitrifrigo-arena",
+      "name": "Vitrifrigo Arena",
+      "built": 1996,
+      "yearDisplay": "1996",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.902778,
+      "lng": 12.866667,
+      "condition": "Arena in Marche, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vitrifrigo_Arena",
+      "notability": 41,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Marche, Central Italy",
+      "summary": "Vitrifrigo Arena — Arena in Marche, Italy."
+    }
+  ]
+}

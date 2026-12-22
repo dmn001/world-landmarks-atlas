@@ -1,0 +1,84 @@
+{
+  "slug": "udmurtia",
+  "name": "Udmurtia",
+  "nation": "Volga",
+  "tagline": "Volga · 3 Notable Landmarks",
+  "bbox": [
+    51.1156,
+    55.8567,
+    54.3998,
+    58.5438
+  ],
+  "camera": {
+    "center": [
+      52.7577,
+      57.2002
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "udmurtia-alexander-nevsky-cathedral",
+      "name": "Alexander Nevsky Cathedral",
+      "built": 1818,
+      "yearDisplay": "1818",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 56.8441,
+      "lng": 53.2011,
+      "condition": "Church of the Izhevsk and Udmurt diocese in Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alexander_Nevsky_Cathedral,_Izhevsk",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Alexander Nevsky Cathedral, Izhevsk",
+      "location": "Udmurtia, Volga",
+      "summary": "Alexander Nevsky Cathedral — Church of the Izhevsk and Udmurt diocese in Russia."
+    },
+    {
+      "id": "udmurtia-st-michael-s-cathedral",
+      "name": "St. Michael's Cathedral",
+      "built": 1907,
+      "yearDisplay": "1907",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 56.849464,
+      "lng": 53.205289,
+      "condition": "Cathedral in Udmurtia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Michael's_Cathedral_(Izhevsk)",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Udmurtia, Volga",
+      "summary": "St. Michael's Cathedral — Cathedral in Udmurtia, Russia."
+    },
+    {
+      "id": "udmurtia-nechkinsky-national-park",
+      "name": "Nechkinsky National Park",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 56.683333,
+      "lng": 53.783333,
+      "condition": "National park in Udmurtia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nechkinsky_National_Park",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Udmurtia, Volga",
+      "summary": "Nechkinsky National Park — National park in Udmurtia, Russia."
+    }
+  ]
+}

@@ -1,10 +1,11 @@
 import bz2
 import json
+import sys
 import tempfile
 import unittest
 from pathlib import Path
 
-from app import app, get_regions_dir, load_all_landmarks
+from app import ATLAS_CONFIG, SPLIT_ATLASES, app, get_regions_dir, load_all_landmarks
 from pipeline.config import CATEGORY_PRIORITY, P31_CATEGORY_MAP
 from pipeline.curate import (
     curate_from_db,
@@ -20,6 +21,11 @@ from pipeline.fill_coordinates import fill_coordinates, parse_coordinates
 from pipeline.ingest_wikidata import ingest_dump, init_db, set_ingest_status
 from pipeline.naming import other_names, place_name, place_text, summary, tidy_condition
 from pipeline.join_pageviews import join_pageviews
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+
+from country_regions import COUNTRIES  # noqa: E402
 
 
 def make_wd_item(
@@ -363,7 +369,7 @@ class TestOfflinePipeline(unittest.TestCase):
 class ServedExtrasTest(unittest.TestCase):
     def test_every_listed_tile_is_served_and_ids_are_unique(self):
         client = app.test_client()
-        for atlas in ("world", "us", "uk"):
+        for atlas in ("world", "us", "uk", "china"):
             tiles = client.get(f"/api/atlas/{atlas}/meta").get_json()["extraTiles"]
             self.assertTrue(tiles)
             ids = [lm["id"] for lm in load_all_landmarks(atlas)]
@@ -383,17 +389,17 @@ class ServedExtrasTest(unittest.TestCase):
         self.assertEqual(client.get("/api/atlas/vegas/meta").get_json()["extraTiles"], [])
 
     def test_every_landmark_era_has_a_filter(self) -> None:
-        for atlas in ("world", "us", "uk"):
+        for atlas in ("world", "us", "uk", *SPLIT_ATLASES):
             files = list(get_regions_dir(atlas).glob("*.json"))
             self.assertTrue(files, atlas)
             for path in files:
                 doc = json.loads(path.read_text(encoding="utf-8"))
-                eras = {era["id"] for era in doc["eras"]}
+                eras = {era["id"] for era in doc.get("eras", ATLAS_CONFIG[atlas]["eras"])}
                 self.assertLessEqual({place["era"] for place in doc["landmarks"]}, eras, path.name)
 
     def test_other_names_are_in_the_search_index(self) -> None:
         rows = app.test_client().get("/api/atlas/search-index").get_json()
-        found = {row[4]: row for row in rows if row[0] == "world"}
+        found = {row[4]: row for row in rows if row[0] in ("spain", "italy")}
         self.assertEqual(found["Sagrada Família"][8:], [None, None, "Basilica and Expiatory Church of the Holy Family"])
         self.assertIn("San Siro", found["Giuseppe Meazza Stadium"][10])
         self.assertTrue(all(len(row) in (8, 10, 11) for row in rows))
@@ -414,6 +420,58 @@ class ServedExtrasTest(unittest.TestCase):
             for polygon in geometry["coordinates"]:
                 self.assertTrue(all(len(ring) >= 4 and ring[0] == ring[-1] for ring in polygon), slug)
 
+    def test_china_is_split_into_provinces(self) -> None:
+        client = app.test_client()
+        meta = client.get("/api/atlas/china/meta").get_json()
+        self.assertEqual((meta["regionCount"], [g["count"] for g in meta["grouped"]]), (31, [5, 3, 7, 6, 5, 5]))
+        for overview in meta["overviews"]:
+            region = client.get(f"/api/atlas/china/region/{overview['slug']}").get_json()
+            self.assertTrue(region["landmarks"], overview["slug"])
+        places = {p["name"]: p for p in load_all_landmarks("china")}
+        self.assertEqual(places["Potala Palace"]["regionName"], "Tibet")
+        self.assertEqual(places["Forbidden City"]["regionName"], "Beijing")
+        for name in ("K2", "Cho Oyu", "Mount Paektu"):
+            self.assertIn(name, places, "on the border")
+        self.assertNotIn("Grand Lisboa", places, "in Macau")
+        borders = client.get("/api/atlas/china/borders").get_json()["features"]
+        self.assertEqual({f["properties"]["slug"] for f in borders}, {r["slug"] for g in meta["grouped"] for r in g["items"]})
+        for name, point in (("Hong Kong", (114.17, 22.3)), ("Taipei", (121.55, 25.04))):
+            self.assertFalse([f for f in borders if point_in_geom(*point, f["geometry"])], name)
+
+    def test_split_countries(self) -> None:
+        client = app.test_client()
+        self.assertEqual(sorted(COUNTRIES), SPLIT_ATLASES)
+        worker = (ROOT / "src" / "index.ts")
+        for source in [ROOT / "static" / "app.js", *([worker] if worker.exists() else [])]:
+            listed = source.read_text(encoding="utf-8").split("SPLIT_COUNTRIES = ")[1].split(";")[0]
+            for atlas in SPLIT_ATLASES:
+                self.assertRegex(listed, rf'(?m)^\s*"?{atlas}"?[:,]', source.name)
+        for atlas, country in COUNTRIES.items():
+            meta = client.get(f"/api/atlas/{atlas}/meta").get_json()
+            regions = {r["name"]: r["slug"] for g in meta["grouped"] for r in g["items"]}
+            self.assertEqual(set(regions), {n for names in country["groups"].values() for n in names}, atlas)
+            self.assertEqual(len(set(regions.values())), len(regions), atlas)
+            self.assertEqual(meta["allSlug"], f"all-{atlas}")
+            borders = client.get(f"/api/atlas/{atlas}/borders").get_json()["features"]
+            self.assertEqual({f["properties"]["slug"] for f in borders}, set(regions.values()), atlas)
+            for overview in meta["overviews"]:
+                response = client.get(f"/api/atlas/{atlas}/region/{overview['slug']}")
+                self.assertEqual(response.status_code, 200, overview["slug"])
+        for atlas, name, region in (
+            ("canada", "CN Tower", "Ontario"),
+            ("india", "Taj Mahal", "Uttar Pradesh"),
+            ("italy", "Colosseum", "Lazio"),
+            ("france", "Eiffel Tower", "Île-de-France"),
+            ("japan", "Himeji Castle", "Kansai"),
+            ("russia", "St. Basil's Cathedral", "Moscow"),
+        ):
+            found = [p["regionName"] for p in load_all_landmarks(atlas) if p["name"] == name]
+            self.assertEqual(found, [region], name)
+
+    def test_search_lists_copied_places_once(self) -> None:
+        rows = app.test_client().get("/api/atlas/search-index").get_json()
+        self.assertEqual([r[0] for r in rows if r[4] == "Taj Mahal"], ["india"])
+
 
 class NamingTest(unittest.TestCase):
     def test_names(self) -> None:
@@ -433,6 +491,7 @@ class NamingTest(unittest.TestCase):
             ("Church building in Jerusalem, Israel", "Palestine", "world", "Church building in Jerusalem, Israel"),
             ("Lake in United States of America", "Oregon", "us", "Lake in Oregon, United States of America"),
             ("Church in Birmingham, UK", "West Midlands", "uk", "Church in Birmingham, West Midlands, UK"),
+            ("Museum in China", "Sichuan", "china", "Museum in Sichuan, China"),
             ("Hotel in New York City", "New York", "us", "Hotel in New York City"),
             ("Stadium in in Prague, Czech Republic.", "Czechia", "world", "Stadium in Prague, Czech Republic"),
         ):

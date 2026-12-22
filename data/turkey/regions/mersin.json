@@ -1,0 +1,366 @@
+{
+  "slug": "mersin",
+  "name": "Mersin",
+  "nation": "Mediterranean",
+  "tagline": "Mediterranean · 17 Notable Landmarks",
+  "bbox": [
+    32.5718,
+    36.0272,
+    35.0817,
+    37.4014
+  ],
+  "camera": {
+    "center": [
+      33.8268,
+      36.7143
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "mersin-lampron",
+      "name": "Lampron",
+      "built": 1071,
+      "yearDisplay": "1071",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 37.166736,
+      "lng": 34.602231,
+      "condition": "Castle in Çamlıyayla, Mersin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lampron",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Mersin, Mediterranean",
+      "summary": "Lampron — Castle in Çamlıyayla, Mersin, Turkey."
+    },
+    {
+      "id": "mersin-k-zkalesi",
+      "name": "Kızkalesi",
+      "built": 1104,
+      "yearDisplay": "1104",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 36.456806,
+      "lng": 34.148056,
+      "condition": "Castle in Mersin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kızkalesi_(castle)",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Mersin, Mediterranean",
+      "summary": "Kızkalesi — Castle in Mersin, Turkey."
+    },
+    {
+      "id": "mersin-grand-mosque-of-tarsus",
+      "name": "Grand Mosque of Tarsus",
+      "built": 1579,
+      "yearDisplay": "1579",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 36.9156,
+      "lng": 34.8975,
+      "condition": "Mosque in Mersin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Mosque_of_Tarsus",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Mersin, Mediterranean",
+      "summary": "Grand Mosque of Tarsus — Mosque in Mersin, Turkey."
+    },
+    {
+      "id": "mersin-alahan-monastery",
+      "name": "Alahan Monastery",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.779444,
+      "lng": 33.365556,
+      "condition": "Tentative UNESCO World Heritage Site in Mut, Mersin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alahan_Monastery",
+      "notability": 40,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Mersin, Mediterranean",
+      "summary": "Alahan Monastery — Tentative UNESCO World Heritage Site in Mut, Mersin, Turkey."
+    },
+    {
+      "id": "mersin-anemurium",
+      "name": "Anemurium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.02417,
+      "lng": 32.8025,
+      "condition": "Ancient city whose ruins, now called Eski Anamur or Anemuryum, are close to the modern Turkish city of Anamur in Mersin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anemurium",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Mersin, Mediterranean",
+      "summary": "Anemurium — Ancient city whose ruins, now called Eski Anamur or Anemuryum, are close to the modern Turkish city of Anamur in Mersin, Turkey."
+    },
+    {
+      "id": "mersin-cennet-and-cehennem",
+      "name": "Cennet and Cehennem",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.4525,
+      "lng": 34.105556,
+      "condition": "Two sinkholes in Mersin Province; Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cennet_and_Cehennem",
+      "notability": 33,
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "location": "Mersin, Mediterranean",
+      "summary": "Cennet and Cehennem — Two sinkholes in Mersin Province; Turkey."
+    },
+    {
+      "id": "mersin-corycus",
+      "name": "Corycus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.465278,
+      "lng": 34.154167,
+      "condition": "Archeological site in Mersin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Corycus",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Mersin, Mediterranean",
+      "summary": "Corycus — Archeological site in Mersin, Turkey."
+    },
+    {
+      "id": "mersin-elaiussa-sebaste",
+      "name": "Elaiussa Sebaste",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.483624,
+      "lng": 34.173725,
+      "condition": "Human settlement in Mersin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elaiussa_Sebaste",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Mersin, Mediterranean",
+      "summary": "Elaiussa Sebaste — Human settlement in Mersin, Turkey."
+    },
+    {
+      "id": "mersin-gezende-dam",
+      "name": "Gezende Dam",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 36.528508,
+      "lng": 33.194423,
+      "condition": "Arch dam in Mersin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gezende_Dam",
+      "notability": 33,
+      "themes": [],
+      "location": "Mersin, Mediterranean",
+      "summary": "Gezende Dam — Arch dam in Mersin, Turkey."
+    },
+    {
+      "id": "mersin-kanl-divane",
+      "name": "Kanlıdivane",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.525556,
+      "lng": 34.179444,
+      "condition": "Archeological site in Mersin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kanlıdivane",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Mersin, Mediterranean",
+      "summary": "Kanlıdivane — Archeological site in Mersin, Turkey."
+    },
+    {
+      "id": "mersin-mamure-castle",
+      "name": "Mamure Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.080833,
+      "lng": 32.894444,
+      "condition": "Castle in Mersin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mamure_Castle",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Mersin, Mediterranean",
+      "summary": "Mamure Castle — Castle in Mersin, Turkey."
+    },
+    {
+      "id": "mersin-olba",
+      "name": "Olba",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.580833,
+      "lng": 33.925278,
+      "condition": "Ancient city in Mersin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Olba_(ancient_city)",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Mersin, Mediterranean",
+      "summary": "Olba — Ancient city in Mersin, Turkey."
+    },
+    {
+      "id": "mersin-saint-paul-s-church-tarsus",
+      "name": "Saint Paul's Church, Tarsus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.91414,
+      "lng": 34.89779,
+      "condition": "Church in Tarsus (Turkey)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Paul's_Church,_Tarsus",
+      "notability": 46,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Mersin, Mediterranean",
+      "summary": "Saint Paul's Church, Tarsus — Church in Tarsus (Turkey)."
+    },
+    {
+      "id": "mersin-soli",
+      "name": "Soli",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.741944,
+      "lng": 34.54,
+      "condition": "Ancient city of Cilicia in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Soli_(Cilicia)",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Mersin, Mediterranean",
+      "summary": "Soli — Ancient city of Cilicia in modern-day Turkey."
+    },
+    {
+      "id": "mersin-egma-sinkhole",
+      "name": "Egma Sinkhole",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.315,
+      "lng": 32.7789,
+      "condition": "Deepest cave in Mersin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Egma_Sinkhole",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Mersin, Mediterranean",
+      "summary": "Egma Sinkhole — Deepest cave in Mersin, Turkey."
+    },
+    {
+      "id": "mersin-morca-cave",
+      "name": "Morca Cave",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.309558,
+      "lng": 32.660311,
+      "condition": "Third-deepest cave in Mersin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Morca_Cave",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Mersin, Mediterranean",
+      "summary": "Morca Cave — Third-deepest cave in Mersin, Turkey."
+    },
+    {
+      "id": "mersin-mersin-arena",
+      "name": "Mersin Arena",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 36.8206,
+      "lng": 34.5389,
+      "condition": "Multipurpose stadium, Mersin in Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mersin_Stadium",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Mersin Stadium",
+      "location": "Mersin, Mediterranean",
+      "summary": "Mersin Arena — Multipurpose stadium, Mersin in Turkey."
+    }
+  ]
+}

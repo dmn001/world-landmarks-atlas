@@ -1,0 +1,160 @@
+{
+  "slug": "french-guiana",
+  "name": "French Guiana",
+  "nation": "Overseas France",
+  "tagline": "Overseas France · 7 Notable Landmarks",
+  "bbox": [
+    -54.6153,
+    2.1107,
+    -51.649,
+    5.7448
+  ],
+  "camera": {
+    "center": [
+      -53.1321,
+      3.9277
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "french-guiana-cayenne-cathedral",
+      "name": "Cayenne Cathedral",
+      "built": 1825,
+      "yearDisplay": "1825",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 4.939722,
+      "lng": -52.331667,
+      "condition": "Cathedral located in Guyane, in French Guiana, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cayenne_Cathedral",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "French Guiana, Overseas France",
+      "summary": "Cayenne Cathedral — Cathedral located in Guyane, in French Guiana, France."
+    },
+    {
+      "id": "french-guiana-petit-saut-dam",
+      "name": "Petit-Saut Dam",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 5.062,
+      "lng": -53.05,
+      "condition": "Dam in Sinnamary, French Guiana, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Petit-Saut_Dam",
+      "notability": 30,
+      "themes": [],
+      "location": "French Guiana, Overseas France",
+      "summary": "Petit-Saut Dam — Dam in Sinnamary, French Guiana, France."
+    },
+    {
+      "id": "french-guiana-devil-s-island",
+      "name": "Devil's Island",
+      "built": 1852,
+      "yearDisplay": "1852",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 5.29389,
+      "lng": -52.5833,
+      "location": "French Guiana, Overseas France",
+      "condition": "Island and former penal colony in French Guiana",
+      "summary": "Devil's Island — Island and former penal colony in French Guiana.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Devil's_Island",
+      "notability": 85
+    },
+    {
+      "id": "french-guiana-bellevue-de-l-inini",
+      "name": "Bellevue de l'Inini",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 3.540556,
+      "lng": -53.573333,
+      "condition": "Mountain in French Guiana, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bellevue_de_l'Inini",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "French Guiana, Overseas France",
+      "summary": "Bellevue de l'Inini — Mountain in French Guiana, France."
+    },
+    {
+      "id": "french-guiana-stade-de-baduel",
+      "name": "Stade de Baduel",
+      "built": 1964,
+      "yearDisplay": "1964",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 4.93358,
+      "lng": -52.31175,
+      "condition": "Sports venue in French Guiana, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Georges-Chaumet",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Stade Georges-Chaumet",
+      "location": "French Guiana, Overseas France",
+      "summary": "Stade de Baduel — Sports venue in French Guiana, France."
+    },
+    {
+      "id": "french-guiana-guiana-amazonian-park",
+      "name": "Guiana Amazonian Park",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 2.838333,
+      "lng": -53.772222,
+      "condition": "National park of France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guiana_Amazonian_Park",
+      "notability": 57,
+      "themes": [
+        "nature"
+      ],
+      "location": "French Guiana, Overseas France",
+      "summary": "Guiana Amazonian Park — National park of France."
+    },
+    {
+      "id": "french-guiana-franco-brazilian-binational-bridge",
+      "name": "Franco-Brazilian Binational Bridge",
+      "built": 2017,
+      "yearDisplay": "2017",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 3.8569,
+      "lng": -51.82561,
+      "condition": "Cable-stayed bridge in French Guiana, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Franco-Brazilian_Binational_Bridge",
+      "notability": 33,
+      "themes": [],
+      "location": "French Guiana, Overseas France",
+      "summary": "Franco-Brazilian Binational Bridge — Cable-stayed bridge in French Guiana, France."
+    }
+  ]
+}

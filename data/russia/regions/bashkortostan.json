@@ -1,0 +1,430 @@
+{
+  "slug": "bashkortostan",
+  "name": "Bashkortostan",
+  "nation": "Volga",
+  "tagline": "Volga · 20 Notable Landmarks",
+  "bbox": [
+    53.1405,
+    51.5721,
+    59.9746,
+    56.5384
+  ],
+  "camera": {
+    "center": [
+      56.5576,
+      54.0553
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "bashkortostan-lala-tulpan",
+      "name": "Lala Tulpan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 54.819722,
+      "lng": 56.055833,
+      "condition": "Mosque in Ufa, Bashkortostan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lala_Tulpan",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bashkortostan, Volga",
+      "summary": "Lala Tulpan — Mosque in Ufa, Bashkortostan, Russia."
+    },
+    {
+      "id": "bashkortostan-old-mosque",
+      "name": "Old Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 54.714722,
+      "lng": 55.949444,
+      "condition": "Mosque in Ufa, Bashkortostan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Mosque,_Ufa",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Old Mosque, Ufa",
+      "location": "Bashkortostan, Volga",
+      "summary": "Old Mosque — Mosque in Ufa, Bashkortostan, Russia."
+    },
+    {
+      "id": "bashkortostan-ufa-rail-bridge",
+      "name": "Ufa Rail Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 54.71825,
+      "lng": 55.907958,
+      "condition": "Bridge in Bashkortostan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ufa_Rail_Bridge",
+      "notability": 30,
+      "themes": [],
+      "location": "Bashkortostan, Volga",
+      "summary": "Ufa Rail Bridge — Bridge in Bashkortostan, Russia."
+    },
+    {
+      "id": "bashkortostan-ufa-cathedral",
+      "name": "Ufa Cathedral",
+      "built": 1889,
+      "yearDisplay": "1889",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 54.727222,
+      "lng": 55.973639,
+      "condition": "Church in Bashkortostan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ufa_Cathedral",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bashkortostan, Volga",
+      "summary": "Ufa Cathedral — Church in Bashkortostan, Russia."
+    },
+    {
+      "id": "bashkortostan-bashkir-state-art-museum-nesterov-museum",
+      "name": "Bashkir State Art Museum (Nesterov Museum)",
+      "built": 1920,
+      "yearDisplay": "1920",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 54.724167,
+      "lng": 55.936111,
+      "condition": "Art Museum in Ufa, Bashkortostan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bashkir_Nesterov_Art_Museum",
+      "notability": 33,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Bashkir Nesterov Art Museum",
+      "location": "Bashkortostan, Volga",
+      "summary": "Bashkir State Art Museum (Nesterov Museum) — Art Museum in Ufa, Bashkortostan, Russia."
+    },
+    {
+      "id": "bashkortostan-bashkir-nature-reserve",
+      "name": "Bashkir Nature Reserve",
+      "built": 1930,
+      "yearDisplay": "1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 53.3455,
+      "lng": 57.7779,
+      "condition": "Nature reserve in Bashkortostan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bashkiriya_Nature_Reserve",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Bashkiriya Nature Reserve",
+      "location": "Bashkortostan, Volga",
+      "summary": "Bashkir Nature Reserve — Nature reserve in Bashkortostan, Russia."
+    },
+    {
+      "id": "bashkortostan-iremel",
+      "name": "Iremel",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 54.515,
+      "lng": 58.84,
+      "condition": "Mountain ridge in the Southern Ural, Bashkortostan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Iremel",
+      "notability": 51,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bashkortostan, Volga",
+      "summary": "Iremel — Mountain ridge in the Southern Ural, Bashkortostan, Russia."
+    },
+    {
+      "id": "bashkortostan-kinderle-cave",
+      "name": "Kinderle Cave",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 54.156944,
+      "lng": 56.854444,
+      "condition": "Cave in Bashkortostan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kinderle_Cave",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bashkortostan, Volga",
+      "summary": "Kinderle Cave — Cave in Bashkortostan, Russia."
+    },
+    {
+      "id": "bashkortostan-kushtau",
+      "name": "Kushtau",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 53.7,
+      "lng": 56.083333,
+      "condition": "Mountain in Bashkortostan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kushtau",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bashkortostan, Volga",
+      "summary": "Kushtau — Mountain in Bashkortostan, Russia."
+    },
+    {
+      "id": "bashkortostan-shihan",
+      "name": "Shihan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 53.689781,
+      "lng": 56.077161,
+      "condition": "A single hill that stands out well in the relief in Bashkortostan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shihan_(single_hill)",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bashkortostan, Volga",
+      "summary": "Shihan — A single hill that stands out well in the relief in Bashkortostan, Russia."
+    },
+    {
+      "id": "bashkortostan-talkas",
+      "name": "Talkas",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 52.836944,
+      "lng": 58.253889,
+      "condition": "Lake in Bashkiria, Bashkortostan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Talkas",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Talkas",
+      "location": "Bashkortostan, Volga",
+      "summary": "Talkas — Lake in Bashkiria, Bashkortostan, Russia."
+    },
+    {
+      "id": "bashkortostan-trataw-mountain",
+      "name": "Trataw mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 53.554444,
+      "lng": 56.098889,
+      "condition": "Mountain in Bashkortostan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Toratau",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Toratau",
+      "location": "Bashkortostan, Volga",
+      "summary": "Trataw mountain — Mountain in Bashkortostan, Russia."
+    },
+    {
+      "id": "bashkortostan-shulgan-tash-nature-reserve",
+      "name": "Shulgan-Tash Nature Reserve",
+      "built": 1958,
+      "yearDisplay": "1958",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 53.0333,
+      "lng": 57.05,
+      "condition": "Nature reserve in Bashkortostan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shulgan-Tash_Nature_Reserve",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bashkortostan, Volga",
+      "summary": "Shulgan-Tash Nature Reserve — Nature reserve in Bashkortostan, Russia."
+    },
+    {
+      "id": "bashkortostan-shulgan-tash-cave",
+      "name": "Shulgan-Tash Cave",
+      "built": 1965,
+      "yearDisplay": "1965",
+      "ruinedYear": 2014,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 53.044444,
+      "lng": 57.063889,
+      "location": "Bashkortostan, Volga",
+      "condition": "UNESCO World Heritage Site · Cave in Bashkortostan, Russia",
+      "summary": "Shulgan-Tash Cave — UNESCO World Heritage Site · Cave in Bashkortostan, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shulgan-Tash_Cave",
+      "notability": 90
+    },
+    {
+      "id": "bashkortostan-ice-palace-salavat-yulaev",
+      "name": "Ice Palace Salavat Yulaev",
+      "built": 1967,
+      "yearDisplay": "1967",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 54.76,
+      "lng": 55.994444,
+      "condition": "Indoor sporting arena in Ufa, Bashkortostan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ice_Palace_Salavat_Yulaev",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Bashkortostan, Volga",
+      "summary": "Ice Palace Salavat Yulaev — Indoor sporting arena in Ufa, Bashkortostan, Russia."
+    },
+    {
+      "id": "bashkortostan-monument-to-salavat-yulaev",
+      "name": "Monument to Salavat Yulaev",
+      "built": 1967,
+      "yearDisplay": "1967",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 54.7184,
+      "lng": 55.9258,
+      "condition": "Equestrian statue by Soslanbek Tavasiev in Ufa, Bashkortostan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monument_to_Salavat_Yulaev",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bashkortostan, Volga",
+      "summary": "Monument to Salavat Yulaev — Equestrian statue by Soslanbek Tavasiev in Ufa, Bashkortostan, Russia."
+    },
+    {
+      "id": "bashkortostan-south-ural-nature-reserve",
+      "name": "South Ural Nature Reserve",
+      "built": 1978,
+      "yearDisplay": "1978",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 54.3467,
+      "lng": 57.8858,
+      "condition": "Strict nature reserve in Bashkortostan and Chelyabinsk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/South_Ural_Nature_Reserve",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bashkortostan, Volga",
+      "summary": "South Ural Nature Reserve — Strict nature reserve in Bashkortostan and Chelyabinsk Oblast, Russia."
+    },
+    {
+      "id": "bashkortostan-bashkiria-national-park",
+      "name": "Bashkiria National Park",
+      "built": 1986,
+      "yearDisplay": "1986",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 53.016667,
+      "lng": 56.683333,
+      "condition": "National park in Bashkortostan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bashkiriya_National_Park",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Bashkiriya National Park",
+      "location": "Bashkortostan, Volga",
+      "summary": "Bashkiria National Park — National park in Bashkortostan, Russia."
+    },
+    {
+      "id": "bashkortostan-mount-yamantau",
+      "name": "Mount Yamantau",
+      "built": 2003,
+      "yearDisplay": "2003",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 54.255,
+      "lng": 58.102,
+      "location": "Bashkortostan, Volga",
+      "condition": "Mountain in the Ural Mountains, Bashkortostan, Russia",
+      "summary": "Mount Yamantau — Mountain in the Ural Mountains, Bashkortostan, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Yamantau",
+      "notability": 85
+    },
+    {
+      "id": "bashkortostan-ufa-arena",
+      "name": "Ufa Arena",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 54.739167,
+      "lng": 55.957222,
+      "condition": "Architectural structure in Bashkortostan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ufa_Arena",
+      "notability": 51,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Bashkortostan, Volga",
+      "summary": "Ufa Arena — Architectural structure in Bashkortostan, Russia."
+    }
+  ]
+}

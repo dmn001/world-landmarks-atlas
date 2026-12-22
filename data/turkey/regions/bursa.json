@@ -1,0 +1,343 @@
+{
+  "slug": "bursa",
+  "name": "Bursa",
+  "nation": "Marmara",
+  "tagline": "Marmara · 16 Notable Landmarks",
+  "bbox": [
+    28.0989,
+    39.5516,
+    29.9408,
+    40.6147
+  ],
+  "camera": {
+    "center": [
+      29.0198,
+      40.0832
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "bursa-hagia-sophia-iznik",
+      "name": "Hagia Sophia, Iznik",
+      "built": 600,
+      "yearDisplay": "600",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.4292,
+      "lng": 29.72017,
+      "condition": "Byzantine-era church in İznik, Bursa, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hagia_Sophia,_İznik",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bursa, Marmara",
+      "summary": "Hagia Sophia, Iznik — Byzantine-era church in İznik, Bursa, Turkey."
+    },
+    {
+      "id": "bursa-h-davendigar-mosque",
+      "name": "Hüdavendigar Mosque",
+      "built": 1366,
+      "yearDisplay": "1366",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.202416,
+      "lng": 29.021145,
+      "condition": "Historic mosque in Bursa, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hüdavendigar_Mosque",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bursa, Marmara",
+      "summary": "Hüdavendigar Mosque — Historic mosque in Bursa, Turkey."
+    },
+    {
+      "id": "bursa-ye-il-mosque-iznik",
+      "name": "Yeşil Mosque Iznik",
+      "built": 1378,
+      "yearDisplay": "1378",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.42975,
+      "lng": 29.72686,
+      "condition": "Mosque in Bursa, northwestern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Green_Mosque,_İznik",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Green Mosque, İznik",
+      "location": "Bursa, Marmara",
+      "summary": "Yeşil Mosque Iznik — Mosque in Bursa, northwestern Turkey."
+    },
+    {
+      "id": "bursa-grand-mosque-of-bursa",
+      "name": "Grand Mosque of Bursa",
+      "built": 1396,
+      "yearDisplay": "1396",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.183889,
+      "lng": 29.061944,
+      "condition": "Mosque in Bursa, northwestern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Mosque_of_Bursa",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bursa, Marmara",
+      "summary": "Grand Mosque of Bursa — Mosque in Bursa, northwestern Turkey."
+    },
+    {
+      "id": "bursa-bursa-green-mosque",
+      "name": "Bursa Green Mosque",
+      "built": 1420,
+      "yearDisplay": "1420",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.182194,
+      "lng": 29.074611,
+      "condition": "Mosque in Bursa, northwestern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Green_Mosque,_Bursa",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Green Mosque, Bursa",
+      "location": "Bursa, Marmara",
+      "summary": "Bursa Green Mosque — Mosque in Bursa, northwestern Turkey."
+    },
+    {
+      "id": "bursa-ye-il-t-rbe",
+      "name": "Yeşil Türbe",
+      "built": 1421,
+      "yearDisplay": "1421",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.181389,
+      "lng": 29.074722,
+      "condition": "Mausoleum in Bursa, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Green_Tomb",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Green Tomb",
+      "location": "Bursa, Marmara",
+      "summary": "Yeşil Türbe — Mausoleum in Bursa, Turkey."
+    },
+    {
+      "id": "bursa-basilica-of-saint-neophytos",
+      "name": "Basilica of Saint Neophytos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.4258,
+      "lng": 29.7098,
+      "condition": "Ruined Early Christian basilica semi-submerged in Lake İznik, Bursa, Türkiye",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Saint_Neophytos",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bursa, Marmara",
+      "summary": "Basilica of Saint Neophytos — Ruined Early Christian basilica semi-submerged in Lake İznik, Bursa, Türkiye."
+    },
+    {
+      "id": "bursa-bayezid-i-mosque",
+      "name": "Bayezid I Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.1875,
+      "lng": 29.0825,
+      "condition": "Mosque in Bursa, northwestern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bayezid_I_Mosque",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bursa, Marmara",
+      "summary": "Bayezid I Mosque — Mosque in Bursa, northwestern Turkey."
+    },
+    {
+      "id": "bursa-irgand-bridge",
+      "name": "Irgandı Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 40.18195,
+      "lng": 29.07083,
+      "condition": "Bridge in Bursa, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Irgandı_Bridge",
+      "notability": 32,
+      "themes": [],
+      "location": "Bursa, Marmara",
+      "summary": "Irgandı Bridge — Bridge in Bursa, Turkey."
+    },
+    {
+      "id": "bursa-orhan-gazi-mosque",
+      "name": "Orhan Gazi Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.183889,
+      "lng": 29.064167,
+      "condition": "Mosque in Bursa, northwestern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Orhan_Gazi_Mosque",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bursa, Marmara",
+      "summary": "Orhan Gazi Mosque — Mosque in Bursa, northwestern Turkey."
+    },
+    {
+      "id": "bursa-emir-sultan-mosque",
+      "name": "Emir Sultan Mosque",
+      "built": 1868,
+      "yearDisplay": "1868",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.181111,
+      "lng": 29.081,
+      "condition": "Mosque in Bursa, northwestern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Emir_Sultan_Mosque",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bursa, Marmara",
+      "summary": "Emir Sultan Mosque — Mosque in Bursa, northwestern Turkey."
+    },
+    {
+      "id": "bursa-i-mral-prison",
+      "name": "İmralı prison",
+      "built": 1935,
+      "yearDisplay": "1935",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 40.555833,
+      "lng": 28.543056,
+      "condition": "Prison in Bursa, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/İmralı_prison",
+      "notability": 36,
+      "themes": [],
+      "location": "Bursa, Marmara",
+      "summary": "İmralı prison — Prison in Bursa, Turkey."
+    },
+    {
+      "id": "bursa-lake-uluabat",
+      "name": "Lake Uluabat",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.1726,
+      "lng": 28.5908,
+      "condition": "Lake near Bursa, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Uluabat",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bursa, Marmara",
+      "summary": "Lake Uluabat — Lake near Bursa, Turkey."
+    },
+    {
+      "id": "bursa-lake-i-znik",
+      "name": "Lake İznik",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.443611,
+      "lng": 29.508333,
+      "condition": "Lake near İznik, Bursa, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_İznik",
+      "notability": 60,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bursa, Marmara",
+      "summary": "Lake İznik — Lake near İznik, Bursa, Turkey."
+    },
+    {
+      "id": "bursa-uluda",
+      "name": "Uludağ",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 40.070529,
+      "lng": 29.22201,
+      "location": "Bursa, Marmara",
+      "condition": "Mountain in Bursa, Turkey",
+      "summary": "Uludağ — Mountain in Bursa, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Uludağ",
+      "notability": 74
+    },
+    {
+      "id": "bursa-timsah-arena",
+      "name": "Timsah Arena",
+      "built": 2015,
+      "yearDisplay": "2015",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 40.21,
+      "lng": 29.009,
+      "condition": "Stadium in Bursa, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Centennial_Atatürk_Stadium",
+      "notability": 52,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Centennial Atatürk Stadium",
+      "location": "Bursa, Marmara",
+      "summary": "Timsah Arena — Stadium in Bursa, Turkey."
+    }
+  ]
+}

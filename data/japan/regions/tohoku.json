@@ -1,0 +1,1031 @@
+{
+  "slug": "tohoku",
+  "name": "Tohoku",
+  "nation": "Northern Japan",
+  "tagline": "Northern Japan · 50 Notable Landmarks",
+  "bbox": [
+    139.1556,
+    36.7922,
+    142.0703,
+    41.5469
+  ],
+  "camera": {
+    "center": [
+      140.613,
+      39.1696
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "tohoku-zuigan-ji-temple",
+      "name": "Zuigan-ji Temple",
+      "built": 828,
+      "yearDisplay": "828",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 38.372178,
+      "lng": 141.059597,
+      "condition": "Buddhist temple in Miyagi Prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zuigan-ji",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Zuigan-ji Temple — Buddhist temple in Miyagi Prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-yama-dera-temple",
+      "name": "Yama-dera Temple",
+      "built": 860,
+      "yearDisplay": "860",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 38.312556,
+      "lng": 140.437389,
+      "condition": "Buddhist temple in Yamagata Prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yama-dera",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Yama-dera Temple — Buddhist temple in Yamagata Prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-ch-son-ji-temple",
+      "name": "Chūson-ji Temple",
+      "built": 1105,
+      "yearDisplay": "1105",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 39.001389,
+      "lng": 141.099722,
+      "condition": "Buddhist temple in Iwate Prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chūson-ji",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Chūson-ji Temple — Buddhist temple in Iwate Prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-komine-castle",
+      "name": "Komine Castle",
+      "built": 1340,
+      "yearDisplay": "1340",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 37.132624,
+      "lng": 140.213583,
+      "condition": "Fortification in Shirakawa, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Komine_Castle",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Komine Castle — Fortification in Shirakawa, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-nihonmatsu-castle",
+      "name": "Nihonmatsu Castle",
+      "built": 1341,
+      "yearDisplay": "1341",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 37.599642,
+      "lng": 140.427986,
+      "condition": "Japanese Castle in Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nihonmatsu_Castle",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Nihonmatsu Castle — Japanese Castle in Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-yamagata-castle",
+      "name": "Yamagata Castle",
+      "built": 1357,
+      "yearDisplay": "1357",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 38.255556,
+      "lng": 140.328056,
+      "condition": "Castle in Yamagata city, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yamagata_Castle",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Yamagata Castle — Castle in Yamagata city, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-aizuwakamatsu-castle",
+      "name": "Aizuwakamatsu Castle",
+      "built": 1384,
+      "yearDisplay": "1384",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 37.487778,
+      "lng": 139.929722,
+      "condition": "Castle in Fukushima pref., Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aizuwakamatsu_Castle",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Aizuwakamatsu Castle — Castle in Fukushima pref., Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-morioka-castle",
+      "name": "Morioka Castle",
+      "built": 1598,
+      "yearDisplay": "1598",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 39.699947,
+      "lng": 141.150111,
+      "condition": "Fortification in Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Morioka_Castle",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Morioka Castle — Fortification in Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-sendai-castle",
+      "name": "Sendai Castle",
+      "built": 1601,
+      "yearDisplay": "1601",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 38.252478,
+      "lng": 140.856156,
+      "condition": "Castle in Sendai city, Miyagi prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aoba_Castle",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Aoba Castle",
+      "location": "Tohoku, Northern Japan",
+      "summary": "Sendai Castle — Castle in Sendai city, Miyagi prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-kubota-castle",
+      "name": "Kubota Castle",
+      "built": 1604,
+      "yearDisplay": "1604",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 39.723481,
+      "lng": 140.123242,
+      "condition": "Japanese castle in Akita city, Akita prefecture in Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kubota_Castle",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Kubota Castle — Japanese castle in Akita city, Akita prefecture in Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-hirosaki-castle",
+      "name": "Hirosaki Castle",
+      "built": 1611,
+      "yearDisplay": "1611",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 40.608036,
+      "lng": 140.463806,
+      "condition": "Castle in Hirosaki, Aomori prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hirosaki_Castle",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Hirosaki Castle — Castle in Hirosaki, Aomori prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-zuih-den",
+      "name": "Zuihōden",
+      "built": 1637,
+      "yearDisplay": "1637",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 38.250542,
+      "lng": 140.866701,
+      "condition": "Shinto shrines in Miyagi Prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zuihōden",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Zuihōden — Shinto shrines in Miyagi Prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-hiraizumi-temples-gardens-and-archaeological-sites-represent",
+      "name": "Hiraizumi – Temples, Gardens and Archaeological Sites Representing the Buddhist Pure Land",
+      "aliases": "Historic Monuments and Sites of Hiraizumi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 38.988611,
+      "lng": 141.110278,
+      "location": "Tohoku, Northern Japan",
+      "condition": "UNESCO World Heritage Site in Iwate Prefecture, Tohoku, Japan",
+      "summary": "Hiraizumi – Temples, Gardens and Archaeological Sites Representing the Buddhist Pure Land — UNESCO World Heritage Site in Iwate Prefecture, Tohoku, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Monuments_and_Sites_of_Hiraizumi",
+      "notability": 79
+    },
+    {
+      "id": "tohoku-j-mon-prehistoric-sites-in-northern-japan",
+      "name": "Jōmon Prehistoric Sites in Northern Japan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 41.065556,
+      "lng": 140.552217,
+      "location": "Tohoku, Northern Japan",
+      "condition": "World Heritage site in Tohoku, Japan",
+      "summary": "Jōmon Prehistoric Sites in Northern Japan — World Heritage site in Tohoku, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jōmon_Prehistoric_Sites_in_Northern_Japan",
+      "notability": 69
+    },
+    {
+      "id": "tohoku-m-ts-ji-temple",
+      "name": "Mōtsū-ji Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 38.987817,
+      "lng": 141.108022,
+      "condition": "Buddhist temple in Iwate Prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mōtsū-ji",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Mōtsū-ji Temple — Buddhist temple in Iwate Prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-osamu-dazai-memorial-museum",
+      "name": "Osamu Dazai Memorial Museum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.902703,
+      "lng": 140.45549,
+      "condition": "Museum in Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Osamu_Dazai_Memorial_Museum",
+      "notability": 41,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Osamu Dazai Memorial Museum — Museum in Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-sannai-maruyama-site",
+      "name": "Sannai-Maruyama Site",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.811667,
+      "lng": 140.695556,
+      "condition": "Jōmon period archaeological site and museum in Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sannai-Maruyama_Site",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Sannai-Maruyama Site — Jōmon period archaeological site and museum in Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-shirakami-sanchi",
+      "name": "Shirakami-Sanchi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.47,
+      "lng": 140.13,
+      "location": "Tohoku, Northern Japan",
+      "condition": "UNESCO World Heritage Site in Tohoku, Japan",
+      "summary": "Shirakami-Sanchi — UNESCO World Heritage Site in Tohoku, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shirakami-Sanchi",
+      "notability": 106
+    },
+    {
+      "id": "tohoku-sportsland-sugo",
+      "name": "Sportsland SUGO",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 38.140556,
+      "lng": 140.776389,
+      "condition": "Motorsport track in Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sportsland_Sugo",
+      "notability": 48,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Sportsland SUGO — Motorsport track in Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-grave-of-jesus-in-shing",
+      "name": "grave of Jesus in Shingō",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.453889,
+      "lng": 141.148611,
+      "condition": "Grave of a Japanese legendary character sometimes identified with Jesus Christ in Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kirisuto_no_Haka",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Kirisuto no Haka",
+      "location": "Tohoku, Northern Japan",
+      "summary": "grave of Jesus in Shingō — Grave of a Japanese legendary character sometimes identified with Jesus Christ in Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-nikk-national-park",
+      "name": "Nikkō National Park",
+      "built": 1934,
+      "yearDisplay": "1934",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 36.978611,
+      "lng": 139.395,
+      "condition": "National park of Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nikkō_National_Park",
+      "notability": 54,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Nikkō National Park — National park of Japan."
+    },
+    {
+      "id": "tohoku-towada-hachimantai-national-park",
+      "name": "Towada-Hachimantai National Park",
+      "built": 1936,
+      "yearDisplay": "1936",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 40.3333,
+      "lng": 140.833,
+      "condition": "National park of Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Towada-Hachimantai_National_Park",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Towada-Hachimantai National Park — National park of Japan."
+    },
+    {
+      "id": "tohoku-akita-komagatake",
+      "name": "Akita-Komagatake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.760833,
+      "lng": 140.803611,
+      "condition": "Volcano on the island Honshū, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Akita-Komagatake",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Mount Akita-Komagatake",
+      "location": "Tohoku, Northern Japan",
+      "summary": "Akita-Komagatake — Volcano on the island Honshū, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-akiu-great-falls",
+      "name": "Akiu Great Falls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.274917,
+      "lng": 140.602917,
+      "condition": "Waterfall in Sendai, Miyagi Prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Akiu_Great_Falls",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Akiu Great Falls — Waterfall in Sendai, Miyagi Prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-bandai-asahi-national-park",
+      "name": "Bandai-Asahi National Park",
+      "built": 1950,
+      "yearDisplay": "1950",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.816667,
+      "lng": 139.733333,
+      "condition": "National park of Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bandai-Asahi_National_Park",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Bandai-Asahi National Park — National park of Japan."
+    },
+    {
+      "id": "tohoku-hachimantai",
+      "name": "Hachimantai",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.957778,
+      "lng": 140.854167,
+      "condition": "Mountain in Iwate Prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Hachimantai",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Mount Hachimantai",
+      "location": "Tohoku, Northern Japan",
+      "summary": "Hachimantai — Mountain in Iwate Prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-hachir-gata",
+      "name": "Hachirōgata",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.916667,
+      "lng": 140.016667,
+      "condition": "Lake in Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hachirōgata",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Hachirōgata — Lake in Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-lake-inawashiro",
+      "name": "Lake Inawashiro",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.474722,
+      "lng": 140.093611,
+      "condition": "Lake in Fukushima Prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Inawashiro",
+      "notability": 52,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Lake Inawashiro — Lake in Fukushima Prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-lake-tazawa",
+      "name": "Lake Tazawa",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.725,
+      "lng": 140.661389,
+      "condition": "Crater lake in Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Tazawa",
+      "notability": 54,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Lake Tazawa — Crater lake in Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-lake-towada",
+      "name": "Lake Towada",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.466667,
+      "lng": 140.866667,
+      "condition": "Crater lake in Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Towada",
+      "notability": 56,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Lake Towada — Crater lake in Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-miyagi-baseball-stadium",
+      "name": "Miyagi Baseball Stadium",
+      "built": 1950,
+      "yearDisplay": "1950",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 38.256206,
+      "lng": 140.9025,
+      "condition": "Baseball stadium in Sendai, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rakuten_Mobile_Saikyo_Park_Miyagi",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Rakuten Mobile Saikyo Park Miyagi",
+      "location": "Tohoku, Northern Japan",
+      "summary": "Miyagi Baseball Stadium — Baseball stadium in Sendai, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-mount-adatara",
+      "name": "Mount Adatara",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.633333,
+      "lng": 140.283333,
+      "condition": "Mountain in Fukushima Prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Adatara",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Mount Adatara — Mountain in Fukushima Prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-mount-azuma-kofuji",
+      "name": "Mount Azuma-kofuji",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.73,
+      "lng": 140.25,
+      "condition": "Mountain in Fukushima Prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Azuma-kofuji",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Mount Azuma-kofuji — Mountain in Fukushima Prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-mount-bandai",
+      "name": "Mount Bandai",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.600833,
+      "lng": 140.072222,
+      "condition": "Mountain in Fukushima Prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Bandai",
+      "notability": 59,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Mount Bandai — Mountain in Fukushima Prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-mount-ch-kai",
+      "name": "Mount Chōkai",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.099167,
+      "lng": 140.048889,
+      "condition": "Volcano in Akita and Yamagata Prefectures, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Chōkai",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Mount Chōkai — Volcano in Akita and Yamagata Prefectures, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-mount-gassan",
+      "name": "Mount Gassan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.548889,
+      "lng": 140.026944,
+      "condition": "Mountain in Yamagata Prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Gassan",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Mount Gassan — Mountain in Yamagata Prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-mount-haguro",
+      "name": "Mount Haguro",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.7008,
+      "lng": 139.9825,
+      "condition": "Mountain in Yamagata Prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Haguro",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Mount Haguro — Mountain in Yamagata Prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-mount-hayachine",
+      "name": "Mount Hayachine",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.558333,
+      "lng": 141.488889,
+      "condition": "Mountain in Iwate Prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Hayachine",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Mount Hayachine — Mountain in Iwate Prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-mount-iwaki",
+      "name": "Mount Iwaki",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.653333,
+      "lng": 140.306667,
+      "condition": "Stratovolcano in Aomori Prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Iwaki",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Mount Iwaki — Stratovolcano in Aomori Prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-mount-iwate",
+      "name": "Mount Iwate",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.8525,
+      "lng": 141.001111,
+      "condition": "Mountain in Iwate Prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Iwate",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Mount Iwate — Mountain in Iwate Prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-mount-nasu",
+      "name": "Mount Nasu",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.15,
+      "lng": 139.95,
+      "condition": "Group of complex volcanoes in Tochigi and Fukushima prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Nasu",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Mount Nasu — Group of complex volcanoes in Tochigi and Fukushima prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-mount-osore",
+      "name": "Mount Osore",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 41.279,
+      "lng": 141.12,
+      "condition": "Mountain in Aomori Prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Osore",
+      "notability": 52,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Mount Osore — Mountain in Aomori Prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-mount-za",
+      "name": "Mount Zaō",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.141,
+      "lng": 140.443,
+      "condition": "Mountain in Miyagi Prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Zaō",
+      "notability": 49,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Mount Zaō — Mountain in Miyagi Prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-seikan-tunnel",
+      "name": "Seikan Tunnel",
+      "built": 1985,
+      "yearDisplay": "1985",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 41.3157,
+      "lng": 140.3351,
+      "location": "Tohoku, Northern Japan",
+      "condition": "Undersea railway tunnel in Japan connecting Hokkaido and Honshu",
+      "summary": "Seikan Tunnel — Undersea railway tunnel in Japan connecting Hokkaido and Honshu.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Seikan_Tunnel",
+      "notability": 98
+    },
+    {
+      "id": "tohoku-fukushima-azuma-baseball-stadium",
+      "name": "Fukushima Azuma Baseball Stadium",
+      "built": 1986,
+      "yearDisplay": "1986",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 37.721442,
+      "lng": 140.363474,
+      "condition": "Baseball venue in Fukushima City, Fukushima Prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fukushima_Azuma_Baseball_Stadium",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Fukushima Azuma Baseball Stadium — Baseball venue in Fukushima City, Fukushima Prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-sendai-daikannon",
+      "name": "Sendai Daikannon",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 38.3005,
+      "lng": 140.8237,
+      "condition": "Large statue in Sendai, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sendai_Daikannon",
+      "notability": 60,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Sendai Daikannon — Large statue in Sendai, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-yurtec-stadium-sendai",
+      "name": "Yurtec Stadium Sendai",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 38.319167,
+      "lng": 140.881944,
+      "condition": "Building in Izumi-ku, Miyagi Prefecture, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yurtec_Stadium_Sendai",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Yurtec Stadium Sendai — Building in Izumi-ku, Miyagi Prefecture, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-q-a-stadium-miyagi",
+      "name": "Q&A Stadium Miyagi",
+      "built": 2000,
+      "yearDisplay": "2000",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 38.335392,
+      "lng": 140.950419,
+      "condition": "Multi-purpose stadium in Rifu, Miyagi, Tohoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Miyagi_Stadium",
+      "notability": 57,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Miyagi Stadium",
+      "location": "Tohoku, Northern Japan",
+      "summary": "Q&A Stadium Miyagi — Multi-purpose stadium in Rifu, Miyagi, Tohoku, Japan."
+    },
+    {
+      "id": "tohoku-oze-national-park",
+      "name": "Oze National Park",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.927222,
+      "lng": 139.316111,
+      "condition": "National park of Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oze_National_Park",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Oze National Park — National park of Japan."
+    },
+    {
+      "id": "tohoku-sanriku-fukko-national-park",
+      "name": "Sanriku Fukko National Park",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.071944,
+      "lng": 141.716944,
+      "condition": "National park in the Tohoku region in Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanriku_Fukkō_National_Park",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tohoku, Northern Japan",
+      "summary": "Sanriku Fukko National Park — National park in the Tohoku region in Japan."
+    }
+  ]
+}

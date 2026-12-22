@@ -1,0 +1,105 @@
+{
+  "slug": "bengkulu",
+  "name": "Bengkulu",
+  "nation": "Sumatra",
+  "tagline": "Sumatra · 4 Notable Landmarks",
+  "bbox": [
+    101.0266,
+    -5.4993,
+    103.7653,
+    -2.2362
+  ],
+  "camera": {
+    "center": [
+      102.3959,
+      -3.5764
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "bengkulu-fort-marlborough",
+      "name": "Fort Marlborough",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": -3.78748,
+      "lng": 102.25099,
+      "condition": "Fort in Bengkulu, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Marlborough",
+      "notability": 33,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Bengkulu, Sumatra",
+      "summary": "Fort Marlborough — Fort in Bengkulu, Indonesia."
+    },
+    {
+      "id": "bengkulu-tropical-rainforest-heritage-of-sumatra",
+      "name": "Tropical Rainforest Heritage of Sumatra",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": -2.5,
+      "lng": 101.5,
+      "location": "Bengkulu, Sumatra",
+      "condition": "UNESCO World Heritage Site · Three Indonesian national parks on the island of Sumatra in Bengkulu",
+      "summary": "Tropical Rainforest Heritage of Sumatra — UNESCO World Heritage Site · Three Indonesian national parks on the island of Sumatra in Bengkulu.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tropical_Rainforest_Heritage_of_Sumatra",
+      "notability": 105
+    },
+    {
+      "id": "bengkulu-mount-kaba",
+      "name": "Mount Kaba",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -3.52,
+      "lng": 102.62,
+      "condition": "Volcano in Bengkulu, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Kaba",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bengkulu, Sumatra",
+      "summary": "Mount Kaba — Volcano in Bengkulu, Indonesia."
+    },
+    {
+      "id": "bengkulu-kerinci-seblat-national-park",
+      "name": "Kerinci Seblat National Park",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -2.416667,
+      "lng": 101.483333,
+      "location": "Bengkulu, Sumatra",
+      "condition": "National park in Bengkulu",
+      "summary": "Kerinci Seblat National Park — National park in Bengkulu.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kerinci_Seblat_National_Park",
+      "notability": 58
+    }
+  ]
+}

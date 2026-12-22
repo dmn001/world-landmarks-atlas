@@ -1,0 +1,378 @@
+{
+  "slug": "santa-catarina",
+  "name": "Santa Catarina",
+  "nation": "South Brazil",
+  "tagline": "South Brazil · 18 Notable Landmarks",
+  "bbox": [
+    -53.842,
+    -29.3554,
+    -48.3773,
+    -25.9715
+  ],
+  "camera": {
+    "center": [
+      -51.1591,
+      -27.6634
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "santa-catarina-senna-tower",
+      "name": "Senna Tower",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": -27.004778,
+      "lng": -48.616833,
+      "condition": "Planned skyscraper in Balneário Camboriú, Santa Catarina, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Senna_Tower",
+      "notability": 42,
+      "themes": [],
+      "location": "Santa Catarina, South Brazil",
+      "summary": "Senna Tower — Planned skyscraper in Balneário Camboriú, Santa Catarina, Brazil."
+    },
+    {
+      "id": "santa-catarina-yachthouse-by-pininfarina",
+      "name": "Yachthouse by Pininfarina",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -27.00751,
+      "lng": -48.607114,
+      "condition": "Residential in Balneário Camboriú, Santa Catarina, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yachthouse_Residence_Club",
+      "notability": 36,
+      "themes": [],
+      "aliases": "Yachthouse Residence Club",
+      "location": "Santa Catarina, South Brazil",
+      "summary": "Yachthouse by Pininfarina — Residential in Balneário Camboriú, Santa Catarina, Brazil."
+    },
+    {
+      "id": "santa-catarina-hercilio-luz-bridge",
+      "name": "Hercilio Luz Bridge",
+      "built": 1926,
+      "yearDisplay": "1926",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": -27.593889,
+      "lng": -48.566111,
+      "condition": "Oldest bridge between the island of Florianópolis and the Brazilian mainland in Santa Catarina, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hercílio_Luz_Bridge",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Santa Catarina, South Brazil",
+      "summary": "Hercilio Luz Bridge — Oldest bridge between the island of Florianópolis and the Brazilian mainland in Santa Catarina, Brazil."
+    },
+    {
+      "id": "santa-catarina-est-dio-orlando-scarpelli",
+      "name": "Estádio Orlando Scarpelli",
+      "built": 1948,
+      "yearDisplay": "1948",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -27.585556,
+      "lng": -48.586667,
+      "condition": "Football stadium in Florianópolis, Santa Catarina, Brasil, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estádio_Orlando_Scarpelli",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Santa Catarina, South Brazil",
+      "summary": "Estádio Orlando Scarpelli — Football stadium in Florianópolis, Santa Catarina, Brasil, Brazil."
+    },
+    {
+      "id": "santa-catarina-jurer",
+      "name": "Jurerê",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -27.43714,
+      "lng": -48.49872,
+      "condition": "Neighborhood in Florianópolis, Santa Catarina, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jurerê",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Santa Catarina, South Brazil",
+      "summary": "Jurerê — Neighborhood in Florianópolis, Santa Catarina, Brazil."
+    },
+    {
+      "id": "santa-catarina-mole-beach",
+      "name": "Mole Beach",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -27.60251,
+      "lng": -48.4328,
+      "condition": "Beach in Santa Catarina, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mole_Beach",
+      "notability": 30,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Santa Catarina, South Brazil",
+      "summary": "Mole Beach — Beach in Santa Catarina, Brazil."
+    },
+    {
+      "id": "santa-catarina-morro-da-igreja",
+      "name": "Morro da Igreja",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -28.125,
+      "lng": -49.474444,
+      "condition": "Mountain in Santa Catarina, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Morro_da_Igreja",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Santa Catarina, South Brazil",
+      "summary": "Morro da Igreja — Mountain in Santa Catarina, Brazil."
+    },
+    {
+      "id": "santa-catarina-est-dio-heriberto-h-lse",
+      "name": "Estádio Heriberto Hülse",
+      "built": 1955,
+      "yearDisplay": "1955",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -28.684167,
+      "lng": -49.3675,
+      "condition": "Football stadium in Santa Catarina, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estádio_Heriberto_Hülse",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Santa Catarina, South Brazil",
+      "summary": "Estádio Heriberto Hülse — Football stadium in Santa Catarina, Brazil."
+    },
+    {
+      "id": "santa-catarina-aparados-da-serra-national-park",
+      "name": "Aparados da Serra National Park",
+      "built": 1959,
+      "yearDisplay": "1959",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -29.19173,
+      "lng": -50.09766,
+      "location": "Santa Catarina, South Brazil",
+      "condition": "National park of Brazil",
+      "summary": "Aparados da Serra National Park — National park of Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aparados_da_Serra_National_Park",
+      "notability": 48
+    },
+    {
+      "id": "santa-catarina-s-o-joaquim-national-park",
+      "name": "São Joaquim National Park",
+      "built": 1961,
+      "yearDisplay": "1961",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -28.1798,
+      "lng": -49.5193,
+      "condition": "National park of Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/São_Joaquim_National_Park",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Santa Catarina, South Brazil",
+      "summary": "São Joaquim National Park — National park of Brazil."
+    },
+    {
+      "id": "santa-catarina-arena-cond",
+      "name": "Arena Condá",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -27.1041,
+      "lng": -52.607,
+      "condition": "Soccer stadium in Santa Catarina, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_Condá",
+      "notability": 42,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Santa Catarina, South Brazil",
+      "summary": "Arena Condá — Soccer stadium in Santa Catarina, Brazil."
+    },
+    {
+      "id": "santa-catarina-est-dio-da-ressacada",
+      "name": "Estádio da Ressacada",
+      "built": 1983,
+      "yearDisplay": "1983",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -27.666389,
+      "lng": -48.531667,
+      "condition": "Football stadium in Santa Catarina, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estádio_da_Ressacada",
+      "notability": 33,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Santa Catarina, South Brazil",
+      "summary": "Estádio da Ressacada — Football stadium in Santa Catarina, Brazil."
+    },
+    {
+      "id": "santa-catarina-beto-carrero-world",
+      "name": "Beto Carrero World",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -26.801725,
+      "lng": -48.61389,
+      "condition": "Amusement park in Santa Catarina, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beto_Carrero_World",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Santa Catarina, South Brazil",
+      "summary": "Beto Carrero World — Amusement park in Santa Catarina, Brazil."
+    },
+    {
+      "id": "santa-catarina-serra-geral-national-park",
+      "name": "Serra Geral National Park",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -29.13417,
+      "lng": -49.99466,
+      "condition": "National park in Santa Catarina, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Serra_Geral_National_Park",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Santa Catarina, South Brazil",
+      "summary": "Serra Geral National Park — National park in Santa Catarina, Brazil."
+    },
+    {
+      "id": "santa-catarina-cristo-luz",
+      "name": "Cristo Luz",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": -26.985833,
+      "lng": -48.648889,
+      "condition": "Monument in Balneário Camboriú, Santa Catarina, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cristo_Luz",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Santa Catarina, South Brazil",
+      "summary": "Cristo Luz — Monument in Balneário Camboriú, Santa Catarina, Brazil."
+    },
+    {
+      "id": "santa-catarina-serra-do-itaja-national-park",
+      "name": "Serra do Itajaí National Park",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -27.1,
+      "lng": -49.183333,
+      "condition": "National park of Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Serra_do_Itajaí_National_Park",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Santa Catarina, South Brazil",
+      "summary": "Serra do Itajaí National Park — National park of Brazil."
+    },
+    {
+      "id": "santa-catarina-arauc-rias-national-park",
+      "name": "Araucárias National Park",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -26.764722,
+      "lng": -51.9675,
+      "condition": "Brasilian national park in Santa Catarina, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Araucárias_National_Park",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Santa Catarina, South Brazil",
+      "summary": "Araucárias National Park — Brasilian national park in Santa Catarina, Brazil."
+    },
+    {
+      "id": "santa-catarina-one-tower",
+      "name": "One Tower",
+      "built": 2022,
+      "yearDisplay": "2022",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": -27.006254,
+      "lng": -48.612355,
+      "condition": "Skyscraper in brasil in Santa Catarina, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/One_Tower_(Balneário_Camboriú)",
+      "notability": 31,
+      "themes": [],
+      "location": "Santa Catarina, South Brazil",
+      "summary": "One Tower — Skyscraper in brasil in Santa Catarina, Brazil."
+    }
+  ]
+}

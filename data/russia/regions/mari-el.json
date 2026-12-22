@@ -1,0 +1,84 @@
+{
+  "slug": "mari-el",
+  "name": "Mari El",
+  "nation": "Volga",
+  "tagline": "Volga · 3 Notable Landmarks",
+  "bbox": [
+    45.6287,
+    55.8282,
+    50.1976,
+    57.3301
+  ],
+  "camera": {
+    "center": [
+      47.9132,
+      56.5791
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "mari-el-cheboksary-reservoir",
+      "name": "Cheboksary Reservoir",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 56.3,
+      "lng": 46.716667,
+      "condition": "Reservoir on Volga, Mari El, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cheboksary_Reservoir",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Mari El, Volga",
+      "summary": "Cheboksary Reservoir — Reservoir on Volga, Mari El, Russia."
+    },
+    {
+      "id": "mari-el-mari-state-university",
+      "name": "Mari State University",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 56.6315,
+      "lng": 47.8892,
+      "condition": "Russian university in Mari El, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mari_State_University",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Mari El, Volga",
+      "summary": "Mari State University — Russian university in Mari El, Russia."
+    },
+    {
+      "id": "mari-el-mariy-chodra-national-park",
+      "name": "Mariy Chodra National Park",
+      "built": 1985,
+      "yearDisplay": "1985",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 56.15,
+      "lng": 48.366667,
+      "condition": "National park of Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mari_Forest",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Mari Forest",
+      "location": "Mari El, Volga",
+      "summary": "Mariy Chodra National Park — National park of Russia."
+    }
+  ]
+}

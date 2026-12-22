@@ -1,0 +1,144 @@
+{
+  "slug": "gilan",
+  "name": "Gilan",
+  "nation": "Northern Iran",
+  "tagline": "Northern Iran · 6 Notable Landmarks",
+  "bbox": [
+    48.4561,
+    36.562,
+    50.5763,
+    38.4448
+  ],
+  "camera": {
+    "center": [
+      49.5162,
+      37.5034
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "gilan-darband-cave",
+      "name": "Darband Cave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.83495,
+      "lng": 49.65464,
+      "condition": "Lower Paleolithic site in the Gilan Province in northern Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Darband_Cave",
+      "notability": 30,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "location": "Gilan, Northern Iran",
+      "summary": "Darband Cave — Lower Paleolithic site in the Gilan Province in northern Iran."
+    },
+    {
+      "id": "gilan-marlik",
+      "name": "Marlik",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.830556,
+      "lng": 49.459167,
+      "condition": "Archaeological site in Gilan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Marlik",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gilan, Northern Iran",
+      "summary": "Marlik — Archaeological site in Gilan, Iran."
+    },
+    {
+      "id": "gilan-masuleh",
+      "name": "Masuleh",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 37.155,
+      "lng": 48.989722,
+      "location": "Gilan, Northern Iran",
+      "condition": "City in Gilan Province, Iran",
+      "summary": "Masuleh — City in Gilan Province, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Masuleh",
+      "notability": 67
+    },
+    {
+      "id": "gilan-rudkhan-castle",
+      "name": "Rudkhan Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 37.064444,
+      "lng": 49.239722,
+      "location": "Gilan, Northern Iran",
+      "condition": "Castle in Fuman County, Iranian national heritage site in Gilan",
+      "summary": "Rudkhan Castle — Castle in Fuman County, Iranian national heritage site in Gilan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rudkhan_Castle",
+      "notability": 48
+    },
+    {
+      "id": "gilan-laton-waterfall",
+      "name": "Laton Waterfall",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.321178,
+      "lng": 48.728661,
+      "condition": "Waterfall in Astara, Gilan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Laton_Waterfall",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Gilan, Northern Iran",
+      "summary": "Laton Waterfall — Waterfall in Astara, Gilan, Iran."
+    },
+    {
+      "id": "gilan-neor-lake",
+      "name": "Neor Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.997778,
+      "lng": 48.564722,
+      "condition": "Lake in Gilan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Neor_Lake",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Gilan, Northern Iran",
+      "summary": "Neor Lake — Lake in Gilan, Iran."
+    }
+  ]
+}

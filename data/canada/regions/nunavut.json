@@ -1,0 +1,721 @@
+{
+  "slug": "nunavut",
+  "name": "Nunavut",
+  "nation": "Northern Canada",
+  "tagline": "Northern Canada · 35 Notable Landmarks",
+  "bbox": [
+    -120.6808,
+    51.9186,
+    -61.0855,
+    83.1165
+  ],
+  "camera": {
+    "center": [
+      -100.9569,
+      66.0011
+    ],
+    "zoom": 4.8,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "nunavut-baffinland-iron-mine",
+      "name": "Baffinland Iron Mine",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 71.3233,
+      "lng": -79.2106,
+      "condition": "Iron ore mine on Baffin Island, Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mary_River_Mine",
+      "notability": 31,
+      "themes": [],
+      "aliases": "Mary River Mine",
+      "location": "Nunavut, Northern Canada",
+      "summary": "Baffinland Iron Mine — Iron ore mine on Baffin Island, Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-beechey-island",
+      "name": "Beechey Island",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 74.716667,
+      "lng": -91.85,
+      "condition": "Island and Franklin archaeological site in Nunavut, in the Canadian High Arctic, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beechey_Island",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Beechey Island — Island and Franklin archaeological site in Nunavut, in the Canadian High Arctic, Canada."
+    },
+    {
+      "id": "nunavut-igloolik-island",
+      "name": "Igloolik Island",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 69.383333,
+      "lng": -81.666667,
+      "condition": "Island in Qikiqtaaluk Region, Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Igloolik_Island",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Igloolik Island — Island in Qikiqtaaluk Region, Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-inuksuk-point",
+      "name": "Inuksuk Point",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 64.5719,
+      "lng": -78.1713,
+      "condition": "Historic site in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Inuksuk_Point",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Inuksuk Point — Historic site in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-tanfield-valley",
+      "name": "Tanfield Valley",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 62.653889,
+      "lng": -69.569722,
+      "condition": "Archaeological site in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tanfield_Valley",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Tanfield Valley — Archaeological site in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-fort-conger",
+      "name": "Fort Conger",
+      "built": 1881,
+      "yearDisplay": "1881",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 81.716667,
+      "lng": -64.716667,
+      "condition": "Building in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Conger",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Fort Conger — Building in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-aberdeen-lake",
+      "name": "Aberdeen Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 64.566667,
+      "lng": -98.95,
+      "condition": "Lake in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aberdeen_Lake_(Nunavut)",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Aberdeen Lake — Lake in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-amadjuak-lake",
+      "name": "Amadjuak Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 64.983333,
+      "lng": -71.183333,
+      "condition": "Large lake in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amadjuak_Lake",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Amadjuak Lake — Large lake in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-angikuni-lake",
+      "name": "Angikuni Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 62.333333,
+      "lng": -100.0,
+      "condition": "Lake in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Angikuni_Lake",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Angikuni Lake — Lake in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-baker-lake",
+      "name": "Baker Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 64.166667,
+      "lng": -95.5,
+      "condition": "Lake in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baker_Lake_(Nunavut)",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Baker Lake — Lake in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-barbeau-peak",
+      "name": "Barbeau Peak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 81.914722,
+      "lng": -75.009167,
+      "location": "Nunavut, Northern Canada",
+      "condition": "Mountain in Nunavut, Canada",
+      "summary": "Barbeau Peak — Mountain in Nunavut, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Barbeau_Peak",
+      "notability": 59
+    },
+    {
+      "id": "nunavut-barnes-ice-cap",
+      "name": "Barnes Ice Cap",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 70.0,
+      "lng": -73.5,
+      "condition": "Ice cap in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Barnes_Ice_Cap",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Barnes Ice Cap — Ice cap in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-cape-chidley",
+      "name": "Cape Chidley",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 60.377778,
+      "lng": -64.433889,
+      "condition": "Peninsula in Newfoundland and Labrador and Nunavut in Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Chidley",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Cape Chidley — Peninsula in Newfoundland and Labrador and Nunavut in Canada."
+    },
+    {
+      "id": "nunavut-cape-columbia",
+      "name": "Cape Columbia",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 83.1114,
+      "lng": -69.9583,
+      "condition": "Peninsula in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Columbia",
+      "notability": 52,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Cape Columbia — Peninsula in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-cape-sheridan",
+      "name": "Cape Sheridan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 82.4722,
+      "lng": -61.5126,
+      "condition": "Peninsula in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Sheridan",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Cape Sheridan — Peninsula in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-contwoyto-lake",
+      "name": "Contwoyto Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 65.6,
+      "lng": -110.616667,
+      "condition": "Lake in the Northwest Territories and in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Contwoyto_Lake",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Contwoyto Lake — Lake in the Northwest Territories and in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-dubawnt-lake",
+      "name": "Dubawnt Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 63.1,
+      "lng": -101.533333,
+      "condition": "Large glacial lake in Nunavut and the Northwest Territories in Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dubawnt_Lake",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Dubawnt Lake — Large glacial lake in Nunavut and the Northwest Territories in Canada."
+    },
+    {
+      "id": "nunavut-ennadai-lake",
+      "name": "Ennadai Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 60.966667,
+      "lng": -101.333056,
+      "condition": "Lake in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ennadai_Lake",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Ennadai Lake — Lake in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-haughton-impact-crater",
+      "name": "Haughton impact crater",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 75.3833,
+      "lng": -89.6667,
+      "condition": "Impact crater in northern Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Haughton_impact_crater",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Haughton impact crater — Impact crater in northern Canada."
+    },
+    {
+      "id": "nunavut-lake-hazen",
+      "name": "Lake Hazen",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 81.797222,
+      "lng": -71.016667,
+      "condition": "Lake on Ellesmere Island, Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Hazen",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Lake Hazen — Lake on Ellesmere Island, Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-mount-asgard",
+      "name": "Mount Asgard",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 66.672222,
+      "lng": -65.274444,
+      "condition": "Mountain in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Asgard",
+      "notability": 56,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Mount Asgard — Mountain in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-mount-odin",
+      "name": "Mount Odin",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 66.55,
+      "lng": -65.433333,
+      "condition": "Mountain in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Odin",
+      "notability": 53,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Mount Odin — Mountain in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-murchison-promontory",
+      "name": "Murchison Promontory",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 72.0,
+      "lng": -94.56,
+      "condition": "Peninsula in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Murchison_Promontory",
+      "notability": 47,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Murchison Promontory — Peninsula in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-nettilling-lake",
+      "name": "Nettilling Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 66.483333,
+      "lng": -70.333333,
+      "location": "Nunavut, Northern Canada",
+      "condition": "Freshwater lake on Baffin Island in Nunavut, Canada",
+      "summary": "Nettilling Lake — Freshwater lake on Baffin Island in Nunavut, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nettilling_Lake",
+      "notability": 65
+    },
+    {
+      "id": "nunavut-outlook-peak",
+      "name": "Outlook Peak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 79.74,
+      "lng": -91.4,
+      "condition": "Mountain in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Outlook_Peak",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Outlook Peak — Mountain in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-penny-ice-cap",
+      "name": "Penny Ice Cap",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 67.25,
+      "lng": -66.0,
+      "condition": "Ice cap in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Penny_Ice_Cap",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Penny Ice Cap — Ice cap in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-tanquary-fiord",
+      "name": "Tanquary Fiord",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 81.015343,
+      "lng": -79.018982,
+      "condition": "Fjord in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tanquary_Fiord",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Tanquary Fiord — Fjord in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-thor-peak",
+      "name": "Thor Peak",
+      "aliases": "Mount Thor",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 66.5333,
+      "lng": -65.3167,
+      "location": "Nunavut, Northern Canada",
+      "condition": "Mountain in Nunavut, Canada",
+      "summary": "Thor Peak — Mountain in Nunavut, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Thor",
+      "notability": 64
+    },
+    {
+      "id": "nunavut-yathkyed-lake",
+      "name": "Yathkyed Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 62.666667,
+      "lng": -97.966667,
+      "condition": "Lake in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yathkyed_Lake",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Yathkyed Lake — Lake in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-auyuittuq-national-park",
+      "name": "Auyuittuq National Park",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 67.5,
+      "lng": -66.0,
+      "location": "Nunavut, Northern Canada",
+      "condition": "National park located on Baffin Island, Nunavut, Canada",
+      "summary": "Auyuittuq National Park — National park located on Baffin Island, Nunavut, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Auyuittuq_National_Park",
+      "notability": 57
+    },
+    {
+      "id": "nunavut-quttinirpaaq-national-park",
+      "name": "Quttinirpaaq National Park",
+      "built": 1988,
+      "yearDisplay": "1988",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 82.216667,
+      "lng": -72.216667,
+      "location": "Nunavut, Northern Canada",
+      "condition": "Northernmost national park in Nunavut, Canada",
+      "summary": "Quttinirpaaq National Park — Northernmost national park in Nunavut, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Quttinirpaaq_National_Park",
+      "notability": 66
+    },
+    {
+      "id": "nunavut-sirmilik-national-park",
+      "name": "Sirmilik National Park",
+      "built": 2001,
+      "yearDisplay": "2001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 72.833333,
+      "lng": -80.583333,
+      "condition": "National park in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sirmilik_National_Park",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Sirmilik National Park — National park in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-st-jude-s-cathedral",
+      "name": "St. Jude's Cathedral",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 63.7475,
+      "lng": -68.516667,
+      "condition": "Church building in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Jude's_Cathedral_(Iqaluit)",
+      "notability": 36,
+      "themes": [],
+      "location": "Nunavut, Northern Canada",
+      "summary": "St. Jude's Cathedral — Church building in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-ukkusiksalik-national-park",
+      "name": "Ukkusiksalik National Park",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 65.498611,
+      "lng": -87.895278,
+      "condition": "National park in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ukkusiksalik_National_Park",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Ukkusiksalik National Park — National park in Nunavut, Canada."
+    },
+    {
+      "id": "nunavut-qausuittuq-national-park",
+      "name": "Qausuittuq National Park",
+      "built": 2015,
+      "yearDisplay": "2015",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 76.124167,
+      "lng": -101.031111,
+      "condition": "National park in Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qausuittuq_National_Park",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nunavut, Northern Canada",
+      "summary": "Qausuittuq National Park — National park in Nunavut, Canada."
+    }
+  ]
+}

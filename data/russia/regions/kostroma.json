@@ -1,0 +1,64 @@
+{
+  "slug": "kostroma",
+  "name": "Kostroma",
+  "nation": "Central Russia",
+  "tagline": "Central Russia · 2 Notable Landmarks",
+  "bbox": [
+    40.3852,
+    57.2763,
+    47.6044,
+    59.6325
+  ],
+  "camera": {
+    "center": [
+      43.9948,
+      58.4544
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "kostroma-ipatiev-monastery",
+      "name": "Ipatiev Monastery",
+      "built": 1301,
+      "yearDisplay": "1301",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 57.777222,
+      "lng": 40.894167,
+      "condition": "Monastery in Kostroma, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ipatiev_Monastery",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kostroma, Central Russia",
+      "summary": "Ipatiev Monastery — Monastery in Kostroma, Russia."
+    },
+    {
+      "id": "kostroma-lake-galichskoe",
+      "name": "Lake Galichskoe",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 58.4065,
+      "lng": 42.2985,
+      "condition": "Lake in Kostroma Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Galichskoye",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Galichskoye",
+      "location": "Kostroma, Central Russia",
+      "summary": "Lake Galichskoe — Lake in Kostroma Oblast, Russia."
+    }
+  ]
+}

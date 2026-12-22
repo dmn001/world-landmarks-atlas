@@ -1,0 +1,61 @@
+{
+  "slug": "riau-islands",
+  "name": "Riau Islands",
+  "nation": "Sumatra",
+  "tagline": "Sumatra · 2 Notable Landmarks",
+  "bbox": [
+    103.3148,
+    -0.6617,
+    109.1139,
+    4.7724
+  ],
+  "camera": {
+    "center": [
+      108.1955,
+      3.9465
+    ],
+    "zoom": 9.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "riau-islands-barelang-bridge",
+      "name": "Barelang Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 0.981996,
+      "lng": 104.041262,
+      "condition": "Chain of 6 bridges in the Riau Islands, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Barelang_Bridge",
+      "notability": 33,
+      "themes": [],
+      "location": "Riau Islands, Sumatra",
+      "summary": "Barelang Bridge — Chain of 6 bridges in the Riau Islands, Indonesia."
+    },
+    {
+      "id": "riau-islands-horsburgh-lighthouse",
+      "name": "Horsburgh Lighthouse",
+      "built": 1851,
+      "yearDisplay": "1851",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 1.330283,
+      "lng": 104.4074,
+      "condition": "Lighthouse in Singapore, Riau Islands",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Horsburgh_Lighthouse",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Riau Islands, Sumatra",
+      "summary": "Horsburgh Lighthouse — Lighthouse in Singapore, Riau Islands."
+    }
+  ]
+}

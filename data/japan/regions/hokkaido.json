@@ -1,0 +1,1026 @@
+{
+  "slug": "hokkaido",
+  "name": "Hokkaido",
+  "nation": "Northern Japan",
+  "tagline": "Northern Japan · 50 Notable Landmarks",
+  "bbox": [
+    139.3364,
+    41.4011,
+    145.825,
+    45.5204
+  ],
+  "camera": {
+    "center": [
+      142.7963,
+      43.4608
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "hokkaido-matsumae-castle",
+      "name": "Matsumae Castle",
+      "built": 1606,
+      "yearDisplay": "1606",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 41.429833,
+      "lng": 140.108389,
+      "condition": "Japanese castle in Matsumae, Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Matsumae_Castle",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Matsumae Castle — Japanese castle in Matsumae, Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-abashiri-prison",
+      "name": "Abashiri Prison",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 44.016583,
+      "lng": 144.231056,
+      "condition": "Japanese prison in Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abashiri_Prison",
+      "notability": 49,
+      "themes": [],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Abashiri Prison — Japanese prison in Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-es-con-field-hokkaido",
+      "name": "Es Con Field Hokkaido",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 42.991791,
+      "lng": 141.550204,
+      "condition": "Baseball stadium in Kitahiroshima, Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Es_Con_Field_Hokkaido",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Es Con Field Hokkaido — Baseball stadium in Kitahiroshima, Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-hill-of-the-buddha",
+      "name": "Hill of the Buddha",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 42.92056,
+      "lng": 141.36275,
+      "condition": "Buddhist shrine in Sapporo, Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hill_of_the_Buddha",
+      "notability": 33,
+      "themes": [],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Hill of the Buddha — Buddhist shrine in Sapporo, Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-japanese-battleship-kaiy-maru",
+      "name": "Japanese battleship Kaiyō Maru",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.865814,
+      "lng": 140.117193,
+      "condition": "Japanese warship, 1865–1868 in Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Japanese_frigate_Kaiyō_Maru",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Japanese frigate Kaiyō Maru",
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Japanese battleship Kaiyō Maru — Japanese warship, 1865–1868 in Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-sapporo-tv-tower",
+      "name": "Sapporo TV Tower",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 43.061111,
+      "lng": 141.356389,
+      "condition": "TV tower in Sapporo, Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sapporo_TV_Tower",
+      "notability": 46,
+      "themes": [],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Sapporo TV Tower — TV tower in Sapporo, Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-shiretoko-peninsula",
+      "name": "Shiretoko Peninsula",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 44.05,
+      "lng": 145.1,
+      "location": "Hokkaido, Northern Japan",
+      "condition": "UNESCO World Heritage Site · Peninsula in Hokkaido, Japan",
+      "summary": "Shiretoko Peninsula — UNESCO World Heritage Site · Peninsula in Hokkaido, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shiretoko_Peninsula",
+      "notability": 82
+    },
+    {
+      "id": "hokkaido-hakodate-orthodox-church",
+      "name": "Hakodate Orthodox Church",
+      "built": 1860,
+      "yearDisplay": "1860",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 41.762778,
+      "lng": 140.712222,
+      "condition": "Building in Hakodate, Hokkaido Prefecture, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Resurrection_Orthodox_Church_of_Hakodate",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Holy Resurrection Orthodox Church of Hakodate",
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Hakodate Orthodox Church — Building in Hakodate, Hokkaido Prefecture, Japan."
+    },
+    {
+      "id": "hokkaido-gory-kaku",
+      "name": "Goryōkaku",
+      "built": 1866,
+      "yearDisplay": "1866",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 41.796944,
+      "lng": 140.756944,
+      "condition": "Fortress in Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Goryōkaku",
+      "notability": 63,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Goryōkaku — Fortress in Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-hokkaid-jing",
+      "name": "Hokkaidō Jingū",
+      "built": 1869,
+      "yearDisplay": "1869",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.054235,
+      "lng": 141.307705,
+      "condition": "Shinto shrine in Chūō-ku, Sapporo, Hokkaidō, Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hokkaidō_Shrine",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Hokkaidō Shrine",
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Hokkaidō Jingū — Shinto shrine in Chūō-ku, Sapporo, Hokkaidō, Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-odori-park",
+      "name": "Odori Park",
+      "built": 1869,
+      "yearDisplay": "1869",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.059722,
+      "lng": 141.346389,
+      "condition": "Park in Sapporo, Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Odori_Park",
+      "notability": 49,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Odori Park — Park in Sapporo, Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-sapporo-clock-tower",
+      "name": "Sapporo Clock Tower",
+      "built": 1878,
+      "yearDisplay": "1878",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 43.062602,
+      "lng": 141.353681,
+      "condition": "Building in Chuo-ku, Hokkaido Prefecture, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sapporo_Clock_Tower",
+      "notability": 42,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Sapporo Clock Tower — Building in Chuo-ku, Hokkaido Prefecture, Japan."
+    },
+    {
+      "id": "hokkaido-akan-mashu-national-park",
+      "name": "Akan Mashu National Park",
+      "built": 1934,
+      "yearDisplay": "1934",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 43.516667,
+      "lng": 144.266667,
+      "condition": "National park of Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Akan_Mashu_National_Park",
+      "notability": 57,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Akan Mashu National Park — National park of Japan."
+    },
+    {
+      "id": "hokkaido-daisetsuzan-national-park",
+      "name": "Daisetsuzan National Park",
+      "built": 1934,
+      "yearDisplay": "1934",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 43.660278,
+      "lng": 142.858056,
+      "condition": "National park of Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Daisetsuzan_National_Park",
+      "notability": 56,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Daisetsuzan National Park — National park of Japan."
+    },
+    {
+      "id": "hokkaido-shikotsu-t-ya-national-park",
+      "name": "Shikotsu-Tōya National Park",
+      "built": 1949,
+      "yearDisplay": "1949",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.666667,
+      "lng": 141.0,
+      "condition": "National park of Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shikotsu-Tōya_National_Park",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Shikotsu-Tōya National Park — National park of Japan."
+    },
+    {
+      "id": "hokkaido-akan-volcanic-complex",
+      "name": "Akan Volcanic Complex",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.386389,
+      "lng": 144.008889,
+      "condition": "Mountain group in Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Akan_Volcanic_Complex",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Akan Volcanic Complex — Mountain group in Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-cape-nosappu",
+      "name": "Cape Nosappu",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.385319,
+      "lng": 145.817694,
+      "condition": "Cape in Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Nosappu",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Cape Nosappu — Cape in Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-cape-s-ya",
+      "name": "Cape Sōya",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.522769,
+      "lng": 141.936647,
+      "condition": "Cape in Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Sōya",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Cape Sōya — Cape in Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-daisetsuzan-volcanic-group",
+      "name": "Daisetsuzan Volcanic Group",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.65,
+      "lng": 142.85,
+      "condition": "Mountain range in Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Daisetsuzan_Volcanic_Group",
+      "notability": 54,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Daisetsuzan Volcanic Group — Mountain range in Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-hidakasanmyaku-erimo-tokachi-national-park",
+      "name": "Hidakasanmyaku-Erimo-Tokachi National Park",
+      "built": 1950,
+      "yearDisplay": "1950",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.388611,
+      "lng": 142.951667,
+      "condition": "National park in Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hidakasanmyaku-Erimo-Tokachi_National_Park",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Hidakasanmyaku-Erimo-Tokachi National Park — National park in Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-lake-abashiri",
+      "name": "Lake Abashiri",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.97167,
+      "lng": 144.175,
+      "condition": "Lake in Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Abashiri",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Lake Abashiri — Lake in Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-lake-akan",
+      "name": "Lake Akan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.451667,
+      "lng": 144.098611,
+      "condition": "Lake in Kushiro, Hokkaidō, Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Akan",
+      "notability": 53,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Lake Akan — Lake in Kushiro, Hokkaidō, Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-lake-kussharo",
+      "name": "Lake Kussharo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.616667,
+      "lng": 144.333333,
+      "condition": "Lake in Teshikaga, Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Kussharo",
+      "notability": 52,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Lake Kussharo — Lake in Teshikaga, Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-lake-kutcharo",
+      "name": "Lake Kutcharo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.133333,
+      "lng": 142.333333,
+      "condition": "Freshwater lake in Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Kutcharo",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Lake Kutcharo — Freshwater lake in Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-lake-kuttara",
+      "name": "Lake Kuttara",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.5,
+      "lng": 141.183333,
+      "condition": "Caldera lake on the island of Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Kuttara",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Lake Kuttara — Caldera lake on the island of Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-lake-mash",
+      "name": "Lake Mashū",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.583333,
+      "lng": 144.516667,
+      "condition": "Crater lake in Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Mashū",
+      "notability": 51,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Lake Mashū — Crater lake in Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-lake-saroma",
+      "name": "Lake Saroma",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.166667,
+      "lng": 143.716667,
+      "condition": "Lake in Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Saroma",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Lake Saroma — Lake in Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-lake-shikotsu",
+      "name": "Lake Shikotsu",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.75,
+      "lng": 141.333333,
+      "condition": "Lake in Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Shikotsu",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Lake Shikotsu — Lake in Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-lake-t-ya",
+      "name": "Lake Tōya",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.583333,
+      "lng": 140.85,
+      "condition": "Crater lake in Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Tōya",
+      "notability": 58,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Lake Tōya — Crater lake in Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-mount-e",
+      "name": "Mount E",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 41.804722,
+      "lng": 141.166111,
+      "condition": "Active stratovolcano on the island of Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_E",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Mount E — Active stratovolcano on the island of Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-mount-eniwa",
+      "name": "Mount Eniwa",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.793333,
+      "lng": 141.285556,
+      "condition": "Mountain in Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Eniwa",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Mount Eniwa — Mountain in Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-mount-hakodate",
+      "name": "Mount Hakodate",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 41.758889,
+      "lng": 140.704444,
+      "condition": "Mountain in Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Hakodate",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Mount Hakodate — Mountain in Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-mount-hokkaido-koma",
+      "name": "Mount Hokkaido Koma",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.063333,
+      "lng": 140.677222,
+      "condition": "Volcano in southern Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hokkaido_Koma-ga-take",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Hokkaido Koma-ga-take",
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Mount Hokkaido Koma — Volcano in southern Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-mount-io",
+      "name": "Mount Io",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.133333,
+      "lng": 145.161111,
+      "condition": "Mountain in Rausu and Shari, Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Iō_(Shiretoko)",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Mount Iō (Shiretoko)",
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Mount Io — Mountain in Rausu and Shari, Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-mount-poroshiri",
+      "name": "Mount Poroshiri",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.719444,
+      "lng": 142.682778,
+      "condition": "Mountain in Biratori and Niikappu, Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Poroshiri",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Mount Poroshiri — Mountain in Biratori and Niikappu, Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-mount-rausu",
+      "name": "Mount Rausu",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.075833,
+      "lng": 145.1225,
+      "condition": "Mountain in Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Rausu",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Mount Rausu — Mountain in Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-mount-rishiri",
+      "name": "Mount Rishiri",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.17865,
+      "lng": 141.241922,
+      "condition": "Mountain in Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Rishiri",
+      "notability": 48,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Mount Rishiri — Mountain in Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-mount-shari",
+      "name": "Mount Shari",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.765556,
+      "lng": 144.718056,
+      "condition": "Mountain in Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Shari",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Mount Shari — Mountain in Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-mount-tarumae",
+      "name": "Mount Tarumae",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.69,
+      "lng": 141.378056,
+      "condition": "Mountain in Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Tarumae",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Mount Tarumae — Mountain in Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-mount-tokachi",
+      "name": "Mount Tokachi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.417828,
+      "lng": 142.686217,
+      "condition": "Mountain in Biei, Kamifurano and Shintoku, Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Tokachi_(Daisetsuzan)",
+      "notability": 49,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Mount Tokachi — Mountain in Biei, Kamifurano and Shintoku, Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-mount-tomuraushi",
+      "name": "Mount Tomuraushi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.527222,
+      "lng": 142.848611,
+      "condition": "Volcano in the Daisetsu Mountains, Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Tomuraushi_(Daisetsuzan)",
+      "notability": 47,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Mount Tomuraushi — Volcano in the Daisetsu Mountains, Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-mount-y-tei",
+      "name": "Mount Yōtei",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 42.827222,
+      "lng": 140.806389,
+      "location": "Hokkaido, Northern Japan",
+      "condition": "Mountain in Hokkaido, Japan",
+      "summary": "Mount Yōtei — Mountain in Hokkaido, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Yōtei",
+      "notability": 65
+    },
+    {
+      "id": "hokkaido-shiretoko-national-park",
+      "name": "Shiretoko National Park",
+      "built": 1964,
+      "yearDisplay": "1964",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 44.161944,
+      "lng": 145.235556,
+      "location": "Hokkaido, Northern Japan",
+      "condition": "National park in Hokkaidō, Hokkaido, Japan",
+      "summary": "Shiretoko National Park — National park in Hokkaidō, Hokkaido, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shiretoko_National_Park",
+      "notability": 80
+    },
+    {
+      "id": "hokkaido-asahiyama-zoo",
+      "name": "Asahiyama Zoo",
+      "built": 1967,
+      "yearDisplay": "1967",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.768051,
+      "lng": 142.479782,
+      "condition": "Zoo in Asahikawa, Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Asahiyama_Zoo",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Asahiyama Zoo — Zoo in Asahikawa, Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-makomanai-open-stadium",
+      "name": "Makomanai Open Stadium",
+      "built": 1971,
+      "yearDisplay": "1971",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 42.996389,
+      "lng": 141.343056,
+      "condition": "Building in Minami-ku, Hokkaido Prefecture, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Makomanai_Open_Stadium",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Makomanai Open Stadium — Building in Minami-ku, Hokkaido Prefecture, Japan."
+    },
+    {
+      "id": "hokkaido-rishiri-rebun-sarobetsu-national-park",
+      "name": "Rishiri-Rebun-Sarobetsu National Park",
+      "built": 1974,
+      "yearDisplay": "1974",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.1939,
+      "lng": 141.258,
+      "condition": "National park of Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rishiri-Rebun-Sarobetsu_National_Park",
+      "notability": 48,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Rishiri-Rebun-Sarobetsu National Park — National park of Japan."
+    },
+    {
+      "id": "hokkaido-historical-village-of-hokkaido",
+      "name": "Historical Village of Hokkaido",
+      "built": 1983,
+      "yearDisplay": "1983",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.04605,
+      "lng": 141.49751,
+      "condition": "Museum in Sapporo, Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historical_Village_of_Hokkaido",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Historical Village of Hokkaido — Museum in Sapporo, Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-kushiro-shitsugen-national-park",
+      "name": "Kushiro-shitsugen National Park",
+      "built": 1987,
+      "yearDisplay": "1987",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.108,
+      "lng": 144.401,
+      "condition": "National park of Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kushiro-shitsugen_National_Park",
+      "notability": 54,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Kushiro-shitsugen National Park — National park of Japan."
+    },
+    {
+      "id": "hokkaido-dai-kannon-of-kita-no-miyako-park",
+      "name": "Dai Kannon of Kita no Miyako park",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.5281,
+      "lng": 142.198,
+      "condition": "Statue in Hokkaido, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dai_Kannon_of_Kita_no_Miyako_park",
+      "notability": 37,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Hokkaido, Northern Japan",
+      "summary": "Dai Kannon of Kita no Miyako park — Statue in Hokkaido, Japan."
+    },
+    {
+      "id": "hokkaido-sapporo-dome",
+      "name": "Sapporo Dome",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 43.015172,
+      "lng": 141.409767,
+      "location": "Hokkaido, Northern Japan",
+      "condition": "Multi-purpose stadium in Sapporo, Hokkaido, Japan",
+      "summary": "Sapporo Dome — Multi-purpose stadium in Sapporo, Hokkaido, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sapporo_Dome",
+      "notability": 70
+    }
+  ]
+}

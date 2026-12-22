@@ -1,0 +1,243 @@
+{
+  "slug": "north-sumatra",
+  "name": "North Sumatra",
+  "nation": "Sumatra",
+  "tagline": "Sumatra · 11 Notable Landmarks",
+  "bbox": [
+    97.0636,
+    -0.5866,
+    100.444,
+    4.2948
+  ],
+  "camera": {
+    "center": [
+      99.1108,
+      2.2737
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "north-sumatra-sri-mariamman-temple",
+      "name": "Sri Mariamman Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 3.583917,
+      "lng": 98.671,
+      "condition": "Hindu place of worship on Sumatra, North Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sri_Mariamman_Temple,_Medan",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Sri Mariamman Temple, Medan",
+      "location": "North Sumatra, Sumatra",
+      "summary": "Sri Mariamman Temple — Hindu place of worship on Sumatra, North Sumatra, Indonesia."
+    },
+    {
+      "id": "north-sumatra-maimun-palace",
+      "name": "Maimun Palace",
+      "built": 1898,
+      "yearDisplay": "1898",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 3.5752,
+      "lng": 98.68381,
+      "condition": "Museum in North Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maimun_Palace",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "North Sumatra, Sumatra",
+      "summary": "Maimun Palace — Museum in North Sumatra, Indonesia."
+    },
+    {
+      "id": "north-sumatra-tjong-a-fie-mansion",
+      "name": "Tjong A Fie Mansion",
+      "built": 1900,
+      "yearDisplay": "1900",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 3.58545,
+      "lng": 98.68033,
+      "condition": "Building in North Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tjong_A_Fie_Mansion",
+      "notability": 32,
+      "themes": [],
+      "location": "North Sumatra, Sumatra",
+      "summary": "Tjong A Fie Mansion — Building in North Sumatra, Indonesia."
+    },
+    {
+      "id": "north-sumatra-great-mosque-of-medan",
+      "name": "Great Mosque of Medan",
+      "built": 1909,
+      "yearDisplay": "1909",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 3.575111,
+      "lng": 98.687321,
+      "condition": "Mosque in North Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Mosque_of_Medan",
+      "notability": 36,
+      "themes": [],
+      "aliases": "Grand Mosque of Medan",
+      "location": "North Sumatra, Sumatra",
+      "summary": "Great Mosque of Medan — Mosque in North Sumatra, Indonesia."
+    },
+    {
+      "id": "north-sumatra-lake-toba",
+      "name": "Lake Toba",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 2.67,
+      "lng": 98.8875,
+      "location": "North Sumatra, Sumatra",
+      "condition": "Volcanic crater lake located in North Sumatra, Indonesia",
+      "summary": "Lake Toba — Volcanic crater lake located in North Sumatra, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Toba",
+      "notability": 118
+    },
+    {
+      "id": "north-sumatra-mount-sibayak",
+      "name": "Mount Sibayak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 3.239167,
+      "lng": 98.505556,
+      "location": "North Sumatra, Sumatra",
+      "condition": "Mountain in North Sumatra, Indonesia",
+      "summary": "Mount Sibayak — Mountain in North Sumatra, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Sibayak",
+      "notability": 48
+    },
+    {
+      "id": "north-sumatra-mount-sinabung",
+      "name": "Mount Sinabung",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 3.17,
+      "lng": 98.391944,
+      "location": "North Sumatra, Sumatra",
+      "condition": "Active volcano in North Sumatra, Indonesia",
+      "summary": "Mount Sinabung — Active volcano in North Sumatra, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Sinabung",
+      "notability": 79
+    },
+    {
+      "id": "north-sumatra-sarik-merapi",
+      "name": "Sarik Merapi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 0.686,
+      "lng": 99.539,
+      "condition": "Highly vegetated stratovolcano on Sumatra island, North Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sorikmarapi",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Sorikmarapi",
+      "location": "North Sumatra, Sumatra",
+      "summary": "Sarik Merapi — Highly vegetated stratovolcano on Sumatra island, North Sumatra, Indonesia."
+    },
+    {
+      "id": "north-sumatra-sipisopiso-waterfall",
+      "name": "Sipisopiso Waterfall",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 2.9162,
+      "lng": 98.5196,
+      "condition": "Waterfall in Sumatra, North Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sipisopiso",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "North Sumatra, Sumatra",
+      "summary": "Sipisopiso Waterfall — Waterfall in Sumatra, North Sumatra, Indonesia."
+    },
+    {
+      "id": "north-sumatra-batang-gadis-national-park",
+      "name": "Batang Gadis National Park",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 0.716667,
+      "lng": 99.5,
+      "condition": "National park in North Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Batang_Gadis_National_Park",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "North Sumatra, Sumatra",
+      "summary": "Batang Gadis National Park — National park in North Sumatra, Indonesia."
+    },
+    {
+      "id": "north-sumatra-north-sumatra-main-stadium",
+      "name": "North Sumatra Main Stadium",
+      "built": 2024,
+      "yearDisplay": "2024",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 3.603167,
+      "lng": 98.822194,
+      "condition": "Association football stadium in North Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/North_Sumatra_Stadium",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "North Sumatra Stadium",
+      "location": "North Sumatra, Sumatra",
+      "summary": "North Sumatra Main Stadium — Association football stadium in North Sumatra, Indonesia."
+    }
+  ]
+}

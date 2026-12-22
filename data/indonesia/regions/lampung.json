@@ -1,0 +1,103 @@
+{
+  "slug": "lampung",
+  "name": "Lampung",
+  "nation": "Sumatra",
+  "tagline": "Sumatra · 4 Notable Landmarks",
+  "bbox": [
+    103.6082,
+    -5.9304,
+    105.9097,
+    -3.7517
+  ],
+  "camera": {
+    "center": [
+      104.7589,
+      -4.8411
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "lampung-gunung-rajabasa",
+      "name": "Gunung Rajabasa",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -5.783333,
+      "lng": 105.625,
+      "condition": "Conical volcano along the Sunda Strait located at the most South-Eastern point of Sumatra in Lampung, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rajabasa",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Lampung, Sumatra",
+      "summary": "Gunung Rajabasa — Conical volcano along the Sunda Strait located at the most South-Eastern point of Sumatra in Lampung, Indonesia."
+    },
+    {
+      "id": "lampung-krakatau-island",
+      "name": "Krakatau Island",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -6.1525,
+      "lng": 105.444269,
+      "condition": "Island in South Lampung Regency, Lampung Province, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rakata",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Lampung, Sumatra",
+      "summary": "Krakatau Island — Island in South Lampung Regency, Lampung Province, Indonesia."
+    },
+    {
+      "id": "lampung-bukit-barisan-selatan-national-park",
+      "name": "Bukit Barisan Selatan National Park",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -5.25,
+      "lng": 104.166667,
+      "location": "Lampung, Sumatra",
+      "condition": "National park in Lampung",
+      "summary": "Bukit Barisan Selatan National Park — National park in Lampung.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bukit_Barisan_Selatan_National_Park",
+      "notability": 55
+    },
+    {
+      "id": "lampung-way-kambas-national-park",
+      "name": "Way Kambas National Park",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -4.93593,
+      "lng": 105.757,
+      "location": "Lampung, Sumatra",
+      "condition": "National park in Sumatra, Lampung, Indonesia",
+      "summary": "Way Kambas National Park — National park in Sumatra, Lampung, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Way_Kambas_National_Park",
+      "notability": 50
+    }
+  ]
+}

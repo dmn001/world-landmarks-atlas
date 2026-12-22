@@ -1,0 +1,143 @@
+{
+  "slug": "aksaray",
+  "name": "Aksaray",
+  "nation": "Central Anatolia",
+  "tagline": "Central Anatolia · 6 Notable Landmarks",
+  "bbox": [
+    33.2647,
+    37.9318,
+    34.4898,
+    39.0011
+  ],
+  "camera": {
+    "center": [
+      33.8773,
+      38.4665
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "aksaray-acemh-y-k",
+      "name": "Acemhöyük",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.411589,
+      "lng": 33.835483,
+      "condition": "Archeological site in Aksaray, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Acemhöyük",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aksaray, Central Anatolia",
+      "summary": "Acemhöyük — Archeological site in Aksaray, Turkey."
+    },
+    {
+      "id": "aksaray-a-kl-h-y-k",
+      "name": "Aşıklı Höyük",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.349,
+      "lng": 34.23,
+      "condition": "Neolithic archaeological site near Aksaray, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aşıklı_Höyük",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aksaray, Central Anatolia",
+      "summary": "Aşıklı Höyük — Neolithic archaeological site near Aksaray, Turkey."
+    },
+    {
+      "id": "aksaray-ihlara",
+      "name": "Ihlara",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.240833,
+      "lng": 34.306111,
+      "condition": "Town in Aksaray, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ihlara",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aksaray, Central Anatolia",
+      "summary": "Ihlara — Town in Aksaray, Turkey."
+    },
+    {
+      "id": "aksaray-ihlara-valley",
+      "name": "Ihlara Valley",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.2575,
+      "lng": 34.295278,
+      "condition": "Valley in Aksaray Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ihlara_valley",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aksaray, Central Anatolia",
+      "summary": "Ihlara Valley — Valley in Aksaray Province, Turkey."
+    },
+    {
+      "id": "aksaray-nyssa",
+      "name": "Nyssa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.954295,
+      "lng": 33.959229,
+      "condition": "Ancient city of Cappadocia in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nyssa_(Cappadocia)",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aksaray, Central Anatolia",
+      "summary": "Nyssa — Ancient city of Cappadocia in modern-day Turkey."
+    },
+    {
+      "id": "aksaray-mount-hasan",
+      "name": "Mount Hasan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 38.12652,
+      "lng": 34.16511,
+      "location": "Aksaray, Central Anatolia",
+      "condition": "Volcano in Aksaray, Turkey",
+      "summary": "Mount Hasan — Volcano in Aksaray, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Hasan",
+      "notability": 66
+    }
+  ]
+}

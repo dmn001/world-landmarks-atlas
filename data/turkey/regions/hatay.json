@@ -1,0 +1,390 @@
+{
+  "slug": "hatay",
+  "name": "Hatay",
+  "nation": "Mediterranean",
+  "tagline": "Mediterranean · 18 Notable Landmarks",
+  "bbox": [
+    35.7874,
+    35.8198,
+    36.67,
+    37.02
+  ],
+  "camera": {
+    "center": [
+      36.2287,
+      36.4199
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "hatay-antioch",
+      "name": "Antioch",
+      "built": -300,
+      "yearDisplay": "300 BC",
+      "ruinedYear": 1268,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 36.204722,
+      "lng": 36.181667,
+      "location": "Hatay, Mediterranean",
+      "condition": "Ancient Greek city in southern Turkey",
+      "summary": "Antioch — Ancient Greek city in southern Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Antioch",
+      "notability": 127
+    },
+    {
+      "id": "hatay-iron-gate",
+      "name": "Iron Gate",
+      "built": 555,
+      "yearDisplay": "555",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "medieval",
+      "lat": 36.208722,
+      "lng": 36.182778,
+      "condition": "Dam in Antakya, Hatay, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Iron_Gate_(Antioch)",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hatay, Mediterranean",
+      "summary": "Iron Gate — Dam in Antakya, Hatay, Turkey."
+    },
+    {
+      "id": "hatay-habib-i-neccar-mosque",
+      "name": "Habib'i Neccar Mosque",
+      "built": 638,
+      "yearDisplay": "638",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 36.201676,
+      "lng": 36.165637,
+      "condition": "Historical mosque in Antakya, Hatay Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Habib-i_Nejjar_Mosque",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Habib-i Nejjar Mosque",
+      "location": "Hatay, Mediterranean",
+      "summary": "Habib'i Neccar Mosque — Historical mosque in Antakya, Hatay Province, Turkey."
+    },
+    {
+      "id": "hatay-alalakh",
+      "name": "Alalakh",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.237778,
+      "lng": 36.384722,
+      "condition": "Archaeological site in Reyhanlı, Hatay, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alalakh",
+      "notability": 62,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Hatay, Mediterranean",
+      "summary": "Alalakh — Archaeological site in Reyhanlı, Hatay, Turkey."
+    },
+    {
+      "id": "hatay-amik-valley",
+      "name": "Amik Valley",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.354349,
+      "lng": 36.36153,
+      "condition": "Turkish valley of archaeological interest in Hatay, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amik_Valley",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hatay, Mediterranean",
+      "summary": "Amik Valley — Turkish valley of archaeological interest in Hatay, Turkey."
+    },
+    {
+      "id": "hatay-bagras",
+      "name": "Bagras",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.426944,
+      "lng": 36.225,
+      "condition": "Castle in Hatay, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bagras",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hatay, Mediterranean",
+      "summary": "Bagras — Castle in Hatay, Turkey."
+    },
+    {
+      "id": "hatay-cathedral-of-the-annunciation-i-skenderun",
+      "name": "Cathedral of the Annunciation, İskenderun",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.586944,
+      "lng": 36.165278,
+      "condition": "Church in İskenderun, Hatay, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_the_Annunciation,_İskenderun",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hatay, Mediterranean",
+      "summary": "Cathedral of the Annunciation, İskenderun — Church in İskenderun, Hatay, Turkey."
+    },
+    {
+      "id": "hatay-church-of-saint-peter",
+      "name": "Church of Saint Peter",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 36.209361,
+      "lng": 36.178056,
+      "condition": "Church near Antakya (Antioch), Hatay, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Saint_Peter",
+      "notability": 54,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Hatay, Mediterranean",
+      "summary": "Church of Saint Peter — Church near Antakya (Antioch), Hatay, Turkey."
+    },
+    {
+      "id": "hatay-issus",
+      "name": "Issus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.838333,
+      "lng": 36.164444,
+      "condition": "Archeological site in Hatay, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Issus_(Cilicia)",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hatay, Mediterranean",
+      "summary": "Issus — Archeological site in Hatay, Turkey."
+    },
+    {
+      "id": "hatay-koz-castle",
+      "name": "Koz Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 36.103889,
+      "lng": 36.192778,
+      "condition": "Castle in Hatay, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Koz_Castle",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hatay, Mediterranean",
+      "summary": "Koz Castle — Castle in Hatay, Turkey."
+    },
+    {
+      "id": "hatay-seleucia-pieria",
+      "name": "Seleucia Pieria",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.124,
+      "lng": 35.922,
+      "condition": "Ancient city in Syria, Hatay",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Seleucia_Pieria",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hatay, Mediterranean",
+      "summary": "Seleucia Pieria — Ancient city in Syria, Hatay."
+    },
+    {
+      "id": "hatay-st-paul-orthodox-church",
+      "name": "St. Paul Orthodox Church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.199944,
+      "lng": 36.160722,
+      "condition": "Destroyed church in Antakya, Hatay, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Paul's_Church,_Antakya",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "St. Paul's Church, Antakya",
+      "location": "Hatay, Mediterranean",
+      "summary": "St. Paul Orthodox Church — Destroyed church in Antakya, Hatay, Turkey."
+    },
+    {
+      "id": "hatay-tell-tayinat",
+      "name": "Tell Tayinat",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.2475,
+      "lng": 36.376389,
+      "condition": "Archaeological site in Hatay, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tell_Tayinat",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hatay, Mediterranean",
+      "summary": "Tell Tayinat — Archaeological site in Hatay, Turkey."
+    },
+    {
+      "id": "hatay-hatay-archaeology-museum",
+      "name": "Hatay Archaeology Museum",
+      "built": 1948,
+      "yearDisplay": "1948",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 36.201944,
+      "lng": 36.16,
+      "condition": "Archaeology museum in Antakya, Hatay, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hatay_Archaeology_Museum",
+      "notability": 41,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Hatay, Mediterranean",
+      "summary": "Hatay Archaeology Museum — Archaeology museum in Antakya, Hatay, Turkey."
+    },
+    {
+      "id": "hatay-hazzi",
+      "name": "Hazzi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 35.9525,
+      "lng": 35.969306,
+      "condition": "Mountain on the Syria–Turkey border",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jebel_Aqra",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Jebel Aqra",
+      "location": "Hatay, Mediterranean",
+      "summary": "Hazzi — Mountain on the Syria–Turkey border."
+    },
+    {
+      "id": "hatay-lake-amik",
+      "name": "Lake Amik",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.3,
+      "lng": 36.3,
+      "condition": "Lake dried by the Turkish state in the 20th century, in Hatay, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Amik",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hatay, Mediterranean",
+      "summary": "Lake Amik — Lake dried by the Turkish state in the 20th century, in Hatay, Turkey."
+    },
+    {
+      "id": "hatay-musa-dagh",
+      "name": "Musa Dagh",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.258333,
+      "lng": 35.903611,
+      "condition": "Mountain in Hatay Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Musa_Dagh",
+      "notability": 51,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hatay, Mediterranean",
+      "summary": "Musa Dagh — Mountain in Hatay Province, Turkey."
+    },
+    {
+      "id": "hatay-hatay-stadium",
+      "name": "Hatay Stadium",
+      "built": 2021,
+      "yearDisplay": "2021",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 36.2584,
+      "lng": 36.2078,
+      "condition": "Football stadium in Hatay, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Hatay_Stadium",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "New Hatay Stadium",
+      "location": "Hatay, Mediterranean",
+      "summary": "Hatay Stadium — Football stadium in Hatay, Turkey."
+    }
+  ]
+}

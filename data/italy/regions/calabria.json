@@ -1,0 +1,692 @@
+{
+  "slug": "calabria",
+  "name": "Calabria",
+  "nation": "Southern Italy",
+  "tagline": "Southern Italy · 33 Notable Landmarks",
+  "bbox": [
+    15.624,
+    37.919,
+    17.2064,
+    40.1369
+  ],
+  "camera": {
+    "center": [
+      16.4152,
+      39.0279
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "calabria-sybaris",
+      "name": "Sybaris",
+      "built": -720,
+      "yearDisplay": "720 BC",
+      "ruinedYear": -445,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 39.716564,
+      "lng": 16.493696,
+      "location": "Calabria, Southern Italy",
+      "condition": "Important ancient city of Magna Graecia in Calabria",
+      "summary": "Sybaris — Important ancient city of Magna Graecia in Calabria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sybaris",
+      "notability": 79
+    },
+    {
+      "id": "calabria-terina",
+      "name": "Terina",
+      "built": -470,
+      "yearDisplay": "470 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 38.9394,
+      "lng": 16.2339,
+      "condition": "Ancient Greek city in Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Terina_(ancient_city)",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "Terina — Ancient Greek city in Calabria, Italy."
+    },
+    {
+      "id": "calabria-cattolica-di-stilo",
+      "name": "Cattolica di Stilo",
+      "built": 801,
+      "yearDisplay": "801",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 38.480194,
+      "lng": 16.46825,
+      "condition": "Church in Stilo, Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cattolica_di_Stilo",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "Cattolica di Stilo — Church in Stilo, Calabria, Italy."
+    },
+    {
+      "id": "calabria-castle-of-stilo",
+      "name": "Castle of Stilo",
+      "built": 1050,
+      "yearDisplay": "1050",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 38.480986,
+      "lng": 16.464574,
+      "condition": "Castle in Stilo, Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Stilo",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "Castle of Stilo — Castle in Stilo, Calabria, Italy."
+    },
+    {
+      "id": "calabria-san-giovanni-in-fiore-abbey",
+      "name": "San Giovanni in Fiore Abbey",
+      "built": 1215,
+      "yearDisplay": "1215",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 39.255737,
+      "lng": 16.701308,
+      "condition": "Building in San Giovanni in Fiore, Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Giovanni_in_Fiore_Abbey",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "San Giovanni in Fiore Abbey — Building in San Giovanni in Fiore, Calabria, Italy."
+    },
+    {
+      "id": "calabria-st-nicholas-of-myra-cathedral-lungro",
+      "name": "St. Nicholas of Myra Cathedral, Lungro",
+      "built": 1722,
+      "yearDisplay": "1722",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 39.74223,
+      "lng": 16.122398,
+      "condition": "Church in Lungro, Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Nicholas_of_Myra_Cathedral,_Lungro",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "St. Nicholas of Myra Cathedral, Lungro — Church in Lungro, Calabria, Italy."
+    },
+    {
+      "id": "calabria-aragonese-castle-q3662304",
+      "name": "Aragonese Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 38.105542,
+      "lng": 15.644214,
+      "condition": "Castle in Reggio Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aragonese_Castle_(Reggio_Calabria)",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "Aragonese Castle — Castle in Reggio Calabria, Italy."
+    },
+    {
+      "id": "calabria-castle-of-santo-niceto",
+      "name": "Castle of Santo Niceto",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 38.026784,
+      "lng": 15.707188,
+      "condition": "Fortification in Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Sant'Aniceto",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Castle of Sant'Aniceto",
+      "location": "Calabria, Southern Italy",
+      "summary": "Castle of Santo Niceto — Fortification in Calabria, Italy."
+    },
+    {
+      "id": "calabria-caulonia",
+      "name": "Caulonia",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": -200,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.445417,
+      "lng": 16.57875,
+      "condition": "Archaeological site in Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Caulonia_(ancient_city)",
+      "notability": 44,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "Caulonia — Archaeological site in Calabria, Italy."
+    },
+    {
+      "id": "calabria-coreca-caves",
+      "name": "Coreca Caves",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.093611,
+      "lng": 16.084167,
+      "condition": "Group of two karstic caves in the commune of Amantea in southern Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Coreca_Caves",
+      "notability": 31,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "Coreca Caves — Group of two karstic caves in the commune of Amantea in southern Italy."
+    },
+    {
+      "id": "calabria-epizephyrian-locris",
+      "name": "Epizephyrian Locris",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.20779,
+      "lng": 16.23677,
+      "condition": "Ancient city of south Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Epizephyrian_Locris",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "Epizephyrian Locris — Ancient city of south Italy."
+    },
+    {
+      "id": "calabria-la-s",
+      "name": "Laüs",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.7675,
+      "lng": 15.830556,
+      "condition": "Ancient Italian city in Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Laüs",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "Laüs — Ancient Italian city in Calabria, Italy."
+    },
+    {
+      "id": "calabria-maria-santissima-cathedral",
+      "name": "Maria Santissima cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 39.574997,
+      "lng": 16.632969,
+      "condition": "Cathedral in Rossano, hamlet of Corigliano-Rossano, Cosenza in Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rossano_Cathedral",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Rossano Cathedral",
+      "location": "Calabria, Southern Italy",
+      "summary": "Maria Santissima cathedral — Cathedral in Rossano, hamlet of Corigliano-Rossano, Cosenza in Calabria, Italy."
+    },
+    {
+      "id": "calabria-medma",
+      "name": "Medma",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.4825,
+      "lng": 15.990556,
+      "condition": "Ancient city of southern Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Medma",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "Medma — Ancient city of southern Italy."
+    },
+    {
+      "id": "calabria-palacalafiore",
+      "name": "PalaCalafiore",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 38.143577,
+      "lng": 15.656569,
+      "condition": "Building in Reggio Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/PalaCalafiore",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "PalaCalafiore — Building in Reggio Calabria, Italy."
+    },
+    {
+      "id": "calabria-romito-cave",
+      "name": "Romito Cave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.911111,
+      "lng": 15.929167,
+      "condition": "Cave in the Lao Valley of Pollino National Park, near the town of Papasidero in Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Romito_Cave",
+      "notability": 41,
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "Romito Cave — Cave in the Lao Valley of Pollino National Park, near the town of Papasidero in Calabria, Italy."
+    },
+    {
+      "id": "calabria-sanctuary-of-hera-lacinia",
+      "name": "Sanctuary of Hera Lacinia",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.02649,
+      "lng": 17.204753,
+      "condition": "Ancient Greek sanctuary of Hera at Capo Colonna near Crotone, Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Juno_Lacinia_(Crotone)",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Temple of Juno Lacinia (Crotone)",
+      "location": "Calabria, Southern Italy",
+      "summary": "Sanctuary of Hera Lacinia — Ancient Greek sanctuary of Hera at Capo Colonna near Crotone, Calabria, Italy."
+    },
+    {
+      "id": "calabria-sanctuary-of-our-lady-of-polsi",
+      "name": "Sanctuary of Our Lady of Polsi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 38.1645,
+      "lng": 15.9607,
+      "condition": "Church building in San Luca, Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Territorial_Abbey_and_Sanctuary_of_Santa_Maria_di_Polsi",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Territorial Abbey and Sanctuary of Santa Maria di Polsi",
+      "location": "Calabria, Southern Italy",
+      "summary": "Sanctuary of Our Lady of Polsi — Church building in San Luca, Calabria, Italy."
+    },
+    {
+      "id": "calabria-scylletium",
+      "name": "Scylletium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.807034,
+      "lng": 16.59334,
+      "condition": "Human settlement in Borgia, Calabria, Province of Catanzaro, Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Scylletium",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "Scylletium — Human settlement in Borgia, Calabria, Province of Catanzaro, Calabria, Italy."
+    },
+    {
+      "id": "calabria-tauriana",
+      "name": "Tauriana",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.394444,
+      "lng": 15.871389,
+      "condition": "Ancient city and archaeological site in Palmi, Metropolitan City of Reggio Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tauriana",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "Tauriana — Ancient city and archaeological site in Palmi, Metropolitan City of Reggio Calabria, Italy."
+    },
+    {
+      "id": "calabria-timpone-della-motta",
+      "name": "Timpone della Motta",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.8078,
+      "lng": 16.3686,
+      "condition": "Archaeological site of Francavilla Marittima in Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Timpone_della_Motta",
+      "notability": 30,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "Timpone della Motta — Archaeological site of Francavilla Marittima in Calabria, Italy."
+    },
+    {
+      "id": "calabria-strait-of-messina-bridge",
+      "name": "strait of Messina Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 38.2475,
+      "lng": 15.639167,
+      "condition": "Planned suspension bridge between Sicily and the Italian mainland in Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Strait_of_Messina_Bridge",
+      "notability": 60,
+      "themes": [],
+      "location": "Calabria, Southern Italy",
+      "summary": "strait of Messina Bridge — Planned suspension bridge between Sicily and the Italian mainland in Italy."
+    },
+    {
+      "id": "calabria-national-museum-of-magna-gr-cia",
+      "name": "National Museum of Magna Græcia",
+      "built": 1882,
+      "yearDisplay": "1882",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 38.114716,
+      "lng": 15.651114,
+      "condition": "Museum in Reggio Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museo_Nazionale_della_Magna_Grecia",
+      "notability": 44,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Museo Nazionale della Magna Grecia",
+      "location": "Calabria, Southern Italy",
+      "summary": "National Museum of Magna Græcia — Museum in Reggio Calabria, Italy."
+    },
+    {
+      "id": "calabria-stadio-san-vito",
+      "name": "Stadio San Vito",
+      "built": 1914,
+      "yearDisplay": "1914",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 39.31,
+      "lng": 16.2308,
+      "condition": "Building in Cosenza, Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_San_Vito-Gigi_Marulla",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Stadio San Vito-Gigi Marulla",
+      "location": "Calabria, Southern Italy",
+      "summary": "Stadio San Vito — Building in Cosenza, Calabria, Italy."
+    },
+    {
+      "id": "calabria-reggio-calabria-cathedral",
+      "name": "Reggio Calabria Cathedral",
+      "built": 1917,
+      "yearDisplay": "1917",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 38.105564,
+      "lng": 15.641798,
+      "condition": "Church building in Reggio Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Reggio_Calabria_Cathedral",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "Reggio Calabria Cathedral — Church building in Reggio Calabria, Italy."
+    },
+    {
+      "id": "calabria-stadio-nicola-ceravolo",
+      "name": "Stadio Nicola Ceravolo",
+      "built": 1919,
+      "yearDisplay": "1919",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 38.919722,
+      "lng": 16.587778,
+      "condition": "Football stadium in Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Nicola_Ceravolo",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "Stadio Nicola Ceravolo — Football stadium in Calabria, Italy."
+    },
+    {
+      "id": "calabria-stadio-ezio-scida",
+      "name": "Stadio Ezio Scida",
+      "built": 1946,
+      "yearDisplay": "1946",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 39.079167,
+      "lng": 17.116667,
+      "condition": "Football stadium in Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Ezio_Scida",
+      "notability": 45,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "Stadio Ezio Scida — Football stadium in Calabria, Italy."
+    },
+    {
+      "id": "calabria-capo-vaticano",
+      "name": "Capo Vaticano",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.621944,
+      "lng": 15.832222,
+      "condition": "Frazione of Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Capo_Vaticano",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "Capo Vaticano — Frazione of Italy."
+    },
+    {
+      "id": "calabria-pollino",
+      "name": "Pollino",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.9,
+      "lng": 16.216667,
+      "condition": "Mountain in Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pollino",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "Pollino — Mountain in Calabria, Italy."
+    },
+    {
+      "id": "calabria-italia-viaduct",
+      "name": "Italia Viaduct",
+      "built": 1974,
+      "yearDisplay": "1974",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 39.939167,
+      "lng": 15.959167,
+      "condition": "Bridge in Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Italia_Viaduct",
+      "notability": 32,
+      "themes": [],
+      "location": "Calabria, Southern Italy",
+      "summary": "Italia Viaduct — Bridge in Calabria, Italy."
+    },
+    {
+      "id": "calabria-aspromonte-national-park",
+      "name": "Aspromonte National Park",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.17,
+      "lng": 15.99,
+      "condition": "National park in Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aspromonte_National_Park",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "Aspromonte National Park — National park in Calabria, Italy."
+    },
+    {
+      "id": "calabria-sila-national-park",
+      "name": "Sila National Park",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.376111,
+      "lng": 16.591944,
+      "condition": "National park in Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sila_National_Park",
+      "notability": 53,
+      "themes": [
+        "nature"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "Sila National Park — National park in Calabria, Italy."
+    },
+    {
+      "id": "calabria-stadio-oreste-granillo",
+      "name": "Stadio Oreste Granillo",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 38.092778,
+      "lng": 15.635278,
+      "condition": "Football stadium in Calabria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Oreste_Granillo",
+      "notability": 45,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Calabria, Southern Italy",
+      "summary": "Stadio Oreste Granillo — Football stadium in Calabria, Italy."
+    }
+  ]
+}

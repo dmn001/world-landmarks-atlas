@@ -1,0 +1,201 @@
+{
+  "slug": "samara",
+  "name": "Samara",
+  "nation": "Volga",
+  "tagline": "Volga · 9 Notable Landmarks",
+  "bbox": [
+    47.9451,
+    51.7594,
+    52.5385,
+    54.6764
+  ],
+  "camera": {
+    "center": [
+      50.2418,
+      53.2179
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "samara-loyalty-monument",
+      "name": "Loyalty (monument)",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 53.546222,
+      "lng": 49.362219,
+      "condition": "Monument in Tolyatti, Samara, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Loyalty_(monument)",
+      "notability": 35,
+      "themes": [],
+      "location": "Samara, Volga",
+      "summary": "Loyalty (monument) — Monument in Tolyatti, Samara, Russia."
+    },
+    {
+      "id": "samara-sacred-heart-church",
+      "name": "Sacred Heart Church",
+      "built": 1906,
+      "yearDisplay": "1906",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 53.193712,
+      "lng": 50.096304,
+      "condition": "Church in Samara, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacred_Heart_Church,_Samara",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Sacred Heart Church, Samara",
+      "location": "Samara, Volga",
+      "summary": "Sacred Heart Church — Church in Samara, Russia."
+    },
+    {
+      "id": "samara-zhiguli-nature-reserve",
+      "name": "Zhiguli Nature Reserve",
+      "built": 1927,
+      "yearDisplay": "1927",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 53.415,
+      "lng": 49.821389,
+      "condition": "Strict nature reserve in Stavropol Oblast, Samara, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zhiguli_Nature_Reserve",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Samara, Volga",
+      "summary": "Zhiguli Nature Reserve — Strict nature reserve in Stavropol Oblast, Samara, Russia."
+    },
+    {
+      "id": "samara-kuybyshev-reservoir",
+      "name": "Kuybyshev Reservoir",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 53.45,
+      "lng": 49.166667,
+      "condition": "Reservoir on Volga, Samara, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kuybyshev_Reservoir",
+      "notability": 63,
+      "themes": [
+        "nature"
+      ],
+      "location": "Samara, Volga",
+      "summary": "Kuybyshev Reservoir — Reservoir on Volga, Samara, Russia."
+    },
+    {
+      "id": "samara-metallurg-stadium",
+      "name": "Metallurg Stadium",
+      "built": 1957,
+      "yearDisplay": "1957",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 53.238333,
+      "lng": 50.271667,
+      "condition": "Football stadium in Samara, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Metallurg_Stadium",
+      "notability": 42,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Samara, Volga",
+      "summary": "Metallurg Stadium — Football stadium in Samara, Russia."
+    },
+    {
+      "id": "samara-zhiguli-hydroelectric-station",
+      "name": "Zhiguli Hydroelectric Station",
+      "built": 1959,
+      "yearDisplay": "1959",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 53.426667,
+      "lng": 49.478889,
+      "condition": "Dam in Samara, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zhiguli_Hydroelectric_Station",
+      "notability": 37,
+      "themes": [],
+      "location": "Samara, Volga",
+      "summary": "Zhiguli Hydroelectric Station — Dam in Samara, Russia."
+    },
+    {
+      "id": "samara-monument-of-glory-samara",
+      "name": "Monument of Glory, Samara",
+      "built": 1968,
+      "yearDisplay": "1968",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 53.204006,
+      "lng": 50.110893,
+      "condition": "Monument in Samara, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monument_of_Glory,_Samara",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Samara, Volga",
+      "summary": "Monument of Glory, Samara — Monument in Samara, Russia."
+    },
+    {
+      "id": "samara-samarskaya-luka-national-park",
+      "name": "Samarskaya Luka National Park",
+      "built": 1984,
+      "yearDisplay": "1984",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 53.3075,
+      "lng": 49.830278,
+      "condition": "National park in Samara, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Samarskaya_Luka_National_Park",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Samara, Volga",
+      "summary": "Samarskaya Luka National Park — National park in Samara, Russia."
+    },
+    {
+      "id": "samara-samara-arena",
+      "name": "Samara Arena",
+      "aliases": "Solidarnost Samara Arena",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 53.277534,
+      "lng": 50.23769,
+      "location": "Samara, Volga",
+      "condition": "Stadium in Samara, Russia",
+      "summary": "Samara Arena — Stadium in Samara, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Solidarnost_Samara_Arena",
+      "notability": 82
+    }
+  ]
+}

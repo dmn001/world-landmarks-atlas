@@ -1,0 +1,80 @@
+{
+  "slug": "alborz",
+  "name": "Alborz",
+  "nation": "Northern Iran",
+  "tagline": "Northern Iran · 3 Notable Landmarks",
+  "bbox": [
+    50.2302,
+    35.5505,
+    51.3569,
+    36.3392
+  ],
+  "camera": {
+    "center": [
+      50.7936,
+      35.9449
+    ],
+    "zoom": 9.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "alborz-pearl-palace",
+      "name": "Pearl Palace",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 35.787775,
+      "lng": 50.886408,
+      "condition": "Palace in Karaj, Iranian national heritage site in Alborz, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pearl_Palace",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Alborz, Northern Iran",
+      "summary": "Pearl Palace — Palace in Karaj, Iranian national heritage site in Alborz, Iran."
+    },
+    {
+      "id": "alborz-amir-kabir-dam",
+      "name": "Amir Kabir Dam",
+      "built": 1957,
+      "yearDisplay": "1957",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 35.95704,
+      "lng": 51.09076,
+      "condition": "Dam in Karaj County, Alborz, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amir_Kabir_Dam",
+      "notability": 39,
+      "themes": [],
+      "location": "Alborz, Northern Iran",
+      "summary": "Amir Kabir Dam — Dam in Karaj County, Alborz, Iran."
+    },
+    {
+      "id": "alborz-raisi-bridge",
+      "name": "Raisi Bridge",
+      "built": 2016,
+      "yearDisplay": "2016",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 35.828694,
+      "lng": 51.036583,
+      "condition": "Bridge in Karaj, Alborz, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karaj_B1_bridge",
+      "notability": 34,
+      "themes": [],
+      "aliases": "Karaj B1 bridge",
+      "location": "Alborz, Northern Iran",
+      "summary": "Raisi Bridge — Bridge in Karaj, Alborz, Iran."
+    }
+  ]
+}

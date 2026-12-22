@@ -1,0 +1,70 @@
+{
+  "title": "Brazil",
+  "unit": "state",
+  "unitPlural": "States",
+  "allSlug": "all-brazil",
+  "allName": "All Brazil",
+  "allCamera": {
+    "center": [
+      -54.4038,
+      -14.2517
+    ],
+    "zoom": 3.2,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "groups": [
+    "North Brazil",
+    "Northeast Brazil",
+    "Central-West Brazil",
+    "Southeast Brazil",
+    "South Brazil"
+  ],
+  "groupCameras": {
+    "North Brazil": {
+      "center": [
+        -59.8881,
+        -4.1978
+      ],
+      "zoom": 4.0,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Northeast Brazil": {
+      "center": [
+        -39.0443,
+        -8.7159
+      ],
+      "zoom": 4.0,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Central-West Brazil": {
+      "center": [
+        -53.7619,
+        -15.6947
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Southeast Brazil": {
+      "center": [
+        -41.0225,
+        -19.7731
+      ],
+      "zoom": 4.0,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "South Brazil": {
+      "center": [
+        -52.8221,
+        -28.132
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "yozgat",
+  "name": "Yozgat",
+  "nation": "Central Anatolia",
+  "tagline": "Central Anatolia · 1 Notable Landmarks",
+  "bbox": [
+    34.0525,
+    39.0133,
+    36.213,
+    40.234
+  ],
+  "camera": {
+    "center": [
+      35.1328,
+      39.6236
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "yozgat-al-ar-h-y-k",
+      "name": "Alışar Höyük",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.606111,
+      "lng": 35.261389,
+      "condition": "Archaeological site in Yozgat Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alişar_Hüyük",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Alişar Hüyük",
+      "location": "Yozgat, Central Anatolia",
+      "summary": "Alışar Höyük — Archaeological site in Yozgat Province, Turkey."
+    }
+  ]
+}

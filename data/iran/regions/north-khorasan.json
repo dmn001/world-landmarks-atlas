@@ -1,0 +1,44 @@
+{
+  "slug": "north-khorasan",
+  "name": "North Khorasan",
+  "nation": "Eastern Iran",
+  "tagline": "Eastern Iran · 1 Notable Landmarks",
+  "bbox": [
+    55.8674,
+    36.6218,
+    58.2276,
+    38.2776
+  ],
+  "camera": {
+    "center": [
+      57.0475,
+      37.4497
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "north-khorasan-sardar-mofakham-mirror-house",
+      "name": "Sardar Mofakham Mirror House",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 37.484167,
+      "lng": 57.332778,
+      "condition": "House in Bojnord, Iranian national heritage site in North Khorasan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mofakham's_House_of_Mirrors",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Mofakham's House of Mirrors",
+      "location": "North Khorasan, Eastern Iran",
+      "summary": "Sardar Mofakham Mirror House — House in Bojnord, Iranian national heritage site in North Khorasan, Iran."
+    }
+  ]
+}

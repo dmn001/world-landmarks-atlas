@@ -1,0 +1,145 @@
+{
+  "slug": "manisa",
+  "name": "Manisa",
+  "nation": "Aegean",
+  "tagline": "Aegean · 6 Notable Landmarks",
+  "bbox": [
+    27.2284,
+    38.1038,
+    29.0363,
+    39.4113
+  ],
+  "camera": {
+    "center": [
+      28.1324,
+      38.7575
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "manisa-bintepe",
+      "name": "Bintepe",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 38.576944,
+      "lng": 27.993333,
+      "condition": "Lydian burial site in Manisa, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bin_Tepe",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Manisa, Aegean",
+      "summary": "Bintepe — Lydian burial site in Manisa, Turkey."
+    },
+    {
+      "id": "manisa-sardis",
+      "name": "Sardis",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 38.488333,
+      "lng": 28.040278,
+      "location": "Manisa, Aegean",
+      "condition": "Ancient city in Anatolia, today an archaeological site at Sart, Manisa, Turkey",
+      "summary": "Sardis — Ancient city in Anatolia, today an archaeological site at Sart, Manisa, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sardis",
+      "notability": 102
+    },
+    {
+      "id": "manisa-sardis-synagogue",
+      "name": "Sardis Synagogue",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.488,
+      "lng": 28.040694,
+      "condition": "Former synagogue in Manisa Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sardis_Synagogue",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Manisa, Aegean",
+      "summary": "Sardis Synagogue — Former synagogue in Manisa Province, Turkey."
+    },
+    {
+      "id": "manisa-thyatira",
+      "name": "Thyatira",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 38.920833,
+      "lng": 27.841667,
+      "location": "Manisa, Aegean",
+      "condition": "Ancient city of Caria in modern-day Turkey",
+      "summary": "Thyatira — Ancient city of Caria in modern-day Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thyatira",
+      "notability": 65
+    },
+    {
+      "id": "manisa-kula-volcano",
+      "name": "Kula volcano",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.57621,
+      "lng": 28.54855,
+      "condition": "Extinct volcano in Kula, Manisa Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kula_(volcano)",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Manisa, Aegean",
+      "summary": "Kula volcano — Extinct volcano in Kula, Manisa Province, Turkey."
+    },
+    {
+      "id": "manisa-lake-marmara",
+      "name": "Lake Marmara",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.6166,
+      "lng": 28.0155,
+      "condition": "Lake in Manisa Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Marmara",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Manisa, Aegean",
+      "summary": "Lake Marmara — Lake in Manisa Province, Turkey."
+    }
+  ]
+}

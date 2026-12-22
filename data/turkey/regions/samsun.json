@@ -1,0 +1,120 @@
+{
+  "slug": "samsun",
+  "name": "Samsun",
+  "nation": "Black Sea",
+  "tagline": "Black Sea · 5 Notable Landmarks",
+  "bbox": [
+    34.888,
+    40.8474,
+    37.1517,
+    41.7363
+  ],
+  "camera": {
+    "center": [
+      36.0198,
+      41.2918
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "samsun-nerik",
+      "name": "Nerik",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.207,
+      "lng": 35.42,
+      "condition": "Human settlement in Samsun, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nerik",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Samsun, Black Sea",
+      "summary": "Nerik — Human settlement in Samsun, Turkey."
+    },
+    {
+      "id": "samsun-hasan-u-urlu-dam",
+      "name": "Hasan Uğurlu Dam",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 40.93615,
+      "lng": 36.64638,
+      "condition": "Dam in Samsun, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hasan_Uğurlu_Dam",
+      "notability": 33,
+      "themes": [],
+      "location": "Samsun, Black Sea",
+      "summary": "Hasan Uğurlu Dam — Dam in Samsun, Turkey."
+    },
+    {
+      "id": "samsun-alt-nkaya-dam",
+      "name": "Altınkaya Dam",
+      "built": 1980,
+      "yearDisplay": "1980",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 41.36344,
+      "lng": 35.72406,
+      "condition": "Dam in Samsun, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Altınkaya_Dam",
+      "notability": 34,
+      "themes": [],
+      "location": "Samsun, Black Sea",
+      "summary": "Altınkaya Dam — Dam in Samsun, Turkey."
+    },
+    {
+      "id": "samsun-k-z-l-rmak-delta",
+      "name": "Kızılırmak Delta",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 41.65,
+      "lng": 36.05,
+      "condition": "Ramsar site and plain in Bafra, Samsun, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kızılırmak_Delta",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Samsun, Black Sea",
+      "summary": "Kızılırmak Delta — Ramsar site and plain in Bafra, Samsun, Turkey."
+    },
+    {
+      "id": "samsun-samsun-19-may-s-stadium",
+      "name": "Samsun 19 Mayıs Stadium",
+      "built": 2017,
+      "yearDisplay": "2017",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 41.227778,
+      "lng": 36.4575,
+      "condition": "Association football stadium in Samsun, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Samsun_19_May_Stadium",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Samsun 19 May Stadium",
+      "location": "Samsun, Black Sea",
+      "summary": "Samsun 19 Mayıs Stadium — Association football stadium in Samsun, Turkey."
+    }
+  ]
+}

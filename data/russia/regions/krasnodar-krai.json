@@ -1,0 +1,512 @@
+{
+  "slug": "krasnodar-krai",
+  "name": "Krasnodar Krai",
+  "nation": "Southern Russia",
+  "tagline": "Southern Russia · 24 Notable Landmarks",
+  "bbox": [
+    36.5773,
+    43.389,
+    41.7294,
+    46.863
+  ],
+  "camera": {
+    "center": [
+      39.1534,
+      45.126
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "krasnodar-krai-phanagoria",
+      "name": "Phanagoria",
+      "built": -543,
+      "yearDisplay": "543 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 45.278059,
+      "lng": 36.974881,
+      "location": "Krasnodar Krai, Southern Russia",
+      "condition": "Ancient Greek settlement in Krasnodar Krai, Russia",
+      "summary": "Phanagoria — Ancient Greek settlement in Krasnodar Krai, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Phanagoria",
+      "notability": 71
+    },
+    {
+      "id": "krasnodar-krai-tmutarakan",
+      "name": "Tmutarakan",
+      "built": 600,
+      "yearDisplay": "600",
+      "ruinedYear": 1400,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 45.21907,
+      "lng": 36.71406,
+      "condition": "Medieval city in Krasnodar Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tmutarakan",
+      "notability": 65,
+      "themes": [
+        "historic"
+      ],
+      "location": "Krasnodar Krai, Southern Russia",
+      "summary": "Tmutarakan — Medieval city in Krasnodar Krai, Russia."
+    },
+    {
+      "id": "krasnodar-krai-akhshtyrskaya-cave",
+      "name": "Akhshtyrskaya Cave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 43.520771,
+      "lng": 39.99591,
+      "condition": "Cave in Krasnodar Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Akhshtyrskaya_Cave",
+      "notability": 36,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "location": "Krasnodar Krai, Southern Russia",
+      "summary": "Akhshtyrskaya Cave — Cave in Krasnodar Krai, Russia."
+    },
+    {
+      "id": "krasnodar-krai-kuban-stadium",
+      "name": "Kuban Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 45.025278,
+      "lng": 38.999444,
+      "condition": "Football stadium in Krasnodar Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kuban_Stadium",
+      "notability": 46,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Krasnodar Krai, Southern Russia",
+      "summary": "Kuban Stadium — Football stadium in Krasnodar Krai, Russia."
+    },
+    {
+      "id": "krasnodar-krai-mezmaiskaya-cave",
+      "name": "Mezmaiskaya cave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 44.166667,
+      "lng": 40.0,
+      "condition": "Prehistoric cave site in Krasnodar Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mezmaiskaya_Cave",
+      "notability": 39,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "location": "Krasnodar Krai, Southern Russia",
+      "summary": "Mezmaiskaya cave — Prehistoric cave site in Krasnodar Krai, Russia."
+    },
+    {
+      "id": "krasnodar-krai-krasnodar-1-railway-station",
+      "name": "Krasnodar-1 railway station",
+      "built": 1889,
+      "yearDisplay": "1889",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 45.018611,
+      "lng": 38.988611,
+      "condition": "Railway station in Krasnodar, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Krasnodar-1_railway_station",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Krasnodar Krai, Southern Russia",
+      "summary": "Krasnodar-1 railway station — Railway station in Krasnodar, Russia."
+    },
+    {
+      "id": "krasnodar-krai-sochi-arboretum",
+      "name": "Sochi Arboretum",
+      "built": 1889,
+      "yearDisplay": "1889",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.571141,
+      "lng": 39.742609,
+      "condition": "Arboretum in Sochi, Krasnodar Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sochi_Arboretum",
+      "notability": 31,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Krasnodar Krai, Southern Russia",
+      "summary": "Sochi Arboretum — Arboretum in Sochi, Krasnodar Krai, Russia."
+    },
+    {
+      "id": "krasnodar-krai-sochi-train-station",
+      "name": "Sochi train station",
+      "built": 1916,
+      "yearDisplay": "1916",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.591389,
+      "lng": 39.728056,
+      "condition": "Railway station in Georgia, Krasnodar Krai",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sochi_railway_station",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Sochi railway station",
+      "location": "Krasnodar Krai, Southern Russia",
+      "summary": "Sochi train station — Railway station in Georgia, Krasnodar Krai."
+    },
+    {
+      "id": "krasnodar-krai-caucasus-nature-reserve",
+      "name": "Caucasus Nature Reserve",
+      "built": 1924,
+      "yearDisplay": "1924",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 43.67,
+      "lng": 39.95,
+      "condition": "Nature reserve in the Western Caucasus, Krasnodar Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Caucasus_Nature_Reserve",
+      "notability": 55,
+      "themes": [
+        "nature"
+      ],
+      "location": "Krasnodar Krai, Southern Russia",
+      "summary": "Caucasus Nature Reserve — Nature reserve in the Western Caucasus, Krasnodar Krai, Russia."
+    },
+    {
+      "id": "krasnodar-krai-abrau",
+      "name": "Abrau",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.7,
+      "lng": 37.591667,
+      "condition": "Lake in Krasnodar Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Abrau",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Abrau",
+      "location": "Krasnodar Krai, Southern Russia",
+      "summary": "Abrau — Lake in Krasnodar Krai, Russia."
+    },
+    {
+      "id": "krasnodar-krai-agepsta",
+      "name": "Agepsta",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.548333,
+      "lng": 40.480556,
+      "condition": "Highest mountain of Gagra Range, Caucasus Mountains, Georgia in Krasnodar Krai",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Agepsta",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Mount Agepsta",
+      "location": "Krasnodar Krai, Southern Russia",
+      "summary": "Agepsta — Highest mountain of Gagra Range, Caucasus Mountains, Georgia in Krasnodar Krai."
+    },
+    {
+      "id": "krasnodar-krai-chushka-spit",
+      "name": "Chushka Spit",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.35,
+      "lng": 36.694722,
+      "condition": "Sandbar in the Sea of Azov, Krasnodar Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chushka_Spit",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Krasnodar Krai, Southern Russia",
+      "summary": "Chushka Spit — Sandbar in the Sea of Azov, Krasnodar Krai, Russia."
+    },
+    {
+      "id": "krasnodar-krai-mount-akhun",
+      "name": "Mount Akhun",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.551389,
+      "lng": 39.843889,
+      "condition": "Mountains in Krasnodar Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Akhun",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Krasnodar Krai, Southern Russia",
+      "summary": "Mount Akhun — Mountains in Krasnodar Krai, Russia."
+    },
+    {
+      "id": "krasnodar-krai-sail-rock",
+      "name": "Sail Rock",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.438639,
+      "lng": 38.184389,
+      "condition": "Geographical object in Krasnodar Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sail_Rock",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Krasnodar Krai, Southern Russia",
+      "summary": "Sail Rock — Geographical object in Krasnodar Krai, Russia."
+    },
+    {
+      "id": "krasnodar-krai-sochi-national-park",
+      "name": "Sochi National Park",
+      "built": 1983,
+      "yearDisplay": "1983",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.666667,
+      "lng": 39.833333,
+      "condition": "National park of Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sochi_National_Park",
+      "notability": 50,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "location": "Krasnodar Krai, Southern Russia",
+      "summary": "Sochi National Park — National park of Russia."
+    },
+    {
+      "id": "krasnodar-krai-putin-s-palace",
+      "name": "Putin's Palace",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 44.41921,
+      "lng": 38.205207,
+      "location": "Krasnodar Krai, Southern Russia",
+      "condition": "Palace in Russia, believed to be built for Vladimir Putin",
+      "summary": "Putin's Palace — Palace in Russia, believed to be built for Vladimir Putin.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Putin's_Palace",
+      "notability": 71
+    },
+    {
+      "id": "krasnodar-krai-fisht-olympic-stadium",
+      "name": "Fisht Olympic Stadium",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 43.401769,
+      "lng": 39.955858,
+      "location": "Krasnodar Krai, Southern Russia",
+      "condition": "Football stadium in Sochi, Krasnodar Krai, Russia",
+      "summary": "Fisht Olympic Stadium — Football stadium in Sochi, Krasnodar Krai, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fisht_Olympic_Stadium",
+      "notability": 92
+    },
+    {
+      "id": "krasnodar-krai-ice-cube-curling-center",
+      "name": "Ice Cube Curling Center",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.4068,
+      "lng": 39.949594,
+      "condition": "Multi-purpose arena in Sochi, Krasnodar Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ice_Cube_Curling_Center",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Krasnodar Krai, Southern Russia",
+      "summary": "Ice Cube Curling Center — Multi-purpose arena in Sochi, Krasnodar Krai, Russia."
+    },
+    {
+      "id": "krasnodar-krai-rosa-khutor-extreme-park",
+      "name": "Rosa Khutor Extreme Park",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.6575,
+      "lng": 40.319722,
+      "condition": "Olympic freestyle skiing and snowboarding venues - Sochi 2014 in Krasnodar Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rosa_Khutor_Extreme_Park",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Krasnodar Krai, Southern Russia",
+      "summary": "Rosa Khutor Extreme Park — Olympic freestyle skiing and snowboarding venues - Sochi 2014 in Krasnodar Krai, Russia."
+    },
+    {
+      "id": "krasnodar-krai-sirius-arena",
+      "name": "Sirius Arena",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.4052,
+      "lng": 39.9492,
+      "condition": "Multifunctional sports complex in Georgia, Krasnodar Krai",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Adler_Arena_Skating_Center",
+      "notability": 43,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Adler Arena Skating Center",
+      "location": "Krasnodar Krai, Southern Russia",
+      "summary": "Sirius Arena — Multifunctional sports complex in Georgia, Krasnodar Krai."
+    },
+    {
+      "id": "krasnodar-krai-bolshoy-ice-dome",
+      "name": "Bolshoy Ice Dome",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 43.404478,
+      "lng": 39.949933,
+      "location": "Krasnodar Krai, Southern Russia",
+      "condition": "Multi-purpose arena in Sochi, Krasnodar Krai, Russia",
+      "summary": "Bolshoy Ice Dome — Multi-purpose arena in Sochi, Krasnodar Krai, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bolshoy_Ice_Dome",
+      "notability": 54
+    },
+    {
+      "id": "krasnodar-krai-laura-biathlon-ski-complex",
+      "name": "Laura Biathlon & Ski Complex",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.692297,
+      "lng": 40.324845,
+      "condition": "Skiing venue in Krasnodar Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Laura_Biathlon_&_Ski_Complex",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Krasnodar Krai, Southern Russia",
+      "summary": "Laura Biathlon & Ski Complex — Skiing venue in Krasnodar Krai, Russia."
+    },
+    {
+      "id": "krasnodar-krai-shayba-arena",
+      "name": "Shayba Arena",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 43.402342,
+      "lng": 39.951953,
+      "location": "Krasnodar Krai, Southern Russia",
+      "condition": "Multi-purpose arena in Adler, Sochi, Krasnodar Krai, Russia",
+      "summary": "Shayba Arena — Multi-purpose arena in Adler, Sochi, Krasnodar Krai, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shayba_Arena",
+      "notability": 47
+    },
+    {
+      "id": "krasnodar-krai-krasnodar-stadium",
+      "name": "Krasnodar Stadium",
+      "built": 2016,
+      "yearDisplay": "2016",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 45.044167,
+      "lng": 39.029444,
+      "condition": "Football stadium in Krasnodar, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Krasnodar_Stadium",
+      "notability": 52,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Krasnodar Krai, Southern Russia",
+      "summary": "Krasnodar Stadium — Football stadium in Krasnodar, Russia."
+    }
+  ]
+}

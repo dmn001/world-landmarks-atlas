@@ -1,0 +1,223 @@
+{
+  "slug": "gaziantep",
+  "name": "Gaziantep",
+  "nation": "Southeastern Anatolia",
+  "tagline": "Southeastern Anatolia · 10 Notable Landmarks",
+  "bbox": [
+    36.4519,
+    36.6736,
+    38.0406,
+    37.5367
+  ],
+  "camera": {
+    "center": [
+      37.2463,
+      37.1052
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "gaziantep-zincirli-h-y-k",
+      "name": "Zincirli Höyük",
+      "built": -3000,
+      "yearDisplay": "3000 BC",
+      "ruinedYear": -717,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 37.103611,
+      "lng": 36.678611,
+      "condition": "Former country and archaeological site in Islahiye, Gaziantep, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Samʾal",
+      "notability": 45,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "aliases": "Samʾal",
+      "location": "Gaziantep, Southeastern Anatolia",
+      "summary": "Zincirli Höyük — Former country and archaeological site in Islahiye, Gaziantep, Turkey."
+    },
+    {
+      "id": "gaziantep-zeugma",
+      "name": "Zeugma",
+      "built": -300,
+      "yearDisplay": "300 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 37.058611,
+      "lng": 37.865833,
+      "condition": "Ancient city of Commagene, in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zeugma_(Commagene)",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gaziantep, Southeastern Anatolia",
+      "summary": "Zeugma — Ancient city of Commagene, in modern-day Turkey."
+    },
+    {
+      "id": "gaziantep-gaziantep-castle",
+      "name": "Gaziantep Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.0664,
+      "lng": 37.3833,
+      "condition": "Castle in Gaziantep, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gaziantep_Castle",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gaziantep, Southeastern Anatolia",
+      "summary": "Gaziantep Castle — Castle in Gaziantep, Turkey."
+    },
+    {
+      "id": "gaziantep-rumkale",
+      "name": "Rumkale",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.270778,
+      "lng": 37.837917,
+      "condition": "Castle ruin in Gaziantep, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rumkale",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gaziantep, Southeastern Anatolia",
+      "summary": "Rumkale — Castle ruin in Gaziantep, Turkey."
+    },
+    {
+      "id": "gaziantep-turbessel",
+      "name": "Turbessel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.874167,
+      "lng": 37.558889,
+      "condition": "Archaeological site in Oğuzeli, Gaziantep, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Turbessel",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gaziantep, Southeastern Anatolia",
+      "summary": "Turbessel — Archaeological site in Oğuzeli, Gaziantep, Turkey."
+    },
+    {
+      "id": "gaziantep-yesemek-quarry-and-sculpture-workshop",
+      "name": "Yesemek Quarry and Sculpture Workshop",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.904444,
+      "lng": 36.745833,
+      "condition": "Turkish archaeological site in Gaziantep, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yesemek_Quarry_and_Sculpture_Workshop",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gaziantep, Southeastern Anatolia",
+      "summary": "Yesemek Quarry and Sculpture Workshop — Turkish archaeological site in Gaziantep, Turkey."
+    },
+    {
+      "id": "gaziantep-liberation-mosque",
+      "name": "Liberation mosque",
+      "built": 1892,
+      "yearDisplay": "1892",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 37.060306,
+      "lng": 37.375694,
+      "condition": "Church building in Gaziantep Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Liberation_Mosque",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gaziantep, Southeastern Anatolia",
+      "summary": "Liberation mosque — Church building in Gaziantep Province, Turkey."
+    },
+    {
+      "id": "gaziantep-birecik-dam",
+      "name": "Birecik Dam",
+      "built": 2000,
+      "yearDisplay": "2000",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 37.05392,
+      "lng": 37.88986,
+      "condition": "Dam in Gaziantep, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Birecik_Dam",
+      "notability": 36,
+      "themes": [],
+      "location": "Gaziantep, Southeastern Anatolia",
+      "summary": "Birecik Dam — Dam in Gaziantep, Turkey."
+    },
+    {
+      "id": "gaziantep-zeugma-mosaic-museum",
+      "name": "Zeugma Mosaic Museum",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 37.074881,
+      "lng": 37.386158,
+      "condition": "Museum in Şehitkamil District, Gaziantep, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zeugma_Mosaic_Museum",
+      "notability": 51,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Gaziantep, Southeastern Anatolia",
+      "summary": "Zeugma Mosaic Museum — Museum in Şehitkamil District, Gaziantep, Turkey."
+    },
+    {
+      "id": "gaziantep-gaziantep-stadium",
+      "name": "Gaziantep Stadium",
+      "built": 2016,
+      "yearDisplay": "2016",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 37.123889,
+      "lng": 37.3825,
+      "condition": "Football stadium in Gaziantep, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gaziantep_Stadium",
+      "notability": 44,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Gaziantep, Southeastern Anatolia",
+      "summary": "Gaziantep Stadium — Football stadium in Gaziantep, Turkey."
+    }
+  ]
+}

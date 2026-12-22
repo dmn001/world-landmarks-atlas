@@ -1,0 +1,123 @@
+{
+  "slug": "erzurum",
+  "name": "Erzurum",
+  "nation": "Eastern Anatolia",
+  "tagline": "Eastern Anatolia · 5 Notable Landmarks",
+  "bbox": [
+    40.2422,
+    39.1688,
+    42.5637,
+    40.9249
+  ],
+  "camera": {
+    "center": [
+      41.4029,
+      40.0468
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "erzurum-khakhuli-monastery",
+      "name": "Khakhuli Monastery",
+      "built": 901,
+      "yearDisplay": "901",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.5125,
+      "lng": 41.4551,
+      "condition": "Georgian Orthodox monastery in historical Medieval Georgian Kingdom of Tao (modern-day Turkey), in one of the gorges of the Tortum river, whose main church is now reused as a mosque",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khakhuli_Monastery",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Erzurum, Eastern Anatolia",
+      "summary": "Khakhuli Monastery — Georgian Orthodox monastery in historical Medieval Georgian Kingdom of Tao (modern-day Turkey), in one of the gorges of the Tortum river, whose main church is now reused as a mosque."
+    },
+    {
+      "id": "erzurum-bana-cathedral",
+      "name": "Bana cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.668061,
+      "lng": 42.269961,
+      "condition": "Cathedral in Erzurum, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bana_cathedral",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Erzurum, Eastern Anatolia",
+      "summary": "Bana cathedral — Cathedral in Erzurum, Turkey."
+    },
+    {
+      "id": "erzurum-paland-ken-mountain",
+      "name": "Palandöken Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.848889,
+      "lng": 41.284167,
+      "condition": "Mountain in Erzurum, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palandöken_Mountain",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Erzurum, Eastern Anatolia",
+      "summary": "Palandöken Mountain — Mountain in Erzurum, Turkey."
+    },
+    {
+      "id": "erzurum-kaz-m-karabekir-stadium",
+      "name": "Kazım Karabekir Stadium",
+      "built": 1968,
+      "yearDisplay": "1968",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 39.911,
+      "lng": 41.238,
+      "condition": "Stadium in Erzurum, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kazım_Karabekir_Stadium",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Erzurum, Eastern Anatolia",
+      "summary": "Kazım Karabekir Stadium — Stadium in Erzurum, Turkey."
+    },
+    {
+      "id": "erzurum-baks-museum",
+      "name": "Baksı Museum",
+      "built": 2010,
+      "yearDisplay": "2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 40.385639,
+      "lng": 40.566417,
+      "condition": "Museum in Bayburt, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baksı_Museum",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Erzurum, Eastern Anatolia",
+      "summary": "Baksı Museum — Museum in Bayburt, Turkey."
+    }
+  ]
+}

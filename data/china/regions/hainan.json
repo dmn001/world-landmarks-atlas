@@ -1,0 +1,164 @@
+{
+  "slug": "hainan",
+  "name": "Hainan",
+  "nation": "South Central China",
+  "tagline": "South Central China · 7 Notable Landmarks",
+  "bbox": [
+    108.6152,
+    18.1693,
+    111.0347,
+    20.1636
+  ],
+  "camera": {
+    "center": [
+      109.825,
+      19.1664
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "hainan-hainan-center",
+      "name": "Hainan Center",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 20.01563,
+      "lng": 110.35925,
+      "condition": "Skyscraper in Haikou, Hainan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hainan_Center",
+      "notability": 30,
+      "themes": [],
+      "location": "Hainan, South Central China",
+      "summary": "Hainan Center — Skyscraper in Haikou, Hainan, China."
+    },
+    {
+      "id": "hainan-nanshan-temple",
+      "name": "Nanshan Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 18.304336,
+      "lng": 109.206161,
+      "condition": "Building in Sanya, Hainan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nanshan_Temple_(Sanya)",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hainan, South Central China",
+      "summary": "Nanshan Temple — Building in Sanya, Hainan, China."
+    },
+    {
+      "id": "hainan-sanya-street-circuit",
+      "name": "Sanya Street Circuit",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 18.357778,
+      "lng": 109.734444,
+      "condition": "Street circuit of Sanya in Hainan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanya_Street_Circuit",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Hainan, South Central China",
+      "summary": "Sanya Street Circuit — Street circuit of Sanya in Hainan, China."
+    },
+    {
+      "id": "hainan-temple-of-five-lords",
+      "name": "Temple of Five Lords",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 20.01,
+      "lng": 110.355278,
+      "condition": "Buildings in Haikou, Hainan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_the_Five_Lords",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Temple of the Five Lords",
+      "location": "Hainan, South Central China",
+      "summary": "Temple of Five Lords — Buildings in Haikou, Hainan, China."
+    },
+    {
+      "id": "hainan-tianya-haijiao",
+      "name": "Tianya Haijiao",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 18.2911,
+      "lng": 109.347,
+      "condition": "Headland in Sanya, Hainan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tianya_Haijiao",
+      "notability": 33,
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "location": "Hainan, South Central China",
+      "summary": "Tianya Haijiao — Headland in Sanya, Hainan, China."
+    },
+    {
+      "id": "hainan-wuzhi-mountain",
+      "name": "Wuzhi Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 18.89942,
+      "lng": 109.70479,
+      "condition": "Mountain in Hainan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wuzhi_Mountain",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hainan, South Central China",
+      "summary": "Wuzhi Mountain — Mountain in Hainan, China."
+    },
+    {
+      "id": "hainan-guanyin-of-nanshan",
+      "name": "Guanyin of Nanshan",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 18.292222,
+      "lng": 109.208331,
+      "condition": "Statue in Sanya, Hainan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guanyin_of_Nanshan",
+      "notability": 50,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Hainan, South Central China",
+      "summary": "Guanyin of Nanshan — Statue in Sanya, Hainan, China."
+    }
+  ]
+}

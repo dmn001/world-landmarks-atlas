@@ -1,0 +1,409 @@
+{
+  "slug": "east-azerbaijan",
+  "name": "East Azerbaijan",
+  "nation": "Western Iran",
+  "tagline": "Western Iran · 19 Notable Landmarks",
+  "bbox": [
+    45.0894,
+    36.7348,
+    48.4553,
+    39.187
+  ],
+  "camera": {
+    "center": [
+      46.7724,
+      37.9609
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "east-azerbaijan-blue-mosque",
+      "name": "Blue Mosque",
+      "aliases": "Blue Mosque, Tabriz",
+      "built": 1465,
+      "yearDisplay": "1465",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 38.073586,
+      "lng": 46.301078,
+      "location": "East Azerbaijan, Western Iran",
+      "condition": "Mosque in Tabriz, Iranian national heritage site in East Azerbaijan",
+      "summary": "Blue Mosque — Mosque in Tabriz, Iranian national heritage site in East Azerbaijan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Blue_Mosque,_Tabriz",
+      "notability": 66
+    },
+    {
+      "id": "east-azerbaijan-saheb-ol-amr-mosque",
+      "name": "Saheb-ol-Amr Mosque",
+      "built": 1636,
+      "yearDisplay": "1636",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 38.083889,
+      "lng": 46.295556,
+      "condition": "Mosque in East Azerbaijan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saheb-ol-Amr_Mosque",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "East Azerbaijan, Western Iran",
+      "summary": "Saheb-ol-Amr Mosque — Mosque in East Azerbaijan, Iran."
+    },
+    {
+      "id": "east-azerbaijan-amir-nezam-house",
+      "name": "Amir Nezam House",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 38.083083,
+      "lng": 46.306,
+      "condition": "Mansion in Tabriz, Iranian national heritage site in East Azerbaijan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amir_Nezam_House",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "East Azerbaijan, Western Iran",
+      "summary": "Amir Nezam House — Mansion in Tabriz, Iranian national heritage site in East Azerbaijan, Iran."
+    },
+    {
+      "id": "east-azerbaijan-jameh-mosque-of-tabriz",
+      "name": "Jameh Mosque of Tabriz",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 38.080992,
+      "lng": 46.290417,
+      "condition": "Mosque in Tabriz, Iranian national heritage site in East Azerbaijan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jameh_Mosque_of_Tabriz",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "East Azerbaijan, Western Iran",
+      "summary": "Jameh Mosque of Tabriz — Mosque in Tabriz, Iranian national heritage site in East Azerbaijan, Iran."
+    },
+    {
+      "id": "east-azerbaijan-mehr-temple",
+      "name": "Mehr Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 37.332222,
+      "lng": 46.238333,
+      "condition": "Grotto in Maragheh County, Iranian national heritage site in East Azerbaijan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mithra_Temple_of_Maragheh",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Mithra Temple of Maragheh",
+      "location": "East Azerbaijan, Western Iran",
+      "summary": "Mehr Temple — Grotto in Maragheh County, Iranian national heritage site in East Azerbaijan, Iran."
+    },
+    {
+      "id": "east-azerbaijan-qahqaheh-castle",
+      "name": "Qahqaheh Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 38.75707,
+      "lng": 47.541822,
+      "condition": "Iranian national heritage site in East Azerbaijan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qahqaheh_Castle",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "East Azerbaijan, Western Iran",
+      "summary": "Qahqaheh Castle — Iranian national heritage site in East Azerbaijan, Iran."
+    },
+    {
+      "id": "east-azerbaijan-red-dome-maragheh",
+      "name": "Red Dome (Maragheh)",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 37.381444,
+      "lng": 46.240444,
+      "condition": "Mausoleum tower in Maragheh, Iranian national heritage site in East Azerbaijan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gonbad-e_Sorkh,_Maragheh",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Gonbad-e Sorkh, Maragheh",
+      "location": "East Azerbaijan, Western Iran",
+      "summary": "Red Dome (Maragheh) — Mausoleum tower in Maragheh, Iranian national heritage site in East Azerbaijan, Iran."
+    },
+    {
+      "id": "east-azerbaijan-saint-john-church",
+      "name": "Saint John Church",
+      "aliases": "Saint John Church of Sohrol",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 38.298472,
+      "lng": 46.196389,
+      "location": "East Azerbaijan, Western Iran",
+      "condition": "Church in Sohrol, Iranian national heritage site in East Azerbaijan",
+      "summary": "Saint John Church — Church in Sohrol, Iranian national heritage site in East Azerbaijan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_John_Church_of_Sohrol",
+      "notability": 52
+    },
+    {
+      "id": "east-azerbaijan-tabriz-bazaar",
+      "name": "Tabriz Bazaar",
+      "aliases": "Bazaar of Tabriz",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 38.080772,
+      "lng": 46.292286,
+      "location": "East Azerbaijan, Western Iran",
+      "condition": "UNESCO World Heritage Site · Bazaar in Tabriz, Iranian national heritage site in East Azerbaijan",
+      "summary": "Tabriz Bazaar — UNESCO World Heritage Site · Bazaar in Tabriz, Iranian national heritage site in East Azerbaijan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bazaar_of_Tabriz",
+      "notability": 100
+    },
+    {
+      "id": "east-azerbaijan-urmia-lake-bridge",
+      "name": "Urmia Lake Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 37.793333,
+      "lng": 45.374722,
+      "condition": "Bridge in East Azerbaijan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Urmia_Lake_Bridge",
+      "notability": 33,
+      "themes": [],
+      "location": "East Azerbaijan, Western Iran",
+      "summary": "Urmia Lake Bridge — Bridge in East Azerbaijan, Iran."
+    },
+    {
+      "id": "east-azerbaijan-yadegar-e-emam-stadium",
+      "name": "Yadegar-e Emam Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 38.026667,
+      "lng": 46.295833,
+      "location": "East Azerbaijan, Western Iran",
+      "condition": "Multi-purpose stadium in Tabriz, East Azerbaijan, Iran",
+      "summary": "Yadegar-e Emam Stadium — Multi-purpose stadium in Tabriz, East Azerbaijan, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yadegar-e_Emam_Stadium_(Tabriz)",
+      "notability": 49
+    },
+    {
+      "id": "east-azerbaijan-zahhak-castle",
+      "name": "Zahhak Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 37.385056,
+      "lng": 47.167217,
+      "condition": "Iranian national heritage site in East Azerbaijan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zahhak_Castle",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "East Azerbaijan, Western Iran",
+      "summary": "Zahhak Castle — Iranian national heritage site in East Azerbaijan, Iran."
+    },
+    {
+      "id": "east-azerbaijan-constitution-house-of-tabriz",
+      "name": "Constitution House of Tabriz",
+      "built": 1869,
+      "yearDisplay": "1869",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 38.081711,
+      "lng": 46.288617,
+      "condition": "Building in East Azerbaijan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Constitution_House_of_Tabriz",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "East Azerbaijan, Western Iran",
+      "summary": "Constitution House of Tabriz — Building in East Azerbaijan, Iran."
+    },
+    {
+      "id": "east-azerbaijan-saat-tower",
+      "name": "Saat Tower",
+      "built": 1934,
+      "yearDisplay": "1934",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 38.073611,
+      "lng": 46.295556,
+      "condition": "City hall with clock tower in Tabriz, Iranian national heritage site in East Azerbaijan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sa'at_Tower",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "East Azerbaijan, Western Iran",
+      "summary": "Saat Tower — City hall with clock tower in Tabriz, Iranian national heritage site in East Azerbaijan, Iran."
+    },
+    {
+      "id": "east-azerbaijan-sahand",
+      "name": "Sahand",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 37.73,
+      "lng": 46.5,
+      "location": "East Azerbaijan, Western Iran",
+      "condition": "Stratovolcano in East Azerbaijan, Iran",
+      "summary": "Sahand — Stratovolcano in East Azerbaijan, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sahand",
+      "notability": 56
+    },
+    {
+      "id": "east-azerbaijan-urmia-lake",
+      "name": "Urmia Lake",
+      "aliases": "Lake Urmia",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 37.662,
+      "lng": 45.405,
+      "location": "East Azerbaijan, Western Iran",
+      "condition": "Salt lake in East Azerbaijan, Iran",
+      "summary": "Urmia Lake — Salt lake in East Azerbaijan, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Urmia",
+      "notability": 121
+    },
+    {
+      "id": "east-azerbaijan-azerbaijan-museum",
+      "name": "Azerbaijan Museum",
+      "built": 1958,
+      "yearDisplay": "1958",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 38.073333,
+      "lng": 46.3,
+      "condition": "Museum in Tabriz, Iranian national heritage site in East Azerbaijan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Azerbaijan_Museum",
+      "notability": 40,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "East Azerbaijan, Western Iran",
+      "summary": "Azerbaijan Museum — Museum in Tabriz, Iranian national heritage site in East Azerbaijan, Iran."
+    },
+    {
+      "id": "east-azerbaijan-poets-mausoleum",
+      "name": "Poets Mausoleum",
+      "built": 1971,
+      "yearDisplay": "1971",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 38.083667,
+      "lng": 46.303528,
+      "condition": "Mausoleum in Tabriz, Iranian national heritage site in East Azerbaijan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Poets",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Mausoleum of Poets",
+      "location": "East Azerbaijan, Western Iran",
+      "summary": "Poets Mausoleum — Mausoleum in Tabriz, Iranian national heritage site in East Azerbaijan, Iran."
+    },
+    {
+      "id": "east-azerbaijan-khudafarin-dam",
+      "name": "Khudafarin Dam",
+      "built": 1988,
+      "yearDisplay": "1988",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 39.159722,
+      "lng": 46.934722,
+      "condition": "Dam in Azerbaijan and Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khoda_Afarin_Dam",
+      "notability": 30,
+      "themes": [],
+      "aliases": "Khoda Afarin Dam",
+      "location": "East Azerbaijan, Western Iran",
+      "summary": "Khudafarin Dam — Dam in Azerbaijan and Iran."
+    }
+  ]
+}

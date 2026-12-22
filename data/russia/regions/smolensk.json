@@ -1,0 +1,125 @@
+{
+  "slug": "smolensk",
+  "name": "Smolensk",
+  "nation": "Central Russia",
+  "tagline": "Central Russia · 5 Notable Landmarks",
+  "bbox": [
+    30.7626,
+    53.4144,
+    35.3985,
+    56.0745
+  ],
+  "camera": {
+    "center": [
+      33.0806,
+      54.7445
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "smolensk-assumption-cathedral-in-smolensk",
+      "name": "Assumption Cathedral in Smolensk",
+      "built": 1677,
+      "yearDisplay": "1677",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 54.788889,
+      "lng": 32.054444,
+      "condition": "Principal church of the Smolensk bishopric for 800 years in Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dormition_Cathedral_in_Smolensk",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Dormition Cathedral in Smolensk",
+      "location": "Smolensk, Central Russia",
+      "summary": "Assumption Cathedral in Smolensk — Principal church of the Smolensk bishopric for 800 years in Russia."
+    },
+    {
+      "id": "smolensk-gnezdovo",
+      "name": "Gnezdovo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 54.7847,
+      "lng": 31.8795,
+      "condition": "Archeological site in Smolensk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gnezdovo",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Smolensk, Central Russia",
+      "summary": "Gnezdovo — Archeological site in Smolensk, Russia."
+    },
+    {
+      "id": "smolensk-smolensk-kremlin",
+      "name": "Smolensk Kremlin",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 54.78183,
+      "lng": 32.03913,
+      "condition": "Kremlin in Smolensk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Smolensk_Kremlin",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Smolensk, Central Russia",
+      "summary": "Smolensk Kremlin — Kremlin in Smolensk, Russia."
+    },
+    {
+      "id": "smolensk-immaculate-conception-church-smolensk",
+      "name": "Immaculate Conception Church, Smolensk",
+      "built": 1896,
+      "yearDisplay": "1896",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 54.7733,
+      "lng": 32.0535,
+      "condition": "Church in Smolensk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Immaculate_Conception_Church,_Smolensk",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Smolensk, Central Russia",
+      "summary": "Immaculate Conception Church, Smolensk — Church in Smolensk, Russia."
+    },
+    {
+      "id": "smolensk-landmark",
+      "name": "Национальный парк \"Смоленское Поозерье\"",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 55.5418,
+      "lng": 31.962,
+      "condition": "National park in Smolensk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Smolenskoye_Poozerye_National_Park",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Smolenskoye Poozerye National Park",
+      "location": "Smolensk, Central Russia",
+      "summary": "Национальный парк \"Смоленское Поозерье\" — National park in Smolensk, Russia."
+    }
+  ]
+}

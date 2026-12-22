@@ -1,0 +1,84 @@
+{
+  "slug": "adygea",
+  "name": "Adygea",
+  "nation": "Southern Russia",
+  "tagline": "Southern Russia · 3 Notable Landmarks",
+  "bbox": [
+    38.6719,
+    43.7512,
+    40.7541,
+    45.1935
+  ],
+  "camera": {
+    "center": [
+      39.713,
+      44.4723
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "adygea-maikop-kurgan",
+      "name": "Maikop kurgan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 44.60982,
+      "lng": 40.13125,
+      "condition": "Kurgan in Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maikop_kurgan",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Adygea, Southern Russia",
+      "summary": "Maikop kurgan — Kurgan in Russia."
+    },
+    {
+      "id": "adygea-chugush",
+      "name": "Chugush",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.797222,
+      "lng": 40.210278,
+      "condition": "Mountain in Adygea, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chugush",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Adygea, Southern Russia",
+      "summary": "Chugush — Mountain in Adygea, Russia."
+    },
+    {
+      "id": "adygea-fisht",
+      "name": "Fisht",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.953611,
+      "lng": 39.903056,
+      "condition": "Mountain in Adyega and Krasnodar Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Fisht",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Mount Fisht",
+      "location": "Adygea, Southern Russia",
+      "summary": "Fisht — Mountain in Adyega and Krasnodar Krai, Russia."
+    }
+  ]
+}

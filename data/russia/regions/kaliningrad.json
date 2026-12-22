@@ -1,0 +1,591 @@
+{
+  "slug": "kaliningrad",
+  "name": "Kaliningrad",
+  "nation": "Northwest Russia",
+  "tagline": "Northwest Russia · 28 Notable Landmarks",
+  "bbox": [
+    19.6095,
+    54.3429,
+    22.8484,
+    55.29
+  ],
+  "camera": {
+    "center": [
+      21.229,
+      54.8165
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "kaliningrad-balga-castle",
+      "name": "Balga castle",
+      "built": 1250,
+      "yearDisplay": "1250",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "medieval",
+      "lat": 54.5525,
+      "lng": 19.969444,
+      "condition": "Castle in Kaliningrad, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Balga",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Balga castle — Castle in Kaliningrad, Russia."
+    },
+    {
+      "id": "kaliningrad-k-nigsberg",
+      "name": "Königsberg",
+      "built": 1255,
+      "yearDisplay": "1255",
+      "ruinedYear": 1945,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 54.711472,
+      "lng": 20.509306,
+      "location": "Kaliningrad, Northwest Russia",
+      "condition": "Historic capital of East Prussia, since 1945 Russian territory in Kaliningrad",
+      "summary": "Königsberg — Historic capital of East Prussia, since 1945 Russian territory in Kaliningrad.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Königsberg",
+      "notability": 101
+    },
+    {
+      "id": "kaliningrad-k-nigsberg-castle",
+      "name": "Königsberg Castle",
+      "built": 1255,
+      "yearDisplay": "1255",
+      "ruinedYear": 1968,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 54.710342,
+      "lng": 20.509558,
+      "condition": "Castle in Königsberg, Kaliningrad, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Königsberg_Castle",
+      "notability": 70,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Königsberg Castle — Castle in Königsberg, Kaliningrad, Russia."
+    },
+    {
+      "id": "kaliningrad-juditten-church",
+      "name": "Juditten Church",
+      "built": 1262,
+      "yearDisplay": "1262",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 54.715705,
+      "lng": 20.425146,
+      "condition": "Church in Königsberg (Kaliningrad), Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Juditten_Church",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Juditten Church — Church in Königsberg (Kaliningrad), Russia."
+    },
+    {
+      "id": "kaliningrad-schaaken-castle",
+      "name": "Schaaken Castle",
+      "built": 1270,
+      "yearDisplay": "1270",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 54.905833,
+      "lng": 20.668889,
+      "condition": "Ruined castle in Kaliningrad, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Schaaken_Castle",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Schaaken Castle — Ruined castle in Kaliningrad, Russia."
+    },
+    {
+      "id": "kaliningrad-k-nigsberg-cathedral",
+      "name": "Königsberg Cathedral",
+      "built": 1333,
+      "yearDisplay": "1333",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 54.706389,
+      "lng": 20.511667,
+      "location": "Kaliningrad, Northwest Russia",
+      "condition": "Cathedral in Kaliningrad, Russia",
+      "summary": "Königsberg Cathedral — Cathedral in Kaliningrad, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Königsberg_Cathedral",
+      "notability": 71
+    },
+    {
+      "id": "kaliningrad-rossgarten-gate",
+      "name": "Rossgarten Gate",
+      "built": 1803,
+      "yearDisplay": "1803",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 54.722108,
+      "lng": 20.524181,
+      "condition": "Historical city gate in Kaliningrad, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rossgarten_Gate",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Rossgarten Gate — Historical city gate in Kaliningrad, Russia."
+    },
+    {
+      "id": "kaliningrad-king-s-gate",
+      "name": "King's Gate",
+      "built": 1843,
+      "yearDisplay": "1843",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 54.713611,
+      "lng": 20.535833,
+      "condition": "City gate and museum in Kaliningrad, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/King's_Gate_(Kaliningrad)",
+      "notability": 43,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "King's Gate — City gate and museum in Kaliningrad, Russia."
+    },
+    {
+      "id": "kaliningrad-fort-friedrichsburg",
+      "name": "Fort Friedrichsburg",
+      "built": 1848,
+      "yearDisplay": "1848",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 54.704472,
+      "lng": 20.493356,
+      "condition": "Historical citadel and museum in Kaliningrad, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Friedrichsburg",
+      "notability": 31,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Fort Friedrichsburg — Historical citadel and museum in Kaliningrad, Russia."
+    },
+    {
+      "id": "kaliningrad-sackheim-gate",
+      "name": "Sackheim Gate",
+      "built": 1848,
+      "yearDisplay": "1848",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 54.709606,
+      "lng": 20.538528,
+      "condition": "City gate in Kaliningrad, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sackheim_Gate",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Sackheim Gate — City gate in Kaliningrad, Russia."
+    },
+    {
+      "id": "kaliningrad-deyma",
+      "name": "Deyma",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 54.893611,
+      "lng": 21.089444,
+      "condition": "Anabranch of Pergolya, Kaliningrad Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Deyma",
+      "notability": 32,
+      "themes": [],
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Deyma — Anabranch of Pergolya, Kaliningrad Oblast, Russia."
+    },
+    {
+      "id": "kaliningrad-friedrichstein-castle",
+      "name": "Friedrichstein Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 54.64503,
+      "lng": 20.73263,
+      "condition": "Castle in Russia, formerly East-Prussia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Friedrichstein_Palace",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Friedrichstein Palace",
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Friedrichstein Castle — Castle in Russia, formerly East-Prussia."
+    },
+    {
+      "id": "kaliningrad-rostec-arena",
+      "name": "Rostec Arena",
+      "aliases": "Kaliningrad Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 54.698056,
+      "lng": 20.533889,
+      "location": "Kaliningrad, Northwest Russia",
+      "condition": "Football stadium in Kaliningrad, Russia",
+      "summary": "Rostec Arena — Football stadium in Kaliningrad, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaliningrad_Stadium",
+      "notability": 85
+    },
+    {
+      "id": "kaliningrad-brandenburg-gate",
+      "name": "Brandenburg Gate",
+      "built": 1862,
+      "yearDisplay": "1862",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 54.697222,
+      "lng": 20.494722,
+      "condition": "City gate in Kaliningrad, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brandenburg_Gate_(Kaliningrad)",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Brandenburg Gate — City gate in Kaliningrad, Russia."
+    },
+    {
+      "id": "kaliningrad-k-nigsberg-stock-exchange",
+      "name": "Königsberg Stock Exchange",
+      "built": 1875,
+      "yearDisplay": "1875",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 54.705083,
+      "lng": 20.507575,
+      "condition": "Stock exchange in Kaliningrad, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Königsberg_Stock_Exchange",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Königsberg Stock Exchange — Stock exchange in Kaliningrad, Russia."
+    },
+    {
+      "id": "kaliningrad-baltika-stadium",
+      "name": "Baltika Stadium",
+      "built": 1892,
+      "yearDisplay": "1892",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 54.717407,
+      "lng": 20.489826,
+      "condition": "Football stadium in Kaliningrad, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baltika_Stadium",
+      "notability": 35,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Baltika Stadium — Football stadium in Kaliningrad, Russia."
+    },
+    {
+      "id": "kaliningrad-kaliningrad-zoo",
+      "name": "Kaliningrad Zoo",
+      "built": 1896,
+      "yearDisplay": "1896",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 54.720444,
+      "lng": 20.487373,
+      "condition": "Zoo in Kaliningrad, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaliningrad_Zoo",
+      "notability": 43,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Kaliningrad Zoo — Zoo in Kaliningrad, Russia."
+    },
+    {
+      "id": "kaliningrad-kaliningrad-puppet-theatre",
+      "name": "Kaliningrad Puppet Theatre",
+      "built": 1901,
+      "yearDisplay": "1901",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 54.719444,
+      "lng": 20.475833,
+      "condition": "Puppet theatre in Kaliningrad, Russia, a former church",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaliningrad_Puppet_Theatre",
+      "notability": 31,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Kaliningrad Puppet Theatre — Puppet theatre in Kaliningrad, Russia, a former church."
+    },
+    {
+      "id": "kaliningrad-church-of-the-holy-family-kaliningrad",
+      "name": "Church of the Holy Family (Kaliningrad)",
+      "built": 1904,
+      "yearDisplay": "1904",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 54.697886,
+      "lng": 20.510014,
+      "condition": "Church in Kaliningrad, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Family,_Kaliningrad",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Church of the Holy Family (Kaliningrad) — Church in Kaliningrad, Russia."
+    },
+    {
+      "id": "kaliningrad-queen-louise-bridge",
+      "name": "Queen Louise Bridge",
+      "built": 1904,
+      "yearDisplay": "1904",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 55.083611,
+      "lng": 21.905556,
+      "condition": "Bridge between Lithuania and Kaliningrad Oblast in Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Queen_Louise_Bridge",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Queen Louise Bridge — Bridge between Lithuania and Kaliningrad Oblast in Russia."
+    },
+    {
+      "id": "kaliningrad-saint-adalbert-church-k-nigsberg",
+      "name": "Saint Adalbert Church, Königsberg",
+      "built": 1904,
+      "yearDisplay": "1904",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 54.714722,
+      "lng": 20.465278,
+      "condition": "Church in Kaliningrad, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Adalbert's_Church,_Königsberg",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "St. Adalbert's Church, Königsberg",
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Saint Adalbert Church, Königsberg — Church in Kaliningrad, Russia."
+    },
+    {
+      "id": "kaliningrad-kaliningrad-devau-airport",
+      "name": "Kaliningrad Devau Airport",
+      "built": 1922,
+      "yearDisplay": "1922",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 54.725,
+      "lng": 20.573333,
+      "condition": "Former Kaliningrad airport, now a general aviation airfield in Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaliningrad_Devau_Airport",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Kaliningrad Devau Airport — Former Kaliningrad airport, now a general aviation airfield in Russia."
+    },
+    {
+      "id": "kaliningrad-kaliningrad-railway-station",
+      "name": "Kaliningrad Railway station",
+      "built": 1929,
+      "yearDisplay": "1929",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 54.693574,
+      "lng": 20.498633,
+      "condition": "Railway station in Kaliningrad, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaliningrad_South_railway_station",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Kaliningrad South railway station",
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Kaliningrad Railway station — Railway station in Kaliningrad, Russia."
+    },
+    {
+      "id": "kaliningrad-kreuzkirche",
+      "name": "Kreuzkirche",
+      "built": 1930,
+      "yearDisplay": "1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 54.705722,
+      "lng": 20.522806,
+      "condition": "Church in Kaliningrad, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kreuzkirche,_Kaliningrad",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Kreuzkirche, Kaliningrad",
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Kreuzkirche — Church in Kaliningrad, Russia."
+    },
+    {
+      "id": "kaliningrad-reichsj-gerhof-rominten",
+      "name": "Reichsjägerhof Rominten",
+      "built": 1930,
+      "yearDisplay": "1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 54.380556,
+      "lng": 22.521111,
+      "condition": "Historic hunting lodge in Poland, Kaliningrad",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Reichsjägerhof_Rominten",
+      "notability": 33,
+      "themes": [],
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Reichsjägerhof Rominten — Historic hunting lodge in Poland, Kaliningrad."
+    },
+    {
+      "id": "kaliningrad-vityaz",
+      "name": "Vityaz",
+      "built": 1939,
+      "yearDisplay": "1939",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 54.706148,
+      "lng": 20.499819,
+      "condition": "Motor ship built in 1939 in Kaliningrad, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/RV_Vityaz_(1939)",
+      "notability": 38,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "RV Vityaz (1939)",
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Vityaz — Motor ship built in 1939 in Kaliningrad, Russia."
+    },
+    {
+      "id": "kaliningrad-kaliningrad-regional-amber-museum",
+      "name": "Kaliningrad Regional Amber Museum",
+      "built": 1979,
+      "yearDisplay": "1979",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 54.722361,
+      "lng": 20.523378,
+      "condition": "Museum in Kaliningrad, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaliningrad_Regional_Amber_Museum",
+      "notability": 33,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Kaliningrad Regional Amber Museum — Museum in Kaliningrad, Russia."
+    },
+    {
+      "id": "kaliningrad-cathedral-of-christ-the-saviour-q1077954",
+      "name": "Cathedral of Christ the Saviour",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 54.720833,
+      "lng": 20.503333,
+      "condition": "Russian Orthodox cathedral in Kaliningrad, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Saviour_(Kaliningrad)",
+      "notability": 44,
+      "themes": [],
+      "location": "Kaliningrad, Northwest Russia",
+      "summary": "Cathedral of Christ the Saviour — Russian Orthodox cathedral in Kaliningrad, Russia."
+    }
+  ]
+}

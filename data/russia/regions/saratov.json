@@ -1,0 +1,158 @@
+{
+  "slug": "saratov",
+  "name": "Saratov",
+  "nation": "Volga",
+  "tagline": "Volga · 7 Notable Landmarks",
+  "bbox": [
+    42.4796,
+    49.8097,
+    50.7945,
+    52.8101
+  ],
+  "camera": {
+    "center": [
+      46.6371,
+      51.3099
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "saratov-ukek",
+      "name": "Ukek",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 51.420833,
+      "lng": 45.9625,
+      "condition": "City of the Golden Horde in Saratov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ukek",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Saratov, Volga",
+      "summary": "Ukek — City of the Golden Horde in Saratov, Russia."
+    },
+    {
+      "id": "saratov-radishchev-art-museum",
+      "name": "Radishchev Art Museum",
+      "built": 1885,
+      "yearDisplay": "1885",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 51.5322,
+      "lng": 46.0353,
+      "condition": "Art museum in Saratov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Radishchev_Art_Museum",
+      "notability": 33,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Saratov, Volga",
+      "summary": "Radishchev Art Museum — Art museum in Saratov, Russia."
+    },
+    {
+      "id": "saratov-saratov-state-university",
+      "name": "Saratov State University",
+      "built": 1909,
+      "yearDisplay": "1909",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 51.538828,
+      "lng": 46.010245,
+      "condition": "University in Saratov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saratov_State_University",
+      "notability": 45,
+      "themes": [],
+      "location": "Saratov, Volga",
+      "summary": "Saratov State University — University in Saratov, Russia."
+    },
+    {
+      "id": "saratov-saratov-reservoir",
+      "name": "Saratov Reservoir",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 52.051389,
+      "lng": 47.755278,
+      "condition": "Reservoir in Samara, Saratov, and Ulaynovsk Oblasts, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saratov_Reservoir",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Saratov, Volga",
+      "summary": "Saratov Reservoir — Reservoir in Samara, Saratov, and Ulaynovsk Oblasts, Russia."
+    },
+    {
+      "id": "saratov-saratov-hydroelectric-station",
+      "name": "Saratov Hydroelectric Station",
+      "built": 1956,
+      "yearDisplay": "1956",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 52.053028,
+      "lng": 47.754944,
+      "condition": "Hydroelectric power station in Saratov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saratov_Hydroelectric_Station",
+      "notability": 33,
+      "themes": [],
+      "location": "Saratov, Volga",
+      "summary": "Saratov Hydroelectric Station — Hydroelectric power station in Saratov, Russia."
+    },
+    {
+      "id": "saratov-saratov-bridge",
+      "name": "Saratov Bridge",
+      "built": 1965,
+      "yearDisplay": "1965",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 51.517222,
+      "lng": 46.070556,
+      "condition": "Bridge across the Volga River in the city of Saratov in Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saratov_Bridge",
+      "notability": 42,
+      "themes": [],
+      "location": "Saratov, Volga",
+      "summary": "Saratov Bridge — Bridge across the Volga River in the city of Saratov in Russia."
+    },
+    {
+      "id": "saratov-khvalynsky-national-park",
+      "name": "Khvalynsky National Park",
+      "built": 1994,
+      "yearDisplay": "1994",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 52.569148,
+      "lng": 47.970668,
+      "condition": "National park in Saratov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khvalynsky_National_Park",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Saratov, Volga",
+      "summary": "Khvalynsky National Park — National park in Saratov, Russia."
+    }
+  ]
+}

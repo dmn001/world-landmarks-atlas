@@ -1,0 +1,44 @@
+{
+  "slug": "penza",
+  "name": "Penza",
+  "nation": "Volga",
+  "tagline": "Volga · 1 Notable Landmarks",
+  "bbox": [
+    42.0875,
+    52.3161,
+    46.9832,
+    54.017
+  ],
+  "camera": {
+    "center": [
+      44.5353,
+      53.1666
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "penza-tarkhany",
+      "name": "Tarkhany",
+      "built": 1939,
+      "yearDisplay": "1939",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.991842,
+      "lng": 43.673786,
+      "condition": "Museum in Penza, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tarkhany",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Penza, Volga",
+      "summary": "Tarkhany — Museum in Penza, Russia."
+    }
+  ]
+}

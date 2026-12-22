@@ -1,0 +1,820 @@
+{
+  "slug": "manitoba",
+  "name": "Manitoba",
+  "nation": "Western Canada",
+  "tagline": "Western Canada · 40 Notable Landmarks",
+  "bbox": [
+    -102.0016,
+    48.9927,
+    -88.947,
+    60.0001
+  ],
+  "camera": {
+    "center": [
+      -95.4743,
+      54.4964
+    ],
+    "zoom": 4.8,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "manitoba-prince-of-wales-fort",
+      "name": "Prince of Wales Fort",
+      "built": 1717,
+      "yearDisplay": "1717",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 58.797149,
+      "lng": -94.213289,
+      "condition": "18th century fortification in Churchill, Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Prince_of_Wales_Fort",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Prince of Wales Fort — 18th century fortification in Churchill, Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-fort-la-reine",
+      "name": "Fort La Reine",
+      "built": 1738,
+      "yearDisplay": "1738",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 49.9512,
+      "lng": -98.3276,
+      "condition": "Building in Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_La_Reine",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Fort La Reine — Building in Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-esplanade-riel",
+      "name": "Esplanade Riel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 49.8908,
+      "lng": -97.1269,
+      "condition": "Footbridge in Winnipeg, Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Esplanade_Riel",
+      "notability": 32,
+      "themes": [],
+      "location": "Manitoba, Western Canada",
+      "summary": "Esplanade Riel — Footbridge in Winnipeg, Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-gimli-motorsports-park",
+      "name": "Gimli Motorsports Park",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 50.626389,
+      "lng": -97.051389,
+      "condition": "Multi-track motorsports facility in Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gimli_Motorsports_Park",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Gimli Motorsports Park — Multi-track motorsports facility in Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-tin-can-cathedral",
+      "name": "Tin Can Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 49.9123,
+      "lng": -97.1341,
+      "location": "Manitoba, Western Canada",
+      "condition": "First independent Ukrainian church in North America, Manitoba",
+      "summary": "Tin Can Cathedral — First independent Ukrainian church in North America, Manitoba.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tin_Can_Cathedral",
+      "notability": 57
+    },
+    {
+      "id": "manitoba-burton-cummings-theatre",
+      "name": "Burton Cummings Theatre",
+      "built": 1907,
+      "yearDisplay": "1907",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 49.8958,
+      "lng": -97.1436,
+      "condition": "Performing arts centre and former cinema in Winnipeg, Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Burton_Cummings_Theatre",
+      "notability": 35,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Burton Cummings Theatre — Performing arts centre and former cinema in Winnipeg, Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-winnipeg-art-gallery",
+      "name": "Winnipeg Art Gallery",
+      "built": 1912,
+      "yearDisplay": "1912",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 49.889444,
+      "lng": -97.150556,
+      "condition": "Art museum in Winnipeg, Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Winnipeg_Art_Gallery",
+      "notability": 33,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Winnipeg Art Gallery — Art museum in Winnipeg, Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-fort-garry-hotel",
+      "name": "Fort Garry Hotel",
+      "built": 1913,
+      "yearDisplay": "1913",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 49.887778,
+      "lng": -97.136667,
+      "condition": "Building in Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Garry_Hotel",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Fort Garry Hotel — Building in Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-manitoba-legislative-building",
+      "name": "Manitoba Legislative Building",
+      "built": 1920,
+      "yearDisplay": "1920",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 49.884444,
+      "lng": -97.146944,
+      "condition": "Building in Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Manitoba_Legislative_Building",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Manitoba Legislative Building — Building in Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-international-peace-garden",
+      "name": "International Peace Garden",
+      "built": 1932,
+      "yearDisplay": "1932",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 49.0,
+      "lng": -100.059491,
+      "condition": "Park on the Canada-United States border",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/International_Peace_Garden",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "International Peace Garden — Park on the Canada-United States border."
+    },
+    {
+      "id": "manitoba-baldy-mountain",
+      "name": "Baldy Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.4686,
+      "lng": -100.728,
+      "condition": "Mountain in Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baldy_Mountain_(Manitoba)",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Baldy Mountain — Mountain in Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-cedar-lake",
+      "name": "Cedar Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 53.366667,
+      "lng": -100.0,
+      "condition": "Lake on the Saskatchewan River in Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cedar_Lake_(Manitoba)",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Cedar Lake — Lake on the Saskatchewan River in Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-dauphin-lake",
+      "name": "Dauphin Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.2696,
+      "lng": -99.7792,
+      "condition": "Lake in Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dauphin_Lake",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Dauphin Lake — Lake in Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-falcon-lake",
+      "name": "Falcon Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.7031,
+      "lng": -95.2483,
+      "condition": "Lake in Unorganized Division No. 1, Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Falcon_Lake_(Manitoba)",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Falcon Lake — Lake in Unorganized Division No. 1, Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-gods-lake",
+      "name": "Gods Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 54.673889,
+      "lng": -94.246667,
+      "condition": "Lake in Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gods_Lake",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Gods Lake — Lake in Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-island-lake",
+      "name": "Island Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 53.783333,
+      "lng": -94.666667,
+      "condition": "Lake in Unorganized Division No. 22, Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Island_Lake_(Manitoba)",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Island Lake — Lake in Unorganized Division No. 22, Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-lake-agassiz",
+      "name": "Lake Agassiz",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 51.0,
+      "lng": -98.0,
+      "location": "Manitoba, Western Canada",
+      "condition": "Glacial lake in North America, Manitoba",
+      "summary": "Lake Agassiz — Glacial lake in North America, Manitoba.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Agassiz",
+      "notability": 74
+    },
+    {
+      "id": "manitoba-lake-manitoba",
+      "name": "Lake Manitoba",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 50.996111,
+      "lng": -98.761889,
+      "location": "Manitoba, Western Canada",
+      "condition": "Lake in Manitoba, Canada",
+      "summary": "Lake Manitoba — Lake in Manitoba, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Manitoba",
+      "notability": 73
+    },
+    {
+      "id": "manitoba-lake-winnipeg",
+      "name": "Lake Winnipeg",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 52.116667,
+      "lng": -97.25,
+      "location": "Manitoba, Western Canada",
+      "condition": "Lake in Manitoba, Canada",
+      "summary": "Lake Winnipeg — Lake in Manitoba, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Winnipeg",
+      "notability": 112
+    },
+    {
+      "id": "manitoba-lake-winnipegosis",
+      "name": "Lake Winnipegosis",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 52.5,
+      "lng": -100.0,
+      "location": "Manitoba, Western Canada",
+      "condition": "Lake in Manitoba, Canada",
+      "summary": "Lake Winnipegosis — Lake in Manitoba, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Winnipegosis",
+      "notability": 65
+    },
+    {
+      "id": "manitoba-lake-of-the-woods",
+      "name": "Lake of the Woods",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 49.090278,
+      "lng": -95.238889,
+      "location": "Manitoba, Western Canada",
+      "condition": "Large glacial lake in the Canadian provinces of Manitoba and Ontario and the U.S. state of Minnesota",
+      "summary": "Lake of the Woods — Large glacial lake in the Canadian provinces of Manitoba and Ontario and the U.S. state of Minnesota.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_of_the_Woods",
+      "notability": 78
+    },
+    {
+      "id": "manitoba-molson-lake",
+      "name": "Molson Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 54.201111,
+      "lng": -96.75,
+      "condition": "Lake in Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Molson_Lake_(Manitoba)",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Molson Lake — Lake in Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-nueltin-lake",
+      "name": "Nueltin Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 59.99933,
+      "lng": -99.8339,
+      "condition": "Large glacial lake in northern Manitoba and southern Nunavut, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nueltin_Lake",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Nueltin Lake — Large glacial lake in northern Manitoba and southern Nunavut, Canada."
+    },
+    {
+      "id": "manitoba-pekwachnamaykoskwaskwaypinwanik-lake",
+      "name": "Pekwachnamaykoskwaskwaypinwanik Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 54.0283,
+      "lng": -93.5336,
+      "condition": "Lake in Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pekwachnamaykoskwaskwaypinwanik_Lake",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Pekwachnamaykoskwaskwaypinwanik Lake — Lake in Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-playgreen-lake",
+      "name": "Playgreen Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 53.866667,
+      "lng": -98.083333,
+      "condition": "Lake in Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Playgreen_Lake",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Playgreen Lake — Lake in Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-saint-martin-crater",
+      "name": "Saint Martin crater",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.7833,
+      "lng": -98.5333,
+      "condition": "Impact crater in Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Martin_impact_structure",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Saint Martin impact structure",
+      "location": "Manitoba, Western Canada",
+      "summary": "Saint Martin crater — Impact crater in Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-southern-indian-lake",
+      "name": "Southern Indian Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 57.133333,
+      "lng": -98.816667,
+      "condition": "Lake in Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Southern_Indian_Lake",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Southern Indian Lake — Lake in Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-stupid-lake",
+      "name": "Stupid Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 55.67875,
+      "lng": -93.45025,
+      "condition": "Lake in Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stupid_Lake",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Stupid Lake — Lake in Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-turtle-mountain",
+      "name": "Turtle Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.0,
+      "lng": -100.333,
+      "condition": "Plateau on the US-Canadian border in Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Turtle_Mountain_(plateau)",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Turtle Mountain — Plateau on the US-Canadian border in Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-west-hawk-lake",
+      "name": "West Hawk Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.765,
+      "lng": -95.1878,
+      "condition": "Lake in Manitoba and Ontario, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/West_Hawk_Lake",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "West Hawk Lake — Lake in Manitoba and Ontario, Canada."
+    },
+    {
+      "id": "manitoba-polo-park",
+      "name": "Polo Park",
+      "built": 1959,
+      "yearDisplay": "1959",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 49.8838,
+      "lng": -97.199,
+      "condition": "Shopping center in Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Polo_Park",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Polo Park — Shopping center in Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-manitoba-museum",
+      "name": "Manitoba Museum",
+      "built": 1965,
+      "yearDisplay": "1965",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 49.9001,
+      "lng": -97.13642,
+      "condition": "Provincial human and natural history museum in Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Manitoba_Museum",
+      "notability": 30,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Manitoba Museum — Provincial human and natural history museum in Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-saint-boniface-cathedral",
+      "name": "Saint Boniface Cathedral",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 49.8893,
+      "lng": -97.122,
+      "condition": "Church building in Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Boniface_Cathedral",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "St. Boniface Cathedral",
+      "location": "Manitoba, Western Canada",
+      "summary": "Saint Boniface Cathedral — Church building in Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-polar-bear-jail",
+      "name": "Polar bear jail",
+      "built": 1981,
+      "yearDisplay": "1981",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 58.753681,
+      "lng": -94.073822,
+      "condition": "Holding facility for polar bears in Churchill, Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Polar_bear_jail",
+      "notability": 53,
+      "themes": [],
+      "location": "Manitoba, Western Canada",
+      "summary": "Polar bear jail — Holding facility for polar bears in Churchill, Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-ralph-cantafio-soccer-complex",
+      "name": "Ralph Cantafio Soccer Complex",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 49.8061,
+      "lng": -97.1487,
+      "condition": "Sporting venue in Winnipeg, Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ralph_Cantafio_Soccer_Complex",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Ralph Cantafio Soccer Complex — Sporting venue in Winnipeg, Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-canada-life-centre",
+      "name": "Canada Life Centre",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 49.892778,
+      "lng": -97.143611,
+      "location": "Manitoba, Western Canada",
+      "condition": "Sports venue in Winnipeg, Manitoba",
+      "summary": "Canada Life Centre — Sports venue in Winnipeg, Manitoba.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canada_Life_Centre",
+      "notability": 62
+    },
+    {
+      "id": "manitoba-canadian-museum-for-human-rights",
+      "name": "Canadian Museum for Human Rights",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 49.890643,
+      "lng": -97.131093,
+      "condition": "National museum in Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canadian_Museum_for_Human_Rights",
+      "notability": 43,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Canadian Museum for Human Rights — National museum in Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-manitoba-hydro-place",
+      "name": "Manitoba Hydro Place",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 49.89204,
+      "lng": -97.1463,
+      "condition": "Skyscraper in Winnipeg, Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Manitoba_Hydro_Place",
+      "notability": 30,
+      "themes": [],
+      "location": "Manitoba, Western Canada",
+      "summary": "Manitoba Hydro Place — Skyscraper in Winnipeg, Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-wapusk-national-park",
+      "name": "Wapusk National Park",
+      "built": 2010,
+      "yearDisplay": "2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 57.7739,
+      "lng": -93.3714,
+      "condition": "Canadian national park in northern Manitoba on Hudson Bay, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wapusk_National_Park",
+      "notability": 49,
+      "themes": [
+        "nature"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Wapusk National Park — Canadian national park in northern Manitoba on Hudson Bay, Canada."
+    },
+    {
+      "id": "manitoba-princess-auto-stadium",
+      "name": "Princess Auto Stadium",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 49.807778,
+      "lng": -97.143056,
+      "condition": "Stadium in Winnipeg, Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Princess_Auto_Stadium",
+      "notability": 54,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Manitoba, Western Canada",
+      "summary": "Princess Auto Stadium — Stadium in Winnipeg, Manitoba, Canada."
+    }
+  ]
+}

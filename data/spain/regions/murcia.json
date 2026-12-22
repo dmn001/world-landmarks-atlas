@@ -1,0 +1,350 @@
+{
+  "slug": "murcia",
+  "name": "Murcia",
+  "nation": "Eastern Spain",
+  "tagline": "Eastern Spain · 16 Notable Landmarks",
+  "bbox": [
+    -2.3385,
+    37.381,
+    -0.7012,
+    38.7541
+  ],
+  "camera": {
+    "center": [
+      -1.5198,
+      38.0675
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "murcia-roman-theatre-of-cartagena",
+      "name": "Roman Theatre of Cartagena",
+      "built": -100,
+      "yearDisplay": "100 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 37.5995,
+      "lng": -0.9841,
+      "condition": "Cultural property in Cartagena, Murcia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Theatre_(Cartagena)",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Roman Theatre (Cartagena)",
+      "location": "Murcia, Eastern Spain",
+      "summary": "Roman Theatre of Cartagena — Cultural property in Cartagena, Murcia, Spain."
+    },
+    {
+      "id": "murcia-murcia-s-cathedral",
+      "name": "Murcia's Cathedral",
+      "built": 1291,
+      "yearDisplay": "1291",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 37.98404,
+      "lng": -1.12865,
+      "condition": "Cultural property in Murcia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Murcia_Cathedral",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Murcia Cathedral",
+      "location": "Murcia, Eastern Spain",
+      "summary": "Murcia's Cathedral — Cultural property in Murcia, Spain."
+    },
+    {
+      "id": "murcia-monasterio-de-santa-clara-la-real",
+      "name": "Monasterio de Santa Clara la Real",
+      "built": 1367,
+      "yearDisplay": "1367",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 37.988056,
+      "lng": -1.130278,
+      "condition": "Cultural property in Murcia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Monastery_of_Saint_Clare",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Royal Monastery of Saint Clare",
+      "location": "Murcia, Eastern Spain",
+      "summary": "Monasterio de Santa Clara la Real — Cultural property in Murcia, Spain."
+    },
+    {
+      "id": "murcia-basilica-of-the-most-holy-true-cross",
+      "name": "Basilica of the Most Holy True Cross",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 38.1075,
+      "lng": -1.86,
+      "condition": "Minor basilica cultural property in Caravaca de la Cruz, Murcia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Vera_Cruz",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Basilica of Vera Cruz",
+      "location": "Murcia, Eastern Spain",
+      "summary": "Basilica of the Most Holy True Cross — Minor basilica cultural property in Caravaca de la Cruz, Murcia, Spain."
+    },
+    {
+      "id": "murcia-castle-of-lorca",
+      "name": "Castle of Lorca",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 37.6775,
+      "lng": -1.705833,
+      "condition": "Castle in Lorca, Murcia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Lorca",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Murcia, Eastern Spain",
+      "summary": "Castle of Lorca — Castle in Lorca, Murcia, Spain."
+    },
+    {
+      "id": "murcia-estadio-cartagonova",
+      "name": "Estadio Cartagonova",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 37.609746,
+      "lng": -0.995977,
+      "condition": "Association football venue in Cartagena, Murcia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Cartagonova",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Murcia, Eastern Spain",
+      "summary": "Estadio Cartagonova — Association football venue in Cartagena, Murcia, Spain."
+    },
+    {
+      "id": "murcia-estadio-francisco-art-s-carrasco",
+      "name": "Estadio Francisco Artés Carrasco",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 37.638817,
+      "lng": -1.735122,
+      "condition": "Multi-use stadium in Lorca, Murcia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Francisco_Artés_Carrasco",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Murcia, Eastern Spain",
+      "summary": "Estadio Francisco Artés Carrasco — Multi-use stadium in Lorca, Murcia, Spain."
+    },
+    {
+      "id": "murcia-estadio-de-la-condomina",
+      "name": "Estadio de La Condomina",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 37.986111,
+      "lng": -1.121389,
+      "condition": "Football stadium in Murcia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_de_La_Condomina",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Murcia, Eastern Spain",
+      "summary": "Estadio de La Condomina — Football stadium in Murcia, Spain."
+    },
+    {
+      "id": "murcia-punic-wall-of-cartagena",
+      "name": "Punic wall of Cartagena",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 37.604167,
+      "lng": -0.978611,
+      "condition": "City wall in Cartagena, Murcia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Punic_wall_of_Cartagena",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Murcia, Eastern Spain",
+      "summary": "Punic wall of Cartagena — City wall in Cartagena, Murcia, Spain."
+    },
+    {
+      "id": "murcia-sanctuary-of-our-lady-of-the-fuensanta",
+      "name": "Sanctuary of Our Lady of the Fuensanta",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 37.937507,
+      "lng": -1.118323,
+      "condition": "Church in south east Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanctuary_of_Our_Lady_of_Fuensanta",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Sanctuary of Our Lady of Fuensanta",
+      "location": "Murcia, Eastern Spain",
+      "summary": "Sanctuary of Our Lady of the Fuensanta — Church in south east Spain."
+    },
+    {
+      "id": "murcia-castle-of-san-juli-n",
+      "name": "Castle of San Julián",
+      "built": 1883,
+      "yearDisplay": "1883",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 37.581564,
+      "lng": -0.965917,
+      "condition": "Castle in Cartagena, Murcia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castillo_de_San_Julián",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Castillo de San Julián",
+      "location": "Murcia, Eastern Spain",
+      "summary": "Castle of San Julián — Castle in Cartagena, Murcia, Spain."
+    },
+    {
+      "id": "murcia-cape-palos",
+      "name": "Cape Palos",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.636111,
+      "lng": -0.689444,
+      "condition": "Cape and locality in Murcia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Palos",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Murcia, Eastern Spain",
+      "summary": "Cape Palos — Cape and locality in Murcia, Spain."
+    },
+    {
+      "id": "murcia-la-manga",
+      "name": "La Manga",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.654444,
+      "lng": -0.720833,
+      "condition": "Spit in Murcia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Manga",
+      "notability": 60,
+      "themes": [
+        "nature"
+      ],
+      "location": "Murcia, Eastern Spain",
+      "summary": "La Manga — Spit in Murcia, Spain."
+    },
+    {
+      "id": "murcia-la-manga-club",
+      "name": "La Manga Club",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 37.606389,
+      "lng": -0.802778,
+      "condition": "Spanish holiday, sports and leisure resort in Murcia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Manga_Club",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Murcia, Eastern Spain",
+      "summary": "La Manga Club — Spanish holiday, sports and leisure resort in Murcia, Spain."
+    },
+    {
+      "id": "murcia-palacio-de-deportes-de-murcia",
+      "name": "Palacio de Deportes de Murcia",
+      "built": 1994,
+      "yearDisplay": "1994",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 37.994036,
+      "lng": -1.112783,
+      "condition": "Sports arena in Murcia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palacio_de_Deportes_de_Murcia",
+      "notability": 30,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Murcia, Eastern Spain",
+      "summary": "Palacio de Deportes de Murcia — Sports arena in Murcia, Spain."
+    },
+    {
+      "id": "murcia-estadio-nueva-condomina",
+      "name": "Estadio Nueva Condomina",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 38.042222,
+      "lng": -1.144722,
+      "condition": "Football stadium in Murcia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Nueva_Condomina",
+      "notability": 50,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Murcia, Eastern Spain",
+      "summary": "Estadio Nueva Condomina — Football stadium in Murcia, Spain."
+    }
+  ]
+}

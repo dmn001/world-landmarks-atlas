@@ -1,0 +1,108 @@
+{
+  "slug": "melilla",
+  "name": "Melilla",
+  "nation": "Southern Spain",
+  "tagline": "Southern Spain · 4 Notable Landmarks",
+  "bbox": [
+    -2.9669,
+    35.2679,
+    -2.9129,
+    35.3298
+  ],
+  "camera": {
+    "center": [
+      -2.9399,
+      35.2989
+    ],
+    "zoom": 10.6,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "melilla-melilla-museum",
+      "name": "Melilla Museum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 35.293543,
+      "lng": -2.93394,
+      "condition": "Museum in Melilla documenting its history in Morocco",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Melilla_Museum",
+      "notability": 43,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Melilla, Southern Spain",
+      "summary": "Melilla Museum — Museum in Melilla documenting its history in Morocco."
+    },
+    {
+      "id": "melilla-melilla-la-vieja",
+      "name": "Melilla la Vieja",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 35.294,
+      "lng": -2.934,
+      "location": "Melilla, Southern Spain",
+      "condition": "Citadel in the Spanish city of Melilla",
+      "summary": "Melilla la Vieja — Citadel in the Spanish city of Melilla.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Melilla_la_Vieja",
+      "notability": 83
+    },
+    {
+      "id": "melilla-statue-of-francisco-franco",
+      "name": "Statue of Francisco Franco",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 35.292857,
+      "lng": -2.933694,
+      "condition": "Statue in the Spanish North African exclave of Melilla in Morocco",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Statue_of_Francisco_Franco,_Melilla",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Statue of Francisco Franco, Melilla",
+      "location": "Melilla, Southern Spain",
+      "summary": "Statue of Francisco Franco — Statue in the Spanish North African exclave of Melilla in Morocco."
+    },
+    {
+      "id": "melilla-teatro-kursaal",
+      "name": "Teatro Kursaal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 35.294114,
+      "lng": -2.939283,
+      "condition": "Theatre in Melilla, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Theatre_Kursaal-Fernando_Arrabal",
+      "notability": 31,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Theatre Kursaal-Fernando Arrabal",
+      "location": "Melilla, Southern Spain",
+      "summary": "Teatro Kursaal — Theatre in Melilla, Spain."
+    }
+  ]
+}

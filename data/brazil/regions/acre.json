@@ -1,0 +1,43 @@
+{
+  "slug": "acre",
+  "name": "Acre",
+  "nation": "North Brazil",
+  "tagline": "North Brazil · 1 Notable Landmarks",
+  "bbox": [
+    -74.0185,
+    -11.1411,
+    -66.6489,
+    -7.1179
+  ],
+  "camera": {
+    "center": [
+      -70.3337,
+      -9.1295
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "acre-serra-do-divisor-national-park",
+      "name": "Serra do Divisor National Park",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.36,
+      "lng": -73.33,
+      "condition": "Brazilian National Park in Acre, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Serra_do_Divisor_National_Park",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Acre, North Brazil",
+      "summary": "Serra do Divisor National Park — Brazilian National Park in Acre, Brazil."
+    }
+  ]
+}

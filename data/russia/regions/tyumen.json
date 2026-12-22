@@ -1,0 +1,104 @@
+{
+  "slug": "tyumen",
+  "name": "Tyumen",
+  "nation": "Ural",
+  "tagline": "Ural · 4 Notable Landmarks",
+  "bbox": [
+    64.8274,
+    55.132,
+    75.1595,
+    59.9892
+  ],
+  "camera": {
+    "center": [
+      69.9934,
+      57.5606
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "tyumen-chimgi-tura",
+      "name": "Chimgi-Tura",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 57.153333,
+      "lng": 65.515556,
+      "condition": "Human settlement in Tyumen, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chimgi-Tura",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tyumen, Ural",
+      "summary": "Chimgi-Tura — Human settlement in Tyumen, Russia."
+    },
+    {
+      "id": "tyumen-ingala-valley",
+      "name": "Ingala Valley",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 56.406389,
+      "lng": 65.937222,
+      "condition": "Archaeological site in Isetsky District, Tyumen, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ingala_Valley",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tyumen, Ural",
+      "summary": "Ingala Valley — Archaeological site in Isetsky District, Tyumen, Russia."
+    },
+    {
+      "id": "tyumen-isker",
+      "name": "Isker",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 58.14942,
+      "lng": 68.52048,
+      "condition": "Medieval Tatar fortress in Tyumen, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qashliq",
+      "notability": 69,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Qashliq",
+      "location": "Tyumen, Ural",
+      "summary": "Isker — Medieval Tatar fortress in Tyumen, Russia."
+    },
+    {
+      "id": "tyumen-tobolsk-kremlin",
+      "name": "Tobolsk Kremlin",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 58.1989,
+      "lng": 68.2528,
+      "condition": "Late middle ages fortress in Tobolsk, Tumen Oblast, Tyumen, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tobolsk_Kremlin",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tyumen, Ural",
+      "summary": "Tobolsk Kremlin — Late middle ages fortress in Tobolsk, Tumen Oblast, Tyumen, Russia."
+    }
+  ]
+}

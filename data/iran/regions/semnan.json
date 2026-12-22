@@ -1,0 +1,124 @@
+{
+  "slug": "semnan",
+  "name": "Semnan",
+  "nation": "Northern Iran",
+  "tagline": "Northern Iran · 5 Notable Landmarks",
+  "bbox": [
+    51.7889,
+    34.325,
+    57.0872,
+    37.3544
+  ],
+  "camera": {
+    "center": [
+      54.4381,
+      35.8397
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "semnan-gerdkuh",
+      "name": "Gerdkuh",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 36.161944,
+      "lng": 54.156667,
+      "condition": "Castle in Damghan County, Iranian national heritage site in Semnan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gerdkuh",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Semnan, Northern Iran",
+      "summary": "Gerdkuh — Castle in Damghan County, Iranian national heritage site in Semnan, Iran."
+    },
+    {
+      "id": "semnan-hecatompylos",
+      "name": "Hecatompylos",
+      "aliases": "Qumis, Iran",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 35.953053,
+      "lng": 54.103672,
+      "location": "Semnan, Northern Iran",
+      "condition": "Former city in Persia, Semnan",
+      "summary": "Hecatompylos — Former city in Persia, Semnan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qumis,_Iran",
+      "notability": 50
+    },
+    {
+      "id": "semnan-tepe-hissar",
+      "name": "Tepe Hissar",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.154544,
+      "lng": 54.384964,
+      "condition": "Neolithic and Bronze Age site in northern Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tepe_Hissar",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Semnan, Northern Iran",
+      "summary": "Tepe Hissar — Neolithic and Bronze Age site in northern Iran."
+    },
+    {
+      "id": "semnan-kavir-national-park",
+      "name": "Kavir National Park",
+      "built": 1964,
+      "yearDisplay": "1964",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 34.6347,
+      "lng": 52.4333,
+      "condition": "National park of Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kavir_National_Park",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Semnan, Northern Iran",
+      "summary": "Kavir National Park — National park of Iran."
+    },
+    {
+      "id": "semnan-khar-turan-national-park",
+      "name": "Khar Turan National Park",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 35.718056,
+      "lng": 56.088889,
+      "condition": "National park of Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khar_Turan_National_Park",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Semnan, Northern Iran",
+      "summary": "Khar Turan National Park — National park of Iran."
+    }
+  ]
+}

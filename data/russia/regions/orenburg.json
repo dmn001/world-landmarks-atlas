@@ -1,0 +1,83 @@
+{
+  "slug": "orenburg",
+  "name": "Orenburg",
+  "nation": "Volga",
+  "tagline": "Volga · 3 Notable Landmarks",
+  "bbox": [
+    50.767,
+    50.4746,
+    61.6637,
+    54.3772
+  ],
+  "camera": {
+    "center": [
+      56.2154,
+      52.4259
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "orenburg-orenburg-caravanserai",
+      "name": "Orenburg Caravanserai",
+      "built": 1837,
+      "yearDisplay": "1837",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 51.771429,
+      "lng": 55.093404,
+      "condition": "Historic site in Orenburg, Orenburg Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Orenburg_Caravanserai",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Orenburg, Volga",
+      "summary": "Orenburg Caravanserai — Historic site in Orenburg, Orenburg Oblast, Russia."
+    },
+    {
+      "id": "orenburg-gazovik-stadium",
+      "name": "Gazovik Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 51.785064,
+      "lng": 55.221081,
+      "condition": "Multi-purpose stadium in Orenburg, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gazovik_Stadium_(Orenburg)",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Orenburg, Volga",
+      "summary": "Gazovik Stadium — Multi-purpose stadium in Orenburg, Russia."
+    },
+    {
+      "id": "orenburg-buzuluksky-bor-national-park",
+      "name": "Buzuluksky Bor National Park",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 53.004167,
+      "lng": 52.115278,
+      "condition": "National park in Samara and Orenburg Oblasts, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Buzuluksky_Bor_National_Park",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Orenburg, Volga",
+      "summary": "Buzuluksky Bor National Park — National park in Samara and Orenburg Oblasts, Russia."
+    }
+  ]
+}

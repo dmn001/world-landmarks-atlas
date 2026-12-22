@@ -1,0 +1,41 @@
+{
+  "slug": "ulyanovsk",
+  "name": "Ulyanovsk",
+  "nation": "Volga",
+  "tagline": "Volga · 1 Notable Landmarks",
+  "bbox": [
+    45.7916,
+    52.5671,
+    50.2571,
+    55.0163
+  ],
+  "camera": {
+    "center": [
+      48.0243,
+      53.7262
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "ulyanovsk-president-bridge",
+      "name": "President Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 54.36,
+      "lng": 48.442778,
+      "condition": "Notable landmark in Ulyanovsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/President_Bridge",
+      "notability": 33,
+      "themes": [],
+      "location": "Ulyanovsk, Volga",
+      "summary": "President Bridge — Notable landmark in Ulyanovsk, Russia."
+    }
+  ]
+}

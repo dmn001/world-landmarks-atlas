@@ -1,0 +1,226 @@
+{
+  "slug": "pernambuco",
+  "name": "Pernambuco",
+  "nation": "Northeast Brazil",
+  "tagline": "Northeast Brazil · 10 Notable Landmarks",
+  "bbox": [
+    -41.3708,
+    -9.4879,
+    -34.8053,
+    -7.2698
+  ],
+  "camera": {
+    "center": [
+      -38.0881,
+      -8.3788
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "pernambuco-kahal-zur-israel-synagogue",
+      "name": "Kahal Zur Israel Synagogue",
+      "built": 1637,
+      "yearDisplay": "1637",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": -8.06131,
+      "lng": -34.87132,
+      "condition": "Synagogue in Recife, Pernambuco, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kahal_Zur_Israel_Synagogue",
+      "notability": 44,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Pernambuco, Northeast Brazil",
+      "summary": "Kahal Zur Israel Synagogue — Synagogue in Recife, Pernambuco, Brazil."
+    },
+    {
+      "id": "pernambuco-basilica-and-convent-of-nossa-senhora-do-carmo",
+      "name": "Basilica and Convent of Nossa Senhora do Carmo",
+      "built": 1742,
+      "yearDisplay": "1742",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": -8.06602,
+      "lng": -34.880051,
+      "condition": "Church in Recife, Pernambuco, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_and_Convent_of_Nossa_Senhora_do_Carmo,_Recife",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Basilica and Convent of Nossa Senhora do Carmo, Recife",
+      "location": "Pernambuco, Northeast Brazil",
+      "summary": "Basilica and Convent of Nossa Senhora do Carmo — Church in Recife, Pernambuco, Brazil."
+    },
+    {
+      "id": "pernambuco-fort-orange",
+      "name": "Fort Orange",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": -7.81056,
+      "lng": -34.83944,
+      "condition": "Fort on Itamaracá, Pernambuco, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Orange_(Dutch_Brazil)",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Pernambuco, Northeast Brazil",
+      "summary": "Fort Orange — Fort on Itamaracá, Pernambuco, Brazil."
+    },
+    {
+      "id": "pernambuco-est-dio-ilha-do-retiro",
+      "name": "Estádio Ilha do Retiro",
+      "built": 1937,
+      "yearDisplay": "1937",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -8.062889,
+      "lng": -34.902889,
+      "condition": "Football stadium in Recife, Pernambuco, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estádio_Ilha_do_Retiro",
+      "notability": 44,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Pernambuco, Northeast Brazil",
+      "summary": "Estádio Ilha do Retiro — Football stadium in Recife, Pernambuco, Brazil."
+    },
+    {
+      "id": "pernambuco-est-dio-dos-aflitos",
+      "name": "Estádio dos Aflitos",
+      "built": 1939,
+      "yearDisplay": "1939",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -8.040556,
+      "lng": -34.896667,
+      "condition": "Football stadium in Recife, Pernambuco, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estádio_dos_Aflitos",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Pernambuco, Northeast Brazil",
+      "summary": "Estádio dos Aflitos — Football stadium in Recife, Pernambuco, Brazil."
+    },
+    {
+      "id": "pernambuco-porto-de-galinhas-beach",
+      "name": "Porto de Galinhas beach",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -8.504167,
+      "lng": -35.001111,
+      "location": "Pernambuco, Northeast Brazil",
+      "condition": "Praia in Porto de Galinhas district, Ipojuca, Pernambuco, Brazil",
+      "summary": "Porto de Galinhas beach — Praia in Porto de Galinhas district, Ipojuca, Pernambuco, Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Porto_de_Galinhas",
+      "notability": 50
+    },
+    {
+      "id": "pernambuco-est-dio-do-arruda",
+      "name": "Estádio do Arruda",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -8.026711,
+      "lng": -34.891175,
+      "condition": "Football stadium in Pernambuco, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estádio_do_Arruda",
+      "notability": 43,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Pernambuco, Northeast Brazil",
+      "summary": "Estádio do Arruda — Football stadium in Pernambuco, Brazil."
+    },
+    {
+      "id": "pernambuco-catimbau-national-park",
+      "name": "Catimbau National Park",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.508611,
+      "lng": -37.346944,
+      "condition": "National park in the state of Pernambuco, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Catimbau_National_Park",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Pernambuco, Northeast Brazil",
+      "summary": "Catimbau National Park — National park in the state of Pernambuco, Brazil."
+    },
+    {
+      "id": "pernambuco-ricardo-brennand-institute",
+      "name": "Ricardo Brennand Institute",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -8.065753,
+      "lng": -34.964142,
+      "condition": "Art museum in Recife, Pernambuco, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ricardo_Brennand_Institute",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Pernambuco, Northeast Brazil",
+      "summary": "Ricardo Brennand Institute — Art museum in Recife, Pernambuco, Brazil."
+    },
+    {
+      "id": "pernambuco-arena-cidade-da-copa",
+      "name": "Arena Pernambuco",
+      "aliases": "Arena Cidade da Copa",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -8.040556,
+      "lng": -35.008333,
+      "location": "Pernambuco, Northeast Brazil",
+      "condition": "Stadium in Pernambuco",
+      "summary": "Arena Pernambuco — Stadium in Pernambuco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_Pernambuco",
+      "notability": 73
+    }
+  ]
+}

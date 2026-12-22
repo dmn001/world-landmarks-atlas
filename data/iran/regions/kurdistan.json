@@ -1,0 +1,125 @@
+{
+  "slug": "kurdistan",
+  "name": "Kurdistan",
+  "nation": "Western Iran",
+  "tagline": "Western Iran · 5 Notable Landmarks",
+  "bbox": [
+    45.5014,
+    34.7391,
+    48.2257,
+    36.5077
+  ],
+  "camera": {
+    "center": [
+      46.8636,
+      35.6234
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "kurdistan-cultural-landscape-of-hawraman-uramanat",
+      "name": "Cultural Landscape of Hawraman/Uramanat",
+      "aliases": "Cultural Landscape of Uramanat",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 35.107358,
+      "lng": 46.47785,
+      "location": "Kurdistan, Western Iran",
+      "condition": "World Heritage site in Kurdistan, Iran",
+      "summary": "Cultural Landscape of Hawraman/Uramanat — World Heritage site in Kurdistan, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cultural_Landscape_of_Uramanat",
+      "notability": 61
+    },
+    {
+      "id": "kurdistan-dar-ul-ihsan-mosque",
+      "name": "Dar ul-Ihsan Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 35.319444,
+      "lng": 46.995,
+      "condition": "Mosque in Sanandaj, Iranian national heritage site in Kurdistan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dar_ul-Ihsan_Mosque",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kurdistan, Western Iran",
+      "summary": "Dar ul-Ihsan Mosque — Mosque in Sanandaj, Iranian national heritage site in Kurdistan, Iran."
+    },
+    {
+      "id": "kurdistan-karaftu",
+      "name": "Karaftu",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.266667,
+      "lng": 46.85,
+      "condition": "Iranian national heritage site in Kurdistan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karaftu_Caves",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Karaftu Caves",
+      "location": "Kurdistan, Western Iran",
+      "summary": "Karaftu — Iranian national heritage site in Kurdistan, Iran."
+    },
+    {
+      "id": "kurdistan-musasir",
+      "name": "Musasir",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.0,
+      "lng": 46.0,
+      "condition": "Ancient city of Urartu in Kurdistan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Musasir",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kurdistan, Western Iran",
+      "summary": "Musasir — Ancient city of Urartu in Kurdistan, Iran."
+    },
+    {
+      "id": "kurdistan-zarivar-lake",
+      "name": "Zarivar Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 35.533333,
+      "lng": 46.133333,
+      "condition": "Lake in Kurdistan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zarivar_Lake",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kurdistan, Western Iran",
+      "summary": "Zarivar Lake — Lake in Kurdistan, Iran."
+    }
+  ]
+}

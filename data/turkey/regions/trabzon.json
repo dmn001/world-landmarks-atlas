@@ -1,0 +1,289 @@
+{
+  "slug": "trabzon",
+  "name": "Trabzon",
+  "nation": "Black Sea",
+  "tagline": "Black Sea · 13 Notable Landmarks",
+  "bbox": [
+    39.1174,
+    40.5104,
+    40.4894,
+    41.1125
+  ],
+  "camera": {
+    "center": [
+      39.8034,
+      40.8114
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "trabzon-s-mela-monastery",
+      "name": "Sümela Monastery",
+      "built": 386,
+      "yearDisplay": "386",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 40.69,
+      "lng": 39.658333,
+      "location": "Trabzon, Black Sea",
+      "condition": "Greek Orthodox monastery and Tentative UNESCO World Heritage Site in Trabzon, Turkey",
+      "summary": "Sümela Monastery — Greek Orthodox monastery and Tentative UNESCO World Heritage Site in Trabzon, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sumela_Monastery",
+      "notability": 75
+    },
+    {
+      "id": "trabzon-ku-tul-monastery",
+      "name": "Kuştul Monastery",
+      "built": 701,
+      "yearDisplay": "701",
+      "ruinedYear": 1923,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 40.802532,
+      "lng": 39.706792,
+      "condition": "Monastery in Maçka, Trabzon, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kuştul_Monastery",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Trabzon, Black Sea",
+      "summary": "Kuştul Monastery — Monastery in Maçka, Trabzon, Turkey."
+    },
+    {
+      "id": "trabzon-hagia-sophia-trabzon",
+      "name": "Hagia Sophia, Trabzon",
+      "built": 1238,
+      "yearDisplay": "1238",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 41.003333,
+      "lng": 39.696111,
+      "condition": "Byzantine monument in Trabzon, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hagia_Sophia,_Trabzon",
+      "notability": 59,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Trabzon, Black Sea",
+      "summary": "Hagia Sophia, Trabzon — Byzantine monument in Trabzon, Turkey."
+    },
+    {
+      "id": "trabzon-kaymakl-monastery",
+      "name": "Kaymaklı Monastery",
+      "built": 1401,
+      "yearDisplay": "1401",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 40.981944,
+      "lng": 39.744833,
+      "condition": "A ruined Armenian Apostolic monastery in Trabzon, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaymaklı_Monastery",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Trabzon, Black Sea",
+      "summary": "Kaymaklı Monastery — A ruined Armenian Apostolic monastery in Trabzon, Turkey."
+    },
+    {
+      "id": "trabzon-fatih-mosque-trabzon",
+      "name": "Fatih Mosque, Trabzon",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 41.004569,
+      "lng": 39.719538,
+      "condition": "Mosque in Trabzon, northeastern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fatih_Mosque,_Trabzon",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Trabzon, Black Sea",
+      "summary": "Fatih Mosque, Trabzon — Mosque in Trabzon, northeastern Turkey."
+    },
+    {
+      "id": "trabzon-saint-anne-church-trabzon",
+      "name": "Saint Anne Church, Trabzon",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 41.0061,
+      "lng": 39.7233,
+      "condition": "Church in Trabzon, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Anne_Church,_Trabzon",
+      "notability": 35,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Trabzon, Black Sea",
+      "summary": "Saint Anne Church, Trabzon — Church in Trabzon, Turkey."
+    },
+    {
+      "id": "trabzon-trabzon-castle",
+      "name": "Trabzon Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 41.00371,
+      "lng": 39.71978,
+      "condition": "Series of walls built around the city of Trabzon, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Walls_of_Trabzon",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Walls of Trabzon",
+      "location": "Trabzon, Black Sea",
+      "summary": "Trabzon Castle — Series of walls built around the city of Trabzon, Turkey."
+    },
+    {
+      "id": "trabzon-vazelon-monastery",
+      "name": "Vazelon Monastery",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.759835,
+      "lng": 39.529987,
+      "condition": "Monastery in Maçka, Trabzon, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vazelon_Monastery",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Trabzon, Black Sea",
+      "summary": "Vazelon Monastery — Monastery in Maçka, Trabzon, Turkey."
+    },
+    {
+      "id": "trabzon-yeni-cuma-mosque",
+      "name": "Yeni Cuma Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 41.0011,
+      "lng": 39.7225,
+      "condition": "Mosque in Trabzon, northeastern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Friday_Mosque",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "New Friday Mosque",
+      "location": "Trabzon, Black Sea",
+      "summary": "Yeni Cuma Mosque — Mosque in Trabzon, northeastern Turkey."
+    },
+    {
+      "id": "trabzon-uzung-l",
+      "name": "Uzungöl",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.61929,
+      "lng": 40.29486,
+      "condition": "Lake in Trabzon, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Uzungöl",
+      "notability": 51,
+      "themes": [
+        "nature"
+      ],
+      "location": "Trabzon, Black Sea",
+      "summary": "Uzungöl — Lake in Trabzon, Turkey."
+    },
+    {
+      "id": "trabzon-h-seyin-avni-aker-stadium",
+      "name": "Hüseyin Avni Aker Stadium",
+      "built": 1951,
+      "yearDisplay": "1951",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 41.003664,
+      "lng": 39.705317,
+      "condition": "Turkish footbal stadium in Trabzon, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hüseyin_Avni_Aker_Stadium",
+      "notability": 44,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Trabzon, Black Sea",
+      "summary": "Hüseyin Avni Aker Stadium — Turkish footbal stadium in Trabzon, Turkey."
+    },
+    {
+      "id": "trabzon-trabzon-museum",
+      "name": "Trabzon Museum",
+      "built": 2001,
+      "yearDisplay": "2001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 41.00505,
+      "lng": 39.72657,
+      "condition": "House museum, archeological museum, ethnographic museum in Trabzon, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trabzon_Museum",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Trabzon, Black Sea",
+      "summary": "Trabzon Museum — House museum, archeological museum, ethnographic museum in Trabzon, Turkey."
+    },
+    {
+      "id": "trabzon-papara-park",
+      "name": "Papara Park",
+      "built": 2016,
+      "yearDisplay": "2016",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 40.9987,
+      "lng": 39.6463,
+      "condition": "Association football stadium in Trabzon, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Şenol_Güneş_Sports_Complex",
+      "notability": 54,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Şenol Güneş Sports Complex",
+      "location": "Trabzon, Black Sea",
+      "summary": "Papara Park — Association football stadium in Trabzon, Turkey."
+    }
+  ]
+}

@@ -1,0 +1,1030 @@
+{
+  "slug": "tibet",
+  "name": "Tibet",
+  "nation": "Southwest China",
+  "tagline": "Southwest China · 50 Notable Landmarks",
+  "bbox": [
+    78.381,
+    27.3124,
+    99.1088,
+    36.4548
+  ],
+  "camera": {
+    "center": [
+      88.7449,
+      31.8836
+    ],
+    "zoom": 4.8,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "tibet-potala-palace",
+      "name": "Potala Palace",
+      "built": 637,
+      "yearDisplay": "637",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 29.657778,
+      "lng": 91.116944,
+      "location": "Tibet, Southwest China",
+      "condition": "7th-century Tibetan fortress and palace in Lhasa, rebuilt in the 17th century as the winter seat of the Dalai Lamas in Tibet",
+      "summary": "Potala Palace — 7th-century Tibetan fortress and palace in Lhasa, rebuilt in the 17th century as the winter seat of the Dalai Lamas in Tibet.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Potala_Palace",
+      "notability": 132
+    },
+    {
+      "id": "tibet-jokhang",
+      "name": "Jokhang",
+      "built": 639,
+      "yearDisplay": "639",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 29.653056,
+      "lng": 91.132222,
+      "location": "Tibet, Southwest China",
+      "condition": "Buddhist temple in Barkhor Square in Lhasa, Tibet",
+      "summary": "Jokhang — Buddhist temple in Barkhor Square in Lhasa, Tibet.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jokhang",
+      "notability": 75
+    },
+    {
+      "id": "tibet-ramoche-temple",
+      "name": "Ramoche Temple",
+      "built": 650,
+      "yearDisplay": "650",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 29.658611,
+      "lng": 91.130556,
+      "condition": "Temple in Lhasa district, Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramoche_Temple",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Ramoche Temple — Temple in Lhasa district, Tibet, China."
+    },
+    {
+      "id": "tibet-samye",
+      "name": "Samye",
+      "built": 779,
+      "yearDisplay": "779",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 29.326436,
+      "lng": 91.504218,
+      "condition": "Buddhist monastery in Samye, Zhanang, Shannan, Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Samye",
+      "notability": 62,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Samye — Buddhist monastery in Samye, Zhanang, Shannan, Tibet, China."
+    },
+    {
+      "id": "tibet-reting-monastery",
+      "name": "Reting Monastery",
+      "built": 1050,
+      "yearDisplay": "1050",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 30.31058,
+      "lng": 91.51357,
+      "condition": "Monastery in Tanggo, Lhünzhub County, Lhasa, Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Reting_Monastery",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Reting Monastery — Monastery in Tanggo, Lhünzhub County, Lhasa, Tibet, China."
+    },
+    {
+      "id": "tibet-sakya-monastery",
+      "name": "Sakya Monastery",
+      "built": 1073,
+      "yearDisplay": "1073",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 28.904761,
+      "lng": 88.017821,
+      "condition": "Building in Sa'gya county, Shigatse, Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sakya_Monastery",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Sakya Monastery — Building in Sa'gya county, Shigatse, Tibet, China."
+    },
+    {
+      "id": "tibet-drigung-monastery",
+      "name": "Drigung Monastery",
+      "built": 1150,
+      "yearDisplay": "1150",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 30.106686,
+      "lng": 92.204272,
+      "condition": "Monastery in Lhasa, Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Drigung_Monastery",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Drigung Monastery — Monastery in Lhasa, Tibet, China."
+    },
+    {
+      "id": "tibet-ganden-monastery",
+      "name": "Ganden Monastery",
+      "built": 1409,
+      "yearDisplay": "1409",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 29.758516,
+      "lng": 91.476319,
+      "condition": "Monastery in Zangdog, Dagzê District, Lhasa, Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ganden_Monastery",
+      "notability": 59,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Ganden Monastery — Monastery in Zangdog, Dagzê District, Lhasa, Tibet, China."
+    },
+    {
+      "id": "tibet-drepung-monastery",
+      "name": "Drepung Monastery",
+      "built": 1416,
+      "yearDisplay": "1416",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 29.676709,
+      "lng": 91.046991,
+      "condition": "Monastery in Jinzhuxilu, Chengguan District, Lhasa, Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Drepung_Monastery",
+      "notability": 65,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Drepung Monastery — Monastery in Jinzhuxilu, Chengguan District, Lhasa, Tibet, China."
+    },
+    {
+      "id": "tibet-palcho-monastery",
+      "name": "Palcho Monastery",
+      "built": 1418,
+      "yearDisplay": "1418",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 28.923931,
+      "lng": 89.595324,
+      "condition": "Buddhist monastery in Gyantsé county, Shigatse, Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palcho_Monastery",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Palcho Monastery — Buddhist monastery in Gyantsé county, Shigatse, Tibet, China."
+    },
+    {
+      "id": "tibet-sera-monastery",
+      "name": "Sera Monastery",
+      "built": 1419,
+      "yearDisplay": "1419",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 29.696793,
+      "lng": 91.132747,
+      "condition": "Monastery in Nyangrain, Chengguan District, Lhasa, Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sera_Monastery",
+      "notability": 58,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Sera Monastery — Monastery in Nyangrain, Chengguan District, Lhasa, Tibet, China."
+    },
+    {
+      "id": "tibet-tashilhunpo-monastery",
+      "name": "Tashilhunpo Monastery",
+      "built": 1447,
+      "yearDisplay": "1447",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 29.26706,
+      "lng": 88.870511,
+      "condition": "Building in Shigatse, Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tashi_Lhunpo_Monastery",
+      "notability": 60,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Tashilhunpo Monastery — Building in Shigatse, Tibet, China."
+    },
+    {
+      "id": "tibet-mindroling-monastery",
+      "name": "Mindroling Monastery",
+      "built": 1676,
+      "yearDisplay": "1676",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 29.183653,
+      "lng": 91.406158,
+      "condition": "Buddhist monastery in Chaqi, Zhanang County, Tibetan Autonomous Region, Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mindrolling_Monastery",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Mindrolling Monastery",
+      "location": "Tibet, Southwest China",
+      "summary": "Mindroling Monastery — Buddhist monastery in Chaqi, Zhanang County, Tibetan Autonomous Region, Tibet, China."
+    },
+    {
+      "id": "tibet-lhasa-great-mosque",
+      "name": "Lhasa Great Mosque",
+      "built": 1716,
+      "yearDisplay": "1716",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 29.65082,
+      "lng": 91.1367,
+      "condition": "Mosque in Lhasa district, Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lhasa_Great_Mosque",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Lhasa Great Mosque — Mosque in Lhasa district, Tibet, China."
+    },
+    {
+      "id": "tibet-rongbuk-monastery",
+      "name": "Rongbuk Monastery",
+      "built": 1800,
+      "yearDisplay": "1800",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 28.195214,
+      "lng": 86.827904,
+      "condition": "Buddhist monastery in Tingri county Shigatse, Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rongbuk_Monastery",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Rongbuk Monastery — Buddhist monastery in Tingri county Shigatse, Tibet, China."
+    },
+    {
+      "id": "tibet-norbulingka",
+      "name": "Norbulingka",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 29.652342,
+      "lng": 91.095322,
+      "location": "Tibet, Southwest China",
+      "condition": "Palace in Lhasa, Tibet",
+      "summary": "Norbulingka — Palace in Lhasa, Tibet.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Norbulingka",
+      "notability": 72
+    },
+    {
+      "id": "tibet-tsaparang",
+      "name": "Tsaparang",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 31.466151,
+      "lng": 79.670603,
+      "condition": "Capital of the ancient kingdom Guge in Zanda County, Ngari, Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tsaparang",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Tsaparang — Capital of the ancient kingdom Guge in Zanda County, Ngari, Tibet, China."
+    },
+    {
+      "id": "tibet-changtse",
+      "name": "Changtse",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 28.025278,
+      "lng": 86.914167,
+      "condition": "Mountain in Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Changtse",
+      "notability": 58,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Changtse — Mountain in Tibet, China."
+    },
+    {
+      "id": "tibet-cho-oyu",
+      "name": "Cho Oyu",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 28.094167,
+      "lng": 86.660833,
+      "location": "Tibet, Southwest China",
+      "condition": "Mountain in Nepal/China",
+      "summary": "Cho Oyu — Mountain in Nepal/China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cho_Oyu",
+      "notability": 123
+    },
+    {
+      "id": "tibet-chomo-lonzo",
+      "name": "Chomo Lonzo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 27.93,
+      "lng": 87.108056,
+      "condition": "Mountain in Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chomo_Lonzo",
+      "notability": 57,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Chomo Lonzo — Mountain in Tibet, China."
+    },
+    {
+      "id": "tibet-chomolhari",
+      "name": "Chomolhari",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 27.824167,
+      "lng": 89.27,
+      "condition": "Mountain in Bhutan/China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jomolhari",
+      "notability": 64,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Jomolhari",
+      "location": "Tibet, Southwest China",
+      "summary": "Chomolhari — Mountain in Bhutan/China."
+    },
+    {
+      "id": "tibet-gurla-mandhata",
+      "name": "Gurla Mandhata",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 30.438333,
+      "lng": 81.299167,
+      "condition": "Mountain in Purang County, Ngari, Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gurla_Mandhata",
+      "notability": 54,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Gurla Mandhata — Mountain in Purang County, Ngari, Tibet, China."
+    },
+    {
+      "id": "tibet-gyachung-kang",
+      "name": "Gyachung Kang",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 28.098056,
+      "lng": 86.742222,
+      "location": "Tibet, Southwest China",
+      "condition": "Mountain in Nepal/China",
+      "summary": "Gyachung Kang — Mountain in Nepal/China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gyachung_Kang",
+      "notability": 71
+    },
+    {
+      "id": "tibet-gyala-peri",
+      "name": "Gyala Peri",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 29.813056,
+      "lng": 94.9675,
+      "condition": "Peak just beyond the eastern end of the Himalayas at the entrance to Tsangpo gorge in Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gyala_Peri",
+      "notability": 51,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Gyala Peri — Peak just beyond the eastern end of the Himalayas at the entrance to Tsangpo gorge in Tibet, China."
+    },
+    {
+      "id": "tibet-hillary-step",
+      "name": "Hillary Step",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 27.987468,
+      "lng": 86.924828,
+      "condition": "Formerly one of the final and most challenging parts in summiting Mt Everest in Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hillary_Step",
+      "notability": 58,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Hillary Step — Formerly one of the final and most challenging parts in summiting Mt Everest in Tibet, China."
+    },
+    {
+      "id": "tibet-khumbutse",
+      "name": "Khumbutse",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 28.020278,
+      "lng": 86.873056,
+      "condition": "Mountain in Nepal/China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khumbutse",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Khumbutse — Mountain in Nepal/China."
+    },
+    {
+      "id": "tibet-kula-kangri",
+      "name": "Kula Kangri",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 28.226667,
+      "lng": 90.616389,
+      "condition": "Mountain in Bhutan/China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kula_Kangri",
+      "notability": 63,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Kula Kangri — Mountain in Bhutan/China."
+    },
+    {
+      "id": "tibet-labuche-kang",
+      "name": "Labuche Kang",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 28.3042,
+      "lng": 86.3508,
+      "condition": "Mountain in Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Labuche_Kang",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Labuche Kang — Mountain in Tibet, China."
+    },
+    {
+      "id": "tibet-lake-manasarovar",
+      "name": "Lake Manasarovar",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 30.666667,
+      "lng": 81.5,
+      "location": "Tibet, Southwest China",
+      "condition": "Freshwater lake in Purang County, Ngari Prefecture, Tibet, China",
+      "summary": "Lake Manasarovar — Freshwater lake in Purang County, Ngari Prefecture, Tibet, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Manasarovar",
+      "notability": 99
+    },
+    {
+      "id": "tibet-lake-rakshastal",
+      "name": "Lake Rakshastal",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 30.683333,
+      "lng": 81.233333,
+      "condition": "Lake in Darchen, Purang County, Ngari Prefecture, Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Rakshastal",
+      "notability": 67,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Lake Rakshastal — Lake in Darchen, Purang County, Ngari Prefecture, Tibet, China."
+    },
+    {
+      "id": "tibet-lhotse",
+      "name": "Lhotse",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 27.961667,
+      "lng": 86.933333,
+      "location": "Tibet, Southwest China",
+      "condition": "Earth's 4th-highest mountain in Tibet",
+      "summary": "Lhotse — Earth's 4th-highest mountain in Tibet.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lhotse",
+      "notability": 128
+    },
+    {
+      "id": "tibet-mahalangur-himal",
+      "name": "Mahalangur Himal",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 27.988056,
+      "lng": 86.925278,
+      "condition": "The highest mountain range in the world in the Himalayas on the border between Nepal and Tibet in China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahalangur_Himal",
+      "notability": 59,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Mahalangur Himal — The highest mountain range in the world in the Himalayas on the border between Nepal and Tibet in China."
+    },
+    {
+      "id": "tibet-makalu",
+      "name": "Makalu",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 27.889167,
+      "lng": 87.088611,
+      "location": "Tibet, Southwest China",
+      "condition": "World's 5th-highest mountain in Tibet",
+      "summary": "Makalu — World's 5th-highest mountain in Tibet.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Makalu",
+      "notability": 127
+    },
+    {
+      "id": "tibet-melungtse",
+      "name": "Melungtse",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 27.971111,
+      "lng": 86.4375,
+      "condition": "Mountain in Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Melungtse",
+      "notability": 47,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Melungtse — Mountain in Tibet, China."
+    },
+    {
+      "id": "tibet-molamenqing",
+      "name": "Molamenqing",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 28.354722,
+      "lng": 85.810833,
+      "condition": "Mountain in Tibet, People's Republic of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Molamenqing",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Molamenqing — Mountain in Tibet, People's Republic of China."
+    },
+    {
+      "id": "tibet-mount-everest",
+      "name": "Mount Everest",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 27.988056,
+      "lng": 86.925,
+      "location": "Tibet, Southwest China",
+      "condition": "Earth's highest mountain above sea level, located in the Mahalangur Himal sub-range of the Himalayas in Tibet",
+      "summary": "Mount Everest — Earth's highest mountain above sea level, located in the Mahalangur Himal sub-range of the Himalayas in Tibet.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Everest",
+      "notability": 291
+    },
+    {
+      "id": "tibet-mount-kailash",
+      "name": "Mount Kailash",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 31.066944,
+      "lng": 81.312778,
+      "location": "Tibet, Southwest China",
+      "condition": "Mountain in Tibet, China",
+      "summary": "Mount Kailash — Mountain in Tibet, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Kailash",
+      "notability": 137
+    },
+    {
+      "id": "tibet-mount-nyenchen-tanglha",
+      "name": "Mount Nyenchen Tanglha",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 30.388869,
+      "lng": 90.560303,
+      "condition": "Mountain in Damxung County, Lhasa, Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Nyenchen_Tanglha",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Mount Nyenchen Tanglha — Mountain in Damxung County, Lhasa, Tibet, China."
+    },
+    {
+      "id": "tibet-namcha-barwa",
+      "name": "Namcha Barwa",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 29.630556,
+      "lng": 95.055278,
+      "location": "Tibet, Southwest China",
+      "condition": "Mountain in Tibet, China",
+      "summary": "Namcha Barwa — Mountain in Tibet, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Namcha_Barwa",
+      "notability": 74
+    },
+    {
+      "id": "tibet-namtso",
+      "name": "Namtso",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 30.720833,
+      "lng": 90.468056,
+      "location": "Tibet, Southwest China",
+      "condition": "Lake in Nagqu, Tibet, China",
+      "summary": "Namtso — Lake in Nagqu, Tibet, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Namtso",
+      "notability": 80
+    },
+    {
+      "id": "tibet-north-col",
+      "name": "North Col",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 28.015833,
+      "lng": 86.925,
+      "condition": "Mountain pass in Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/North_Col",
+      "notability": 55,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "North Col — Mountain pass in Tibet, China."
+    },
+    {
+      "id": "tibet-nuptse",
+      "name": "Nuptse",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 27.966389,
+      "lng": 86.89,
+      "location": "Tibet, Southwest China",
+      "condition": "Mountain in Himalaya, Tibet",
+      "summary": "Nuptse — Mountain in Himalaya, Tibet.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nuptse",
+      "notability": 78
+    },
+    {
+      "id": "tibet-om-parvat",
+      "name": "Om Parvat",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 30.1988,
+      "lng": 81.0347,
+      "condition": "Mountain in the Himalayan mountain range in Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Om_Parvat",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Om Parvat — Mountain in the Himalayan mountain range in Tibet, China."
+    },
+    {
+      "id": "tibet-pumori",
+      "name": "Pumori",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 28.015556,
+      "lng": 86.828056,
+      "location": "Tibet, Southwest China",
+      "condition": "Himalayan mountain (PRC / Nepal)",
+      "summary": "Pumori — Himalayan mountain (PRC / Nepal).",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pumori",
+      "notability": 73
+    },
+    {
+      "id": "tibet-rongbuk-glacier",
+      "name": "Rongbuk Glacier",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 28.102,
+      "lng": 86.865242,
+      "condition": "Glacier in Tibet, People's Republic of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rongbuk_Glacier",
+      "notability": 51,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Rongbuk Glacier — Glacier in Tibet, People's Republic of China."
+    },
+    {
+      "id": "tibet-shishapangma",
+      "name": "Shishapangma",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 28.352222,
+      "lng": 85.779722,
+      "location": "Tibet, Southwest China",
+      "condition": "Mountain in Tibet, China",
+      "summary": "Shishapangma — Mountain in Tibet, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shishapangma",
+      "notability": 116
+    },
+    {
+      "id": "tibet-siling-lake",
+      "name": "Siling Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 31.833333,
+      "lng": 89.0,
+      "condition": "Salt lake in the Tibet Autonomous Region, China to the north of Xainza",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Siling_Lake",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Siling Lake — Salt lake in the Tibet Autonomous Region, China to the north of Xainza."
+    },
+    {
+      "id": "tibet-south-summit",
+      "name": "South Summit",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 27.985,
+      "lng": 86.925833,
+      "condition": "Second-highest peak on Earth, and a subsidiary peak to the primary peak of Mount Everest in Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/South_Summit",
+      "notability": 48,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "South Summit — Second-highest peak on Earth, and a subsidiary peak to the primary peak of Mount Everest in Tibet, China."
+    },
+    {
+      "id": "tibet-yamdrok-lake",
+      "name": "Yamdrok Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 28.97811,
+      "lng": 90.7457,
+      "condition": "Lake in Shannan, Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yamdrok_Lake",
+      "notability": 64,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Yamdrok Lake — Lake in Shannan, Tibet, China."
+    },
+    {
+      "id": "tibet-yarlung-tsangpo-grand-canyon",
+      "name": "Yarlung Tsangpo Grand Canyon",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 29.76974,
+      "lng": 94.98985,
+      "condition": "Canyon in Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yarlung_Tsangpo_Grand_Canyon",
+      "notability": 58,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Yarlung Tsangpo Grand Canyon — Canyon in Tibet, China."
+    }
+  ]
+}

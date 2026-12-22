@@ -1,0 +1,125 @@
+{
+  "slug": "astrakhan",
+  "name": "Astrakhan",
+  "nation": "Southern Russia",
+  "tagline": "Southern Russia · 5 Notable Landmarks",
+  "bbox": [
+    44.9842,
+    45.4479,
+    49.306,
+    48.8689
+  ],
+  "camera": {
+    "center": [
+      47.1451,
+      47.203
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "astrakhan-astrakhan-kremlin",
+      "name": "Astrakhan Kremlin",
+      "built": 1582,
+      "yearDisplay": "1582",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 46.349502,
+      "lng": 48.030923,
+      "condition": "Fortress in Astrakhan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Astrakhan_Kremlin",
+      "notability": 42,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Astrakhan, Southern Russia",
+      "summary": "Astrakhan Kremlin — Fortress in Astrakhan, Russia."
+    },
+    {
+      "id": "astrakhan-samosdelka",
+      "name": "Samosdelka",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 46.025556,
+      "lng": 47.840556,
+      "condition": "Human settlement in Astrakhan Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Samosdelka",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Astrakhan, Southern Russia",
+      "summary": "Samosdelka — Human settlement in Astrakhan Oblast, Russia."
+    },
+    {
+      "id": "astrakhan-baku-mosque",
+      "name": "Baku mosque",
+      "built": 1909,
+      "yearDisplay": "1909",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 46.3416,
+      "lng": 48.0433,
+      "condition": "Mosque in Astrakhan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baku_Mosque",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Astrakhan, Southern Russia",
+      "summary": "Baku mosque — Mosque in Astrakhan, Russia."
+    },
+    {
+      "id": "astrakhan-astrakhan-nature-reserve",
+      "name": "Astrakhan Nature Reserve",
+      "built": 1919,
+      "yearDisplay": "1919",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 45.75,
+      "lng": 48.28,
+      "condition": "Nature reserve in Astrakhan Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Astrakhan_Nature_Reserve",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Astrakhan, Southern Russia",
+      "summary": "Astrakhan Nature Reserve — Nature reserve in Astrakhan Oblast, Russia."
+    },
+    {
+      "id": "astrakhan-bogdinsko-baskunchakski-nature-reserve",
+      "name": "Bogdinsko-Baskunchakski Nature Reserve",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 48.211736,
+      "lng": 46.880614,
+      "condition": "Protected area in Astrakhan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bogdo-Baskunchak_Nature_Reserve",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Bogdo-Baskunchak Nature Reserve",
+      "location": "Astrakhan, Southern Russia",
+      "summary": "Bogdinsko-Baskunchakski Nature Reserve — Protected area in Astrakhan, Russia."
+    }
+  ]
+}

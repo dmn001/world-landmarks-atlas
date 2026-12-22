@@ -1,0 +1,84 @@
+{
+  "slug": "tuva",
+  "name": "Tuva",
+  "nation": "Siberia",
+  "tagline": "Siberia · 3 Notable Landmarks",
+  "bbox": [
+    88.7357,
+    49.7255,
+    99.2498,
+    53.7291
+  ],
+  "camera": {
+    "center": [
+      93.9928,
+      51.7273
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "tuva-por-bazhyn",
+      "name": "Por-Bazhyn",
+      "built": 777,
+      "yearDisplay": "777",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 50.615,
+      "lng": 97.384722,
+      "condition": "Ruined fortress in Tuva, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Por-Bazhyn",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tuva, Siberia",
+      "summary": "Por-Bazhyn — Ruined fortress in Tuva, Russia."
+    },
+    {
+      "id": "tuva-arzhan",
+      "name": "Arzhan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 52.0805,
+      "lng": 93.66378,
+      "condition": "Archaeologic site in the Tuva Republic, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arzhan_culture",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Arzhan culture",
+      "location": "Tuva, Siberia",
+      "summary": "Arzhan — Archaeologic site in the Tuva Republic, Russia."
+    },
+    {
+      "id": "tuva-mongun-taiga",
+      "name": "Mongun-Taiga",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 50.279444,
+      "lng": 90.12,
+      "condition": "Mountain in Tuva, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mongun-Taiga",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tuva, Siberia",
+      "summary": "Mongun-Taiga — Mountain in Tuva, Russia."
+    }
+  ]
+}

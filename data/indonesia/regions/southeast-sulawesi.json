@@ -1,0 +1,83 @@
+{
+  "slug": "southeast-sulawesi",
+  "name": "Southeast Sulawesi",
+  "nation": "Sulawesi",
+  "tagline": "Sulawesi · 3 Notable Landmarks",
+  "bbox": [
+    120.8677,
+    -6.0274,
+    124.074,
+    -2.8656
+  ],
+  "camera": {
+    "center": [
+      121.8883,
+      -3.8606
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "southeast-sulawesi-emperor-of-china",
+      "name": "Emperor of China",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -6.616667,
+      "lng": 124.216667,
+      "condition": "Volcano in Southeast Sulawesi, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Emperor_of_China_(volcano)",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Southeast Sulawesi, Sulawesi",
+      "summary": "Emperor of China — Volcano in Southeast Sulawesi, Indonesia."
+    },
+    {
+      "id": "southeast-sulawesi-rawa-aopa-watumohai-national-park",
+      "name": "Rawa Aopa Watumohai National Park",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -4.383333,
+      "lng": 121.983333,
+      "condition": "National park on the island of Sulawesi, Southeast Sulawesi, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rawa_Aopa_Watumohai_National_Park",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Southeast Sulawesi, Sulawesi",
+      "summary": "Rawa Aopa Watumohai National Park — National park on the island of Sulawesi, Southeast Sulawesi, Indonesia."
+    },
+    {
+      "id": "southeast-sulawesi-wakatobi-national-park",
+      "name": "Wakatobi National Park",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -5.7,
+      "lng": 124.0,
+      "location": "Southeast Sulawesi, Sulawesi",
+      "condition": "Indonesian national park in Southeast Sulawesi",
+      "summary": "Wakatobi National Park — Indonesian national park in Southeast Sulawesi.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wakatobi_National_Park",
+      "notability": 49
+    }
+  ]
+}

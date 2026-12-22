@@ -1,0 +1,104 @@
+{
+  "slug": "tula",
+  "name": "Tula",
+  "nation": "Central Russia",
+  "tagline": "Central Russia · 4 Notable Landmarks",
+  "bbox": [
+    35.9103,
+    52.9617,
+    38.922,
+    54.8383
+  ],
+  "camera": {
+    "center": [
+      37.4162,
+      53.9
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "tula-tula-arms-plant",
+      "name": "Tula Arms Plant",
+      "built": 1712,
+      "yearDisplay": "1712",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 54.198089,
+      "lng": 37.621791,
+      "condition": "Russian weapons manufacturer in Tula, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tula_Arms_Plant",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tula, Central Russia",
+      "summary": "Tula Arms Plant — Russian weapons manufacturer in Tula, Russia."
+    },
+    {
+      "id": "tula-arsenal-stadium",
+      "name": "Arsenal Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 54.174167,
+      "lng": 37.603056,
+      "condition": "Stadium in Tula, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arsenal_Stadium_(Tula)",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Tula, Central Russia",
+      "summary": "Arsenal Stadium — Stadium in Tula, Russia."
+    },
+    {
+      "id": "tula-tula-kremlin",
+      "name": "Tula Kremlin",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 54.19537,
+      "lng": 37.62008,
+      "condition": "Kremlin in Tula, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tula_Kremlin",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tula, Central Russia",
+      "summary": "Tula Kremlin — Kremlin in Tula, Russia."
+    },
+    {
+      "id": "tula-yasnaya-polyana",
+      "name": "Yasnaya Polyana",
+      "built": 1921,
+      "yearDisplay": "1921",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 54.075127,
+      "lng": 37.526385,
+      "location": "Tula, Central Russia",
+      "condition": "Former estate and current museum in Tula",
+      "summary": "Yasnaya Polyana — Former estate and current museum in Tula.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yasnaya_Polyana",
+      "notability": 86
+    }
+  ]
+}

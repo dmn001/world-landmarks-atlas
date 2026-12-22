@@ -1,0 +1,104 @@
+{
+  "slug": "molise",
+  "name": "Molise",
+  "nation": "Southern Italy",
+  "tagline": "Southern Italy · 4 Notable Landmarks",
+  "bbox": [
+    13.9457,
+    41.3701,
+    15.1588,
+    42.0779
+  ],
+  "camera": {
+    "center": [
+      14.5523,
+      41.724
+    ],
+    "zoom": 9.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "molise-san-vincenzo-al-volturno-new-abbey",
+      "name": "San Vincenzo al Volturno New Abbey",
+      "built": 1200,
+      "yearDisplay": "1200",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 41.649994,
+      "lng": 14.087847,
+      "condition": "Building in Castel San Vincenzo, Molise, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Vincenzo_al_Volturno",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Molise, Southern Italy",
+      "summary": "San Vincenzo al Volturno New Abbey — Building in Castel San Vincenzo, Molise, Italy."
+    },
+    {
+      "id": "molise-termoli-cathedral",
+      "name": "Termoli Cathedral",
+      "built": 1201,
+      "yearDisplay": "1201",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.0053,
+      "lng": 14.9972,
+      "condition": "Cathedral and minor basilica in Termoli, Molise, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Termoli_Cathedral",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Molise, Southern Italy",
+      "summary": "Termoli Cathedral — Cathedral and minor basilica in Termoli, Molise, Italy."
+    },
+    {
+      "id": "molise-castello-monforte",
+      "name": "Castello Monforte",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 41.563619,
+      "lng": 14.655269,
+      "condition": "Castle in Campobasso, Molise, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castello_Monforte",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Molise, Southern Italy",
+      "summary": "Castello Monforte — Castle in Campobasso, Molise, Italy."
+    },
+    {
+      "id": "molise-saepinum",
+      "name": "Saepinum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.433333,
+      "lng": 14.616667,
+      "condition": "Samnite town located c. 15 km south of modern Campobasso in Molise, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saepinum",
+      "notability": 39,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Molise, Southern Italy",
+      "summary": "Saepinum — Samnite town located c. 15 km south of modern Campobasso in Molise, Italy."
+    }
+  ]
+}

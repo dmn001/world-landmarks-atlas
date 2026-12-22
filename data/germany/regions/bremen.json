@@ -1,0 +1,391 @@
+{
+  "slug": "bremen",
+  "name": "Bremen",
+  "nation": "Northern Germany",
+  "tagline": "Northern Germany · 18 Notable Landmarks",
+  "bbox": [
+    8.4961,
+    53.0246,
+    8.9899,
+    53.6171
+  ],
+  "camera": {
+    "center": [
+      8.743,
+      53.1253
+    ],
+    "zoom": 10.6,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "bremen-bremen-cog-ship-1380",
+      "name": "Bremen cog (ship, 1380)",
+      "built": 1380,
+      "yearDisplay": "1380",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "medieval",
+      "lat": 53.539945,
+      "lng": 8.577137,
+      "condition": "Wreck of a cog in the German Maritime Museum in Bremerhaven, Bremen, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bremen_cog",
+      "notability": 38,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Bremen, Northern Germany",
+      "summary": "Bremen cog (ship, 1380) — Wreck of a cog in the German Maritime Museum in Bremerhaven, Bremen, Germany."
+    },
+    {
+      "id": "bremen-town-hall-of-bremen",
+      "name": "Bremen City Hall",
+      "aliases": "Town Hall of Bremen",
+      "built": 1400,
+      "yearDisplay": "1400",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 53.0759,
+      "lng": 8.8076,
+      "location": "Bremen, Northern Germany",
+      "condition": "UNESCO World Heritage Site · Seat of the President of the Senate and Mayor of the Free Hanseatic City of Bremen",
+      "summary": "Bremen City Hall — UNESCO World Heritage Site · Seat of the President of the Senate and Mayor of the Free Hanseatic City of Bremen.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bremen_City_Hall",
+      "notability": 91
+    },
+    {
+      "id": "bremen-kunsthalle-bremen",
+      "name": "Kunsthalle Bremen",
+      "built": 1823,
+      "yearDisplay": "1823",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 53.072778,
+      "lng": 8.813611,
+      "condition": "Museum of arts in Bremen, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kunsthalle_Bremen",
+      "notability": 46,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Bremen, Northern Germany",
+      "summary": "Kunsthalle Bremen — Museum of arts in Bremen, Germany."
+    },
+    {
+      "id": "bremen-bremen-cathedral",
+      "name": "Bremen Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 53.07548,
+      "lng": 8.80906,
+      "condition": "Protestant church, former cathedral in Bremen, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bremen_Cathedral",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bremen, Northern Germany",
+      "summary": "Bremen Cathedral — Protestant church, former cathedral in Bremen, Germany."
+    },
+    {
+      "id": "bremen-bremen-roland",
+      "name": "Bremen Roland",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 53.0759,
+      "lng": 8.80731,
+      "condition": "Sculpture by unknown artist in Bremen, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bremen_Roland",
+      "notability": 66,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Bremen, Northern Germany",
+      "summary": "Bremen Roland — Sculpture by unknown artist in Bremen, Germany."
+    },
+    {
+      "id": "bremen-b-ttcherstra-e",
+      "name": "Böttcherstraße",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 53.075,
+      "lng": 8.80556,
+      "condition": "Street in city of Bremen, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Böttcherstraße",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bremen, Northern Germany",
+      "summary": "Böttcherstraße — Street in city of Bremen, Germany."
+    },
+    {
+      "id": "bremen-die-glocke",
+      "name": "Die Glocke",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 53.075,
+      "lng": 8.80944,
+      "condition": "Hall in Bermen, Bremen, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Die_Glocke_(Bremen)",
+      "notability": 30,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Bremen, Northern Germany",
+      "summary": "Die Glocke — Hall in Bermen, Bremen, Germany."
+    },
+    {
+      "id": "bremen-fallturm-bremen",
+      "name": "Fallturm Bremen",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 53.11,
+      "lng": 8.85806,
+      "condition": "Drop tower at the University of Bremen, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fallturm_Bremen",
+      "notability": 38,
+      "themes": [],
+      "location": "Bremen, Northern Germany",
+      "summary": "Fallturm Bremen — Drop tower at the University of Bremen, Germany."
+    },
+    {
+      "id": "bremen-schnoor",
+      "name": "Schnoor",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 53.0728,
+      "lng": 8.80972,
+      "condition": "Street and a neighbourhood in Bremen, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Schnoor",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bremen, Northern Germany",
+      "summary": "Schnoor — Street and a neighbourhood in Bremen, Germany."
+    },
+    {
+      "id": "bremen-sch-tting",
+      "name": "Schütting",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 53.0756,
+      "lng": 8.80667,
+      "condition": "Building in Bremen, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Schütting_(Bremen)",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bremen, Northern Germany",
+      "summary": "Schütting — Building in Bremen, Germany."
+    },
+    {
+      "id": "bremen-wilhelm-bauer",
+      "name": "Wilhelm Bauer",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 53.541389,
+      "lng": 8.577778,
+      "condition": "1945 Type XXI submarine in Bremen, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/German_submarine_Wilhelm_Bauer",
+      "notability": 51,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "German submarine Wilhelm Bauer",
+      "location": "Bremen, Northern Germany",
+      "summary": "Wilhelm Bauer — 1945 Type XXI submarine in Bremen, Germany."
+    },
+    {
+      "id": "bremen-helenenstra-e-bremen",
+      "name": "Helenenstraße (Bremen)",
+      "built": 1878,
+      "yearDisplay": "1878",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 53.072222,
+      "lng": 8.826389,
+      "condition": "Street in Bremen, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Helenenstraße",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bremen, Northern Germany",
+      "summary": "Helenenstraße (Bremen) — Street in Bremen, Germany."
+    },
+    {
+      "id": "bremen-bersee-museum-bremen",
+      "name": "Übersee-Museum Bremen",
+      "built": 1887,
+      "yearDisplay": "1887",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 53.0833,
+      "lng": 8.81056,
+      "condition": "Natural history and ethnographic museum in Bremen, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Overseas_Museum,_Bremen",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Overseas Museum, Bremen",
+      "location": "Bremen, Northern Germany",
+      "summary": "Übersee-Museum Bremen — Natural history and ethnographic museum in Bremen, Germany."
+    },
+    {
+      "id": "bremen-schulschiff-deutschland",
+      "name": "Schulschiff Deutschland",
+      "built": 1927,
+      "yearDisplay": "1927",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 53.54674,
+      "lng": 8.572059,
+      "condition": "1927 sail training ship in Bremen, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Schulschiff_Deutschland",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Bremen, Northern Germany",
+      "summary": "Schulschiff Deutschland — 1927 sail training ship in Bremen, Germany."
+    },
+    {
+      "id": "bremen-valentin-submarine-pens",
+      "name": "Valentin submarine pens",
+      "built": 1943,
+      "yearDisplay": "1943",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 53.216992,
+      "lng": 8.506275,
+      "condition": "Architectural structure in Bremen, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Valentin_submarine_pens",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bremen, Northern Germany",
+      "summary": "Valentin submarine pens — Architectural structure in Bremen, Germany."
+    },
+    {
+      "id": "bremen-weserstadion",
+      "name": "Weserstadion",
+      "built": 1947,
+      "yearDisplay": "1947",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 53.066389,
+      "lng": 8.8375,
+      "location": "Bremen, Northern Germany",
+      "condition": "Football stadium in the city of Bremen, Germany",
+      "summary": "Weserstadion — Football stadium in the city of Bremen, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Weserstadion",
+      "notability": 72
+    },
+    {
+      "id": "bremen-vb-arena",
+      "name": "ÖVB Arena",
+      "built": 1960,
+      "yearDisplay": "1960",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 53.086764,
+      "lng": 8.816733,
+      "condition": "Multi-purpose hall in the Findorff district of Bremen in Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/ÖVB_Arena",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Bremen, Northern Germany",
+      "summary": "ÖVB Arena — Multi-purpose hall in the Findorff district of Bremen in Germany."
+    },
+    {
+      "id": "bremen-german-emigration-center",
+      "name": "German Emigration Center",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 53.5453,
+      "lng": 8.57417,
+      "condition": "Museum in Bremerhaven, Bremen, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/German_Emigration_Center",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Bremen, Northern Germany",
+      "summary": "German Emigration Center — Museum in Bremerhaven, Bremen, Germany."
+    }
+  ]
+}

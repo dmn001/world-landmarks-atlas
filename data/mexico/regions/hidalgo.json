@@ -1,0 +1,206 @@
+{
+  "slug": "hidalgo",
+  "name": "Hidalgo",
+  "nation": "Central Mexico",
+  "tagline": "Central Mexico · 9 Notable Landmarks",
+  "bbox": [
+    -99.8441,
+    19.5855,
+    -98.0002,
+    21.3988
+  ],
+  "camera": {
+    "center": [
+      -98.9222,
+      20.4922
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "hidalgo-aqueduct-of-padre-tembleque",
+      "name": "Aqueduct of Padre Tembleque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 19.836389,
+      "lng": -98.662222,
+      "location": "Hidalgo, Central Mexico",
+      "condition": "UNESCO World Heritage Site · 16th-century aqueduct in the states of Hidalgo and México, Mexico",
+      "summary": "Aqueduct of Padre Tembleque — UNESCO World Heritage Site · 16th-century aqueduct in the states of Hidalgo and México, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aqueduct_of_Padre_Tembleque",
+      "notability": 75
+    },
+    {
+      "id": "hidalgo-atlantean-figures-at-tula",
+      "name": "Atlantean figures at Tula",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 20.06425,
+      "lng": -99.340361,
+      "condition": "Collection of four statues in Mesoamerica, Hidalgo, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Atlantean_figures",
+      "notability": 34,
+      "themes": [],
+      "location": "Hidalgo, Central Mexico",
+      "summary": "Atlantean figures at Tula — Collection of four statues in Mesoamerica, Hidalgo, Mexico."
+    },
+    {
+      "id": "hidalgo-parish-and-ex-monastery-of-all-saints-zempoala-hidalgo-mexic",
+      "name": "Parish and Ex monastery of All Saints, Zempoala, Hidalgo, Mexico",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 19.915275,
+      "lng": -98.669347,
+      "condition": "UNESCO World Heritage Site · Church in Hidalgo, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_and_former_convent_of_Todos_los_Santos",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Church and former convent of Todos los Santos",
+      "location": "Hidalgo, Central Mexico",
+      "summary": "Parish and Ex monastery of All Saints, Zempoala, Hidalgo, Mexico — UNESCO World Heritage Site · Church in Hidalgo, Mexico."
+    },
+    {
+      "id": "hidalgo-tulasas",
+      "name": "Tulasas",
+      "aliases": "Tula (Mesoamerican site)",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 20.063472,
+      "lng": -99.341139,
+      "location": "Hidalgo, Central Mexico",
+      "condition": "Archaeological site in Hidalgo, Mexico",
+      "summary": "Tulasas — Archaeological site in Hidalgo, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tula_(Mesoamerican_site)",
+      "notability": 63
+    },
+    {
+      "id": "hidalgo-basaltic-prisms-of-santa-mar-a-regla",
+      "name": "Basaltic Prisms of Santa María Regla",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 20.2339,
+      "lng": -98.5629,
+      "condition": "Interlocking basalt columns in Hidalgo, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basaltic_Prisms_of_Santa_María_Regla",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hidalgo, Central Mexico",
+      "summary": "Basaltic Prisms of Santa María Regla — Interlocking basalt columns in Hidalgo, Mexico."
+    },
+    {
+      "id": "hidalgo-tolantongo",
+      "name": "Tolantongo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 20.650335,
+      "lng": -98.999525,
+      "condition": "Box canyon in the Mezquital Valley, Hidalgo, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tolantongo",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hidalgo, Central Mexico",
+      "summary": "Tolantongo — Box canyon in the Mezquital Valley, Hidalgo, Mexico."
+    },
+    {
+      "id": "hidalgo-estadio-10-de-diciembre",
+      "name": "Estadio 10 de Diciembre",
+      "built": 1963,
+      "yearDisplay": "1963",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 19.993958,
+      "lng": -99.325311,
+      "condition": "Football stadium in Hidalgo, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Refundación",
+      "notability": 30,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Estadio Refundación",
+      "location": "Hidalgo, Central Mexico",
+      "summary": "Estadio 10 de Diciembre — Football stadium in Hidalgo, Mexico."
+    },
+    {
+      "id": "hidalgo-gorda-hilda",
+      "name": "Gorda hilda",
+      "built": 1993,
+      "yearDisplay": "1993",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 20.105144,
+      "lng": -98.756114,
+      "condition": "Football (soccer) stadium in Pachuca, Hidalgo, Mexico, home venue for CF Pachuca",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Hidalgo",
+      "notability": 49,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Estadio Hidalgo",
+      "location": "Hidalgo, Central Mexico",
+      "summary": "Gorda hilda — Football (soccer) stadium in Pachuca, Hidalgo, Mexico, home venue for CF Pachuca."
+    },
+    {
+      "id": "hidalgo-sierra-gorda",
+      "name": "Sierra Gorda",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 20.98,
+      "lng": -99.3,
+      "condition": "Mountain range in Hidalgo, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sierra_Gorda",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hidalgo, Central Mexico",
+      "summary": "Sierra Gorda — Mountain range in Hidalgo, Mexico."
+    }
+  ]
+}

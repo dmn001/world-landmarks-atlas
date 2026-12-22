@@ -1,0 +1,43 @@
+{
+  "slug": "ardahan",
+  "name": "Ardahan",
+  "nation": "Eastern Anatolia",
+  "tagline": "Eastern Anatolia · 1 Notable Landmarks",
+  "bbox": [
+    42.2792,
+    40.5992,
+    43.4518,
+    41.5883
+  ],
+  "camera": {
+    "center": [
+      42.8655,
+      41.0938
+    ],
+    "zoom": 9.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "ardahan-lake-ld-r",
+      "name": "Lake Çıldır",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 41.0446,
+      "lng": 43.2556,
+      "condition": "Lake in Ardahan, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Çıldır",
+      "notability": 54,
+      "themes": [
+        "nature"
+      ],
+      "location": "Ardahan, Eastern Anatolia",
+      "summary": "Lake Çıldır — Lake in Ardahan, Turkey."
+    }
+  ]
+}

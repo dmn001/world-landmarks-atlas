@@ -1,0 +1,264 @@
+{
+  "slug": "sanliurfa",
+  "name": "Şanlıurfa",
+  "nation": "Southeastern Anatolia",
+  "tagline": "Southeastern Anatolia · 12 Notable Landmarks",
+  "bbox": [
+    37.8406,
+    36.6595,
+    40.2614,
+    38.0431
+  ],
+  "camera": {
+    "center": [
+      39.051,
+      37.3513
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "sanliurfa-edessa",
+      "name": "Edessa",
+      "built": -302,
+      "yearDisplay": "302 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.15,
+      "lng": 38.7825,
+      "location": "Şanlıurfa, Southeastern Anatolia",
+      "condition": "Ancient city in upper Mesopotamia, modern day Urfa, Southeast Turkey",
+      "summary": "Edessa — Ancient city in upper Mesopotamia, modern day Urfa, Southeast Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Edessa",
+      "notability": 82
+    },
+    {
+      "id": "sanliurfa-carrhae",
+      "name": "Carrhae",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.85,
+      "lng": 39.2167,
+      "condition": "Major ancient city in Upper Mesopotamia, Şanlıurfa, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Harran_(biblical_place)",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Harran (biblical place)",
+      "location": "Şanlıurfa, Southeastern Anatolia",
+      "summary": "Carrhae — Major ancient city in Upper Mesopotamia, Şanlıurfa, Turkey."
+    },
+    {
+      "id": "sanliurfa-g-bekli-tepe",
+      "name": "Göbekli Tepe",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 37.223056,
+      "lng": 38.9225,
+      "location": "Şanlıurfa, Southeastern Anatolia",
+      "condition": "UNESCO World Heritage Site · Neolithic archaeological site in Şanlıurfa, Turkey",
+      "summary": "Göbekli Tepe — UNESCO World Heritage Site · Neolithic archaeological site in Şanlıurfa, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Göbekli_Tepe",
+      "notability": 153
+    },
+    {
+      "id": "sanliurfa-g-rc-tepe",
+      "name": "Gürcütepe",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.119865,
+      "lng": 38.845928,
+      "condition": "Archeological site in Şanlıurfa, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gürcütepe",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Şanlıurfa, Southeastern Anatolia",
+      "summary": "Gürcütepe — Archeological site in Şanlıurfa, Turkey."
+    },
+    {
+      "id": "sanliurfa-karahan-tepe",
+      "name": "Karahan Tepe",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.0916,
+      "lng": 39.3027,
+      "condition": "Archeological site in Şanlıurfa, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karahan_Tepe",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Şanlıurfa, Southeastern Anatolia",
+      "summary": "Karahan Tepe — Archeological site in Şanlıurfa, Turkey."
+    },
+    {
+      "id": "sanliurfa-neval-ori",
+      "name": "Nevalı Çori",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.518333,
+      "lng": 38.605556,
+      "condition": "Early Neolithic settlement and archaeological site in Şanlıurfa, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nevalı_Çori",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Şanlıurfa, Southeastern Anatolia",
+      "summary": "Nevalı Çori — Early Neolithic settlement and archaeological site in Şanlıurfa, Turkey."
+    },
+    {
+      "id": "sanliurfa-sultantepe",
+      "name": "Sultantepe",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.050278,
+      "lng": 38.906111,
+      "condition": "Assyrian archaeological site in Şanlıurfa, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sultantepe",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Şanlıurfa, Southeastern Anatolia",
+      "summary": "Sultantepe — Assyrian archaeological site in Şanlıurfa, Turkey."
+    },
+    {
+      "id": "sanliurfa-atat-rk-reservoir",
+      "name": "Atatürk Reservoir",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.5738,
+      "lng": 38.591,
+      "condition": "Reservoir in Şanlıurfa, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Atatürk_Reservoir",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Şanlıurfa, Southeastern Anatolia",
+      "summary": "Atatürk Reservoir — Reservoir in Şanlıurfa, Turkey."
+    },
+    {
+      "id": "sanliurfa-bal-kl-g-l",
+      "name": "Balıklıgöl",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.147778,
+      "lng": 38.784444,
+      "condition": "Lake in Şanlıurfa, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Balıklıgöl",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Şanlıurfa, Southeastern Anatolia",
+      "summary": "Balıklıgöl — Lake in Şanlıurfa, Turkey."
+    },
+    {
+      "id": "sanliurfa-karaca-da",
+      "name": "Karaca Dağ",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.71142,
+      "lng": 39.82904,
+      "condition": "Volcano in eastern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karaca_Dağ",
+      "notability": 49,
+      "themes": [
+        "nature"
+      ],
+      "location": "Şanlıurfa, Southeastern Anatolia",
+      "summary": "Karaca Dağ — Volcano in eastern Turkey."
+    },
+    {
+      "id": "sanliurfa-atat-rk-dam",
+      "name": "Atatürk Dam",
+      "built": 1983,
+      "yearDisplay": "1983",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 37.481667,
+      "lng": 38.3175,
+      "condition": "Dam in Şanlıurfa, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Atatürk_Dam",
+      "notability": 59,
+      "themes": [],
+      "location": "Şanlıurfa, Southeastern Anatolia",
+      "summary": "Atatürk Dam — Dam in Şanlıurfa, Turkey."
+    },
+    {
+      "id": "sanliurfa-anl-urfa-archaeology-and-mosaic-museum",
+      "name": "Şanlıurfa Archaeology and Mosaic Museum",
+      "built": 1987,
+      "yearDisplay": "1987",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 37.153611,
+      "lng": 38.781667,
+      "condition": "Museum in Şanlıurfa, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Şanlıurfa_Archaeology_and_Mosaic_Museum",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Şanlıurfa, Southeastern Anatolia",
+      "summary": "Şanlıurfa Archaeology and Mosaic Museum — Museum in Şanlıurfa, Turkey."
+    }
+  ]
+}

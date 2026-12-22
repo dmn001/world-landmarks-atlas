@@ -1,0 +1,332 @@
+{
+  "slug": "murmansk",
+  "name": "Murmansk",
+  "nation": "Northwest Russia",
+  "tagline": "Northwest Russia · 15 Notable Landmarks",
+  "bbox": [
+    28.4102,
+    66.055,
+    41.3904,
+    80.1749
+  ],
+  "camera": {
+    "center": [
+      34.9003,
+      68.0127
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "murmansk-pechenga-monastery",
+      "name": "Pechenga Monastery",
+      "built": 1533,
+      "yearDisplay": "1533",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 69.426061,
+      "lng": 31.058339,
+      "condition": "Monastery in Murmansk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pechenga_Monastery",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Murmansk, Northwest Russia",
+      "summary": "Pechenga Monastery — Monastery in Murmansk, Russia."
+    },
+    {
+      "id": "murmansk-kanozero-petroglyphs",
+      "name": "Kanozero Petroglyphs",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 67.042639,
+      "lng": 34.160056,
+      "condition": "Site of ancient rock engravings in Murmansk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kanozero_Petroglyphs",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Murmansk, Northwest Russia",
+      "summary": "Kanozero Petroglyphs — Site of ancient rock engravings in Murmansk, Russia."
+    },
+    {
+      "id": "murmansk-lapland-biosphere-reserve",
+      "name": "Lapland Biosphere Reserve",
+      "built": 1930,
+      "yearDisplay": "1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 67.57,
+      "lng": 31.95,
+      "condition": "Natural reserve in Murmansk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lapland_Biosphere_Reserve",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Murmansk, Northwest Russia",
+      "summary": "Lapland Biosphere Reserve — Natural reserve in Murmansk Oblast, Russia."
+    },
+    {
+      "id": "murmansk-kandalaksha-nature-reserve",
+      "name": "Kandalaksha Nature Reserve",
+      "built": 1937,
+      "yearDisplay": "1937",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 67.076111,
+      "lng": 32.525,
+      "condition": "Strict nature reserve in Murmansk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kandalaksha_Nature_Reserve",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Murmansk, Northwest Russia",
+      "summary": "Kandalaksha Nature Reserve — Strict nature reserve in Murmansk Oblast, Russia."
+    },
+    {
+      "id": "murmansk-imandra",
+      "name": "Imandra",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 67.5542,
+      "lng": 33.0484,
+      "condition": "Lake in Murmansk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Imandra",
+      "notability": 57,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Imandra",
+      "location": "Murmansk, Northwest Russia",
+      "summary": "Imandra — Lake in Murmansk Oblast, Russia."
+    },
+    {
+      "id": "murmansk-kanozero",
+      "name": "Kanozero",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 67.045556,
+      "lng": 34.136389,
+      "condition": "Lake in Murmansk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Kanozero",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Kanozero",
+      "location": "Murmansk, Northwest Russia",
+      "summary": "Kanozero — Lake in Murmansk Oblast, Russia."
+    },
+    {
+      "id": "murmansk-kolvitskoe",
+      "name": "Kolvitskoe",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 67.076667,
+      "lng": 33.443056,
+      "condition": "Lake in Murmansk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Kolvitskoye",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Kolvitskoye",
+      "location": "Murmansk, Northwest Russia",
+      "summary": "Kolvitskoe — Lake in Murmansk Oblast, Russia."
+    },
+    {
+      "id": "murmansk-korvatunturi",
+      "name": "Korvatunturi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 68.073611,
+      "lng": 29.315278,
+      "condition": "Mountain in Savukoski, Finland, Murmansk",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Korvatunturi",
+      "notability": 56,
+      "themes": [
+        "nature"
+      ],
+      "location": "Murmansk, Northwest Russia",
+      "summary": "Korvatunturi — Mountain in Savukoski, Finland, Murmansk."
+    },
+    {
+      "id": "murmansk-kovdozero",
+      "name": "Kovdozero",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 66.782778,
+      "lng": 32.0,
+      "condition": "Lake turned reservoir in Murmansk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Kovdozero",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Kovdozero",
+      "location": "Murmansk, Northwest Russia",
+      "summary": "Kovdozero — Lake turned reservoir in Murmansk Oblast, Russia."
+    },
+    {
+      "id": "murmansk-lake-lovozero",
+      "name": "Lake Lovozero",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 67.85,
+      "lng": 35.166667,
+      "condition": "Lake in Murmansk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Lovozero",
+      "notability": 48,
+      "themes": [
+        "nature"
+      ],
+      "location": "Murmansk, Northwest Russia",
+      "summary": "Lake Lovozero — Lake in Murmansk Oblast, Russia."
+    },
+    {
+      "id": "murmansk-seydozero",
+      "name": "Seydozero",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 67.819444,
+      "lng": 34.852778,
+      "condition": "Lake in Murmansk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Seydozero",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Seydozero",
+      "location": "Murmansk, Northwest Russia",
+      "summary": "Seydozero — Lake in Murmansk Oblast, Russia."
+    },
+    {
+      "id": "murmansk-umbozero",
+      "name": "Umbozero",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 67.680833,
+      "lng": 34.410833,
+      "condition": "Lake in Murmansk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Umbozero",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Umbozero",
+      "location": "Murmansk, Northwest Russia",
+      "summary": "Umbozero — Lake in Murmansk Oblast, Russia."
+    },
+    {
+      "id": "murmansk-yudychvumchorr",
+      "name": "Yudychvumchorr",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 67.718611,
+      "lng": 33.433889,
+      "condition": "Mountain in Murmansk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yudychvumchorr",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Murmansk, Northwest Russia",
+      "summary": "Yudychvumchorr — Mountain in Murmansk Oblast, Russia."
+    },
+    {
+      "id": "murmansk-lenin",
+      "name": "Lenin",
+      "built": 1957,
+      "yearDisplay": "1957",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 68.974716,
+      "lng": 33.058946,
+      "condition": "Soviet nuclear-powered icebreaker in Murmansk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lenin_(1957_icebreaker)",
+      "notability": 66,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Murmansk, Northwest Russia",
+      "summary": "Lenin — Soviet nuclear-powered icebreaker in Murmansk, Russia."
+    },
+    {
+      "id": "murmansk-memorial-to-defenders-of-the-soviet-arctic-during-the-great-",
+      "name": "Memorial to Defenders of the Soviet Arctic during the Great Patriotic War",
+      "built": 1974,
+      "yearDisplay": "1974",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 68.992899,
+      "lng": 33.07105,
+      "condition": "World War II memorial in Murmansk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alyosha_Monument,_Murmansk",
+      "notability": 50,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Alyosha Monument, Murmansk",
+      "location": "Murmansk, Northwest Russia",
+      "summary": "Memorial to Defenders of the Soviet Arctic during the Great Patriotic War — World War II memorial in Murmansk, Russia."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "mus",
+  "name": "Muş",
+  "nation": "Eastern Anatolia",
+  "tagline": "Eastern Anatolia · 3 Notable Landmarks",
+  "bbox": [
+    41.1643,
+    38.5346,
+    42.6425,
+    39.4914
+  ],
+  "camera": {
+    "center": [
+      41.9034,
+      39.013
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "mus-arakelots-monastery",
+      "name": "Arakelots Monastery",
+      "built": 1001,
+      "yearDisplay": "1001",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 38.695786,
+      "lng": 41.519517,
+      "condition": "Armenian monastery in Muş, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arakelots_Monastery",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Muş, Eastern Anatolia",
+      "summary": "Arakelots Monastery — Armenian monastery in Muş, Turkey."
+    },
+    {
+      "id": "mus-bing-l-da-lar",
+      "name": "Bingöl Dağları",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.333,
+      "lng": 41.333,
+      "condition": "Mountain range in eastern Turkey (Muş, Bingöl and Erzurum provinces)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bingöl_Mountains",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Bingöl Mountains",
+      "location": "Muş, Eastern Anatolia",
+      "summary": "Bingöl Dağları — Mountain range in eastern Turkey (Muş, Bingöl and Erzurum provinces)."
+    },
+    {
+      "id": "mus-lake-akdo-an",
+      "name": "Lake Akdoğan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.14006,
+      "lng": 41.74121,
+      "condition": "Lake in Varto, Muş, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Akdoğan",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Muş, Eastern Anatolia",
+      "summary": "Lake Akdoğan — Lake in Varto, Muş, Turkey."
+    }
+  ]
+}

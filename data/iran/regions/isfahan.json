@@ -1,0 +1,960 @@
+{
+  "slug": "isfahan",
+  "name": "Isfahan",
+  "nation": "Central Iran",
+  "tagline": "Central Iran · 46 Notable Landmarks",
+  "bbox": [
+    49.4525,
+    30.7722,
+    55.3864,
+    34.542
+  ],
+  "camera": {
+    "center": [
+      52.4194,
+      32.6571
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "isfahan-naqsh-e-jahan-square",
+      "name": "Naqsh-e Jahan Square",
+      "built": 1591,
+      "yearDisplay": "1591",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 32.658222,
+      "lng": 51.677333,
+      "location": "Isfahan, Central Iran",
+      "condition": "UNESCO World Heritage Site · Square in Isfahan, Iranian national heritage site",
+      "summary": "Naqsh-e Jahan Square — UNESCO World Heritage Site · Square in Isfahan, Iranian national heritage site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Naqsh-e_Jahan_Square",
+      "notability": 127
+    },
+    {
+      "id": "isfahan-si-o-se-pol",
+      "name": "Si-o-se Pol",
+      "built": 1599,
+      "yearDisplay": "1599",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 32.644869,
+      "lng": 51.667594,
+      "location": "Isfahan, Central Iran",
+      "condition": "Bridge in Isfahan, Iranian national heritage site",
+      "summary": "Si-o-se Pol — Bridge in Isfahan, Iranian national heritage site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Si-o-se-pol",
+      "notability": 67
+    },
+    {
+      "id": "isfahan-sheikh-lotfollah-mosque",
+      "name": "Sheikh Lotfollah Mosque",
+      "built": 1603,
+      "yearDisplay": "1603",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 32.657454,
+      "lng": 51.678535,
+      "location": "Isfahan, Central Iran",
+      "condition": "Mosque in Isfahan, Iranian national heritage site",
+      "summary": "Sheikh Lotfollah Mosque — Mosque in Isfahan, Iranian national heritage site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sheikh_Lotfollah_Mosque",
+      "notability": 71
+    },
+    {
+      "id": "isfahan-vank-cathedral",
+      "name": "Vank Cathedral",
+      "built": 1606,
+      "yearDisplay": "1606",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 32.634889,
+      "lng": 51.65575,
+      "location": "Isfahan, Central Iran",
+      "condition": "Cathedral in Isfahan, Iranian national heritage site",
+      "summary": "Vank Cathedral — Cathedral in Isfahan, Iranian national heritage site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vank_Cathedral",
+      "notability": 68
+    },
+    {
+      "id": "isfahan-shah-mosque",
+      "name": "Shah Mosque",
+      "built": 1611,
+      "yearDisplay": "1611",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 32.654806,
+      "lng": 51.677778,
+      "location": "Isfahan, Central Iran",
+      "condition": "Mosque in Isfahan, Iranian national heritage site",
+      "summary": "Shah Mosque — Mosque in Isfahan, Iranian national heritage site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shah_Mosque_(Isfahan)",
+      "notability": 87
+    },
+    {
+      "id": "isfahan-chaharbagh-madrasa",
+      "name": "Chaharbagh Madrasa",
+      "built": 1699,
+      "yearDisplay": "1699",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 32.651667,
+      "lng": 51.669167,
+      "condition": "Madrasa in Isfahan, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chaharbagh_School",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Chaharbagh School",
+      "location": "Isfahan, Central Iran",
+      "summary": "Chaharbagh Madrasa — Madrasa in Isfahan, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "isfahan-abbasi-hotel",
+      "name": "Abbasi Hotel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 32.651667,
+      "lng": 51.670278,
+      "condition": "Hotel in Isfahan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abbasi_Hotel",
+      "notability": 36,
+      "themes": [],
+      "location": "Isfahan, Central Iran",
+      "summary": "Abbasi Hotel — Hotel in Isfahan, Iran."
+    },
+    {
+      "id": "isfahan-abbasi-house",
+      "name": "Abbasi House",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 33.976278,
+      "lng": 51.440444,
+      "condition": "Mansion in Kashan, Iranian national heritage site in Isfahan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abbāsi_House",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Isfahan, Central Iran",
+      "summary": "Abbasi House — Mansion in Kashan, Iranian national heritage site in Isfahan, Iran."
+    },
+    {
+      "id": "isfahan-agha-bozorg-mosque",
+      "name": "Agha Bozorg Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 33.978472,
+      "lng": 51.445139,
+      "location": "Isfahan, Central Iran",
+      "condition": "Mosque in Kashan, Iranian national heritage site in Isfahan",
+      "summary": "Agha Bozorg Mosque — Mosque in Kashan, Iranian national heritage site in Isfahan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Agha_Bozorg_Mosque",
+      "notability": 47
+    },
+    {
+      "id": "isfahan-al-rashid-mausoleum",
+      "name": "Al-Rashid Mausoleum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 32.62975,
+      "lng": 51.718181,
+      "condition": "Mausoleum in Isfahan, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Rashid_Mausoleum",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Isfahan, Central Iran",
+      "summary": "Al-Rashid Mausoleum — Mausoleum in Isfahan, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "isfahan-ali-qapu",
+      "name": "Ali Qapu",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 32.657139,
+      "lng": 51.676667,
+      "condition": "Palace in Isfahan, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ali_Qapu",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Isfahan, Central Iran",
+      "summary": "Ali Qapu — Palace in Isfahan, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "isfahan-baba-qasem-mausoleum",
+      "name": "Baba Qasem Mausoleum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 32.673,
+      "lng": 51.686583,
+      "condition": "Mausoleum in Isfahan, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baba_Ghassem_Mausoleum",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Baba Ghassem Mausoleum",
+      "location": "Isfahan, Central Iran",
+      "summary": "Baba Qasem Mausoleum — Mausoleum in Isfahan, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "isfahan-bethlehem-church-isfahan",
+      "name": "Bethlehem Church (Isfahan)",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 32.636389,
+      "lng": 51.657778,
+      "condition": "Church in Isfahan, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bedkhem_Church",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Bedkhem Church",
+      "location": "Isfahan, Central Iran",
+      "summary": "Bethlehem Church (Isfahan) — Church in Isfahan, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "isfahan-chaharbagh",
+      "name": "Chaharbagh",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 32.656972,
+      "lng": 51.669139,
+      "condition": "Boulevard in Isfahan, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chaharbagh,_Isfahan",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Chaharbagh, Isfahan",
+      "location": "Isfahan, Central Iran",
+      "summary": "Chaharbagh — Boulevard in Isfahan, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "isfahan-chehel-sotun",
+      "name": "Chehel Sotun",
+      "aliases": "Chehel Sotoun",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 32.657361,
+      "lng": 51.671806,
+      "location": "Isfahan, Central Iran",
+      "condition": "Palace in Isfahan, Iranian national heritage site",
+      "summary": "Chehel Sotun — Palace in Isfahan, Iranian national heritage site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chehel_Sotoun",
+      "notability": 70
+    },
+    {
+      "id": "isfahan-darb-e-imam",
+      "name": "Darb-e Imam",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 32.668889,
+      "lng": 51.677167,
+      "condition": "Imamzadeh in Isfahan, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Darb-e_Imam",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Isfahan, Central Iran",
+      "summary": "Darb-e Imam — Imamzadeh in Isfahan, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "isfahan-foolad-shahr-stadium",
+      "name": "Foolad Shahr Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 32.4828,
+      "lng": 51.4214,
+      "condition": "Football stadium in Isfahan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fuladshahr_Stadium",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Fuladshahr Stadium",
+      "location": "Isfahan, Central Iran",
+      "summary": "Foolad Shahr Stadium — Football stadium in Isfahan, Iran."
+    },
+    {
+      "id": "isfahan-hakim-mosque",
+      "name": "Hakim Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 32.663222,
+      "lng": 51.674639,
+      "condition": "Mosque in Isfahan, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hakim_Mosque,_Isfahan",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Hakim Mosque, Isfahan",
+      "location": "Isfahan, Central Iran",
+      "summary": "Hakim Mosque — Mosque in Isfahan, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "isfahan-hasht-behesht-palace",
+      "name": "Hasht Behesht Palace",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 32.653361,
+      "lng": 51.670139,
+      "location": "Isfahan, Central Iran",
+      "condition": "Palace in Isfahan, Iranian national heritage site",
+      "summary": "Hasht Behesht Palace — Palace in Isfahan, Iranian national heritage site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hasht_Behesht",
+      "notability": 55
+    },
+    {
+      "id": "isfahan-imamzadeh-ahmad",
+      "name": "Imamzadeh Ahmad",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 32.653644,
+      "lng": 51.680119,
+      "condition": "Imamzadeh in Isfahan, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Imamzadeh_Ahmad",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Isfahan, Central Iran",
+      "summary": "Imamzadeh Ahmad — Imamzadeh in Isfahan, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "isfahan-imamzadeh-habib-ibn-musa",
+      "name": "Imamzadeh Habib ibn Musa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 33.986722,
+      "lng": 51.457639,
+      "condition": "Imamzadeh in Kashan, Iranian national heritage site in Isfahan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Shah_Abbas_I",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Mausoleum of Shah Abbas I",
+      "location": "Isfahan, Central Iran",
+      "summary": "Imamzadeh Habib ibn Musa — Imamzadeh in Kashan, Iranian national heritage site in Isfahan, Iran."
+    },
+    {
+      "id": "isfahan-imamzadeh-ismail",
+      "name": "Imamzadeh Ismail",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 32.663472,
+      "lng": 51.685833,
+      "condition": "Mausoleums in Isfahan, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Imamzadeh_Ismail_and_Shayah_Mosque",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Imamzadeh Ismail and Shayah Mosque",
+      "location": "Isfahan, Central Iran",
+      "summary": "Imamzadeh Ismail — Mausoleums in Isfahan, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "isfahan-jameh-mosque-of-ardestan",
+      "name": "Jameh Mosque of Ardestan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 33.374444,
+      "lng": 52.365556,
+      "condition": "Mosque in Iran, Iranian national heritage site",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jameh_Mosque_of_Ardestan",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Isfahan, Central Iran",
+      "summary": "Jameh Mosque of Ardestan — Mosque in Iran, Iranian national heritage site."
+    },
+    {
+      "id": "isfahan-jameh-mosque-of-ashtarjan",
+      "name": "Jameh Mosque of Ashtarjan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 32.476028,
+      "lng": 51.479167,
+      "condition": "Mosque in Imanshahr, Iranian national heritage site in Isfahan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jameh_Mosque_of_Ashtarjan",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Isfahan, Central Iran",
+      "summary": "Jameh Mosque of Ashtarjan — Mosque in Imanshahr, Iranian national heritage site in Isfahan, Iran."
+    },
+    {
+      "id": "isfahan-jameh-mosque-of-isfahan",
+      "name": "Jameh Mosque of Isfahan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 32.669722,
+      "lng": 51.685278,
+      "location": "Isfahan, Central Iran",
+      "condition": "UNESCO World Heritage Site · Mosque in Isfahan, Iranian national heritage site",
+      "summary": "Jameh Mosque of Isfahan — UNESCO World Heritage Site · Mosque in Isfahan, Iranian national heritage site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jameh_Mosque_of_Isfahan",
+      "notability": 111
+    },
+    {
+      "id": "isfahan-jameh-mosque-of-kashan",
+      "name": "Jameh Mosque of Kashan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 33.983611,
+      "lng": 51.443444,
+      "condition": "Mosque in Kashan, Iranian national heritage site in Isfahan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jameh_Mosque_of_Kashan",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Isfahan, Central Iran",
+      "summary": "Jameh Mosque of Kashan — Mosque in Kashan, Iranian national heritage site in Isfahan, Iran."
+    },
+    {
+      "id": "isfahan-jameh-mosque-of-nain",
+      "name": "Jameh Mosque of Nain",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 32.869,
+      "lng": 53.088,
+      "condition": "Mosque in Nain, Iranian national heritage site in Isfahan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jameh_Mosque_of_Nain",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Isfahan, Central Iran",
+      "summary": "Jameh Mosque of Nain — Mosque in Nain, Iranian national heritage site in Isfahan, Iran."
+    },
+    {
+      "id": "isfahan-jameh-mosque-of-natanz",
+      "name": "Jameh Mosque of Natanz",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 33.520194,
+      "lng": 51.913028,
+      "condition": "Mosque in Natanz, Iranian national heritage site in Isfahan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jameh_Mosque_of_Natanz",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Isfahan, Central Iran",
+      "summary": "Jameh Mosque of Natanz — Mosque in Natanz, Iranian national heritage site in Isfahan, Iran."
+    },
+    {
+      "id": "isfahan-khaju-bridge",
+      "name": "Khaju Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 32.636667,
+      "lng": 51.683333,
+      "location": "Isfahan, Central Iran",
+      "condition": "Bridge in Isfahan, Iranian national heritage site",
+      "summary": "Khaju Bridge — Bridge in Isfahan, Iranian national heritage site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khaju_Bridge",
+      "notability": 60
+    },
+    {
+      "id": "isfahan-marbin-fortress",
+      "name": "Marbin Fortress",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 32.648056,
+      "lng": 51.570278,
+      "condition": "Fortress in Isfahan, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fire_Temple_of_Isfahan",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Fire Temple of Isfahan",
+      "location": "Isfahan, Central Iran",
+      "summary": "Marbin Fortress — Fortress in Isfahan, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "isfahan-monar-jonban",
+      "name": "Monar Jonban",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 32.650445,
+      "lng": 51.594147,
+      "condition": "Mausoleum with minarets in Isfahan, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monar_Jonban",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Isfahan, Central Iran",
+      "summary": "Monar Jonban — Mausoleum with minarets in Isfahan, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "isfahan-piruz-nahavandi-mausoleum",
+      "name": "Piruz Nahavandi Mausoleum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 33.969694,
+      "lng": 51.416556,
+      "condition": "Mausoleum in Kashan, Iranian national heritage site in Isfahan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shrine_of_Abu_Lu'lu'a",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Shrine of Abu Lu'lu'a",
+      "location": "Isfahan, Central Iran",
+      "summary": "Piruz Nahavandi Mausoleum — Mausoleum in Kashan, Iranian national heritage site in Isfahan, Iran."
+    },
+    {
+      "id": "isfahan-rashk-e-janan",
+      "name": "Rashk-e Janan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 32.656126,
+      "lng": 51.672815,
+      "condition": "Palace in Isfahan, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rashk-e_Jenan",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Rashk-e Jenan",
+      "location": "Isfahan, Central Iran",
+      "summary": "Rashk-e Janan — Palace in Isfahan, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "isfahan-saint-george-church-isfahan",
+      "name": "Saint George Church (Isfahan)",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 32.637972,
+      "lng": 51.654167,
+      "condition": "Church in Isfahan, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Georg_Church",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "St. Georg Church",
+      "location": "Isfahan, Central Iran",
+      "summary": "Saint George Church (Isfahan) — Church in Isfahan, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "isfahan-saint-mary-church-isfahan",
+      "name": "Saint Mary Church (Isfahan)",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 32.635797,
+      "lng": 51.658133,
+      "condition": "Church in Isfahan, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Mary_Church,_Isfahan",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "St. Mary Church, Isfahan",
+      "location": "Isfahan, Central Iran",
+      "summary": "Saint Mary Church (Isfahan) — Church in Isfahan, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "isfahan-seyyed-mosque",
+      "name": "Seyyed Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 32.664903,
+      "lng": 51.663744,
+      "condition": "Mosque in Isfahan, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Seyyed_Mosque_(Isfahan)",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Isfahan, Central Iran",
+      "summary": "Seyyed Mosque — Mosque in Isfahan, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "isfahan-shahdiz-castle",
+      "name": "Shahdiz Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 32.596667,
+      "lng": 51.643889,
+      "condition": "Castle in Isfahan, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shahdiz",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Isfahan, Central Iran",
+      "summary": "Shahdiz Castle — Castle in Isfahan, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "isfahan-shahrestan-bridge",
+      "name": "Shahrestan Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 32.627028,
+      "lng": 51.717667,
+      "condition": "Bridge in Isfahan, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shahrestan_Bridge",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Isfahan, Central Iran",
+      "summary": "Shahrestan Bridge — Bridge in Isfahan, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "isfahan-tabatabai-house",
+      "name": "Tabatabai House",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 33.974722,
+      "lng": 51.439167,
+      "condition": "Mansion in Kashan, Iranian national heritage site in Isfahan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tabatabai_House",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Isfahan, Central Iran",
+      "summary": "Tabatabai House — Mansion in Kashan, Iranian national heritage site in Isfahan, Iran."
+    },
+    {
+      "id": "isfahan-tepe-sialk",
+      "name": "Tepe Sialk",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 33.968889,
+      "lng": 51.404722,
+      "location": "Isfahan, Central Iran",
+      "condition": "Archaeological site in Kashan, Iranian national heritage site in Isfahan",
+      "summary": "Tepe Sialk — Archaeological site in Kashan, Iranian national heritage site in Isfahan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tepe_Sialk",
+      "notability": 61
+    },
+    {
+      "id": "isfahan-borujerdi-house",
+      "name": "Borujerdi House",
+      "built": 1875,
+      "yearDisplay": "1875",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 33.974583,
+      "lng": 51.440639,
+      "location": "Isfahan, Central Iran",
+      "condition": "Mansion in Kashan, Iranian national heritage site in Isfahan",
+      "summary": "Borujerdi House — Mansion in Kashan, Iranian national heritage site in Isfahan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Borujerdi_House",
+      "notability": 48
+    },
+    {
+      "id": "isfahan-gavkhuni-lake",
+      "name": "Gavkhuni Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 32.149167,
+      "lng": 52.853889,
+      "condition": "Lake in Isfahan Province, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gavkhouni",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Gavkhouni",
+      "location": "Isfahan, Central Iran",
+      "summary": "Gavkhuni Lake — Lake in Isfahan Province, Iran."
+    },
+    {
+      "id": "isfahan-namak-lake",
+      "name": "Namak Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 34.492222,
+      "lng": 51.880556,
+      "location": "Isfahan, Central Iran",
+      "condition": "Salt lake in Isfahan, Iran",
+      "summary": "Namak Lake — Salt lake in Isfahan, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Namak_Lake",
+      "notability": 54
+    },
+    {
+      "id": "isfahan-pickaxe-mountain",
+      "name": "Pickaxe Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 33.705,
+      "lng": 51.708056,
+      "location": "Isfahan, Central Iran",
+      "condition": "Mountain in Natanz County, Isfahan, Iran",
+      "summary": "Pickaxe Mountain — Mountain in Natanz County, Isfahan, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pickaxe_Mountain",
+      "notability": 60
+    },
+    {
+      "id": "isfahan-naghsh-e-jahan-stadium",
+      "name": "Naghsh-e-Jahan Stadium",
+      "built": 2003,
+      "yearDisplay": "2003",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 32.743267,
+      "lng": 51.686203,
+      "condition": "Football stadium in Isfahan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Naghsh-e_Jahan_Stadium",
+      "notability": 43,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Isfahan, Central Iran",
+      "summary": "Naghsh-e-Jahan Stadium — Football stadium in Isfahan, Iran."
+    },
+    {
+      "id": "isfahan-isfahan-city-center",
+      "name": "Isfahan City Center",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 32.551869,
+      "lng": 51.689531,
+      "condition": "Shopping mall in isfahan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Isfahan_City_Center",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Isfahan, Central Iran",
+      "summary": "Isfahan City Center — Shopping mall in isfahan, Iran."
+    }
+  ]
+}

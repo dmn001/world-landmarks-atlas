@@ -1,0 +1,632 @@
+{
+  "slug": "goa",
+  "name": "Goa",
+  "nation": "West India",
+  "tagline": "West India · 30 Notable Landmarks",
+  "bbox": [
+    73.6859,
+    14.8876,
+    74.3042,
+    15.783
+  ],
+  "camera": {
+    "center": [
+      73.995,
+      15.3353
+    ],
+    "zoom": 9.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "goa-saint-paul-s-college-goa",
+      "name": "Saint Paul's College, Goa",
+      "built": 1542,
+      "yearDisplay": "1542",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "renaissance",
+      "lat": 15.499194,
+      "lng": 73.918506,
+      "condition": "Defunct Jesuit school in Portuguese Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Paul's_College,_Goa",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Goa, West India",
+      "summary": "Saint Paul's College, Goa — Defunct Jesuit school in Portuguese Goa, India."
+    },
+    {
+      "id": "goa-church-of-our-lady-of-the-rosary",
+      "name": "Church of Our Lady of the Rosary",
+      "built": 1543,
+      "yearDisplay": "1543",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 15.501743,
+      "lng": 73.904946,
+      "condition": "Church in Old Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_of_the_Rosary,_Goa",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Church of Our Lady of the Rosary, Goa",
+      "location": "Goa, West India",
+      "summary": "Church of Our Lady of the Rosary — Church in Old Goa, India."
+    },
+    {
+      "id": "goa-st-catherine-s-chapel-old-goa",
+      "name": "St Catherine's Chapel, Old Goa",
+      "built": 1550,
+      "yearDisplay": "1550",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 15.503481,
+      "lng": 73.910473,
+      "condition": "Church in Old Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chapel_of_St._Catherine",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Chapel of St. Catherine",
+      "location": "Goa, West India",
+      "summary": "St Catherine's Chapel, Old Goa — Church in Old Goa, India."
+    },
+    {
+      "id": "goa-se-cathedral",
+      "name": "Se Cathedral",
+      "built": 1562,
+      "yearDisplay": "1562",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 15.503769,
+      "lng": 73.91229,
+      "condition": "Church in Velha Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Se_Cathedral",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "location": "Goa, West India",
+      "summary": "Se Cathedral — Church in Velha Goa, India."
+    },
+    {
+      "id": "goa-basilica-of-bom-jesus",
+      "name": "Basilica of Bom Jesus",
+      "built": 1605,
+      "yearDisplay": "1605",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 15.500868,
+      "lng": 73.911591,
+      "condition": "Church in Velha Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Bom_Jesus",
+      "notability": 67,
+      "themes": [
+        "historic"
+      ],
+      "location": "Goa, West India",
+      "summary": "Basilica of Bom Jesus — Church in Velha Goa, India."
+    },
+    {
+      "id": "goa-our-lady-of-the-immaculate-conception-church",
+      "name": "Our Lady of the Immaculate Conception Church",
+      "built": 1609,
+      "yearDisplay": "1609",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 15.498333,
+      "lng": 73.829444,
+      "condition": "Church in Panjim, Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_the_Immaculate_Conception_Church,_Goa",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Our Lady of the Immaculate Conception Church, Goa",
+      "location": "Goa, West India",
+      "summary": "Our Lady of the Immaculate Conception Church — Church in Panjim, Goa, India."
+    },
+    {
+      "id": "goa-church-of-st-cajetan",
+      "name": "Church of St. Cajetan",
+      "built": 1656,
+      "yearDisplay": "1656",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 15.505669,
+      "lng": 73.915111,
+      "condition": "Church in Velha Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Cajetan_Church",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "St. Cajetan Church",
+      "location": "Goa, West India",
+      "summary": "Church of St. Cajetan — Church in Velha Goa, India."
+    },
+    {
+      "id": "goa-church-of-st-francis-of-assisi",
+      "name": "Church of St. Francis of Assisi",
+      "built": 1661,
+      "yearDisplay": "1661",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 15.503169,
+      "lng": 73.911379,
+      "condition": "Church and cloister in Velha Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_and_Convent_of_St._Francis_of_Assisi",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Church and Convent of St. Francis of Assisi",
+      "location": "Goa, West India",
+      "summary": "Church of St. Francis of Assisi — Church and cloister in Velha Goa, India."
+    },
+    {
+      "id": "goa-cabo-de-rama",
+      "name": "Cabo de Rama",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 15.088611,
+      "lng": 73.921944,
+      "condition": "Building in Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cabo_de_Rama_Fort",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Cabo de Rama Fort",
+      "location": "Goa, West India",
+      "summary": "Cabo de Rama — Building in Goa, India."
+    },
+    {
+      "id": "goa-chapora-fort",
+      "name": "Chapora Fort",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 15.606111,
+      "lng": 73.736389,
+      "condition": "Fort in Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chapora_Fort",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Goa, West India",
+      "summary": "Chapora Fort — Fort in Goa, India."
+    },
+    {
+      "id": "goa-church-of-st-augustine-goa",
+      "name": "Church of St. Augustine, Goa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 15.500172,
+      "lng": 73.906491,
+      "condition": "Church in Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Convent_of_Our_Lady_of_Grace,_City_of_Goa",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Convent of Our Lady of Grace, City of Goa",
+      "location": "Goa, West India",
+      "summary": "Church of St. Augustine, Goa — Church in Goa, India."
+    },
+    {
+      "id": "goa-churches-and-convents-of-goa",
+      "name": "Churches and convents of Goa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 15.5024,
+      "lng": 73.9117,
+      "location": "Goa, West India",
+      "condition": "Indian World Heritage site in Goa",
+      "summary": "Churches and convents of Goa — Indian World Heritage site in Goa.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Churches_and_convents_of_Goa",
+      "notability": 74
+    },
+    {
+      "id": "goa-corjuem-fort",
+      "name": "Corjuem Fort",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 15.5968,
+      "lng": 73.8928,
+      "condition": "Building in Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Corjuem_Fort",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Goa, West India",
+      "summary": "Corjuem Fort — Building in Goa, India."
+    },
+    {
+      "id": "goa-fort-aguada",
+      "name": "Fort Aguada",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 15.492288,
+      "lng": 73.773647,
+      "condition": "Seventeenth-century Portuguese fort in Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Aguada",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Goa, West India",
+      "summary": "Fort Aguada — Seventeenth-century Portuguese fort in Goa, India."
+    },
+    {
+      "id": "goa-mahadev-temple-tambdi-surla",
+      "name": "Mahadev Temple, Tambdi Surla",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 15.439072,
+      "lng": 74.252555,
+      "condition": "Building in Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahadev_Temple,_Tambdi_Surla",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Goa, West India",
+      "summary": "Mahadev Temple, Tambdi Surla — Building in Goa, India."
+    },
+    {
+      "id": "goa-mahalasa-narayani-temple",
+      "name": "Mahalasa Narayani Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 15.44045,
+      "lng": 73.97253,
+      "condition": "Hindu Temple in Mardol, Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahalasa_Narayani_Temple,_Mardol",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Mahalasa Narayani Temple, Mardol",
+      "location": "Goa, West India",
+      "summary": "Mahalasa Narayani Temple — Hindu Temple in Mardol, Goa, India."
+    },
+    {
+      "id": "goa-mangueshi-temple",
+      "name": "Mangueshi Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 15.51631,
+      "lng": 73.983,
+      "condition": "Mangeshi Village in Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mangueshi_Temple",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Goa, West India",
+      "summary": "Mangueshi Temple — Mangeshi Village in Goa, India."
+    },
+    {
+      "id": "goa-safa-masjid",
+      "name": "Safa Masjid",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 15.406316,
+      "lng": 74.00012,
+      "condition": "Mosque in Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Safa_Mosque,_Goa",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Safa Mosque, Goa",
+      "location": "Goa, West India",
+      "summary": "Safa Masjid — Mosque in Goa, India."
+    },
+    {
+      "id": "goa-saptakoteshwar-temple",
+      "name": "Saptakoteshwar Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 15.554,
+      "lng": 73.937,
+      "condition": "Hindu temple in Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saptakoteshwar_Temple",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Goa, West India",
+      "summary": "Saptakoteshwar Temple — Hindu temple in Goa, India."
+    },
+    {
+      "id": "goa-shanta-durga-temple",
+      "name": "Shanta Durga Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 15.50772,
+      "lng": 73.803124,
+      "condition": "Hindu temple in Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shanta_Durga_Temple",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Goa, West India",
+      "summary": "Shanta Durga Temple — Hindu temple in Goa, India."
+    },
+    {
+      "id": "goa-sina-hotel",
+      "name": "Sina Hotel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 15.030172,
+      "lng": 73.994772,
+      "condition": "Five-star hotel in Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sina_Hotel",
+      "notability": 34,
+      "themes": [],
+      "location": "Goa, West India",
+      "summary": "Sina Hotel — Five-star hotel in Goa, India."
+    },
+    {
+      "id": "goa-the-taj-exotica-hotel-resort",
+      "name": "The Taj Exotica Hotel & Resort",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 15.497279,
+      "lng": 73.767218,
+      "condition": "Resort in Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taj_Fort_Aguada_Resort",
+      "notability": 31,
+      "themes": [],
+      "aliases": "Taj Fort Aguada Resort",
+      "location": "Goa, West India",
+      "summary": "The Taj Exotica Hotel & Resort — Resort in Goa, India."
+    },
+    {
+      "id": "goa-bondla-wildlife-sanctuary",
+      "name": "Bondla Wildlife Sanctuary",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 15.4268,
+      "lng": 74.1136,
+      "condition": "Wildlife sanctuary in Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bondla_Wildlife_Sanctuary",
+      "notability": 31,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "location": "Goa, West India",
+      "summary": "Bondla Wildlife Sanctuary — Wildlife sanctuary in Goa, India."
+    },
+    {
+      "id": "goa-galgibaga-beach",
+      "name": "Galgibaga Beach",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 14.96,
+      "lng": 74.049,
+      "condition": "Galgibaga the cleanest beach in Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Galgibaga_Beach",
+      "notability": 30,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Goa, West India",
+      "summary": "Galgibaga Beach — Galgibaga the cleanest beach in Goa, India."
+    },
+    {
+      "id": "goa-palolem-beach",
+      "name": "Palolem Beach",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 15.008889,
+      "lng": 74.022778,
+      "condition": "Village and beach in Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palolem_Beach",
+      "notability": 42,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Goa, West India",
+      "summary": "Palolem Beach — Village and beach in Goa, India."
+    },
+    {
+      "id": "goa-salim-ali-bird-sanctuary",
+      "name": "Salim Ali Bird Sanctuary.",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 15.5146,
+      "lng": 73.8575,
+      "condition": "Mangrove habitat and bird sanctuary in Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Salim_Ali_Bird_Sanctuary",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Goa, West India",
+      "summary": "Salim Ali Bird Sanctuary. — Mangrove habitat and bird sanctuary in Goa, India."
+    },
+    {
+      "id": "goa-vagator-beach",
+      "name": "Vagator Beach",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 15.597971,
+      "lng": 73.744844,
+      "condition": "Beach in Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vagator_Beach",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Goa, West India",
+      "summary": "Vagator Beach — Beach in Goa, India."
+    },
+    {
+      "id": "goa-bhagwan-mahaveer-sanctuary-and-mollem-national-park",
+      "name": "Bhagwan Mahaveer Sanctuary and Mollem National Park",
+      "built": 1978,
+      "yearDisplay": "1978",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 15.373611,
+      "lng": 74.258611,
+      "condition": "National park in Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhagwan_Mahaveer_Sanctuary_and_Mollem_National_Park",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Goa, West India",
+      "summary": "Bhagwan Mahaveer Sanctuary and Mollem National Park — National park in Goa, India."
+    },
+    {
+      "id": "goa-fatorda-stadium",
+      "name": "Fatorda Stadium",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 15.289722,
+      "lng": 73.9625,
+      "condition": "Football stadium in Salcete, Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Stadium_(Margao)",
+      "notability": 51,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Jawaharlal Nehru Stadium (Margao)",
+      "location": "Goa, West India",
+      "summary": "Fatorda Stadium — Football stadium in Salcete, Goa, India."
+    },
+    {
+      "id": "goa-goa-state-museum",
+      "name": "Goa State Museum",
+      "built": 1996,
+      "yearDisplay": "1996",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 15.495917,
+      "lng": 73.833611,
+      "condition": "Museum in Goa, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Goa_State_Museum",
+      "notability": 30,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Goa, West India",
+      "summary": "Goa State Museum — Museum in Goa, India."
+    }
+  ]
+}

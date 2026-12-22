@@ -1,0 +1,247 @@
+{
+  "slug": "yaroslavl",
+  "name": "Yaroslavl",
+  "nation": "Central Russia",
+  "tagline": "Central Russia · 11 Notable Landmarks",
+  "bbox": [
+    37.3456,
+    56.5383,
+    41.1639,
+    58.9538
+  ],
+  "camera": {
+    "center": [
+      39.2548,
+      57.746
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "yaroslavl-st-john-the-baptist-church-in-yaroslavl",
+      "name": "St. John the Baptist Church in Yaroslavl",
+      "built": 1687,
+      "yearDisplay": "1687",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 57.610822,
+      "lng": 39.857017,
+      "condition": "Church in Yaroslavl, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._John_the_Baptist_Church,_Yaroslavl",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "St. John the Baptist Church, Yaroslavl",
+      "location": "Yaroslavl, Central Russia",
+      "summary": "St. John the Baptist Church in Yaroslavl — Church in Yaroslavl, Russia."
+    },
+    {
+      "id": "yaroslavl-rostov-kremlin",
+      "name": "Rostov kremlin",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 57.184782,
+      "lng": 39.416551,
+      "condition": "Historic site in Rostov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rostov_Kremlin",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Yaroslavl, Central Russia",
+      "summary": "Rostov kremlin — Historic site in Rostov, Russia."
+    },
+    {
+      "id": "yaroslavl-sarskoye-gorodishche",
+      "name": "Sarskoye Gorodishche",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 57.074383,
+      "lng": 39.2889,
+      "condition": "Medieval fortified settlement in Yaroslavl, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarskoye_Gorodishche",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Yaroslavl, Central Russia",
+      "summary": "Sarskoye Gorodishche — Medieval fortified settlement in Yaroslavl, Russia."
+    },
+    {
+      "id": "yaroslavl-rybinsk-hydroelectric-station",
+      "name": "Rybinsk Hydroelectric Station",
+      "built": 1935,
+      "yearDisplay": "1935",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 58.082117,
+      "lng": 38.824908,
+      "condition": "Dam in Yaroslavl, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rybinsk_Hydroelectric_Station",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Yaroslavl, Central Russia",
+      "summary": "Rybinsk Hydroelectric Station — Dam in Yaroslavl, Russia."
+    },
+    {
+      "id": "yaroslavl-nero",
+      "name": "Nero",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 57.164722,
+      "lng": 39.436667,
+      "condition": "Lake in Yaroslavl Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Nero",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Nero",
+      "location": "Yaroslavl, Central Russia",
+      "summary": "Nero — Lake in Yaroslavl Oblast, Russia."
+    },
+    {
+      "id": "yaroslavl-pleshcheyevo-lake",
+      "name": "Pleshcheyevo Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 56.766389,
+      "lng": 38.784444,
+      "condition": "Lake in Yaroslavl Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Pleshcheyevo",
+      "notability": 48,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Pleshcheyevo",
+      "location": "Yaroslavl, Central Russia",
+      "summary": "Pleshcheyevo Lake — Lake in Yaroslavl Oblast, Russia."
+    },
+    {
+      "id": "yaroslavl-rybinsk-reservoir",
+      "name": "Rybinsk Reservoir",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 58.366667,
+      "lng": 38.433333,
+      "condition": "Reservoir in Yaroslavl, Tver, and Vologda Oblasts, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rybinsk_Reservoir",
+      "notability": 58,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yaroslavl, Central Russia",
+      "summary": "Rybinsk Reservoir — Reservoir in Yaroslavl, Tver, and Vologda Oblasts, Russia."
+    },
+    {
+      "id": "yaroslavl-uglich-reservoir",
+      "name": "Uglich Reservoir",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 57.483333,
+      "lng": 38.266667,
+      "condition": "Reservoir in Yaroslavl and Tver Oblasts, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Uglich_Reservoir",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yaroslavl, Central Russia",
+      "summary": "Uglich Reservoir — Reservoir in Yaroslavl and Tver Oblasts, Russia."
+    },
+    {
+      "id": "yaroslavl-yaroslavl-railway-station",
+      "name": "Yaroslavl railway station",
+      "built": 1952,
+      "yearDisplay": "1952",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 57.625583,
+      "lng": 39.835278,
+      "condition": "Railway station in Yaroslavl, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yaroslavl-Glavny_railway_station",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Yaroslavl-Glavny railway station",
+      "location": "Yaroslavl, Central Russia",
+      "summary": "Yaroslavl railway station — Railway station in Yaroslavl, Russia."
+    },
+    {
+      "id": "yaroslavl-pleshcheyevo-ozero-national-park",
+      "name": "Pleshcheyevo Ozero National Park",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 56.7625,
+      "lng": 38.727778,
+      "condition": "National park in Yaroslavl, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pleshcheyevo_Ozero_National_Park",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yaroslavl, Central Russia",
+      "summary": "Pleshcheyevo Ozero National Park — National park in Yaroslavl, Russia."
+    },
+    {
+      "id": "yaroslavl-arena-2000",
+      "name": "Arena 2000",
+      "built": 2001,
+      "yearDisplay": "2001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 57.589444,
+      "lng": 39.848611,
+      "condition": "Architectural structure in Yaroslavl, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_2000",
+      "notability": 41,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Yaroslavl, Central Russia",
+      "summary": "Arena 2000 — Architectural structure in Yaroslavl, Russia."
+    }
+  ]
+}

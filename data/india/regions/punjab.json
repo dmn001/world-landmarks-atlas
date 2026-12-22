@@ -1,0 +1,486 @@
+{
+  "slug": "punjab",
+  "name": "Punjab",
+  "nation": "North India",
+  "tagline": "North India · 23 Notable Landmarks",
+  "bbox": [
+    73.8423,
+    29.5598,
+    76.9104,
+    32.5167
+  ],
+  "camera": {
+    "center": [
+      75.3764,
+      31.0382
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "punjab-harmandir-sahib",
+      "name": "Golden Temple",
+      "aliases": "Harmandir Sahib",
+      "built": 1589,
+      "yearDisplay": "1589",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 31.62,
+      "lng": 74.876667,
+      "location": "Punjab, North India",
+      "condition": "Sikh religious site in Amritsar, Punjab, India",
+      "summary": "Golden Temple — Sikh religious site in Amritsar, Punjab, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Golden_Temple",
+      "notability": 136
+    },
+    {
+      "id": "punjab-gobindgarh-fort",
+      "name": "Gobindgarh Fort",
+      "built": 1760,
+      "yearDisplay": "1760",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 31.6269,
+      "lng": 74.86,
+      "condition": "Fortress with theme park in Punjab, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gobindgarh_Fort",
+      "notability": 37,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Punjab, North India",
+      "summary": "Gobindgarh Fort — Fortress with theme park in Punjab, India."
+    },
+    {
+      "id": "punjab-qila-mubarak",
+      "name": "Qila Mubarak",
+      "built": 1763,
+      "yearDisplay": "1763",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 30.208,
+      "lng": 74.937166,
+      "condition": "Fort in Bathinda, Punjab, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qila_Mubarak,_Bathinda",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Qila Mubarak, Bathinda",
+      "location": "Punjab, North India",
+      "summary": "Qila Mubarak — Fort in Bathinda, Punjab, India."
+    },
+    {
+      "id": "punjab-ramgarhia-bunga",
+      "name": "Ramgarhia bunga",
+      "built": 1803,
+      "yearDisplay": "1803",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 31.620123,
+      "lng": 74.877727,
+      "condition": "Building in Punjab, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramgarhia_Bunga",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Punjab, North India",
+      "summary": "Ramgarhia bunga — Building in Punjab, India."
+    },
+    {
+      "id": "punjab-summer-palace-of-maharaja-ranjit-singh",
+      "name": "Summer Palace of Maharaja Ranjit Singh",
+      "built": 1819,
+      "yearDisplay": "1819",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 31.637666,
+      "lng": 74.877166,
+      "condition": "Palace in Amritsar, Punjab, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ram_Bagh_Palace",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Ram Bagh Palace",
+      "location": "Punjab, North India",
+      "summary": "Summer Palace of Maharaja Ranjit Singh — Palace in Amritsar, Punjab, India."
+    },
+    {
+      "id": "punjab-durgiana-temple",
+      "name": "Durgiana Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 31.62723,
+      "lng": 74.86741,
+      "condition": "Hindu temple in Amritsar, Punjab, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Durgiana_Temple",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Punjab, North India",
+      "summary": "Durgiana Temple — Hindu temple in Amritsar, Punjab, India."
+    },
+    {
+      "id": "punjab-jallianwala-bagh",
+      "name": "Jallianwala Bagh",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 31.6205,
+      "lng": 74.8806,
+      "condition": "Historic site in Punjab, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jallianwala_Bagh",
+      "notability": 55,
+      "themes": [],
+      "location": "Punjab, North India",
+      "summary": "Jallianwala Bagh — Historic site in Punjab, India."
+    },
+    {
+      "id": "punjab-jang-e-azadi-memorial",
+      "name": "Jang-e-Azadi Memorial",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 31.439444,
+      "lng": 75.497778,
+      "condition": "Memorial and museum in Punjab, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jang-e-Azadi_Memorial",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Punjab, North India",
+      "summary": "Jang-e-Azadi Memorial — Memorial and museum in Punjab, India."
+    },
+    {
+      "id": "punjab-keshgarh-qila",
+      "name": "Keshgarh Qila",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 31.235,
+      "lng": 76.498889,
+      "condition": "Sikh religious site in Amritsar, Punjab, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Takht_Kesgarh_Sahib",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Takht Kesgarh Sahib",
+      "location": "Punjab, North India",
+      "summary": "Keshgarh Qila — Sikh religious site in Amritsar, Punjab, India."
+    },
+    {
+      "id": "punjab-manauli-fort",
+      "name": "Manauli Fort",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 30.3835,
+      "lng": 76.432,
+      "condition": "Derelict fortress located in Punjab, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Manauli_Fort",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Punjab, North India",
+      "summary": "Manauli Fort — Derelict fortress located in Punjab, India."
+    },
+    {
+      "id": "punjab-partition-museum",
+      "name": "Partition Museum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 31.625806,
+      "lng": 74.878694,
+      "condition": "Museum in Punjab, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Partition_Museum",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Punjab, North India",
+      "summary": "Partition Museum — Museum in Punjab, India."
+    },
+    {
+      "id": "punjab-phillaur-fort",
+      "name": "Phillaur Fort",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 31.011806,
+      "lng": 75.788889,
+      "condition": "Fort in Punjab, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Phillaur_Fort",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Punjab, North India",
+      "summary": "Phillaur Fort — Fort in Punjab, India."
+    },
+    {
+      "id": "punjab-qila-mubarak-patiala",
+      "name": "Qila Mubarak, Patiala",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 30.324274,
+      "lng": 76.400758,
+      "condition": "Royal palace in Punjab, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qila_Mubarak,_Patiala",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Punjab, North India",
+      "summary": "Qila Mubarak, Patiala — Royal palace in Punjab, India."
+    },
+    {
+      "id": "punjab-shri-devi-talab-mandir",
+      "name": "Shri Devi Talab Mandir",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 31.343611,
+      "lng": 75.583056,
+      "condition": "Devi Talab Mandir is a Hindu Mandir located in Jalandhar, Punjab, India. The temple is devoted to Goddess Durga and is visited by thousands of pilgrims every year. It is regarded as one of the 51 Shakti Pithas in India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Devi_Talab_Mandir",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Punjab, North India",
+      "summary": "Shri Devi Talab Mandir — Devi Talab Mandir is a Hindu Mandir located in Jalandhar, Punjab, India. The temple is devoted to Goddess Durga and is visited by thousands of pilgrims every year. It is regarded as one of the 51 Shakti Pithas in India."
+    },
+    {
+      "id": "punjab-sirhind-canal",
+      "name": "Sirhind Canal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 30.783333,
+      "lng": 76.016389,
+      "condition": "Canal in Punjab, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sirhind_Canal",
+      "notability": 34,
+      "themes": [],
+      "location": "Punjab, North India",
+      "summary": "Sirhind Canal — Canal in Punjab, India."
+    },
+    {
+      "id": "punjab-aqsa-mosque",
+      "name": "Aqsa Mosque",
+      "built": 1876,
+      "yearDisplay": "1876",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 31.818889,
+      "lng": 75.376389,
+      "condition": "Oldest mosque of Qadian, Punjab, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aqsa_Mosque,_Qadian",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Aqsa Mosque, Qadian",
+      "location": "Punjab, North India",
+      "summary": "Aqsa Mosque — Oldest mosque of Qadian, Punjab, India."
+    },
+    {
+      "id": "punjab-moorish-mosque-kapurthala",
+      "name": "Moorish Mosque, Kapurthala",
+      "built": 1930,
+      "yearDisplay": "1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 31.369,
+      "lng": 75.381,
+      "condition": "Mosque in Punjab, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Moorish_Mosque,_Kapurthala",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Punjab, North India",
+      "summary": "Moorish Mosque, Kapurthala — Mosque in Punjab, India."
+    },
+    {
+      "id": "punjab-harike-wetland",
+      "name": "Harike Wetland",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 31.15,
+      "lng": 74.966667,
+      "condition": "Wetland in Punjab, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Harike_Wetland",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Punjab, North India",
+      "summary": "Harike Wetland — Wetland in Punjab, India."
+    },
+    {
+      "id": "punjab-ropar-wetland",
+      "name": "Ropar Wetland",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 31.02,
+      "lng": 76.5,
+      "condition": "Lake in Punjab, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ropar_Wetland",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Punjab, North India",
+      "summary": "Ropar Wetland — Lake in Punjab, India."
+    },
+    {
+      "id": "punjab-chhatbir-zoo",
+      "name": "Chhatbir Zoo",
+      "built": 1977,
+      "yearDisplay": "1977",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 30.6036,
+      "lng": 76.7928,
+      "condition": "Zoo in Chandigarh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahendra_Chaudhary_Zoological_Park",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Mahendra Chaudhary Zoological Park",
+      "location": "Punjab, North India",
+      "summary": "Chhatbir Zoo — Zoo in Chandigarh, India."
+    },
+    {
+      "id": "punjab-fateh-burj",
+      "name": "Fateh Burj",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 30.7031,
+      "lng": 76.667,
+      "condition": "Museum in Punjab, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fateh_Burj",
+      "notability": 33,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Punjab, North India",
+      "summary": "Fateh Burj — Museum in Punjab, India."
+    },
+    {
+      "id": "punjab-virasat-e-khalsa",
+      "name": "Virasat-e-Khalsa",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 31.2329,
+      "lng": 76.5075,
+      "condition": "Museum located in Anandpur Sahib, Punjab, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Virasat-e-Khalsa",
+      "notability": 41,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Punjab, North India",
+      "summary": "Virasat-e-Khalsa — Museum located in Anandpur Sahib, Punjab, India."
+    },
+    {
+      "id": "punjab-ram-teerath",
+      "name": "Ram Teerath",
+      "built": 2016,
+      "yearDisplay": "2016",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 31.674167,
+      "lng": 74.755833,
+      "condition": "Building in Punjab, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhagwan_Valmiki_Tirath_Sthal",
+      "notability": 34,
+      "themes": [],
+      "aliases": "Bhagwan Valmiki Tirath Sthal",
+      "location": "Punjab, North India",
+      "summary": "Ram Teerath — Building in Punjab, India."
+    }
+  ]
+}

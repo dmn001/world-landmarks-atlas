@@ -1,0 +1,124 @@
+{
+  "slug": "kabardino-balkaria",
+  "name": "Kabardino-Balkaria",
+  "nation": "North Caucasus",
+  "tagline": "North Caucasus · 5 Notable Landmarks",
+  "bbox": [
+    42.3626,
+    42.8869,
+    44.4337,
+    43.9986
+  ],
+  "camera": {
+    "center": [
+      43.3982,
+      43.4428
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "kabardino-balkaria-dykh-tau",
+      "name": "Dykh-Tau",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 43.0525,
+      "lng": 43.131667,
+      "location": "Kabardino-Balkaria, North Caucasus",
+      "condition": "Mountain in Greater Caucasus, Kabardino-Balkaria",
+      "summary": "Dykh-Tau — Mountain in Greater Caucasus, Kabardino-Balkaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dykh-Tau",
+      "notability": 80
+    },
+    {
+      "id": "kabardino-balkaria-koshtan-tau",
+      "name": "Koshtan-Tau",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.050015,
+      "lng": 43.213295,
+      "condition": "Mountain in Kabardino-Balkaria, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Koshtan-Tau",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kabardino-Balkaria, North Caucasus",
+      "summary": "Koshtan-Tau — Mountain in Kabardino-Balkaria, Russia."
+    },
+    {
+      "id": "kabardino-balkaria-mount-elbrus",
+      "name": "Mount Elbrus",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 43.35254,
+      "lng": 42.437875,
+      "location": "Kabardino-Balkaria, North Caucasus",
+      "condition": "Highest mountain of the Caucasus and highest mountain in Europe, Kabardino-Balkaria",
+      "summary": "Mount Elbrus — Highest mountain of the Caucasus and highest mountain in Europe, Kabardino-Balkaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Elbrus",
+      "notability": 156
+    },
+    {
+      "id": "kabardino-balkaria-kabardino-balkarski-nature-reserve",
+      "name": "Kabardino-Balkarski Nature Reserve",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.07,
+      "lng": 43.15,
+      "condition": "Strict nature reserve in Kabardino-Balkaria, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kabardino-Balkaria_Nature_Reserve",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Kabardino-Balkaria Nature Reserve",
+      "location": "Kabardino-Balkaria, North Caucasus",
+      "summary": "Kabardino-Balkarski Nature Reserve — Strict nature reserve in Kabardino-Balkaria, Russia."
+    },
+    {
+      "id": "kabardino-balkaria-prielbrusye-national-park",
+      "name": "Prielbrusye National Park",
+      "built": 1986,
+      "yearDisplay": "1986",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.353056,
+      "lng": 42.560833,
+      "condition": "National park on Mount Elbrus, Kabardino-Balkaria, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Prielbrusye_National_Park",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kabardino-Balkaria, North Caucasus",
+      "summary": "Prielbrusye National Park — National park on Mount Elbrus, Kabardino-Balkaria, Russia."
+    }
+  ]
+}

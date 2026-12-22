@@ -1,0 +1,43 @@
+{
+  "slug": "sakarya",
+  "name": "Sakarya",
+  "nation": "Marmara",
+  "tagline": "Marmara · 1 Notable Landmarks",
+  "bbox": [
+    29.9262,
+    40.3315,
+    30.9617,
+    41.1706
+  ],
+  "camera": {
+    "center": [
+      30.444,
+      40.751
+    ],
+    "zoom": 9.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "sakarya-lake-sapanca",
+      "name": "Lake Sapanca",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.716667,
+      "lng": 30.25,
+      "condition": "Lake in Sakarya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Sapanca",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakarya, Marmara",
+      "summary": "Lake Sapanca — Lake in Sakarya, Turkey."
+    }
+  ]
+}

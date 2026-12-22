@@ -1,0 +1,125 @@
+{
+  "slug": "morelos",
+  "name": "Morelos",
+  "nation": "Central Mexico",
+  "tagline": "Central Mexico · 5 Notable Landmarks",
+  "bbox": [
+    -99.5107,
+    18.3499,
+    -98.6464,
+    19.1424
+  ],
+  "camera": {
+    "center": [
+      -99.0786,
+      18.7462
+    ],
+    "zoom": 9.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "morelos-cuernavaca-cathedral",
+      "name": "Cuernavaca Cathedral",
+      "built": 1534,
+      "yearDisplay": "1534",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 18.920214,
+      "lng": -99.236781,
+      "condition": "Religious building in Cuernavaca, Morelos, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cuernavaca_Cathedral",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Morelos, Central Mexico",
+      "summary": "Cuernavaca Cathedral — Religious building in Cuernavaca, Morelos, Mexico."
+    },
+    {
+      "id": "morelos-chalcatzingo",
+      "name": "Chalcatzingo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 18.67675,
+      "lng": -98.770806,
+      "condition": "Archaeological site in Morelos, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chalcatzingo",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Morelos, Central Mexico",
+      "summary": "Chalcatzingo — Archaeological site in Morelos, Mexico."
+    },
+    {
+      "id": "morelos-el-tepozteco",
+      "name": "El Tepozteco",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 19.000911,
+      "lng": -99.101164,
+      "condition": "Archaeological site in Mexico, Morelos, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Tepozteco",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Morelos, Central Mexico",
+      "summary": "El Tepozteco — Archaeological site in Mexico, Morelos, Mexico."
+    },
+    {
+      "id": "morelos-monasteries-on-the-slopes-of-popocat-petl",
+      "name": "Monasteries on the slopes of Popocatépetl",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 18.93472,
+      "lng": -98.89778,
+      "location": "Morelos, Central Mexico",
+      "condition": "UNESCO World Heritage Site · 16th-century monasteries in Morelos and Puebla, Mexico",
+      "summary": "Monasteries on the slopes of Popocatépetl — UNESCO World Heritage Site · 16th-century monasteries in Morelos and Puebla, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monasteries_on_the_slopes_of_Popocatépetl",
+      "notability": 78
+    },
+    {
+      "id": "morelos-xochicalco",
+      "name": "Xochicalco",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 18.804306,
+      "lng": -99.296639,
+      "location": "Morelos, Central Mexico",
+      "condition": "UNESCO World Heritage Site · Pre-Columbian archaeological site in Morelos, Mexico",
+      "summary": "Xochicalco — UNESCO World Heritage Site · Pre-Columbian archaeological site in Morelos, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xochicalco",
+      "notability": 96
+    }
+  ]
+}

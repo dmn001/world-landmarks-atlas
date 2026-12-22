@@ -1,0 +1,227 @@
+{
+  "slug": "hamadan",
+  "name": "Hamadan",
+  "nation": "Western Iran",
+  "tagline": "Western Iran · 10 Notable Landmarks",
+  "bbox": [
+    47.5807,
+    33.9891,
+    49.5669,
+    35.7557
+  ],
+  "camera": {
+    "center": [
+      48.5738,
+      34.8724
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "hamadan-ali-sadr-cave",
+      "name": "Ali-Sadr Cave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 35.301608,
+      "lng": 48.303881,
+      "condition": "Cave in Hamadan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ali-Sadr_Cave",
+      "notability": 45,
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "location": "Hamadan, Western Iran",
+      "summary": "Ali-Sadr Cave — Cave in Hamadan, Iran."
+    },
+    {
+      "id": "hamadan-ecbatana",
+      "name": "Ecbatana",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": 1800,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 34.8065,
+      "lng": 48.516247,
+      "location": "Hamadan, Western Iran",
+      "condition": "UNESCO World Heritage Site · Ancient city that was the capital of the Median empire in Hamadan",
+      "summary": "Ecbatana — UNESCO World Heritage Site · Ancient city that was the capital of the Median empire in Hamadan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ecbatana",
+      "notability": 113
+    },
+    {
+      "id": "hamadan-godin-tepe",
+      "name": "Godin Tepe",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 34.516667,
+      "lng": 48.066667,
+      "condition": "Human settlement in Hamadan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Godin_Tepe",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hamadan, Western Iran",
+      "summary": "Godin Tepe — Human settlement in Hamadan, Iran."
+    },
+    {
+      "id": "hamadan-habakkuk-mausoleum-tuyserkan",
+      "name": "Habakkuk Mausoleum (Tuyserkan)",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 34.551694,
+      "lng": 48.43,
+      "condition": "Mausoleum tower in Tuyserkan, Iranian national heritage site in Hamadan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_the_Prophet_Habakkuk",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Tomb of the Prophet Habakkuk",
+      "location": "Hamadan, Western Iran",
+      "summary": "Habakkuk Mausoleum (Tuyserkan) — Mausoleum tower in Tuyserkan, Iranian national heritage site in Hamadan, Iran."
+    },
+    {
+      "id": "hamadan-hamadan-stone-lion",
+      "name": "Hamadan Stone Lion",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 34.786089,
+      "lng": 48.524183,
+      "condition": "Statue in Hamadan, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hamadan_Stone_Lion",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hamadan, Western Iran",
+      "summary": "Hamadan Stone Lion — Statue in Hamadan, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "hamadan-noushijan-tappe",
+      "name": "Noushijan Tappe",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 34.296389,
+      "lng": 48.790556,
+      "condition": "Iranian national heritage site in Hamadan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Noushijan",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hamadan, Western Iran",
+      "summary": "Noushijan Tappe — Iranian national heritage site in Hamadan, Iran."
+    },
+    {
+      "id": "hamadan-tepe-giyan",
+      "name": "Tepe Giyan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 34.181389,
+      "lng": 48.243611,
+      "condition": "Archeological site in Hamadan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tepe_Giyan",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hamadan, Western Iran",
+      "summary": "Tepe Giyan — Archeological site in Hamadan, Iran."
+    },
+    {
+      "id": "hamadan-tomb-of-esther-and-mordechai",
+      "name": "Tomb of Esther and Mordechai",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 34.798028,
+      "lng": 48.512861,
+      "location": "Hamadan, Western Iran",
+      "condition": "Mausoleum in Hamadan, Iran",
+      "summary": "Tomb of Esther and Mordechai — Mausoleum in Hamadan, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Esther_and_Mordechai",
+      "notability": 52
+    },
+    {
+      "id": "hamadan-alvand",
+      "name": "Alvand",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 34.664167,
+      "lng": 48.486667,
+      "location": "Hamadan, Western Iran",
+      "condition": "Mountain in Hamadan, Iran",
+      "summary": "Alvand — Mountain in Hamadan, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alvand",
+      "notability": 49
+    },
+    {
+      "id": "hamadan-avicenna-mausoleum",
+      "name": "Avicenna Mausoleum",
+      "built": 1951,
+      "yearDisplay": "1951",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 34.791528,
+      "lng": 48.513167,
+      "location": "Hamadan, Western Iran",
+      "condition": "Mausoleum tower in Hamadan, Iranian national heritage site",
+      "summary": "Avicenna Mausoleum — Mausoleum tower in Hamadan, Iranian national heritage site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Avicenna_Mausoleum",
+      "notability": 48
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "bryansk",
+  "name": "Bryansk",
+  "nation": "Central Russia",
+  "tagline": "Central Russia · 2 Notable Landmarks",
+  "bbox": [
+    31.2471,
+    51.8268,
+    35.3139,
+    54.0327
+  ],
+  "camera": {
+    "center": [
+      33.2805,
+      52.9297
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "bryansk-vshchizh",
+      "name": "Vshchizh",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 53.42,
+      "lng": 33.83,
+      "condition": "Village in Zhukovsky District, Bryansk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vshchizh",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bryansk, Central Russia",
+      "summary": "Vshchizh — Village in Zhukovsky District, Bryansk Oblast, Russia."
+    },
+    {
+      "id": "bryansk-bryansky-les-nature-reserve",
+      "name": "Bryansky Les Nature Reserve",
+      "built": 1987,
+      "yearDisplay": "1987",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 52.33,
+      "lng": 33.82,
+      "condition": "Nature reserve in Bryansk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bryansky_Les_Nature_Reserve",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bryansk, Central Russia",
+      "summary": "Bryansky Les Nature Reserve — Nature reserve in Bryansk, Russia."
+    }
+  ]
+}

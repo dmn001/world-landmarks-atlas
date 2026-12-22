@@ -1,0 +1,43 @@
+{
+  "slug": "tokat",
+  "name": "Tokat",
+  "nation": "Black Sea",
+  "tagline": "Black Sea · 1 Notable Landmarks",
+  "bbox": [
+    35.5098,
+    39.9237,
+    37.6349,
+    40.9101
+  ],
+  "camera": {
+    "center": [
+      36.5724,
+      40.4169
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "tokat-ball-ca-cave",
+      "name": "Ballıca Cave",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.2272,
+      "lng": 36.3014,
+      "condition": "Cave in Pazar, Tokat, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ballıca_Cave",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Tokat, Black Sea",
+      "summary": "Ballıca Cave — Cave in Pazar, Tokat, Turkey."
+    }
+  ]
+}

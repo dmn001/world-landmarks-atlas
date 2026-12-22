@@ -1,0 +1,293 @@
+{
+  "slug": "kerman",
+  "name": "Kerman",
+  "nation": "Eastern Iran",
+  "tagline": "Eastern Iran · 13 Notable Landmarks",
+  "bbox": [
+    54.3981,
+    26.0102,
+    59.5154,
+    32.0492
+  ],
+  "camera": {
+    "center": [
+      56.9567,
+      29.0297
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "kerman-bam-citadel",
+      "name": "Bam Citadel",
+      "aliases": "Arg-e Bam",
+      "built": -500,
+      "yearDisplay": "500 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 29.116856,
+      "lng": 58.368475,
+      "location": "Kerman, Eastern Iran",
+      "condition": "UNESCO World Heritage Site · Citadel in Bam, Kerman, Iran",
+      "summary": "Bam Citadel — UNESCO World Heritage Site · Citadel in Bam, Kerman, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arg-e_Bam",
+      "notability": 103
+    },
+    {
+      "id": "kerman-shah-nematollah-vali-shrine",
+      "name": "Shah Nematollah Vali Shrine",
+      "built": 1431,
+      "yearDisplay": "1431",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 30.059722,
+      "lng": 57.29,
+      "condition": "Mausoleum in Mahan, Iranian national heritage site in Kerman, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shah_Nematollah_Vali_Shrine",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerman, Eastern Iran",
+      "summary": "Shah Nematollah Vali Shrine — Mausoleum in Mahan, Iranian national heritage site in Kerman, Iran."
+    },
+    {
+      "id": "kerman-bam",
+      "name": "Bam",
+      "aliases": "Bam, Iran",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 29.106111,
+      "lng": 58.356944,
+      "location": "Kerman, Eastern Iran",
+      "condition": "UNESCO World Heritage Site · City in Kerman Province, Iran",
+      "summary": "Bam — UNESCO World Heritage Site · City in Kerman Province, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bam,_Iran",
+      "notability": 123
+    },
+    {
+      "id": "kerman-dasht-e-lut",
+      "name": "Dasht-e Lut",
+      "aliases": "Lut Desert",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 30.263889,
+      "lng": 59.241111,
+      "location": "Kerman, Eastern Iran",
+      "condition": "UNESCO World Heritage Site · Desert in Kerman, Iran",
+      "summary": "Dasht-e Lut — UNESCO World Heritage Site · Desert in Kerman, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lut_Desert",
+      "notability": 125
+    },
+    {
+      "id": "kerman-ganjali-khan-complex",
+      "name": "Ganjali Khan Complex",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 30.290556,
+      "lng": 57.078333,
+      "condition": "Architectural complex in Kerman, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ganjali_Khan_Complex",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerman, Eastern Iran",
+      "summary": "Ganjali Khan Complex — Architectural complex in Kerman, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "kerman-jameh-mosque-of-kerman",
+      "name": "Jameh Mosque of Kerman",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 30.292778,
+      "lng": 57.084722,
+      "condition": "Mosque in Kerman, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jameh_Mosque_of_Kerman",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerman, Eastern Iran",
+      "summary": "Jameh Mosque of Kerman — Mosque in Kerman, Iran."
+    },
+    {
+      "id": "kerman-jiroft-culture",
+      "name": "Jiroft culture",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 28.8,
+      "lng": 57.766667,
+      "location": "Kerman, Eastern Iran",
+      "condition": "Early Bronze Age culture in Kerman, Iran",
+      "summary": "Jiroft culture — Early Bronze Age culture in Kerman, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jiroft_culture",
+      "notability": 60
+    },
+    {
+      "id": "kerman-konar-sandal",
+      "name": "Konar Sandal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 28.4632,
+      "lng": 57.7792,
+      "condition": "Archaeological site in Kerman, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Konar_Sandal",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerman, Eastern Iran",
+      "summary": "Konar Sandal — Archaeological site in Kerman, Iran."
+    },
+    {
+      "id": "kerman-malek-mosque",
+      "name": "Malek Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 30.287778,
+      "lng": 57.081667,
+      "condition": "Mosque in Kerman, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Malek_Mosque",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerman, Eastern Iran",
+      "summary": "Malek Mosque — Mosque in Kerman, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "kerman-maymand",
+      "name": "Maymand",
+      "aliases": "Meymand, Kerman",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 30.168056,
+      "lng": 55.375556,
+      "location": "Kerman, Eastern Iran",
+      "condition": "Village in Shahr-e Babak County, Iranian national heritage site and World heritage site in Kerman",
+      "summary": "Maymand — Village in Shahr-e Babak County, Iranian national heritage site and World heritage site in Kerman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Meymand,_Kerman",
+      "notability": 86
+    },
+    {
+      "id": "kerman-rayen-citadel",
+      "name": "Rayen Citadel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 29.593378,
+      "lng": 57.438261,
+      "condition": "Citadel in Rayen, Iranian national heritage site in Kerman, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rayen_Castle",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Rayen Castle",
+      "location": "Kerman, Eastern Iran",
+      "summary": "Rayen Citadel — Citadel in Rayen, Iranian national heritage site in Kerman, Iran."
+    },
+    {
+      "id": "kerman-tepe-yahya",
+      "name": "Tepe Yahya",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 28.3309,
+      "lng": 56.8674,
+      "condition": "Archaeological site in Kerman, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tepe_Yahya",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerman, Eastern Iran",
+      "summary": "Tepe Yahya — Archaeological site in Kerman, Iran."
+    },
+    {
+      "id": "kerman-k-h-e-hez-r",
+      "name": "Kūh-e Hezār",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 29.5125,
+      "lng": 57.270833,
+      "condition": "Name of a massif of the Central Iranian Plateau, Kerman Province, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hazaran",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Hazaran",
+      "location": "Kerman, Eastern Iran",
+      "summary": "Kūh-e Hezār — Name of a massif of the Central Iranian Plateau, Kerman Province, Iran."
+    }
+  ]
+}

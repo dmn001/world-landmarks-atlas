@@ -1,0 +1,201 @@
+{
+  "slug": "south-sumatra",
+  "name": "South Sumatra",
+  "nation": "Sumatra",
+  "tagline": "Sumatra · 9 Notable Landmarks",
+  "bbox": [
+    102.0668,
+    -4.9467,
+    106.0798,
+    -1.6889
+  ],
+  "camera": {
+    "center": [
+      104.0733,
+      -3.3178
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "south-sumatra-great-mosque-of-palembang",
+      "name": "Great Mosque of Palembang",
+      "built": 1738,
+      "yearDisplay": "1738",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": -2.98748,
+      "lng": 104.75997,
+      "condition": "Mosque in South Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Mosque_of_Palembang",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "South Sumatra, Sumatra",
+      "summary": "Great Mosque of Palembang — Mosque in South Sumatra, Indonesia."
+    },
+    {
+      "id": "south-sumatra-ampera-bridge",
+      "name": "Ampera Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": -2.9917,
+      "lng": 104.763,
+      "condition": "Vertical-lift bridge in South Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ampera_Bridge",
+      "notability": 33,
+      "themes": [],
+      "location": "South Sumatra, Sumatra",
+      "summary": "Ampera Bridge — Vertical-lift bridge in South Sumatra, Indonesia."
+    },
+    {
+      "id": "south-sumatra-bumi-sriwijaya-stadium",
+      "name": "Bumi Sriwijaya Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -2.9775,
+      "lng": 104.744,
+      "condition": "Multi-purpose Stadium in Palembang, South Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bumi_Sriwijaya_Stadium",
+      "notability": 30,
+      "themes": [
+        "attraction"
+      ],
+      "location": "South Sumatra, Sumatra",
+      "summary": "Bumi Sriwijaya Stadium — Multi-purpose Stadium in Palembang, South Sumatra, Indonesia."
+    },
+    {
+      "id": "south-sumatra-dempo",
+      "name": "Dempo",
+      "aliases": "Mount Dempo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -4.03,
+      "lng": 103.13,
+      "location": "South Sumatra, Sumatra",
+      "condition": "Mountain in South Sumatra, Indonesia",
+      "summary": "Dempo — Mountain in South Sumatra, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Dempo",
+      "notability": 51
+    },
+    {
+      "id": "south-sumatra-lake-ranau",
+      "name": "Lake Ranau",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -4.8674,
+      "lng": 103.93226,
+      "condition": "Lake in South Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Ranau",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "South Sumatra, Sumatra",
+      "summary": "Lake Ranau — Lake in South Sumatra, Indonesia."
+    },
+    {
+      "id": "south-sumatra-mount-besar",
+      "name": "Mount Besar",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -4.437222,
+      "lng": 103.671389,
+      "condition": "Mountain in South Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Besar",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "South Sumatra, Sumatra",
+      "summary": "Mount Besar — Mountain in South Sumatra, Indonesia."
+    },
+    {
+      "id": "south-sumatra-sembilang-national-park",
+      "name": "Sembilang National Park",
+      "built": 2001,
+      "yearDisplay": "2001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -2.016667,
+      "lng": 104.55,
+      "condition": "National park in South Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sembilang_National_Park",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "South Sumatra, Sumatra",
+      "summary": "Sembilang National Park — National park in South Sumatra, Indonesia."
+    },
+    {
+      "id": "south-sumatra-gelora-sriwijaya-stadium",
+      "name": "Gelora Sriwijaya Stadium",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -3.0214,
+      "lng": 104.7892,
+      "location": "South Sumatra, Sumatra",
+      "condition": "Stadium Gelora Sriwijaya in South Sumatra",
+      "summary": "Gelora Sriwijaya Stadium — Stadium Gelora Sriwijaya in South Sumatra.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gelora_Sriwijaya_Stadium",
+      "notability": 47
+    },
+    {
+      "id": "south-sumatra-muhammad-cheng-hoo-mosque",
+      "name": "Muhammad Cheng Hoo Mosque",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": -3.024451,
+      "lng": 104.777883,
+      "condition": "Mosque in Palembang, South Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cheng_Ho_Mosque_(Palembang)",
+      "notability": 31,
+      "themes": [],
+      "aliases": "Cheng Ho Mosque (Palembang)",
+      "location": "South Sumatra, Sumatra",
+      "summary": "Muhammad Cheng Hoo Mosque — Mosque in Palembang, South Sumatra, Indonesia."
+    }
+  ]
+}

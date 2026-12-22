@@ -1,0 +1,341 @@
+{
+  "slug": "chiapas",
+  "name": "Chiapas",
+  "nation": "Southern Mexico",
+  "tagline": "Southern Mexico · 16 Notable Landmarks",
+  "bbox": [
+    -94.1251,
+    14.5463,
+    -90.3799,
+    17.9937
+  ],
+  "camera": {
+    "center": [
+      -92.2525,
+      16.27
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "chiapas-palenque",
+      "name": "Palenque",
+      "built": -226,
+      "yearDisplay": "226 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 17.484167,
+      "lng": -92.046389,
+      "location": "Chiapas, Southern Mexico",
+      "condition": "UNESCO World Heritage Site · Former Maya city state in southern Mexico",
+      "summary": "Palenque — UNESCO World Heritage Site · Former Maya city state in southern Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palenque",
+      "notability": 130
+    },
+    {
+      "id": "chiapas-bonampak",
+      "name": "Bonampak",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 16.704,
+      "lng": -91.065,
+      "location": "Chiapas, Southern Mexico",
+      "condition": "Pre-Columbian archaeological site in Chiapas",
+      "summary": "Bonampak — Pre-Columbian archaeological site in Chiapas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bonampak",
+      "notability": 55
+    },
+    {
+      "id": "chiapas-chiapa-de-corzo",
+      "name": "Chiapa de Corzo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 16.7,
+      "lng": -93.0,
+      "condition": "Zona Arqueológica de Chiapa de Corzo in Chiapas, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chiapa_de_Corzo_(Mesoamerican_site)",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Chiapas, Southern Mexico",
+      "summary": "Chiapa de Corzo — Zona Arqueológica de Chiapa de Corzo in Chiapas, Mexico."
+    },
+    {
+      "id": "chiapas-chinkultic",
+      "name": "Chinkultic",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 16.129,
+      "lng": -91.785,
+      "condition": "Maya site in Chiapas, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chinkultic",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Chiapas, Southern Mexico",
+      "summary": "Chinkultic — Maya site in Chiapas, Mexico."
+    },
+    {
+      "id": "chiapas-izapa",
+      "name": "Izapa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 14.923406,
+      "lng": -92.179822,
+      "condition": "Lost City of the Izapa Civilization in Chiapas, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Izapa",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Chiapas, Southern Mexico",
+      "summary": "Izapa — Lost City of the Izapa Civilization in Chiapas, Mexico."
+    },
+    {
+      "id": "chiapas-temple-of-the-inscriptions",
+      "name": "Temple of the Inscriptions",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 17.4836,
+      "lng": -92.0468,
+      "location": "Chiapas, Southern Mexico",
+      "condition": "UNESCO World Heritage Site · Mesoamerican stepped pyramid structure at the pre-Columbian Maya civilization site of Palenque in Chiapas",
+      "summary": "Temple of the Inscriptions — UNESCO World Heritage Site · Mesoamerican stepped pyramid structure at the pre-Columbian Maya civilization site of Palenque in Chiapas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_the_Inscriptions",
+      "notability": 72
+    },
+    {
+      "id": "chiapas-tomb-of-the-red-queen",
+      "name": "Tomb of the Red Queen",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 17.4837,
+      "lng": -92.0473,
+      "condition": "Tomb of Maya Noblewoman in Chiapas, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_the_Red_Queen",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Chiapas, Southern Mexico",
+      "summary": "Tomb of the Red Queen — Tomb of Maya Noblewoman in Chiapas, Mexico."
+    },
+    {
+      "id": "chiapas-tonin",
+      "name": "Toniná",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 16.901219,
+      "lng": -92.009675,
+      "location": "Chiapas, Southern Mexico",
+      "condition": "Pre-Columbian archaeological site in Chiapas",
+      "summary": "Toniná — Pre-Columbian archaeological site in Chiapas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Toniná",
+      "notability": 55
+    },
+    {
+      "id": "chiapas-yaxchilan",
+      "name": "Yaxchilan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 16.9,
+      "lng": -90.966667,
+      "location": "Chiapas, Southern Mexico",
+      "condition": "Pre-Columbian archaeological site in Chiapas",
+      "summary": "Yaxchilan — Pre-Columbian archaeological site in Chiapas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yaxchilan",
+      "notability": 59
+    },
+    {
+      "id": "chiapas-agua-azul",
+      "name": "Agua Azul",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 17.255703,
+      "lng": -92.11595,
+      "condition": "Waterfalls in Chiapas, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Agua_Azul",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Chiapas, Southern Mexico",
+      "summary": "Agua Azul — Waterfalls in Chiapas, Mexico."
+    },
+    {
+      "id": "chiapas-el-chich-n",
+      "name": "El Chichón",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 17.36,
+      "lng": -93.227778,
+      "location": "Chiapas, Southern Mexico",
+      "condition": "Mexican volcano in Chiapas",
+      "summary": "El Chichón — Mexican volcano in Chiapas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Chichón",
+      "notability": 65
+    },
+    {
+      "id": "chiapas-misol-h",
+      "name": "Misol Há",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 17.390772,
+      "lng": -91.998481,
+      "condition": "Waterfall in Chiapas, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Misol_Há",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Chiapas, Southern Mexico",
+      "summary": "Misol Há — Waterfall in Chiapas, Mexico."
+    },
+    {
+      "id": "chiapas-sumidero-canyon",
+      "name": "Sumidero Canyon",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 16.85,
+      "lng": -93.13333,
+      "location": "Chiapas, Southern Mexico",
+      "condition": "Canyon of the Grijalva River in Chiapas, Mexico",
+      "summary": "Sumidero Canyon — Canyon of the Grijalva River in Chiapas, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sumidero_Canyon",
+      "notability": 56
+    },
+    {
+      "id": "chiapas-malpaso-dam",
+      "name": "Malpaso Dam",
+      "built": 1958,
+      "yearDisplay": "1958",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 17.178611,
+      "lng": -93.598333,
+      "condition": "Dam in Tecpatán, Chiapas, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Malpaso_Dam",
+      "notability": 32,
+      "themes": [],
+      "location": "Chiapas, Southern Mexico",
+      "summary": "Malpaso Dam — Dam in Tecpatán, Chiapas, Mexico."
+    },
+    {
+      "id": "chiapas-chicoas-n-dam",
+      "name": "Chicoasén Dam",
+      "built": 1974,
+      "yearDisplay": "1974",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 16.9423,
+      "lng": -93.1003,
+      "condition": "Dam in Chicoasén, Chiapas, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chicoasén_Dam",
+      "notability": 34,
+      "themes": [],
+      "location": "Chiapas, Southern Mexico",
+      "summary": "Chicoasén Dam — Dam in Chicoasén, Chiapas, Mexico."
+    },
+    {
+      "id": "chiapas-estadio-v-ctor-manuel-reyna",
+      "name": "Estadio Víctor Manuel Reyna",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 16.762783,
+      "lng": -93.096369,
+      "condition": "Mexican football stadium in Chiapas, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Víctor_Manuel_Reyna",
+      "notability": 37,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Chiapas, Southern Mexico",
+      "summary": "Estadio Víctor Manuel Reyna — Mexican football stadium in Chiapas, Mexico."
+    }
+  ]
+}

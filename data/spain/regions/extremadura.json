@@ -1,0 +1,671 @@
+{
+  "slug": "extremadura",
+  "name": "Extremadura",
+  "nation": "Central Spain",
+  "tagline": "Central Spain · 32 Notable Landmarks",
+  "bbox": [
+    -7.5573,
+    37.939,
+    -4.6584,
+    40.4803
+  ],
+  "camera": {
+    "center": [
+      -6.1079,
+      39.2096
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "extremadura-dolmen-of-guadalperal",
+      "name": "Dolmen of Guadalperal",
+      "built": -4000,
+      "yearDisplay": "4000 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 39.835737,
+      "lng": -5.404481,
+      "condition": "Dolmen in Peraleda de la Mata, Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dolmen_of_Guadalperal",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "Dolmen of Guadalperal — Dolmen in Peraleda de la Mata, Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-augusta-emerita",
+      "name": "Augusta Emerita",
+      "built": -25,
+      "yearDisplay": "25 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 38.91667,
+      "lng": -6.33333,
+      "condition": "Roman colony near modern-day Mérida, Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Augusta_Emerita",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "Augusta Emerita — Roman colony near modern-day Mérida, Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-co-cathedral-of-saint-mary-major-of-m-rida",
+      "name": "Co-cathedral of Saint Mary Major of Mérida",
+      "built": 1230,
+      "yearDisplay": "1230",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 38.916333,
+      "lng": -6.347139,
+      "condition": "Cathedral in Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Co-Cathedral_of_Mérida,_Spain",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Co-Cathedral of Mérida, Spain",
+      "location": "Extremadura, Central Spain",
+      "summary": "Co-cathedral of Saint Mary Major of Mérida — Cathedral in Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-badajoz-cathedral",
+      "name": "Badajoz Cathedral",
+      "built": 1255,
+      "yearDisplay": "1255",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 38.878444,
+      "lng": -6.969414,
+      "condition": "Cultural property in Badajoz, Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Badajoz_Cathedral",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "Badajoz Cathedral — Cultural property in Badajoz, Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-c-ceres-cathedral",
+      "name": "Cáceres Cathedral",
+      "built": 1300,
+      "yearDisplay": "1300",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "medieval",
+      "lat": 39.4747,
+      "lng": -6.36998,
+      "condition": "Cultural property in Cáceres, Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cáceres_Co-cathedral",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Cáceres Co-cathedral",
+      "location": "Extremadura, Central Spain",
+      "summary": "Cáceres Cathedral — Cultural property in Cáceres, Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-catedral-de-santa-mar-a-de-la-asunci-n-de-coria",
+      "name": "Catedral de Santa María de la Asunción de Coria",
+      "built": 1401,
+      "yearDisplay": "1401",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 39.982,
+      "lng": -6.5371,
+      "condition": "Cultural property in Coria, Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Coria_Cathedral",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Coria Cathedral",
+      "location": "Extremadura, Central Spain",
+      "summary": "Catedral de Santa María de la Asunción de Coria — Cultural property in Coria, Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-monastery-of-yuste",
+      "name": "Monastery of Yuste",
+      "built": 1402,
+      "yearDisplay": "1402",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.114167,
+      "lng": -5.738889,
+      "condition": "Spanish monastery founded in 1402 in Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_Yuste",
+      "notability": 63,
+      "themes": [
+        "historic"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "Monastery of Yuste — Spanish monastery founded in 1402 in Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-acueducto-de-los-milagros",
+      "name": "Acueducto de los Milagros",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 38.924444,
+      "lng": -6.348056,
+      "condition": "Aqueduct in Mérida, Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Acueducto_de_los_Milagros",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "Acueducto de los Milagros — Aqueduct in Mérida, Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-alcazaba-of-badajoz",
+      "name": "Alcazaba of Badajoz",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 38.883611,
+      "lng": -6.968333,
+      "condition": "Cultural property in Badajoz, Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alcazaba_of_Badajoz",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "Alcazaba of Badajoz — Cultural property in Badajoz, Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-alcon-tar-bridge",
+      "name": "Alconétar Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 39.753838,
+      "lng": -6.437345,
+      "condition": "Cultural property in Garrovillas de Alconétar, Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alconétar_Bridge",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "Alconétar Bridge — Cultural property in Garrovillas de Alconétar, Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-alc-ntara-bridge",
+      "name": "Alcántara Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 39.7225,
+      "lng": -6.8925,
+      "location": "Extremadura, Central Spain",
+      "condition": "Roman bridge over the Tagus in Extremadura",
+      "summary": "Alcántara Bridge — Roman bridge over the Tagus in Extremadura.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alcántara_Bridge",
+      "notability": 73
+    },
+    {
+      "id": "extremadura-cancho-roano",
+      "name": "Cancho Roano",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.701426,
+      "lng": -5.684165,
+      "condition": "Archaeological site in Zalamea de la Serena, Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cancho_Roano",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "Cancho Roano — Archaeological site in Zalamea de la Serena, Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-capera",
+      "name": "Capera",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.166583,
+      "lng": -6.100972,
+      "condition": "Ancient city in Cáceres Province, Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cáparra",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Cáparra",
+      "location": "Extremadura, Central Spain",
+      "summary": "Capera — Ancient city in Cáceres Province, Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-castle-of-zafra-q6058409",
+      "name": "Castle of Zafra",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 38.424126,
+      "lng": -6.41674,
+      "condition": "Cultural property in Zafra, Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Zafra_(Badajoz)",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "Castle of Zafra — Cultural property in Zafra, Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-dolmen-del-prado-de-l-cara",
+      "name": "Dolmen del prado de Lácara",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.049803,
+      "lng": -6.420872,
+      "condition": "Cultural property in Mérida, Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dolmen_del_prado_de_Lácara",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "Dolmen del prado de Lácara — Cultural property in Mérida, Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-el-turu-uelo",
+      "name": "El Turuñuelo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.949167,
+      "lng": -6.064722,
+      "condition": "Archaeological site in Guareña, Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Turuñuelo",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "El Turuñuelo — Archaeological site in Guareña, Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-estadio-francisco-de-la-hera",
+      "name": "Estadio Francisco de la Hera",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 38.684411,
+      "lng": -6.414606,
+      "condition": "Football stadium in Almendralejo, Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Francisco_de_la_Hera",
+      "notability": 41,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "Estadio Francisco de la Hera — Football stadium in Almendralejo, Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-merida-roman-bridge",
+      "name": "Merida Roman Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 38.91306,
+      "lng": -6.35083,
+      "condition": "Bridge in Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Puente_Romano,_Mérida",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Puente Romano, Mérida",
+      "location": "Extremadura, Central Spain",
+      "summary": "Merida Roman Bridge — Bridge in Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-palacio-de-la-conquista",
+      "name": "Palacio de la Conquista",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 39.460201,
+      "lng": -5.881803,
+      "condition": "Cultural property in Trujillo, Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palacio_de_la_Conquista",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "Palacio de la Conquista — Cultural property in Trujillo, Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-recinto-abaluartado-de-badajoz",
+      "name": "Recinto abaluartado de Badajoz",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 38.881914,
+      "lng": -6.968992,
+      "condition": "Bastioned system on Badajoz, Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Badajoz_bastioned_enclosure",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Badajoz bastioned enclosure",
+      "location": "Extremadura, Central Spain",
+      "summary": "Recinto abaluartado de Badajoz — Bastioned system on Badajoz, Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-roman-circus-maximus-of-m-rida",
+      "name": "Roman Circus Maximus of Mérida",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.919806,
+      "lng": -6.332306,
+      "condition": "Ancient Roman circus in Mérida, Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_circus_of_Mérida",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Roman circus of Mérida",
+      "location": "Extremadura, Central Spain",
+      "summary": "Roman Circus Maximus of Mérida — Ancient Roman circus in Mérida, Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-roman-amphitheatre-of-m-rida",
+      "name": "Roman amphitheatre of Mérida",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.916194,
+      "lng": -6.337722,
+      "condition": "Roman amphitheatre in Mérida, Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amphitheatre_of_Mérida",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "Roman amphitheatre of Mérida — Roman amphitheatre in Mérida, Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-royal-monastery-of-saint-mary-of-guadalupe",
+      "name": "Royal Monastery of Saint Mary of Guadalupe",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 39.452778,
+      "lng": -5.3275,
+      "location": "Extremadura, Central Spain",
+      "condition": "UNESCO World Heritage Site · Roman Catholic monastery in Guadalupe, Extremadura, Spain",
+      "summary": "Royal Monastery of Saint Mary of Guadalupe — UNESCO World Heritage Site · Roman Catholic monastery in Guadalupe, Extremadura, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Mary_of_Guadalupe",
+      "notability": 89
+    },
+    {
+      "id": "extremadura-old-town-of-c-ceres",
+      "name": "old town of Cáceres",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.474167,
+      "lng": -6.37,
+      "condition": "UNESCO World Heritage Site · Historic center of Cáceres, Cáceres Province, Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Town_of_Cáceres",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "old town of Cáceres — UNESCO World Heritage Site · Historic center of Cáceres, Cáceres Province, Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-cave-of-maltravieso",
+      "name": "Cave of Maltravieso",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.457449,
+      "lng": -6.370893,
+      "condition": "Cave in Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cave_of_Maltravieso",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "Cave of Maltravieso — Cave in Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-j-lama",
+      "name": "Jálama",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.238611,
+      "lng": -6.755833,
+      "condition": "Mountain in Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jálama",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "Jálama — Mountain in Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-estadio-romano",
+      "name": "Estadio Romano",
+      "built": 1954,
+      "yearDisplay": "1954",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 38.913933,
+      "lng": -6.336406,
+      "condition": "Stadium in Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Romano",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "Estadio Romano — Stadium in Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-alc-ntara-dam",
+      "name": "Alcántara dam",
+      "built": 1960,
+      "yearDisplay": "1960",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 39.73,
+      "lng": -6.884722,
+      "condition": "Dam in Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alcántara_Dam",
+      "notability": 30,
+      "themes": [],
+      "location": "Extremadura, Central Spain",
+      "summary": "Alcántara dam — Dam in Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-national-museum-of-roman-art",
+      "name": "National Museum of Roman Art",
+      "built": 1986,
+      "yearDisplay": "1986",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 38.917306,
+      "lng": -6.339861,
+      "condition": "Museum in Mérida, Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Museum_of_Roman_Art",
+      "notability": 44,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "National Museum of Roman Art — Museum in Mérida, Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-los-barruecos",
+      "name": "Los Barruecos",
+      "built": 1996,
+      "yearDisplay": "1996",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.426111,
+      "lng": -6.495,
+      "condition": "Cultural property in Malpartida de Cáceres, Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Los_Barruecos",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "Los Barruecos — Cultural property in Malpartida de Cáceres, Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-estadio-nuevo-vivero",
+      "name": "Estadio Nuevo Vivero",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 38.858922,
+      "lng": -7.005886,
+      "condition": "Football stadium in Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Nuevo_Vivero",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "Estadio Nuevo Vivero — Football stadium in Extremadura, Spain."
+    },
+    {
+      "id": "extremadura-monfrag-e-national-park",
+      "name": "Monfragüe National Park",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.82,
+      "lng": -5.97,
+      "condition": "Protected area in Extremadura, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monfragüe",
+      "notability": 56,
+      "themes": [
+        "nature"
+      ],
+      "location": "Extremadura, Central Spain",
+      "summary": "Monfragüe National Park — Protected area in Extremadura, Spain."
+    }
+  ]
+}

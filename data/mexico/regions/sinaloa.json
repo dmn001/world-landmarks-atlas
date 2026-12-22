@@ -1,0 +1,103 @@
+{
+  "slug": "sinaloa",
+  "name": "Sinaloa",
+  "nation": "Northern Mexico",
+  "tagline": "Northern Mexico · 4 Notable Landmarks",
+  "bbox": [
+    -109.4405,
+    22.449,
+    -105.3886,
+    27.0774
+  ],
+  "camera": {
+    "center": [
+      -107.4145,
+      24.7632
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "sinaloa-jardines-del-humaya",
+      "name": "Jardines Del Humaya",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 24.757222,
+      "lng": -107.360278,
+      "condition": "Building in Sinaloa, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jardines_Del_Humaya",
+      "notability": 35,
+      "themes": [],
+      "location": "Sinaloa, Northern Mexico",
+      "summary": "Jardines Del Humaya — Building in Sinaloa, Mexico."
+    },
+    {
+      "id": "sinaloa-las-labradas",
+      "name": "Las Labradas",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 23.620556,
+      "lng": -106.766667,
+      "condition": "Archaeological site in Sinaloa, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Las_Labradas_(Sinaloa)",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sinaloa, Northern Mexico",
+      "summary": "Las Labradas — Archaeological site in Sinaloa, Mexico."
+    },
+    {
+      "id": "sinaloa-cathedral-basilica-of-the-immaculate-conception-mazatl-n",
+      "name": "Cathedral Basilica of the Immaculate Conception, Mazatlán",
+      "built": 1856,
+      "yearDisplay": "1856",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 23.200861,
+      "lng": -106.421861,
+      "condition": "Church in Mazatlán, Sinaloa, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_Cathedral_of_Mazatlán",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Basilica Cathedral of Mazatlán",
+      "location": "Sinaloa, Northern Mexico",
+      "summary": "Cathedral Basilica of the Immaculate Conception, Mazatlán — Church in Mazatlán, Sinaloa, Mexico."
+    },
+    {
+      "id": "sinaloa-el-kraken",
+      "name": "El Kraken",
+      "built": 2020,
+      "yearDisplay": "2020",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 23.277482,
+      "lng": -106.382939,
+      "condition": "Mazatlán, Sinaloa, Mexico, home venue for Mazatlán F.C.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_El_Encanto",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Estadio El Encanto",
+      "location": "Sinaloa, Northern Mexico",
+      "summary": "El Kraken — Mazatlán, Sinaloa, Mexico, home venue for Mazatlán F.C."
+    }
+  ]
+}

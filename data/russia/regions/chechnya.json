@@ -1,0 +1,176 @@
+{
+  "slug": "chechnya",
+  "name": "Chechnya",
+  "nation": "North Caucasus",
+  "tagline": "North Caucasus · 8 Notable Landmarks",
+  "bbox": [
+    44.8385,
+    42.4706,
+    46.6755,
+    44.0152
+  ],
+  "camera": {
+    "center": [
+      45.757,
+      43.2429
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "chechnya-akhmat-tower",
+      "name": "Akhmat Tower",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 43.3137,
+      "lng": 45.6952,
+      "condition": "Proposed supertall skyscraper in Grozny, Chechnya, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Akhmat_Tower",
+      "notability": 36,
+      "themes": [],
+      "location": "Chechnya, North Caucasus",
+      "summary": "Akhmat Tower — Proposed supertall skyscraper in Grozny, Chechnya, Russia."
+    },
+    {
+      "id": "chechnya-diklosmta",
+      "name": "Diklosmta",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.488333,
+      "lng": 45.775278,
+      "condition": "Mountain in Georgia and Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Diklosmta",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Chechnya, North Caucasus",
+      "summary": "Diklosmta — Mountain in Georgia and Russia."
+    },
+    {
+      "id": "chechnya-kezenoyam",
+      "name": "Kezenoyam",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.777222,
+      "lng": 46.153056,
+      "condition": "Lake in Dagestan and Chechnya, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Kezenoyam",
+      "notability": 48,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Kezenoyam",
+      "location": "Chechnya, North Caucasus",
+      "summary": "Kezenoyam — Lake in Dagestan and Chechnya, Russia."
+    },
+    {
+      "id": "chechnya-tebulosmta",
+      "name": "Tebulosmta",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.573333,
+      "lng": 45.311944,
+      "condition": "Mountain in Georgia and Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tebulosmta",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "location": "Chechnya, North Caucasus",
+      "summary": "Tebulosmta — Mountain in Georgia and Russia."
+    },
+    {
+      "id": "chechnya-memorial-to-the-victims-of-the-deportation-of-1944",
+      "name": "Memorial to the Victims of the Deportation of 1944",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.32,
+      "lng": 45.7,
+      "condition": "Monument in Grozny, Chechnya, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Memorial_to_the_Victims_of_the_Deportation_of_1944",
+      "notability": 35,
+      "themes": [],
+      "location": "Chechnya, North Caucasus",
+      "summary": "Memorial to the Victims of the Deportation of 1944 — Monument in Grozny, Chechnya, Russia."
+    },
+    {
+      "id": "chechnya-akhmad-kadyrov-mosque",
+      "name": "Akhmad Kadyrov Mosque",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 43.3175,
+      "lng": 45.693889,
+      "condition": "Mosque in Chechnya, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Akhmad_Kadyrov_Mosque",
+      "notability": 69,
+      "themes": [],
+      "location": "Chechnya, North Caucasus",
+      "summary": "Akhmad Kadyrov Mosque — Mosque in Chechnya, Russia."
+    },
+    {
+      "id": "chechnya-akhmat-arena",
+      "name": "Akhmat-Arena",
+      "built": 2010,
+      "yearDisplay": "2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.323178,
+      "lng": 45.745253,
+      "condition": "Football stadium in Chechnya, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Akhmat-Arena",
+      "notability": 53,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Chechnya, North Caucasus",
+      "summary": "Akhmat-Arena — Football stadium in Chechnya, Russia."
+    },
+    {
+      "id": "chechnya-grozny-city-towers",
+      "name": "Grozny-City Towers",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.315556,
+      "lng": 45.697778,
+      "condition": "Business and hotel complex in Grozny, Chechnya, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grozny-City",
+      "notability": 35,
+      "themes": [],
+      "location": "Chechnya, North Caucasus",
+      "summary": "Grozny-City Towers — Business and hotel complex in Grozny, Chechnya, Russia."
+    }
+  ]
+}

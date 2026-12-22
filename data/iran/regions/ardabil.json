@@ -1,0 +1,143 @@
+{
+  "slug": "ardabil",
+  "name": "Ardabil",
+  "nation": "Western Iran",
+  "tagline": "Western Iran · 6 Notable Landmarks",
+  "bbox": [
+    46.5657,
+    37.1548,
+    48.8825,
+    39.7073
+  ],
+  "camera": {
+    "center": [
+      47.7241,
+      38.431
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "ardabil-sheikh-safi-al-din-kh-neg-h-and-shrine-ensemble",
+      "name": "Sheikh Safi al-Din Khānegāh and Shrine Ensemble",
+      "built": 1334,
+      "yearDisplay": "1334",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 38.248611,
+      "lng": 48.291389,
+      "location": "Ardabil, Western Iran",
+      "condition": "UNESCO World Heritage Site · Mausoleum in Ardabil, Iranian national heritage site",
+      "summary": "Sheikh Safi al-Din Khānegāh and Shrine Ensemble — UNESCO World Heritage Site · Mausoleum in Ardabil, Iranian national heritage site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sheikh_Safi_al-Din_Khānegāh_and_Shrine_Ensemble",
+      "notability": 94
+    },
+    {
+      "id": "ardabil-amin-al-din-jebrail-mausoleum",
+      "name": "Amin al-Din Jebrail Mausoleum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 38.287917,
+      "lng": 48.295167,
+      "condition": "Mausoleum in Ardabil, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Shaykh_Aminuddin_Gabriel",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Tomb of Shaykh Aminuddin Gabriel",
+      "location": "Ardabil, Western Iran",
+      "summary": "Amin al-Din Jebrail Mausoleum — Mausoleum in Ardabil, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "ardabil-jome-mosque",
+      "name": "Jome mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 38.25161,
+      "lng": 48.30378,
+      "condition": "Iranian national heritage site in Ardabil, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jome_Mosque",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Ardabil, Western Iran",
+      "summary": "Jome mosque — Iranian national heritage site in Ardabil, Iran."
+    },
+    {
+      "id": "ardabil-arasbaran",
+      "name": "Arasbaran",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 38.74,
+      "lng": 46.7,
+      "location": "Ardabil, Western Iran",
+      "condition": "Mountainous area in Iran, biosphere reserve",
+      "summary": "Arasbaran — Mountainous area in Iran, biosphere reserve.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arasbaran",
+      "notability": 49
+    },
+    {
+      "id": "ardabil-sabalan",
+      "name": "Sabalan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 38.266944,
+      "lng": 47.836944,
+      "location": "Ardabil, Western Iran",
+      "condition": "Mountain in Ardabil, Iran",
+      "summary": "Sabalan — Mountain in Ardabil, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sabalan",
+      "notability": 70
+    },
+    {
+      "id": "ardabil-giz-galasi-dam",
+      "name": "Giz Galasi Dam",
+      "built": 2024,
+      "yearDisplay": "2024",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 39.179338,
+      "lng": 47.032936,
+      "condition": "Dam on the Azerbaijan-Iran border",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Giz_Galasi_Dam",
+      "notability": 34,
+      "themes": [],
+      "location": "Ardabil, Western Iran",
+      "summary": "Giz Galasi Dam — Dam on the Azerbaijan-Iran border."
+    }
+  ]
+}

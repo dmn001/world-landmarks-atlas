@@ -1,0 +1,80 @@
+{
+  "title": "Indonesia",
+  "unit": "province",
+  "unitPlural": "Provinces",
+  "allSlug": "all-indonesia",
+  "allName": "All Indonesia",
+  "allCamera": {
+    "center": [
+      113.9509,
+      0.0964
+    ],
+    "zoom": 4.8,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "groups": [
+    "Sumatra",
+    "Java",
+    "Bali and Nusa Tenggara",
+    "Kalimantan",
+    "Sulawesi",
+    "Maluku and Papua"
+  ],
+  "groupCameras": {
+    "Sumatra": {
+      "center": [
+        102.0633,
+        -0.0101
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Java": {
+      "center": [
+        110.5069,
+        -7.252
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Bali and Nusa Tenggara": {
+      "center": [
+        119.8051,
+        -9.4888
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Kalimantan": {
+      "center": [
+        113.8445,
+        -0.2155
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Sulawesi": {
+      "center": [
+        122.9515,
+        -0.9257
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Maluku and Papua": {
+      "center": [
+        132.6391,
+        -3.2363
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    }
+  }
+}

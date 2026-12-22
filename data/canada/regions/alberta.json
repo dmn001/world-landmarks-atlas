@@ -1,0 +1,1024 @@
+{
+  "slug": "alberta",
+  "name": "Alberta",
+  "nation": "Western Canada",
+  "tagline": "Western Canada · 50 Notable Landmarks",
+  "bbox": [
+    -120.001,
+    48.9925,
+    -109.9993,
+    60.0001
+  ],
+  "camera": {
+    "center": [
+      -115.0002,
+      54.4963
+    ],
+    "zoom": 4.8,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "alberta-banff-springs-hotel",
+      "name": "Banff Springs Hotel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 51.164167,
+      "lng": -115.561667,
+      "condition": "Hotel in Banff, Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Banff_Springs_Hotel",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Banff Springs Hotel — Hotel in Banff, Alberta, Canada."
+    },
+    {
+      "id": "alberta-canada-olympic-park",
+      "name": "Canada Olympic Park",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 51.079722,
+      "lng": -114.215833,
+      "condition": "Park in Calgary, Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canada_Olympic_Park",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Canada Olympic Park — Park in Calgary, Alberta, Canada."
+    },
+    {
+      "id": "alberta-head-smashed-in-buffalo-jump",
+      "name": "Head-Smashed-In Buffalo Jump",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 49.7494,
+      "lng": -113.625,
+      "location": "Alberta, Western Canada",
+      "condition": "UNESCO World Heritage Site · Buffalo jump located at the foothills of the Rocky Mountains in Alberta, Canada",
+      "summary": "Head-Smashed-In Buffalo Jump — UNESCO World Heritage Site · Buffalo jump located at the foothills of the Rocky Mountains in Alberta, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Head-Smashed-In_Buffalo_Jump",
+      "notability": 98
+    },
+    {
+      "id": "alberta-mcmahon-stadium",
+      "name": "McMahon Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 51.070328,
+      "lng": -114.121389,
+      "location": "Alberta, Western Canada",
+      "condition": "Stadium at Calgary, Alberta Canada",
+      "summary": "McMahon Stadium — Stadium at Calgary, Alberta Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/McMahon_Stadium",
+      "notability": 62
+    },
+    {
+      "id": "alberta-scotiabank-saddledome",
+      "name": "Scotiabank Saddledome",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 51.0375,
+      "lng": -114.051944,
+      "location": "Alberta, Western Canada",
+      "condition": "Multi-use indoor arena in Calgary, Alberta, Canada",
+      "summary": "Scotiabank Saddledome — Multi-use indoor arena in Calgary, Alberta, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Scotiabank_Saddledome",
+      "notability": 68
+    },
+    {
+      "id": "alberta-banff-national-park",
+      "name": "Banff National Park",
+      "built": 1885,
+      "yearDisplay": "1885",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "industrial",
+      "lat": 51.166667,
+      "lng": -115.55,
+      "location": "Alberta, Western Canada",
+      "condition": "National park in Alberta, Canada",
+      "summary": "Banff National Park — National park in Alberta, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Banff_National_Park",
+      "notability": 114
+    },
+    {
+      "id": "alberta-waterton-lakes-national-park",
+      "name": "Waterton Lakes National Park",
+      "built": 1895,
+      "yearDisplay": "1895",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "industrial",
+      "lat": 49.05,
+      "lng": -113.933333,
+      "location": "Alberta, Western Canada",
+      "condition": "National park in the southwest corner of Alberta, Canada",
+      "summary": "Waterton Lakes National Park — National park in the southwest corner of Alberta, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Waterton_Lakes_National_Park",
+      "notability": 66
+    },
+    {
+      "id": "alberta-hart-house",
+      "name": "Hart House",
+      "built": 1905,
+      "yearDisplay": "1905",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 51.062,
+      "lng": -114.169,
+      "condition": "House in Calgary, Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hart_House_(Calgary)",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Hart House — House in Calgary, Alberta, Canada."
+    },
+    {
+      "id": "alberta-jasper-national-park",
+      "name": "Jasper National Park",
+      "built": 1907,
+      "yearDisplay": "1907",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "industrial",
+      "lat": 52.8,
+      "lng": -117.9,
+      "location": "Alberta, Western Canada",
+      "condition": "National park in the Canadian Rockies in Alberta, Canada",
+      "summary": "Jasper National Park — National park in the Canadian Rockies in Alberta, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jasper_National_Park",
+      "notability": 91
+    },
+    {
+      "id": "alberta-chateau-lake-louise",
+      "name": "Chateau Lake Louise",
+      "built": 1911,
+      "yearDisplay": "1911",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 51.4178,
+      "lng": -116.217,
+      "condition": "Hotel in Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chateau_Lake_Louise",
+      "notability": 39,
+      "themes": [],
+      "location": "Alberta, Western Canada",
+      "summary": "Chateau Lake Louise — Hotel in Alberta, Canada."
+    },
+    {
+      "id": "alberta-alberta-legislature-building",
+      "name": "Alberta Legislature Building",
+      "built": 1913,
+      "yearDisplay": "1913",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 53.533694,
+      "lng": -113.506611,
+      "condition": "Seat of the legislative assembly of Alberta in Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alberta_Legislature_Building",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Alberta Legislature Building — Seat of the legislative assembly of Alberta in Canada."
+    },
+    {
+      "id": "alberta-elk-island-national-park",
+      "name": "Elk Island National Park",
+      "built": 1913,
+      "yearDisplay": "1913",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 53.6144,
+      "lng": -112.866,
+      "condition": "National park in Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elk_Island_National_Park",
+      "notability": 52,
+      "themes": [
+        "nature"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Elk Island National Park — National park in Alberta, Canada."
+    },
+    {
+      "id": "alberta-wood-buffalo-national-park",
+      "name": "Wood Buffalo National Park",
+      "built": 1922,
+      "yearDisplay": "1922",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "industrial",
+      "lat": 59.3833,
+      "lng": -112.983,
+      "location": "Alberta, Western Canada",
+      "condition": "UNESCO World Heritage Site · National park in Alberta, Canada",
+      "summary": "Wood Buffalo National Park — UNESCO World Heritage Site · National park in Alberta, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wood_Buffalo_National_Park",
+      "notability": 111
+    },
+    {
+      "id": "alberta-calgary-zoo",
+      "name": "Calgary Zoo",
+      "built": 1929,
+      "yearDisplay": "1929",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 51.045833,
+      "lng": -114.033333,
+      "condition": "Zoo in Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Calgary_Zoo",
+      "notability": 41,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Calgary Zoo — Zoo in Alberta, Canada."
+    },
+    {
+      "id": "alberta-waterton-glacier-international-peace-park",
+      "name": "Waterton-Glacier International Peace Park",
+      "built": 1932,
+      "yearDisplay": "1932",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 48.996056,
+      "lng": -113.904167,
+      "location": "Alberta, Western Canada",
+      "condition": "UNESCO World Heritage Site · International park in the United States of America and Canada",
+      "summary": "Waterton-Glacier International Peace Park — UNESCO World Heritage Site · International park in the United States of America and Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Waterton-Glacier_International_Peace_Park",
+      "notability": 92
+    },
+    {
+      "id": "alberta-clarke-stadium",
+      "name": "Clarke Stadium",
+      "built": 1938,
+      "yearDisplay": "1938",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 53.557222,
+      "lng": -113.478056,
+      "condition": "Soccer and football stadium in Edmonton, Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Clarke_Stadium",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Clarke Stadium — Soccer and football stadium in Edmonton, Alberta, Canada."
+    },
+    {
+      "id": "alberta-abraham-lake",
+      "name": "Abraham Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 52.223611,
+      "lng": -116.427222,
+      "location": "Alberta, Western Canada",
+      "condition": "Reservoir in Alberta, Canada",
+      "summary": "Abraham Lake — Reservoir in Alberta, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abraham_Lake",
+      "notability": 61
+    },
+    {
+      "id": "alberta-athabasca-falls",
+      "name": "Athabasca Falls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 52.664437,
+      "lng": -117.883767,
+      "condition": "Waterfall in Jasper National Park, Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Athabasca_Falls",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Athabasca Falls — Waterfall in Jasper National Park, Alberta, Canada."
+    },
+    {
+      "id": "alberta-athabasca-glacier",
+      "name": "Athabasca Glacier",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 52.190833,
+      "lng": -117.255278,
+      "condition": "Glacier in Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Athabasca_Glacier",
+      "notability": 49,
+      "themes": [
+        "nature"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Athabasca Glacier — Glacier in Alberta, Canada."
+    },
+    {
+      "id": "alberta-bow-lake",
+      "name": "Bow Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.664444,
+      "lng": -116.448611,
+      "condition": "Lake in Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bow_Lake_(Alberta)",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Bow Lake — Lake in Alberta, Canada."
+    },
+    {
+      "id": "alberta-cold-lake",
+      "name": "Cold Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 54.55009,
+      "lng": -110.00084,
+      "condition": "Lake on border between Saskatchewan and Alberta in Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cold_Lake_(Alberta)",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Cold Lake — Lake on border between Saskatchewan and Alberta in Canada."
+    },
+    {
+      "id": "alberta-kananaskis-country",
+      "name": "Kananaskis Country",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 50.9,
+      "lng": -114.9,
+      "condition": "Park system in Alberta Rockies, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kananaskis_Country",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Kananaskis Country — Park system in Alberta Rockies, Canada."
+    },
+    {
+      "id": "alberta-lake-claire",
+      "name": "Lake Claire",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 58.583333,
+      "lng": -112.066667,
+      "condition": "Lake in Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Claire_(Alberta)",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Lake Claire — Lake in Alberta, Canada."
+    },
+    {
+      "id": "alberta-lake-louise",
+      "name": "Lake Louise",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 51.41167,
+      "lng": -116.22806,
+      "location": "Alberta, Western Canada",
+      "condition": "Lake in Alberta, Canada",
+      "summary": "Lake Louise — Lake in Alberta, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Louise_(Alberta)",
+      "notability": 66
+    },
+    {
+      "id": "alberta-lake-minnewanka",
+      "name": "Lake Minnewanka",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.264069,
+      "lng": -115.374567,
+      "condition": "Lake in Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Minnewanka",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Lake Minnewanka — Lake in Alberta, Canada."
+    },
+    {
+      "id": "alberta-lesser-slave-lake",
+      "name": "Lesser Slave Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 55.440556,
+      "lng": -115.488611,
+      "location": "Alberta, Western Canada",
+      "condition": "Lake in Alberta, Canada",
+      "summary": "Lesser Slave Lake — Lake in Alberta, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lesser_Slave_Lake",
+      "notability": 58
+    },
+    {
+      "id": "alberta-maligne-lake",
+      "name": "Maligne Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 52.661864,
+      "lng": -117.530494,
+      "condition": "Lake in Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maligne_Lake",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Maligne Lake — Lake in Alberta, Canada."
+    },
+    {
+      "id": "alberta-moraine-lake",
+      "name": "Moraine Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 51.3225,
+      "lng": -116.185556,
+      "location": "Alberta, Western Canada",
+      "condition": "Lake in Alberta, Canada",
+      "summary": "Moraine Lake — Lake in Alberta, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Moraine_Lake",
+      "notability": 72
+    },
+    {
+      "id": "alberta-mount-alberta",
+      "name": "Mount Alberta",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 52.2872,
+      "lng": -117.477,
+      "condition": "Mountain in Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Alberta",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Mount Alberta — Mountain in Alberta, Canada."
+    },
+    {
+      "id": "alberta-mount-andromeda",
+      "name": "Mount Andromeda",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 52.173889,
+      "lng": -117.236111,
+      "condition": "Mountain in Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Andromeda_(Alberta)",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Mount Andromeda — Mountain in Alberta, Canada."
+    },
+    {
+      "id": "alberta-mount-athabasca",
+      "name": "Mount Athabasca",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 52.180556,
+      "lng": -117.201667,
+      "condition": "Mountain in Jasper National Park, Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Athabasca",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Mount Athabasca — Mountain in Jasper National Park, Alberta, Canada."
+    },
+    {
+      "id": "alberta-mount-columbia",
+      "name": "Mount Columbia",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 52.1475,
+      "lng": -117.440556,
+      "condition": "Highest mountain in Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Columbia_(Canada)",
+      "notability": 57,
+      "themes": [
+        "nature"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Mount Columbia — Highest mountain in Alberta, Canada."
+    },
+    {
+      "id": "alberta-mount-edith-cavell",
+      "name": "Mount Edith Cavell",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 52.667222,
+      "lng": -118.056667,
+      "condition": "Mountain in Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Edith_Cavell",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Mount Edith Cavell — Mountain in Alberta, Canada."
+    },
+    {
+      "id": "alberta-mount-forbes",
+      "name": "Mount Forbes",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.859722,
+      "lng": -116.931667,
+      "condition": "Mountain in Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Forbes",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Mount Forbes — Mountain in Alberta, Canada."
+    },
+    {
+      "id": "alberta-mount-rundle",
+      "name": "Mount Rundle",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.147778,
+      "lng": -115.494444,
+      "condition": "Mountain in Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Rundle",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Mount Rundle — Mountain in Alberta, Canada."
+    },
+    {
+      "id": "alberta-mount-temple",
+      "name": "Mount Temple",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.350556,
+      "lng": -116.206667,
+      "condition": "Mountain in Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Temple_(Alberta)",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Mount Temple — Mountain in Alberta, Canada."
+    },
+    {
+      "id": "alberta-peyto-lake",
+      "name": "Peyto Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 51.725,
+      "lng": -116.522222,
+      "location": "Alberta, Western Canada",
+      "condition": "Lake in Alberta, Canada",
+      "summary": "Peyto Lake — Lake in Alberta, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Peyto_Lake",
+      "notability": 58
+    },
+    {
+      "id": "alberta-snow-dome",
+      "name": "Snow Dome",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 52.188056,
+      "lng": -117.316944,
+      "condition": "Mountain on the border of Alberta and British Columbia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Snow_Dome_(Canada)",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Snow Dome — Mountain on the border of Alberta and British Columbia, Canada."
+    },
+    {
+      "id": "alberta-sulphur-mountain",
+      "name": "Sulphur Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.123611,
+      "lng": -115.555556,
+      "condition": "Mountain in Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sulphur_Mountain_(Alberta)",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Sulphur Mountain — Mountain in Alberta, Canada."
+    },
+    {
+      "id": "alberta-the-three-sisters",
+      "name": "The Three Sisters",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.0139,
+      "lng": -115.35,
+      "condition": "Mountain in Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Three_Sisters_(Alberta)",
+      "notability": 47,
+      "themes": [
+        "nature"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "The Three Sisters — Mountain in Alberta, Canada."
+    },
+    {
+      "id": "alberta-dinosaur-provincial-park",
+      "name": "Dinosaur Provincial Park",
+      "built": 1955,
+      "yearDisplay": "1955",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 50.7617,
+      "lng": -111.485,
+      "location": "Alberta, Western Canada",
+      "condition": "Provincial park in the province of Alberta, Canada; UNESCO World Heritage site",
+      "summary": "Dinosaur Provincial Park — Provincial park in the province of Alberta, Canada; UNESCO World Heritage site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dinosaur_Provincial_Park",
+      "notability": 101
+    },
+    {
+      "id": "alberta-writing-on-stone-provincial-park",
+      "name": "Writing-on-Stone Provincial Park",
+      "built": 1957,
+      "yearDisplay": "1957",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 49.0819,
+      "lng": -111.617,
+      "location": "Alberta, Western Canada",
+      "condition": "UNESCO World Heritage Site · Alberta provincial park",
+      "summary": "Writing-on-Stone Provincial Park — UNESCO World Heritage Site · Alberta provincial park.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Writing-on-Stone_Provincial_Park",
+      "notability": 71
+    },
+    {
+      "id": "alberta-calgary-tower",
+      "name": "Calgary Tower",
+      "built": 1968,
+      "yearDisplay": "1968",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 51.044444,
+      "lng": -114.063611,
+      "condition": "Observation tower in Calgary, Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Calgary_Tower",
+      "notability": 49,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Calgary Tower — Observation tower in Calgary, Alberta, Canada."
+    },
+    {
+      "id": "alberta-northlands-coliseum",
+      "name": "Northlands Coliseum",
+      "built": 1974,
+      "yearDisplay": "1974",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 53.571389,
+      "lng": -113.456111,
+      "location": "Alberta, Western Canada",
+      "condition": "Indoor arena in Edmonton, Alberta, Canada",
+      "summary": "Northlands Coliseum — Indoor arena in Edmonton, Alberta, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Northlands_Coliseum",
+      "notability": 57
+    },
+    {
+      "id": "alberta-commonwealth-stadium",
+      "name": "Commonwealth Stadium",
+      "built": 1978,
+      "yearDisplay": "1978",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 53.559722,
+      "lng": -113.476111,
+      "location": "Alberta, Western Canada",
+      "condition": "Stadium in Edmonton, Alberta",
+      "summary": "Commonwealth Stadium — Stadium in Edmonton, Alberta.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Commonwealth_Stadium",
+      "notability": 63
+    },
+    {
+      "id": "alberta-west-edmonton-mall",
+      "name": "West Edmonton Mall",
+      "built": 1981,
+      "yearDisplay": "1981",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 53.522778,
+      "lng": -113.623056,
+      "location": "Alberta, Western Canada",
+      "condition": "Shopping mall in Edmonton, Alberta",
+      "summary": "West Edmonton Mall — Shopping mall in Edmonton, Alberta.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/West_Edmonton_Mall",
+      "notability": 61
+    },
+    {
+      "id": "alberta-calgarynext",
+      "name": "CalgaryNEXT",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 51.039722,
+      "lng": -114.052222,
+      "condition": "Planned arena in Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Scotia_Place",
+      "notability": 44,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Scotia Place",
+      "location": "Alberta, Western Canada",
+      "summary": "CalgaryNEXT — Planned arena in Alberta, Canada."
+    },
+    {
+      "id": "alberta-the-bow",
+      "name": "The Bow",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 51.047778,
+      "lng": -114.062222,
+      "condition": "1,700,000 sq ft office building in downtown Calgary, Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Bow_(skyscraper)",
+      "notability": 40,
+      "themes": [],
+      "location": "Alberta, Western Canada",
+      "summary": "The Bow — 1,700,000 sq ft office building in downtown Calgary, Alberta, Canada."
+    },
+    {
+      "id": "alberta-rogers-place",
+      "name": "Rogers Place",
+      "built": 2016,
+      "yearDisplay": "2016",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 53.546944,
+      "lng": -113.497778,
+      "location": "Alberta, Western Canada",
+      "condition": "Multi-use indoor arena in Edmonton, Alberta, Canada",
+      "summary": "Rogers Place — Multi-use indoor arena in Edmonton, Alberta, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rogers_Place",
+      "notability": 61
+    },
+    {
+      "id": "alberta-atco-field",
+      "name": "ATCO Field",
+      "built": 2019,
+      "yearDisplay": "2019",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 50.8837,
+      "lng": -114.0988,
+      "condition": "Canadian soccer stadium in Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/ATCO_Field",
+      "notability": 39,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "ATCO Field — Canadian soccer stadium in Alberta, Canada."
+    }
+  ]
+}

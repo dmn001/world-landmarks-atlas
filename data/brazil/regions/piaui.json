@@ -1,0 +1,103 @@
+{
+  "slug": "piaui",
+  "name": "Piauí",
+  "nation": "Northeast Brazil",
+  "tagline": "Northeast Brazil · 4 Notable Landmarks",
+  "bbox": [
+    -45.9814,
+    -10.8963,
+    -40.4133,
+    -2.7448
+  ],
+  "camera": {
+    "center": [
+      -43.1974,
+      -6.8205
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "piaui-pedra-furada",
+      "name": "Pedra Furada",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": -8.833333,
+      "lng": -42.553333,
+      "condition": "Collection of archaeological sites in Piauí, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pedra_Furada",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Piauí, Northeast Brazil",
+      "summary": "Pedra Furada — Collection of archaeological sites in Piauí, Brazil."
+    },
+    {
+      "id": "piaui-sete-cidades-national-park",
+      "name": "Sete Cidades National Park",
+      "built": 1961,
+      "yearDisplay": "1961",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -4.099722,
+      "lng": -41.713889,
+      "condition": "National park in the state of Piauí, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sete_Cidades_National_Park",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Piauí, Northeast Brazil",
+      "summary": "Sete Cidades National Park — National park in the state of Piauí, Brazil."
+    },
+    {
+      "id": "piaui-albert-o",
+      "name": "Albertão",
+      "built": 1973,
+      "yearDisplay": "1973",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -5.116,
+      "lng": -42.793,
+      "condition": "Multi-purpose stadium in Teresina, Piauí, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Albertão",
+      "notability": 33,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Piauí, Northeast Brazil",
+      "summary": "Albertão — Multi-purpose stadium in Teresina, Piauí, Brazil."
+    },
+    {
+      "id": "piaui-serra-da-capivara-national-park",
+      "name": "Serra da Capivara National Park",
+      "built": 1979,
+      "yearDisplay": "1979",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -8.6667,
+      "lng": -42.55,
+      "location": "Piauí, Northeast Brazil",
+      "condition": "UNESCO World Heritage Site · National park of Brazil",
+      "summary": "Serra da Capivara National Park — UNESCO World Heritage Site · National park of Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Serra_da_Capivara_National_Park",
+      "notability": 100
+    }
+  ]
+}

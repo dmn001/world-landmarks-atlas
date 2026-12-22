@@ -1,0 +1,65 @@
+{
+  "slug": "khakassia",
+  "name": "Khakassia",
+  "nation": "Siberia",
+  "tagline": "Siberia · 2 Notable Landmarks",
+  "bbox": [
+    87.8346,
+    51.3164,
+    91.8464,
+    55.4456
+  ],
+  "camera": {
+    "center": [
+      89.8405,
+      53.381
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "khakassia-big-salabyk-mound",
+      "name": "Big Salabyk mound",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 53.8942,
+      "lng": 90.7732,
+      "condition": "Archaeological site in Khakassia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Salbyk_kurgan",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Salbyk kurgan",
+      "location": "Khakassia, Siberia",
+      "summary": "Big Salabyk mound — Archaeological site in Khakassia, Russia."
+    },
+    {
+      "id": "khakassia-khakasski-nature-reserve",
+      "name": "Khakasski Nature Reserve",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 52.0541,
+      "lng": 89.1724,
+      "condition": "Nature reserve in Khakassia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khakassia_Nature_Reserve",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Khakassia Nature Reserve",
+      "location": "Khakassia, Siberia",
+      "summary": "Khakasski Nature Reserve — Nature reserve in Khakassia, Russia."
+    }
+  ]
+}

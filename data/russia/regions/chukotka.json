@@ -1,0 +1,184 @@
+{
+  "slug": "chukotka",
+  "name": "Chukotka",
+  "nation": "Russian Far East",
+  "tagline": "Russian Far East · 8 Notable Landmarks",
+  "bbox": [
+    -180,
+    61.8146,
+    180,
+    71.6
+  ],
+  "camera": {
+    "center": [
+      168.8456,
+      65.9783
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "chukotka-naukan",
+      "name": "Naukan",
+      "built": 1400,
+      "yearDisplay": "1400",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 66.017896,
+      "lng": -169.708858,
+      "condition": "Settlement in far eastern Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Naukan_(village)",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Chukotka, Russian Far East",
+      "summary": "Naukan — Settlement in far eastern Russia."
+    },
+    {
+      "id": "chukotka-anyuyskiy-volcano",
+      "name": "Anyuyskiy Volcano",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 67.0958,
+      "lng": 165.315,
+      "condition": "Mountain in Chukotka, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anyuyskiy",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Chukotka, Russian Far East",
+      "summary": "Anyuyskiy Volcano — Mountain in Chukotka, Russia."
+    },
+    {
+      "id": "chukotka-cape-dezhnyov",
+      "name": "Cape Dezhnyov",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 66.079167,
+      "lng": -169.651944,
+      "location": "Chukotka, Russian Far East",
+      "condition": "Easternmost point of the Asian continent in Chukotka",
+      "summary": "Cape Dezhnyov — Easternmost point of the Asian continent in Chukotka.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Dezhnyov",
+      "notability": 79
+    },
+    {
+      "id": "chukotka-cape-schmidt",
+      "name": "Cape Schmidt",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 68.920556,
+      "lng": -179.453333,
+      "condition": "Cape on the coast of the Chukchi Sea, Russia, also known by its Russian name, Mys Shmidta",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Schmidt",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Chukotka, Russian Far East",
+      "summary": "Cape Schmidt — Cape on the coast of the Chukchi Sea, Russia, also known by its Russian name, Mys Shmidta."
+    },
+    {
+      "id": "chukotka-cape-serdtse-kamen",
+      "name": "Cape Serdtse-Kamen",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 66.908333,
+      "lng": -171.630556,
+      "condition": "Headland in Chukotka, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Serdtse-Kamen",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Chukotka, Russian Far East",
+      "summary": "Cape Serdtse-Kamen — Headland in Chukotka, Russia."
+    },
+    {
+      "id": "chukotka-gora-sovetskaya",
+      "name": "Gora Sovetskaya",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 71.0964,
+      "lng": -179.3566,
+      "condition": "Mountain on Wrangel Island; Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gora_Sovetskaya",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Chukotka, Russian Far East",
+      "summary": "Gora Sovetskaya — Mountain on Wrangel Island; Russia."
+    },
+    {
+      "id": "chukotka-krasnoye-lake",
+      "name": "Krasnoye Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 64.466667,
+      "lng": 174.416667,
+      "condition": "Lake in Chukotka, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Krasnoye_(Chukotka)",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Krasnoye (Chukotka)",
+      "location": "Chukotka, Russian Far East",
+      "summary": "Krasnoye Lake — Lake in Chukotka, Russia."
+    },
+    {
+      "id": "chukotka-beringia-national-park",
+      "name": "Beringia National Park",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 64.366667,
+      "lng": -173.3,
+      "condition": "National park in Chukotka, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beringia_National_Park",
+      "notability": 48,
+      "themes": [
+        "nature"
+      ],
+      "location": "Chukotka, Russian Far East",
+      "summary": "Beringia National Park — National park in Chukotka, Russia."
+    }
+  ]
+}

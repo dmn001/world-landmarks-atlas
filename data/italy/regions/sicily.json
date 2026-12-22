@@ -1,0 +1,1049 @@
+{
+  "slug": "sicily",
+  "name": "Sicily",
+  "nation": "Italian Islands",
+  "tagline": "Italian Islands · 50 Notable Landmarks",
+  "bbox": [
+    11.9222,
+    35.4892,
+    15.6516,
+    38.812
+  ],
+  "camera": {
+    "center": [
+      14.0393,
+      37.4787
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "sicily-selinunte",
+      "name": "Selinunte",
+      "built": -651,
+      "yearDisplay": "651 BC",
+      "ruinedYear": -250,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.583611,
+      "lng": 12.824722,
+      "location": "Sicily, Italian Islands",
+      "condition": "City of Sicily",
+      "summary": "Selinunte — City of Sicily.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Selinunte",
+      "notability": 84
+    },
+    {
+      "id": "sicily-kamarina",
+      "name": "Kamarina",
+      "built": -599,
+      "yearDisplay": "599 BC",
+      "ruinedYear": 853,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 36.872063,
+      "lng": 14.447679,
+      "condition": "Ancient city on the southern coast of Sicily in Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kamarina,_Sicily",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Kamarina, Sicily",
+      "location": "Sicily, Italian Islands",
+      "summary": "Kamarina — Ancient city on the southern coast of Sicily in Italy."
+    },
+    {
+      "id": "sicily-ancient-theatre-of-taormina",
+      "name": "Ancient theatre of Taormina",
+      "built": -300,
+      "yearDisplay": "300 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "ancient",
+      "lat": 37.852453,
+      "lng": 15.292124,
+      "condition": "Ancient Greek theatre in Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ancient_theatre_of_Taormina",
+      "notability": 57,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Ancient theatre of Taormina — Ancient Greek theatre in Sicily, Italy."
+    },
+    {
+      "id": "sicily-cappella-palatina",
+      "name": "Cappella Palatina",
+      "built": 1101,
+      "yearDisplay": "1101",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 38.110833,
+      "lng": 13.353611,
+      "location": "Sicily, Italian Islands",
+      "condition": "Royal chapel in Palermo, Sicily",
+      "summary": "Cappella Palatina — Royal chapel in Palermo, Sicily.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cappella_Palatina",
+      "notability": 70
+    },
+    {
+      "id": "sicily-cefal-cathedral",
+      "name": "Cefalù Cathedral",
+      "built": 1131,
+      "yearDisplay": "1131",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 38.03984,
+      "lng": 14.02341,
+      "condition": "Cathedral in Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cefalù_Cathedral",
+      "notability": 66,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Cefalù Cathedral — Cathedral in Sicily, Italy."
+    },
+    {
+      "id": "sicily-san-giovanni-degli-eremiti",
+      "name": "San Giovanni degli Eremiti",
+      "built": 1136,
+      "yearDisplay": "1136",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 38.109722,
+      "lng": 13.354722,
+      "condition": "Church in Palermo, Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Giovanni_degli_Eremiti",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "San Giovanni degli Eremiti — Church in Palermo, Sicily, Italy."
+    },
+    {
+      "id": "sicily-martorana",
+      "name": "Martorana",
+      "built": 1143,
+      "yearDisplay": "1143",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 38.114781,
+      "lng": 13.362866,
+      "condition": "Church in Palermo, Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Santa_Maria_dell'Ammiraglio",
+      "notability": 64,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Church of Santa Maria dell'Ammiraglio",
+      "location": "Sicily, Italian Islands",
+      "summary": "Martorana — Church in Palermo, Sicily, Italy."
+    },
+    {
+      "id": "sicily-cattedrale-di-monreale",
+      "name": "Monreale Cathedral",
+      "aliases": "Cattedrale di Monreale",
+      "built": 1172,
+      "yearDisplay": "1172",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 38.081858,
+      "lng": 13.292067,
+      "location": "Sicily, Italian Islands",
+      "condition": "Church in Monreale, Sicily",
+      "summary": "Monreale Cathedral — Church in Monreale, Sicily.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monreale_Cathedral",
+      "notability": 73
+    },
+    {
+      "id": "sicily-palermo-cathedral",
+      "name": "Palermo Cathedral",
+      "built": 1185,
+      "yearDisplay": "1185",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 38.114444,
+      "lng": 13.356111,
+      "location": "Sicily, Italian Islands",
+      "condition": "Cathedral in Sicily, Italy",
+      "summary": "Palermo Cathedral — Cathedral in Sicily, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palermo_Cathedral",
+      "notability": 78
+    },
+    {
+      "id": "sicily-castello-ursino",
+      "name": "Castello Ursino",
+      "built": 1239,
+      "yearDisplay": "1239",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 37.498969,
+      "lng": 15.084386,
+      "condition": "Thirteenth century castle built on the will of King Federico II, Catania, Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castello_Ursino",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Castello Ursino — Thirteenth century castle built on the will of King Federico II, Catania, Sicily, Italy."
+    },
+    {
+      "id": "sicily-palazzo-abatellis",
+      "name": "Palazzo Abatellis",
+      "built": 1495,
+      "yearDisplay": "1495",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 38.116667,
+      "lng": 13.371111,
+      "condition": "Historic palazzo and art gallery in Palermo, Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_Abatellis",
+      "notability": 45,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Palazzo Abatellis — Historic palazzo and art gallery in Palermo, Sicily, Italy."
+    },
+    {
+      "id": "sicily-church-of-the-ges-q654981",
+      "name": "Church of the Gesù",
+      "built": 1636,
+      "yearDisplay": "1636",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 38.112925,
+      "lng": 13.361661,
+      "condition": "Church in Palermo, Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_the_Gesù,_Palermo",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Church of the Gesù, Palermo",
+      "location": "Sicily, Italian Islands",
+      "summary": "Church of the Gesù — Church in Palermo, Sicily, Italy."
+    },
+    {
+      "id": "sicily-elephant-fountain",
+      "name": "Elephant Fountain",
+      "built": 1736,
+      "yearDisplay": "1736",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 37.5025,
+      "lng": 15.08708,
+      "condition": "Symbolic monument of the city of Catania in Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elephant_Fountain",
+      "notability": 47,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Elephant Fountain — Symbolic monument of the city of Catania in Sicily, Italy."
+    },
+    {
+      "id": "sicily-cathedral-of-syracuse",
+      "name": "Cathedral of Syracuse",
+      "built": 1753,
+      "yearDisplay": "1753",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 37.059634,
+      "lng": 15.293221,
+      "condition": "Church building in Syracuse, Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_Syracuse",
+      "notability": 61,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Cathedral of Syracuse — Church building in Syracuse, Sicily, Italy."
+    },
+    {
+      "id": "sicily-basilica-della-collegiata",
+      "name": "Basilica della Collegiata",
+      "built": 1768,
+      "yearDisplay": "1768",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 37.504167,
+      "lng": 15.086389,
+      "condition": "Minor basilica in Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_della_Collegiata",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Basilica della Collegiata — Minor basilica in Sicily, Italy."
+    },
+    {
+      "id": "sicily-noto-cathedral",
+      "name": "Noto Cathedral",
+      "built": 1776,
+      "yearDisplay": "1776",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 36.89137,
+      "lng": 15.07081,
+      "condition": "Cathedral in Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Noto_Cathedral",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Noto Cathedral — Cathedral in Sicily, Italy."
+    },
+    {
+      "id": "sicily-admiral-s-bridge",
+      "name": "Admiral's bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 38.105,
+      "lng": 13.375,
+      "condition": "Bridge in Palermo, Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ponte_dell'Ammiraglio",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Ponte dell'Ammiraglio",
+      "location": "Sicily, Italian Islands",
+      "summary": "Admiral's bridge — Bridge in Palermo, Sicily, Italy."
+    },
+    {
+      "id": "sicily-aeolian-islands",
+      "name": "Aeolian Islands",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 38.496667,
+      "lng": 14.935833,
+      "location": "Sicily, Italian Islands",
+      "condition": "UNESCO World Heritage Site · Archipelago north of Sicily, Italy",
+      "summary": "Aeolian Islands — UNESCO World Heritage Site · Archipelago north of Sicily, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aeolian_Islands",
+      "notability": 136
+    },
+    {
+      "id": "sicily-arab-norman-palermo-and-the-cathedral-churches-of-cefal-and-",
+      "name": "Arab-Norman Palermo and the Cathedral Churches of Cefalú and Monreale",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 38.110833,
+      "lng": 13.353056,
+      "location": "Sicily, Italian Islands",
+      "condition": "World Heritage Site in Sicily, Italy",
+      "summary": "Arab-Norman Palermo and the Cathedral Churches of Cefalú and Monreale — World Heritage Site in Sicily, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arab-Norman_Palermo_and_the_Cathedral_Churches_of_Cefalù_and_Monreale",
+      "notability": 79
+    },
+    {
+      "id": "sicily-autodromo-di-pergusa",
+      "name": "Autodromo di Pergusa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 37.51444,
+      "lng": 14.30639,
+      "condition": "Motorsport venue in Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Autodromo_di_Pergusa",
+      "notability": 43,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Autodromo di Pergusa — Motorsport venue in Sicily, Italy."
+    },
+    {
+      "id": "sicily-catania-cathedral",
+      "name": "Catania Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 37.50246,
+      "lng": 15.08821,
+      "condition": "Roman Catholic cathedral in Catania, Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Catania_Cathedral",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Catania Cathedral — Roman Catholic cathedral in Catania, Sicily, Italy."
+    },
+    {
+      "id": "sicily-donnafugata-castle",
+      "name": "Donnafugata Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 36.882028,
+      "lng": 14.564056,
+      "condition": "Castle in Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Donnafugata_Castle",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Donnafugata Castle — Castle in Sicily, Italy."
+    },
+    {
+      "id": "sicily-greek-theatre-of-syracuse",
+      "name": "Greek Theatre of Syracuse",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.07611,
+      "lng": 15.275,
+      "condition": "Ancient Greek theatre in Siracusa, Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Greek_Theatre_of_Syracuse",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Greek Theatre of Syracuse — Ancient Greek theatre in Siracusa, Sicily, Italy."
+    },
+    {
+      "id": "sicily-heraclea-minoa",
+      "name": "Heraclea Minoa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.393953,
+      "lng": 13.280747,
+      "condition": "Ancient Greek city in Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Heraclea_Minoa",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Heraclea Minoa — Ancient Greek city in Sicily, Italy."
+    },
+    {
+      "id": "sicily-megara-hyblaea",
+      "name": "Megara Hyblaea",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": -483,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.203717,
+      "lng": 15.181777,
+      "condition": "City of ancient Sicily and Italian archaeological site in Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Megara_Hyblaea",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Megara Hyblaea — City of ancient Sicily and Italian archaeological site in Italy."
+    },
+    {
+      "id": "sicily-mozia",
+      "name": "Mozia",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.868333,
+      "lng": 12.468611,
+      "condition": "Ancient Phoenician and later Greek island city in Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Motya",
+      "notability": 65,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Motya",
+      "location": "Sicily, Italian Islands",
+      "summary": "Mozia — Ancient Phoenician and later Greek island city in Sicily, Italy."
+    },
+    {
+      "id": "sicily-naxos",
+      "name": "Naxos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.823989,
+      "lng": 15.273976,
+      "condition": "Human settlement in Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Naxos_(Sicily)",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Naxos — Human settlement in Sicily, Italy."
+    },
+    {
+      "id": "sicily-palazzo-dei-normanni",
+      "name": "Palazzo dei Normanni",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 38.111282,
+      "lng": 13.35341,
+      "condition": "Palace in Palermo, Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_dei_Normanni",
+      "notability": 66,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Palazzo dei Normanni — Palace in Palermo, Sicily, Italy."
+    },
+    {
+      "id": "sicily-quattro-canti",
+      "name": "Quattro Canti",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 38.11568,
+      "lng": 13.36149,
+      "condition": "Square in Palermo, Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Quattro_Canti",
+      "notability": 48,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Quattro Canti — Square in Palermo, Sicily, Italy."
+    },
+    {
+      "id": "sicily-roman-theatre-of-catania",
+      "name": "Roman Theatre of Catania",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.502778,
+      "lng": 15.083611,
+      "condition": "Ancient theater in Catania, Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Theatre_of_Catania",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Roman Theatre of Catania — Ancient theater in Catania, Sicily, Italy."
+    },
+    {
+      "id": "sicily-segesta",
+      "name": "Segesta",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 37.915905,
+      "lng": 12.863591,
+      "location": "Sicily, Italian Islands",
+      "condition": "Ancient city in Sicily",
+      "summary": "Segesta — Ancient city in Sicily.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Segesta",
+      "notability": 78
+    },
+    {
+      "id": "sicily-soluntum",
+      "name": "Soluntum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.093056,
+      "lng": 13.531389,
+      "condition": "Ancient city on the northern coast of Sicily in Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Soluntum",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Soluntum — Ancient city on the northern coast of Sicily in Italy."
+    },
+    {
+      "id": "sicily-temple-of-concordia",
+      "name": "Temple of Concordia",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.2897,
+      "lng": 13.5922,
+      "condition": "Ancient temple in Agrigento, Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Concordia,_Agrigento",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Temple of Concordia, Agrigento",
+      "location": "Sicily, Italian Islands",
+      "summary": "Temple of Concordia — Ancient temple in Agrigento, Sicily, Italy."
+    },
+    {
+      "id": "sicily-temple-of-the-olympian-zeus",
+      "name": "Temple of the Olympian Zeus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.2908,
+      "lng": 13.5844,
+      "condition": "Ancient temple in Agrigento, Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Olympian_Zeus,_Agrigento",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Temple of Olympian Zeus, Agrigento",
+      "location": "Sicily, Italian Islands",
+      "summary": "Temple of the Olympian Zeus — Ancient temple in Agrigento, Sicily, Italy."
+    },
+    {
+      "id": "sicily-valle-dei-templi",
+      "name": "Valle dei Templi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 37.289722,
+      "lng": 13.59,
+      "location": "Sicily, Italian Islands",
+      "condition": "UNESCO World Heritage Site · Archaeological site in Sicily, Italy",
+      "summary": "Valle dei Templi — UNESCO World Heritage Site · Archaeological site in Sicily, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Valle_dei_Templi",
+      "notability": 98
+    },
+    {
+      "id": "sicily-villa-romana-del-casale",
+      "name": "Villa Romana del Casale",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 37.364723,
+      "lng": 14.334553,
+      "location": "Sicily, Italian Islands",
+      "condition": "UNESCO World Heritage Site · Building in Piazza Armerina, Sicily, Italy",
+      "summary": "Villa Romana del Casale — UNESCO World Heritage Site · Building in Piazza Armerina, Sicily, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Villa_Romana_del_Casale",
+      "notability": 108
+    },
+    {
+      "id": "sicily-source-of-arethusa",
+      "name": "source of Arethusa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 37.0573,
+      "lng": 15.2929,
+      "condition": "Source and spring of Syracuse in Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fountain_of_Arethusa",
+      "notability": 52,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Fountain of Arethusa",
+      "location": "Sicily, Italian Islands",
+      "summary": "source of Arethusa — Source and spring of Syracuse in Sicily, Italy."
+    },
+    {
+      "id": "sicily-regional-archaeological-museum-antonino-salinas",
+      "name": "Regional Archaeological Museum Antonino Salinas",
+      "built": 1866,
+      "yearDisplay": "1866",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 38.12095,
+      "lng": 13.360072,
+      "condition": "Archaeological Museum in Palermo, Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Antonino_Salinas_Regional_Archaeological_Museum",
+      "notability": 45,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Antonino Salinas Regional Archaeological Museum",
+      "location": "Sicily, Italian Islands",
+      "summary": "Regional Archaeological Museum Antonino Salinas — Archaeological Museum in Palermo, Sicily, Italy."
+    },
+    {
+      "id": "sicily-teatro-politeama",
+      "name": "Teatro Politeama",
+      "built": 1874,
+      "yearDisplay": "1874",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 38.125,
+      "lng": 13.356667,
+      "condition": "Theatre in Palermo, Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teatro_Politeama,_Palermo",
+      "notability": 49,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Teatro Politeama, Palermo",
+      "location": "Sicily, Italian Islands",
+      "summary": "Teatro Politeama — Theatre in Palermo, Sicily, Italy."
+    },
+    {
+      "id": "sicily-museo-archeologico-regionale-paolo-orsi",
+      "name": "Museo archeologico regionale Paolo Orsi",
+      "built": 1878,
+      "yearDisplay": "1878",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 37.076389,
+      "lng": 15.286389,
+      "condition": "Museum in Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museo_archeologico_regionale_Paolo_Orsi",
+      "notability": 45,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Museo archeologico regionale Paolo Orsi — Museum in Sicily, Italy."
+    },
+    {
+      "id": "sicily-teatro-massimo-vittorio-emanuele",
+      "name": "Teatro Massimo Vittorio Emanuele",
+      "built": 1897,
+      "yearDisplay": "1897",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 38.120278,
+      "lng": 13.357222,
+      "condition": "Opera house in Palermo, Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teatro_Massimo",
+      "notability": 68,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Teatro Massimo Vittorio Emanuele — Opera house in Palermo, Sicily, Italy."
+    },
+    {
+      "id": "sicily-abbey-of-thelema",
+      "name": "Abbey of Thelema",
+      "built": 1920,
+      "yearDisplay": "1920",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 38.031618,
+      "lng": 14.027142,
+      "condition": "Building in Cefalù, Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abbey_of_Thelema",
+      "notability": 43,
+      "themes": [],
+      "location": "Sicily, Italian Islands",
+      "summary": "Abbey of Thelema — Building in Cefalù, Sicily, Italy."
+    },
+    {
+      "id": "sicily-stadio-renzo-barbera",
+      "name": "Stadio Renzo Barbera",
+      "built": 1932,
+      "yearDisplay": "1932",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 38.152767,
+      "lng": 13.342275,
+      "location": "Sicily, Italian Islands",
+      "condition": "Football stadium in Palermo, Sicily, Italy",
+      "summary": "Stadio Renzo Barbera — Football stadium in Palermo, Sicily, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Renzo_Barbera",
+      "notability": 77
+    },
+    {
+      "id": "sicily-stadio-angelo-massimino",
+      "name": "Stadio Angelo Massimino",
+      "built": 1937,
+      "yearDisplay": "1937",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 37.515833,
+      "lng": 15.071389,
+      "condition": "Multi-use stadium in Catania, Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Angelo_Massimino",
+      "notability": 53,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Stadio Angelo Massimino — Multi-use stadium in Catania, Sicily, Italy."
+    },
+    {
+      "id": "sicily-ear-of-dionysius",
+      "name": "Ear of Dionysius",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.076236,
+      "lng": 15.27625,
+      "condition": "Limestone cave and former quarry in Syracuse, Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ear_of_Dionysius",
+      "notability": 53,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Ear of Dionysius — Limestone cave and former quarry in Syracuse, Sicily, Italy."
+    },
+    {
+      "id": "sicily-mount-etna",
+      "name": "Mount Etna",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 37.750835,
+      "lng": 14.99322,
+      "location": "Sicily, Italian Islands",
+      "condition": "Active stratovolcano on the east coast of Sicily, Italy",
+      "summary": "Mount Etna — Active stratovolcano on the east coast of Sicily, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Etna",
+      "notability": 169
+    },
+    {
+      "id": "sicily-mount-pellegrino",
+      "name": "Mount Pellegrino",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.17,
+      "lng": 13.351389,
+      "condition": "Hill near Palermo (Italy)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Pellegrino",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Mount Pellegrino — Hill near Palermo (Italy)."
+    },
+    {
+      "id": "sicily-scala-dei-turchi",
+      "name": "Scala dei Turchi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.28993,
+      "lng": 13.47268,
+      "condition": "Rocky cliff on the coast of Realmonte, southern Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Scala_dei_Turchi",
+      "notability": 51,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Scala dei Turchi — Rocky cliff on the coast of Realmonte, southern Sicily, Italy."
+    },
+    {
+      "id": "sicily-vulcano",
+      "name": "Vulcano",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 38.4042,
+      "lng": 14.9658,
+      "location": "Sicily, Italian Islands",
+      "condition": "Small volcanic island north of Sicily",
+      "summary": "Vulcano — Small volcanic island north of Sicily.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vulcano",
+      "notability": 93
+    },
+    {
+      "id": "sicily-stadio-san-filippo",
+      "name": "Stadio San Filippo",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 38.161389,
+      "lng": 15.520833,
+      "condition": "Football stadium in Sicily, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_San_Filippo",
+      "notability": 45,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Sicily, Italian Islands",
+      "summary": "Stadio San Filippo — Football stadium in Sicily, Italy."
+    }
+  ]
+}

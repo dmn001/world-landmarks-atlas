@@ -1,0 +1,1035 @@
+{
+  "slug": "provence-alpes-cote-d-azur",
+  "name": "Provence-Alpes-Côte d'Azur",
+  "nation": "Southern France",
+  "tagline": "Southern France · 50 Notable Landmarks",
+  "bbox": [
+    4.2059,
+    42.9871,
+    7.6919,
+    45.1248
+  ],
+  "camera": {
+    "center": [
+      5.9489,
+      44.0781
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "provence-alpes-cote-d-azur-roman-theatre-of-orange",
+      "name": "Roman Theatre of Orange",
+      "built": -100,
+      "yearDisplay": "100 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 44.135754,
+      "lng": 4.808895,
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "condition": "Ancient Roman theatre in Orange, Provence-Alpes-Côte d'Azur, France",
+      "summary": "Roman Theatre of Orange — Ancient Roman theatre in Orange, Provence-Alpes-Côte d'Azur, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Theatre_of_Orange",
+      "notability": 77
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-triumphal-arch-of-orange",
+      "name": "Triumphal Arch of Orange",
+      "built": -100,
+      "yearDisplay": "100 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "ancient",
+      "lat": 44.142171,
+      "lng": 4.804807,
+      "condition": "UNESCO World Heritage Site commemorating veterans of Rome's Gallic Wars in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Triumphal_Arch_of_Orange",
+      "notability": 67,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Triumphal Arch of Orange — UNESCO World Heritage Site commemorating veterans of Rome's Gallic Wars in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-monastery-of-saint-paul-de-mausole",
+      "name": "Monastery of Saint-Paul-de-Mausole",
+      "built": 1100,
+      "yearDisplay": "1100",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 43.776668,
+      "lng": 4.835159,
+      "condition": "Monastery located in Bouches-du-Rhône, in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_Saint-Paul_de_Mausole",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Monastery of Saint-Paul-de-Mausole — Monastery located in Bouches-du-Rhône, in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-church-of-st-trophime-arles",
+      "name": "Church of St. Trophime, Arles",
+      "built": 1101,
+      "yearDisplay": "1101",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 43.676667,
+      "lng": 4.628056,
+      "condition": "Former cathedral in Arles (Bouches-du-Rhône, France), today parish church",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St._Trophime,_Arles",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Church of St. Trophime, Arles — Former cathedral in Arles (Bouches-du-Rhône, France), today parish church."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-s-nanque-abbey",
+      "name": "Sénanque Abbey",
+      "built": 1148,
+      "yearDisplay": "1148",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 43.928333,
+      "lng": 5.186944,
+      "condition": "Abbey located in Vaucluse, in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sénanque_Abbey",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Sénanque Abbey — Abbey located in Vaucluse, in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-le-thoronet-abbey",
+      "name": "Le Thoronet Abbey",
+      "built": 1157,
+      "yearDisplay": "1157",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 43.460278,
+      "lng": 6.263889,
+      "condition": "Abbey located in Var, in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thoronet_Abbey",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Le Thoronet Abbey — Abbey located in Var, in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-ch-teau-de-la-napoule",
+      "name": "Château de la Napoule",
+      "built": 1358,
+      "yearDisplay": "1358",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 43.523333,
+      "lng": 6.943056,
+      "condition": "Museum in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_la_Napoule",
+      "notability": 44,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Château de la Napoule — Museum in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-avignon-cathedral",
+      "name": "Avignon Cathedral",
+      "built": 1425,
+      "yearDisplay": "1425",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 43.951667,
+      "lng": 4.8075,
+      "condition": "Cathedral in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Avignon_Cathedral",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Avignon Cathedral — Cathedral in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-ch-teau-d-if",
+      "name": "Château d'If",
+      "built": 1527,
+      "yearDisplay": "1527",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 43.279861,
+      "lng": 5.325139,
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "condition": "Fortification near Marseille, Provence-Alpes-Côte d'Azur, France",
+      "summary": "Château d'If — Fortification near Marseille, Provence-Alpes-Côte d'Azur, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_d'If",
+      "notability": 89
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-nice-cathedral",
+      "name": "Nice Cathedral",
+      "built": 1650,
+      "yearDisplay": "1650",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 43.697222,
+      "lng": 7.275833,
+      "condition": "Cathedral located in Alpes-Maritimes, in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nice_Cathedral",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Nice Cathedral — Cathedral located in Alpes-Maritimes, in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-fort-saint-jean",
+      "name": "Fort Saint-Jean",
+      "built": 1660,
+      "yearDisplay": "1660",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 43.29472,
+      "lng": 5.3625,
+      "condition": "French fortification from 1660 in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Saint-Jean_(Marseille)",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Fort Saint-Jean — French fortification from 1660 in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-marseille-observatory",
+      "name": "Marseille Observatory",
+      "built": 1702,
+      "yearDisplay": "1702",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "renaissance",
+      "lat": 43.305449,
+      "lng": 5.394606,
+      "condition": "Astronomical observatory located in Marseille, Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Marseille_Observatory",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Marseille Observatory — Astronomical observatory located in Marseille, Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-promenade-des-anglais",
+      "name": "Promenade des Anglais",
+      "built": 1820,
+      "yearDisplay": "1820",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.691111,
+      "lng": 7.2475,
+      "condition": "Beach boulevard in Nice, Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Promenade_des_Anglais",
+      "notability": 63,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Promenade des Anglais — Beach boulevard in Nice, Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-abbey-of-st-victor",
+      "name": "Abbey of St. Victor",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.290278,
+      "lng": 5.365556,
+      "condition": "Abbey located in Bouches-du-Rhône, Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abbey_of_St_Victor,_Marseille",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Abbey of St Victor, Marseille",
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Abbey of St. Victor — Abbey located in Bouches-du-Rhône, Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-arles-roman-and-romanesque-monuments",
+      "name": "Arles, Roman and Romanesque Monuments",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 43.677639,
+      "lng": 4.630694,
+      "condition": "UNESCO World Heritage Site in Arles, Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arles,_Roman_and_Romanesque_Monuments",
+      "notability": 69,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Arles, Roman and Romanesque Monuments — UNESCO World Heritage Site in Arles, Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-barbegal-aqueduct-and-mills",
+      "name": "Barbegal aqueduct and mills",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 43.7025,
+      "lng": 4.721389,
+      "condition": "Archaeological site in Fontvieille (France)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Barbegal_aqueduct_and_mills",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Barbegal aqueduct and mills — Archaeological site in Fontvieille (France)."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-cathedral-of-the-holy-saviour",
+      "name": "Cathedral of the Holy Saviour",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.531944,
+      "lng": 5.447222,
+      "condition": "Cathedral in Aix-en-Provence, Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aix_Cathedral",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Aix Cathedral",
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Cathedral of the Holy Saviour — Cathedral in Aix-en-Provence, Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-ch-teau-of-vauvenargues",
+      "name": "Château of Vauvenargues",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 43.553889,
+      "lng": 5.603889,
+      "condition": "French castle in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_of_Vauvenargues",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Château of Vauvenargues — French castle in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-cosquer-cave",
+      "name": "Cosquer Cave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 43.202778,
+      "lng": 5.449167,
+      "condition": "Cave in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cosquer_Cave",
+      "notability": 68,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Cosquer Cave — Cave in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-fort-de-br-gan-on",
+      "name": "Fort de Brégançon",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 43.0928,
+      "lng": 6.3221,
+      "condition": "Island fortress in the French Riviera, presidential retreat in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_de_Brégançon",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Fort de Brégançon — Island fortress in the French Riviera, presidential retreat in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-gallo-roman-theatre-at-arles",
+      "name": "Gallo-Roman theatre at Arles",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 43.676389,
+      "lng": 4.629722,
+      "condition": "Gallo-Roman theatre in Arles, Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Theatre_of_Arles",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Roman Theatre of Arles",
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Gallo-Roman theatre at Arles — Gallo-Roman theatre in Arles, Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-glanum",
+      "name": "Glanum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": 260,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 43.773889,
+      "lng": 4.8325,
+      "condition": "Archaeological site in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glanum",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Glanum — Archaeological site in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-hotel-negresco",
+      "name": "Hotel Negresco",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.69449,
+      "lng": 7.25838,
+      "condition": "Hotel in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hotel_Negresco",
+      "notability": 58,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Hotel Negresco — Hotel in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-nice-observatory",
+      "name": "Nice Observatory",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 43.72744,
+      "lng": 7.29907,
+      "condition": "Observatory in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nice_Observatory",
+      "notability": 63,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Nice Observatory — Observatory in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-palais-des-papes",
+      "name": "Palais des Papes",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 43.9508,
+      "lng": 4.8075,
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "condition": "Palace and museum in Avignon, Provence-Alpes-Côte d'Azur, France",
+      "summary": "Palais des Papes — Palace and museum in Avignon, Provence-Alpes-Côte d'Azur, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palais_des_Papes",
+      "notability": 90
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-palais-du-pharo",
+      "name": "Palais du Pharo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.29417,
+      "lng": 5.35806,
+      "condition": "Palace in Marseille, Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palais_du_Pharo",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Palais du Pharo — Palace in Marseille, Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-prince-s-palace-of-monaco",
+      "name": "Prince's Palace of Monaco",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.731417,
+      "lng": 7.420275,
+      "condition": "Official residence of the Sovereign of Monaco in Provence-Alpes-Côte d'Azur",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Prince's_Palace_of_Monaco",
+      "notability": 69,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Prince's Palace of Monaco — Official residence of the Sovereign of Monaco in Provence-Alpes-Côte d'Azur."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-the-alyscamps",
+      "name": "The Alyscamps",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 43.671389,
+      "lng": 4.636944,
+      "condition": "Gallo-Roman necropolis in Arles (Bouches-du-Rhône, France)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alyscamps",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "The Alyscamps — Gallo-Roman necropolis in Arles (Bouches-du-Rhône, France)."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-villa-e-1027",
+      "name": "Villa E-1027",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.759875,
+      "lng": 7.463186,
+      "condition": "Villa in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/E-1027",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Villa E-1027 — Villa in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-marseille-cathedral",
+      "name": "Marseille Cathedral",
+      "built": 1852,
+      "yearDisplay": "1852",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.299804,
+      "lng": 5.364925,
+      "condition": "Cathedral located in Bouches-du-Rhône, in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Marseille_Cathedral",
+      "notability": 66,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Marseille Cathedral — Cathedral located in Bouches-du-Rhône, in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-notre-dame-de-la-garde",
+      "name": "Notre-Dame de la Garde",
+      "built": 1853,
+      "yearDisplay": "1853",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 43.28395,
+      "lng": 5.371232,
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "condition": "Basilica located in Bouches-du-Rhône, in Provence-Alpes-Côte d'Azur, France",
+      "summary": "Notre-Dame de la Garde — Basilica located in Bouches-du-Rhône, in Provence-Alpes-Côte d'Azur, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Notre-Dame_de_la_Garde",
+      "notability": 73
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-russian-orthodox-cathedral-nice",
+      "name": "Russian Orthodox Cathedral, Nice",
+      "built": 1903,
+      "yearDisplay": "1903",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.703889,
+      "lng": 7.253889,
+      "condition": "Cathedral located in Alpes-Maritimes, in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Russian_Orthodox_Cathedral,_Nice",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Russian Orthodox Cathedral, Nice — Cathedral located in Alpes-Maritimes, in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-carlton-cannes",
+      "name": "Carlton Cannes",
+      "built": 1911,
+      "yearDisplay": "1911",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.549444,
+      "lng": 7.027222,
+      "condition": "Hotel in Cannes, Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Carlton_Cannes_Hotel",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Carlton Cannes Hotel",
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Carlton Cannes — Hotel in Cannes, Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-villa-ephrussi-de-rothschild",
+      "name": "Villa Ephrussi de Rothschild",
+      "built": 1912,
+      "yearDisplay": "1912",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.696667,
+      "lng": 7.328472,
+      "condition": "Museum in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Villa_Ephrussi_de_Rothschild",
+      "notability": 53,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Villa Ephrussi de Rothschild — Museum in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-stade-v-lodrome",
+      "name": "Stade Vélodrome",
+      "built": 1935,
+      "yearDisplay": "1935",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 43.269241,
+      "lng": 5.394907,
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "condition": "Football stadium in Marseille, Provence-Alpes-Côte d'Azur, France",
+      "summary": "Stade Vélodrome — Football stadium in Marseille, Provence-Alpes-Côte d'Azur, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Vélodrome",
+      "notability": 93
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-haute-provence-observatory",
+      "name": "Haute-Provence Observatory",
+      "built": 1937,
+      "yearDisplay": "1937",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 43.930833,
+      "lng": 5.713333,
+      "condition": "French astronomical observatory in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Haute-Provence_Observatory",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Haute-Provence Observatory — French astronomical observatory in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-chapelle-du-rosaire-de-vence",
+      "name": "Chapelle du Rosaire de Vence",
+      "built": 1949,
+      "yearDisplay": "1949",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 43.7275,
+      "lng": 7.112778,
+      "condition": "Chapel in Vence, France, designed by Henri Matisse",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chapelle_du_Rosaire_de_Vence",
+      "notability": 48,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Chapelle du Rosaire de Vence — Chapel in Vence, France, designed by Henri Matisse."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-mont-agel",
+      "name": "Mont Agel",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.775278,
+      "lng": 7.426389,
+      "condition": "Mountain in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mont_Agel",
+      "notability": 56,
+      "themes": [
+        "nature"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Mont Agel — Mountain in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-mont-ventoux",
+      "name": "Mont Ventoux",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 44.166667,
+      "lng": 5.283333,
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "condition": "Mountain of the Alps in southern France",
+      "summary": "Mont Ventoux — Mountain of the Alps in southern France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mont_Ventoux",
+      "notability": 83
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-lac-de-serre-pon-on",
+      "name": "Lac de Serre-Ponçon",
+      "built": 1959,
+      "yearDisplay": "1959",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.516667,
+      "lng": 6.35,
+      "condition": "Reservoir in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lac_de_Serre-Ponçon",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Lac de Serre-Ponçon — Reservoir in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-port-cros-national-park",
+      "name": "Port-Cros National Park",
+      "built": 1963,
+      "yearDisplay": "1963",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.004167,
+      "lng": 6.395278,
+      "condition": "National park of France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Port-Cros_National_Park",
+      "notability": 58,
+      "themes": [
+        "nature"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Port-Cros National Park — National park of France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-fondation-maeght",
+      "name": "Fondation Maeght",
+      "built": 1964,
+      "yearDisplay": "1964",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.70059,
+      "lng": 7.115085,
+      "condition": "Art museum in France with sculpture garden by Joan Miró",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fondation_Maeght",
+      "notability": 45,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Fondation Maeght — Art museum in France with sculpture garden by Joan Miró."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-circuit-paul-ricard",
+      "name": "Circuit Paul Ricard",
+      "built": 1969,
+      "yearDisplay": "1969",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 43.25366,
+      "lng": 5.79244,
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "condition": "French race track in Provence-Alpes-Côte d'Azur",
+      "summary": "Circuit Paul Ricard — French race track in Provence-Alpes-Côte d'Azur.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_Paul_Ricard",
+      "notability": 76
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-crins-national-park",
+      "name": "Écrins National Park",
+      "built": 1973,
+      "yearDisplay": "1973",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.855833,
+      "lng": 6.263611,
+      "condition": "National park of France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Écrins_National_Park",
+      "notability": 62,
+      "themes": [
+        "nature"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Écrins National Park — National park of France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-mercantour-national-park",
+      "name": "Mercantour National Park",
+      "built": 1979,
+      "yearDisplay": "1979",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.166667,
+      "lng": 7.083333,
+      "condition": "National park of France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mercantour_National_Park",
+      "notability": 59,
+      "themes": [
+        "nature"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Mercantour National Park — National park of France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-stade-louis-ii",
+      "name": "Stade Louis II",
+      "built": 1981,
+      "yearDisplay": "1981",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 43.727778,
+      "lng": 7.415556,
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "condition": "Stadium in Fontvieille, Monaco, Provence-Alpes-Côte d'Azur",
+      "summary": "Stade Louis II — Stadium in Fontvieille, Monaco, Provence-Alpes-Côte d'Azur.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Louis_II",
+      "notability": 79
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-palais-des-festivals-et-des-congr-s",
+      "name": "Palais des Festivals et des Congrès",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.550864,
+      "lng": 7.0174,
+      "condition": "Building in Cannes, Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palais_des_Festivals_et_des_Congrès",
+      "notability": 46,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Palais des Festivals et des Congrès — Building in Cannes, Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-allianz-riviera",
+      "name": "Allianz Riviera",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 43.70513,
+      "lng": 7.19262,
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "condition": "Football stadium in Provence-Alpes-Côte d'Azur",
+      "summary": "Allianz Riviera — Football stadium in Provence-Alpes-Côte d'Azur.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Allianz_Riviera",
+      "notability": 77
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-calanques-national-park",
+      "name": "Calanques National Park",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.209444,
+      "lng": 5.449167,
+      "condition": "National park in Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Calanques_National_Park",
+      "notability": 55,
+      "themes": [
+        "nature"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Calanques National Park — National park in Provence-Alpes-Côte d'Azur, France."
+    },
+    {
+      "id": "provence-alpes-cote-d-azur-museum-of-european-and-mediterranean-civilisations",
+      "name": "Museum of European and Mediterranean Civilisations",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.296937,
+      "lng": 5.361139,
+      "condition": "National museum of ethnology in Marseille, Provence-Alpes-Côte d'Azur, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_of_European_and_Mediterranean_Civilisations",
+      "notability": 49,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Provence-Alpes-Côte d'Azur, Southern France",
+      "summary": "Museum of European and Mediterranean Civilisations — National museum of ethnology in Marseille, Provence-Alpes-Côte d'Azur, France."
+    }
+  ]
+}

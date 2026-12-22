@@ -1,0 +1,305 @@
+{
+  "slug": "rio-grande-do-sul",
+  "name": "Rio Grande do Sul",
+  "nation": "South Brazil",
+  "tagline": "South Brazil · 14 Notable Landmarks",
+  "bbox": [
+    -57.6117,
+    -33.7423,
+    -49.6997,
+    -27.072
+  ],
+  "camera": {
+    "center": [
+      -53.6557,
+      -30.4072
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "rio-grande-do-sul-arena-do-gr-mio",
+      "name": "Arena do Grêmio",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": -29.973444,
+      "lng": -51.194403,
+      "location": "Rio Grande do Sul, South Brazil",
+      "condition": "Multi-use stadium in Porto Alegre, Rio Grande do Sul",
+      "summary": "Arena do Grêmio — Multi-use stadium in Porto Alegre, Rio Grande do Sul.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_do_Grêmio",
+      "notability": 55
+    },
+    {
+      "id": "rio-grande-do-sul-est-dio-alfredo-jaconi",
+      "name": "Estádio Alfredo Jaconi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -29.162,
+      "lng": -51.176,
+      "condition": "Notable landmark in Rio Grande do Sul, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estádio_Alfredo_Jaconi",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Rio Grande do Sul, South Brazil",
+      "summary": "Estádio Alfredo Jaconi — Notable landmark in Rio Grande do Sul, Brazil."
+    },
+    {
+      "id": "rio-grande-do-sul-s-o-miguel-das-miss-es",
+      "name": "São Miguel das Missões",
+      "aliases": "Ruins of São Miguel das Missões",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": -28.549078,
+      "lng": -54.555889,
+      "location": "Rio Grande do Sul, South Brazil",
+      "condition": "Historic Jesuit mission in Rio Grande do Sul, Brazil",
+      "summary": "São Miguel das Missões — Historic Jesuit mission in Rio Grande do Sul, Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ruins_of_São_Miguel_das_Missões",
+      "notability": 56
+    },
+    {
+      "id": "rio-grande-do-sul-piratini-palace",
+      "name": "Piratini palace",
+      "built": 1921,
+      "yearDisplay": "1921",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": -30.033764,
+      "lng": -51.230728,
+      "condition": "Seat of the Executive Branch of the Brazilian state of Rio Grande do Sul in Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Piratini_Palace",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rio Grande do Sul, South Brazil",
+      "summary": "Piratini palace — Seat of the Executive Branch of the Brazilian state of Rio Grande do Sul in Brazil."
+    },
+    {
+      "id": "rio-grande-do-sul-caracol-falls",
+      "name": "Caracol Falls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -29.311186,
+      "lng": -50.854444,
+      "condition": "Waterfall in Canela, Rio Grande do Sul, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Caracol_Falls",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Rio Grande do Sul, South Brazil",
+      "summary": "Caracol Falls — Waterfall in Canela, Rio Grande do Sul, Brazil."
+    },
+    {
+      "id": "rio-grande-do-sul-gua-ba",
+      "name": "Guaíba",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -30.156111,
+      "lng": -51.276389,
+      "condition": "Water body in Rio Grande do Sul, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guaíba_(water_body)",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Rio Grande do Sul, South Brazil",
+      "summary": "Guaíba — Water body in Rio Grande do Sul, Brazil."
+    },
+    {
+      "id": "rio-grande-do-sul-lagoa-mirim",
+      "name": "Lagoa Mirim",
+      "aliases": "Lagoon Mirim",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -32.75,
+      "lng": -52.833333,
+      "location": "Rio Grande do Sul, South Brazil",
+      "condition": "Lake on the border of Brazil and Uruguay",
+      "summary": "Lagoa Mirim — Lake on the border of Brazil and Uruguay.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lagoon_Mirim",
+      "notability": 55
+    },
+    {
+      "id": "rio-grande-do-sul-lagoa-dos-patos",
+      "name": "Lagoa dos Patos",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -31.15,
+      "lng": -51.39,
+      "location": "Rio Grande do Sul, South Brazil",
+      "condition": "Lake in Rio Grande do Sul, Brazil",
+      "summary": "Lagoa dos Patos — Lake in Rio Grande do Sul, Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lagoa_dos_Patos",
+      "notability": 65
+    },
+    {
+      "id": "rio-grande-do-sul-pico-do-monte-negro",
+      "name": "Pico do Monte Negro",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -28.616667,
+      "lng": -49.8,
+      "condition": "Mountain in Rio Grande do Sul, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pico_do_Monte_Negro",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Rio Grande do Sul, South Brazil",
+      "summary": "Pico do Monte Negro — Mountain in Rio Grande do Sul, Brazil."
+    },
+    {
+      "id": "rio-grande-do-sul-praia-do-cassino",
+      "name": "Praia do Cassino",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -32.19167,
+      "lng": -52.15833,
+      "condition": "Longest uninterrupted beach in the world in Rio Grande do Sul, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Praia_do_Cassino",
+      "notability": 39,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Rio Grande do Sul, South Brazil",
+      "summary": "Praia do Cassino — Longest uninterrupted beach in the world in Rio Grande do Sul, Brazil."
+    },
+    {
+      "id": "rio-grande-do-sul-est-dio-ol-mpico-monumental",
+      "name": "Estádio Olímpico Monumental",
+      "built": 1954,
+      "yearDisplay": "1954",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -30.060497,
+      "lng": -51.213594,
+      "condition": "Football stadium in Porto Alegre, Rio Grande do Sul, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estádio_Olímpico_Monumental",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Rio Grande do Sul, South Brazil",
+      "summary": "Estádio Olímpico Monumental — Football stadium in Porto Alegre, Rio Grande do Sul, Brazil."
+    },
+    {
+      "id": "rio-grande-do-sul-est-dio-beira-rio",
+      "name": "Estádio Beira-Rio",
+      "built": 1969,
+      "yearDisplay": "1969",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -30.065614,
+      "lng": -51.236086,
+      "location": "Rio Grande do Sul, South Brazil",
+      "condition": "Football stadium in Porto Alegre, Rio Grande do Sul, Brazil",
+      "summary": "Estádio Beira-Rio — Football stadium in Porto Alegre, Rio Grande do Sul, Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estádio_Beira-Rio",
+      "notability": 80
+    },
+    {
+      "id": "rio-grande-do-sul-lagoa-do-peixe-national-park",
+      "name": "Lagoa do Peixe National Park",
+      "built": 1986,
+      "yearDisplay": "1986",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -31.249444,
+      "lng": -50.955833,
+      "condition": "Brazil national park",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lagoa_do_Peixe_National_Park",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Rio Grande do Sul, South Brazil",
+      "summary": "Lagoa do Peixe National Park — Brazil national park."
+    },
+    {
+      "id": "rio-grande-do-sul-christ-the-protector",
+      "name": "Christ the Protector",
+      "built": 2019,
+      "yearDisplay": "2019",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": -29.235277,
+      "lng": -51.912112,
+      "condition": "Statue of Jesus Christ currently being built in Encantado, Rio Grande do Sul, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Christ_the_Protector",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Rio Grande do Sul, South Brazil",
+      "summary": "Christ the Protector — Statue of Jesus Christ currently being built in Encantado, Rio Grande do Sul, Brazil."
+    }
+  ]
+}

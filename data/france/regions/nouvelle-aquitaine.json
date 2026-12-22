@@ -1,0 +1,1036 @@
+{
+  "slug": "nouvelle-aquitaine",
+  "name": "Nouvelle-Aquitaine",
+  "nation": "Western France",
+  "tagline": "Western France · 50 Notable Landmarks",
+  "bbox": [
+    -1.7972,
+    42.7726,
+    2.5977,
+    47.1606
+  ],
+  "camera": {
+    "center": [
+      0.4003,
+      44.9666
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "nouvelle-aquitaine-abbey-church-of-saint-savin-sur-gartempe",
+      "name": "Abbey Church of Saint-Savin-sur-Gartempe",
+      "built": 1001,
+      "yearDisplay": "1001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 46.56477,
+      "lng": 0.86597,
+      "location": "Nouvelle-Aquitaine, Western France",
+      "condition": "UNESCO World Heritage Site · Abbey located in Vienne, in Nouvelle-Aquitaine, France",
+      "summary": "Abbey Church of Saint-Savin-sur-Gartempe — UNESCO World Heritage Site · Abbey located in Vienne, in Nouvelle-Aquitaine, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abbey_Church_of_Saint-Savin-sur-Gartempe",
+      "notability": 85
+    },
+    {
+      "id": "nouvelle-aquitaine-bordeaux-cathedral",
+      "name": "Bordeaux Cathedral",
+      "built": 1001,
+      "yearDisplay": "1001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 44.837642,
+      "lng": -0.5778,
+      "condition": "Cathedral located in Bordeaux, Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bordeaux_Cathedral",
+      "notability": 63,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Bordeaux Cathedral — Cathedral located in Bordeaux, Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-glise-notre-dame-la-grande-poitiers",
+      "name": "Église Notre-Dame la Grande, Poitiers",
+      "built": 1001,
+      "yearDisplay": "1001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 46.583333,
+      "lng": 0.343889,
+      "condition": "Church located in Vienne, in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Notre-Dame_la_Grande,_Poitiers",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Church of Notre-Dame la Grande, Poitiers",
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Église Notre-Dame la Grande, Poitiers — Church located in Vienne, in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-angoul-me-cathedral",
+      "name": "Angoulême Cathedral",
+      "built": 1100,
+      "yearDisplay": "1100",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 45.648889,
+      "lng": 0.151667,
+      "condition": "Cathedral located in Charente, in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Angoulême_Cathedral",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Angoulême Cathedral — Cathedral located in Charente, in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-ch-teau-de-ch-lus-chabrol",
+      "name": "Château de Châlus-Chabrol",
+      "built": 1100,
+      "yearDisplay": "1100",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 45.657556,
+      "lng": 0.979303,
+      "condition": "Castle in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Châlus-Chabrol",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Château de Châlus-Chabrol — Castle in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-oloron-cathedral",
+      "name": "Oloron Cathedral",
+      "built": 1102,
+      "yearDisplay": "1102",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 43.187778,
+      "lng": -0.616111,
+      "condition": "Cathedral located in Pyrénées-Atlantiques, in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oloron_Cathedral",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Oloron Cathedral — Cathedral located in Pyrénées-Atlantiques, in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-ch-teau-de-beynac",
+      "name": "Château de Beynac",
+      "built": 1200,
+      "yearDisplay": "1200",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 44.84028,
+      "lng": 1.14528,
+      "condition": "Castle in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Beynac",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Château de Beynac — Castle in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-ch-teau-de-commarque",
+      "name": "Château de Commarque",
+      "built": 1200,
+      "yearDisplay": "1200",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 44.941667,
+      "lng": 1.101944,
+      "condition": "Castle in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Commarque",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Château de Commarque — Castle in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-ch-teau-de-la-br-de",
+      "name": "Château de la Brède",
+      "built": 1306,
+      "yearDisplay": "1306",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 44.679167,
+      "lng": -0.544167,
+      "condition": "Feudal castle in La Brède, Gironde, Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_la_Brède",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Château de la Brède — Feudal castle in La Brède, Gironde, Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-tour-pey-berland",
+      "name": "Tour Pey-Berland",
+      "built": 1440,
+      "yearDisplay": "1440",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "medieval",
+      "lat": 44.837619,
+      "lng": -0.576556,
+      "condition": "UNESCO World Heritage Site · Belltower of the Bordeaux cathedral in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tour_Pey-Berland",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Tour Pey-Berland — UNESCO World Heritage Site · Belltower of the Bordeaux cathedral in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-ch-teau-des-milandes",
+      "name": "Château des Milandes",
+      "built": 1489,
+      "yearDisplay": "1489",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 44.823611,
+      "lng": 1.113333,
+      "condition": "Castle in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_des_Milandes",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Château des Milandes — Castle in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-cordouan-lighthouse",
+      "name": "Cordouan Lighthouse",
+      "built": 1615,
+      "yearDisplay": "1615",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 45.58632,
+      "lng": -1.173325,
+      "location": "Nouvelle-Aquitaine, Western France",
+      "condition": "UNESCO World Heritage Site · Lighthouse in Gironde, Nouvelle-Aquitaine, France",
+      "summary": "Cordouan Lighthouse — UNESCO World Heritage Site · Lighthouse in Gironde, Nouvelle-Aquitaine, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cordouan_Lighthouse",
+      "notability": 86
+    },
+    {
+      "id": "nouvelle-aquitaine-grand-th-tre-de-bordeaux",
+      "name": "Grand Théâtre de Bordeaux",
+      "built": 1780,
+      "yearDisplay": "1780",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 44.8425,
+      "lng": -0.573611,
+      "condition": "Theater in Bordeaux (Gironde) in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Théâtre_de_Bordeaux",
+      "notability": 49,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Grand Théâtre de Bordeaux — Theater in Bordeaux (Gironde) in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-pont-de-pierre",
+      "name": "Pont de pierre",
+      "built": 1810,
+      "yearDisplay": "1810",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 44.838472,
+      "lng": -0.562778,
+      "condition": "Bridge in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pont_de_pierre_(Bordeaux)",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Pont de pierre — Bridge in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-abri-de-la-madeleine",
+      "name": "Abri de la Madeleine",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 44.966944,
+      "lng": 1.036389,
+      "condition": "Cave with prehistoric art in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abri_de_la_Madeleine",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Abri de la Madeleine — Cave with prehistoric art in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-agen-cathedral",
+      "name": "Agen Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 44.206667,
+      "lng": 0.619167,
+      "condition": "Cathedral located in Lot-et-Garonne, in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Agen_Cathedral",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Agen Cathedral — Cathedral located in Lot-et-Garonne, in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-basilica-of-st-michael-bordeaux",
+      "name": "Basilica of St. Michael, Bordeaux",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 44.8344,
+      "lng": -0.5649,
+      "condition": "Basilica located in Gironde, in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_St._Michael,_Bordeaux",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Basilica of St. Michael, Bordeaux — Basilica located in Gironde, in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-bayonne-cathedral",
+      "name": "Bayonne Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.490556,
+      "lng": -1.477222,
+      "condition": "Cathedral located in Pyrénées-Atlantiques, in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bayonne_Cathedral",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Bayonne Cathedral — Cathedral located in Pyrénées-Atlantiques, in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-canal-de-garonne",
+      "name": "Canal de Garonne",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 44.209204,
+      "lng": 0.621559,
+      "condition": "Canal in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Garonne_Canal",
+      "notability": 43,
+      "themes": [],
+      "aliases": "Garonne Canal",
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Canal de Garonne — Canal in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-ch-teau-de-castelnaud-la-chapelle",
+      "name": "Château de Castelnaud-la-Chapelle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 44.815833,
+      "lng": 1.148889,
+      "condition": "Museum in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Castelnaud-la-Chapelle",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Château de Castelnaud-la-Chapelle — Museum in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-ch-teau-de-f-nelon",
+      "name": "Château de Fénelon",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 44.84228,
+      "lng": 1.35033,
+      "condition": "Castle in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Fénelon",
+      "notability": 42,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Château de Fénelon — Castle in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-ch-teau-de-lusignan",
+      "name": "Château de Lusignan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 46.437222,
+      "lng": 0.127778,
+      "condition": "Former castle in Lusignan, Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Lusignan",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Château de Lusignan — Former castle in Lusignan, Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-ch-teau-de-montaigne",
+      "name": "Château de Montaigne",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 44.878333,
+      "lng": 0.03,
+      "condition": "Castle mansion in Dordogne, Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Montaigne",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Château de Montaigne — Castle mansion in Dordogne, Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-ch-teau-de-roquetaillade",
+      "name": "Château de Roquetaillade",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 44.492583,
+      "lng": -0.269817,
+      "condition": "Castle in Mazères, Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Roquetaillade",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Château de Roquetaillade — Castle in Mazères, Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-cro-magnon-rock-shelter",
+      "name": "Cro-Magnon rock shelter",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 44.940278,
+      "lng": 1.009722,
+      "condition": "Cave and archaeological site in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cro-Magnon_rock_shelter",
+      "notability": 62,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Cro-Magnon rock shelter — Cave and archaeological site in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-font-de-gaume-cave",
+      "name": "Font-de-Gaume cave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 44.934722,
+      "lng": 1.028889,
+      "condition": "Show cave with prehistoric art in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Font-de-Gaume",
+      "notability": 61,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Font-de-Gaume cave — Show cave with prehistoric art in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-fort-du-portalet",
+      "name": "Fort du Portalet",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 42.886389,
+      "lng": -0.562778,
+      "condition": "Fort in the French Pyrenees, Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_du_Portalet",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Fort du Portalet — Fort in the French Pyrenees, Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-gurs-internment-camp",
+      "name": "Gurs internment camp",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.264722,
+      "lng": -0.731667,
+      "condition": "Internment camp and prisoner of war camp in southwestern France (1939–1946)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gurs_internment_camp",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Gurs internment camp — Internment camp and prisoner of war camp in southwestern France (1939–1946)."
+    },
+    {
+      "id": "nouvelle-aquitaine-h-tel-du-palais-biarritz",
+      "name": "Hôtel du Palais Biarritz",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.486698,
+      "lng": -1.55639,
+      "condition": "Luxury hotel in Biarritz, Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hôtel_du_Palais",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Hôtel du Palais Biarritz — Luxury hotel in Biarritz, Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-la-ferrassie",
+      "name": "La Ferrassie",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 44.951806,
+      "lng": 0.938056,
+      "condition": "Cave in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Ferrassie",
+      "notability": 45,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "La Ferrassie — Cave in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-lascaux",
+      "name": "Lascaux",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 45.053766,
+      "lng": 1.170959,
+      "location": "Nouvelle-Aquitaine, Western France",
+      "condition": "Cave in southwestern France famous for its Paleolithic cave paintings",
+      "summary": "Lascaux — Cave in southwestern France famous for its Paleolithic cave paintings.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lascaux",
+      "notability": 119
+    },
+    {
+      "id": "nouvelle-aquitaine-les-combarelles",
+      "name": "Les Combarelles",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 44.943611,
+      "lng": 1.042222,
+      "condition": "Cave with prehistoric art in southwestern France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Les_Combarelles",
+      "notability": 51,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Les Combarelles — Cave with prehistoric art in southwestern France."
+    },
+    {
+      "id": "nouvelle-aquitaine-ligug-abbey",
+      "name": "Ligugé Abbey",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 46.517256,
+      "lng": 0.331069,
+      "condition": "Benedictine monastery in Ligugé, Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ligugé_Abbey",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Ligugé Abbey — Benedictine monastery in Ligugé, Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-palace-of-poitiers",
+      "name": "Palace of Poitiers",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 46.582778,
+      "lng": 0.3425,
+      "condition": "Merogvingian palace and seat of the Duchy of Aquitaine in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Poitiers",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Palace of Poitiers — Merogvingian palace and seat of the Duchy of Aquitaine in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-poitiers-cathedral",
+      "name": "Poitiers Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 46.5805,
+      "lng": 0.3493,
+      "condition": "Cathedral located in Vienne, in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Poitiers_Cathedral",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Poitiers Cathedral — Cathedral located in Vienne, in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-port-de-la-lune",
+      "name": "Port de la Lune",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 44.838889,
+      "lng": -0.572222,
+      "location": "Nouvelle-Aquitaine, Western France",
+      "condition": "UNESCO World Heritage Site · Port in Nouvelle-Aquitaine, France",
+      "summary": "Port de la Lune — UNESCO World Heritage Site · Port in Nouvelle-Aquitaine, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Port_de_la_Lune",
+      "notability": 77
+    },
+    {
+      "id": "nouvelle-aquitaine-prehistoric-sites-and-decorated-caves-of-the-v-z-re-valley",
+      "name": "Prehistoric Sites and Decorated Caves of the Vézère Valley",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 45.0575,
+      "lng": 1.17,
+      "location": "Nouvelle-Aquitaine, Western France",
+      "condition": "UNESCO World Heritage Site of prehistoric decorated caves in the Vézère Valley, Nouvelle-Aquitaine, France",
+      "summary": "Prehistoric Sites and Decorated Caves of the Vézère Valley — UNESCO World Heritage Site of prehistoric decorated caves in the Vézère Valley, Nouvelle-Aquitaine, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Prehistoric_Sites_and_Decorated_Caves_of_the_Vézère_Valley",
+      "notability": 78
+    },
+    {
+      "id": "nouvelle-aquitaine-p-rigueux-cathedral",
+      "name": "Périgueux Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 45.183611,
+      "lng": 0.722778,
+      "condition": "Cathedral located in Dordogne, in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Périgueux_Cathedral",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Périgueux Cathedral — Cathedral located in Dordogne, in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-rouffignac-cave",
+      "name": "Rouffignac Cave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 45.008806,
+      "lng": 0.987639,
+      "condition": "Cave with prehistoric art in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rouffignac_Cave",
+      "notability": 55,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Rouffignac Cave — Cave with prehistoric art in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-sarlat-cathedral",
+      "name": "Sarlat Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 44.888889,
+      "lng": 1.216944,
+      "condition": "Cathedral located in Dordogne, in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarlat_Cathedral",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Sarlat Cathedral — Cathedral located in Dordogne, in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-venus-of-laussel",
+      "name": "Venus of Laussel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 44.947222,
+      "lng": 1.106944,
+      "condition": "Upper Paleolithic limestone relief in Bordeaux, Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Venus_of_Laussel",
+      "notability": 53,
+      "themes": [],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Venus of Laussel — Upper Paleolithic limestone relief in Bordeaux, Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-way-of-saint-james-unesco-world-heritage-sites-in-france",
+      "name": "Way of Saint James UNESCO World Heritage Sites in France",
+      "aliases": "Routes of Santiago de Compostela in France",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 45.184056,
+      "lng": -0.722944,
+      "location": "Nouvelle-Aquitaine, Western France",
+      "condition": "UNESCO World Heritage Site in France. of the Way of St. James in France part of the World Heritage Site in Nouvelle-Aquitaine, France",
+      "summary": "Way of Saint James UNESCO World Heritage Sites in France — UNESCO World Heritage Site in France. of the Way of St. James in France part of the World Heritage Site in Nouvelle-Aquitaine, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Routes_of_Santiago_de_Compostela_in_France",
+      "notability": 70
+    },
+    {
+      "id": "nouvelle-aquitaine-synagogue",
+      "name": "Synagogue",
+      "built": 1882,
+      "yearDisplay": "1882",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 44.833611,
+      "lng": -0.573889,
+      "condition": "Synagogue in Bordeaux, Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Synagogue_of_Bordeaux",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Great Synagogue of Bordeaux",
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Synagogue — Synagogue in Bordeaux, Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-limoges-cathedral",
+      "name": "Limoges Cathedral",
+      "built": 1888,
+      "yearDisplay": "1888",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 45.828889,
+      "lng": 1.266667,
+      "condition": "Cathedral located in Haute-Vienne, in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Limoges_Cathedral",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Limoges Cathedral — Cathedral located in Haute-Vienne, in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-stade-chaban-delmas",
+      "name": "Stade Chaban-Delmas",
+      "built": 1931,
+      "yearDisplay": "1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 44.829167,
+      "lng": -0.598056,
+      "location": "Nouvelle-Aquitaine, Western France",
+      "condition": "Rugby union and association football stadium in Nouvelle-Aquitaine, France",
+      "summary": "Stade Chaban-Delmas — Rugby union and association football stadium in Nouvelle-Aquitaine, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Chaban-Delmas",
+      "notability": 74
+    },
+    {
+      "id": "nouvelle-aquitaine-larrun",
+      "name": "Larrun",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.309167,
+      "lng": -1.635556,
+      "condition": "Mountain in Navarre / France border",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Larrun",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Larrun — Mountain in Navarre / France border."
+    },
+    {
+      "id": "nouvelle-aquitaine-pic-du-midi-d-ossau",
+      "name": "Pic du Midi d'Ossau",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.843056,
+      "lng": -0.438056,
+      "condition": "Mountain in the French Pyrenees, Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pic_du_Midi_d'Ossau",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Pic du Midi d'Ossau — Mountain in the French Pyrenees, Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-futuroscope",
+      "name": "Futuroscope",
+      "built": 1987,
+      "yearDisplay": "1987",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 46.669167,
+      "lng": 0.368889,
+      "condition": "French amusement park in Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Futuroscope",
+      "notability": 51,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Futuroscope — French amusement park in Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-dune-of-pilat",
+      "name": "Dune of Pilat",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.59,
+      "lng": -1.211667,
+      "condition": "Tallest sand dune in Europe, Nouvelle-Aquitaine, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dune_of_Pilat",
+      "notability": 70,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nouvelle-Aquitaine, Western France",
+      "summary": "Dune of Pilat — Tallest sand dune in Europe, Nouvelle-Aquitaine, France."
+    },
+    {
+      "id": "nouvelle-aquitaine-stade-atlantique",
+      "name": "Stade Atlantique",
+      "built": 2015,
+      "yearDisplay": "2015",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 44.89735,
+      "lng": -0.56128,
+      "location": "Nouvelle-Aquitaine, Western France",
+      "condition": "Football stadium in Nouvelle-Aquitaine",
+      "summary": "Stade Atlantique — Football stadium in Nouvelle-Aquitaine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Atlantique",
+      "notability": 80
+    }
+  ]
+}

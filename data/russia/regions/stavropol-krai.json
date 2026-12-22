@@ -1,0 +1,142 @@
+{
+  "slug": "stavropol-krai",
+  "name": "Stavropol Krai",
+  "nation": "North Caucasus",
+  "tagline": "North Caucasus · 6 Notable Landmarks",
+  "bbox": [
+    40.8408,
+    43.6521,
+    45.7173,
+    46.2414
+  ],
+  "camera": {
+    "center": [
+      43.279,
+      44.9467
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "stavropol-krai-kuma-manych-canal",
+      "name": "Kuma–Manych Canal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 44.816667,
+      "lng": 44.783333,
+      "condition": "Canal in Stavropol Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kuma–Manych_Canal",
+      "notability": 38,
+      "themes": [],
+      "location": "Stavropol Krai, North Caucasus",
+      "summary": "Kuma–Manych Canal — Canal in Stavropol Krai, Russia."
+    },
+    {
+      "id": "stavropol-krai-majar",
+      "name": "Majar",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": 1395,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 44.783333,
+      "lng": 44.15,
+      "condition": "Human settlement in Stavropol Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Majar_(Golden_Horde)",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Stavropol Krai, North Caucasus",
+      "summary": "Majar — Human settlement in Stavropol Krai, Russia."
+    },
+    {
+      "id": "stavropol-krai-beshtau",
+      "name": "Beshtau",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.098056,
+      "lng": 43.022222,
+      "condition": "Mountain in Stavropol Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beshtau",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Stavropol Krai, North Caucasus",
+      "summary": "Beshtau — Mountain in Stavropol Krai, Russia."
+    },
+    {
+      "id": "stavropol-krai-lake-tambukan",
+      "name": "Lake Tambukan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.964167,
+      "lng": 43.158333,
+      "condition": "Lake in Stavropol Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Tambukan",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Stavropol Krai, North Caucasus",
+      "summary": "Lake Tambukan — Lake in Stavropol Krai, Russia."
+    },
+    {
+      "id": "stavropol-krai-mashuk",
+      "name": "Mashuk",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.050278,
+      "lng": 43.088333,
+      "condition": "Mountain in the northeastern part of the city of Pyatigorsk in the North Caucasus, Stavropol Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mashuk",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Stavropol Krai, North Caucasus",
+      "summary": "Mashuk — Mountain in the northeastern part of the city of Pyatigorsk in the North Caucasus, Stavropol Krai, Russia."
+    },
+    {
+      "id": "stavropol-krai-kislovodsk-national-park",
+      "name": "Kislovodsk National Park",
+      "built": 2016,
+      "yearDisplay": "2016",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.895495,
+      "lng": 42.726307,
+      "condition": "National park of Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kislovodsk_National_Park",
+      "notability": 37,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "location": "Stavropol Krai, North Caucasus",
+      "summary": "Kislovodsk National Park — National park of Russia."
+    }
+  ]
+}

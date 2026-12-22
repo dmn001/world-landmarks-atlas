@@ -1,0 +1,86 @@
+{
+  "slug": "adiyaman",
+  "name": "Adıyaman",
+  "nation": "Southeastern Anatolia",
+  "tagline": "Southeastern Anatolia · 3 Notable Landmarks",
+  "bbox": [
+    37.4217,
+    37.4119,
+    39.2563,
+    38.2284
+  ],
+  "camera": {
+    "center": [
+      38.339,
+      37.8201
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "adiyaman-karaku",
+      "name": "Karakuş",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.869389,
+      "lng": 38.588,
+      "condition": "Funerary monument in Adıyaman, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karakuş_Tumulus",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Karakuş Tumulus",
+      "location": "Adıyaman, Southeastern Anatolia",
+      "summary": "Karakuş — Funerary monument in Adıyaman, Turkey."
+    },
+    {
+      "id": "adiyaman-mount-nemrut",
+      "name": "Mount Nemrut",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "era": "industrial",
+      "lat": 37.980739,
+      "lng": 38.740831,
+      "location": "Adıyaman, Southeastern Anatolia",
+      "condition": "Mountain and UNESCO World Heritage Site in Adıyaman, Turkey",
+      "summary": "Mount Nemrut — Mountain and UNESCO World Heritage Site in Adıyaman, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Nemrut",
+      "notability": 123
+    },
+    {
+      "id": "adiyaman-samosata",
+      "name": "Samosata",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.57955,
+      "lng": 38.481317,
+      "condition": "Ancient city of Commagene, in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Samosata",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "location": "Adıyaman, Southeastern Anatolia",
+      "summary": "Samosata — Ancient city of Commagene, in modern-day Turkey."
+    }
+  ]
+}

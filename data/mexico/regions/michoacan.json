@@ -1,0 +1,226 @@
+{
+  "slug": "michoacan",
+  "name": "Michoacán",
+  "nation": "Central Mexico",
+  "tagline": "Central Mexico · 10 Notable Landmarks",
+  "bbox": [
+    -103.742,
+    17.916,
+    -100.1228,
+    20.4031
+  ],
+  "camera": {
+    "center": [
+      -101.9324,
+      19.1595
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "michoacan-morelia-cathedral",
+      "name": "Morelia Cathedral",
+      "built": 1660,
+      "yearDisplay": "1660",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 19.702389,
+      "lng": -101.192389,
+      "condition": "Church in Morelia, Michoacán, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Morelia_Cathedral",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Michoacán, Central Mexico",
+      "summary": "Morelia Cathedral — Church in Morelia, Michoacán, Mexico."
+    },
+    {
+      "id": "michoacan-cathedral-of-our-lady-of-guadalupe-q616513",
+      "name": "Cathedral of Our Lady of Guadalupe",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 19.983647,
+      "lng": -102.280819,
+      "condition": "Cathedral in Michoacán, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Diocesan_Sanctuary_of_Our_Lady_of_Guadalupe",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Diocesan Sanctuary of Our Lady of Guadalupe",
+      "location": "Michoacán, Central Mexico",
+      "summary": "Cathedral of Our Lady of Guadalupe — Cathedral in Michoacán, Mexico."
+    },
+    {
+      "id": "michoacan-tzintzuntzan",
+      "name": "Tzintzuntzan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 19.6236,
+      "lng": -101.574,
+      "condition": "Archaeological site on the edge of Lake Pátzcuaro, Michoacán, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tzintzuntzan_(Mesoamerican_site)",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Michoacán, Central Mexico",
+      "summary": "Tzintzuntzan — Archaeological site on the edge of Lake Pátzcuaro, Michoacán, Mexico."
+    },
+    {
+      "id": "michoacan-par-cutin",
+      "name": "Parícutin",
+      "built": 1943,
+      "yearDisplay": "1943",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "industrial",
+      "lat": 19.493,
+      "lng": -102.251,
+      "location": "Michoacán, Central Mexico",
+      "condition": "Dormant scoria-cone volcano in Michoacán, Mexico",
+      "summary": "Parícutin — Dormant scoria-cone volcano in Michoacán, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Parícutin",
+      "notability": 97
+    },
+    {
+      "id": "michoacan-el-jorullo",
+      "name": "El Jorullo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 18.972,
+      "lng": -101.718,
+      "condition": "Mountain in Michoacán, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Jorullo",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Michoacán, Central Mexico",
+      "summary": "El Jorullo — Mountain in Michoacán, Mexico."
+    },
+    {
+      "id": "michoacan-lake-cuitzeo",
+      "name": "Lake Cuitzeo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 19.933333,
+      "lng": -101.083333,
+      "condition": "Lake in Michoacán State, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Cuitzeo",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Michoacán, Central Mexico",
+      "summary": "Lake Cuitzeo — Lake in Michoacán State, Mexico."
+    },
+    {
+      "id": "michoacan-lake-p-tzcuaro",
+      "name": "Lake Pátzcuaro",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 19.615,
+      "lng": -101.65,
+      "condition": "Lake in Michoacán, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Pátzcuaro",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "location": "Michoacán, Central Mexico",
+      "summary": "Lake Pátzcuaro — Lake in Michoacán, Mexico."
+    },
+    {
+      "id": "michoacan-pico-de-tanc-taro",
+      "name": "Pico de Tancítaro",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 19.416333,
+      "lng": -102.3195,
+      "condition": "Mountain in Michoacán, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pico_de_Tancítaro",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Michoacán, Central Mexico",
+      "summary": "Pico de Tancítaro — Mountain in Michoacán, Mexico."
+    },
+    {
+      "id": "michoacan-morelos-stadium",
+      "name": "Morelos Stadium",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 19.718742,
+      "lng": -101.233622,
+      "condition": "Football (soccer) stadium in Morelia, Michoacán, Mexico, home venue for Monarcas Morelia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Morelos",
+      "notability": 39,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Estadio Morelos",
+      "location": "Michoacán, Central Mexico",
+      "summary": "Morelos Stadium — Football (soccer) stadium in Morelia, Michoacán, Mexico, home venue for Monarcas Morelia."
+    },
+    {
+      "id": "michoacan-monarch-butterfly-biosphere-reserve",
+      "name": "Monarch Butterfly Biosphere Reserve",
+      "built": 2000,
+      "yearDisplay": "2000",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 19.606389,
+      "lng": -100.241667,
+      "location": "Michoacán, Central Mexico",
+      "condition": "UNESCO World Heritage Site · Biosphere reserve in Michoacán and the State of Mexico, Mexico",
+      "summary": "Monarch Butterfly Biosphere Reserve — UNESCO World Heritage Site · Biosphere reserve in Michoacán and the State of Mexico, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monarch_Butterfly_Biosphere_Reserve",
+      "notability": 90
+    }
+  ]
+}

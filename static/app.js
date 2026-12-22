@@ -4,8 +4,33 @@
   // Keep in sync with the phone media query in style.css
   const MOBILE_QUERY = window.matchMedia("(max-width: 900px), (max-height: 500px)");
   const HOVER_QUERY = window.matchMedia("(hover: hover)");
-  // The single-country atlases, and the world-atlas country each one covers
-  const HOME_COUNTRY = { us: "united-states-of-america", uk: "united-kingdom" };
+  // Countries shown by state or province: their atlas and name. Keep in sync with src/index.ts
+  const SPLIT_COUNTRIES = {
+    australia: "Australia",
+    brazil: "Brazil",
+    canada: "Canada",
+    china: "China",
+    france: "France",
+    germany: "Germany",
+    india: "India",
+    indonesia: "Indonesia",
+    iran: "Iran",
+    italy: "Italy",
+    japan: "Japan",
+    mexico: "Mexico",
+    russia: "Russia",
+    spain: "Spain",
+    turkey: "Turkey",
+    uk: "UK",
+    us: "USA",
+  };
+  // The world-atlas country each one covers
+  const HOME_COUNTRY = {
+    ...Object.fromEntries(Object.keys(SPLIT_COUNTRIES).map((atlas) => [atlas, atlas])),
+    us: "united-states-of-america",
+    uk: "united-kingdom",
+  };
+  const ownAtlas = (countrySlug) => Object.keys(HOME_COUNTRY).find((atlas) => HOME_COUNTRY[atlas] === countrySlug);
 
   const COLORS = {
     castle: "#f59e0b",
@@ -48,7 +73,7 @@
   }
 
   const saved = loadSavedPrefs();
-  const VALID_ATLASES = ["world", "us", "uk", "vegas"];
+  const VALID_ATLASES = ["world", ...Object.keys(SPLIT_COUNTRIES), "vegas"];
   const VALID_RANK_MODES = ["all", "top3-unit", "top10", "top20", "top50", "top100"];
 
   const state = {
@@ -83,7 +108,8 @@
     showPhotos: saved.showPhotos !== false,
     hintSeen: Boolean(saved.hintSeen),
     showBorders: saved.showBorders !== undefined ? Boolean(saved.showBorders) : true,
-    showRegionNames: Boolean(saved.showRegionNames),
+    showRegionNames: Boolean(saved.showRegionNames), // of the countries in the world atlas
+    showPartNames: saved.showPartNames !== false, // of the states or provinces in a country
     orbiting: false,
     orbitRaf: null,
     playing: false,
@@ -183,6 +209,7 @@
         hintSeen: state.hintSeen,
         showBorders: state.showBorders,
         showRegionNames: state.showRegionNames,
+        showPartNames: state.showPartNames,
         filter: state.filter,
         placeGroup: state.placeGroup,
         eraFilter: state.eraFilter,
@@ -302,7 +329,7 @@
     if (item.status === "ruined") return { text: "Ruin", cls: "tag-ruin" };
     if (item.category === "ancient") return { text: "Ancient", cls: "tag-ancient" };
     if (item.category === "castle") return { text: state.atlas === "us" ? "Fort / Mon." : "Castle", cls: "tag-castle" };
-    if (item.category === "estate") return { text: state.atlas === "world" ? "Palace / Sacred" : "Estate", cls: "tag-estate" };
+    if (item.category === "estate") return { text: state.atlas === "us" || state.atlas === "uk" ? "Estate" : "Palace / Sacred", cls: "tag-estate" };
     if (item.category === "engineering") return { text: "Engineering", cls: "tag-engineering" };
     if (item.category === "natural") return { text: "Natural", cls: "tag-natural" };
     return { text: "Modern", cls: "tag-natural" };
@@ -333,7 +360,7 @@
       `;
     } else {
       const castleLabel = state.atlas === "us" ? "Forts & Mon." : "Castles";
-      const estateLabel = state.atlas === "world" ? "Palaces & Sacred" : "Estates & Kirks";
+      const estateLabel = state.atlas === "us" || state.atlas === "uk" ? "Estates & Kirks" : "Palaces & Sacred";
       // Nature places are nearly all one category, so there is nothing to narrow down
       const pills = state.placeGroup === "nature" ? [] : [
         ["castle", castleLabel, "dot-castle"],
@@ -393,10 +420,12 @@
     });
   });
 
+  const namesSetting = () => (state.atlas === "world" ? "showRegionNames" : "showPartNames");
+
   function syncToolbarFromState() {
     document.querySelectorAll(".style-btn").forEach((b) => b.classList.toggle("active", b.dataset.style === state.mapStyle));
     bordersBtn.classList.toggle("is-active", state.showBorders);
-    regionNamesBtn.classList.toggle("is-active", state.showRegionNames);
+    regionNamesBtn.classList.toggle("is-active", state[namesSetting()]);
     labelsBtn.classList.toggle("is-active", state.showLabels);
     photosBtn.classList.toggle("is-active", state.showPhotos);
     terrainBtn.classList.toggle("is-active", state.terrainOn);
@@ -415,9 +444,48 @@
     update3DButton();
   }
 
+  const regionsMenu = document.getElementById("regionsMenu");
+  const mapTrail = document.getElementById("mapTrail");
+
+  regionsMenu.insertAdjacentHTML(
+    "beforeend",
+    Object.entries(SPLIT_COUNTRIES).map(([atlas, name]) => `<option value="${atlas}">${name}</option>`).join("")
+  );
+  regionsMenu.addEventListener("change", () => {
+    const atlas = regionsMenu.value;
+    regionsMenu.value = ""; // so that the same country can be picked again
+    goTo(atlas, `all-${atlas}`);
+  });
+  mapTrail.addEventListener("click", (e) => {
+    const step = e.target.closest("button");
+    if (step) goTo(step.dataset.atlas, step.dataset.slug, { keepFilters: true });
+  });
+
+  function goTo(atlas, slug, opts = {}) {
+    if (atlas === state.atlas) loadRegion(slug, opts);
+    else switchAtlas(atlas, slug, false, opts);
+  }
+
+  // World › Canada › Ontario
+  function updateTrail() {
+    const steps = state.atlas === "vegas" ? [] : [["world", "all-world", "World"]];
+    if (state.atlas in SPLIT_COUNTRIES) steps.push([state.atlas, state.meta.allSlug, SPLIT_COUNTRIES[state.atlas]]);
+    if (steps.length && state.region.slug !== state.meta.allSlug) steps.push([state.atlas, state.region.slug, state.region.name.replace(/^All /, "")]);
+    mapTrail.classList.toggle("hidden", steps.length < 2);
+    mapTrail.innerHTML = steps
+      .map(([atlas, slug, name], i) =>
+        i === steps.length - 1
+          ? `<span aria-current="location">${escapeHtml(name)}</span>`
+          : `<button type="button" data-atlas="${atlas}" data-slug="${escapeHtml(slug)}">${escapeHtml(name)}</button>`
+      )
+      .join('<span aria-hidden="true">›</span>');
+  }
+
   function updateAtlasTabsUI() {
     const slug = state.region ? state.region.slug : "";
-    document.querySelectorAll(".atlas-tab").forEach((btn) => {
+    // The USA and UK have their own tabs
+    regionsMenu.classList.toggle("active", state.atlas in SPLIT_COUNTRIES && !document.querySelector(`button.atlas-tab[data-atlas="${state.atlas}"]`));
+    document.querySelectorAll("button.atlas-tab").forEach((btn) => {
       const isEuropeTab = btn.dataset.start === "group-europe";
       let active = false;
       if (state.atlas === "world") {
@@ -1176,7 +1244,7 @@
         type: "symbol",
         source: "atlas-region-labels",
         layout: {
-          visibility: state.showRegionNames && state.atlas !== "vegas" ? "visible" : "none",
+          visibility: state[namesSetting()] && state.atlas !== "vegas" ? "visible" : "none",
           "text-field": ["get", "name"],
           "text-font": ["Noto Sans Bold"],
           "text-transform": "uppercase",
@@ -1261,7 +1329,7 @@
       mlMap.setLayoutProperty(
         "atlas-region-names",
         "visibility",
-        !isVegas && state.showRegionNames ? "visible" : "none"
+        !isVegas && state[namesSetting()] ? "visible" : "none"
       );
       mlMap.setPaintProperty("atlas-region-names", "text-color", ["case", activeExpr, pal.labelActiveColor, pal.labelColor]);
       mlMap.setPaintProperty("atlas-region-names", "text-halo-color", pal.labelHalo);
@@ -1295,7 +1363,22 @@
     });
   }
 
-  // Clicked outside every region of the US/UK atlas: is it another country?
+  // Shows a country with its states or provinces, if it has them. With a position, goes straight to the one there.
+  async function openCountry(slug, lngLat = null) {
+    const opts = { focus: true, keepFilters: true };
+    const atlas = ownAtlas(slug);
+    if (!atlas) return goTo("world", slug, opts);
+    let part = null;
+    if (lngLat) {
+      const seq = navSeq;
+      await ensureAtlasBordersLoaded(atlas);
+      if (seq !== navSeq) return;
+      part = partAt(lngLat, state.bordersByAtlas.get(atlas)?.features || []);
+    }
+    return goTo(atlas, part?.properties.slug || `all-${atlas}`, opts);
+  }
+
+  // Clicked outside every region of a country's own atlas: is it another country?
   async function findForeignCountry(lngLat) {
     const home = HOME_COUNTRY[state.atlas];
     if (!home) return null;
@@ -1399,10 +1482,14 @@
       schedulePhotoPins();
     });
 
+    // Each click on the map goes one level deeper: a country, then its state or province. The sea goes back up.
+    let lastRegionClick = 0;
     mlMap.on("click", async (e) => {
       if (state.wasDragging) return;
       const lmLayers = ["atlas-gpu-points", "atlas-gpu-labels"].filter((id) => mlMap.getLayer(id));
-      if (state.usingGpuPoints && lmLayers.length) {
+      // Names are drawn on top, and are the easy target where landmarks fill the map
+      const hitName = mlMap.getLayer("atlas-region-names") ? mlMap.queryRenderedFeatures(e.point, { layers: ["atlas-region-names"] }) : [];
+      if (state.usingGpuPoints && lmLayers.length && !hitName.length) {
         // Fingers are less precise than a cursor, so search a small box around the tap
         const r = lastPointerType === "touch" ? 11 : 0;
         const area = [[e.point.x - r, e.point.y - r], [e.point.x + r, e.point.y + r]];
@@ -1413,10 +1500,16 @@
         }
       }
       if (state.atlas !== "vegas" && mlMap.getLayer("atlas-borders-fill")) {
-        const hitRegion = mlMap.queryRenderedFeatures(e.point, { layers: ["atlas-borders-fill"] });
+        // The second half of a double-click must not go a level further
+        const sinceLast = Date.now() - lastRegionClick;
+        lastRegionClick = Date.now();
+        if (sinceLast < 400) return;
+        const hitRegion = hitName.length ? hitName : mlMap.queryRenderedFeatures(e.point, { layers: ["atlas-borders-fill"] });
         if (hitRegion.length) {
           const clickedSlug = hitRegion[0].properties.slug;
-          if (clickedSlug && (!state.region || clickedSlug !== state.region.slug)) {
+          if (state.atlas === "world" && ownAtlas(clickedSlug)) {
+            openCountry(clickedSlug, state.region?.slug === clickedSlug ? e.lngLat.wrap() : null);
+          } else if (clickedSlug && (!state.region || clickedSlug !== state.region.slug)) {
             loadRegion(clickedSlug, { focus: true });
           }
         } else {
@@ -1424,14 +1517,19 @@
           const foreignSlug = await findForeignCountry(e.lngLat);
           if (seq !== navSeq) return;
           if (foreignSlug) {
-            switchAtlas("world", foreignSlug, false, { focus: true });
+            openCountry(foreignSlug);
           } else if (state.meta && state.region && state.region.slug !== state.meta.allSlug) {
             // Clicking ocean restores all regions in current atlas without moving camera
             loadRegion(state.meta.allSlug, { keepCamera: true });
+          } else if (state.atlas !== "world") {
+            goTo("world", "all-world", { keepCamera: true, keepFilters: true });
           }
         }
       }
     });
+
+    mlMap.on("mouseenter", "atlas-region-names", () => (mlMap.getCanvas().style.cursor = "pointer"));
+    mlMap.on("mouseleave", "atlas-region-names", () => (mlMap.getCanvas().style.cursor = ""));
 
     ["atlas-gpu-points", "atlas-gpu-labels"].forEach((layerId) => {
       mlMap.on("mouseenter", layerId, (e) => {
@@ -1705,14 +1803,14 @@
   }
 
   // Close enough to see where a place is, with its surroundings. "Zoom to site" goes all the way in.
-  const FOCUS_ZOOM = { world: 11, us: 11, uk: 11.5, vegas: 15.6 };
+  const FOCUS_ZOOM = { uk: 11.5, vegas: 15.6 }; // 11 elsewhere
 
   function flyToLandmark(item, allTheWay = true) {
     pauseTour();
     if (state.orbiting) setOrbiting(false);
     if (!mlMap) return;
     const siteZoom = state.atlas === "vegas" ? 16.2 : Math.max(mlMap.getZoom(), 12.8);
-    const targetZoom = allTheWay ? siteZoom : Math.max(mlMap.getZoom(), FOCUS_ZOOM[state.atlas]);
+    const targetZoom = allTheWay ? siteZoom : Math.max(mlMap.getZoom(), FOCUS_ZOOM[state.atlas] ?? 11);
     flyKeepingView(item, {
       center: [item.lng, item.lat],
       zoom: targetZoom,
@@ -2772,14 +2870,16 @@
         ensureAtlasBordersLoaded(atlas),
       ]);
     } catch (e) {
-      if (seq === navSeq) showLoadError(e, () => switchAtlas(atlas, startRegionSlug, isInitialLoad, opts));
+      if (seq !== navSeq) return;
+      if (state.region && state.atlas !== "vegas") regionSelect.value = state.region.slug;
+      showLoadError(e, () => switchAtlas(atlas, startRegionSlug, isInitialLoad, opts));
       return;
     }
     if (seq !== navSeq) return;
 
     const atlasChanged = state.atlas !== atlas;
     state.atlas = atlas;
-    if (atlasChanged && !isInitialLoad) {
+    if (atlasChanged && !isInitialLoad && !(opts.keepFilters && atlas !== "vegas")) {
       state.filter = "all";
       state.placeGroup = "all";
       state.eraFilter = "all";
@@ -2794,7 +2894,7 @@
 
     // Update Atlas-specific UI labels
     const icons = { world: "✦", us: "★", uk: "♜", vegas: "♦" };
-    brandMark.textContent = icons[atlas] || "✦";
+    brandMark.textContent = icons[atlas] || "❖";
     regionTotalPill.textContent =
       atlas === "vegas" ? `${meta.totalLandmarks} Sites` : `${meta.regionCount} ${meta.unitPlural}`;
     allAtlasBtn.textContent = atlas === "vegas" ? "Center Strip" : `All ${meta.title.replace("United States", "USA").replace("United Kingdom", "UK").replace("World Atlas", "World")}`;
@@ -2863,6 +2963,7 @@
     allAtlasBtn.classList.toggle("is-active", Boolean(state.meta && data.slug === state.meta.allSlug && state.atlas !== "vegas"));
     document.title = `${data.name} — 3D World Landmarks Atlas`;
     updateAtlasTabsUI();
+    updateTrail();
     updateSidebarToggle();
 
     const cam =
@@ -2895,7 +2996,7 @@
 
   /* ---------------- EVENT LISTENERS ---------------- */
 
-  document.querySelectorAll(".atlas-tab").forEach((btn) => {
+  document.querySelectorAll("button.atlas-tab").forEach((btn) => {
     btn.addEventListener("click", () => {
       const targetAtlas = btn.dataset.atlas;
       const startSlug = btn.dataset.start;
@@ -2907,7 +3008,11 @@
     });
   });
 
-  regionSelect.addEventListener("change", (e) => loadRegion(e.target.value));
+  regionSelect.addEventListener("change", (e) => {
+    const atlas = state.atlas === "world" && ownAtlas(e.target.value);
+    if (atlas) goTo(atlas, `all-${atlas}`, { keepFilters: true });
+    else loadRegion(e.target.value);
+  });
   const stepRegion = (delta) => {
     const opts = Array.from(regionSelect.options).map((o) => o.value);
     if (!opts.length) return;
@@ -3017,9 +3122,10 @@
   });
 
   regionNamesBtn.addEventListener("click", () => {
-    state.showRegionNames = !state.showRegionNames;
-    regionNamesBtn.classList.toggle("is-active", state.showRegionNames);
-    if (state.showRegionNames && !state.showBorders) {
+    const setting = namesSetting();
+    state[setting] = !state[setting];
+    regionNamesBtn.classList.toggle("is-active", state[setting]);
+    if (state[setting] && !state.showBorders) {
       state.showBorders = true;
       bordersBtn.classList.toggle("is-active", true);
     }
@@ -3123,7 +3229,7 @@
   function ensureGlobalSearchIndex() {
     if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
     if (!globalSearchPromise) {
-      globalSearchPromise = fetchJson("/api/atlas/search-index?v=11")
+      globalSearchPromise = fetchJson("/api/atlas/search-index?v=12")
         .then((rows) => {
           globalSearchIndex = rows.map((row) => ({
             row,
@@ -3167,7 +3273,7 @@
       hideGlobalSearch();
       return;
     }
-    const atlasLabels = { world: "World", us: "USA", uk: "UK", vegas: "Vegas" };
+    const atlasLabels = { world: "World", ...SPLIT_COUNTRIES, vegas: "Vegas" };
     globalSearchResultsEl.innerHTML =
       `<div class="global-search-header">Jump to Landmark Worldwide</div>` +
       matches
@@ -3240,7 +3346,7 @@
   const TOUR_OUT_MS = 2400;
   const TOUR_HOLD_MS = 900;
   const TOUR_IN_MS = 4200;
-  const TOUR_ZOOM = { world: 10, us: 10, uk: 10.8, vegas: 16 };
+  const TOUR_ZOOM = { uk: 10.8, vegas: 16 }; // 10 elsewhere
   const easeInOut = (t) => (1 - Math.cos(Math.PI * t)) / 2;
 
   const tourBar = document.getElementById("tourBar");
@@ -3317,12 +3423,12 @@
     return nearest;
   }
 
-  // Outline to show around a place: its US state or UK county, otherwise its country
+  // Outline to show around a place: its state, county or province, otherwise its country
   async function tourOutline(item) {
-    // The world atlas knows only countries, so a tour of the US or UK there finds the outline by position
+    // The world atlas knows only countries, so a tour of a split country there finds the outline by position
     const home = HOME_COUNTRY[state.atlas]
       ? state.atlas
-      : Object.keys(HOME_COUNTRY).find((atlas) => HOME_COUNTRY[atlas] === state.region.slug);
+      : ownAtlas(state.region.slug);
     if (home) {
       await ensureAtlasBordersLoaded(home);
       const parts = state.bordersByAtlas.get(home)?.features || [];
@@ -3382,7 +3488,7 @@
     renderTourBar();
     selectLandmark(item.id, false, true);
 
-    const base = TOUR_ZOOM[state.atlas];
+    const base = TOUR_ZOOM[state.atlas] ?? 10;
     const overview = await overviewCamera(item).catch(() => null);
     if (!current()) return;
     const closeUp = overview ? Math.max(base, Math.min(13, overview.zoom + 2)) : base;

@@ -1,0 +1,404 @@
+{
+  "slug": "puebla",
+  "name": "Puebla",
+  "nation": "Central Mexico",
+  "tagline": "Central Mexico · 19 Notable Landmarks",
+  "bbox": [
+    -99.0497,
+    17.8922,
+    -96.7281,
+    20.8253
+  ],
+  "camera": {
+    "center": [
+      -97.8889,
+      19.3588
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "puebla-great-pyramid-of-cholula",
+      "name": "Great Pyramid of Cholula",
+      "built": -300,
+      "yearDisplay": "300 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 19.0575,
+      "lng": -98.301944,
+      "location": "Puebla, Central Mexico",
+      "condition": "Huge complex located in Cholula, Puebla, Mexico",
+      "summary": "Great Pyramid of Cholula — Huge complex located in Cholula, Puebla, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Cholula",
+      "notability": 68
+    },
+    {
+      "id": "puebla-church-of-santo-domingo-puebla",
+      "name": "Church of Santo Domingo, Puebla",
+      "aliases": "Convent Church of Santo Domingo, Puebla",
+      "built": 1611,
+      "yearDisplay": "1611",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 19.046944,
+      "lng": -98.198056,
+      "location": "Puebla, Central Mexico",
+      "condition": "UNESCO World Heritage Site · Church in Puebla, Mexico",
+      "summary": "Church of Santo Domingo, Puebla — UNESCO World Heritage Site · Church in Puebla, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Convent_Church_of_Santo_Domingo,_Puebla",
+      "notability": 52
+    },
+    {
+      "id": "puebla-biblioteca-palafoxiana",
+      "name": "Biblioteca Palafoxiana",
+      "built": 1646,
+      "yearDisplay": "1646",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 19.0425,
+      "lng": -98.1989,
+      "condition": "Library in Puebla, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Biblioteca_Palafoxiana",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Puebla, Central Mexico",
+      "summary": "Biblioteca Palafoxiana — Library in Puebla, Mexico."
+    },
+    {
+      "id": "puebla-puebla-cathedral",
+      "name": "Puebla Cathedral",
+      "built": 1690,
+      "yearDisplay": "1690",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 19.042833,
+      "lng": -98.198361,
+      "condition": "Roman Catholic cathedral of Puebla, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Puebla_Cathedral",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Puebla, Central Mexico",
+      "summary": "Puebla Cathedral — Roman Catholic cathedral of Puebla, Mexico."
+    },
+    {
+      "id": "puebla-san-francisco-acatepec-church",
+      "name": "San Francisco Acatepec church",
+      "built": 1730,
+      "yearDisplay": "1730",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "renaissance",
+      "lat": 19.022167,
+      "lng": -98.308639,
+      "condition": "Catholic church in Puebla, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_San_Francisco_Acatepec",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Church of San Francisco Acatepec",
+      "location": "Puebla, Central Mexico",
+      "summary": "San Francisco Acatepec church — Catholic church in Puebla, Mexico."
+    },
+    {
+      "id": "puebla-aut-dromo-miguel-e-abed",
+      "name": "Autódromo Miguel E. Abed",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 19.03,
+      "lng": -97.98806,
+      "condition": "Race track in Puebla, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Autódromo_Miguel_E._Abed",
+      "notability": 37,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Puebla, Central Mexico",
+      "summary": "Autódromo Miguel E. Abed — Race track in Puebla, Mexico."
+    },
+    {
+      "id": "puebla-cantona",
+      "name": "Cantona",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 19.552222,
+      "lng": -97.485833,
+      "condition": "Archaeological site in Puebla, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cantona_(archaeological_site)",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Puebla, Central Mexico",
+      "summary": "Cantona — Archaeological site in Puebla, Mexico."
+    },
+    {
+      "id": "puebla-cholula",
+      "name": "Cholula",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 19.056944,
+      "lng": -98.301389,
+      "condition": "Important city of pre-Columbian Mesoamerica in Puebla, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cholula_(Mesoamerican_site)",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Puebla, Central Mexico",
+      "summary": "Cholula — Important city of pre-Columbian Mesoamerica in Puebla, Mexico."
+    },
+    {
+      "id": "puebla-high-altitude-water-cherenkov-experiment",
+      "name": "High Altitude Water Cherenkov Experiment",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 18.994778,
+      "lng": -97.307583,
+      "condition": "Gamma-ray observatory in Puebla, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/High_Altitude_Water_Cherenkov_Experiment",
+      "notability": 30,
+      "themes": [],
+      "location": "Puebla, Central Mexico",
+      "summary": "High Altitude Water Cherenkov Experiment — Gamma-ray observatory in Puebla, Mexico."
+    },
+    {
+      "id": "puebla-historic-centre-of-puebla",
+      "name": "Historic Centre of Puebla",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 19.047222,
+      "lng": -98.208333,
+      "location": "Puebla, Central Mexico",
+      "condition": "UNESCO World Heritage Site · Old town in Puebla, Mexico",
+      "summary": "Historic Centre of Puebla — UNESCO World Heritage Site · Old town in Puebla, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_centre_of_Puebla",
+      "notability": 52
+    },
+    {
+      "id": "puebla-hueyatlaco",
+      "name": "Hueyatlaco",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 18.9199,
+      "lng": -98.173,
+      "condition": "Archeological site in the Valsequillo Basin near the city of Puebla, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hueyatlaco",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Puebla, Central Mexico",
+      "summary": "Hueyatlaco — Archeological site in the Valsequillo Basin near the city of Puebla, Mexico."
+    },
+    {
+      "id": "puebla-iglesia-de-nuestra-se-ora-de-los-remedios",
+      "name": "Iglesia de Nuestra Señora de los Remedios",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 19.0581,
+      "lng": -98.3018,
+      "condition": "Church building in Cholula, Puebla, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Iglesia_de_Nuestra_Señora_de_los_Remedios,_Cholula",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Iglesia de Nuestra Señora de los Remedios, Cholula",
+      "location": "Puebla, Central Mexico",
+      "summary": "Iglesia de Nuestra Señora de los Remedios — Church building in Cholula, Puebla, Mexico."
+    },
+    {
+      "id": "puebla-cuexcomate",
+      "name": "Cuexcomate",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 19.0706,
+      "lng": -98.2353,
+      "condition": "Tourist attractions in Puebla, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cuexcomate",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Puebla, Central Mexico",
+      "summary": "Cuexcomate — Tourist attractions in Puebla, Mexico."
+    },
+    {
+      "id": "puebla-iztaccihuatl",
+      "name": "Iztaccihuatl",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 19.177995,
+      "lng": -98.64183,
+      "location": "Puebla, Central Mexico",
+      "condition": "Volcano in Puebla, Mexico",
+      "summary": "Iztaccihuatl — Volcano in Puebla, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Iztaccihuatl",
+      "notability": 81
+    },
+    {
+      "id": "puebla-pico-de-orizaba",
+      "name": "Pico de Orizaba",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 19.03,
+      "lng": -97.27,
+      "location": "Puebla, Central Mexico",
+      "condition": "Highest mountain and volcano in Puebla, Mexico",
+      "summary": "Pico de Orizaba — Highest mountain and volcano in Puebla, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pico_de_Orizaba",
+      "notability": 106
+    },
+    {
+      "id": "puebla-popocat-petl",
+      "name": "Popocatépetl",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 19.023386,
+      "lng": -98.623434,
+      "location": "Puebla, Central Mexico",
+      "condition": "North America volcano in Puebla",
+      "summary": "Popocatépetl — North America volcano in Puebla.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Popocatépetl",
+      "notability": 112
+    },
+    {
+      "id": "puebla-sierra-negra",
+      "name": "Sierra Negra",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 18.983333,
+      "lng": -97.316667,
+      "condition": "Mountain in Puebla, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sierra_Negra",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Puebla, Central Mexico",
+      "summary": "Sierra Negra — Mountain in Puebla, Mexico."
+    },
+    {
+      "id": "puebla-estadio-cuauht-moc",
+      "name": "Estadio Cuauhtémoc",
+      "built": 1968,
+      "yearDisplay": "1968",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 19.078056,
+      "lng": -98.164444,
+      "location": "Puebla, Central Mexico",
+      "condition": "Football (soccer) stadium in Puebla, Puebla, Mexico, home venue for Puebla FC",
+      "summary": "Estadio Cuauhtémoc — Football (soccer) stadium in Puebla, Puebla, Mexico, home venue for Puebla FC.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Cuauhtémoc",
+      "notability": 52
+    },
+    {
+      "id": "puebla-tehuac-n-cuicatl-n-biosphere-reserve",
+      "name": "Tehuacán-Cuicatlán Biosphere Reserve",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 18.2114,
+      "lng": -97.3994,
+      "location": "Puebla, Central Mexico",
+      "condition": "UNESCO World Heritage Site · Biosphere reserve in Puebla, Mexico",
+      "summary": "Tehuacán-Cuicatlán Biosphere Reserve — UNESCO World Heritage Site · Biosphere reserve in Puebla, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tehuacán-Cuicatlán_Biosphere_Reserve",
+      "notability": 70
+    }
+  ]
+}

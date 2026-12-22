@@ -1,0 +1,166 @@
+{
+  "slug": "guanajuato",
+  "name": "Guanajuato",
+  "nation": "Central Mexico",
+  "tagline": "Central Mexico · 7 Notable Landmarks",
+  "bbox": [
+    -102.0997,
+    19.9054,
+    -99.7075,
+    21.8729
+  ],
+  "camera": {
+    "center": [
+      -100.9036,
+      20.8892
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "guanajuato-alh-ndiga-de-granaditas",
+      "name": "Alhóndiga de Granaditas",
+      "built": 1809,
+      "yearDisplay": "1809",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 21.018889,
+      "lng": -101.258056,
+      "condition": "History museum in Guanajauto, Guanajuato, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alhóndiga_de_Granaditas",
+      "notability": 40,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Guanajuato, Central Mexico",
+      "summary": "Alhóndiga de Granaditas — History museum in Guanajauto, Guanajuato, Mexico."
+    },
+    {
+      "id": "guanajuato-cathedral-basilica-of-our-lady-of-the-light-le-n",
+      "name": "Cathedral Basilica of Our Lady of the Light, León",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 21.1242,
+      "lng": -101.6819,
+      "condition": "Church in Guanajuato, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_León,_Guanajuato",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Cathedral of León, Guanajuato",
+      "location": "Guanajuato, Central Mexico",
+      "summary": "Cathedral Basilica of Our Lady of the Light, León — Church in Guanajuato, Mexico."
+    },
+    {
+      "id": "guanajuato-ca-ada-de-la-virgen",
+      "name": "Cañada de la Virgen",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 20.858056,
+      "lng": -100.928056,
+      "condition": "Archaeological site in Guanajuato, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cañada_de_la_Virgen",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Guanajuato, Central Mexico",
+      "summary": "Cañada de la Virgen — Archaeological site in Guanajuato, Mexico."
+    },
+    {
+      "id": "guanajuato-chup-cuaro",
+      "name": "Chupícuaro",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 20.022222,
+      "lng": -100.591389,
+      "condition": "Mesoamerican culture and archaeological site of the pre-classical period in Guanajuato, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chupícuaro",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Guanajuato, Central Mexico",
+      "summary": "Chupícuaro — Mesoamerican culture and archaeological site of the pre-classical period in Guanajuato, Mexico."
+    },
+    {
+      "id": "guanajuato-cerro-del-cubilete",
+      "name": "Cerro del Cubilete",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 21.012,
+      "lng": -101.369,
+      "condition": "Mountain in Guanajuato, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cerro_del_Cubilete",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Guanajuato, Central Mexico",
+      "summary": "Cerro del Cubilete — Mountain in Guanajuato, Mexico."
+    },
+    {
+      "id": "guanajuato-le-n-stadium",
+      "name": "León Stadium",
+      "aliases": "Estadio León",
+      "built": 1967,
+      "yearDisplay": "1967",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 21.115544,
+      "lng": -101.657744,
+      "location": "Guanajuato, Central Mexico",
+      "condition": "Football (soccer) stadium in León, Guanajuato, Mexico, home venue for León FC",
+      "summary": "León Stadium — Football (soccer) stadium in León, Guanajuato, Mexico, home venue for León FC.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_León",
+      "notability": 53
+    },
+    {
+      "id": "guanajuato-estadio-sergio-le-n-ch-vez",
+      "name": "Estadio Sergio León Chávez",
+      "built": 1969,
+      "yearDisplay": "1969",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 20.6845,
+      "lng": -101.3563,
+      "condition": "Stadium in Guanajuato, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Sergio_León_Chávez",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Guanajuato, Central Mexico",
+      "summary": "Estadio Sergio León Chávez — Stadium in Guanajuato, Mexico."
+    }
+  ]
+}

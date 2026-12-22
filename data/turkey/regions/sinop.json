@@ -1,0 +1,43 @@
+{
+  "slug": "sinop",
+  "name": "Sinop",
+  "nation": "Black Sea",
+  "tagline": "Black Sea · 1 Notable Landmarks",
+  "bbox": [
+    34.1404,
+    41.2016,
+    35.5048,
+    42.0988
+  ],
+  "camera": {
+    "center": [
+      34.8226,
+      41.6502
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "sinop-balatlar-church",
+      "name": "Balatlar Church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 42.026111,
+      "lng": 35.157222,
+      "condition": "Byzantine church in northern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Balatlar_Church",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sinop, Black Sea",
+      "summary": "Balatlar Church — Byzantine church in northern Turkey."
+    }
+  ]
+}

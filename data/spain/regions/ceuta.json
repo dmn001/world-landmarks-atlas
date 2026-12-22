@@ -1,0 +1,125 @@
+{
+  "slug": "ceuta",
+  "name": "Ceuta",
+  "nation": "Southern Spain",
+  "tagline": "Southern Spain · 5 Notable Landmarks",
+  "bbox": [
+    -5.3989,
+    35.8474,
+    -5.2831,
+    35.9262
+  ],
+  "camera": {
+    "center": [
+      -5.341,
+      35.8868
+    ],
+    "zoom": 10.6,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "ceuta-cathedral-of-st-mary-of-the-assumption",
+      "name": "Cathedral of St Mary of the Assumption",
+      "aliases": "Ceuta Cathedral",
+      "built": 1686,
+      "yearDisplay": "1686",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 35.887778,
+      "lng": -5.316667,
+      "location": "Ceuta, Southern Spain",
+      "condition": "Cultural property in Ceuta, Spain",
+      "summary": "Cathedral of St Mary of the Assumption — Cultural property in Ceuta, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ceuta_Cathedral",
+      "notability": 45
+    },
+    {
+      "id": "ceuta-arab-baths",
+      "name": "Arab Baths",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 35.88958,
+      "lng": -5.306493,
+      "condition": "Cultural property in Ceuta, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arab_Baths_(Ceuta)",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Ceuta, Southern Spain",
+      "summary": "Arab Baths — Cultural property in Ceuta, Spain."
+    },
+    {
+      "id": "ceuta-marinid-walls-of-ceuta",
+      "name": "Marinid Walls of Ceuta",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 35.890026,
+      "lng": -5.332178,
+      "condition": "13th century walls in Ceuta, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Marinid_Walls_of_Ceuta",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Ceuta, Southern Spain",
+      "summary": "Marinid Walls of Ceuta — 13th century walls in Ceuta, Spain."
+    },
+    {
+      "id": "ceuta-royal-walls",
+      "name": "Royal Walls",
+      "aliases": "Royal Walls of Ceuta",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 35.888611,
+      "lng": -5.318889,
+      "location": "Ceuta, Southern Spain",
+      "condition": "Set of fortifications in the Spanish city of Ceuta",
+      "summary": "Royal Walls — Set of fortifications in the Spanish city of Ceuta.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Walls_of_Ceuta",
+      "notability": 44
+    },
+    {
+      "id": "ceuta-estadio-alfonso-murube",
+      "name": "Estadio Alfonso Murube",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 35.8854,
+      "lng": -5.3279,
+      "location": "Ceuta, Southern Spain",
+      "condition": "Football stadium in Ceuta",
+      "summary": "Estadio Alfonso Murube — Football stadium in Ceuta.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Alfonso_Murube",
+      "notability": 39
+    }
+  ]
+}

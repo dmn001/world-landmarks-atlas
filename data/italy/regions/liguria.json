@@ -1,0 +1,1047 @@
+{
+  "slug": "liguria",
+  "name": "Liguria",
+  "nation": "Northwest Italy",
+  "tagline": "Northwest Italy · 50 Notable Landmarks",
+  "bbox": [
+    7.4779,
+    43.7845,
+    10.0569,
+    44.6848
+  ],
+  "camera": {
+    "center": [
+      8.7674,
+      44.2347
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "liguria-church-of-st-peter",
+      "name": "Church of St. Peter",
+      "built": 500,
+      "yearDisplay": "500",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 44.048166,
+      "lng": 9.832426,
+      "condition": "Church building in Porto Venere, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Pietro,_Porto_Venere",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "San Pietro, Porto Venere",
+      "location": "Liguria, Northwest Italy",
+      "summary": "Church of St. Peter — Church building in Porto Venere, Liguria, Italy."
+    },
+    {
+      "id": "liguria-san-fruttuoso-abbey",
+      "name": "San Fruttuoso Abbey",
+      "built": 1000,
+      "yearDisplay": "1000",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 44.316465,
+      "lng": 9.175142,
+      "condition": "Abbey in Camogli, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Fruttuoso_Abbey",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "San Fruttuoso Abbey — Abbey in Camogli, Liguria, Italy."
+    },
+    {
+      "id": "liguria-genoa-cathedral",
+      "name": "Genoa Cathedral",
+      "built": 1098,
+      "yearDisplay": "1098",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 44.40766,
+      "lng": 8.93135,
+      "condition": "Cathedral in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Genoa_Cathedral",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Genoa Cathedral — Cathedral in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-san-donato",
+      "name": "San Donato",
+      "built": 1101,
+      "yearDisplay": "1101",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 44.40572,
+      "lng": 8.93157,
+      "condition": "Church in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Donato,_Genoa",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "San Donato, Genoa",
+      "location": "Liguria, Northwest Italy",
+      "summary": "San Donato — Church in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-sarzana-cathedral",
+      "name": "Sarzana Cathedral",
+      "built": 1204,
+      "yearDisplay": "1204",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 44.112158,
+      "lng": 9.962515,
+      "condition": "Church building in Sarzana, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarzana_Cathedral",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Sarzana Cathedral — Church building in Sarzana, Liguria, Italy."
+    },
+    {
+      "id": "liguria-palazzo-san-giorgio",
+      "name": "Palazzo San Giorgio",
+      "built": 1260,
+      "yearDisplay": "1260",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 44.409194,
+      "lng": 8.928861,
+      "condition": "Building in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_San_Giorgio",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Palazzo San Giorgio — Building in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-albenga-cathedral",
+      "name": "Albenga Cathedral",
+      "built": 1300,
+      "yearDisplay": "1300",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 44.049347,
+      "lng": 8.213326,
+      "condition": "Cathedral in Albenga, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Albenga_Cathedral",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Albenga Cathedral — Cathedral in Albenga, Liguria, Italy."
+    },
+    {
+      "id": "liguria-cervara-abbey",
+      "name": "Cervara Abbey",
+      "built": 1301,
+      "yearDisplay": "1301",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 44.313306,
+      "lng": 9.213056,
+      "condition": "Abbey in Santa Margherita Ligure, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cervara_Abbey",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Cervara Abbey — Abbey in Santa Margherita Ligure, Liguria, Italy."
+    },
+    {
+      "id": "liguria-castello-brown",
+      "name": "Castello Brown",
+      "built": 1425,
+      "yearDisplay": "1425",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 44.301997,
+      "lng": 9.214031,
+      "condition": "Castle in Portofino, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castello_Brown",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Castello Brown — Castle in Portofino, Liguria, Italy."
+    },
+    {
+      "id": "liguria-basilica-della-santissima-annunziata-del-vastato",
+      "name": "Basilica della Santissima Annunziata del Vastato",
+      "built": 1520,
+      "yearDisplay": "1520",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 44.414167,
+      "lng": 8.928333,
+      "condition": "Church in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_della_Santissima_Annunziata_del_Vastato",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Basilica della Santissima Annunziata del Vastato — Church in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-lighthouse-of-genoa",
+      "name": "Lighthouse of Genoa",
+      "built": 1543,
+      "yearDisplay": "1543",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "renaissance",
+      "lat": 44.40454,
+      "lng": 8.904636,
+      "condition": "Lighthouse in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lighthouse_of_Genoa",
+      "notability": 59,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Lighthouse of Genoa — Lighthouse in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-santa-maria-assunta",
+      "name": "Santa Maria Assunta",
+      "built": 1552,
+      "yearDisplay": "1552",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 44.402222,
+      "lng": 8.935111,
+      "condition": "Church in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Maria_Assunta,_Genoa",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Santa Maria Assunta, Genoa",
+      "location": "Liguria, Northwest Italy",
+      "summary": "Santa Maria Assunta — Church in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-palazzo-giacomo-lomellini",
+      "name": "Palazzo Giacomo Lomellini",
+      "built": 1623,
+      "yearDisplay": "1623",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 44.41356,
+      "lng": 8.92966,
+      "condition": "UNESCO World Heritage Site · Palace in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_Giacomo_Lomellini",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Palazzo Giacomo Lomellini — UNESCO World Heritage Site · Palace in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-royal-palace-of-genoa",
+      "name": "Royal Palace of Genoa",
+      "built": 1655,
+      "yearDisplay": "1655",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 44.414913,
+      "lng": 8.92616,
+      "condition": "Palace in Genua, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_Reale_(Genoa)",
+      "notability": 45,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Palazzo Reale (Genoa)",
+      "location": "Liguria, Northwest Italy",
+      "summary": "Royal Palace of Genoa — Palace in Genua, Liguria, Italy."
+    },
+    {
+      "id": "liguria-palazzo-rosso",
+      "name": "Palazzo Rosso",
+      "built": 1677,
+      "yearDisplay": "1677",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 44.41125,
+      "lng": 8.93212,
+      "location": "Liguria, Northwest Italy",
+      "condition": "UNESCO World Heritage Site · Historical palace in Genoa, Liguria, Italy",
+      "summary": "Palazzo Rosso — UNESCO World Heritage Site · Historical palace in Genoa, Liguria, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_Rosso",
+      "notability": 72
+    },
+    {
+      "id": "liguria-doge-s-palace-q2047566",
+      "name": "Doge's Palace",
+      "built": 1783,
+      "yearDisplay": "1783",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 44.407524,
+      "lng": 8.933261,
+      "condition": "Building in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Doge's_Palace,_Genoa",
+      "notability": 57,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Doge's Palace, Genoa",
+      "location": "Liguria, Northwest Italy",
+      "summary": "Doge's Palace — Building in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-opera-carlo-felice-genova",
+      "name": "Opera Carlo Felice Genova",
+      "built": 1826,
+      "yearDisplay": "1826",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 44.407905,
+      "lng": 8.935129,
+      "condition": "Opera house in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teatro_Carlo_Felice",
+      "notability": 48,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Teatro Carlo Felice",
+      "location": "Liguria, Northwest Italy",
+      "summary": "Opera Carlo Felice Genova — Opera house in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-chiesa-di-santa-maria-di-castello",
+      "name": "Chiesa di Santa Maria di Castello",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 44.40559,
+      "lng": 8.92923,
+      "condition": "Church building in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Maria_di_Castello",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Chiesa di Santa Maria di Castello — Church building in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-hanbury-botanical-gardens",
+      "name": "Hanbury botanical gardens",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.782967,
+      "lng": 7.554484,
+      "condition": "Botanical garden in Ventimiglia, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Giardini_Botanici_Hanbury",
+      "notability": 43,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Giardini Botanici Hanbury",
+      "location": "Liguria, Northwest Italy",
+      "summary": "Hanbury botanical gardens — Botanical garden in Ventimiglia, Liguria, Italy."
+    },
+    {
+      "id": "liguria-house-of-cristoforo-colombo",
+      "name": "House of Cristoforo Colombo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 44.40561,
+      "lng": 8.93511,
+      "condition": "Building in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Christopher_Columbus_House",
+      "notability": 42,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Christopher Columbus House",
+      "location": "Liguria, Northwest Italy",
+      "summary": "House of Cristoforo Colombo — Building in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-luna",
+      "name": "Luna",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 44.064,
+      "lng": 10.017,
+      "condition": "Ancient Roma city and village in Luni, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Luna_(Etruria)",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Luna — Ancient Roma city and village in Luni, Liguria, Italy."
+    },
+    {
+      "id": "liguria-palazzo-ambrogio-di-negro",
+      "name": "Palazzo Ambrogio Di Negro",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 44.409544,
+      "lng": 8.929868,
+      "condition": "UNESCO World Heritage Site · Palace in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_Ambrogio_Di_Negro",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Palazzo Ambrogio Di Negro — UNESCO World Heritage Site · Palace in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-palazzo-belimbau",
+      "name": "Palazzo Belimbau",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 44.41359,
+      "lng": 8.92817,
+      "condition": "UNESCO World Heritage Site · Building in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_Belimbau",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Palazzo Belimbau — UNESCO World Heritage Site · Building in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-palazzo-cattaneo-adorno",
+      "name": "Palazzo Cattaneo Adorno",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 44.4109,
+      "lng": 8.93328,
+      "condition": "UNESCO World Heritage Site · Palace in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_Cattaneo-Adorno",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Palazzo Cattaneo Adorno — UNESCO World Heritage Site · Palace in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-palazzo-cosmo-centurione",
+      "name": "Palazzo Cosmo Centurione",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 44.412714,
+      "lng": 8.929291,
+      "condition": "UNESCO World Heritage Site · Palace in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_Cosmo_Centurione",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Palazzo Cosmo Centurione — UNESCO World Heritage Site · Palace in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-palazzo-doria-tursi",
+      "name": "Palazzo Doria Tursi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 44.411333,
+      "lng": 8.932806,
+      "condition": "UNESCO World Heritage Site · Palace-museum in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_Doria-Tursi",
+      "notability": 59,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Palazzo Doria Tursi — UNESCO World Heritage Site · Palace-museum in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-palazzo-gerolamo-grimaldi",
+      "name": "Palazzo Gerolamo Grimaldi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 44.4117,
+      "lng": 8.93151,
+      "condition": "UNESCO World Heritage Site · Building in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_Gerolamo_Grimaldi",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Palazzo Gerolamo Grimaldi — UNESCO World Heritage Site · Building in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-palazzo-gio-battista-grimaldi",
+      "name": "Palazzo Gio Battista Grimaldi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 44.410274,
+      "lng": 8.930023,
+      "condition": "UNESCO World Heritage Site · Palace in piazza San Luca, Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_Gio._Battista_Grimaldi_(Piazza_San_Luca)",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Palazzo Gio. Battista Grimaldi (Piazza San Luca)",
+      "location": "Liguria, Northwest Italy",
+      "summary": "Palazzo Gio Battista Grimaldi — UNESCO World Heritage Site · Palace in piazza San Luca, Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-palazzo-pallavicini-cambiaso",
+      "name": "Palazzo Pallavicini Cambiaso",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 44.410854,
+      "lng": 8.934505,
+      "condition": "UNESCO World Heritage Site · Palace in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_Cambiaso_Pallavicini",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Palazzo Cambiaso Pallavicini",
+      "location": "Liguria, Northwest Italy",
+      "summary": "Palazzo Pallavicini Cambiaso — UNESCO World Heritage Site · Palace in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-palazzo-spinola-giorgio",
+      "name": "Palazzo Spinola Giorgio",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 44.410186,
+      "lng": 8.936022,
+      "condition": "UNESCO World Heritage Site · Palace in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_Giorgio_Spinola",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Palazzo Giorgio Spinola",
+      "location": "Liguria, Northwest Italy",
+      "summary": "Palazzo Spinola Giorgio — UNESCO World Heritage Site · Palace in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-palazzo-spinola-di-pellicceria",
+      "name": "Palazzo Spinola di Pellicceria",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 44.410783,
+      "lng": 8.930318,
+      "condition": "UNESCO World Heritage Site · Palace in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_Spinola_di_Pellicceria",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Palazzo Spinola di Pellicceria — UNESCO World Heritage Site · Palace in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-porto-venere",
+      "name": "Porto Venere",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 44.05,
+      "lng": 9.833333,
+      "location": "Liguria, Northwest Italy",
+      "condition": "UNESCO World Heritage Site · Italian comune in Liguria",
+      "summary": "Porto Venere — UNESCO World Heritage Site · Italian comune in Liguria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Porto_Venere",
+      "notability": 132
+    },
+    {
+      "id": "liguria-san-siro",
+      "name": "San Siro",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 44.411556,
+      "lng": 8.930361,
+      "condition": "Church building in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Siro,_Genoa",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "San Siro, Genoa",
+      "location": "Liguria, Northwest Italy",
+      "summary": "San Siro — Church building in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-santa-maria-delle-vigne",
+      "name": "Santa Maria delle Vigne",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 44.40955,
+      "lng": 8.9315,
+      "condition": "Church building in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Maria_delle_Vigne",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Santa Maria delle Vigne — Church building in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-villa-del-principe",
+      "name": "Villa del Principe",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 44.416111,
+      "lng": 8.9175,
+      "condition": "Palace in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Villa_del_Principe",
+      "notability": 41,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Villa del Principe — Palace in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-walls-of-genoa",
+      "name": "Walls of Genoa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 44.412931,
+      "lng": 8.927212,
+      "condition": "Series of walls surrounding the city of Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Walls_of_Genoa",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Walls of Genoa — Series of walls surrounding the city of Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-piazza-de-ferrari",
+      "name": "piazza De Ferrari",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 44.40726,
+      "lng": 8.93405,
+      "condition": "Square in Genova, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Piazza_De_Ferrari",
+      "notability": 43,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "piazza De Ferrari — Square in Genova, Liguria, Italy."
+    },
+    {
+      "id": "liguria-monumental-cemetery-of-staglieno",
+      "name": "Monumental Cemetery of Staglieno",
+      "built": 1851,
+      "yearDisplay": "1851",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 44.430011,
+      "lng": 8.950294,
+      "condition": "Cemetery in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monumental_Cemetery_of_Staglieno",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Monumental Cemetery of Staglieno — Cemetery in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-albertis-castle",
+      "name": "Albertis Castle",
+      "built": 1892,
+      "yearDisplay": "1892",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 44.41842,
+      "lng": 8.92461,
+      "condition": "Building in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/D'Albertis_Castle",
+      "notability": 36,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "D'Albertis Castle",
+      "location": "Liguria, Northwest Italy",
+      "summary": "Albertis Castle — Building in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-villa-nobel",
+      "name": "Villa Nobel",
+      "built": 1892,
+      "yearDisplay": "1892",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.821268,
+      "lng": 7.79277,
+      "condition": "Villa in Sanremo, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Villa_Nobel",
+      "notability": 41,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Villa Nobel — Villa in Sanremo, Liguria, Italy."
+    },
+    {
+      "id": "liguria-stadio-luigi-ferraris",
+      "name": "Stadio Luigi Ferraris",
+      "built": 1910,
+      "yearDisplay": "1910",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 44.416431,
+      "lng": 8.952428,
+      "location": "Liguria, Northwest Italy",
+      "condition": "Football stadium in Liguria",
+      "summary": "Stadio Luigi Ferraris — Football stadium in Liguria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Luigi_Ferraris",
+      "notability": 83
+    },
+    {
+      "id": "liguria-stadio-alberto-picco",
+      "name": "Stadio Alberto Picco",
+      "built": 1919,
+      "yearDisplay": "1919",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 44.102222,
+      "lng": 9.808611,
+      "condition": "Italian sports venue in La Spezia, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Alberto_Picco",
+      "notability": 48,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Stadio Alberto Picco — Italian sports venue in La Spezia, Liguria, Italy."
+    },
+    {
+      "id": "liguria-arene-candide",
+      "name": "Arene Candide",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.162326,
+      "lng": 8.328271,
+      "condition": "Cave with prehistoric occupation in Finale Ligure, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arene_Candide",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Arene Candide — Cave with prehistoric occupation in Finale Ligure, Liguria, Italy."
+    },
+    {
+      "id": "liguria-balzi-rossi",
+      "name": "Balzi Rossi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.783333,
+      "lng": 7.535556,
+      "condition": "Groups of caves, Ventimiglia, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Balzi_Rossi",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Balzi Rossi — Groups of caves, Ventimiglia, Liguria, Italy."
+    },
+    {
+      "id": "liguria-genoa-le-strade-nuove-and-the-system-of-the-palazzi-dei-roll",
+      "name": "Genoa: Le Strade Nuove and the system of the Palazzi dei Rolli",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.412222,
+      "lng": 8.931111,
+      "condition": "Palaces in Genoa, Italy. UNESCO World Heritage Site",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Genoa:_Le_Strade_Nuove_and_the_system_of_the_Palazzi_dei_Rolli",
+      "notability": 65,
+      "themes": [
+        "nature"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Genoa: Le Strade Nuove and the system of the Palazzi dei Rolli — Palaces in Genoa, Italy. UNESCO World Heritage Site."
+    },
+    {
+      "id": "liguria-toirano-caves",
+      "name": "Toirano Caves",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.137801,
+      "lng": 8.202012,
+      "condition": "Show caves in Toirano, Province of Savona, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Toirano_Caves",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Toirano Caves — Show caves in Toirano, Province of Savona, Liguria, Italy."
+    },
+    {
+      "id": "liguria-teatro-ariston",
+      "name": "Teatro Ariston",
+      "built": 1953,
+      "yearDisplay": "1953",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.81744,
+      "lng": 7.777433,
+      "condition": "Cinema in Sanremo, Italy; concert venue used by the Sanremo Music Festival since 1977",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teatro_Ariston",
+      "notability": 37,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Teatro Ariston — Cinema in Sanremo, Italy; concert venue used by the Sanremo Music Festival since 1977."
+    },
+    {
+      "id": "liguria-aquarium-of-genoa",
+      "name": "Aquarium of Genoa",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 44.41019,
+      "lng": 8.926508,
+      "condition": "Aquarium in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aquarium_of_Genoa",
+      "notability": 51,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Aquarium of Genoa — Aquarium in Genoa, Liguria, Italy."
+    },
+    {
+      "id": "liguria-cinque-terre-national-park",
+      "name": "Cinque Terre National Park",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.1,
+      "lng": 9.75,
+      "condition": "National park in Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cinque_Terre_National_Park",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "location": "Liguria, Northwest Italy",
+      "summary": "Cinque Terre National Park — National park in Liguria, Italy."
+    },
+    {
+      "id": "liguria-genoa-saint-george-viaduct",
+      "name": "Genoa-Saint George viaduct",
+      "built": 2019,
+      "yearDisplay": "2019",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 44.425833,
+      "lng": 8.888889,
+      "condition": "Highway bridge in Genoa, Liguria, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Genoa-Saint_George_Bridge",
+      "notability": 44,
+      "themes": [],
+      "aliases": "Genoa-Saint George Bridge",
+      "location": "Liguria, Northwest Italy",
+      "summary": "Genoa-Saint George viaduct — Highway bridge in Genoa, Liguria, Italy."
+    }
+  ]
+}

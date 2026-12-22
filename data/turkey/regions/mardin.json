@@ -1,0 +1,159 @@
+{
+  "slug": "mardin",
+  "name": "Mardin",
+  "nation": "Southeastern Anatolia",
+  "tagline": "Southeastern Anatolia · 7 Notable Landmarks",
+  "bbox": [
+    40.0,
+    36.9228,
+    41.905,
+    37.7657
+  ],
+  "camera": {
+    "center": [
+      40.9525,
+      37.3443
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "mardin-mor-gabriel-monastery",
+      "name": "Mor Gabriel Monastery",
+      "built": 397,
+      "yearDisplay": "397",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 37.321778,
+      "lng": 41.5385,
+      "condition": "Oldest surviving Syriac Orthodox monastery in the world in Mardin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mor_Gabriel_Monastery",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Mardin, Southeastern Anatolia",
+      "summary": "Mor Gabriel Monastery — Oldest surviving Syriac Orthodox monastery in the world in Mardin, Turkey."
+    },
+    {
+      "id": "mardin-zerzevan-castle",
+      "name": "Zerzevan Castle",
+      "built": 400,
+      "yearDisplay": "400",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 37.608333,
+      "lng": 40.499167,
+      "condition": "Archaeological site in Diyarbakır province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zerzevan_Castle",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Mardin, Southeastern Anatolia",
+      "summary": "Zerzevan Castle — Archaeological site in Diyarbakır province, Turkey."
+    },
+    {
+      "id": "mardin-mor-hananyo-monastery",
+      "name": "Mor Hananyo Monastery",
+      "built": 493,
+      "yearDisplay": "493",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 37.299389,
+      "lng": 40.792611,
+      "condition": "Monastery in Mardin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mor_Hananyo_Monastery",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Mardin, Southeastern Anatolia",
+      "summary": "Mor Hananyo Monastery — Monastery in Mardin, Turkey."
+    },
+    {
+      "id": "mardin-dara",
+      "name": "Dara",
+      "built": 505,
+      "yearDisplay": "505",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 37.183333,
+      "lng": 40.933333,
+      "condition": "Ancient city in Mardin Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dara_(Mesopotamia)",
+      "notability": 58,
+      "themes": [
+        "historic"
+      ],
+      "location": "Mardin, Southeastern Anatolia",
+      "summary": "Dara — Ancient city in Mardin Province, Turkey."
+    },
+    {
+      "id": "mardin-boncuklu-tarla",
+      "name": "Boncuklu Tarla",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.529444,
+      "lng": 41.832361,
+      "condition": "Neolithic archaeological site in Mardin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Boncuklu_Tarla",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Mardin, Southeastern Anatolia",
+      "summary": "Boncuklu Tarla — Neolithic archaeological site in Mardin, Turkey."
+    },
+    {
+      "id": "mardin-dara-dam",
+      "name": "Dara Dam",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 37.182972,
+      "lng": 40.951222,
+      "condition": "Arch dam in Mardin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dara_Dam",
+      "notability": 32,
+      "themes": [],
+      "location": "Mardin, Southeastern Anatolia",
+      "summary": "Dara Dam — Arch dam in Mardin, Turkey."
+    },
+    {
+      "id": "mardin-il-su-dam",
+      "name": "Ilısu Dam",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 37.5311,
+      "lng": 41.84931,
+      "condition": "Dam in Mardin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ilısu_Dam",
+      "notability": 48,
+      "themes": [],
+      "location": "Mardin, Southeastern Anatolia",
+      "summary": "Ilısu Dam — Dam in Mardin, Turkey."
+    }
+  ]
+}

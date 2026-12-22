@@ -1,0 +1,44 @@
+{
+  "slug": "tambov",
+  "name": "Tambov",
+  "nation": "Central Russia",
+  "tagline": "Central Russia · 1 Notable Landmarks",
+  "bbox": [
+    39.9511,
+    51.5941,
+    43.2379,
+    53.8235
+  ],
+  "camera": {
+    "center": [
+      41.5945,
+      52.7088
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "tambov-museum-of-s-v-rachmaninov-in-ivanovka-estate",
+      "name": "Museum of S. V. Rachmaninov in Ivanovka estate",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 51.953834,
+      "lng": 42.002471,
+      "condition": "Museum and cultural centre in Tambov Region, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ivanovka_estate",
+      "notability": 42,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Tambov, Central Russia",
+      "summary": "Museum of S. V. Rachmaninov in Ivanovka estate — Museum and cultural centre in Tambov Region, Russia."
+    }
+  ]
+}

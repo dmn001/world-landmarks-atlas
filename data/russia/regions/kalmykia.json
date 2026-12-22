@@ -1,0 +1,102 @@
+{
+  "slug": "kalmykia",
+  "name": "Kalmykia",
+  "nation": "Southern Russia",
+  "tagline": "Southern Russia · 4 Notable Landmarks",
+  "bbox": [
+    41.6471,
+    44.7519,
+    47.5383,
+    48.2591
+  ],
+  "camera": {
+    "center": [
+      44.5927,
+      46.5055
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "kalmykia-manych-gudilo",
+      "name": "Manych-Gudilo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 46.316667,
+      "lng": 42.866667,
+      "condition": "Saltwater lake in Kalmykia, Stavropol Krai, and Rostov Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Manych-Gudilo",
+      "notability": 51,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Manych-Gudilo",
+      "location": "Kalmykia, Southern Russia",
+      "summary": "Manych-Gudilo — Saltwater lake in Kalmykia, Stavropol Krai, and Rostov Oblast, Russia."
+    },
+    {
+      "id": "kalmykia-chyornye-zemli-nature-reserve",
+      "name": "Chyornye Zemli Nature Reserve",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.911389,
+      "lng": 45.977778,
+      "condition": "Protected area in Kalmykia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chyornye_Zemli_Nature_Reserve",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kalmykia, Southern Russia",
+      "summary": "Chyornye Zemli Nature Reserve — Protected area in Kalmykia, Russia."
+    },
+    {
+      "id": "kalmykia-chess-city",
+      "name": "Chess City",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 46.296667,
+      "lng": 44.2975,
+      "condition": "Chess venue in Elista, Kalmykia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chess_City",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Kalmykia, Southern Russia",
+      "summary": "Chess City — Chess venue in Elista, Kalmykia, Russia."
+    },
+    {
+      "id": "kalmykia-burkhan-bakshin-altan-sume",
+      "name": "Burkhan Bakshin Altan Sume",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 46.309314,
+      "lng": 44.271522,
+      "condition": "Buddhist Monastery in Elista, Kalmykia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Burkhan_Bakshin_Altan_Sume",
+      "notability": 37,
+      "themes": [],
+      "location": "Kalmykia, Southern Russia",
+      "summary": "Burkhan Bakshin Altan Sume — Buddhist Monastery in Elista, Kalmykia, Russia."
+    }
+  ]
+}

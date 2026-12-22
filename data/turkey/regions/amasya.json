@@ -1,0 +1,43 @@
+{
+  "slug": "amasya",
+  "name": "Amasya",
+  "nation": "Black Sea",
+  "tagline": "Black Sea · 1 Notable Landmarks",
+  "bbox": [
+    35.0315,
+    40.1886,
+    36.4938,
+    41.0869
+  ],
+  "camera": {
+    "center": [
+      35.7627,
+      40.6377
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "amasya-tombs-of-the-kings-of-pontus",
+      "name": "Tombs of the Kings of Pontus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.653601,
+      "lng": 35.830415,
+      "condition": "Tombs in Amasya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tombs_of_the_kings_of_Pontus",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Amasya, Black Sea",
+      "summary": "Tombs of the Kings of Pontus — Tombs in Amasya, Turkey."
+    }
+  ]
+}

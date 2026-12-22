@@ -1,0 +1,43 @@
+{
+  "slug": "tocantins",
+  "name": "Tocantins",
+  "nation": "North Brazil",
+  "tagline": "North Brazil · 1 Notable Landmarks",
+  "bbox": [
+    -50.7427,
+    -13.3852,
+    -45.7577,
+    -5.1638
+  ],
+  "camera": {
+    "center": [
+      -48.2502,
+      -9.2745
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "tocantins-araguaia-national-park",
+      "name": "Araguaia National Park",
+      "built": 1959,
+      "yearDisplay": "1959",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -10.5,
+      "lng": -50.167,
+      "condition": "Protected area in Brazilian state of Tocantins in Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Araguaia_National_Park",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tocantins, North Brazil",
+      "summary": "Araguaia National Park — Protected area in Brazilian state of Tocantins in Brazil."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "sonora",
+  "name": "Sonora",
+  "nation": "Northern Mexico",
+  "tagline": "Northern Mexico · 4 Notable Landmarks",
+  "bbox": [
+    -115.0397,
+    26.2369,
+    -108.4665,
+    32.4994
+  ],
+  "camera": {
+    "center": [
+      -111.7531,
+      29.4156
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "sonora-colorado-river-delta",
+      "name": "Colorado River Delta",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 31.74,
+      "lng": -114.66,
+      "condition": "Delta of the Colorado River in Sonora, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Colorado_River_Delta",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sonora, Northern Mexico",
+      "summary": "Colorado River Delta — Delta of the Colorado River in Sonora, Mexico."
+    },
+    {
+      "id": "sonora-pinacate-peaks",
+      "name": "Pinacate Peaks",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 31.77,
+      "lng": -113.49,
+      "condition": "Mountains in Sonora, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pinacate_Peaks",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sonora, Northern Mexico",
+      "summary": "Pinacate Peaks — Mountains in Sonora, Mexico."
+    },
+    {
+      "id": "sonora-upper-gulf-of-california-and-colorado-river-delta-biosphere-",
+      "name": "Upper Gulf of California and Colorado River Delta biosphere reserve",
+      "aliases": "Alto Golfo de California Biosphere Reserve",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 31.737222,
+      "lng": -114.5425,
+      "location": "Sonora, Northern Mexico",
+      "condition": "UNESCO World Heritage Site · Biosphere reserve in Mexico | designated in 1993. Extended in 1995",
+      "summary": "Upper Gulf of California and Colorado River Delta biosphere reserve — UNESCO World Heritage Site · Biosphere reserve in Mexico | designated in 1993. Extended in 1995.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alto_Golfo_de_California_Biosphere_Reserve",
+      "notability": 51
+    },
+    {
+      "id": "sonora-el-pinacate-y-gran-desierto-de-altar-biosphere-reserve",
+      "name": "El Pinacate y Gran Desierto de Altar Biosphere Reserve",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 32.0,
+      "lng": -113.916667,
+      "location": "Sonora, Northern Mexico",
+      "condition": "UNESCO World Heritage Site · Biosphere reserve in Sonora, Mexico",
+      "summary": "El Pinacate y Gran Desierto de Altar Biosphere Reserve — UNESCO World Heritage Site · Biosphere reserve in Sonora, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Pinacate_y_Gran_Desierto_de_Altar_Biosphere_Reserve",
+      "notability": 77
+    }
+  ]
+}

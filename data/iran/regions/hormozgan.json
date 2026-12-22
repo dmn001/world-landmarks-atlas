@@ -1,0 +1,103 @@
+{
+  "slug": "hormozgan",
+  "name": "Hormozgan",
+  "nation": "Southern Iran",
+  "tagline": "Southern Iran · 4 Notable Landmarks",
+  "bbox": [
+    52.6788,
+    25.3942,
+    59.2762,
+    28.9507
+  ],
+  "camera": {
+    "center": [
+      55.9775,
+      27.1725
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "hormozgan-portuguese-castle",
+      "name": "Portuguese Castle",
+      "built": 1507,
+      "yearDisplay": "1507",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 27.100675,
+      "lng": 56.452128,
+      "condition": "Castle in Hormuz, Iranian national heritage site in Hormozgan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Nossa_Senhora_da_Conceição",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Fort Nossa Senhora da Conceição",
+      "location": "Hormozgan, Southern Iran",
+      "summary": "Portuguese Castle — Castle in Hormuz, Iranian national heritage site in Hormozgan, Iran."
+    },
+    {
+      "id": "hormozgan-hindu-temple",
+      "name": "Hindu Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 27.180861,
+      "lng": 56.279,
+      "condition": "Hindu temple in Bandar Abbas, Iranian national heritage site in Hormozgan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bandar_Abbas_Vishnu_Temple",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Bandar Abbas Vishnu Temple",
+      "location": "Hormozgan, Southern Iran",
+      "summary": "Hindu Temple — Hindu temple in Bandar Abbas, Iranian national heritage site in Hormozgan, Iran."
+    },
+    {
+      "id": "hormozgan-mangrove-forests-of-qeshm",
+      "name": "Mangrove forests of Qeshm",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 26.833333,
+      "lng": 55.683333,
+      "condition": "Mangrove forests near and on the island of Qeshm in the Persian Gulf, Hormozgan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mangrove_forests_of_Qeshm",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hormozgan, Southern Iran",
+      "summary": "Mangrove forests of Qeshm — Mangrove forests near and on the island of Qeshm in the Persian Gulf, Hormozgan, Iran."
+    },
+    {
+      "id": "hormozgan-dariush-grand-hotel",
+      "name": "Dariush Grand Hotel",
+      "built": 1994,
+      "yearDisplay": "1994",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 26.535048,
+      "lng": 54.027692,
+      "condition": "Hotel in Kish, Hormozgan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dariush_Grand_Hotel",
+      "notability": 32,
+      "themes": [],
+      "location": "Hormozgan, Southern Iran",
+      "summary": "Dariush Grand Hotel — Hotel in Kish, Hormozgan, Iran."
+    }
+  ]
+}

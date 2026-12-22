@@ -1,0 +1,104 @@
+{
+  "slug": "colima",
+  "name": "Colima",
+  "nation": "Central Mexico",
+  "tagline": "Central Mexico · 4 Notable Landmarks",
+  "bbox": [
+    -114.7986,
+    18.3245,
+    -103.4778,
+    19.5372
+  ],
+  "camera": {
+    "center": [
+      -104.0352,
+      19.1138
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "colima-capacha",
+      "name": "Capacha",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 19.281667,
+      "lng": -103.691111,
+      "condition": "Archaeological site in Colima State, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Capacha",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Colima, Central Mexico",
+      "summary": "Capacha — Archaeological site in Colima State, Mexico."
+    },
+    {
+      "id": "colima-revillagigedo-islands",
+      "name": "Revillagigedo Islands",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 18.821389,
+      "lng": -112.763889,
+      "location": "Colima, Central Mexico",
+      "condition": "UNESCO World Heritage Site · Island group in the Pacific Ocean, Colima, Mexico",
+      "summary": "Revillagigedo Islands — UNESCO World Heritage Site · Island group in the Pacific Ocean, Colima, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Revillagigedo_Islands",
+      "notability": 102
+    },
+    {
+      "id": "colima-socorro-island",
+      "name": "Socorro Island",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 18.784444,
+      "lng": -110.975,
+      "location": "Colima, Central Mexico",
+      "condition": "Island in Colima, Mexico",
+      "summary": "Socorro Island — Island in Colima, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Socorro_Island",
+      "notability": 70
+    },
+    {
+      "id": "colima-volc-n-b-rcena",
+      "name": "Volcán Bárcena",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 19.311111,
+      "lng": -110.805556,
+      "condition": "Mountain in Colima, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Volcán_Bárcena",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Colima, Central Mexico",
+      "summary": "Volcán Bárcena — Mountain in Colima, Mexico."
+    }
+  ]
+}

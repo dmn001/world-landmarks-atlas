@@ -142,7 +142,7 @@ html, body {
 
 .atlas-switcher {
   display: grid;
-  grid-template-columns: repeat(4, 1fr) 1px auto;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) auto 1px auto;
   align-items: center;
   gap: 4px;
   padding: 8px 10px;
@@ -170,6 +170,16 @@ html, body {
   cursor: pointer;
   transition: all 0.14s ease;
 }
+
+.atlas-tab-menu {
+  -webkit-appearance: none;
+  appearance: none;
+  padding-inline: 7px;
+  text-align: center;
+  text-align-last: center;
+  outline-offset: 1px;
+}
+.atlas-tab-menu option { background: var(--bg-solid); color: var(--text-main); text-align: left; }
 
 .atlas-tab-spotlight {
   padding: 6px 9px;
@@ -663,6 +673,41 @@ html, body {
   box-shadow: var(--shadow);
 }
 .map-legend span { display: inline-flex; align-items: center; gap: 5px; }
+
+/* World › Canada › Ontario, beside the compass */
+.map-trail {
+  position: absolute;
+  top: var(--hud-top, 86px);
+  left: 60px;
+  max-width: calc(100% - 68px);
+  z-index: 500;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px;
+  padding: 3px 5px;
+  border-radius: 10px;
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow);
+}
+.map-trail.hidden { display: none; }
+.map-trail button {
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.map-trail button, .map-trail [aria-current] { padding: 4px 7px; }
+.map-trail button:hover { color: var(--text-main); background: rgba(var(--tint), 0.09); }
+.map-trail [aria-current] { color: var(--accent); }
 
 /* 3D Camera HUD */
 .camera-hud {
@@ -1553,12 +1598,12 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .app-shell .atlas-switcher,
   .app-shell.sidebar-collapsed .atlas-switcher {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr)) 1px auto;
+    grid-template-columns: repeat(5, auto) 1px auto;
     justify-content: stretch;
     border-right: none;
     padding: calc(6px + env(safe-area-inset-top)) calc(8px + env(safe-area-inset-right)) 6px calc(8px + env(safe-area-inset-left));
   }
-  .atlas-tab { min-height: 38px; font-size: 0.8rem; }
+  .atlas-tab { min-height: 38px; font-size: clamp(0.66rem, 3.5vw, 0.8rem); padding-inline: 3px; }
   .map-stage { grid-column: 1; grid-row: 2; }
 
   /* Sidebar becomes a bottom sheet over the map */
@@ -1648,6 +1693,8 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   #photosBtn, .map-legend, .mouse-hint, .maplibregl-ctrl-top-left { display: none; }
   .camera-hud { top: 58px; left: calc(8px + env(safe-area-inset-left)); }
   .camera-hud > :not(.north-btn) { display: none; }
+  .map-trail { top: 58px; left: calc(58px + env(safe-area-inset-left)); max-width: calc(100% - 66px); }
+  .map-trail button, .map-trail [aria-current] { min-height: 32px; display: inline-flex; align-items: center; }
   .north-btn { width: 38px; }
   .maplibregl-ctrl-bottom-right { bottom: calc(var(--dock-h) + 6px); right: 0; }
 
@@ -1725,7 +1772,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
 @media (min-width: 600px) and (max-width: 900px) and (min-height: 501px) {
   .app-shell .atlas-switcher,
   .app-shell.sidebar-collapsed .atlas-switcher {
-    grid-template-columns: repeat(4, 112px) 1px 112px;
+    grid-template-columns: repeat(5, minmax(0, 112px)) 1px minmax(0, 112px);
     justify-content: center;
     gap: 6px;
     position: fixed;

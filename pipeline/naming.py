@@ -10,6 +10,7 @@ import json
 import re
 import unicodedata
 import urllib.parse
+from collections.abc import Iterable
 from functools import lru_cache
 from pathlib import Path
 
@@ -121,6 +122,8 @@ REGION_ALIASES: dict[str, list[str]] = {
     "Palestine": ["West Bank", "Gaza", "State of Palestine", "Palestinian"],
     "Faroe Islands": ["Faroe", "Faeroe"],
     "District of Columbia": ["Washington, D.C.", "Washington, DC", "Washington D.C.", "Washington DC"],
+    "Tibet": ["Xizang"],
+    "Inner Mongolia": ["Inner Mongol"],
     "Greater London": ["London"],
     "City of Edinburgh": ["Edinburgh"],
     "Glasgow City": ["Glasgow"],
@@ -134,6 +137,21 @@ REGION_ALIASES: dict[str, list[str]] = {
 NATIONS = {
     "us": ["United States", "USA", "U.S.", "US"],
     "uk": ["England", "Scotland", "Wales", "Northern Ireland", "UK", "U.K.", "United Kingdom"],
+    "china": ["People's Republic of China", "China", "PRC"],
+    "canada": ["Canada"],
+    "india": ["India"],
+    "australia": ["Australia"],
+    "germany": ["Germany"],
+    "france": ["France"],
+    "italy": ["Italy"],
+    "spain": ["Spain"],
+    "japan": ["Japan"],
+    "brazil": ["Brazil"],
+    "mexico": ["Mexico"],
+    "indonesia": ["Indonesia"],
+    "turkey": ["Turkey", "Türkiye"],
+    "iran": ["Iran"],
+    "russia": ["Russia", "Russian Federation"],
 }
 # Cities named like their country or state: "Luxembourg, Luxembourg" is not a slip
 CITY_AND_REGION = {
@@ -201,6 +219,13 @@ def _ends_in_country() -> re.Pattern[str]:
     return re.compile(rf"(?:, | in | in the | of )(?:{'|'.join(longest_first)})$")
 
 
+@lru_cache(maxsize=None)
+def _ends_in_nation(atlas: str) -> re.Pattern[str]:
+    if atlas in ("us", "uk"):
+        return _ENDS_IN_NATION
+    return re.compile(rf"^(.*?)(,| in(?: the)?) ({'|'.join(map(re.escape, NATIONS[atlas]))})$")
+
+
 def _mentions(text: str, place: str) -> bool:
     flags = re.IGNORECASE if len(place) > 3 else 0  # not "us" for "US"
     return re.search(rf"(?<!\w){re.escape(place)}(?!\w)", text, flags) is not None
@@ -220,19 +245,19 @@ def tidy_condition(condition: str) -> str:
     return text
 
 
-def place_text(condition: str, region: str, atlas: str) -> str:
+def place_text(condition: str, region: str, atlas: str, also: Iterable[str] = ()) -> str:
     """The description with its country, state or county, unless it already says where the place is."""
     text = tidy_condition(condition)
     place = FULL_REGION_NAMES.get(region, region)
     the = "the " if _TAKES_THE.match(place) else ""
-    if any(_mentions(text, name) for name in [region, place, *REGION_ALIASES.get(place, [])]):
+    if any(_mentions(text, name) for name in [region, place, *REGION_ALIASES.get(place, []), *also]):
         return text
     if atlas == "world":
         # Never add a second country: "in Jerusalem, Israel" stays as it is, also on the Palestine page
         if _ends_in_country().search(text):
             return text
     else:
-        nation = _ENDS_IN_NATION.match(text)
+        nation = _ends_in_nation(atlas).match(text)
         if nation:
             before, link, names = nation.groups()
             return f"{before}, {place}, {names}" if link == "," else f"{before} in {the}{place}, {names}"

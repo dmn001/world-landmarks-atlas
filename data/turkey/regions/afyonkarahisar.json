@@ -1,0 +1,183 @@
+{
+  "slug": "afyonkarahisar",
+  "name": "Afyonkarahisar",
+  "nation": "Aegean",
+  "tagline": "Aegean · 8 Notable Landmarks",
+  "bbox": [
+    29.6641,
+    37.7593,
+    31.7236,
+    39.2819
+  ],
+  "camera": {
+    "center": [
+      30.6939,
+      38.5206
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "afyonkarahisar-afyonkarahisar-castle",
+      "name": "Afyonkarahisar Castle",
+      "built": 1350,
+      "yearDisplay": "1350",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 38.756667,
+      "lng": 30.531667,
+      "condition": "Fortification in Afyonkarahisar, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Afyonkarahisar_Castle",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Afyonkarahisar, Aegean",
+      "summary": "Afyonkarahisar Castle — Fortification in Afyonkarahisar, Turkey."
+    },
+    {
+      "id": "afyonkarahisar-amorium",
+      "name": "Amorium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.0225,
+      "lng": 31.295,
+      "condition": "Ancient city, today in Afyonkarahisar, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amorium",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Afyonkarahisar, Aegean",
+      "summary": "Amorium — Ancient city, today in Afyonkarahisar, Turkey."
+    },
+    {
+      "id": "afyonkarahisar-apamea",
+      "name": "Apamea",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.071667,
+      "lng": 30.165556,
+      "condition": "Ancient city of Phrygia, in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Apamea_(Phrygia)",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Afyonkarahisar, Aegean",
+      "summary": "Apamea — Ancient city of Phrygia, in modern-day Turkey."
+    },
+    {
+      "id": "afyonkarahisar-synnada",
+      "name": "Synnada",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.533333,
+      "lng": 30.55,
+      "condition": "Ancient city of Phrygia in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Synnada",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Afyonkarahisar, Aegean",
+      "summary": "Synnada — Ancient city of Phrygia in modern-day Turkey."
+    },
+    {
+      "id": "afyonkarahisar-wooden-hypostyle-mosques-of-medieval-anatolia",
+      "name": "Wooden Hypostyle Mosques of Medieval Anatolia",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 38.755036,
+      "lng": 30.529575,
+      "condition": "World Heritage site in Afyonkarahisar, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wooden_Hypostyle_Mosques_of_Medieval_Anatolia",
+      "notability": 58,
+      "themes": [
+        "historic"
+      ],
+      "location": "Afyonkarahisar, Aegean",
+      "summary": "Wooden Hypostyle Mosques of Medieval Anatolia — World Heritage site in Afyonkarahisar, Turkey."
+    },
+    {
+      "id": "afyonkarahisar-lake-ac-g-l",
+      "name": "Lake Acıgöl",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.8268,
+      "lng": 29.8878,
+      "condition": "Lake in Afyonkarahisar, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Acıgöl",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Afyonkarahisar, Aegean",
+      "summary": "Lake Acıgöl — Lake in Afyonkarahisar, Turkey."
+    },
+    {
+      "id": "afyonkarahisar-lake-ak-ehir",
+      "name": "Lake Akşehir",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.5112,
+      "lng": 31.4178,
+      "condition": "Lake in Afyonkarahisar, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Akşehir",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Afyonkarahisar, Aegean",
+      "summary": "Lake Akşehir — Lake in Afyonkarahisar, Turkey."
+    },
+    {
+      "id": "afyonkarahisar-lake-eber",
+      "name": "Lake Eber",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.6432,
+      "lng": 31.1696,
+      "condition": "Lake in Afyonkarahisar Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Eber",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Afyonkarahisar, Aegean",
+      "summary": "Lake Eber — Lake in Afyonkarahisar Province, Turkey."
+    }
+  ]
+}

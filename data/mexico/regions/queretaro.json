@@ -1,0 +1,146 @@
+{
+  "slug": "queretaro",
+  "name": "Querétaro",
+  "nation": "Central Mexico",
+  "tagline": "Central Mexico · 6 Notable Landmarks",
+  "bbox": [
+    -100.5688,
+    19.938,
+    -99.0423,
+    21.6455
+  ],
+  "camera": {
+    "center": [
+      -99.8055,
+      20.7918
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "queretaro-el-cerrito",
+      "name": "El Cerrito",
+      "built": -300,
+      "yearDisplay": "300 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 20.550833,
+      "lng": -100.4425,
+      "condition": "Archeological site in Querétaro, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Cerrito_(archaeological_site)",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Querétaro, Central Mexico",
+      "summary": "El Cerrito — Archeological site in Querétaro, Mexico."
+    },
+    {
+      "id": "queretaro-emperor-maximilian-memorial-chapel",
+      "name": "Emperor Maximilian Memorial Chapel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 20.59313,
+      "lng": -100.40958,
+      "condition": "Chapel in Querétaro, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Emperor_Maximilian_Memorial_Chapel",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Querétaro, Central Mexico",
+      "summary": "Emperor Maximilian Memorial Chapel — Chapel in Querétaro, Mexico."
+    },
+    {
+      "id": "queretaro-franciscan-missions-in-the-sierra-gorda-of-quer-taro",
+      "name": "Franciscan Missions in the Sierra Gorda of Querétaro",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 21.203889,
+      "lng": -99.463889,
+      "location": "Querétaro, Central Mexico",
+      "condition": "UNESCO world heritage in Querétaro, Mexico",
+      "summary": "Franciscan Missions in the Sierra Gorda of Querétaro — UNESCO world heritage in Querétaro, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Franciscan_Missions_in_the_Sierra_Gorda_of_Querétaro",
+      "notability": 75
+    },
+    {
+      "id": "queretaro-quer-taro-aqueduct",
+      "name": "Querétaro Aqueduct",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 20.5955,
+      "lng": -100.37412,
+      "condition": "Aqueduct in Querétaro, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aqueduct_of_Querétaro",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Aqueduct of Querétaro",
+      "location": "Querétaro, Central Mexico",
+      "summary": "Querétaro Aqueduct — Aqueduct in Querétaro, Mexico."
+    },
+    {
+      "id": "queretaro-corregidora-stadium",
+      "name": "Corregidora Stadium",
+      "aliases": "Estadio Corregidora",
+      "built": 1950,
+      "yearDisplay": "1950",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 20.577778,
+      "lng": -100.366389,
+      "location": "Querétaro, Central Mexico",
+      "condition": "Football (soccer) stadium in Querétaro, Querétaro, Mexico, home venue for Querétaro FC",
+      "summary": "Corregidora Stadium — Football (soccer) stadium in Querétaro, Querétaro, Mexico, home venue for Querétaro FC.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Corregidora",
+      "notability": 55
+    },
+    {
+      "id": "queretaro-pe-a-de-bernal",
+      "name": "Peña de Bernal",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 20.74966,
+      "lng": -99.94564,
+      "location": "Querétaro, Central Mexico",
+      "condition": "Mexican monolith in Querétaro",
+      "summary": "Peña de Bernal — Mexican monolith in Querétaro.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Peña_de_Bernal",
+      "notability": 51
+    }
+  ]
+}

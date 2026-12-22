@@ -1,0 +1,1031 @@
+{
+  "slug": "kerala",
+  "name": "Kerala",
+  "nation": "South India",
+  "tagline": "South India · 50 Notable Landmarks",
+  "bbox": [
+    74.8543,
+    8.2852,
+    77.4045,
+    12.7799
+  ],
+  "camera": {
+    "center": [
+      76.1294,
+      10.5326
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "kerala-padmanabhaswamy-temple",
+      "name": "Padmanabhaswamy Temple",
+      "built": 501,
+      "yearDisplay": "501",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 8.482778,
+      "lng": 76.943611,
+      "location": "Kerala, South India",
+      "condition": "Temple in Thiruvananthapuram, Kerala",
+      "summary": "Padmanabhaswamy Temple — Temple in Thiruvananthapuram, Kerala.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Padmanabhaswamy_Temple",
+      "notability": 70
+    },
+    {
+      "id": "kerala-janardanaswamy-temple",
+      "name": "Janardanaswamy Temple",
+      "built": 1101,
+      "yearDisplay": "1101",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 8.731826,
+      "lng": 76.709869,
+      "condition": "Building in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Janardanaswamy_Temple",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Janardanaswamy Temple — Building in Kerala, India."
+    },
+    {
+      "id": "kerala-pallipuram-fort",
+      "name": "Pallipuram Fort",
+      "built": 1503,
+      "yearDisplay": "1503",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 10.170087,
+      "lng": 76.18098,
+      "condition": "Fort in Ernakulam district, Keralam, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pallipuram_Fort",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Pallipuram Fort — Fort in Ernakulam district, Keralam, Kerala, India."
+    },
+    {
+      "id": "kerala-st-francis-church",
+      "name": "St. Francis Church",
+      "built": 1503,
+      "yearDisplay": "1503",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 9.965927,
+      "lng": 76.241078,
+      "condition": "Church in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Saint_Francis,_Kochi",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Church of Saint Francis, Kochi",
+      "location": "Kerala, South India",
+      "summary": "St. Francis Church — Church in Kerala, India."
+    },
+    {
+      "id": "kerala-santa-cruz-basilica",
+      "name": "Santa Cruz Basilica",
+      "built": 1505,
+      "yearDisplay": "1505",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 9.965,
+      "lng": 76.243,
+      "condition": "Church in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Cruz_Cathedral_Basilica,_Kochi",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Santa Cruz Cathedral Basilica, Kochi",
+      "location": "Kerala, South India",
+      "summary": "Santa Cruz Basilica — Church in Kerala, India."
+    },
+    {
+      "id": "kerala-paradesi-synagogue",
+      "name": "Paradesi Synagogue",
+      "built": 1568,
+      "yearDisplay": "1568",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 9.957222,
+      "lng": 76.259444,
+      "condition": "Synagogue in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paradesi_Synagogue",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Paradesi Synagogue — Synagogue in Kerala, India."
+    },
+    {
+      "id": "kerala-aazhimala-shiva-temple",
+      "name": "Aazhimala Shiva Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 8.356944,
+      "lng": 77.011111,
+      "condition": "Hindu temple in Thiruvananthapuram district, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aazhimala_Shiva_Temple",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Aazhimala Shiva Temple — Hindu temple in Thiruvananthapuram district, Kerala, India."
+    },
+    {
+      "id": "kerala-ambalappuzha-sri-krishna-temple",
+      "name": "Ambalappuzha Sri Krishna Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 9.3836,
+      "lng": 76.3695,
+      "condition": "Hindu temple in Ambalappuzha, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ambalappuzha_Sree_Krishna_Swamy_Temple",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Ambalappuzha Sree Krishna Swamy Temple",
+      "location": "Kerala, South India",
+      "summary": "Ambalappuzha Sri Krishna Temple — Hindu temple in Ambalappuzha, Kerala, India."
+    },
+    {
+      "id": "kerala-ananthapura-lake-temple",
+      "name": "Ananthapura Lake Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 12.584167,
+      "lng": 74.982222,
+      "condition": "Historic Hindu temple in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ananthapura_Lake_Temple",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Ananthapura Lake Temple — Historic Hindu temple in Kerala, India."
+    },
+    {
+      "id": "kerala-anchuthengu-fort",
+      "name": "Anchuthengu Fort",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 8.662675,
+      "lng": 76.764486,
+      "condition": "Building in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anchuthengu_Fort",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Anchuthengu Fort — Building in Kerala, India."
+    },
+    {
+      "id": "kerala-bekal-fort",
+      "name": "Bekal Fort",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 12.3929,
+      "lng": 75.0336,
+      "condition": "Fort in Kasaragod district, Keralam, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bekal_Fort",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Bekal Fort — Fort in Kasaragod district, Keralam, Kerala, India."
+    },
+    {
+      "id": "kerala-cheraman-juma-masjid",
+      "name": "Cheraman Juma Masjid",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 10.212854,
+      "lng": 76.202091,
+      "condition": "Mosque in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cheraman_Juma_Mosque",
+      "notability": 61,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Cheraman Juma Mosque",
+      "location": "Kerala, South India",
+      "summary": "Cheraman Juma Masjid — Mosque in Kerala, India."
+    },
+    {
+      "id": "kerala-chottanikkara-temple",
+      "name": "Chottanikkara Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 9.933,
+      "lng": 76.391,
+      "condition": "Bhagavathi temple in Ernakulam District, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chottanikkara_Temple",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Chottanikkara Temple — Bhagavathi temple in Ernakulam District, Kerala, India."
+    },
+    {
+      "id": "kerala-edakkal-caves",
+      "name": "Edakkal Caves",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 11.631499,
+      "lng": 76.230541,
+      "condition": "Caves in Wayanad district, Keralam, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Edakkal_caves",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Edakkal Caves — Caves in Wayanad district, Keralam, Kerala, India."
+    },
+    {
+      "id": "kerala-fort-emmanuel",
+      "name": "Fort Emmanuel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 9.966316,
+      "lng": 76.239101,
+      "condition": "Fort in Ernakulam district, Keralam, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Emmanuel",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Fort Emmanuel — Fort in Ernakulam district, Keralam, Kerala, India."
+    },
+    {
+      "id": "kerala-guruvayur-temple",
+      "name": "Guruvayur Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 10.594444,
+      "lng": 76.039167,
+      "condition": "Historic Krishna temple and pilgrimage site in Guruvayur, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guruvayur_Temple",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Guruvayur Temple — Historic Krishna temple and pilgrimage site in Guruvayur, Kerala, India."
+    },
+    {
+      "id": "kerala-jatayu-nature-park",
+      "name": "Jatayu Nature Park",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 8.865888,
+      "lng": 76.867306,
+      "condition": "Park in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jatayu_Earth's_Center_Nature_Park",
+      "notability": 60,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Jatayu Earth's Center Nature Park",
+      "location": "Kerala, South India",
+      "summary": "Jatayu Nature Park — Park in Kerala, India."
+    },
+    {
+      "id": "kerala-jawaharlal-nehru-international-stadium",
+      "name": "Jawaharlal Nehru International Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 9.997222,
+      "lng": 76.301111,
+      "condition": "International multi-purpose stadium in Kochi, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Stadium_(Kochi)",
+      "notability": 51,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Jawaharlal Nehru Stadium (Kochi)",
+      "location": "Kerala, South India",
+      "summary": "Jawaharlal Nehru International Stadium — International multi-purpose stadium in Kochi, Kerala, India."
+    },
+    {
+      "id": "kerala-krishnapuram-palace",
+      "name": "Krishnapuram Palace",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 9.1503,
+      "lng": 76.5088,
+      "condition": "Palace in Alappuzha district, Keralam, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Krishnapuram_Palace",
+      "notability": 39,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Krishnapuram Palace — Palace in Alappuzha district, Keralam, Kerala, India."
+    },
+    {
+      "id": "kerala-malik-dinar-mosque",
+      "name": "Malik Dinar Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 12.4849,
+      "lng": 74.989,
+      "condition": "Mosque in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Malik_Dinar_Mosque",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Malik Dinar Mosque — Mosque in Kerala, India."
+    },
+    {
+      "id": "kerala-mannarasala-temple",
+      "name": "Mannarasala Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 9.28975,
+      "lng": 76.445667,
+      "condition": "Hindu temple in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mannarasala_Temple",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Mannarasala Temple — Hindu temple in Kerala, India."
+    },
+    {
+      "id": "kerala-mattancherry-palace",
+      "name": "Mattancherry Palace",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 9.95827,
+      "lng": 76.259359,
+      "condition": "Palace in Ernakulam district, Keralam, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mattancherry_Palace",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Mattancherry Palace — Palace in Ernakulam district, Keralam, Kerala, India."
+    },
+    {
+      "id": "kerala-palakkad-fort",
+      "name": "Palakkad Fort",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 10.763725,
+      "lng": 76.656689,
+      "condition": "Fort in Palakkad district, Keralam, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palakkad_Fort",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Palakkad Fort — Fort in Palakkad district, Keralam, Kerala, India."
+    },
+    {
+      "id": "kerala-parassinikadavu-muthappan-temple",
+      "name": "Parassinikadavu Muthappan Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 11.9825,
+      "lng": 75.4021,
+      "condition": "Temple In Parassinikadavu‚ Kannur, Kerala‚ India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Muthappan_Temple",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Parassinikadavu Muthappan Temple — Temple In Parassinikadavu‚ Kannur, Kerala‚ India."
+    },
+    {
+      "id": "kerala-sabarimala-temple-complex",
+      "name": "Sabarimala temple complex",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 9.4375,
+      "lng": 77.0805,
+      "location": "Kerala, South India",
+      "condition": "Temple complex in Pathanamthitta District, Kerala, India",
+      "summary": "Sabarimala temple complex — Temple complex in Pathanamthitta District, Kerala, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sabarimala_Temple",
+      "notability": 75
+    },
+    {
+      "id": "kerala-st-angelo-fort",
+      "name": "St. Angelo Fort",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 11.853781,
+      "lng": 75.372435,
+      "condition": "Fort in Kannur district, Keralam, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Angelo_Fort",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerala, South India",
+      "summary": "St. Angelo Fort — Fort in Kannur district, Keralam, Kerala, India."
+    },
+    {
+      "id": "kerala-vadakkunnathan-temple-thrissur",
+      "name": "Vadakkunnathan Temple, Thrissur",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 10.524511,
+      "lng": 76.214538,
+      "condition": "11th century Hindu temples complex in Thrissur, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vadakkunnathan_Temple",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Vadakkunnathan Temple, Thrissur — 11th century Hindu temples complex in Thrissur, Kerala, India."
+    },
+    {
+      "id": "kerala-vaikom-temple",
+      "name": "Vaikom Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 9.76667,
+      "lng": 76.4,
+      "condition": "Hindu temple in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vaikom_Sree_Mahadeva_Temple",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Vaikom Sree Mahadeva Temple",
+      "location": "Kerala, South India",
+      "summary": "Vaikom Temple — Hindu temple in Kerala, India."
+    },
+    {
+      "id": "kerala-western-ghats",
+      "name": "Western Ghats",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 10.169722,
+      "lng": 77.061111,
+      "location": "Kerala, South India",
+      "condition": "UNESCO World Heritage Site · Mountain range along the western coast of India",
+      "summary": "Western Ghats — UNESCO World Heritage Site · Mountain range along the western coast of India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Western_Ghats",
+      "notability": 150
+    },
+    {
+      "id": "kerala-hill-palace",
+      "name": "Hill Palace",
+      "built": 1865,
+      "yearDisplay": "1865",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 9.9528,
+      "lng": 76.3639,
+      "condition": "Archeological museum, heritage museum in Kochi, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hill_Palace,_Kochi",
+      "notability": 39,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Hill Palace, Kochi",
+      "location": "Kerala, South India",
+      "summary": "Hill Palace — Archeological museum, heritage museum in Kochi, Kerala, India."
+    },
+    {
+      "id": "kerala-mullaperiyar-dam",
+      "name": "Mullaperiyar Dam",
+      "built": 1895,
+      "yearDisplay": "1895",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 9.528611,
+      "lng": 77.144167,
+      "condition": "Dam in Idukki District, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mullaperiyar_Dam",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Mullaperiyar Dam — Dam in Idukki District, Kerala, India."
+    },
+    {
+      "id": "kerala-our-lady-of-dolours-basilica",
+      "name": "Our Lady of Dolours Basilica",
+      "built": 1925,
+      "yearDisplay": "1925",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 10.521,
+      "lng": 76.218,
+      "condition": "Church in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Dolours,_Thrissur",
+      "notability": 39,
+      "themes": [],
+      "aliases": "Basilica of Our Lady of Dolours, Thrissur",
+      "location": "Kerala, South India",
+      "summary": "Our Lady of Dolours Basilica — Church in Kerala, India."
+    },
+    {
+      "id": "kerala-alappuzha-beach",
+      "name": "Alappuzha Beach",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 9.49299,
+      "lng": 76.317698,
+      "condition": "Beach in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alappuzha_Beach",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Alappuzha Beach — Beach in Kerala, India."
+    },
+    {
+      "id": "kerala-anamudi",
+      "name": "Anamudi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 10.166667,
+      "lng": 77.066667,
+      "condition": "Mountain in Ernakulam and Idukki districts, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anamudi",
+      "notability": 67,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Anamudi — Mountain in Ernakulam and Idukki districts, Kerala, India."
+    },
+    {
+      "id": "kerala-ashtamudi-lake",
+      "name": "Ashtamudi Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 8.9609,
+      "lng": 76.5817,
+      "condition": "Lake in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ashtamudi_Lake",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Ashtamudi Lake — Lake in Kerala, India."
+    },
+    {
+      "id": "kerala-athirappilly-falls",
+      "name": "Athirappilly Falls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 10.284722,
+      "lng": 76.568611,
+      "condition": "Waterfall in Athirappilly, Thrissur, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Athirappilly_Falls",
+      "notability": 54,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Athirappilly Falls — Waterfall in Athirappilly, Thrissur, Kerala, India."
+    },
+    {
+      "id": "kerala-chembra-peak",
+      "name": "Chembra Peak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 11.512222,
+      "lng": 76.089444,
+      "condition": "Mountain peak in Wayanad, Malappuram districts, Keralam, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chembra_Peak",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Chembra Peak — Mountain peak in Wayanad, Malappuram districts, Keralam, Kerala, India."
+    },
+    {
+      "id": "kerala-kappad",
+      "name": "Kappad",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 11.3839,
+      "lng": 75.7194,
+      "condition": "Beach in Kozhikode district, Keralam, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kappad",
+      "notability": 41,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Kappad — Beach in Kozhikode district, Keralam, Kerala, India."
+    },
+    {
+      "id": "kerala-meesapulimala",
+      "name": "Meesapulimala",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 10.097403,
+      "lng": 77.203417,
+      "condition": "Mountain of the Western Ghats in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Meesapulimala",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Meesapulimala — Mountain of the Western Ghats in Kerala, India."
+    },
+    {
+      "id": "kerala-parambikulam-tiger-reserve",
+      "name": "Parambikulam Tiger Reserve",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 10.383333,
+      "lng": 76.708333,
+      "condition": "Protected area lying in Palakkad district and Thrissur district of Kerala state in India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Parambikulam_Tiger_Reserve",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Parambikulam Tiger Reserve — Protected area lying in Palakkad district and Thrissur district of Kerala state in India."
+    },
+    {
+      "id": "kerala-ponmudi",
+      "name": "Ponmudi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 8.7599,
+      "lng": 77.1169,
+      "condition": "Hill station in Thiruvananthapuram district, Keralam, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ponmudi",
+      "notability": 48,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Ponmudi — Hill station in Thiruvananthapuram district, Keralam, Kerala, India."
+    },
+    {
+      "id": "kerala-sasthamcotta-lake",
+      "name": "Sasthamcotta Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 9.03,
+      "lng": 76.63,
+      "condition": "Lake in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sasthamcotta_Lake",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Sasthamcotta Lake — Lake in Kerala, India."
+    },
+    {
+      "id": "kerala-soochipara-falls",
+      "name": "Soochipara Falls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 11.511389,
+      "lng": 76.163611,
+      "condition": "Waterfall in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Soochipara_Falls",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Soochipara Falls — Waterfall in Kerala, India."
+    },
+    {
+      "id": "kerala-varkala-beach",
+      "name": "Varkala Beach",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 8.7337,
+      "lng": 76.7048,
+      "condition": "Cliff beach in Trivandrum, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Varkala_Beach",
+      "notability": 44,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Varkala Beach — Cliff beach in Trivandrum, Kerala, India."
+    },
+    {
+      "id": "kerala-vembanad",
+      "name": "Vembanad",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 9.85,
+      "lng": 76.35,
+      "condition": "Lake in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vembanad",
+      "notability": 62,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Vembanad — Lake in Kerala, India."
+    },
+    {
+      "id": "kerala-malampuzha-dam",
+      "name": "Malampuzha Dam",
+      "built": 1966,
+      "yearDisplay": "1966",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 10.8305,
+      "lng": 76.68375,
+      "condition": "Dam in Palakkad District, Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Malampuzha_Dam",
+      "notability": 40,
+      "themes": [],
+      "location": "Kerala, South India",
+      "summary": "Malampuzha Dam — Dam in Palakkad District, Kerala, India."
+    },
+    {
+      "id": "kerala-idukki-dam",
+      "name": "Idukki Dam",
+      "built": 1974,
+      "yearDisplay": "1974",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 9.85,
+      "lng": 76.966667,
+      "condition": "Dam in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Idukki_Dam",
+      "notability": 45,
+      "themes": [],
+      "location": "Kerala, South India",
+      "summary": "Idukki Dam — Dam in Kerala, India."
+    },
+    {
+      "id": "kerala-eravikulam-national-park",
+      "name": "Eravikulam National Park",
+      "built": 1978,
+      "yearDisplay": "1978",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 10.2,
+      "lng": 77.083,
+      "condition": "National park in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eravikulam_National_Park",
+      "notability": 58,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Eravikulam National Park — National park in Kerala, India."
+    },
+    {
+      "id": "kerala-silent-valley-national-park",
+      "name": "Silent Valley National Park",
+      "built": 1980,
+      "yearDisplay": "1980",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 11.133333,
+      "lng": 76.466667,
+      "condition": "National park in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Silent_Valley_National_Park",
+      "notability": 57,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Silent Valley National Park — National park in Kerala, India."
+    },
+    {
+      "id": "kerala-periyar-national-park",
+      "name": "Periyar National Park",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 9.5775,
+      "lng": 77.18,
+      "condition": "National park and wildlife sanctuary in Kerala, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Periyar_National_Park",
+      "notability": 67,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kerala, South India",
+      "summary": "Periyar National Park — National park and wildlife sanctuary in Kerala, India."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "west-papua",
+  "name": "West Papua",
+  "nation": "Maluku and Papua",
+  "tagline": "Maluku and Papua · 1 Notable Landmarks",
+  "bbox": [
+    129.7149,
+    -4.3007,
+    135.2651,
+    1.0759
+  ],
+  "camera": {
+    "center": [
+      133.1067,
+      -2.3033
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "west-papua-teluk-cenderawasih-national-park",
+      "name": "Teluk Cenderawasih National Park",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -2.5,
+      "lng": 134.633,
+      "condition": "National park of Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teluk_Cenderawasih_National_Park",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "West Papua, Maluku and Papua",
+      "summary": "Teluk Cenderawasih National Park — National park of Indonesia."
+    }
+  ]
+}

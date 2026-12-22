@@ -1,0 +1,84 @@
+{
+  "slug": "san-luis-potosi",
+  "name": "San Luis Potosí",
+  "nation": "Central Mexico",
+  "tagline": "Central Mexico · 3 Notable Landmarks",
+  "bbox": [
+    -102.2997,
+    21.1743,
+    -98.3477,
+    24.565
+  ],
+  "camera": {
+    "center": [
+      -100.3237,
+      22.8697
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "san-luis-potosi-st-louis-the-king-cathedral-san-luis-potos",
+      "name": "St. Louis the King Cathedral, San Luis Potosí",
+      "aliases": "San Luis Potosí Cathedral",
+      "built": 1593,
+      "yearDisplay": "1593",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 22.151722,
+      "lng": -100.975528,
+      "location": "San Luis Potosí, Central Mexico",
+      "condition": "UNESCO World Heritage Site · Church in San Luis Potosí, Mexico",
+      "summary": "St. Louis the King Cathedral, San Luis Potosí — UNESCO World Heritage Site · Church in San Luis Potosí, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Luis_Potosí_Cathedral",
+      "notability": 54
+    },
+    {
+      "id": "san-luis-potosi-cave-of-swallows",
+      "name": "Cave of Swallows",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 21.599722,
+      "lng": -99.098889,
+      "location": "San Luis Potosí, Central Mexico",
+      "condition": "Cave in San Luis Potosí, Mexico",
+      "summary": "Cave of Swallows — Cave in San Luis Potosí, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cave_of_Swallows",
+      "notability": 55
+    },
+    {
+      "id": "san-luis-potosi-estadio-libertad-financiera",
+      "name": "Estadio Libertad Financiera",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 22.138706,
+      "lng": -100.950864,
+      "condition": "Football stadium in San Luis Potosí, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Libertad_Financiera",
+      "notability": 39,
+      "themes": [
+        "attraction"
+      ],
+      "location": "San Luis Potosí, Central Mexico",
+      "summary": "Estadio Libertad Financiera — Football stadium in San Luis Potosí, Mexico."
+    }
+  ]
+}

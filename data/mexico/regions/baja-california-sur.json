@@ -1,0 +1,144 @@
+{
+  "slug": "baja-california-sur",
+  "name": "Baja California Sur",
+  "nation": "Northern Mexico",
+  "tagline": "Northern Mexico · 6 Notable Landmarks",
+  "bbox": [
+    -115.7538,
+    22.8722,
+    -109.4136,
+    28.0013
+  ],
+  "camera": {
+    "center": [
+      -112.2487,
+      25.4367
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "baja-california-sur-misi-n-de-nuestra-se-ora-de-loreto-conch",
+      "name": "Misión de Nuestra Señora de Loreto Conchó",
+      "built": 1697,
+      "yearDisplay": "1697",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 26.010278,
+      "lng": -111.343333,
+      "condition": "Spanish mission in Baja California Sur, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Misión_de_Nuestra_Señora_de_Loreto_Conchó",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Baja California Sur, Northern Mexico",
+      "summary": "Misión de Nuestra Señora de Loreto Conchó — Spanish mission in Baja California Sur, Mexico."
+    },
+    {
+      "id": "baja-california-sur-rock-paintings-of-sierra-de-san-francisco",
+      "name": "Rock Paintings of Sierra de San Francisco",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 27.655556,
+      "lng": -112.916111,
+      "location": "Baja California Sur, Northern Mexico",
+      "condition": "UNESCO World Heritage Site · Prehistoric rock art pictographs in Baja California Sur, Mexico",
+      "summary": "Rock Paintings of Sierra de San Francisco — UNESCO World Heritage Site · Prehistoric rock art pictographs in Baja California Sur, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rock_Paintings_of_Sierra_de_San_Francisco",
+      "notability": 77
+    },
+    {
+      "id": "baja-california-sur-arch-of-cabo-san-lucas",
+      "name": "Arch of Cabo San Lucas",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 22.876,
+      "lng": -109.89453,
+      "condition": "Natural arch in Baja California Sur, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arch_of_Cabo_San_Lucas",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Baja California Sur, Northern Mexico",
+      "summary": "Arch of Cabo San Lucas — Natural arch in Baja California Sur, Mexico."
+    },
+    {
+      "id": "baja-california-sur-sierra-de-la-giganta",
+      "name": "Sierra de la Giganta",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 26.11667,
+      "lng": -111.6,
+      "condition": "Mountain ridge in Baja California Sur, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sierra_de_la_Giganta",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Baja California Sur, Northern Mexico",
+      "summary": "Sierra de la Giganta — Mountain ridge in Baja California Sur, Mexico."
+    },
+    {
+      "id": "baja-california-sur-sierra-de-la-laguna",
+      "name": "Sierra de la Laguna",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 23.566667,
+      "lng": -110.0,
+      "condition": "Mountain in Baja California Sur, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sierra_de_la_Laguna",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Baja California Sur, Northern Mexico",
+      "summary": "Sierra de la Laguna — Mountain in Baja California Sur, Mexico."
+    },
+    {
+      "id": "baja-california-sur-tres-v-rgenes",
+      "name": "Tres Vírgenes",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 27.4697,
+      "lng": -112.591,
+      "condition": "Mountain in Baja California Sur, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tres_Vírgenes",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Baja California Sur, Northern Mexico",
+      "summary": "Tres Vírgenes — Mountain in Baja California Sur, Mexico."
+    }
+  ]
+}

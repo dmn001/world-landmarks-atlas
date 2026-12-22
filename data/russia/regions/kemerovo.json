@@ -1,0 +1,64 @@
+{
+  "slug": "kemerovo",
+  "name": "Kemerovo",
+  "nation": "Siberia",
+  "tagline": "Siberia · 2 Notable Landmarks",
+  "bbox": [
+    84.4104,
+    52.168,
+    89.449,
+    56.833
+  ],
+  "camera": {
+    "center": [
+      86.9297,
+      54.5005
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "kemerovo-gornaya-shoria-megaliths",
+      "name": "Gornaya Shoria megaliths",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 52.8383,
+      "lng": 87.9372,
+      "condition": "Rock formation in Siberia, Kemerovo, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gornaya_Shoria_megaliths",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kemerovo, Siberia",
+      "summary": "Gornaya Shoria megaliths — Rock formation in Siberia, Kemerovo, Russia."
+    },
+    {
+      "id": "kemerovo-shorian-national-park",
+      "name": "Shorian National Park",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 52.583333,
+      "lng": 88.333333,
+      "condition": "National park in Kemerovo, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shorsky_National_Park",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Shorsky National Park",
+      "location": "Kemerovo, Siberia",
+      "summary": "Shorian National Park — National park in Kemerovo, Russia."
+    }
+  ]
+}

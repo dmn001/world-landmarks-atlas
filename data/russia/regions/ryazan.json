@@ -1,0 +1,43 @@
+{
+  "slug": "ryazan",
+  "name": "Ryazan",
+  "nation": "Central Russia",
+  "tagline": "Central Russia · 1 Notable Landmarks",
+  "bbox": [
+    38.6719,
+    53.3347,
+    42.6995,
+    55.34
+  ],
+  "camera": {
+    "center": [
+      40.6857,
+      54.3374
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "ryazan-khan-s-mosque",
+      "name": "Khan's Mosque",
+      "built": 1768,
+      "yearDisplay": "1768",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 54.933333,
+      "lng": 41.396944,
+      "condition": "Mosque in Kasimov, Ryazan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khan's_Mosque",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Ryazan, Central Russia",
+      "summary": "Khan's Mosque — Mosque in Kasimov, Ryazan, Russia."
+    }
+  ]
+}

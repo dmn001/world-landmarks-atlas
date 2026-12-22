@@ -1,0 +1,43 @@
+{
+  "slug": "omsk",
+  "name": "Omsk",
+  "nation": "Siberia",
+  "tagline": "Siberia · 1 Notable Landmarks",
+  "bbox": [
+    70.384,
+    53.43,
+    76.319,
+    58.581
+  ],
+  "camera": {
+    "center": [
+      73.3515,
+      56.0055
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "omsk-omsk-railway-station",
+      "name": "Omsk railway station",
+      "built": 1896,
+      "yearDisplay": "1896",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 54.939722,
+      "lng": 73.386111,
+      "condition": "Railway station in Omsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Omsk_railway_station",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Omsk, Siberia",
+      "summary": "Omsk railway station — Railway station in Omsk, Russia."
+    }
+  ]
+}

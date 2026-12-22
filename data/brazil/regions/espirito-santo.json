@@ -1,0 +1,141 @@
+{
+  "slug": "espirito-santo",
+  "name": "Espírito Santo",
+  "nation": "Southeast Brazil",
+  "tagline": "Southeast Brazil · 6 Notable Landmarks",
+  "bbox": [
+    -41.8819,
+    -21.274,
+    -28.8771,
+    -17.8743
+  ],
+  "camera": {
+    "center": [
+      -40.7773,
+      -19.5742
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "espirito-santo-penha-convent",
+      "name": "Penha Convent",
+      "built": 1568,
+      "yearDisplay": "1568",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": -20.32931,
+      "lng": -40.28721,
+      "condition": "Convent in Vila Velha, Espírito Santo, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Penha_Convent",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Espírito Santo, Southeast Brazil",
+      "summary": "Penha Convent — Convent in Vila Velha, Espírito Santo, Brazil."
+    },
+    {
+      "id": "espirito-santo-third-bridge",
+      "name": "Third Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": -20.3201,
+      "lng": -40.2846,
+      "condition": "Bridge in Espírito Santo, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Third_Bridge",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Espírito Santo, Southeast Brazil",
+      "summary": "Third Bridge — Bridge in Espírito Santo, Brazil."
+    },
+    {
+      "id": "espirito-santo-pico-da-bandeira",
+      "name": "Pico da Bandeira",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -20.435151,
+      "lng": -41.7963,
+      "location": "Espírito Santo, Southeast Brazil",
+      "condition": "Third highest mountain in Brazil, situated near the border of Espírito Santo and Minas Gerais",
+      "summary": "Pico da Bandeira — Third highest mountain in Brazil, situated near the border of Espírito Santo and Minas Gerais.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pico_da_Bandeira",
+      "notability": 56
+    },
+    {
+      "id": "espirito-santo-capara-national-park",
+      "name": "Caparaó National Park",
+      "built": 1961,
+      "yearDisplay": "1961",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -20.450176,
+      "lng": -41.783752,
+      "condition": "National park of Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Caparaó_National_Park",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Espírito Santo, Southeast Brazil",
+      "summary": "Caparaó National Park — National park of Brazil."
+    },
+    {
+      "id": "espirito-santo-est-dio-kl-ber-andrade",
+      "name": "Estádio Kléber Andrade",
+      "built": 1983,
+      "yearDisplay": "1983",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -20.332778,
+      "lng": -40.385278,
+      "condition": "Football stadium in Cariacica, Espírito Santo, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estádio_Kleber_Andrade",
+      "notability": 33,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Espírito Santo, Southeast Brazil",
+      "summary": "Estádio Kléber Andrade — Football stadium in Cariacica, Espírito Santo, Brazil."
+    },
+    {
+      "id": "espirito-santo-buddha-of-ibira-u",
+      "name": "Buddha of Ibiraçu",
+      "built": 2020,
+      "yearDisplay": "2020",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -19.890397,
+      "lng": -40.377809,
+      "condition": "Monumental sculpture in Espírito Santo, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Buddha_of_Ibiraçu",
+      "notability": 31,
+      "themes": [],
+      "location": "Espírito Santo, Southeast Brazil",
+      "summary": "Buddha of Ibiraçu — Monumental sculpture in Espírito Santo, Brazil."
+    }
+  ]
+}

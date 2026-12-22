@@ -1,0 +1,184 @@
+{
+  "slug": "mazandaran",
+  "name": "Mazandaran",
+  "nation": "Northern Iran",
+  "tagline": "Northern Iran · 8 Notable Landmarks",
+  "bbox": [
+    50.3046,
+    35.7672,
+    54.1201,
+    36.9892
+  ],
+  "camera": {
+    "center": [
+      52.2124,
+      36.3782
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "mazandaran-farahabad-complex",
+      "name": "Farahabad Complex",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 36.793583,
+      "lng": 53.111556,
+      "condition": "Architectural complex in Farahabad, Iranian national heritage site in Mazandaran, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Farahabad_Complex",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Mazandaran, Northern Iran",
+      "summary": "Farahabad Complex — Architectural complex in Farahabad, Iranian national heritage site in Mazandaran, Iran."
+    },
+    {
+      "id": "mazandaran-marble-palace-q15078644",
+      "name": "Marble Palace",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.903611,
+      "lng": 50.654167,
+      "condition": "Palace in Ramsar, Iranian national heritage site in Mazandaran, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramsar_Palace",
+      "notability": 38,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Ramsar Palace",
+      "location": "Mazandaran, Northern Iran",
+      "summary": "Marble Palace — Palace in Ramsar, Iranian national heritage site in Mazandaran, Iran."
+    },
+    {
+      "id": "mazandaran-shams-al-rasul-mausoleum",
+      "name": "Shams al-Rasul Mausoleum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.481472,
+      "lng": 52.355194,
+      "condition": "Mausoleum tower in Amol, Iranian national heritage site in Mazandaran, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fire_Temple_of_Amol",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Fire Temple of Amol",
+      "location": "Mazandaran, Northern Iran",
+      "summary": "Shams al-Rasul Mausoleum — Mausoleum tower in Amol, Iranian national heritage site in Mazandaran, Iran."
+    },
+    {
+      "id": "mazandaran-veresk-bridge",
+      "name": "Veresk Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 35.90325,
+      "lng": 52.990667,
+      "condition": "Bridge in Savadkuh County, Iranian national heritage site in Mazandaran, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Veresk_Bridge",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Mazandaran, Northern Iran",
+      "summary": "Veresk Bridge — Bridge in Savadkuh County, Iranian national heritage site in Mazandaran, Iran."
+    },
+    {
+      "id": "mazandaran-alam-kuh",
+      "name": "Alam-Kuh",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.375833,
+      "lng": 50.9625,
+      "condition": "Mountain in Mazandaran, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alam-Kuh",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Mazandaran, Northern Iran",
+      "summary": "Alam-Kuh — Mountain in Mazandaran, Iran."
+    },
+    {
+      "id": "mazandaran-mount-damavand",
+      "name": "Mount Damavand",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 35.955278,
+      "lng": 52.109167,
+      "location": "Mazandaran, Northern Iran",
+      "condition": "Potentially active stratovolcano, the highest peak in Mazandaran, Iran",
+      "summary": "Mount Damavand — Potentially active stratovolcano, the highest peak in Mazandaran, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Damavand",
+      "notability": 122
+    },
+    {
+      "id": "mazandaran-lar-dam",
+      "name": "Lar Dam",
+      "built": 1974,
+      "yearDisplay": "1974",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 35.889167,
+      "lng": 51.996667,
+      "condition": "Dam in Amol County, Mazandaran, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lar_Dam",
+      "notability": 31,
+      "themes": [],
+      "location": "Mazandaran, Northern Iran",
+      "summary": "Lar Dam — Dam in Amol County, Mazandaran, Iran."
+    },
+    {
+      "id": "mazandaran-lar-national-park",
+      "name": "Lar National Park",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 35.9851,
+      "lng": 51.9791,
+      "condition": "National park in Mazandaran, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lar_National_Park",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Mazandaran, Northern Iran",
+      "summary": "Lar National Park — National park in Mazandaran, Iran."
+    }
+  ]
+}

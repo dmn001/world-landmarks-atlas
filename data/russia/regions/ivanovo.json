@@ -1,0 +1,43 @@
+{
+  "slug": "ivanovo",
+  "name": "Ivanovo",
+  "nation": "Central Russia",
+  "tagline": "Central Russia · 1 Notable Landmarks",
+  "bbox": [
+    39.3855,
+    56.368,
+    43.8633,
+    57.7499
+  ],
+  "camera": {
+    "center": [
+      41.6244,
+      57.0589
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "ivanovo-gorky-reservoir",
+      "name": "Gorky Reservoir",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 57.483333,
+      "lng": 42.1,
+      "condition": "Reservoir in Ivanovo, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gorky_Reservoir",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Ivanovo, Central Russia",
+      "summary": "Gorky Reservoir — Reservoir in Ivanovo, Russia."
+    }
+  ]
+}

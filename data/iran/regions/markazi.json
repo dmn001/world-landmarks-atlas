@@ -1,0 +1,43 @@
+{
+  "slug": "markazi",
+  "name": "Markazi",
+  "nation": "Western Iran",
+  "tagline": "Western Iran · 1 Notable Landmarks",
+  "bbox": [
+    48.895,
+    33.4987,
+    51.033,
+    35.677
+  ],
+  "camera": {
+    "center": [
+      49.964,
+      34.5879
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "markazi-jameh-mosque-of-saveh",
+      "name": "Jameh Mosque of Saveh",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 35.010278,
+      "lng": 50.363056,
+      "condition": "Mosque in Saveh, Iranian national heritage site in Markazi, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jameh_Mosque_of_Saveh",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Markazi, Western Iran",
+      "summary": "Jameh Mosque of Saveh — Mosque in Saveh, Iranian national heritage site in Markazi, Iran."
+    }
+  ]
+}

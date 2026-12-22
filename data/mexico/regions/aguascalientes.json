@@ -1,0 +1,44 @@
+{
+  "slug": "aguascalientes",
+  "name": "Aguascalientes",
+  "nation": "Central Mexico",
+  "tagline": "Central Mexico · 1 Notable Landmarks",
+  "bbox": [
+    -102.8564,
+    21.6701,
+    -101.8454,
+    22.4648
+  ],
+  "camera": {
+    "center": [
+      -102.3509,
+      22.0675
+    ],
+    "zoom": 9.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "aguascalientes-victoria-stadium",
+      "name": "Victoria Stadium",
+      "built": 2003,
+      "yearDisplay": "2003",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 21.880653,
+      "lng": -102.275483,
+      "condition": "Football (soccer) stadium in Aguascalientes, Aguascalientes, Mexico, home venue for Necaxa",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Victoria",
+      "notability": 41,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Estadio Victoria",
+      "location": "Aguascalientes, Central Mexico",
+      "summary": "Victoria Stadium — Football (soccer) stadium in Aguascalientes, Aguascalientes, Mexico, home venue for Necaxa."
+    }
+  ]
+}

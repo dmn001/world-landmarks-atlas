@@ -1,0 +1,124 @@
+{
+  "slug": "ningxia",
+  "name": "Ningxia",
+  "nation": "Northwest China",
+  "tagline": "Northwest China · 5 Notable Landmarks",
+  "bbox": [
+    104.3585,
+    35.2553,
+    107.6617,
+    39.373
+  ],
+  "camera": {
+    "center": [
+      106.0101,
+      37.3141
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "ningxia-western-xia-mausoleums",
+      "name": "Western Xia mausoleums",
+      "built": 1100,
+      "yearDisplay": "1100",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 38.435035,
+      "lng": 105.987167,
+      "location": "Ningxia, Northwest China",
+      "condition": "UNESCO World Heritage Site · Building in Western Xia mausoleums, Ningxia, China",
+      "summary": "Western Xia mausoleums — UNESCO World Heritage Site · Building in Western Xia mausoleums, Ningxia, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Western_Xia_mausoleums",
+      "notability": 80
+    },
+    {
+      "id": "ningxia-tongxin-great-mosque",
+      "name": "Tongxin Great Mosque",
+      "built": 1573,
+      "yearDisplay": "1573",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 36.965,
+      "lng": 105.911111,
+      "condition": "Mosque in Ningxia, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tongxin_Great_Mosque",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Ningxia, Northwest China",
+      "summary": "Tongxin Great Mosque — Mosque in Ningxia, China."
+    },
+    {
+      "id": "ningxia-damaidi",
+      "name": "Damaidi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.6855,
+      "lng": 105.2992,
+      "condition": "Rock engravings site in Ningxia province (China)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Damaidi",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Ningxia, Northwest China",
+      "summary": "Damaidi — Rock engravings site in Ningxia province (China)."
+    },
+    {
+      "id": "ningxia-one-hundred-and-eight-stupas",
+      "name": "One Hundred and Eight Stupas",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 37.874152,
+      "lng": 105.97851,
+      "condition": "Pagoda in Ningxia, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/One_Hundred_and_Eight_Stupas",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Ningxia, Northwest China",
+      "summary": "One Hundred and Eight Stupas — Pagoda in Ningxia, China."
+    },
+    {
+      "id": "ningxia-xumishan-grottoes",
+      "name": "Xumishan grottoes",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.274444,
+      "lng": 105.985278,
+      "condition": "Cave in Ningxia, People's Republic of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xumishan_Grottoes",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Ningxia, Northwest China",
+      "summary": "Xumishan grottoes — Cave in Ningxia, People's Republic of China."
+    }
+  ]
+}

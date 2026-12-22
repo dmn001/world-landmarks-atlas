@@ -1,0 +1,656 @@
+{
+  "slug": "east-java",
+  "name": "East Java",
+  "nation": "Java",
+  "tagline": "Java · 32 Notable Landmarks",
+  "bbox": [
+    110.9444,
+    -8.7779,
+    115.896,
+    -5.726
+  ],
+  "camera": {
+    "center": [
+      112.785,
+      -7.7558
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "east-java-ampel-mosque",
+      "name": "Ampel Mosque",
+      "built": 1421,
+      "yearDisplay": "1421",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": -7.23031,
+      "lng": 112.743,
+      "condition": "Mosque in East Java, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ampel_Mosque",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "East Java, Java",
+      "summary": "Ampel Mosque — Mosque in East Java, Indonesia."
+    },
+    {
+      "id": "east-java-g-land",
+      "name": "G-Land",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -8.73036,
+      "lng": 114.35257,
+      "condition": "Surf break in East Java, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/G-Land",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "East Java, Java",
+      "summary": "G-Land — Surf break in East Java, Indonesia."
+    },
+    {
+      "id": "east-java-gelora-bung-tomo-stadium",
+      "name": "Gelora Bung Tomo Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -7.225142,
+      "lng": 112.621708,
+      "condition": "Stadium in East Java, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gelora_Bung_Tomo_Stadium",
+      "notability": 42,
+      "themes": [
+        "attraction"
+      ],
+      "location": "East Java, Java",
+      "summary": "Gelora Bung Tomo Stadium — Stadium in East Java, Indonesia."
+    },
+    {
+      "id": "east-java-penataran",
+      "name": "Penataran",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": -8.016111,
+      "lng": 112.209167,
+      "condition": "Hindu temple in East Java, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Penataran",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "East Java, Java",
+      "summary": "Penataran — Hindu temple in East Java, Indonesia."
+    },
+    {
+      "id": "east-java-suramadu-bridge",
+      "name": "Suramadu Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": -7.183333,
+      "lng": 112.780278,
+      "location": "East Java, Java",
+      "condition": "Cable-stayed bridge in East Java, Indonesia",
+      "summary": "Suramadu Bridge — Cable-stayed bridge in East Java, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Suramadu_Bridge",
+      "notability": 53
+    },
+    {
+      "id": "east-java-trinil",
+      "name": "Trinil",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": -7.3743,
+      "lng": 111.3578,
+      "condition": "Palaeoanthropological site in Java, East Java, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trinil",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "East Java, Java",
+      "summary": "Trinil — Palaeoanthropological site in Java, East Java, Indonesia."
+    },
+    {
+      "id": "east-java-trowulan-temple",
+      "name": "Trowulan Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": -7.55,
+      "lng": 112.366667,
+      "location": "East Java, Java",
+      "condition": "Archaeological site in East Java, Indonesia",
+      "summary": "Trowulan Temple — Archaeological site in East Java, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trowulan",
+      "notability": 60
+    },
+    {
+      "id": "east-java-hotel-majapahit",
+      "name": "Hotel Majapahit",
+      "built": 1910,
+      "yearDisplay": "1910",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -7.26024,
+      "lng": 112.73965,
+      "condition": "Hotel in Surabaya, East Java, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hotel_Majapahit",
+      "notability": 34,
+      "themes": [],
+      "location": "East Java, Java",
+      "summary": "Hotel Majapahit — Hotel in Surabaya, East Java, Indonesia."
+    },
+    {
+      "id": "east-java-surabaya-zoo",
+      "name": "Surabaya Zoo",
+      "built": 1916,
+      "yearDisplay": "1916",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -7.295833,
+      "lng": 112.736111,
+      "condition": "Zoo in Surabaya, East Java, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Surabaya_Zoo",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "East Java, Java",
+      "summary": "Surabaya Zoo — Zoo in Surabaya, East Java, Indonesia."
+    },
+    {
+      "id": "east-java-meru-betiri-national-park",
+      "name": "Meru Betiri National Park",
+      "built": 1931,
+      "yearDisplay": "1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "industrial",
+      "lat": -8.4323,
+      "lng": 113.817,
+      "location": "East Java, Java",
+      "condition": "National park in East Java, Indonesia",
+      "summary": "Meru Betiri National Park — National park in East Java, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Meru_Betiri_National_Park",
+      "notability": 47
+    },
+    {
+      "id": "east-java-arjuno-welirang",
+      "name": "Arjuno-Welirang",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -7.765,
+      "lng": 112.589722,
+      "location": "East Java, Java",
+      "condition": "Strato volcano in East Java, Indonesia",
+      "summary": "Arjuno-Welirang — Strato volcano in East Java, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arjuno-Welirang",
+      "notability": 52
+    },
+    {
+      "id": "east-java-baluran",
+      "name": "Baluran",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -7.846389,
+      "lng": 114.362222,
+      "condition": "Stratovolcano located on the island of Java in East Java, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baluran",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "East Java, Java",
+      "summary": "Baluran — Stratovolcano located on the island of Java in East Java, Indonesia."
+    },
+    {
+      "id": "east-java-gunung-raung",
+      "name": "Gunung Raung",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -8.125,
+      "lng": 114.041667,
+      "location": "East Java, Java",
+      "condition": "Mountain in East Java, Indonesia",
+      "summary": "Gunung Raung — Mountain in East Java, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Raung",
+      "notability": 57
+    },
+    {
+      "id": "east-java-ijen",
+      "name": "Ijen",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -8.058,
+      "lng": 114.242,
+      "location": "East Java, Java",
+      "condition": "Mountain in East Java, Indonesia",
+      "summary": "Ijen — Mountain in East Java, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ijen",
+      "notability": 71
+    },
+    {
+      "id": "east-java-iyang-argapura",
+      "name": "Iyang-Argapura",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -7.97,
+      "lng": 113.57,
+      "condition": "Mountain in East Java, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Iyang-Argapura",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "East Java, Java",
+      "summary": "Iyang-Argapura — Mountain in East Java, Indonesia."
+    },
+    {
+      "id": "east-java-kelut",
+      "name": "Kelut",
+      "aliases": "Kelud",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -7.933333,
+      "lng": 112.305556,
+      "location": "East Java, Java",
+      "condition": "Crater lake in East Java, Indonesia",
+      "summary": "Kelut — Crater lake in East Java, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kelud",
+      "notability": 67
+    },
+    {
+      "id": "east-java-mount-bromo",
+      "name": "Mount Bromo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -7.943056,
+      "lng": 112.953889,
+      "location": "East Java, Java",
+      "condition": "Active volcano in East Java, Indonesia",
+      "summary": "Mount Bromo — Active volcano in East Java, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Bromo",
+      "notability": 84
+    },
+    {
+      "id": "east-java-mount-kawi",
+      "name": "Mount Kawi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -7.92,
+      "lng": 112.45,
+      "condition": "Mountain in East Java, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Kawi",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "East Java, Java",
+      "summary": "Mount Kawi — Mountain in East Java, Indonesia."
+    },
+    {
+      "id": "east-java-mount-lamongan",
+      "name": "Mount Lamongan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -7.979,
+      "lng": 113.342,
+      "condition": "Stratovolcano in East Java, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Lamongan",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "East Java, Java",
+      "summary": "Mount Lamongan — Stratovolcano in East Java, Indonesia."
+    },
+    {
+      "id": "east-java-mount-penanggungan",
+      "name": "Mount Penanggungan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -7.62,
+      "lng": 112.63,
+      "condition": "Mountain in East Java, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Penanggungan",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "East Java, Java",
+      "summary": "Mount Penanggungan — Mountain in East Java, Indonesia."
+    },
+    {
+      "id": "east-java-mount-wilis",
+      "name": "Mount Wilis",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -7.808,
+      "lng": 111.758,
+      "condition": "Mountain in East Java, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Wilis",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "East Java, Java",
+      "summary": "Mount Wilis — Mountain in East Java, Indonesia."
+    },
+    {
+      "id": "east-java-ranu-kumbolo",
+      "name": "Ranu Kumbolo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.05,
+      "lng": 112.916667,
+      "condition": "Crater lake in East Java, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ranu_Kumbolo",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "East Java, Java",
+      "summary": "Ranu Kumbolo — Crater lake in East Java, Indonesia."
+    },
+    {
+      "id": "east-java-semeru",
+      "name": "Semeru",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -8.1,
+      "lng": 112.916667,
+      "location": "East Java, Java",
+      "condition": "Volcano in East Java, Indonesia",
+      "summary": "Semeru — Volcano in East Java, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Semeru",
+      "notability": 92
+    },
+    {
+      "id": "east-java-tumpak-sewu-waterfalls",
+      "name": "Tumpak Sewu Waterfalls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.230408,
+      "lng": 112.916939,
+      "condition": "Tiered waterfall in East Java, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tumpak_Sewu_Waterfall",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "East Java, Java",
+      "summary": "Tumpak Sewu Waterfalls — Tiered waterfall in East Java, Indonesia."
+    },
+    {
+      "id": "east-java-heroes-monument",
+      "name": "Heroes Monument",
+      "built": 1952,
+      "yearDisplay": "1952",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": -7.2458,
+      "lng": 112.7379,
+      "condition": "Monument in Surabaya, East Java, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Heroes_Monument",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "East Java, Java",
+      "summary": "Heroes Monument — Monument in Surabaya, East Java, Indonesia."
+    },
+    {
+      "id": "east-java-gelora-10-november-stadium",
+      "name": "Gelora 10 November Stadium",
+      "built": 1954,
+      "yearDisplay": "1954",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -7.25201,
+      "lng": 112.75621,
+      "condition": "Football stadium in East Java, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gelora_10_November_Stadium",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "East Java, Java",
+      "summary": "Gelora 10 November Stadium — Football stadium in East Java, Indonesia."
+    },
+    {
+      "id": "east-java-grave-of-sukarno",
+      "name": "Grave of Sukarno",
+      "built": 1979,
+      "yearDisplay": "1979",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -8.084583,
+      "lng": 112.176139,
+      "condition": "Grave of Sukarno in East Java, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grave_of_Sukarno",
+      "notability": 34,
+      "themes": [],
+      "location": "East Java, Java",
+      "summary": "Grave of Sukarno — Grave of Sukarno in East Java, Indonesia."
+    },
+    {
+      "id": "east-java-baluran-national-park",
+      "name": "Baluran National Park",
+      "built": 1980,
+      "yearDisplay": "1980",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -7.833333,
+      "lng": 114.366667,
+      "location": "East Java, Java",
+      "condition": "National park on the island of Java in East Java, Indonesia",
+      "summary": "Baluran National Park — National park on the island of Java in East Java, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baluran_National_Park",
+      "notability": 56
+    },
+    {
+      "id": "east-java-bromo-tengger-semeru-national-park",
+      "name": "Bromo Tengger Semeru National Park",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -8.0252,
+      "lng": 112.9607,
+      "location": "East Java, Java",
+      "condition": "National park on Java island, East Java, Indonesia",
+      "summary": "Bromo Tengger Semeru National Park — National park on Java island, East Java, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bromo_Tengger_Semeru_National_Park",
+      "notability": 63
+    },
+    {
+      "id": "east-java-alas-purwo-national-park",
+      "name": "Alas Purwo National Park",
+      "built": 1993,
+      "yearDisplay": "1993",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -8.683333,
+      "lng": 114.466667,
+      "location": "East Java, Java",
+      "condition": "National park in East Java",
+      "summary": "Alas Purwo National Park — National park in East Java.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alas_Purwo_National_Park",
+      "notability": 53
+    },
+    {
+      "id": "east-java-al-akbar-mosque",
+      "name": "Al-Akbar Mosque",
+      "built": 2000,
+      "yearDisplay": "2000",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": -7.336543,
+      "lng": 112.715243,
+      "condition": "Mosque in Surabaya, East Java, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Akbar_Mosque",
+      "notability": 35,
+      "themes": [],
+      "location": "East Java, Java",
+      "summary": "Al-Akbar Mosque — Mosque in Surabaya, East Java, Indonesia."
+    },
+    {
+      "id": "east-java-kanjuruhan-stadium",
+      "name": "Kanjuruhan Stadium",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -8.150278,
+      "lng": 112.573889,
+      "location": "East Java, Java",
+      "condition": "Football stadium in Malang Regency, East Java, Indonesia",
+      "summary": "Kanjuruhan Stadium — Football stadium in Malang Regency, East Java, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kanjuruhan_Stadium",
+      "notability": 49
+    }
+  ]
+}

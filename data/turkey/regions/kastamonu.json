@@ -1,0 +1,63 @@
+{
+  "slug": "kastamonu",
+  "name": "Kastamonu",
+  "nation": "Black Sea",
+  "tagline": "Black Sea · 2 Notable Landmarks",
+  "bbox": [
+    32.7985,
+    40.8608,
+    34.5879,
+    42.0207
+  ],
+  "camera": {
+    "center": [
+      33.6932,
+      41.4407
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "kastamonu-mahmut-bey-mosque",
+      "name": "Mahmut Bey Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 41.480531,
+      "lng": 33.688017,
+      "condition": "Mosque in Kastamonu, north-central Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahmut_Bey_Mosque",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kastamonu, Black Sea",
+      "summary": "Mahmut Bey Mosque — Mosque in Kastamonu, north-central Turkey."
+    },
+    {
+      "id": "kastamonu-pompeiopolis",
+      "name": "Pompeiopolis",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.978056,
+      "lng": 33.761389,
+      "condition": "Roman city, today in Kastamonu Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pompeiopolis",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kastamonu, Black Sea",
+      "summary": "Pompeiopolis — Roman city, today in Kastamonu Province, Turkey."
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "slug": "bitlis",
+  "name": "Bitlis",
+  "nation": "Eastern Anatolia",
+  "tagline": "Eastern Anatolia · 6 Notable Landmarks",
+  "bbox": [
+    41.5312,
+    37.9442,
+    43.1612,
+    39.1041
+  ],
+  "camera": {
+    "center": [
+      42.3462,
+      38.5242
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "bitlis-lake-arin",
+      "name": "Lake Arin",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.812,
+      "lng": 42.9892,
+      "condition": "Lake in Bitlis, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Arin",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bitlis, Eastern Anatolia",
+      "summary": "Lake Arin — Lake in Bitlis, Turkey."
+    },
+    {
+      "id": "bitlis-lake-nazik",
+      "name": "Lake Nazik",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.8611,
+      "lng": 42.2934,
+      "condition": "Lake in Ahlat, Bitlis, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Nazik",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bitlis, Eastern Anatolia",
+      "summary": "Lake Nazik — Lake in Ahlat, Bitlis, Turkey."
+    },
+    {
+      "id": "bitlis-lake-nemrut",
+      "name": "Lake Nemrut",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.619444,
+      "lng": 42.222222,
+      "condition": "Volcanic crater lake in eastern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Nemrut",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bitlis, Eastern Anatolia",
+      "summary": "Lake Nemrut — Volcanic crater lake in eastern Turkey."
+    },
+    {
+      "id": "bitlis-lake-van",
+      "name": "Lake Van",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 38.633333,
+      "lng": 42.816667,
+      "location": "Bitlis, Eastern Anatolia",
+      "condition": "Largest lake in Bitlis, Turkey",
+      "summary": "Lake Van — Largest lake in Bitlis, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Van",
+      "notability": 127
+    },
+    {
+      "id": "bitlis-mount-s-phan",
+      "name": "Mount Süphan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.92983,
+      "lng": 42.82959,
+      "condition": "Volcano in Bitlis, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Süphan",
+      "notability": 56,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bitlis, Eastern Anatolia",
+      "summary": "Mount Süphan — Volcano in Bitlis, Turkey."
+    },
+    {
+      "id": "bitlis-nemrut",
+      "name": "Nemrut",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 38.62257,
+      "lng": 42.24668,
+      "location": "Bitlis, Eastern Anatolia",
+      "condition": "Mountain in Bitlis Province, Turkey",
+      "summary": "Nemrut — Mountain in Bitlis Province, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nemrut_(volcano)",
+      "notability": 63
+    }
+  ]
+}

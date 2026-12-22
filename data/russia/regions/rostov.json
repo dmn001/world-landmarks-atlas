@@ -1,0 +1,572 @@
+{
+  "slug": "rostov",
+  "name": "Rostov",
+  "nation": "Southern Russia",
+  "tagline": "Southern Russia · 27 Notable Landmarks",
+  "bbox": [
+    38.1887,
+    45.9468,
+    44.3344,
+    50.2263
+  ],
+  "camera": {
+    "center": [
+      41.2615,
+      48.0866
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "rostov-tanais",
+      "name": "Tanais",
+      "built": -300,
+      "yearDisplay": "300 BC",
+      "ruinedYear": 450,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 47.270556,
+      "lng": 39.341389,
+      "location": "Rostov, Southern Russia",
+      "condition": "Ancient Greek city in the Don river delta, Rostov, Russia",
+      "summary": "Tanais — Ancient Greek city in the Don river delta, Rostov, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tanais",
+      "notability": 71
+    },
+    {
+      "id": "rostov-sarkel",
+      "name": "Sarkel",
+      "built": 834,
+      "yearDisplay": "834",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 47.705,
+      "lng": 42.273056,
+      "condition": "Ruined fortress in Rostov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarkel",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rostov, Southern Russia",
+      "summary": "Sarkel — Ruined fortress in Rostov, Russia."
+    },
+    {
+      "id": "rostov-azov-fortress",
+      "name": "Azov Fortress",
+      "built": 1475,
+      "yearDisplay": "1475",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 47.115956,
+      "lng": 39.421581,
+      "condition": "Fortress and museum in Azov, Rostov Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Azov_Fortress",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rostov, Southern Russia",
+      "summary": "Azov Fortress — Fortress and museum in Azov, Rostov Oblast, Russia."
+    },
+    {
+      "id": "rostov-holy-cross-church-rostov-na-donu",
+      "name": "Holy Cross Church, Rostov-na-Donu",
+      "built": 1786,
+      "yearDisplay": "1786",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 47.290417,
+      "lng": 39.721944,
+      "condition": "Church in Rostov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Cross_Church,_Rostov-on-Don",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Holy Cross Church, Rostov-on-Don",
+      "location": "Rostov, Southern Russia",
+      "summary": "Holy Cross Church, Rostov-na-Donu — Church in Rostov, Russia."
+    },
+    {
+      "id": "rostov-chekov-theatre",
+      "name": "Chekov Theatre",
+      "built": 1827,
+      "yearDisplay": "1827",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 47.2161,
+      "lng": 38.9286,
+      "condition": "Theatre in Taganrog, Rostov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taganrog_Theatre",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Taganrog Theatre",
+      "location": "Rostov, Southern Russia",
+      "summary": "Chekov Theatre — Theatre in Taganrog, Rostov, Russia."
+    },
+    {
+      "id": "rostov-alferaki-palace",
+      "name": "Alferaki Palace",
+      "built": 1848,
+      "yearDisplay": "1848",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 47.213333,
+      "lng": 38.928056,
+      "condition": "Museum of local history in Ulitsa Frunze, Taganrog, Rostov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alferaki_Palace",
+      "notability": 41,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Rostov, Southern Russia",
+      "summary": "Alferaki Palace — Museum of local history in Ulitsa Frunze, Taganrog, Rostov, Russia."
+    },
+    {
+      "id": "rostov-peaceful-atom",
+      "name": "Peaceful Atom",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 47.52,
+      "lng": 42.204444,
+      "condition": "Monument in Volgodonsk, Rostov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Peaceful_Atom_(Volgodonsk)",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rostov, Southern Russia",
+      "summary": "Peaceful Atom — Monument in Volgodonsk, Rostov, Russia."
+    },
+    {
+      "id": "rostov-rostov-arena",
+      "name": "Rostov Arena",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 47.2094,
+      "lng": 39.7378,
+      "location": "Rostov, Southern Russia",
+      "condition": "Association football stadium in Rostov-on-Don, Russia",
+      "summary": "Rostov Arena — Association football stadium in Rostov-on-Don, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rostov_Arena",
+      "notability": 86
+    },
+    {
+      "id": "rostov-ska-skvo-stadium",
+      "name": "SKA SKVO Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 47.271667,
+      "lng": 39.727778,
+      "condition": "Stadium in Rostov-na-Donu, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/SKA_SKVO_Stadium",
+      "notability": 30,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Rostov, Southern Russia",
+      "summary": "SKA SKVO Stadium — Stadium in Rostov-na-Donu, Russia."
+    },
+    {
+      "id": "rostov-zmievskaya-balka",
+      "name": "Zmievskaya Balka",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 47.2456,
+      "lng": 39.6517,
+      "condition": "Russian site of Holocaust massacre in Rostov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zmievskaya_Balka",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rostov, Southern Russia",
+      "summary": "Zmievskaya Balka — Russian site of Holocaust massacre in Rostov, Russia."
+    },
+    {
+      "id": "rostov-cathedral-of-the-nativity-of-the-blessed-virgin-mary",
+      "name": "Cathedral of the Nativity of the Blessed Virgin Mary",
+      "built": 1854,
+      "yearDisplay": "1854",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 47.2172,
+      "lng": 39.7115,
+      "condition": "Eastern Orthodox cathedral in Rostov-on-Don, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rostov-on-Don_Cathedral",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Rostov-on-Don Cathedral",
+      "location": "Rostov, Southern Russia",
+      "summary": "Cathedral of the Nativity of the Blessed Virgin Mary — Eastern Orthodox cathedral in Rostov-on-Don, Russia."
+    },
+    {
+      "id": "rostov-ataman-palace",
+      "name": "Ataman Palace",
+      "built": 1863,
+      "yearDisplay": "1863",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 47.409573,
+      "lng": 40.101667,
+      "condition": "Building in Novocherkassk, Russia, former seat of the chief of Don Cossacks",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ataman_Palace",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rostov, Southern Russia",
+      "summary": "Ataman Palace — Building in Novocherkassk, Russia, former seat of the chief of Don Cossacks."
+    },
+    {
+      "id": "rostov-soldier-synagogue",
+      "name": "Soldier Synagogue",
+      "built": 1872,
+      "yearDisplay": "1872",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 47.217542,
+      "lng": 39.717953,
+      "condition": "Synagogue in Rostov-on-Don, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Soldier_Synagogue_(Rostov-on-Don)",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rostov, Southern Russia",
+      "summary": "Soldier Synagogue — Synagogue in Rostov-on-Don, Russia."
+    },
+    {
+      "id": "rostov-church-of-christ-the-savior",
+      "name": "Church of Christ the Savior",
+      "built": 1895,
+      "yearDisplay": "1895",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 47.304444,
+      "lng": 39.510556,
+      "condition": "Church in Rostov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Christ_the_Savior_(Krym)",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rostov, Southern Russia",
+      "summary": "Church of Christ the Savior — Church in Rostov, Russia."
+    },
+    {
+      "id": "rostov-st-alexander-nevsky-s-church-novocherkassk",
+      "name": "St. Alexander Nevsky's Church, Novocherkassk",
+      "built": 1896,
+      "yearDisplay": "1896",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 47.40778,
+      "lng": 40.1028,
+      "condition": "Temple in Novocherkassk, Rostov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Alexander_Nevsky's_Church,_Novocherkassk",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rostov, Southern Russia",
+      "summary": "St. Alexander Nevsky's Church, Novocherkassk — Temple in Novocherkassk, Rostov, Russia."
+    },
+    {
+      "id": "rostov-the-building-of-the-city-duma-rostov-on-don",
+      "name": "The building of the City Duma (Rostov-on-Don)",
+      "built": 1899,
+      "yearDisplay": "1899",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 47.221547,
+      "lng": 39.712586,
+      "condition": "Building in Rostov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rostov_City_Hall",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Rostov City Hall",
+      "location": "Rostov, Southern Russia",
+      "summary": "The building of the City Duma (Rostov-on-Don) — Building in Rostov, Russia."
+    },
+    {
+      "id": "rostov-novocherkassk-cathedral",
+      "name": "Novocherkassk Cathedral",
+      "built": 1904,
+      "yearDisplay": "1904",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 47.414,
+      "lng": 40.11,
+      "condition": "Eastern Orthodox cathedral in Novocherkassk, Rostov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Novocherkassk_Cathedral",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rostov, Southern Russia",
+      "summary": "Novocherkassk Cathedral — Eastern Orthodox cathedral in Novocherkassk, Rostov, Russia."
+    },
+    {
+      "id": "rostov-platov-south-russian-state-polytechnic-university",
+      "name": "Platov South-Russian State Polytechnic University",
+      "built": 1907,
+      "yearDisplay": "1907",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 47.416252,
+      "lng": 40.086798,
+      "condition": "Technical university in Novocherkassk, Rostov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/South_Russian_State_Polytechnic_University",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rostov, Southern Russia",
+      "summary": "Platov South-Russian State Polytechnic University — Technical university in Novocherkassk, Rostov, Russia."
+    },
+    {
+      "id": "rostov-ascension-church-rostov-on-don",
+      "name": "Ascension Church, Rostov-on-Don",
+      "built": 1913,
+      "yearDisplay": "1913",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 47.239086,
+      "lng": 39.716928,
+      "condition": "Church in Rostov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ascension_Church,_Rostov-on-Don",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rostov, Southern Russia",
+      "summary": "Ascension Church, Rostov-on-Don — Church in Rostov, Russia."
+    },
+    {
+      "id": "rostov-birthplace-of-anton-chekhov",
+      "name": "birthplace of Anton Chekhov",
+      "built": 1924,
+      "yearDisplay": "1924",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 47.206944,
+      "lng": 38.931389,
+      "condition": "Historic house in Taganrog, Rostov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Birthplace_of_Anton_Chekhov",
+      "notability": 37,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Rostov, Southern Russia",
+      "summary": "birthplace of Anton Chekhov — Historic house in Taganrog, Rostov, Russia."
+    },
+    {
+      "id": "rostov-rostov-zoo",
+      "name": "Rostov Zoo",
+      "built": 1927,
+      "yearDisplay": "1927",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 47.2526,
+      "lng": 39.671,
+      "condition": "Zoo in Rostov Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rostov_Zoo",
+      "notability": 33,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Rostov, Southern Russia",
+      "summary": "Rostov Zoo — Zoo in Rostov Oblast, Russia."
+    },
+    {
+      "id": "rostov-olimp-2",
+      "name": "Olimp-2",
+      "built": 1930,
+      "yearDisplay": "1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 47.243011,
+      "lng": 39.761053,
+      "condition": "Football stadium in Rostov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Olimp-2",
+      "notability": 39,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Rostov, Southern Russia",
+      "summary": "Olimp-2 — Football stadium in Rostov, Russia."
+    },
+    {
+      "id": "rostov-kamensk-crater",
+      "name": "Kamensk crater",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 48.35,
+      "lng": 40.5,
+      "condition": "Eocene impact crater in western Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kamensk_crater",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Rostov, Southern Russia",
+      "summary": "Kamensk crater — Eocene impact crater in western Russia."
+    },
+    {
+      "id": "rostov-house-of-soviets-q28790996",
+      "name": "House of Soviets",
+      "built": 1956,
+      "yearDisplay": "1956",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 47.221111,
+      "lng": 39.720833,
+      "condition": "Architectural structure in Rostov-on-Don, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/House_of_Soviets_(Rostov-on-Don)",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rostov, Southern Russia",
+      "summary": "House of Soviets — Architectural structure in Rostov-on-Don, Russia."
+    },
+    {
+      "id": "rostov-chekhov-monument",
+      "name": "Chekhov Monument",
+      "built": 1960,
+      "yearDisplay": "1960",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 47.210278,
+      "lng": 38.922222,
+      "condition": "Statue in Taganrog, Rostov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chekhov_Monument,_Taganrog",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Chekhov Monument, Taganrog",
+      "location": "Rostov, Southern Russia",
+      "summary": "Chekhov Monument — Statue in Taganrog, Rostov, Russia."
+    },
+    {
+      "id": "rostov-garibaldi-monument-in-taganrog",
+      "name": "Garibaldi Monument in Taganrog",
+      "built": 1961,
+      "yearDisplay": "1961",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 47.208056,
+      "lng": 38.949444,
+      "condition": "Sculpture in Rostov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Garibaldi_Monument_in_Taganrog",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rostov, Southern Russia",
+      "summary": "Garibaldi Monument in Taganrog — Sculpture in Rostov, Russia."
+    },
+    {
+      "id": "rostov-rostov-nature-reserve",
+      "name": "Rostov Nature Reserve",
+      "built": 1995,
+      "yearDisplay": "1995",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 46.5,
+      "lng": 43.0,
+      "condition": "Biosphere reserve in Russian Federation | designated in 2008 in Rostov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rostov_Nature_Reserve",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Rostov, Southern Russia",
+      "summary": "Rostov Nature Reserve — Biosphere reserve in Russian Federation | designated in 2008 in Rostov, Russia."
+    }
+  ]
+}

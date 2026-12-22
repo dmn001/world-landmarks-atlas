@@ -1,0 +1,121 @@
+{
+  "slug": "riau",
+  "name": "Riau",
+  "nation": "Sumatra",
+  "tagline": "Sumatra · 5 Notable Landmarks",
+  "bbox": [
+    100.0657,
+    -1.0849,
+    103.814,
+    2.5546
+  ],
+  "camera": {
+    "center": [
+      101.9399,
+      0.7349
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "riau-malacca-strait-bridge",
+      "name": "Malacca Strait Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 2.25,
+      "lng": 101.75,
+      "condition": "Planned bridge between Malaysia and Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Malacca_Strait_Bridge",
+      "notability": 32,
+      "themes": [],
+      "location": "Riau, Sumatra",
+      "summary": "Malacca Strait Bridge — Planned bridge between Malaysia and Indonesia."
+    },
+    {
+      "id": "riau-siak-sri-indrapura-palace",
+      "name": "Siak Sri Indrapura palace",
+      "built": 1893,
+      "yearDisplay": "1893",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 0.79481,
+      "lng": 102.048985,
+      "condition": "Sultanate palace in Riau, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Siak_Sri_Indrapura_Palace",
+      "notability": 30,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Riau, Sumatra",
+      "summary": "Siak Sri Indrapura palace — Sultanate palace in Riau, Indonesia."
+    },
+    {
+      "id": "riau-bukit-serene-palace",
+      "name": "Bukit Serene Palace",
+      "built": 1939,
+      "yearDisplay": "1939",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 1.48,
+      "lng": 101.726111,
+      "condition": "Palace in Johor Bahru, Johor, Malaysia, Riau",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Istana_Bukit_Serene",
+      "notability": 33,
+      "themes": [],
+      "aliases": "Istana Bukit Serene",
+      "location": "Riau, Sumatra",
+      "summary": "Bukit Serene Palace — Palace in Johor Bahru, Johor, Malaysia, Riau."
+    },
+    {
+      "id": "riau-bukit-tigapuluh-national-park",
+      "name": "Bukit Tigapuluh National Park",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -1.0,
+      "lng": 102.5,
+      "condition": "National park in Riau, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bukit_Tigapuluh_National_Park",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Riau, Sumatra",
+      "summary": "Bukit Tigapuluh National Park — National park in Riau, Indonesia."
+    },
+    {
+      "id": "riau-tesso-nilo-national-park",
+      "name": "Tesso Nilo National Park",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -0.166667,
+      "lng": 101.75,
+      "condition": "National park in Riau Province, Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tesso_Nilo_National_Park",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Riau, Sumatra",
+      "summary": "Tesso Nilo National Park — National park in Riau Province, Sumatra, Indonesia."
+    }
+  ]
+}

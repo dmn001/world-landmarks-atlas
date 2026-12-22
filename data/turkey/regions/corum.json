@@ -1,0 +1,105 @@
+{
+  "slug": "corum",
+  "name": "Çorum",
+  "nation": "Black Sea",
+  "tagline": "Black Sea · 4 Notable Landmarks",
+  "bbox": [
+    33.9642,
+    39.9076,
+    35.4579,
+    41.3108
+  ],
+  "camera": {
+    "center": [
+      34.7111,
+      40.6092
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "corum-yaz-l-kaya",
+      "name": "Yazılıkaya",
+      "built": -1300,
+      "yearDisplay": "1300 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 40.025,
+      "lng": 34.63278,
+      "condition": "Sanctuary of Hattusa, the capital city of the Hittite Empire in Çorum, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yazılıkaya",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Çorum, Black Sea",
+      "summary": "Yazılıkaya — Sanctuary of Hattusa, the capital city of the Hittite Empire in Çorum, Turkey."
+    },
+    {
+      "id": "corum-alacah-y-k",
+      "name": "Alacahöyük",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.233895,
+      "lng": 34.695575,
+      "condition": "Ancient Hittite site in northern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alaca_Höyük",
+      "notability": 61,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Çorum, Black Sea",
+      "summary": "Alacahöyük — Ancient Hittite site in northern Turkey."
+    },
+    {
+      "id": "corum-hattusa",
+      "name": "Hattusa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": -1200,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.019722,
+      "lng": 34.615278,
+      "location": "Çorum, Black Sea",
+      "condition": "Capital of Hittite empire in Çorum",
+      "summary": "Hattusa — Capital of Hittite empire in Çorum.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hattusa",
+      "notability": 116
+    },
+    {
+      "id": "corum-sapinuwa",
+      "name": "Sapinuwa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.252778,
+      "lng": 35.2375,
+      "condition": "Bronze Age Hittite city in Çorum, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sapinuwa",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Çorum, Black Sea",
+      "summary": "Sapinuwa — Bronze Age Hittite city in Çorum, Turkey."
+    }
+  ]
+}

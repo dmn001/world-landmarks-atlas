@@ -1,0 +1,186 @@
+{
+  "slug": "mato-grosso",
+  "name": "Mato Grosso",
+  "nation": "Central-West Brazil",
+  "tagline": "Central-West Brazil · 8 Notable Landmarks",
+  "bbox": [
+    -61.6113,
+    -18.0316,
+    -50.2357,
+    -7.3391
+  ],
+  "camera": {
+    "center": [
+      -55.9235,
+      -12.6853
+    ],
+    "zoom": 4.8,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "mato-grosso-kuhikugu",
+      "name": "Kuhikugu",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": -12.558333,
+      "lng": -53.111111,
+      "condition": "Archaeological site located in the Amazon Rainforest, Mato Grosso, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kuhikugu",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Mato Grosso, Central-West Brazil",
+      "summary": "Kuhikugu — Archaeological site located in the Amazon Rainforest, Mato Grosso, Brazil."
+    },
+    {
+      "id": "mato-grosso-pantanal",
+      "name": "Pantanal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": -17.4,
+      "lng": -57.5,
+      "location": "Mato Grosso, Central-West Brazil",
+      "condition": "UNESCO World Heritage Site · Tropical wetland mostly within Brazil, and portions in Bolivia and Paraguay",
+      "summary": "Pantanal — UNESCO World Heritage Site · Tropical wetland mostly within Brazil, and portions in Bolivia and Paraguay.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pantanal",
+      "notability": 136
+    },
+    {
+      "id": "mato-grosso-santa-elina-shelter",
+      "name": "Santa Elina shelter",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": -15.313301,
+      "lng": -56.523889,
+      "condition": "Archaeological site in Mato Grosso, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abrigo_de_Santa_Elina",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Abrigo de Santa Elina",
+      "location": "Mato Grosso, Central-West Brazil",
+      "summary": "Santa Elina shelter — Archaeological site in Mato Grosso, Brazil."
+    },
+    {
+      "id": "mato-grosso-araguainha-crater",
+      "name": "Araguainha crater",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -16.783333,
+      "lng": -52.983333,
+      "location": "Mato Grosso, Central-West Brazil",
+      "condition": "Impact crater in Mato Grosso, Brazil",
+      "summary": "Araguainha crater — Impact crater in Mato Grosso, Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Araguainha_crater",
+      "notability": 49
+    },
+    {
+      "id": "mato-grosso-pantanal-matogrossense-national-park",
+      "name": "Pantanal Matogrossense National Park",
+      "built": 1981,
+      "yearDisplay": "1981",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -17.65,
+      "lng": -57.433333,
+      "condition": "National park in Mato Grosso, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pantanal_Matogrossense_National_Park",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "location": "Mato Grosso, Central-West Brazil",
+      "summary": "Pantanal Matogrossense National Park — National park in Mato Grosso, Brazil."
+    },
+    {
+      "id": "mato-grosso-chapada-dos-guimar-es-national-park",
+      "name": "Chapada dos Guimarães National Park",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -15.304056,
+      "lng": -55.866861,
+      "condition": "National park in Mato Grosso, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chapada_dos_Guimarães_National_Park",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Mato Grosso, Central-West Brazil",
+      "summary": "Chapada dos Guimarães National Park — National park in Mato Grosso, Brazil."
+    },
+    {
+      "id": "mato-grosso-juruena-national-park",
+      "name": "Juruena National Park",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.346944,
+      "lng": -58.120556,
+      "condition": "National park in Brazil (declared 2006)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Juruena_National_Park",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Mato Grosso, Central-West Brazil",
+      "summary": "Juruena National Park — National park in Brazil (declared 2006)."
+    },
+    {
+      "id": "mato-grosso-arena-pantaloneta",
+      "name": "Arena Pantanal",
+      "aliases": "Arena Pantaloneta",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -15.604,
+      "lng": -56.1216,
+      "location": "Mato Grosso, Central-West Brazil",
+      "condition": "Stadium in Cuiabá, Mato Grosso, Brazil",
+      "summary": "Arena Pantanal — Stadium in Cuiabá, Mato Grosso, Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_Pantanal",
+      "notability": 73
+    }
+  ]
+}

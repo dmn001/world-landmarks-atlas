@@ -1,0 +1,226 @@
+{
+  "slug": "tver",
+  "name": "Tver",
+  "nation": "Central Russia",
+  "tagline": "Central Russia · 10 Notable Landmarks",
+  "bbox": [
+    30.7808,
+    55.6318,
+    38.3083,
+    58.8695
+  ],
+  "camera": {
+    "center": [
+      34.5446,
+      57.2507
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "tver-stolobny-island",
+      "name": "Stolobny Island",
+      "built": 1594,
+      "yearDisplay": "1594",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 57.2347,
+      "lng": 33.06126,
+      "condition": "Island on Lake Seliger in Tver Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stolobny_Island",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tver, Central Russia",
+      "summary": "Stolobny Island — Island on Lake Seliger in Tver Oblast, Russia."
+    },
+    {
+      "id": "tver-flooded-belfry",
+      "name": "Flooded Belfry",
+      "built": 1800,
+      "yearDisplay": "1800",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "renaissance",
+      "lat": 57.24391,
+      "lng": 37.85688,
+      "condition": "Bell tower in Kalyazin, Tver, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Flooded_Belfry",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tver, Central Russia",
+      "summary": "Flooded Belfry — Bell tower in Kalyazin, Tver, Russia."
+    },
+    {
+      "id": "tver-vyshny-volochyok-waterway",
+      "name": "Vyshny Volochyok Waterway",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 57.5845,
+      "lng": 34.55425,
+      "condition": "Canal system in Tver, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vyshny_Volochyok_Waterway",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tver, Central Russia",
+      "summary": "Vyshny Volochyok Waterway — Canal system in Tver, Russia."
+    },
+    {
+      "id": "tver-brosno",
+      "name": "Brosno",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 56.825556,
+      "lng": 31.941667,
+      "condition": "Lake in Tver Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Brosno",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Brosno",
+      "location": "Tver, Central Russia",
+      "summary": "Brosno — Lake in Tver Oblast, Russia."
+    },
+    {
+      "id": "tver-ivankovo-reservoir",
+      "name": "Ivankovo Reservoir",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 56.797778,
+      "lng": 36.896111,
+      "condition": "Reservoir in Tver and Moscow Oblasts, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ivankovo_Reservoir",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tver, Central Russia",
+      "summary": "Ivankovo Reservoir — Reservoir in Tver and Moscow Oblasts, Russia."
+    },
+    {
+      "id": "tver-mstino",
+      "name": "Mstino",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 57.6675,
+      "lng": 34.473056,
+      "condition": "Lake in Tver Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Mstino",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Mstino",
+      "location": "Tver, Central Russia",
+      "summary": "Mstino — Lake in Tver Oblast, Russia."
+    },
+    {
+      "id": "tver-seliger",
+      "name": "Seliger",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 57.189,
+      "lng": 33.083333,
+      "condition": "Lake system in Tver and Novgorod Oblasts, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Seliger",
+      "notability": 60,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Seliger",
+      "location": "Tver, Central Russia",
+      "summary": "Seliger — Lake system in Tver and Novgorod Oblasts, Russia."
+    },
+    {
+      "id": "tver-valdai-hills",
+      "name": "Valdai Hills",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 57.0,
+      "lng": 33.5,
+      "location": "Tver, Central Russia",
+      "condition": "Upland region in Tver, Russia",
+      "summary": "Valdai Hills — Upland region in Tver, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Valdai_Hills",
+      "notability": 82
+    },
+    {
+      "id": "tver-volgo",
+      "name": "Volgo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 56.931389,
+      "lng": 33.145278,
+      "condition": "Lake in Tver Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Volgo",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Volgo",
+      "location": "Tver, Central Russia",
+      "summary": "Volgo — Lake in Tver Oblast, Russia."
+    },
+    {
+      "id": "tver-rzhev-memorial-to-soviet-soldier",
+      "name": "Rzhev Memorial to Soviet Soldier",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 56.218611,
+      "lng": 34.262778,
+      "condition": "Soldier statue in Tver, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rzhev_Memorial_to_the_Soviet_Soldier",
+      "notability": 39,
+      "themes": [],
+      "aliases": "Rzhev Memorial to the Soviet Soldier",
+      "location": "Tver, Central Russia",
+      "summary": "Rzhev Memorial to Soviet Soldier — Soldier statue in Tver, Russia."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "slug": "altai-krai",
+  "name": "Altai Krai",
+  "nation": "Siberia",
+  "tagline": "Siberia · 4 Notable Landmarks",
+  "bbox": [
+    77.7847,
+    50.6346,
+    87.1875,
+    54.488
+  ],
+  "camera": {
+    "center": [
+      82.4861,
+      52.5613
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "altai-krai-denisova-cave",
+      "name": "Denisova Cave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "era": "industrial",
+      "lat": 51.397581,
+      "lng": 84.676206,
+      "location": "Altai Krai, Siberia",
+      "condition": "Cave in Altai Krai",
+      "summary": "Denisova Cave — Cave in Altai Krai.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Denisova_Cave",
+      "notability": 72
+    },
+    {
+      "id": "altai-krai-okladnikov-cave",
+      "name": "Okladnikov Cave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 51.732126,
+      "lng": 84.037126,
+      "condition": "Cave in Soloneshensky District, Altai Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Okladnikov_Cave",
+      "notability": 42,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "location": "Altai Krai, Siberia",
+      "summary": "Okladnikov Cave — Cave in Soloneshensky District, Altai Krai, Russia."
+    },
+    {
+      "id": "altai-krai-burlinskoye",
+      "name": "Burlinskoye",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 53.136622,
+      "lng": 78.41405,
+      "condition": "Lake in Altai Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Burlinskoye",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Altai Krai, Siberia",
+      "summary": "Burlinskoye — Lake in Altai Krai, Russia."
+    },
+    {
+      "id": "altai-krai-lake-kulunda",
+      "name": "Lake Kulunda",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 53.0,
+      "lng": 79.516667,
+      "condition": "Lake in Altai Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Kulunda",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Altai Krai, Siberia",
+      "summary": "Lake Kulunda — Lake in Altai Krai, Russia."
+    }
+  ]
+}

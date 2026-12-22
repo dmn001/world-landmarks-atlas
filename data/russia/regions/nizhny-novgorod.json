@@ -1,0 +1,324 @@
+{
+  "slug": "nizhny-novgorod",
+  "name": "Nizhny Novgorod",
+  "nation": "Volga",
+  "tagline": "Volga · 15 Notable Landmarks",
+  "bbox": [
+    41.7817,
+    54.471,
+    47.7685,
+    58.0892
+  ],
+  "camera": {
+    "center": [
+      44.7751,
+      56.2801
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "nizhny-novgorod-makaryev-monastery",
+      "name": "Makaryev Monastery",
+      "built": 1434,
+      "yearDisplay": "1434",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 56.08341,
+      "lng": 45.064348,
+      "condition": "Monastery in Makaryevo, Nizhny Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Makaryev_Monastery",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nizhny Novgorod, Volga",
+      "summary": "Makaryev Monastery — Monastery in Makaryevo, Nizhny Novgorod, Russia."
+    },
+    {
+      "id": "nizhny-novgorod-nizhny-novgorod-kremlin",
+      "name": "Nizhny Novgorod Kremlin",
+      "built": 1508,
+      "yearDisplay": "1508",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 56.32865,
+      "lng": 44.002862,
+      "condition": "Fortified complex in Nizhny Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nizhny_Novgorod_Kremlin",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nizhny Novgorod, Volga",
+      "summary": "Nizhny Novgorod Kremlin — Fortified complex in Nizhny Novgorod, Russia."
+    },
+    {
+      "id": "nizhny-novgorod-bolshaya-pokrovskaya-street",
+      "name": "Bolshaya Pokrovskaya Street",
+      "built": 1621,
+      "yearDisplay": "1621",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 56.322222,
+      "lng": 44.000556,
+      "condition": "Main street of Nizhny Novgorod in Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bolshaya_Pokrovskaya_Street",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nizhny Novgorod, Volga",
+      "summary": "Bolshaya Pokrovskaya Street — Main street of Nizhny Novgorod in Russia."
+    },
+    {
+      "id": "nizhny-novgorod-minin-and-pozharsky-square",
+      "name": "Minin and Pozharsky Square",
+      "built": 1641,
+      "yearDisplay": "1641",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 56.326944,
+      "lng": 44.005833,
+      "condition": "Main square of Nizhny Novgorod in Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Minin_and_Pozharsky_Square",
+      "notability": 35,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Nizhny Novgorod, Volga",
+      "summary": "Minin and Pozharsky Square — Main square of Nizhny Novgorod in Russia."
+    },
+    {
+      "id": "nizhny-novgorod-church-of-st-john-the-baptist-nizhny-novgorod",
+      "name": "Church of St. John the Baptist (Nizhny Novgorod)",
+      "built": 1683,
+      "yearDisplay": "1683",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 56.329775,
+      "lng": 43.997889,
+      "condition": "Church in Nizhny Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St._John_the_Baptist_(Nizhny_Novgorod)",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nizhny Novgorod, Volga",
+      "summary": "Church of St. John the Baptist (Nizhny Novgorod) — Church in Nizhny Novgorod, Russia."
+    },
+    {
+      "id": "nizhny-novgorod-stroganov-church",
+      "name": "Stroganov Church",
+      "built": 1719,
+      "yearDisplay": "1719",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 56.327406,
+      "lng": 43.985197,
+      "condition": "Church in Nizhny Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stroganov_Church",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nizhny Novgorod, Volga",
+      "summary": "Stroganov Church — Church in Nizhny Novgorod, Russia."
+    },
+    {
+      "id": "nizhny-novgorod-serafimo-diveyevsky-monastery",
+      "name": "Serafimo-Diveyevsky Monastery",
+      "built": 1780,
+      "yearDisplay": "1780",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 55.040519,
+      "lng": 43.246563,
+      "condition": "Monastery in Diveyevo, Nizhny Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Diveyevo_Convent",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Diveyevo Convent",
+      "location": "Nizhny Novgorod, Volga",
+      "summary": "Serafimo-Diveyevsky Monastery — Monastery in Diveyevo, Nizhny Novgorod, Russia."
+    },
+    {
+      "id": "nizhny-novgorod-nizhny-novgorod-stadium",
+      "name": "Nizhny Novgorod Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 56.3375,
+      "lng": 43.963333,
+      "location": "Nizhny Novgorod, Volga",
+      "condition": "Association football stadium in Nizhny Novgorod, Russia",
+      "summary": "Nizhny Novgorod Stadium — Association football stadium in Nizhny Novgorod, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nizhny_Novgorod_Stadium",
+      "notability": 78
+    },
+    {
+      "id": "nizhny-novgorod-sura-ionospheric-heating-facility",
+      "name": "Sura Ionospheric Heating Facility",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 56.119722,
+      "lng": 46.034722,
+      "condition": "Radioastronomical observatory in Nizhny Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sura_Ionospheric_Heating_Facility",
+      "notability": 34,
+      "themes": [],
+      "location": "Nizhny Novgorod, Volga",
+      "summary": "Sura Ionospheric Heating Facility — Radioastronomical observatory in Nizhny Novgorod, Russia."
+    },
+    {
+      "id": "nizhny-novgorod-nizhny-novgorod-railway-station",
+      "name": "Nizhny Novgorod railway station",
+      "built": 1862,
+      "yearDisplay": "1862",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 56.321897,
+      "lng": 43.946063,
+      "condition": "Railway station in Nizhny Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nizhny_Novgorod_railway_station",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nizhny Novgorod, Volga",
+      "summary": "Nizhny Novgorod railway station — Railway station in Nizhny Novgorod, Russia."
+    },
+    {
+      "id": "nizhny-novgorod-alexander-nevsky-cathedral-nizhny-novgorod",
+      "name": "Alexander Nevsky Cathedral, Nizhny Novgorod",
+      "built": 1881,
+      "yearDisplay": "1881",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 56.333789,
+      "lng": 43.971308,
+      "condition": "Russian Orthodox cathedral in Nizhny Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alexander_Nevsky_Cathedral,_Nizhny_Novgorod",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nizhny Novgorod, Volga",
+      "summary": "Alexander Nevsky Cathedral, Nizhny Novgorod — Russian Orthodox cathedral in Nizhny Novgorod, Russia."
+    },
+    {
+      "id": "nizhny-novgorod-shukhov-tower-on-the-oka-river",
+      "name": "Shukhov tower on the Oka River",
+      "built": 1929,
+      "yearDisplay": "1929",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 56.193397,
+      "lng": 43.543733,
+      "condition": "Transmission tower, hyperboloid structure, architectural landmark in Nizhny Novgorod Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shukhov_Tower_on_the_Oka_River",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nizhny Novgorod, Volga",
+      "summary": "Shukhov tower on the Oka River — Transmission tower, hyperboloid structure, architectural landmark in Nizhny Novgorod Oblast, Russia."
+    },
+    {
+      "id": "nizhny-novgorod-lokomotiv-stadium",
+      "name": "Lokomotiv Stadium",
+      "built": 1932,
+      "yearDisplay": "1932",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 56.309435,
+      "lng": 43.930403,
+      "condition": "Multi-purpose stadium in Nizhny Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lokomotiv_Stadium_(Nizhny_Novgorod)",
+      "notability": 33,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Nizhny Novgorod, Volga",
+      "summary": "Lokomotiv Stadium — Multi-purpose stadium in Nizhny Novgorod, Russia."
+    },
+    {
+      "id": "nizhny-novgorod-chkalov-stairs",
+      "name": "Chkalov Stairs",
+      "built": 1943,
+      "yearDisplay": "1943",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 56.331213,
+      "lng": 44.009492,
+      "condition": "Staircase, a landmark of Nizhny Novgorod in Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chkalov_Stairs",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nizhny Novgorod, Volga",
+      "summary": "Chkalov Stairs — Staircase, a landmark of Nizhny Novgorod in Russia."
+    },
+    {
+      "id": "nizhny-novgorod-lake-svetloyar",
+      "name": "Lake Svetloyar",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 56.819167,
+      "lng": 45.091667,
+      "condition": "Lake in Nizhny Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Svetloyar",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nizhny Novgorod, Volga",
+      "summary": "Lake Svetloyar — Lake in Nizhny Novgorod, Russia."
+    }
+  ]
+}

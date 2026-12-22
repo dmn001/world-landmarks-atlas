@@ -1,0 +1,80 @@
+{
+  "title": "China",
+  "unit": "province",
+  "unitPlural": "Provinces",
+  "allSlug": "all-china",
+  "allName": "All China",
+  "allCamera": {
+    "center": [
+      104.1798,
+      36.9051
+    ],
+    "zoom": 3.2,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "groups": [
+    "North China",
+    "Northeast China",
+    "East China",
+    "South Central China",
+    "Southwest China",
+    "Northwest China"
+  ],
+  "groupCameras": {
+    "North China": {
+      "center": [
+        111.6235,
+        43.9539
+      ],
+      "zoom": 4.0,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Northeast China": {
+      "center": [
+        126.8101,
+        46.1452
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "East China": {
+      "center": [
+        118.1236,
+        30.9841
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "South Central China": {
+      "center": [
+        110.8288,
+        27.2673
+      ],
+      "zoom": 4.0,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Southwest China": {
+      "center": [
+        94.2782,
+        28.7946
+      ],
+      "zoom": 4.0,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Northwest China": {
+      "center": [
+        92.4145,
+        40.3503
+      ],
+      "zoom": 4.0,
+      "pitch": 40,
+      "bearing": 0
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "tabasco",
+  "name": "Tabasco",
+  "nation": "Southern Mexico",
+  "tagline": "Southern Mexico · 3 Notable Landmarks",
+  "bbox": [
+    -94.1371,
+    17.2519,
+    -90.9909,
+    18.6485
+  ],
+  "camera": {
+    "center": [
+      -92.564,
+      17.9502
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "tabasco-comalcalco",
+      "name": "Comalcalco",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 18.279444,
+      "lng": -93.201111,
+      "condition": "Ancient Mayan site in Tabasco, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Comalcalco_(archaeological_site)",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tabasco, Southern Mexico",
+      "summary": "Comalcalco — Ancient Mayan site in Tabasco, Mexico."
+    },
+    {
+      "id": "tabasco-la-venta",
+      "name": "La Venta",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 18.105278,
+      "lng": -94.031667,
+      "location": "Tabasco, Southern Mexico",
+      "condition": "Archaeological site in Tabasco",
+      "summary": "La Venta — Archaeological site in Tabasco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Venta",
+      "notability": 59
+    },
+    {
+      "id": "tabasco-cueva-de-villa-luz",
+      "name": "Cueva de Villa Luz",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 17.44366,
+      "lng": -92.764773,
+      "condition": "Cave in Tabasco, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Villa_Luz_Cave",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Villa Luz Cave",
+      "location": "Tabasco, Southern Mexico",
+      "summary": "Cueva de Villa Luz — Cave in Tabasco, Mexico."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "slug": "maranhao",
+  "name": "Maranhão",
+  "nation": "Northeast Brazil",
+  "tagline": "Northeast Brazil · 3 Notable Landmarks",
+  "bbox": [
+    -48.7432,
+    -10.3177,
+    -41.8125,
+    -1.0551
+  ],
+  "camera": {
+    "center": [
+      -45.2779,
+      -5.6864
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "maranhao-historic-centre-of-s-o-lu-s",
+      "name": "Historic Centre of São Luís",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": -2.527733,
+      "lng": -44.305795,
+      "location": "Maranhão, Northeast Brazil",
+      "condition": "Human settlement in Brazil, UNESCO World Heritage site",
+      "summary": "Historic Centre of São Luís — Human settlement in Brazil, UNESCO World Heritage site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Centre_of_São_Luís",
+      "notability": 49
+    },
+    {
+      "id": "maranhao-len-is-maranhenses-national-park",
+      "name": "Lençóis Maranhenses National Park",
+      "built": 1981,
+      "yearDisplay": "1981",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -2.483333,
+      "lng": -43.133333,
+      "location": "Maranhão, Northeast Brazil",
+      "condition": "UNESCO World Heritage Site · National park in northeastern Brazil, known for its rolling dunes and fresh water lagoons",
+      "summary": "Lençóis Maranhenses National Park — UNESCO World Heritage Site · National park in northeastern Brazil, known for its rolling dunes and fresh water lagoons.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lençóis_Maranhenses_National_Park",
+      "notability": 112
+    },
+    {
+      "id": "maranhao-castel-o-q1309033",
+      "name": "Castelão",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -2.548611,
+      "lng": -44.259722,
+      "condition": "Football stadium in Maranhão, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castelão_(Maranhão)",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Maranhão, Northeast Brazil",
+      "summary": "Castelão — Football stadium in Maranhão, Brazil."
+    }
+  ]
+}

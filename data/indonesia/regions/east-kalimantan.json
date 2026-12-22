@@ -1,0 +1,179 @@
+{
+  "slug": "east-kalimantan",
+  "name": "East Kalimantan",
+  "nation": "Kalimantan",
+  "tagline": "Kalimantan · 8 Notable Landmarks",
+  "bbox": [
+    113.7764,
+    -2.363,
+    119.0117,
+    4.3968
+  ],
+  "camera": {
+    "center": [
+      116.394,
+      1.0169
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "east-kalimantan-kutai-kartanegara-bridge",
+      "name": "Kutai Kartanegara Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": -0.444433,
+      "lng": 117.00288,
+      "condition": "Bridge in East Kalimantan, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kutai_Kartanegara_Bridge",
+      "notability": 32,
+      "themes": [],
+      "location": "East Kalimantan, Kalimantan",
+      "summary": "Kutai Kartanegara Bridge — Bridge in East Kalimantan, Indonesia."
+    },
+    {
+      "id": "east-kalimantan-lubang-jeriji-sal-h",
+      "name": "Lubang Jeriji Saléh",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 1.241472,
+      "lng": 117.329111,
+      "condition": "Limestone cave in East Kalimantan, Borneo, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lubang_Jeriji_Saléh",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "East Kalimantan, Kalimantan",
+      "summary": "Lubang Jeriji Saléh — Limestone cave in East Kalimantan, Borneo, Indonesia."
+    },
+    {
+      "id": "east-kalimantan-palaran-stadium",
+      "name": "Palaran Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -0.5864,
+      "lng": 117.13142,
+      "condition": "Stadium in East Kalimantan, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palaran_Stadium",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "East Kalimantan, Kalimantan",
+      "summary": "Palaran Stadium — Stadium in East Kalimantan, Indonesia."
+    },
+    {
+      "id": "east-kalimantan-segiri-stadium",
+      "name": "Segiri Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -0.493091,
+      "lng": 117.149352,
+      "condition": "Stadium in Samarinda, East Kalimantan, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Segiri_Stadium",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "East Kalimantan, Kalimantan",
+      "summary": "Segiri Stadium — Stadium in Samarinda, East Kalimantan, Indonesia."
+    },
+    {
+      "id": "east-kalimantan-kutai-national-park",
+      "name": "Kutai National Park",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 0.366667,
+      "lng": 117.266667,
+      "condition": "National park in East Kalimantan, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kutai_National_Park",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "East Kalimantan, Kalimantan",
+      "summary": "Kutai National Park — National park in East Kalimantan, Indonesia."
+    },
+    {
+      "id": "east-kalimantan-kayan-mentarang-national-park",
+      "name": "Kayan Mentarang National Park",
+      "built": 1996,
+      "yearDisplay": "1996",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 2.871817,
+      "lng": 115.378575,
+      "condition": "National park in Kalimantan (Borneo), East Kalimantan, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kayan_Mentarang_National_Park",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "East Kalimantan, Kalimantan",
+      "summary": "Kayan Mentarang National Park — National park in Kalimantan (Borneo), East Kalimantan, Indonesia."
+    },
+    {
+      "id": "east-kalimantan-batakan-stadium",
+      "name": "Batakan Stadium",
+      "built": 2017,
+      "yearDisplay": "2017",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -1.233167,
+      "lng": 116.943333,
+      "condition": "Football stadium in Balikpapan, East Kalimantan, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Batakan_Stadium",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "East Kalimantan, Kalimantan",
+      "summary": "Batakan Stadium — Football stadium in Balikpapan, East Kalimantan, Indonesia."
+    },
+    {
+      "id": "east-kalimantan-garuda-palace",
+      "name": "Garuda Palace",
+      "built": 2022,
+      "yearDisplay": "2022",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": -0.960612,
+      "lng": 116.693663,
+      "condition": "Official residence and office of the President of Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Garuda_Palace",
+      "notability": 39,
+      "themes": [],
+      "location": "East Kalimantan, Kalimantan",
+      "summary": "Garuda Palace — Official residence and office of the President of Indonesia."
+    }
+  ]
+}

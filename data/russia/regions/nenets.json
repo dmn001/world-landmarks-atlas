@@ -1,0 +1,63 @@
+{
+  "slug": "nenets",
+  "name": "Nenets",
+  "nation": "Northwest Russia",
+  "tagline": "Northwest Russia · 2 Notable Landmarks",
+  "bbox": [
+    43.2737,
+    65.8081,
+    65.6544,
+    70.4798
+  ],
+  "camera": {
+    "center": [
+      54.4641,
+      67.8378
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "nenets-pustozersk",
+      "name": "Pustozersk",
+      "built": 1499,
+      "yearDisplay": "1499",
+      "ruinedYear": 1962,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 67.536389,
+      "lng": 52.586389,
+      "condition": "Defunct town in Nenets, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pustozersk",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nenets, Northwest Russia",
+      "summary": "Pustozersk — Defunct town in Nenets, Russia."
+    },
+    {
+      "id": "nenets-kara-crater",
+      "name": "Kara crater",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 69.1,
+      "lng": 64.15,
+      "condition": "Meteorite crater in northern Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kara_crater",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nenets, Northwest Russia",
+      "summary": "Kara crater — Meteorite crater in northern Russia."
+    }
+  ]
+}

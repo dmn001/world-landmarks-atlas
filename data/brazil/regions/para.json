@@ -1,0 +1,369 @@
+{
+  "slug": "para",
+  "name": "Pará",
+  "nation": "North Brazil",
+  "tagline": "North Brazil · 17 Notable Landmarks",
+  "bbox": [
+    -58.972,
+    -9.844,
+    -46.0647,
+    2.609
+  ],
+  "camera": {
+    "center": [
+      -52.5183,
+      -3.6175
+    ],
+    "zoom": 4.8,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "para-our-lady-of-grace-cathedral",
+      "name": "Our Lady of Grace Cathedral",
+      "built": 1748,
+      "yearDisplay": "1748",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": -1.45621,
+      "lng": -48.50469,
+      "condition": "Church in Belém, Pará, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Grace_Cathedral,_Belém",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Our Lady of Grace Cathedral, Belém",
+      "location": "Pará, North Brazil",
+      "summary": "Our Lady of Grace Cathedral — Church in Belém, Pará, Brazil."
+    },
+    {
+      "id": "para-caraj-s-mine",
+      "name": "Carajás Mine",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -6.058611,
+      "lng": -50.176944,
+      "condition": "Iron mine in Pará, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Carajás_mine",
+      "notability": 34,
+      "themes": [],
+      "location": "Pará, North Brazil",
+      "summary": "Carajás Mine — Iron mine in Pará, Brazil."
+    },
+    {
+      "id": "para-serra-pelada",
+      "name": "Serra Pelada",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -5.944273,
+      "lng": -49.66472,
+      "condition": "Former large gold mine in Pará, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Serra_Pelada",
+      "notability": 40,
+      "themes": [],
+      "location": "Pará, North Brazil",
+      "summary": "Serra Pelada — Former large gold mine in Pará, Brazil."
+    },
+    {
+      "id": "para-museu-paraense-em-lio-goeldi",
+      "name": "Museu Paraense Emílio Goeldi",
+      "built": 1866,
+      "yearDisplay": "1866",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -1.4525,
+      "lng": -48.476389,
+      "condition": "Natural history museum, arboretum, zoological garden in Pará, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museu_Paraense_Emílio_Goeldi",
+      "notability": 31,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Pará, North Brazil",
+      "summary": "Museu Paraense Emílio Goeldi — Natural history museum, arboretum, zoological garden in Pará, Brazil."
+    },
+    {
+      "id": "para-theatro-da-paz",
+      "name": "Theatro da Paz",
+      "built": 1878,
+      "yearDisplay": "1878",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -1.452778,
+      "lng": -48.493611,
+      "condition": "Theatre in city Belém of Pará, at North Regional in Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Theatro_da_Paz",
+      "notability": 37,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Pará, North Brazil",
+      "summary": "Theatro da Paz — Theatre in city Belém of Pará, at North Regional in Brazil."
+    },
+    {
+      "id": "para-bosque-rodrigues-alves",
+      "name": "Bosque Rodrigues Alves",
+      "built": 1883,
+      "yearDisplay": "1883",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -1.430556,
+      "lng": -48.456389,
+      "condition": "Botanical garden in Belém, Pará, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rodrigues_Alves_Park",
+      "notability": 39,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Rodrigues Alves Park",
+      "location": "Pará, North Brazil",
+      "summary": "Bosque Rodrigues Alves — Botanical garden in Belém, Pará, Brazil."
+    },
+    {
+      "id": "para-ver-o-peso-market",
+      "name": "Ver-o-Peso Market",
+      "built": 1901,
+      "yearDisplay": "1901",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -1.452435,
+      "lng": -48.503778,
+      "condition": "Market in Belém, Pará, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ver-o-peso",
+      "notability": 30,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Pará, North Brazil",
+      "summary": "Ver-o-Peso Market — Market in Belém, Pará, Brazil."
+    },
+    {
+      "id": "para-basilica-of-our-lady-of-nazareth-of-exile",
+      "name": "Basilica of Our Lady of Nazareth of Exile",
+      "built": 1909,
+      "yearDisplay": "1909",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": -1.452686,
+      "lng": -48.481035,
+      "condition": "Church in Belém, Pára, Pará, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Nazareth_of_Exile",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Pará, North Brazil",
+      "summary": "Basilica of Our Lady of Nazareth of Exile — Church in Belém, Pára, Pará, Brazil."
+    },
+    {
+      "id": "para-est-dio-da-curuz",
+      "name": "Estádio da Curuzú",
+      "built": 1914,
+      "yearDisplay": "1914",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -1.444008,
+      "lng": -48.462958,
+      "condition": "Football stadium in Belém, Pará, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estádio_da_Curuzu",
+      "notability": 33,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Pará, North Brazil",
+      "summary": "Estádio da Curuzú — Football stadium in Belém, Pará, Brazil."
+    },
+    {
+      "id": "para-baen-o",
+      "name": "Baenão",
+      "built": 1917,
+      "yearDisplay": "1917",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -1.445,
+      "lng": -48.465833,
+      "condition": "Football stadium in Pará, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baenão",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Pará, North Brazil",
+      "summary": "Baenão — Football stadium in Pará, Brazil."
+    },
+    {
+      "id": "para-alter-do-ch-o",
+      "name": "Alter do Chão",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -2.516667,
+      "lng": -54.95,
+      "condition": "Beach in Santarém, Pará, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alter_do_Chão,_Pará",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Alter do Chão, Pará",
+      "location": "Pará, North Brazil",
+      "summary": "Alter do Chão — Beach in Santarém, Pará, Brazil."
+    },
+    {
+      "id": "para-amazon-reef",
+      "name": "Amazon Reef",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 1.0,
+      "lng": -49.0,
+      "condition": "Reef system in the Atlantic Ocean, Pará, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amazon_Reef",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Pará, North Brazil",
+      "summary": "Amazon Reef — Reef system in the Atlantic Ocean, Pará, Brazil."
+    },
+    {
+      "id": "para-caverna-da-pedra-pintada",
+      "name": "Caverna da Pedra Pintada",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -5.666667,
+      "lng": -52.733333,
+      "condition": "Archaeological site in Pará, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Caverna_da_Pedra_Pintada",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Pará, North Brazil",
+      "summary": "Caverna da Pedra Pintada — Archaeological site in Pará, Brazil."
+    },
+    {
+      "id": "para-amaz-nia-national-park",
+      "name": "Amazônia National Park",
+      "built": 1974,
+      "yearDisplay": "1974",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -4.439444,
+      "lng": -56.840278,
+      "condition": "National park of Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amazônia_National_Park",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Pará, North Brazil",
+      "summary": "Amazônia National Park — National park of Brazil."
+    },
+    {
+      "id": "para-tucuru-hydroelectric-power-plant",
+      "name": "Tucuruí Hydroelectric Power Plant",
+      "aliases": "Tucuruí Dam",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": -3.832472,
+      "lng": -49.649139,
+      "location": "Pará, North Brazil",
+      "condition": "Hydroelectric power plant in Tucuruí, Pará, Brazil",
+      "summary": "Tucuruí Hydroelectric Power Plant — Hydroelectric power plant in Tucuruí, Pará, Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tucuruí_Dam",
+      "notability": 51
+    },
+    {
+      "id": "para-est-dio-estadual-jornalista-edgar-augusto-proen-a",
+      "name": "Estádio Estadual Jornalista Edgar Augusto Proença",
+      "built": 1978,
+      "yearDisplay": "1978",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -1.381111,
+      "lng": -48.444,
+      "condition": "Football stadium in Pará, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mangueirão",
+      "notability": 45,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Mangueirão",
+      "location": "Pará, North Brazil",
+      "summary": "Estádio Estadual Jornalista Edgar Augusto Proença — Football stadium in Pará, Brazil."
+    },
+    {
+      "id": "para-belo-monte-hydroelectric-power-plant",
+      "name": "Belo Monte Hydroelectric Power Plant",
+      "aliases": "Belo Monte Dam",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": -3.127778,
+      "lng": -51.775833,
+      "location": "Pará, North Brazil",
+      "condition": "Hydroelectric power plant in Pará, Brazil",
+      "summary": "Belo Monte Hydroelectric Power Plant — Hydroelectric power plant in Pará, Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Belo_Monte_Dam",
+      "notability": 56
+    }
+  ]
+}

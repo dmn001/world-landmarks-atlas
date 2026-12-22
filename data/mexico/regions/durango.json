@@ -1,0 +1,82 @@
+{
+  "slug": "durango",
+  "name": "Durango",
+  "nation": "Northern Mexico",
+  "tagline": "Northern Mexico · 3 Notable Landmarks",
+  "bbox": [
+    -107.1263,
+    22.3191,
+    -102.4903,
+    26.8386
+  ],
+  "camera": {
+    "center": [
+      -104.8083,
+      24.5788
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "durango-corona-stadium",
+      "name": "Corona Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 25.629145,
+      "lng": -103.379417,
+      "condition": "Football (soccer) stadium in Torreón, Coahuila, Mexico, home venue for Santos Laguna",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Corona",
+      "notability": 47,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Estadio Corona",
+      "location": "Durango, Northern Mexico",
+      "summary": "Corona Stadium — Football (soccer) stadium in Torreón, Coahuila, Mexico, home venue for Santos Laguna."
+    },
+    {
+      "id": "durango-mapim-silent-zone",
+      "name": "Mapimí Silent Zone",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 26.686189,
+      "lng": -103.747322,
+      "condition": "Region in Northwest Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mapimí_Silent_Zone",
+      "notability": 45,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Durango, Northern Mexico",
+      "summary": "Mapimí Silent Zone — Region in Northwest Mexico."
+    },
+    {
+      "id": "durango-baluarte-bridge",
+      "name": "Baluarte Bridge",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 23.534343,
+      "lng": -105.7596,
+      "location": "Durango, Northern Mexico",
+      "condition": "Cable-stayed bridge in Durango, Mexico",
+      "summary": "Baluarte Bridge — Cable-stayed bridge in Durango, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baluarte_Bridge",
+      "notability": 54
+    }
+  ]
+}

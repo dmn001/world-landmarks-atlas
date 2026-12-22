@@ -1,0 +1,725 @@
+{
+  "slug": "henan",
+  "name": "Henan",
+  "nation": "South Central China",
+  "tagline": "South Central China · 35 Notable Landmarks",
+  "bbox": [
+    110.3277,
+    31.3951,
+    116.6412,
+    36.3653
+  ],
+  "camera": {
+    "center": [
+      113.4844,
+      33.8802
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "henan-huanbei",
+      "name": "Huanbei",
+      "built": -1350,
+      "yearDisplay": "1350 BC",
+      "ruinedYear": -1300,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 36.13,
+      "lng": 114.34,
+      "condition": "Archaeological site in Henan, People's Republic of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Huanbei",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Huanbei — Archaeological site in Henan, People's Republic of China."
+    },
+    {
+      "id": "henan-white-horse-temple",
+      "name": "White Horse Temple",
+      "built": 68,
+      "yearDisplay": "68",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 34.723889,
+      "lng": 112.599722,
+      "condition": "First Buddhist temple in Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/White_Horse_Temple",
+      "notability": 65,
+      "themes": [
+        "historic"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "White Horse Temple — First Buddhist temple in Henan, China."
+    },
+    {
+      "id": "henan-fawang-temple",
+      "name": "Fawang Temple",
+      "built": 71,
+      "yearDisplay": "71",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 34.5035,
+      "lng": 113.0206,
+      "condition": "Buddhist temple at Mount Song, Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fawang_Temple",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Fawang Temple — Buddhist temple at Mount Song, Henan, China."
+    },
+    {
+      "id": "henan-shaolin-monastery",
+      "name": "Shaolin Monastery",
+      "built": 495,
+      "yearDisplay": "495",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 34.50709,
+      "lng": 112.93569,
+      "location": "Henan, South Central China",
+      "condition": "Chan Buddhist temple in Dengfeng county, Henan, China",
+      "summary": "Shaolin Monastery — Chan Buddhist temple in Dengfeng county, Henan, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shaolin_Monastery",
+      "notability": 106
+    },
+    {
+      "id": "henan-songyue-pagoda",
+      "name": "Songyue Pagoda",
+      "built": 523,
+      "yearDisplay": "523",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 34.501611,
+      "lng": 113.015917,
+      "condition": "One of the few intact sixth-century pagodas in China, located at the Songyue Monastery on Mount Song",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Songyue_Pagoda",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Songyue Pagoda — One of the few intact sixth-century pagodas in China, located at the Songyue Monastery on Mount Song."
+    },
+    {
+      "id": "henan-pagoda-forest-at-shaolin-temple",
+      "name": "Pagoda Forest at Shaolin Temple",
+      "built": 791,
+      "yearDisplay": "791",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 34.505278,
+      "lng": 112.938611,
+      "condition": "Number of stone or brick pagodas in Henan province, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pagoda_Forest_at_Shaolin_Temple",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Pagoda Forest at Shaolin Temple — Number of stone or brick pagodas in Henan province, China."
+    },
+    {
+      "id": "henan-iron-pagoda",
+      "name": "Iron Pagoda",
+      "built": 1049,
+      "yearDisplay": "1049",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 34.816667,
+      "lng": 114.364889,
+      "condition": "Pagoda in Kaifeng, Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Iron_Pagoda",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Iron Pagoda — Pagoda in Kaifeng, Henan, China."
+    },
+    {
+      "id": "henan-ru-ware",
+      "name": "Ru ware",
+      "built": 1100,
+      "yearDisplay": "1100",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 33.92719,
+      "lng": 112.85644,
+      "condition": "Chinese pottery made by the Song dynasty around 1100 AD in Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ru_ware",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Ru ware — Chinese pottery made by the Song dynasty around 1100 AD in Henan, China."
+    },
+    {
+      "id": "henan-cao-cao-mausoleum",
+      "name": "Cao Cao Mausoleum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.240833,
+      "lng": 114.259722,
+      "condition": "Mausoleum in Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cao_Cao_Mausoleum",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Cao Cao Mausoleum — Mausoleum in Henan, China."
+    },
+    {
+      "id": "henan-dahuting",
+      "name": "Dahuting",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 34.513056,
+      "lng": 113.286667,
+      "condition": "Archaeological site in Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dahuting",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Dahuting — Archaeological site in Henan, China."
+    },
+    {
+      "id": "henan-daxiangguo-temple",
+      "name": "Daxiangguo Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 34.792778,
+      "lng": 114.348889,
+      "condition": "Building in Kaifeng, Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Daxiangguo_Temple",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Daxiangguo Temple — Building in Kaifeng, Henan, China."
+    },
+    {
+      "id": "henan-dengfeng",
+      "name": "Dengfeng",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 34.46031,
+      "lng": 113.02803,
+      "location": "Henan, South Central China",
+      "condition": "UNESCO World Heritage Site · County-level city in Henan, China",
+      "summary": "Dengfeng — UNESCO World Heritage Site · County-level city in Henan, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dengfeng",
+      "notability": 103
+    },
+    {
+      "id": "henan-dragon-pavilion",
+      "name": "Dragon Pavilion",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 34.8095,
+      "lng": 114.347,
+      "condition": "Qing Dynasty building in Kaifeng, China. Built on the former site of the imperial palace of the Northern Song Dynasty",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dragon_Pavilion",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Dragon Pavilion — Qing Dynasty building in Kaifeng, China. Built on the former site of the imperial palace of the Northern Song Dynasty."
+    },
+    {
+      "id": "henan-erligang-culture",
+      "name": "Erligang culture",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 34.754,
+      "lng": 113.676,
+      "condition": "Bronze Age culture in Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Erligang_culture",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Erligang culture — Bronze Age culture in Henan, China."
+    },
+    {
+      "id": "henan-erlitou",
+      "name": "Erlitou",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 34.6925,
+      "lng": 112.69,
+      "condition": "Archaeological site in Yanshi, Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Erlitou",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Erlitou — Archaeological site in Yanshi, Henan, China."
+    },
+    {
+      "id": "henan-erqi-memorial-tower",
+      "name": "Erqi Memorial Tower",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 34.752,
+      "lng": 113.666,
+      "condition": "Tower in Zhengzhou, Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Erqi_Memorial_Tower",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Erqi Memorial Tower — Tower in Zhengzhou, Henan, China."
+    },
+    {
+      "id": "henan-gaocheng-astronomical-observatory",
+      "name": "Gaocheng Astronomical Observatory",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 34.402406,
+      "lng": 113.140711,
+      "condition": "The ancient observatory in Dengfeng, Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gaocheng_Astronomical_Observatory",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Gaocheng Astronomical Observatory — The ancient observatory in Dengfeng, Henan, China."
+    },
+    {
+      "id": "henan-jiahu",
+      "name": "Jiahu",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 33.614398,
+      "lng": 113.661403,
+      "condition": "Neolithic culture in Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jiahu",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Jiahu — Neolithic culture in Henan, China."
+    },
+    {
+      "id": "henan-longmen-grottoes",
+      "name": "Longmen Grottoes",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 34.555556,
+      "lng": 112.469722,
+      "location": "Henan, South Central China",
+      "condition": "UNESCO World Heritage Site · Cave in Henan, People's Republic of China",
+      "summary": "Longmen Grottoes — UNESCO World Heritage Site · Cave in Henan, People's Republic of China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Longmen_Grottoes",
+      "notability": 113
+    },
+    {
+      "id": "henan-sanmenxia-dam",
+      "name": "Sanmenxia Dam",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 34.829444,
+      "lng": 111.344722,
+      "condition": "Dam in Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanmenxia_Dam",
+      "notability": 41,
+      "themes": [],
+      "location": "Henan, South Central China",
+      "summary": "Sanmenxia Dam — Dam in Henan, China."
+    },
+    {
+      "id": "henan-the-old-city-of-luoyang-in-han-and-wei-dynasties",
+      "name": "The Old City of Luoyang in Han and Wei Dynasties",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 34.719483,
+      "lng": 112.618301,
+      "condition": "Historical city in China, 1st-6th century",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_City_of_Luoyang",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "The Old City of Luoyang in Han and Wei Dynasties — Historical city in China, 1st-6th century."
+    },
+    {
+      "id": "henan-xinzhai",
+      "name": "Xinzhai",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 34.442258,
+      "lng": 113.556209,
+      "condition": "Archaeological site in Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xinzhai",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Xinzhai — Archaeological site in Henan, China."
+    },
+    {
+      "id": "henan-xishuipo",
+      "name": "Xishuipo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 35.701,
+      "lng": 114.9959,
+      "condition": "Archaeological site in Puyang, Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xishuipo",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Xishuipo — Archaeological site in Puyang, Henan, China."
+    },
+    {
+      "id": "henan-yinxu",
+      "name": "Yinxu",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 36.1225,
+      "lng": 114.318611,
+      "location": "Henan, South Central China",
+      "condition": "UNESCO World Heritage Site · Archeological site of the last capital of China's Shang dynasty",
+      "summary": "Yinxu — UNESCO World Heritage Site · Archeological site of the last capital of China's Shang dynasty.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yinxu",
+      "notability": 107
+    },
+    {
+      "id": "henan-yongning-pagoda",
+      "name": "Yongning Pagoda",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 34.719463,
+      "lng": 112.618281,
+      "condition": "Historical temple in Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yongning_Pagoda",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Yongning Pagoda — Historical temple in Henan, China."
+    },
+    {
+      "id": "henan-zhengzhou-shang-city-site",
+      "name": "Zhengzhou Shang City Site",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 34.745278,
+      "lng": 113.683056,
+      "condition": "Archeological site in Zhengzhou, Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zhengzhou_Shang_City",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Zhengzhou Shang City Site — Archeological site in Zhengzhou, Henan, China."
+    },
+    {
+      "id": "henan-henan-museum",
+      "name": "Henan Museum",
+      "built": 1927,
+      "yearDisplay": "1927",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 34.788889,
+      "lng": 113.666111,
+      "condition": "A history museum located in Zhengzhou, Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Henan_Museum",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Henan Museum — A history museum located in Zhengzhou, Henan, China."
+    },
+    {
+      "id": "henan-mount-laojun",
+      "name": "Mount Laojun",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 33.7205,
+      "lng": 111.6437,
+      "condition": "Mountain in Henan Province, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Laojun_(Henan)",
+      "notability": 36,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Mount Laojun — Mountain in Henan Province, China."
+    },
+    {
+      "id": "henan-mount-song",
+      "name": "Mount Song",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 34.484722,
+      "lng": 112.960278,
+      "location": "Henan, South Central China",
+      "condition": "Mountain in Henan province, China",
+      "summary": "Mount Song — Mountain in Henan province, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Song",
+      "notability": 71
+    },
+    {
+      "id": "henan-yuntai-mountain",
+      "name": "Yuntai Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 35.4326,
+      "lng": 113.356,
+      "condition": "Mountain in Henan, People's Republic of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yuntai_Mountain_(Henan)",
+      "notability": 34,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Yuntai Mountain — Mountain in Henan, People's Republic of China."
+    },
+    {
+      "id": "henan-banqiao-dam",
+      "name": "Banqiao Dam",
+      "built": 1993,
+      "yearDisplay": "1993",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 32.982778,
+      "lng": 113.623333,
+      "condition": "Dam in Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Banqiao_Dam",
+      "notability": 54,
+      "themes": [],
+      "location": "Henan, South Central China",
+      "summary": "Banqiao Dam — Dam in Henan, China."
+    },
+    {
+      "id": "henan-zhengzhou-hanghai-stadium",
+      "name": "Zhengzhou Hanghai Stadium",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 34.7167,
+      "lng": 113.725,
+      "condition": "Building in Zhengzhou Hanghai Stadium, Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hanghai_Stadium",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Zhengzhou Hanghai Stadium — Building in Zhengzhou Hanghai Stadium, Henan, China."
+    },
+    {
+      "id": "henan-xiaolangdi",
+      "name": "Xiaolangdi",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 34.923889,
+      "lng": 112.365278,
+      "condition": "Dam in Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xiaolangdi_Dam",
+      "notability": 33,
+      "themes": [],
+      "aliases": "Xiaolangdi Dam",
+      "location": "Henan, South Central China",
+      "summary": "Xiaolangdi — Dam in Henan, China."
+    },
+    {
+      "id": "henan-spring-temple-buddha",
+      "name": "Spring Temple Buddha",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 33.775278,
+      "lng": 112.451111,
+      "location": "Henan, South Central China",
+      "condition": "Monumental sculpture and the second tallest statue in the world in Henan",
+      "summary": "Spring Temple Buddha — Monumental sculpture and the second tallest statue in the world in Henan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Spring_Temple_Buddha",
+      "notability": 83
+    },
+    {
+      "id": "henan-zhongyuan-tower",
+      "name": "Zhongyuan Tower",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 34.724722,
+      "lng": 113.722778,
+      "condition": "Tower in Zhengzhou, Henan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zhongyuan_Tower",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Henan, South Central China",
+      "summary": "Zhongyuan Tower — Tower in Zhengzhou, Henan, China."
+    }
+  ]
+}

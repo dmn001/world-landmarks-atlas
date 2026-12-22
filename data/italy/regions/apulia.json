@@ -1,0 +1,959 @@
+{
+  "slug": "apulia",
+  "name": "Apulia",
+  "nation": "Southern Italy",
+  "tagline": "Southern Italy · 46 Notable Landmarks",
+  "bbox": [
+    14.9319,
+    39.7966,
+    18.5174,
+    41.9441
+  ],
+  "camera": {
+    "center": [
+      16.7247,
+      40.8704
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "apulia-colossus-of-barletta",
+      "name": "Colossus of Barletta",
+      "built": 400,
+      "yearDisplay": "400",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "ancient",
+      "lat": 41.319292,
+      "lng": 16.281483,
+      "condition": "Sculpture in Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Colossus_of_Barletta",
+      "notability": 43,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Colossus of Barletta — Sculpture in Apulia, Italy."
+    },
+    {
+      "id": "apulia-sanctuary-of-saint-michael-the-archangel",
+      "name": "Sanctuary of Saint Michael the Archangel",
+      "built": 700,
+      "yearDisplay": "700",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 41.707722,
+      "lng": 15.954778,
+      "condition": "Catholic sanctuary dedicated to the Archangel St. Michael in Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanctuary_of_Monte_Sant'Angelo",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Sanctuary of Monte Sant'Angelo",
+      "location": "Apulia, Southern Italy",
+      "summary": "Sanctuary of Saint Michael the Archangel — Catholic sanctuary dedicated to the Archangel St. Michael in Apulia, Italy."
+    },
+    {
+      "id": "apulia-norman-castle-of-gioia-del-colle",
+      "name": "Norman Castle of Gioia del Colle",
+      "built": 900,
+      "yearDisplay": "900",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "medieval",
+      "lat": 40.800248,
+      "lng": 16.923105,
+      "condition": "Building in Gioia del Colle, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castello_Normanno-Svevo_(Gioia_del_Colle)",
+      "notability": 33,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Castello Normanno-Svevo (Gioia del Colle)",
+      "location": "Apulia, Southern Italy",
+      "summary": "Norman Castle of Gioia del Colle — Building in Gioia del Colle, Apulia, Italy."
+    },
+    {
+      "id": "apulia-basilica-of-saint-nicholas",
+      "name": "Basilica of Saint Nicholas",
+      "built": 1001,
+      "yearDisplay": "1001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 41.130261,
+      "lng": 16.870281,
+      "condition": "Church in Bari, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Saint_Nicholas,_Bari",
+      "notability": 69,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Basilica of Saint Nicholas, Bari",
+      "location": "Apulia, Southern Italy",
+      "summary": "Basilica of Saint Nicholas — Church in Bari, Apulia, Italy."
+    },
+    {
+      "id": "apulia-trani-cathedral",
+      "name": "Trani Cathedral",
+      "built": 1099,
+      "yearDisplay": "1099",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 41.282222,
+      "lng": 16.4185,
+      "condition": "Roman catholic church building in Trani, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trani_Cathedral",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Trani Cathedral — Roman catholic church building in Trani, Apulia, Italy."
+    },
+    {
+      "id": "apulia-lecce-cathedral",
+      "name": "Lecce Cathedral",
+      "built": 1101,
+      "yearDisplay": "1101",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.351667,
+      "lng": 18.169444,
+      "condition": "Cathedral in Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lecce_Cathedral",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Lecce Cathedral — Cathedral in Apulia, Italy."
+    },
+    {
+      "id": "apulia-barletta-cathedral",
+      "name": "Barletta Cathedral",
+      "built": 1126,
+      "yearDisplay": "1126",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 41.320556,
+      "lng": 16.286111,
+      "condition": "Church building in Barletta, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Barletta_Cathedral",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Barletta Cathedral — Church building in Barletta, Apulia, Italy."
+    },
+    {
+      "id": "apulia-altamura-cathedral",
+      "name": "Altamura Cathedral",
+      "built": 1232,
+      "yearDisplay": "1232",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.82743,
+      "lng": 16.55275,
+      "condition": "Cathedral in Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Altamura_Cathedral",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Altamura Cathedral — Cathedral in Apulia, Italy."
+    },
+    {
+      "id": "apulia-lucera-castle",
+      "name": "Lucera Castle",
+      "built": 1233,
+      "yearDisplay": "1233",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 41.509413,
+      "lng": 15.321508,
+      "condition": "Building in Lucera, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lucera_Castle",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Lucera Castle — Building in Lucera, Apulia, Italy."
+    },
+    {
+      "id": "apulia-castel-del-monte",
+      "name": "Castel del Monte",
+      "aliases": "Castel del Monte, Apulia",
+      "built": 1240,
+      "yearDisplay": "1240",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 41.084753,
+      "lng": 16.270935,
+      "location": "Apulia, Southern Italy",
+      "condition": "UNESCO World Heritage Site · Medieval castle in Andria, Apulia, Italy",
+      "summary": "Castel del Monte — UNESCO World Heritage Site · Medieval castle in Andria, Apulia, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castel_del_Monte,_Apulia",
+      "notability": 116
+    },
+    {
+      "id": "apulia-cathedral-of-santa-maria-assunta",
+      "name": "Cathedral of Santa Maria Assunta",
+      "built": 1292,
+      "yearDisplay": "1292",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 41.128528,
+      "lng": 16.868944,
+      "condition": "Cathedral of Bari, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bari_Cathedral",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Bari Cathedral",
+      "location": "Apulia, Southern Italy",
+      "summary": "Cathedral of Santa Maria Assunta — Cathedral of Bari, Apulia, Italy."
+    },
+    {
+      "id": "apulia-ostuni-cathedral",
+      "name": "Ostuni Cathedral",
+      "built": 1401,
+      "yearDisplay": "1401",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.73416,
+      "lng": 17.578798,
+      "condition": "Building in Ostuni, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ostuni_Cathedral",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Ostuni Cathedral — Building in Ostuni, Apulia, Italy."
+    },
+    {
+      "id": "apulia-otranto-cathedral",
+      "name": "Otranto Cathedral",
+      "built": 1401,
+      "yearDisplay": "1401",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.1458,
+      "lng": 18.491,
+      "condition": "Church building in Otranto, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Otranto_Cathedral",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Otranto Cathedral — Church building in Otranto, Apulia, Italy."
+    },
+    {
+      "id": "apulia-castello-aragonese",
+      "name": "Castello Aragonese",
+      "built": 1486,
+      "yearDisplay": "1486",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 40.473098,
+      "lng": 17.233987,
+      "condition": "Castle in Taranto, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castello_Aragonese_(Taranto)",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Castello Aragonese — Castle in Taranto, Apulia, Italy."
+    },
+    {
+      "id": "apulia-castle-of-charles-v",
+      "name": "Castle of Charles V",
+      "built": 1539,
+      "yearDisplay": "1539",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 40.352389,
+      "lng": 18.174625,
+      "condition": "Building in Lecce, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Charles_V",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Castle of Charles V — Building in Lecce, Apulia, Italy."
+    },
+    {
+      "id": "apulia-basilica-di-santa-croce",
+      "name": "Basilica di Santa Croce",
+      "built": 1549,
+      "yearDisplay": "1549",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 40.35468,
+      "lng": 18.17314,
+      "condition": "Minor basilica in Lecce, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Santa_Croce,_Lecce",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Basilica of Santa Croce, Lecce",
+      "location": "Apulia, Southern Italy",
+      "summary": "Basilica di Santa Croce — Minor basilica in Lecce, Apulia, Italy."
+    },
+    {
+      "id": "apulia-monopoli-cathedral",
+      "name": "Monopoli Cathedral",
+      "built": 1742,
+      "yearDisplay": "1742",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 40.95081,
+      "lng": 17.30356,
+      "condition": "Church building in Monopoli, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monopoli_Cathedral",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Monopoli Cathedral — Church building in Monopoli, Apulia, Italy."
+    },
+    {
+      "id": "apulia-andria-cathedral",
+      "name": "Andria Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 41.225833,
+      "lng": 16.295556,
+      "condition": "Church building in Andria, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Andria_Cathedral",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Andria Cathedral — Church building in Andria, Apulia, Italy."
+    },
+    {
+      "id": "apulia-arpi",
+      "name": "Arpi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.553032,
+      "lng": 15.611277,
+      "condition": "Ancient city in Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arpi",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Arpi — Ancient city in Apulia, Italy."
+    },
+    {
+      "id": "apulia-cannae",
+      "name": "Cannae",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.296389,
+      "lng": 16.151667,
+      "condition": "Frazione of Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cannae",
+      "notability": 65,
+      "themes": [
+        "historic"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Cannae — Frazione of Italy."
+    },
+    {
+      "id": "apulia-castello-di-monte-sant-angelo",
+      "name": "Castello di Monte Sant'Angelo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 41.7075,
+      "lng": 15.9526,
+      "condition": "Building in Monte Sant'Angelo, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_Sant'Angelo_Castle",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Monte Sant'Angelo Castle",
+      "location": "Apulia, Southern Italy",
+      "summary": "Castello di Monte Sant'Angelo — Building in Monte Sant'Angelo, Apulia, Italy."
+    },
+    {
+      "id": "apulia-castle-of-barletta",
+      "name": "Castle of Barletta",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 41.321042,
+      "lng": 16.288691,
+      "condition": "Castle in Barletta, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Barletta",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Castle of Barletta — Castle in Barletta, Apulia, Italy."
+    },
+    {
+      "id": "apulia-conversano-castle",
+      "name": "Conversano Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 40.9688,
+      "lng": 17.1156,
+      "condition": "Castle building in Conversano, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Conversano_Castle",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Conversano Castle — Castle building in Conversano, Apulia, Italy."
+    },
+    {
+      "id": "apulia-copertino-castle",
+      "name": "Copertino Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 40.273673,
+      "lng": 18.044572,
+      "condition": "XIII century Angevin castle in Copertino, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Copertino_Castle",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Copertino Castle — XIII century Angevin castle in Copertino, Apulia, Italy."
+    },
+    {
+      "id": "apulia-gnatia",
+      "name": "Gnatia",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.887799,
+      "lng": 17.391103,
+      "condition": "Archaeological site in Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gnatia",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Gnatia — Archaeological site in Apulia, Italy."
+    },
+    {
+      "id": "apulia-national-archaeological-museum-of-taranto",
+      "name": "National Archaeological Museum of Taranto",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 40.473705,
+      "lng": 17.23888,
+      "condition": "Archaeological museum in Taranto, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Archaeological_Museum_of_Taranto",
+      "notability": 34,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "National Archaeological Museum of Taranto — Archaeological museum in Taranto, Apulia, Italy."
+    },
+    {
+      "id": "apulia-oria-cathedral",
+      "name": "Oria Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.49767,
+      "lng": 17.64253,
+      "condition": "Church building in Oria, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oria_Cathedral",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Oria Cathedral — Church building in Oria, Apulia, Italy."
+    },
+    {
+      "id": "apulia-paglicci-cave",
+      "name": "Paglicci Cave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.654407,
+      "lng": 15.615199,
+      "condition": "Paleolithic site in Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paglicci_Cave",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Paglicci Cave — Paleolithic site in Apulia, Italy."
+    },
+    {
+      "id": "apulia-ponte-acquedotto",
+      "name": "Ponte Acquedotto",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 40.820082,
+      "lng": 16.41312,
+      "condition": "Bridge in Gravina in Puglia, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ponte_Madonna_della_Stella",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Ponte Madonna della Stella",
+      "location": "Apulia, Southern Italy",
+      "summary": "Ponte Acquedotto — Bridge in Gravina in Puglia, Apulia, Italy."
+    },
+    {
+      "id": "apulia-scolanova-synagogue",
+      "name": "Scolanova Synagogue",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 41.279772,
+      "lng": 16.417758,
+      "condition": "Building in Trani, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Scolanova_Synagogue",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Scolanova Synagogue — Building in Trani, Apulia, Italy."
+    },
+    {
+      "id": "apulia-taranto-cathedral",
+      "name": "Taranto Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.476031,
+      "lng": 17.228609,
+      "condition": "Cathedral in Taranto, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taranto_Cathedral",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Taranto Cathedral — Cathedral in Taranto, Apulia, Italy."
+    },
+    {
+      "id": "apulia-teatro-piccinni",
+      "name": "Teatro Piccinni",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.125784,
+      "lng": 16.867403,
+      "condition": "Theatre in Bari, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teatro_Piccinni",
+      "notability": 33,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Teatro Piccinni — Theatre in Bari, Apulia, Italy."
+    },
+    {
+      "id": "apulia-temple-of-poseidon",
+      "name": "Temple of Poseidon",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.473778,
+      "lng": 17.233,
+      "condition": "Archaeological site in Taranto, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Poseidon_(Taranto)",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Temple of Poseidon — Archaeological site in Taranto, Apulia, Italy."
+    },
+    {
+      "id": "apulia-teatro-petruzzelli",
+      "name": "Teatro Petruzzelli",
+      "built": 1903,
+      "yearDisplay": "1903",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.1235,
+      "lng": 16.8728,
+      "condition": "Opera house in Bari, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teatro_Petruzzelli",
+      "notability": 39,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Teatro Petruzzelli — Opera house in Bari, Apulia, Italy."
+    },
+    {
+      "id": "apulia-teatro-margherita",
+      "name": "Teatro Margherita",
+      "built": 1910,
+      "yearDisplay": "1910",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.1264,
+      "lng": 16.8728,
+      "condition": "Former theatre in Bari, Italy, converted to a museum",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teatro_Margherita",
+      "notability": 37,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Teatro Margherita — Former theatre in Bari, Italy, converted to a museum."
+    },
+    {
+      "id": "apulia-stadio-pino-zaccheria",
+      "name": "Stadio Pino Zaccheria",
+      "built": 1925,
+      "yearDisplay": "1925",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.454444,
+      "lng": 15.5425,
+      "condition": "Football stadium in Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Pino_Zaccheria",
+      "notability": 39,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Stadio Pino Zaccheria — Football stadium in Apulia, Italy."
+    },
+    {
+      "id": "apulia-pinacoteca-metropolitana-di-bari",
+      "name": "Pinacoteca metropolitana di Bari",
+      "built": 1928,
+      "yearDisplay": "1928",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.121464,
+      "lng": 16.88122,
+      "condition": "Museum in Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pinacoteca_metropolitana_di_Bari",
+      "notability": 31,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Pinacoteca metropolitana di Bari — Museum in Apulia, Italy."
+    },
+    {
+      "id": "apulia-castellana-caves",
+      "name": "Castellana Caves",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.875556,
+      "lng": 17.148611,
+      "condition": "Karst cave system located in Castellana Grotte, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castellana_Caves",
+      "notability": 41,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Castellana Caves — Karst cave system located in Castellana Grotte, Apulia, Italy."
+    },
+    {
+      "id": "apulia-gargano",
+      "name": "Gargano",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 41.733,
+      "lng": 15.75,
+      "location": "Apulia, Southern Italy",
+      "condition": "Italian cape in Apulia",
+      "summary": "Gargano — Italian cape in Apulia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gargano",
+      "notability": 71
+    },
+    {
+      "id": "apulia-lago-di-varano",
+      "name": "Lago di Varano",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 41.879167,
+      "lng": 15.746111,
+      "condition": "Lake in Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lago_di_Varano",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Lago di Varano — Lake in Apulia, Italy."
+    },
+    {
+      "id": "apulia-lake-lesina",
+      "name": "Lake Lesina",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 41.8825,
+      "lng": 15.4469,
+      "condition": "Lake in Province of Foggia, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Lesina",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Lake Lesina — Lake in Province of Foggia, Apulia, Italy."
+    },
+    {
+      "id": "apulia-stadio-erasmo-iacovone",
+      "name": "Stadio Erasmo Iacovone",
+      "built": 1965,
+      "yearDisplay": "1965",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 40.452778,
+      "lng": 17.27,
+      "condition": "Building in Taranto, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Erasmo_Iacovone",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Stadio Erasmo Iacovone — Building in Taranto, Apulia, Italy."
+    },
+    {
+      "id": "apulia-stadio-via-del-mare",
+      "name": "Stadio Via del Mare",
+      "built": 1966,
+      "yearDisplay": "1966",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 40.365278,
+      "lng": 18.208889,
+      "condition": "Football stadium in Lecce, Apulia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Via_del_mare",
+      "notability": 60,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Stadio Via del Mare — Football stadium in Lecce, Apulia, Italy."
+    },
+    {
+      "id": "apulia-stadio-san-nicola",
+      "name": "Stadio San Nicola",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 41.084736,
+      "lng": 16.840072,
+      "location": "Apulia, Southern Italy",
+      "condition": "Football stadium in Apulia",
+      "summary": "Stadio San Nicola — Football stadium in Apulia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_San_Nicola",
+      "notability": 74
+    },
+    {
+      "id": "apulia-gargano-national-park",
+      "name": "Gargano National Park",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 41.806111,
+      "lng": 15.925,
+      "condition": "National park of Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gargano_National_Park",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Gargano National Park — National park of Italy."
+    },
+    {
+      "id": "apulia-alta-murgia-national-park",
+      "name": "Alta Murgia National Park",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.99,
+      "lng": 16.37,
+      "condition": "National park in Apulia, southern Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alta_Murgia_National_Park",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Apulia, Southern Italy",
+      "summary": "Alta Murgia National Park — National park in Apulia, southern Italy."
+    }
+  ]
+}

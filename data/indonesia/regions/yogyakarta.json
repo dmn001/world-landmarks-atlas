@@ -1,0 +1,240 @@
+{
+  "slug": "yogyakarta",
+  "name": "Yogyakarta",
+  "nation": "Java",
+  "tagline": "Java · 11 Notable Landmarks",
+  "bbox": [
+    110.0427,
+    -8.2008,
+    110.8436,
+    -7.5601
+  ],
+  "camera": {
+    "center": [
+      110.4432,
+      -7.8804
+    ],
+    "zoom": 9.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "yogyakarta-taman-sari",
+      "name": "Taman Sari",
+      "built": 1765,
+      "yearDisplay": "1765",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": -7.810151,
+      "lng": 110.358946,
+      "condition": "Site of the former royal garden of the Sultanate in Yogyakarta, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taman_Sari_(Yogyakarta)",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Yogyakarta, Java",
+      "summary": "Taman Sari — Site of the former royal garden of the Sultanate in Yogyakarta, Indonesia."
+    },
+    {
+      "id": "yogyakarta-kauman-great-mosque",
+      "name": "Kauman Great Mosque",
+      "built": 1773,
+      "yearDisplay": "1773",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": -7.803946,
+      "lng": 110.362555,
+      "condition": "Mosque in Yogyakarta, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kauman_Great_Mosque",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Yogyakarta, Java",
+      "summary": "Kauman Great Mosque — Mosque in Yogyakarta, Indonesia."
+    },
+    {
+      "id": "yogyakarta-gedung-agung",
+      "name": "Gedung Agung",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -7.800227,
+      "lng": 110.36454,
+      "condition": "Official residence and office of the President of Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gedung_Agung",
+      "notability": 36,
+      "themes": [],
+      "location": "Yogyakarta, Java",
+      "summary": "Gedung Agung — Official residence and office of the President of Indonesia."
+    },
+    {
+      "id": "yogyakarta-kalasan-temple",
+      "name": "Kalasan Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": -7.767311,
+      "lng": 110.472336,
+      "condition": "Buddhist temple in Central Java, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kalasan",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Yogyakarta, Java",
+      "summary": "Kalasan Temple — Buddhist temple in Central Java, Indonesia."
+    },
+    {
+      "id": "yogyakarta-malioboro-street",
+      "name": "Malioboro Street",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -7.793359,
+      "lng": 110.365713,
+      "condition": "Major shopping street in Yogyakarta, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jalan_Malioboro",
+      "notability": 39,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Jalan Malioboro",
+      "location": "Yogyakarta, Java",
+      "summary": "Malioboro Street — Major shopping street in Yogyakarta, Indonesia."
+    },
+    {
+      "id": "yogyakarta-ratu-boko-temple",
+      "name": "Ratu Boko Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": -7.77,
+      "lng": 110.488889,
+      "condition": "Archaeological site in Java, Yogyakarta, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ratu_Boko",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Yogyakarta, Java",
+      "summary": "Ratu Boko Temple — Archaeological site in Java, Yogyakarta, Indonesia."
+    },
+    {
+      "id": "yogyakarta-tugu-yogyakarta",
+      "name": "Tugu Yogyakarta",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -7.782921,
+      "lng": 110.367085,
+      "condition": "Monument in Yogyakarta, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tugu_Yogyakarta",
+      "notability": 35,
+      "themes": [],
+      "location": "Yogyakarta, Java",
+      "summary": "Tugu Yogyakarta — Monument in Yogyakarta, Indonesia."
+    },
+    {
+      "id": "yogyakarta-sonobudoyo-museum",
+      "name": "Sonobudoyo Museum",
+      "built": 1935,
+      "yearDisplay": "1935",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -7.8023,
+      "lng": 110.36394,
+      "condition": "Museum in Yogyakarta, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sonobudoyo_Museum",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Yogyakarta, Java",
+      "summary": "Sonobudoyo Museum — Museum in Yogyakarta, Indonesia."
+    },
+    {
+      "id": "yogyakarta-dirgantara-mandala-museum",
+      "name": "Dirgantara Mandala Museum",
+      "built": 1969,
+      "yearDisplay": "1969",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -7.790362,
+      "lng": 110.417379,
+      "condition": "Air force museum in Bantul, Yogyakarta, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dirgantara_Mandala_Museum",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Yogyakarta, Java",
+      "summary": "Dirgantara Mandala Museum — Air force museum in Bantul, Yogyakarta, Indonesia."
+    },
+    {
+      "id": "yogyakarta-maguwoharjo-stadium",
+      "name": "Maguwoharjo Stadium",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -7.75051,
+      "lng": 110.418,
+      "condition": "Football stadium in Sleman, Yogyakarta, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maguwoharjo_Stadium",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Yogyakarta, Java",
+      "summary": "Maguwoharjo Stadium — Football stadium in Sleman, Yogyakarta, Indonesia."
+    },
+    {
+      "id": "yogyakarta-sultan-agung-stadium",
+      "name": "Sultan Agung Stadium",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -7.87525,
+      "lng": 110.380389,
+      "condition": "Stadium in Yogyakarta, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sultan_Agung_Stadium",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Yogyakarta, Java",
+      "summary": "Sultan Agung Stadium — Stadium in Yogyakarta, Indonesia."
+    }
+  ]
+}

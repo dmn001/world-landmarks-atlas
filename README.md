@@ -47,7 +47,7 @@ python -m unittest discover -s tests -v
 
 | Endpoint | Description |
 | --- | --- |
-| `GET /api/atlas/:atlas/meta` | Region index, overview counts, and timeline stops (`world`, `us`, `uk`, `vegas`) |
+| `GET /api/atlas/:atlas/meta` | Region index, overview counts, and timeline stops (`world`, `us`, `uk`, `vegas`, or a split country such as `canada`) |
 | `GET /api/atlas/:atlas/borders` | GeoJSON border polygons for the selected atlas |
 | `GET /api/atlas/:atlas/extras/:tile` | Lesser-known places in one 5-degree square (tiles are listed in `meta`) |
 | `GET /api/atlas/:atlas/region/:slug` | Landmarks, eras, and camera framing for a region, group (`group-*`), or full atlas (`all-*`) |
@@ -57,7 +57,7 @@ python -m unittest discover -s tests -v
 ```text
 ├── .github/workflows/ci.yml   # GitHub Actions CI (unittest)
 ├── app.py                     # Flask backend & JSON API
-├── data/                      # World, US, UK, and Vegas landmark datasets
+├── data/                      # World, US, UK, and Vegas landmark datasets, and 15 countries split by region
 ├── templates/index.html       # Web UI template
 ├── static/                    # CSS & 3D MapLibre client app
 ├── pipeline/                  # Rebuilds the datasets from Wikidata and Wikipedia dumps
@@ -69,6 +69,7 @@ python -m unittest discover -s tests -v
 
 - **World borders:** [Natural Earth](https://www.naturalearthdata.com/) (`ne_10m_admin_0_countries_lakes`, Public Domain), written by `scripts/build_borders.py`
 - **US state borders:** [Natural Earth](https://www.naturalearthdata.com/) (`ne_10m_admin_1_states_provinces_lakes`, Public Domain), written by the same script
+- **Regions of 15 countries, such as China and Canada:** landmarks from the world atlas, with borders from the same Natural Earth file, written by `scripts/build_country_atlas.py`
 - **UK county borders:** Derived from OS OpenData & ONS Open Geography via `evansd/uk-ceremonial-counties` and `martinjc/UK-GeoJSON`, licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). *Contains OS data © Crown copyright and database right.*
 - **Landmarks metadata & summaries:** [Wikidata](https://www.wikidata.org/) (CC0) and [Wikipedia](https://www.wikipedia.org/) (CC BY-SA 4.0)
 - **Base map tiles & 3D terrain:** [MapLibre GL JS](https://maplibre.org/), OpenFreeMap / OpenStreetMap contributors, and AWS Terrain Tiles

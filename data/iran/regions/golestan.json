@@ -1,0 +1,104 @@
+{
+  "slug": "golestan",
+  "name": "Golestan",
+  "nation": "Northern Iran",
+  "tagline": "Northern Iran · 4 Notable Landmarks",
+  "bbox": [
+    53.7054,
+    36.4774,
+    56.3031,
+    38.1187
+  ],
+  "camera": {
+    "center": [
+      55.0042,
+      37.2981
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "golestan-great-wall-of-gorgan",
+      "name": "Great Wall of Gorgan",
+      "built": 420,
+      "yearDisplay": "420",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 37.070382,
+      "lng": 54.076552,
+      "location": "Golestan, Northern Iran",
+      "condition": "Series of ancient defensive fortifications in northeastern Iran",
+      "summary": "Great Wall of Gorgan — Series of ancient defensive fortifications in northeastern Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Wall_of_Gorgan",
+      "notability": 58
+    },
+    {
+      "id": "golestan-gonbad-e-qabus",
+      "name": "Gonbad-e Qabus",
+      "built": 1006,
+      "yearDisplay": "1006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 37.258121,
+      "lng": 55.168991,
+      "location": "Golestan, Northern Iran",
+      "condition": "UNESCO World Heritage Site · Mausoleum tower in Gonbad-e Kavus, Iranian national heritage site in Golestan",
+      "summary": "Gonbad-e Qabus — UNESCO World Heritage Site · Mausoleum tower in Gonbad-e Kavus, Iranian national heritage site in Golestan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gonbad-e_Qabus_(tower)",
+      "notability": 94
+    },
+    {
+      "id": "golestan-khalid-nabi-cemetery",
+      "name": "Khalid Nabi Cemetery",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.7425,
+      "lng": 55.42,
+      "condition": "Cemetery between Kalaleh and Gonbad-e Kavus County, Golestan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khalid_Nabi_Cemetery",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Golestan, Northern Iran",
+      "summary": "Khalid Nabi Cemetery — Cemetery between Kalaleh and Gonbad-e Kavus County, Golestan, Iran."
+    },
+    {
+      "id": "golestan-tureng-tepe",
+      "name": "Tureng Tepe",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.934722,
+      "lng": 54.590278,
+      "condition": "Archaeological site in Golestan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tureng_Tepe",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Golestan, Northern Iran",
+      "summary": "Tureng Tepe — Archaeological site in Golestan, Iran."
+    }
+  ]
+}

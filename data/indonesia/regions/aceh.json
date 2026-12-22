@@ -1,0 +1,202 @@
+{
+  "slug": "aceh",
+  "name": "Aceh",
+  "nation": "Sumatra",
+  "tagline": "Sumatra · 9 Notable Landmarks",
+  "bbox": [
+    95.0127,
+    2.0147,
+    98.2825,
+    5.9101
+  ],
+  "camera": {
+    "center": [
+      96.7399,
+      3.9217
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "aceh-apung-1",
+      "name": "Apung 1",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 5.546381,
+      "lng": 95.306783,
+      "condition": "Museum ship in Aceh, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Apung_1",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Aceh, Sumatra",
+      "summary": "Apung 1 — Museum ship in Aceh, Indonesia."
+    },
+    {
+      "id": "aceh-baiturrahman-grand-mosque",
+      "name": "Baiturrahman Grand Mosque",
+      "built": 1879,
+      "yearDisplay": "1879",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 5.553611,
+      "lng": 95.317194,
+      "location": "Aceh, Sumatra",
+      "condition": "Mosque in Aceh, Indonesia",
+      "summary": "Baiturrahman Grand Mosque — Mosque in Aceh, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baiturrahman_Grand_Mosque",
+      "notability": 54
+    },
+    {
+      "id": "aceh-baiturrahim-mosque",
+      "name": "Baiturrahim Mosque",
+      "built": 1922,
+      "yearDisplay": "1922",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 5.555789,
+      "lng": 95.284188,
+      "condition": "Mosque in Aceh, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baiturrahim_Mosque",
+      "notability": 37,
+      "themes": [],
+      "location": "Aceh, Sumatra",
+      "summary": "Baiturrahim Mosque — Mosque in Aceh, Indonesia."
+    },
+    {
+      "id": "aceh-cot-seulawah-agam",
+      "name": "Cot Seulawah Agam",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 5.448,
+      "lng": 95.658,
+      "condition": "Forested stratovolcano located at the northwestern tip of Sumatra in Aceh, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Seulawah_Agam",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aceh, Sumatra",
+      "summary": "Cot Seulawah Agam — Forested stratovolcano located at the northwestern tip of Sumatra in Aceh, Indonesia."
+    },
+    {
+      "id": "aceh-geureudong",
+      "name": "Geureudong",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 4.813056,
+      "lng": 96.816667,
+      "condition": "Stratovolcanic complex in Aceh, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Geureudong",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aceh, Sumatra",
+      "summary": "Geureudong — Stratovolcanic complex in Aceh, Indonesia."
+    },
+    {
+      "id": "aceh-gunung-leuser",
+      "name": "Gunung Leuser",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 3.7975,
+      "lng": 97.219167,
+      "condition": "Mountain in Aceh, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Leuser_Range",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Leuser Range",
+      "location": "Aceh, Sumatra",
+      "summary": "Gunung Leuser — Mountain in Aceh, Indonesia."
+    },
+    {
+      "id": "aceh-mount-kembar",
+      "name": "Mount Kembar",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 3.85,
+      "lng": 97.664,
+      "condition": "Mountain in Aceh, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Kembar",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aceh, Sumatra",
+      "summary": "Mount Kembar — Mountain in Aceh, Indonesia."
+    },
+    {
+      "id": "aceh-gunung-leuser-national-park",
+      "name": "Gunung Leuser National Park",
+      "built": 1980,
+      "yearDisplay": "1980",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 3.5,
+      "lng": 97.5,
+      "location": "Aceh, Sumatra",
+      "condition": "National park in Sumatra, Aceh, Indonesia",
+      "summary": "Gunung Leuser National Park — National park in Sumatra, Aceh, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gunung_Leuser_National_Park",
+      "notability": 73
+    },
+    {
+      "id": "aceh-aceh-tsunami-museum",
+      "name": "Aceh Tsunami Museum",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 5.547722,
+      "lng": 95.315083,
+      "condition": "Museum in Banda Aceh City, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aceh_Tsunami_Museum",
+      "notability": 44,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Aceh, Sumatra",
+      "summary": "Aceh Tsunami Museum — Museum in Banda Aceh City, Indonesia."
+    }
+  ]
+}

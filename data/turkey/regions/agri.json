@@ -1,0 +1,123 @@
+{
+  "slug": "agri",
+  "name": "Ağrı",
+  "nation": "Eastern Anatolia",
+  "tagline": "Eastern Anatolia · 5 Notable Landmarks",
+  "bbox": [
+    42.2716,
+    39.0024,
+    44.4582,
+    39.9893
+  ],
+  "camera": {
+    "center": [
+      43.3649,
+      39.4959
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "agri-ishak-pasha-palace",
+      "name": "Ishak Pasha Palace",
+      "built": 1784,
+      "yearDisplay": "1784",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 39.520595,
+      "lng": 44.128926,
+      "condition": "Palace in Ağrı, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ishak_Pasha_Palace",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Ağrı, Eastern Anatolia",
+      "summary": "Ishak Pasha Palace — Palace in Ağrı, Turkey."
+    },
+    {
+      "id": "agri-bagavan",
+      "name": "Bagavan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 39.61053,
+      "lng": 43.517666,
+      "condition": "Ancient Armenian church-city complex in Ağrı, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bagavan",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Ağrı, Eastern Anatolia",
+      "summary": "Bagavan — Ancient Armenian church-city complex in Ağrı, Turkey."
+    },
+    {
+      "id": "agri-lake-bal-k",
+      "name": "Lake Balık",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.773889,
+      "lng": 43.567222,
+      "condition": "Lake in Ağrı Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Balık",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Ağrı, Eastern Anatolia",
+      "summary": "Lake Balık — Lake in Ağrı Province, Turkey."
+    },
+    {
+      "id": "agri-little-ararat",
+      "name": "Little Ararat",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.64827,
+      "lng": 44.41373,
+      "condition": "Mountain in Ağrı, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Little_Ararat",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Ağrı, Eastern Anatolia",
+      "summary": "Little Ararat — Mountain in Ağrı, Turkey."
+    },
+    {
+      "id": "agri-mount-tend-rek",
+      "name": "Mount Tendürek",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.35486,
+      "lng": 43.86703,
+      "condition": "Mountain in Ağrı, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Tendürek",
+      "notability": 48,
+      "themes": [
+        "nature"
+      ],
+      "location": "Ağrı, Eastern Anatolia",
+      "summary": "Mount Tendürek — Mountain in Ağrı, Turkey."
+    }
+  ]
+}

@@ -1,0 +1,717 @@
+{
+  "slug": "aosta-valley",
+  "name": "Aosta Valley",
+  "nation": "Northwest Italy",
+  "tagline": "Northwest Italy · 34 Notable Landmarks",
+  "bbox": [
+    6.782,
+    45.4663,
+    7.9195,
+    45.9841
+  ],
+  "camera": {
+    "center": [
+      7.3507,
+      45.7252
+    ],
+    "zoom": 9.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "aosta-valley-pont-d-a-l",
+      "name": "Pont d'Aël",
+      "built": -3,
+      "yearDisplay": "3 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "ancient",
+      "lat": 45.701096,
+      "lng": 7.240775,
+      "condition": "Roman aqueduct in Aymavilles, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pont_d'Aël",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Pont d'Aël — Roman aqueduct in Aymavilles, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-ch-tel-argent",
+      "name": "Châtel-Argent",
+      "built": 1176,
+      "yearDisplay": "1176",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 45.70207,
+      "lng": 7.211234,
+      "condition": "Castle in Villeneuve, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Châtel-Argent",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Châtel-Argent — Castle in Villeneuve, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-saint-pierre-castle",
+      "name": "Saint-Pierre Castle",
+      "built": 1191,
+      "yearDisplay": "1191",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 45.710251,
+      "lng": 7.227239,
+      "condition": "Castle in Saint-Pierre, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint-Pierre_Castle",
+      "notability": 37,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Saint-Pierre Castle — Castle in Saint-Pierre, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-cly-castle",
+      "name": "Cly Castle",
+      "built": 1207,
+      "yearDisplay": "1207",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 45.74918,
+      "lng": 7.560412,
+      "condition": "Castle in Saint-Denis, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cly_Castle",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Cly Castle — Castle in Saint-Denis, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-aymavilles-castle",
+      "name": "Aymavilles Castle",
+      "built": 1287,
+      "yearDisplay": "1287",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 45.702387,
+      "lng": 7.248182,
+      "condition": "Building in Aymavilles, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aymavilles_Castle",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Aymavilles Castle — Building in Aymavilles, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-sarre-royal-castle",
+      "name": "Sarre Royal Castle",
+      "built": 1708,
+      "yearDisplay": "1708",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 45.712818,
+      "lng": 7.252388,
+      "condition": "Castle and museum in Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarre_Castle",
+      "notability": 33,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Sarre Castle",
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Sarre Royal Castle — Castle and museum in Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-fort-bard",
+      "name": "Fort Bard",
+      "built": 1830,
+      "yearDisplay": "1830",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 45.608168,
+      "lng": 7.744582,
+      "condition": "Fortified complex in the Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Bard",
+      "notability": 51,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Fort Bard — Fortified complex in the Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-aosta-cathedral",
+      "name": "Aosta Cathedral",
+      "built": 1848,
+      "yearDisplay": "1848",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 45.738305,
+      "lng": 7.317737,
+      "condition": "Church building in Aosta, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aosta_Cathedral",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Aosta Cathedral — Church building in Aosta, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-arch-of-augustus-q1891991",
+      "name": "Arch of Augustus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 45.739203,
+      "lng": 7.328031,
+      "condition": "Triumphal arch in Aosta, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arch_of_Augustus_(Aosta)",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Arch of Augustus — Triumphal arch in Aosta, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-f-nis-castle",
+      "name": "Fénis Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 45.736902,
+      "lng": 7.489013,
+      "condition": "Fortification and museum in Fénis, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fénis_Castle",
+      "notability": 52,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Fénis Castle — Fortification and museum in Fénis, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-issogne-castle",
+      "name": "Issogne Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 45.654424,
+      "lng": 7.685492,
+      "condition": "Castle in Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Issogne_Castle",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Issogne Castle — Castle in Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-megamuseo",
+      "name": "MegaMuseo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 45.735077,
+      "lng": 7.2983,
+      "condition": "Megalithic site and museum in Aosta, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint-Martin-de-Corléans_Megalithic_Area",
+      "notability": 33,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Saint-Martin-de-Corléans Megalithic Area",
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "MegaMuseo — Megalithic site and museum in Aosta, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-roman-theatre-of-aosta",
+      "name": "Roman Theatre of Aosta",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 45.73841,
+      "lng": 7.3223,
+      "condition": "Ancient Roman theatre or odeon in Aosta, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Theatre,_Aosta",
+      "notability": 33,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Roman Theatre, Aosta",
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Roman Theatre of Aosta — Ancient Roman theatre or odeon in Aosta, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-sarriod-de-la-tour-castle",
+      "name": "Sarriod de la Tour Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 45.70611,
+      "lng": 7.225192,
+      "condition": "Building in Saint-Pierre, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarriod_de_la_Tour_Castle",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Sarriod de la Tour Castle — Building in Saint-Pierre, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-savoy-castle",
+      "name": "Savoy Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 45.764066,
+      "lng": 7.826702,
+      "condition": "Castle in Gressoney-Saint-Jean, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Savoy_Castle,_Gressoney-Saint-Jean",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Savoy Castle, Gressoney-Saint-Jean",
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Savoy Castle — Castle in Gressoney-Saint-Jean, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-ussel-castle",
+      "name": "Ussel Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 45.741583,
+      "lng": 7.628421,
+      "condition": "Building in Châtillon, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ussel_Castle",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Ussel Castle — Building in Châtillon, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-verr-s-castle",
+      "name": "Verrès Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 45.669815,
+      "lng": 7.695612,
+      "condition": "Fortification in Verrès, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Verrès_Castle",
+      "notability": 42,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Verrès Castle — Fortification in Verrès, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-aiguille-noire-de-peuterey",
+      "name": "Aiguille Noire de Peuterey",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.815,
+      "lng": 6.893611,
+      "condition": "Mountain in Mont Blanc Massif (Alpes) in Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aiguille_Noire_de_Peuterey",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Aiguille Noire de Peuterey — Mountain in Mont Blanc Massif (Alpes) in Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-aiguille-de-rochefort",
+      "name": "Aiguille de Rochefort",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.861944,
+      "lng": 6.959444,
+      "condition": "Mountain in Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aiguille_de_Rochefort",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Aiguille de Rochefort — Mountain in Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-aiguille-de-triolet",
+      "name": "Aiguille de Triolet",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.916358,
+      "lng": 7.024339,
+      "condition": "Mountain in Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aiguille_de_Triolet",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Aiguille de Triolet — Mountain in Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-castor",
+      "name": "Castor",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.920861,
+      "lng": 7.793331,
+      "condition": "Mountain in the Pennine Alps, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castor_(mountain)",
+      "notability": 48,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Castor — Mountain in the Pennine Alps, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-dent-du-g-ant",
+      "name": "Dent du Géant",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.861944,
+      "lng": 6.951667,
+      "condition": "Mountain in the Mont Blanc Massif in the Alps, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dent_du_Géant",
+      "notability": 47,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Dent du Géant — Mountain in the Mont Blanc Massif in the Alps, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-gobba-di-rollin",
+      "name": "Gobba di Rollin",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.924167,
+      "lng": 7.734444,
+      "condition": "Mountain in Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gobba_di_Rollin",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Gobba di Rollin — Mountain in Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-gran-paradiso",
+      "name": "Gran Paradiso",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 45.533333,
+      "lng": 7.266667,
+      "location": "Aosta Valley, Northwest Italy",
+      "condition": "Mountain in the Graian Alps located between the Aosta Valley and Piedmont regions of north-west Italy",
+      "summary": "Gran Paradiso — Mountain in the Graian Alps located between the Aosta Valley and Piedmont regions of north-west Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gran_Paradiso",
+      "notability": 73
+    },
+    {
+      "id": "aosta-valley-grand-golliat",
+      "name": "Grand Golliat",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.85925,
+      "lng": 7.101194,
+      "condition": "Mountain of the Pennine Alps in Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Golliat",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Grand Golliat — Mountain of the Pennine Alps in Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-grandes-jorasses",
+      "name": "Grandes Jorasses",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.868081,
+      "lng": 6.988918,
+      "condition": "Mountain in the Mont Blanc massif in the Alps, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grandes_Jorasses",
+      "notability": 64,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Grandes Jorasses — Mountain in the Mont Blanc massif in the Alps, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-grivola",
+      "name": "Grivola",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.596667,
+      "lng": 7.264444,
+      "condition": "Mountain in the Graian Alps in Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grivola",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Grivola — Mountain in the Graian Alps in Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-l-ev-que",
+      "name": "L'Evêque",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.964444,
+      "lng": 7.502778,
+      "condition": "Mountain in Switzerland, Aosta Valley",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/L'Evêque",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "L'Evêque — Mountain in Switzerland, Aosta Valley."
+    },
+    {
+      "id": "aosta-valley-lac-bleu",
+      "name": "Lac Bleu",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.92268,
+      "lng": 7.61833,
+      "condition": "Lake of Aosta Valley in Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Blue_Lake_(Italy)",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Blue Lake (Italy)",
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Lac Bleu — Lake of Aosta Valley in Italy."
+    },
+    {
+      "id": "aosta-valley-lyskamm",
+      "name": "Lyskamm",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.9225,
+      "lng": 7.835556,
+      "condition": "Mountain in the Pennine Alps, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lyskamm",
+      "notability": 59,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Lyskamm — Mountain in the Pennine Alps, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-mont-br-l",
+      "name": "Mont Brûlé",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.955222,
+      "lng": 7.538361,
+      "condition": "Mountain shared by Switzerland and Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mont_Brulé_(Arolla)",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Mont Brulé (Arolla)",
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Mont Brûlé — Mountain shared by Switzerland and Italy."
+    },
+    {
+      "id": "aosta-valley-mont-v-lan",
+      "name": "Mont Vélan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.892053,
+      "lng": 7.251811,
+      "condition": "Mountain in Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mont_Vélan",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Mont Vélan — Mountain in Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-monte-emilius",
+      "name": "Monte Emilius",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.676944,
+      "lng": 7.382778,
+      "condition": "Mountain in Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Emilius",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Mount Emilius",
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Monte Emilius — Mountain in Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-pointe-helbronner",
+      "name": "Pointe Helbronner",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.845917,
+      "lng": 6.931708,
+      "condition": "Mountain in France and Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pointe_Helbronner",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Pointe Helbronner — Mountain in France and Italy."
+    }
+  ]
+}

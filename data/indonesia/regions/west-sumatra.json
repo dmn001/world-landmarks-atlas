@@ -1,0 +1,344 @@
+{
+  "slug": "west-sumatra",
+  "name": "West Sumatra",
+  "nation": "Sumatra",
+  "tagline": "Sumatra · 16 Notable Landmarks",
+  "bbox": [
+    98.5938,
+    -3.3344,
+    101.8425,
+    0.8881
+  ],
+  "camera": {
+    "center": [
+      100.4968,
+      -0.7959
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "west-sumatra-candi-muara-takus",
+      "name": "Candi Muara Takus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 0.336016,
+      "lng": 100.641951,
+      "condition": "Buddhist temple complex and village in Riau, Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Muara_Takus",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "West Sumatra, Sumatra",
+      "summary": "Candi Muara Takus — Buddhist temple complex and village in Riau, Sumatra, Indonesia."
+    },
+    {
+      "id": "west-sumatra-fort-de-kock",
+      "name": "Fort de Kock",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": -0.30067,
+      "lng": 100.36764,
+      "condition": "Fort in West Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_de_Kock",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "West Sumatra, Sumatra",
+      "summary": "Fort de Kock — Fort in West Sumatra, Indonesia."
+    },
+    {
+      "id": "west-sumatra-ombilin-coal-mine",
+      "name": "Ombilin Coal Mine",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": -0.683333,
+      "lng": 100.767,
+      "location": "West Sumatra, Sumatra",
+      "condition": "UNESCO World Heritage Site · Mine in West Sumatra, Indonesia",
+      "summary": "Ombilin Coal Mine — UNESCO World Heritage Site · Mine in West Sumatra, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ombilin_Coal_Mine",
+      "notability": 74
+    },
+    {
+      "id": "west-sumatra-sawahlunto",
+      "name": "Sawahlunto",
+      "built": 1888,
+      "yearDisplay": "1888",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": -0.682778,
+      "lng": 100.778333,
+      "location": "West Sumatra, Sumatra",
+      "condition": "UNESCO World Heritage Site · City in West Sumatra Province, Indonesia",
+      "summary": "Sawahlunto — UNESCO World Heritage Site · City in West Sumatra Province, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sawahlunto",
+      "notability": 83
+    },
+    {
+      "id": "west-sumatra-jam-gadang",
+      "name": "Jam Gadang",
+      "built": 1925,
+      "yearDisplay": "1925",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -0.305194,
+      "lng": 100.369556,
+      "condition": "Colonial clocktower and major landmark of the city of Bukittinggi, West Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jam_Gadang",
+      "notability": 35,
+      "themes": [],
+      "location": "West Sumatra, Sumatra",
+      "summary": "Jam Gadang — Colonial clocktower and major landmark of the city of Bukittinggi, West Sumatra, Indonesia."
+    },
+    {
+      "id": "west-sumatra-lake-maninjau",
+      "name": "Lake Maninjau",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -0.316667,
+      "lng": 100.2,
+      "condition": "Crater lake in West Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Maninjau",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "location": "West Sumatra, Sumatra",
+      "summary": "Lake Maninjau — Crater lake in West Sumatra, Indonesia."
+    },
+    {
+      "id": "west-sumatra-lake-singkarak",
+      "name": "Lake Singkarak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -0.6135,
+      "lng": 100.5393,
+      "condition": "Lake in West Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Singkarak",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "West Sumatra, Sumatra",
+      "summary": "Lake Singkarak — Lake in West Sumatra, Indonesia."
+    },
+    {
+      "id": "west-sumatra-marapi",
+      "name": "Marapi",
+      "aliases": "Mount Marapi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -0.380556,
+      "lng": 100.473333,
+      "location": "West Sumatra, Sumatra",
+      "condition": "Complex volcano in West Sumatra, Indonesia",
+      "summary": "Marapi — Complex volcano in West Sumatra, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Marapi",
+      "notability": 61
+    },
+    {
+      "id": "west-sumatra-mount-kerinci",
+      "name": "Mount Kerinci",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -1.696944,
+      "lng": 101.264444,
+      "location": "West Sumatra, Sumatra",
+      "condition": "Mountain in West Sumatra, Indonesia",
+      "summary": "Mount Kerinci — Mountain in West Sumatra, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Kerinci",
+      "notability": 81
+    },
+    {
+      "id": "west-sumatra-mount-talamau",
+      "name": "Mount Talamau",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 0.079167,
+      "lng": 99.983333,
+      "condition": "Mountain in West Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Talakmau",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Mount Talakmau",
+      "location": "West Sumatra, Sumatra",
+      "summary": "Mount Talamau — Mountain in West Sumatra, Indonesia."
+    },
+    {
+      "id": "west-sumatra-mount-talang",
+      "name": "Mount Talang",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -0.986,
+      "lng": 100.6925,
+      "condition": "Mountain in West Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Talang",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "West Sumatra, Sumatra",
+      "summary": "Mount Talang — Mountain in West Sumatra, Indonesia."
+    },
+    {
+      "id": "west-sumatra-mount-tandikat",
+      "name": "Mount Tandikat",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -0.432583,
+      "lng": 100.317136,
+      "condition": "Stratovolcano in West Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Tandikat",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "West Sumatra, Sumatra",
+      "summary": "Mount Tandikat — Stratovolcano in West Sumatra, Indonesia."
+    },
+    {
+      "id": "west-sumatra-singgalang",
+      "name": "Singgalang",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -0.391389,
+      "lng": 100.331111,
+      "condition": "Mountain in West Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Singgalang",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Mount Singgalang",
+      "location": "West Sumatra, Sumatra",
+      "summary": "Singgalang — Mountain in West Sumatra, Indonesia."
+    },
+    {
+      "id": "west-sumatra-pagaruyung-palace",
+      "name": "Pagaruyung Palace",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": -0.471389,
+      "lng": 100.621389,
+      "condition": "Museum and palace in West Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pagaruyung_Palace",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "location": "West Sumatra, Sumatra",
+      "summary": "Pagaruyung Palace — Museum and palace in West Sumatra, Indonesia."
+    },
+    {
+      "id": "west-sumatra-siberut-national-park",
+      "name": "Siberut National Park",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -1.366667,
+      "lng": 98.933333,
+      "condition": "National park in West Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Siberut_National_Park",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "West Sumatra, Sumatra",
+      "summary": "Siberut National Park — National park in West Sumatra, Indonesia."
+    },
+    {
+      "id": "west-sumatra-grand-mosque-of-west-sumatra",
+      "name": "Grand Mosque of West Sumatra",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": -0.924234,
+      "lng": 100.362492,
+      "condition": "Mosque in West Sumatra, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Mosque_of_West_Sumatra",
+      "notability": 37,
+      "themes": [],
+      "location": "West Sumatra, Sumatra",
+      "summary": "Grand Mosque of West Sumatra — Mosque in West Sumatra, Indonesia."
+    }
+  ]
+}

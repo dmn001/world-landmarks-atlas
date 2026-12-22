@@ -1,0 +1,543 @@
+{
+  "slug": "yukon",
+  "name": "Yukon",
+  "nation": "Northern Canada",
+  "tagline": "Northern Canada · 26 Notable Landmarks",
+  "bbox": [
+    -141.0056,
+    60.0001,
+    -123.8191,
+    69.6542
+  ],
+  "camera": {
+    "center": [
+      -132.4124,
+      64.8255
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "yukon-bluefish-caves",
+      "name": "Bluefish Caves",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 64.135278,
+      "lng": -140.518611,
+      "condition": "Archaeological site in Yukon, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bluefish_Caves",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Yukon, Northern Canada",
+      "summary": "Bluefish Caves — Archaeological site in Yukon, Canada."
+    },
+    {
+      "id": "yukon-downtown-hotel",
+      "name": "Downtown Hotel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 64.06223,
+      "lng": -139.4333,
+      "condition": "Building in Yukon, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Downtown_Hotel",
+      "notability": 38,
+      "themes": [],
+      "location": "Yukon, Northern Canada",
+      "summary": "Downtown Hotel — Building in Yukon, Canada."
+    },
+    {
+      "id": "yukon-kluane-wrangell-st-elias-glacier-bay-tatshenshini-alsek",
+      "name": "Kluane / Wrangell – St. Elias / Glacier Bay / Tatshenshini-Alsek",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 61.1975,
+      "lng": -140.992,
+      "location": "Yukon, Northern Canada",
+      "condition": "International park system in British Columbia, Canada, and Alaska, USA; a UNESCO World Heritage site",
+      "summary": "Kluane / Wrangell – St. Elias / Glacier Bay / Tatshenshini-Alsek — International park system in British Columbia, Canada, and Alaska, USA; a UNESCO World Heritage site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kluane_/_Wrangell–St._Elias_/_Glacier_Bay_/_Tatshenshini-Alsek",
+      "notability": 88
+    },
+    {
+      "id": "yukon-ss-klondike",
+      "name": "SS Klondike",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 60.7135,
+      "lng": -135.0474,
+      "condition": "Two sternwheelers that carried freight on the Yukon river in Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/SS_Klondike",
+      "notability": 38,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Yukon, Northern Canada",
+      "summary": "SS Klondike — Two sternwheelers that carried freight on the Yukon river in Canada."
+    },
+    {
+      "id": "yukon-atlin-lake",
+      "name": "Atlin Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 60.013333,
+      "lng": -133.830833,
+      "condition": "Lake in British Columbia, Yukon, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Atlin_Lake",
+      "notability": 56,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yukon, Northern Canada",
+      "summary": "Atlin Lake — Lake in British Columbia, Yukon, Canada."
+    },
+    {
+      "id": "yukon-bennett-lake",
+      "name": "Bennett Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 60.091667,
+      "lng": -134.865556,
+      "condition": "Lake in British Columbia and Yukon, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bennett_Lake",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yukon, Northern Canada",
+      "summary": "Bennett Lake — Lake in British Columbia and Yukon, Canada."
+    },
+    {
+      "id": "yukon-keele-peak",
+      "name": "Keele Peak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 63.431389,
+      "lng": -130.323889,
+      "condition": "Mountain in Yukon, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Keele_Peak",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yukon, Northern Canada",
+      "summary": "Keele Peak — Mountain in Yukon, Canada."
+    },
+    {
+      "id": "yukon-king-peak",
+      "name": "King Peak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 60.583056,
+      "lng": -140.653889,
+      "condition": "Mountain in Yukon, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/King_Peak_(Yukon)",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yukon, Northern Canada",
+      "summary": "King Peak — Mountain in Yukon, Canada."
+    },
+    {
+      "id": "yukon-kluane-lake",
+      "name": "Kluane Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 61.263889,
+      "lng": -138.744444,
+      "condition": "Lake in Yukon, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kluane_Lake",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yukon, Northern Canada",
+      "summary": "Kluane Lake — Lake in Yukon, Canada."
+    },
+    {
+      "id": "yukon-lake-laberge",
+      "name": "Lake Laberge",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 61.169444,
+      "lng": -135.169444,
+      "condition": "Lake in Yukon, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Laberge",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yukon, Northern Canada",
+      "summary": "Lake Laberge — Lake in Yukon, Canada."
+    },
+    {
+      "id": "yukon-marsh-lake",
+      "name": "Marsh Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 60.472778,
+      "lng": -134.310278,
+      "condition": "Lake in Yukon, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Marsh_Lake",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yukon, Northern Canada",
+      "summary": "Marsh Lake — Lake in Yukon, Canada."
+    },
+    {
+      "id": "yukon-mount-alverstone",
+      "name": "Mount Alverstone",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 60.352778,
+      "lng": -139.075556,
+      "condition": "Mountain in Yukon, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Alverstone",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yukon, Northern Canada",
+      "summary": "Mount Alverstone — Mountain in Yukon, Canada."
+    },
+    {
+      "id": "yukon-mount-augusta",
+      "name": "Mount Augusta",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 60.305278,
+      "lng": -140.460278,
+      "condition": "Mountain on the Alaska–Yukon border in Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Augusta",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yukon, Northern Canada",
+      "summary": "Mount Augusta — Mountain on the Alaska–Yukon border in Canada."
+    },
+    {
+      "id": "yukon-mount-hubbard",
+      "name": "Mount Hubbard",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 60.319167,
+      "lng": -139.071389,
+      "condition": "Mountain on the Alaska–Yukon border in Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Hubbard",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yukon, Northern Canada",
+      "summary": "Mount Hubbard — Mountain on the Alaska–Yukon border in Canada."
+    },
+    {
+      "id": "yukon-mount-kennedy",
+      "name": "Mount Kennedy",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 60.341167,
+      "lng": -138.966333,
+      "condition": "Mountain in Yukon, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Kennedy",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yukon, Northern Canada",
+      "summary": "Mount Kennedy — Mountain in Yukon, Canada."
+    },
+    {
+      "id": "yukon-mount-logan",
+      "name": "Mount Logan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 60.567222,
+      "lng": -140.402778,
+      "location": "Yukon, Northern Canada",
+      "condition": "Highest mountain in Canada, in Yukon",
+      "summary": "Mount Logan — Highest mountain in Canada, in Yukon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Logan",
+      "notability": 115
+    },
+    {
+      "id": "yukon-mount-lucania",
+      "name": "Mount Lucania",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 61.023333,
+      "lng": -140.465556,
+      "condition": "Mountain in Yukon, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Lucania",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yukon, Northern Canada",
+      "summary": "Mount Lucania — Mountain in Yukon, Canada."
+    },
+    {
+      "id": "yukon-mount-saint-elias",
+      "name": "Mount Saint Elias",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 60.292222,
+      "lng": -140.931389,
+      "location": "Yukon, Northern Canada",
+      "condition": "Mountain on the Canada-United States border",
+      "summary": "Mount Saint Elias — Mountain on the Canada-United States border.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Saint_Elias",
+      "notability": 79
+    },
+    {
+      "id": "yukon-mount-steele",
+      "name": "Mount Steele",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 61.093333,
+      "lng": -140.310833,
+      "condition": "Mountain in Yukon, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Steele",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yukon, Northern Canada",
+      "summary": "Mount Steele — Mountain in Yukon, Canada."
+    },
+    {
+      "id": "yukon-mount-vancouver",
+      "name": "Mount Vancouver",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 60.334494,
+      "lng": -139.692364,
+      "condition": "Mountain in Canada and United States",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Vancouver",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yukon, Northern Canada",
+      "summary": "Mount Vancouver — Mountain in Canada and United States."
+    },
+    {
+      "id": "yukon-mount-wood",
+      "name": "Mount Wood",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 61.232778,
+      "lng": -140.5125,
+      "condition": "Mountain in Yukon, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Wood_(Yukon)",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yukon, Northern Canada",
+      "summary": "Mount Wood — Mountain in Yukon, Canada."
+    },
+    {
+      "id": "yukon-old-crow-flats",
+      "name": "Old Crow Flats",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 67.441,
+      "lng": -139.82,
+      "condition": "Canadian wetland & archaeological site in Yukon, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Crow_Flats",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yukon, Northern Canada",
+      "summary": "Old Crow Flats — Canadian wetland & archaeological site in Yukon, Canada."
+    },
+    {
+      "id": "yukon-tarfu-lake",
+      "name": "Tarfu Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 60.0582,
+      "lng": -133.733,
+      "condition": "Lake in Yukon, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tarfu_Lake",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yukon, Northern Canada",
+      "summary": "Tarfu Lake — Lake in Yukon, Canada."
+    },
+    {
+      "id": "yukon-kluane-national-park-and-reserve",
+      "name": "Kluane National Park and Reserve",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 61.197583,
+      "lng": -140.991972,
+      "location": "Yukon, Northern Canada",
+      "condition": "National park in Yukon, Canada",
+      "summary": "Kluane National Park and Reserve — National park in Yukon, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kluane_National_Park_and_Reserve",
+      "notability": 79
+    },
+    {
+      "id": "yukon-ivvavik-national-park",
+      "name": "Ivvavik National Park",
+      "built": 1984,
+      "yearDisplay": "1984",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 69.5197,
+      "lng": -139.525,
+      "condition": "National park of Canada in Yukon",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ivvavik_National_Park",
+      "notability": 56,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yukon, Northern Canada",
+      "summary": "Ivvavik National Park — National park of Canada in Yukon."
+    },
+    {
+      "id": "yukon-vuntut-national-park",
+      "name": "Vuntut National Park",
+      "built": 1994,
+      "yearDisplay": "1994",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 68.3069,
+      "lng": -140.048,
+      "condition": "National park in Yukon, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vuntut_National_Park",
+      "notability": 47,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yukon, Northern Canada",
+      "summary": "Vuntut National Park — National park in Yukon, Canada."
+    }
+  ]
+}

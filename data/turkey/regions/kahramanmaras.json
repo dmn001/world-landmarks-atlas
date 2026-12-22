@@ -1,0 +1,59 @@
+{
+  "slug": "kahramanmaras",
+  "name": "Kahramanmaraş",
+  "nation": "Mediterranean",
+  "tagline": "Mediterranean · 2 Notable Landmarks",
+  "bbox": [
+    36.2202,
+    37.2333,
+    37.7823,
+    38.625
+  ],
+  "camera": {
+    "center": [
+      37.0012,
+      37.9291
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "kahramanmaras-menzelet-dam",
+      "name": "Menzelet Dam",
+      "built": 1980,
+      "yearDisplay": "1980",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 37.67692,
+      "lng": 36.85041,
+      "condition": "Dam in Kahramanmaraş, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Menzelet_Dam",
+      "notability": 33,
+      "themes": [],
+      "location": "Kahramanmaraş, Mediterranean",
+      "summary": "Menzelet Dam — Dam in Kahramanmaraş, Turkey."
+    },
+    {
+      "id": "kahramanmaras-s-r-dam",
+      "name": "Sır Dam",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 37.50098,
+      "lng": 36.59599,
+      "condition": "Arch dam in Kahramanmaraş, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sır_Dam",
+      "notability": 35,
+      "themes": [],
+      "location": "Kahramanmaraş, Mediterranean",
+      "summary": "Sır Dam — Arch dam in Kahramanmaraş, Turkey."
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "slug": "guangxi",
+  "name": "Guangxi",
+  "nation": "South Central China",
+  "tagline": "South Central China · 16 Notable Landmarks",
+  "bbox": [
+    104.4831,
+    21.0212,
+    112.0526,
+    26.3899
+  ],
+  "camera": {
+    "center": [
+      108.2678,
+      23.8957
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "guangxi-chengyang-yongji-bridge",
+      "name": "Chengyang Yongji Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 25.90045,
+      "lng": 109.638061,
+      "condition": "Covered bridge in Sanjiang Dong Autonomous County, Guangxi Province, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chengyang_Bridge",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Chengyang Bridge",
+      "location": "Guangxi, South Central China",
+      "summary": "Chengyang Yongji Bridge — Covered bridge in Sanjiang Dong Autonomous County, Guangxi Province, China."
+    },
+    {
+      "id": "guangxi-jingjiang-princes-city",
+      "name": "Jingjiang Princes' City",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 25.1614,
+      "lng": 110.1731,
+      "condition": "Historical site in Guangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jingjiang_Princes'_Palace",
+      "notability": 34,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Jingjiang Princes' Palace",
+      "location": "Guangxi, South Central China",
+      "summary": "Jingjiang Princes' City — Historical site in Guangxi, China."
+    },
+    {
+      "id": "guangxi-lingqu",
+      "name": "Lingqu",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 25.621505,
+      "lng": 110.662479,
+      "condition": "Canal in China built during the Qin Dynasty (221–206 BC) that connects a tributary of the Yangtze River with part of the Pearl River",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lingqu",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Guangxi, South Central China",
+      "summary": "Lingqu — Canal in China built during the Qin Dynasty (221–206 BC) that connects a tributary of the Yangtze River with part of the Pearl River."
+    },
+    {
+      "id": "guangxi-pinglu-canal",
+      "name": "Pinglu Canal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 22.4525,
+      "lng": 108.94,
+      "condition": "Canal in Guangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pinglu_Canal",
+      "notability": 49,
+      "themes": [],
+      "location": "Guangxi, South Central China",
+      "summary": "Pinglu Canal — Canal in Guangxi, China."
+    },
+    {
+      "id": "guangxi-rock-paintings-of-hua-mountain",
+      "name": "Rock Paintings of Hua Mountain",
+      "aliases": "Zuojiang Huashan Rock Art",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 22.248327,
+      "lng": 107.042276,
+      "location": "Guangxi, South Central China",
+      "condition": "UNESCO World Heritage Site · Rock paintings on cliffs in Ningming County, Guangxi, China",
+      "summary": "Rock Paintings of Hua Mountain — UNESCO World Heritage Site · Rock paintings on cliffs in Ningming County, Guangxi, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zuojiang_Huashan_Rock_Art",
+      "notability": 84
+    },
+    {
+      "id": "guangxi-sun-and-moon-pagodas",
+      "name": "Sun and Moon Pagodas",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 25.1625,
+      "lng": 110.1725,
+      "condition": "Twin pagodas in Guilin, Guangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sun_and_Moon_Pagodas",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Guangxi, South Central China",
+      "summary": "Sun and Moon Pagodas — Twin pagodas in Guilin, Guangxi, China."
+    },
+    {
+      "id": "guangxi-tian-e-longtan-bridge",
+      "name": "Tian'e Longtan Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 25.078056,
+      "lng": 107.021111,
+      "condition": "Notable landmark in Guangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tian'e_Longtan_Bridge",
+      "notability": 32,
+      "themes": [],
+      "location": "Guangxi, South Central China",
+      "summary": "Tian'e Longtan Bridge — Notable landmark in Guangxi, China."
+    },
+    {
+      "id": "guangxi-zengpiyan",
+      "name": "Zengpiyan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 25.215556,
+      "lng": 110.277778,
+      "condition": "Archaeological site in Guangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zengpiyan",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Guangxi, South Central China",
+      "summary": "Zengpiyan — Archaeological site in Guangxi, China."
+    },
+    {
+      "id": "guangxi-ban-gioc-detian-falls",
+      "name": "Ban Gioc–Detian Falls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 22.856389,
+      "lng": 106.721944,
+      "condition": "Waterfall in Guangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ban_Gioc–Detian_Falls",
+      "notability": 60,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "location": "Guangxi, South Central China",
+      "summary": "Ban Gioc–Detian Falls — Waterfall in Guangxi, China."
+    },
+    {
+      "id": "guangxi-elephant-trunk-hill",
+      "name": "Elephant Trunk Hill",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 25.270453,
+      "lng": 110.292158,
+      "condition": "Landmark and tourist attraction in Guilin, Guangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elephant_Trunk_Hill",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Guangxi, South Central China",
+      "summary": "Elephant Trunk Hill — Landmark and tourist attraction in Guilin, Guangxi, China."
+    },
+    {
+      "id": "guangxi-li-river",
+      "name": "Li River",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 25.560972,
+      "lng": 110.464611,
+      "location": "Guangxi, South Central China",
+      "condition": "River in Guangxi, People's Republic of China",
+      "summary": "Li River — River in Guangxi, People's Republic of China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Li_River",
+      "notability": 70
+    },
+    {
+      "id": "guangxi-moon-hill",
+      "name": "Moon Hill",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 24.728333,
+      "lng": 110.467222,
+      "condition": "Hill and tourist attraction in Guangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Moon_Hill",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Guangxi, South Central China",
+      "summary": "Moon Hill — Hill and tourist attraction in Guangxi, China."
+    },
+    {
+      "id": "guangxi-reed-flute-cave",
+      "name": "Reed Flute Cave",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 25.304444,
+      "lng": 110.275556,
+      "condition": "Cave and tourist attraction in Guilin, Guangxi Province, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Reed_Flute_Cave",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Guangxi, South Central China",
+      "summary": "Reed Flute Cave — Cave and tourist attraction in Guilin, Guangxi Province, China."
+    },
+    {
+      "id": "guangxi-xianren-bridge",
+      "name": "Xianren Bridge",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 24.6877,
+      "lng": 106.8,
+      "condition": "World's largest natural arch in Guangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xianren_Bridge",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Guangxi, South Central China",
+      "summary": "Xianren Bridge — World's largest natural arch in Guangxi, China."
+    },
+    {
+      "id": "guangxi-longtan-dam",
+      "name": "Longtan Dam",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 25.02744,
+      "lng": 107.04142,
+      "condition": "Building in Longtan Dam, Guangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Longtan_Dam",
+      "notability": 39,
+      "themes": [],
+      "location": "Guangxi, South Central China",
+      "summary": "Longtan Dam — Building in Longtan Dam, Guangxi, China."
+    },
+    {
+      "id": "guangxi-nanning-china-resources-tower",
+      "name": "Nanning China Resources Tower",
+      "built": 2020,
+      "yearDisplay": "2020",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 22.814833,
+      "lng": 108.391139,
+      "condition": "Building in Nanning, Guangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guangxi_China_Resources_Tower",
+      "notability": 31,
+      "themes": [],
+      "aliases": "Guangxi China Resources Tower",
+      "location": "Guangxi, South Central China",
+      "summary": "Nanning China Resources Tower — Building in Nanning, Guangxi, China."
+    }
+  ]
+}

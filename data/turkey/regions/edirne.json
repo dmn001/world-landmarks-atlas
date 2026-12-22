@@ -1,0 +1,185 @@
+{
+  "slug": "edirne",
+  "name": "Edirne",
+  "nation": "Marmara",
+  "tagline": "Marmara · 8 Notable Landmarks",
+  "bbox": [
+    26.0332,
+    40.5986,
+    26.9062,
+    41.9834
+  ],
+  "camera": {
+    "center": [
+      26.4697,
+      41.291
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "edirne-old-mosque-edirne",
+      "name": "Old Mosque (Edirne)",
+      "built": 1402,
+      "yearDisplay": "1402",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 41.676712,
+      "lng": 26.555704,
+      "condition": "Mosque in Edirne, northwestern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Mosque,_Edirne",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Edirne, Marmara",
+      "summary": "Old Mosque (Edirne) — Mosque in Edirne, northwestern Turkey."
+    },
+    {
+      "id": "edirne-sherefeli-mosque",
+      "name": "Sherefeli Mosque",
+      "built": 1438,
+      "yearDisplay": "1438",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 41.678056,
+      "lng": 26.5535,
+      "condition": "Mosque in Edirne, northwestern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Üç_Şerefeli_Mosque",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Üç Şerefeli Mosque",
+      "location": "Edirne, Marmara",
+      "summary": "Sherefeli Mosque — Mosque in Edirne, northwestern Turkey."
+    },
+    {
+      "id": "edirne-sultan-bayezid-ii-complex",
+      "name": "Sultan Bayezid II Complex",
+      "built": 1484,
+      "yearDisplay": "1484",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 41.685861,
+      "lng": 26.544106,
+      "condition": "Külliye located in Edrine, Edirne, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Complex_of_Sultan_Bayezid_II",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Complex of Sultan Bayezid II",
+      "location": "Edirne, Marmara",
+      "summary": "Sultan Bayezid II Complex — Külliye located in Edrine, Edirne, Turkey."
+    },
+    {
+      "id": "edirne-edirne-palace",
+      "name": "Edirne Palace",
+      "built": 1500,
+      "yearDisplay": "1500",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 41.691111,
+      "lng": 26.555722,
+      "condition": "Former Ottoman palace in Edirne, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Edirne_Palace",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Edirne, Marmara",
+      "summary": "Edirne Palace — Former Ottoman palace in Edirne, Turkey."
+    },
+    {
+      "id": "edirne-selimiye-mosque",
+      "name": "Selimiye Mosque",
+      "aliases": "Selimiye Mosque, Edirne",
+      "built": 1575,
+      "yearDisplay": "1575",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 41.678056,
+      "lng": 26.559444,
+      "location": "Edirne, Marmara",
+      "condition": "UNESCO World Heritage Site · Mosque in Edirne, northwestern Turkey",
+      "summary": "Selimiye Mosque — UNESCO World Heritage Site · Mosque in Edirne, northwestern Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Selimiye_Mosque,_Edirne",
+      "notability": 127
+    },
+    {
+      "id": "edirne-orestias",
+      "name": "Orestias",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.676944,
+      "lng": 26.555556,
+      "condition": "Ancient city in Edirne, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Orestias",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Edirne, Marmara",
+      "summary": "Orestias — Ancient city in Edirne, Turkey."
+    },
+    {
+      "id": "edirne-uzunk-pr-bridge",
+      "name": "Uzunköprü Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 41.27608,
+      "lng": 26.67669,
+      "condition": "Ottoman stone bridge in Edirne, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Uzunköprü_Bridge",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Edirne, Marmara",
+      "summary": "Uzunköprü Bridge — Ottoman stone bridge in Edirne, Turkey."
+    },
+    {
+      "id": "edirne-grand-synagogue-of-edirne",
+      "name": "Grand Synagogue of Edirne",
+      "built": 1909,
+      "yearDisplay": "1909",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 41.671611,
+      "lng": 26.551572,
+      "condition": "Synagogue in Edirne, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Synagogue_of_Edirne",
+      "notability": 43,
+      "themes": [],
+      "location": "Edirne, Marmara",
+      "summary": "Grand Synagogue of Edirne — Synagogue in Edirne, Turkey."
+    }
+  ]
+}

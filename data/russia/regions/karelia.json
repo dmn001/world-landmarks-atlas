@@ -1,0 +1,678 @@
+{
+  "slug": "karelia",
+  "name": "Karelia",
+  "nation": "Northwest Russia",
+  "tagline": "Northwest Russia · 32 Notable Landmarks",
+  "bbox": [
+    29.2771,
+    60.6983,
+    37.9424,
+    66.6841
+  ],
+  "camera": {
+    "center": [
+      33.6097,
+      63.6912
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "karelia-solovetsky-monastery",
+      "name": "Solovetsky Monastery",
+      "built": 1401,
+      "yearDisplay": "1401",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 65.024444,
+      "lng": 35.710556,
+      "location": "Karelia, Northwest Russia",
+      "condition": "Monastery on the Solovetsky Islands, Karelia, Russia",
+      "summary": "Solovetsky Monastery — Monastery on the Solovetsky Islands, Karelia, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Solovetsky_Monastery",
+      "notability": 72
+    },
+    {
+      "id": "karelia-valaam-monastery",
+      "name": "Valaam Monastery",
+      "built": 1407,
+      "yearDisplay": "1407",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 61.388744,
+      "lng": 30.944229,
+      "condition": "Monastery in Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Valaam_Monastery",
+      "notability": 62,
+      "themes": [
+        "historic"
+      ],
+      "location": "Karelia, Northwest Russia",
+      "summary": "Valaam Monastery — Monastery in Karelia, Russia."
+    },
+    {
+      "id": "karelia-kizhi-pogost",
+      "name": "Kizhi Pogost",
+      "built": 1714,
+      "yearDisplay": "1714",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 62.06767,
+      "lng": 35.22345,
+      "location": "Karelia, Northwest Russia",
+      "condition": "UNESCO World Heritage Site · Museum in Karelia, Russia",
+      "summary": "Kizhi Pogost — UNESCO World Heritage Site · Museum in Karelia, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kizhi_Pogost",
+      "notability": 91
+    },
+    {
+      "id": "karelia-kinerma",
+      "name": "Kinerma",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 61.52666,
+      "lng": 32.82515,
+      "condition": "Human settlement in Pryazhinsky District, Republic of Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kinerma",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Karelia, Northwest Russia",
+      "summary": "Kinerma — Human settlement in Pryazhinsky District, Republic of Karelia, Russia."
+    },
+    {
+      "id": "karelia-petroglyphs-of-lake-onega-and-the-white-sea",
+      "name": "Petroglyphs of Lake Onega and the White Sea",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 61.7299,
+      "lng": 36.012639,
+      "condition": "World Heritage site in Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Petroglyphs_of_Lake_Onega_and_the_White_Sea",
+      "notability": 64,
+      "themes": [
+        "historic"
+      ],
+      "location": "Karelia, Northwest Russia",
+      "summary": "Petroglyphs of Lake Onega and the White Sea — World Heritage site in Karelia, Russia."
+    },
+    {
+      "id": "karelia-solovetsky-islands",
+      "name": "Solovetsky Islands",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 65.024444,
+      "lng": 35.710556,
+      "location": "Karelia, Northwest Russia",
+      "condition": "UNESCO World Heritage Site · Archipelago in White Sea, Karelia, Russia",
+      "summary": "Solovetsky Islands — UNESCO World Heritage Site · Archipelago in White Sea, Karelia, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Solovetsky_Islands",
+      "notability": 117
+    },
+    {
+      "id": "karelia-solovki-prison-camp",
+      "name": "Solovki prison camp",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 65.024444,
+      "lng": 35.710556,
+      "condition": "Soviet concentration camp on the Solovetsky Islands that operated from 1923 to 1939. It became a symbol of the Gulag system in Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Solovki_prison_camp",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Karelia, Northwest Russia",
+      "summary": "Solovki prison camp — Soviet concentration camp on the Solovetsky Islands that operated from 1923 to 1939. It became a symbol of the Gulag system in Karelia, Russia."
+    },
+    {
+      "id": "karelia-stone-labyrinths-of-bolshoi-zayatsky-island",
+      "name": "Stone labyrinths of Bolshoi Zayatsky Island",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 64.9705,
+      "lng": 35.6648,
+      "condition": "Physico-geographical object in Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stone_labyrinths_of_Bolshoi_Zayatsky_Island",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Karelia, Northwest Russia",
+      "summary": "Stone labyrinths of Bolshoi Zayatsky Island — Physico-geographical object in Karelia, Russia."
+    },
+    {
+      "id": "karelia-vottovaara",
+      "name": "Vottovaara",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 63.072341,
+      "lng": 32.619618,
+      "condition": "Russian nature preserve, mountainous and forest landscape in Muyezersky District of Karelia, mostly famous for plenty of big rocks in Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Vottovaara",
+      "notability": 38,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "aliases": "Mount Vottovaara",
+      "location": "Karelia, Northwest Russia",
+      "summary": "Vottovaara — Russian nature preserve, mountainous and forest landscape in Muyezersky District of Karelia, mostly famous for plenty of big rocks in Russia."
+    },
+    {
+      "id": "karelia-yuzhny-oleny",
+      "name": "Yuzhny Oleny",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 62.050022,
+      "lng": 35.358273,
+      "condition": "Archaeological site in Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yuzhny_Oleny",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Karelia, Northwest Russia",
+      "summary": "Yuzhny Oleny — Archaeological site in Karelia, Russia."
+    },
+    {
+      "id": "karelia-white-sea-baltic-canal",
+      "name": "White Sea – Baltic Canal",
+      "built": 1931,
+      "yearDisplay": "1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 62.8,
+      "lng": 34.8,
+      "location": "Karelia, Northwest Russia",
+      "condition": "Canal in Karelia, Russia",
+      "summary": "White Sea – Baltic Canal — Canal in Karelia, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/White_Sea–Baltic_Canal",
+      "notability": 87
+    },
+    {
+      "id": "karelia-sandarmokh",
+      "name": "Sandarmokh",
+      "built": 1937,
+      "yearDisplay": "1937",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 62.887958,
+      "lng": 34.679591,
+      "condition": "Cemetery forest massif in Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sandarmokh",
+      "notability": 56,
+      "themes": [
+        "nature"
+      ],
+      "location": "Karelia, Northwest Russia",
+      "summary": "Sandarmokh — Cemetery forest massif in Karelia, Russia."
+    },
+    {
+      "id": "karelia-j-nisj-rvi",
+      "name": "Jänisjärvi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 61.987419,
+      "lng": 30.940943,
+      "condition": "Lake in Republic of Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Yanisyarvi",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Yanisyarvi",
+      "location": "Karelia, Northwest Russia",
+      "summary": "Jänisjärvi — Lake in Republic of Karelia, Russia."
+    },
+    {
+      "id": "karelia-keret",
+      "name": "Keret",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 65.9,
+      "lng": 32.916667,
+      "condition": "Lake in Republic of Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Keret",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Keret",
+      "location": "Karelia, Northwest Russia",
+      "summary": "Keret — Lake in Republic of Karelia, Russia."
+    },
+    {
+      "id": "karelia-kivach-waterfall",
+      "name": "Kivach waterfall",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 62.275278,
+      "lng": 33.979722,
+      "condition": "Waterfall in Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kivach_Falls",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Kivach Falls",
+      "location": "Karelia, Northwest Russia",
+      "summary": "Kivach waterfall — Waterfall in Karelia, Russia."
+    },
+    {
+      "id": "karelia-krasny-bor-forest-karelia",
+      "name": "Krasny Bor Forest, Karelia",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 61.649813,
+      "lng": 34.574276,
+      "condition": "Forest and a memorial cemetery in the Republic of Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Krasny_Bor_Forest,_Karelia",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Karelia, Northwest Russia",
+      "summary": "Krasny Bor Forest, Karelia — Forest and a memorial cemetery in the Republic of Karelia, Russia."
+    },
+    {
+      "id": "karelia-lake-onega",
+      "name": "Lake Onega",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 61.690556,
+      "lng": 35.655556,
+      "location": "Karelia, Northwest Russia",
+      "condition": "Freshwater lake in Russia, second largest in Europe",
+      "summary": "Lake Onega — Freshwater lake in Russia, second largest in Europe.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Onega",
+      "notability": 117
+    },
+    {
+      "id": "karelia-nuorunen",
+      "name": "Nuorunen",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 66.144722,
+      "lng": 30.244722,
+      "condition": "Mountain in Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nuorunen",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Karelia, Northwest Russia",
+      "summary": "Nuorunen — Mountain in Karelia, Russia."
+    },
+    {
+      "id": "karelia-nyuk",
+      "name": "Nyuk",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 64.475465,
+      "lng": 31.687164,
+      "condition": "Lake in Republic of Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Nyuk",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Nyuk",
+      "location": "Karelia, Northwest Russia",
+      "summary": "Nyuk — Lake in Republic of Karelia, Russia."
+    },
+    {
+      "id": "karelia-pyaozero",
+      "name": "Pyaozero",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 66.083333,
+      "lng": 30.966667,
+      "condition": "Lake of Loukhsky District, Republic of Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Pyaozero",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Pyaozero",
+      "location": "Karelia, Northwest Russia",
+      "summary": "Pyaozero — Lake of Loukhsky District, Republic of Karelia, Russia."
+    },
+    {
+      "id": "karelia-segozero",
+      "name": "Segozero",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 63.3,
+      "lng": 33.75,
+      "condition": "Lake in Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Segozero",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Segozero",
+      "location": "Karelia, Northwest Russia",
+      "summary": "Segozero — Lake in Karelia, Russia."
+    },
+    {
+      "id": "karelia-suavj-rvi",
+      "name": "Suavjärvi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 63.1245,
+      "lng": 33.3732,
+      "condition": "Lake in Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Suavjärvi",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Karelia, Northwest Russia",
+      "summary": "Suavjärvi — Lake in Karelia, Russia."
+    },
+    {
+      "id": "karelia-syamozero",
+      "name": "Syamozero",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 61.916667,
+      "lng": 33.166667,
+      "condition": "Lake in Pryazhinsky District, Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Syamozero",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Syamozero",
+      "location": "Karelia, Northwest Russia",
+      "summary": "Syamozero — Lake in Pryazhinsky District, Karelia, Russia."
+    },
+    {
+      "id": "karelia-topozero",
+      "name": "Topozero",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 65.65,
+      "lng": 32.0,
+      "condition": "Lake in Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Topozero",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Topozero",
+      "location": "Karelia, Northwest Russia",
+      "summary": "Topozero — Lake in Karelia, Russia."
+    },
+    {
+      "id": "karelia-virmaj-rvi",
+      "name": "Virmajärvi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 62.908611,
+      "lng": 31.586389,
+      "condition": "Lake in Finland and Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Virmayarvi",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Virmayarvi",
+      "location": "Karelia, Northwest Russia",
+      "summary": "Virmajärvi — Lake in Finland and Russia."
+    },
+    {
+      "id": "karelia-vodlozero",
+      "name": "Vodlozero",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 62.333333,
+      "lng": 36.916667,
+      "condition": "Lake in Republic of Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Vodlozero",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Vodlozero",
+      "location": "Karelia, Northwest Russia",
+      "summary": "Vodlozero — Lake in Republic of Karelia, Russia."
+    },
+    {
+      "id": "karelia-vygozero",
+      "name": "Vygozero",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 63.616667,
+      "lng": 34.7,
+      "condition": "Lake and reservoir in Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Vygozero",
+      "notability": 53,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Vygozero",
+      "location": "Karelia, Northwest Russia",
+      "summary": "Vygozero — Lake and reservoir in Karelia, Russia."
+    },
+    {
+      "id": "karelia-karla-marksa-avenue",
+      "name": "Karla Marksa Avenue",
+      "built": 1951,
+      "yearDisplay": "1951",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 61.787778,
+      "lng": 34.374444,
+      "condition": "Avenue in Petrozavodsk, Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karl_Marx_Avenue_(Petrozavodsk,_Karelia)",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Karl Marx Avenue (Petrozavodsk, Karelia)",
+      "location": "Karelia, Northwest Russia",
+      "summary": "Karla Marksa Avenue — Avenue in Petrozavodsk, Karelia, Russia."
+    },
+    {
+      "id": "karelia-vodlozersky-national-park",
+      "name": "Vodlozersky National Park",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 62.51,
+      "lng": 36.52,
+      "condition": "National park of Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vodlozersky_National_Park",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Karelia, Northwest Russia",
+      "summary": "Vodlozersky National Park — National park of Russia."
+    },
+    {
+      "id": "karelia-paanaj-rvi-national-park",
+      "name": "Paanajärvi National Park",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 66.2842,
+      "lng": 30.1397,
+      "condition": "National park in Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paanajärvi_National_Park",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "location": "Karelia, Northwest Russia",
+      "summary": "Paanajärvi National Park — National park in Karelia, Russia."
+    },
+    {
+      "id": "karelia-kalevalsky-national-park",
+      "name": "Kalevalsky National Park",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 64.991667,
+      "lng": 30.2125,
+      "condition": "National park in Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kalevalsky_National_Park",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Karelia, Northwest Russia",
+      "summary": "Kalevalsky National Park — National park in Karelia, Russia."
+    },
+    {
+      "id": "karelia-ladoga-skerries-national-park",
+      "name": "Ladoga Skerries National Park",
+      "built": 2017,
+      "yearDisplay": "2017",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 61.6,
+      "lng": 30.83,
+      "condition": "Group of islands on Lake Ladoga, Karelia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ladoga_Skerries_National_Park",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Karelia, Northwest Russia",
+      "summary": "Ladoga Skerries National Park — Group of islands on Lake Ladoga, Karelia, Russia."
+    }
+  ]
+}

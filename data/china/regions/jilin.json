@@ -1,0 +1,323 @@
+{
+  "slug": "jilin",
+  "name": "Jilin",
+  "nation": "Northeast China",
+  "tagline": "Northeast China · 15 Notable Landmarks",
+  "bbox": [
+    121.6495,
+    40.8592,
+    131.2818,
+    46.2935
+  ],
+  "camera": {
+    "center": [
+      126.4657,
+      43.5764
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "jilin-gwanggaeto-stele",
+      "name": "Gwanggaeto Stele",
+      "built": 414,
+      "yearDisplay": "414",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 41.144877,
+      "lng": 126.214212,
+      "condition": "Memorial to King of Goguryeo in Jilin, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gwanggaeto_Stele",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Jilin, Northeast China",
+      "summary": "Gwanggaeto Stele — Memorial to King of Goguryeo in Jilin, China."
+    },
+    {
+      "id": "jilin-ancient-tombs-at-longtou-mountain",
+      "name": "Ancient Tombs at Longtou Mountain",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 42.681536,
+      "lng": 129.208756,
+      "condition": "Site in Jilin Province, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ancient_Tombs_at_Longtou_Mountain",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Jilin, Northeast China",
+      "summary": "Ancient Tombs at Longtou Mountain — Site in Jilin Province, China."
+    },
+    {
+      "id": "jilin-capital-cities-and-tombs-of-the-ancient-koguryo-kingdom",
+      "name": "Capital Cities and Tombs of the Ancient Koguryo Kingdom",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.156944,
+      "lng": 126.187222,
+      "location": "Jilin, Northeast China",
+      "condition": "UNESCO World Heritage Site in Jilin, China",
+      "summary": "Capital Cities and Tombs of the Ancient Koguryo Kingdom — UNESCO World Heritage Site in Jilin, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Capital_Cities_and_Tombs_of_the_Ancient_Koguryo_Kingdom",
+      "notability": 84
+    },
+    {
+      "id": "jilin-gungnae",
+      "name": "Gungnae",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.120833,
+      "lng": 126.178611,
+      "condition": "The second capital of Goguryeo kingdom, Three kingdoms of Korea in Jilin, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gungnae",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Jilin, Northeast China",
+      "summary": "Gungnae — The second capital of Goguryeo kingdom, Three kingdoms of Korea in Jilin, China."
+    },
+    {
+      "id": "jilin-hwando",
+      "name": "Hwando",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.146527,
+      "lng": 126.157111,
+      "condition": "UNESCO World Heritage Site in Jilin, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hwando",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Jilin, Northeast China",
+      "summary": "Hwando — UNESCO World Heritage Site in Jilin, China."
+    },
+    {
+      "id": "jilin-museum-of-the-imperial-palace-of-manchukuo",
+      "name": "Museum of the Imperial Palace of Manchukuo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.903611,
+      "lng": 125.342222,
+      "condition": "Museum in Kuancheng, Changchun, Jilin, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_of_the_Imperial_Palace_of_Manchukuo",
+      "notability": 46,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Jilin, Northeast China",
+      "summary": "Museum of the Imperial Palace of Manchukuo — Museum in Kuancheng, Changchun, Jilin, China."
+    },
+    {
+      "id": "jilin-tomb-of-the-general",
+      "name": "Tomb of the General",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.157706,
+      "lng": 126.226339,
+      "condition": "Burial tomb of King of Goguryeo, located in Ji'an, Jilin, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_the_General",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Jilin, Northeast China",
+      "summary": "Tomb of the General — Burial tomb of King of Goguryeo, located in Ji'an, Jilin, China."
+    },
+    {
+      "id": "jilin-tumen-border-bridge",
+      "name": "Tumen Border Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 42.95483,
+      "lng": 129.85023,
+      "condition": "Cross-border bridge between Tumen and Onsung in Jilin, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tumen_Border_Bridge",
+      "notability": 33,
+      "themes": [],
+      "location": "Jilin, Northeast China",
+      "summary": "Tumen Border Bridge — Cross-border bridge between Tumen and Onsung in Jilin, China."
+    },
+    {
+      "id": "jilin-tumen-river-bridge",
+      "name": "Tumen River Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 42.5678,
+      "lng": 130.5225,
+      "condition": "Cross-border bridge between Hunchun and Kyonghung in Jilin, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tumen_River_Bridge",
+      "notability": 34,
+      "themes": [],
+      "location": "Jilin, Northeast China",
+      "summary": "Tumen River Bridge — Cross-border bridge between Hunchun and Kyonghung in Jilin, China."
+    },
+    {
+      "id": "jilin-changchun-film-studio",
+      "name": "Changchun Film Studio",
+      "built": 1945,
+      "yearDisplay": "1945",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.86138,
+      "lng": 125.28638,
+      "condition": "Chinese film production company in Jilin, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Changchun_Film_Studio",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Jilin, Northeast China",
+      "summary": "Changchun Film Studio — Chinese film production company in Jilin, China."
+    },
+    {
+      "id": "jilin-chagan-lake",
+      "name": "Chagan Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.233333,
+      "lng": 124.283333,
+      "condition": "Lake in Songyuan, Jilin, People's Republic of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chagan_Lake_(China)",
+      "notability": 34,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "location": "Jilin, Northeast China",
+      "summary": "Chagan Lake — Lake in Songyuan, Jilin, People's Republic of China."
+    },
+    {
+      "id": "jilin-changbai-mountains",
+      "name": "Changbai Mountains",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 41.733,
+      "lng": 128.067,
+      "location": "Jilin, Northeast China",
+      "condition": "Mountain range in China and North Korea",
+      "summary": "Changbai Mountains — Mountain range in China and North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Changbai_Mountains",
+      "notability": 74
+    },
+    {
+      "id": "jilin-heaven-lake",
+      "name": "Heaven Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 42.006,
+      "lng": 128.057,
+      "location": "Jilin, Northeast China",
+      "condition": "Crater lake in China/North Korea",
+      "summary": "Heaven Lake — Crater lake in China/North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Heaven_Lake",
+      "notability": 78
+    },
+    {
+      "id": "jilin-mount-paektu",
+      "name": "Mount Paektu",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 41.992778,
+      "lng": 128.077222,
+      "location": "Jilin, Northeast China",
+      "condition": "Volcano on the border between North Korea and China",
+      "summary": "Mount Paektu — Volcano on the border between North Korea and China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Paektu",
+      "notability": 120
+    },
+    {
+      "id": "jilin-changchun-city-stadium",
+      "name": "Changchun City Stadium",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.864144,
+      "lng": 125.336861,
+      "condition": "Stadium in Jilin, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Changchun_Stadium",
+      "notability": 33,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Changchun Stadium",
+      "location": "Jilin, Northeast China",
+      "summary": "Changchun City Stadium — Stadium in Jilin, China."
+    }
+  ]
+}

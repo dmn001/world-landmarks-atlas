@@ -1,0 +1,361 @@
+{
+  "slug": "ladakh",
+  "name": "Ladakh",
+  "nation": "North India",
+  "tagline": "North India · 17 Notable Landmarks",
+  "bbox": [
+    75.3441,
+    32.3464,
+    79.6207,
+    35.4954
+  ],
+  "camera": {
+    "center": [
+      77.4824,
+      33.9209
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "ladakh-indian-astronomical-observatory-iao",
+      "name": "Indian Astronomical Observatory (IAO)",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 32.779444,
+      "lng": 78.964167,
+      "condition": "Located near Leh, Ladakh, India; has one of the world's highest sites for optical, infrared, gamma-ray telescopes",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Indian_Astronomical_Observatory",
+      "notability": 43,
+      "themes": [],
+      "location": "Ladakh, North India",
+      "summary": "Indian Astronomical Observatory (IAO) — Located near Leh, Ladakh, India; has one of the world's highest sites for optical, infrared, gamma-ray telescopes."
+    },
+    {
+      "id": "ladakh-leh-palace",
+      "name": "Leh Palace",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 34.166278,
+      "lng": 77.586389,
+      "condition": "Building in Ladakh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Leh_Palace",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Ladakh, North India",
+      "summary": "Leh Palace — Building in Ladakh, India."
+    },
+    {
+      "id": "ladakh-phuktal-monastery",
+      "name": "Phuktal Monastery",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 33.268364,
+      "lng": 77.179542,
+      "condition": "Buddhist Monastery in Ladakh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Phugtal_Monastery",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Phugtal Monastery",
+      "location": "Ladakh, North India",
+      "summary": "Phuktal Monastery — Buddhist Monastery in Ladakh, India."
+    },
+    {
+      "id": "ladakh-shey-monastery",
+      "name": "Shey Monastery",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 34.075833,
+      "lng": 77.635278,
+      "condition": "Building in Ladakh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shey_Monastery",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Ladakh, North India",
+      "summary": "Shey Monastery — Building in Ladakh, India."
+    },
+    {
+      "id": "ladakh-drang-drung-glacier",
+      "name": "Drang-Drung Glacier",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 33.755214,
+      "lng": 76.300964,
+      "condition": "Glacier in Ladakh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Drang-Drung_Glacier",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Ladakh, North India",
+      "summary": "Drang-Drung Glacier — Glacier in Ladakh, India."
+    },
+    {
+      "id": "ladakh-gonbo-rangjon",
+      "name": "Gonbo Rangjon",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 32.9585,
+      "lng": 77.2486,
+      "condition": "Mountain in the Indian Himalayas, Ladakh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gonbo_Rangjon",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Ladakh, North India",
+      "summary": "Gonbo Rangjon — Mountain in the Indian Himalayas, Ladakh, India."
+    },
+    {
+      "id": "ladakh-kang-yatze",
+      "name": "Kang Yatze",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 33.748333,
+      "lng": 77.556944,
+      "condition": "Mountain in Markha valley in Ladakh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kang_Yatze",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Ladakh, North India",
+      "summary": "Kang Yatze — Mountain in Markha valley in Ladakh, India."
+    },
+    {
+      "id": "ladakh-magnetic-hill",
+      "name": "Magnetic Hill",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 34.171,
+      "lng": 77.3525,
+      "condition": "Cyclop hill at Leh, Ladakh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Magnetic_Hill_(India)",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Ladakh, North India",
+      "summary": "Magnetic Hill — Cyclop hill at Leh, Ladakh, India."
+    },
+    {
+      "id": "ladakh-mamostong-kangri",
+      "name": "Mamostong Kangri",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 35.140833,
+      "lng": 77.5775,
+      "condition": "Mountain in Ladakh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mamostong_Kangri",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Ladakh, North India",
+      "summary": "Mamostong Kangri — Mountain in Ladakh, India."
+    },
+    {
+      "id": "ladakh-pangong-tso",
+      "name": "Pangong Tso",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 33.704722,
+      "lng": 78.75,
+      "location": "Ladakh, North India",
+      "condition": "Soda lake in the Himalayas, Ladakh",
+      "summary": "Pangong Tso — Soda lake in the Himalayas, Ladakh.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pangong_Tso",
+      "notability": 82
+    },
+    {
+      "id": "ladakh-saser-kangri",
+      "name": "Saser Kangri",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 34.833333,
+      "lng": 77.733333,
+      "condition": "Mountain in Ladakh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saser_Kangri",
+      "notability": 60,
+      "themes": [
+        "nature"
+      ],
+      "location": "Ladakh, North India",
+      "summary": "Saser Kangri — Mountain in Ladakh, India."
+    },
+    {
+      "id": "ladakh-stok-kangri",
+      "name": "Stok Kangri",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 33.986389,
+      "lng": 77.442222,
+      "condition": "Mountain in the Stok Range of the Himalayas in the Ladakh region of northwest India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stok_Kangri",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Ladakh, North India",
+      "summary": "Stok Kangri — Mountain in the Stok Range of the Himalayas in the Ladakh region of northwest India."
+    },
+    {
+      "id": "ladakh-tiger-hill-kargil",
+      "name": "Tiger Hill, Kargil",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 34.4844,
+      "lng": 75.6584,
+      "condition": "Mountain in Kargil, Drass. Famous for 1999 battle between Pakistan and India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tiger_Hill_(Kargil)",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Ladakh, North India",
+      "summary": "Tiger Hill, Kargil — Mountain in Kargil, Drass. Famous for 1999 battle between Pakistan and India."
+    },
+    {
+      "id": "ladakh-tso-kar",
+      "name": "Tso Kar",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 33.311111,
+      "lng": 77.989722,
+      "condition": "Lake in Ladakh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tso_Kar",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Ladakh, North India",
+      "summary": "Tso Kar — Lake in Ladakh, India."
+    },
+    {
+      "id": "ladakh-tso-moriri",
+      "name": "Tso Moriri",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 32.9,
+      "lng": 78.3,
+      "condition": "Lake in Ladakh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tso_Moriri",
+      "notability": 57,
+      "themes": [
+        "nature"
+      ],
+      "location": "Ladakh, North India",
+      "summary": "Tso Moriri — Lake in Ladakh, India."
+    },
+    {
+      "id": "ladakh-hemis-national-park",
+      "name": "Hemis National Park",
+      "built": 1981,
+      "yearDisplay": "1981",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 33.983333,
+      "lng": 77.433333,
+      "condition": "National park in Ladakh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hemis_National_Park",
+      "notability": 58,
+      "themes": [
+        "nature"
+      ],
+      "location": "Ladakh, North India",
+      "summary": "Hemis National Park — National park in Ladakh, India."
+    },
+    {
+      "id": "ladakh-shanti-stupa",
+      "name": "Shanti Stupa",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 34.173611,
+      "lng": 77.574722,
+      "condition": "Building in Ladakh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shanti_Stupa,_Ladakh",
+      "notability": 43,
+      "themes": [],
+      "aliases": "Shanti Stupa, Ladakh",
+      "location": "Ladakh, North India",
+      "summary": "Shanti Stupa — Building in Ladakh, India."
+    }
+  ]
+}

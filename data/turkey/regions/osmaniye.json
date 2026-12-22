@@ -1,0 +1,79 @@
+{
+  "slug": "osmaniye",
+  "name": "Osmaniye",
+  "nation": "Mediterranean",
+  "tagline": "Mediterranean · 3 Notable Landmarks",
+  "bbox": [
+    35.9396,
+    36.9556,
+    36.7212,
+    37.6695
+  ],
+  "camera": {
+    "center": [
+      36.3304,
+      37.3126
+    ],
+    "zoom": 9.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "osmaniye-karatepe",
+      "name": "Karatepe",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.295556,
+      "lng": 36.253611,
+      "condition": "Archeological site in Osmaniye, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karatepe",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Osmaniye, Mediterranean",
+      "summary": "Karatepe — Archeological site in Osmaniye, Turkey."
+    },
+    {
+      "id": "osmaniye-aslanta-dam",
+      "name": "Aslantaş Dam",
+      "built": 1975,
+      "yearDisplay": "1975",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 37.27288,
+      "lng": 36.27096,
+      "condition": "Dam in Osmaniye, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aslantaş_Dam",
+      "notability": 33,
+      "themes": [],
+      "location": "Osmaniye, Mediterranean",
+      "summary": "Aslantaş Dam — Dam in Osmaniye, Turkey."
+    },
+    {
+      "id": "osmaniye-berke-dam",
+      "name": "Berke Dam",
+      "built": 1986,
+      "yearDisplay": "1986",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 37.37291,
+      "lng": 36.46135,
+      "condition": "Dam in Osmaniye, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berke_Dam",
+      "notability": 38,
+      "themes": [],
+      "location": "Osmaniye, Mediterranean",
+      "summary": "Berke Dam — Dam in Osmaniye, Turkey."
+    }
+  ]
+}

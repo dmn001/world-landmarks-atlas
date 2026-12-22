@@ -1,0 +1,63 @@
+{
+  "slug": "igdir",
+  "name": "Iğdır",
+  "nation": "Eastern Anatolia",
+  "tagline": "Eastern Anatolia · 2 Notable Landmarks",
+  "bbox": [
+    43.3184,
+    39.628,
+    44.807,
+    40.1102
+  ],
+  "camera": {
+    "center": [
+      44.0627,
+      39.8691
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "igdir-i-d-r-genocide-memorial-and-museum",
+      "name": "Iğdır Genocide Memorial and Museum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 39.93679,
+      "lng": 44.07948,
+      "condition": "Museum in Iğdır District, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Iğdır_Genocide_Memorial_and_Museum",
+      "notability": 44,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Iğdır, Eastern Anatolia",
+      "summary": "Iğdır Genocide Memorial and Museum — Museum in Iğdır District, Turkey."
+    },
+    {
+      "id": "igdir-mount-ararat",
+      "name": "Mount Ararat",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 39.701944,
+      "lng": 44.298333,
+      "location": "Iğdır, Eastern Anatolia",
+      "condition": "Highest peak in Iğdır, Turkey",
+      "summary": "Mount Ararat — Highest peak in Iğdır, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Ararat",
+      "notability": 160
+    }
+  ]
+}

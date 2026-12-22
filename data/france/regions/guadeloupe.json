@@ -1,0 +1,145 @@
+{
+  "slug": "guadeloupe",
+  "name": "Guadeloupe",
+  "nation": "Overseas France",
+  "tagline": "Overseas France · 6 Notable Landmarks",
+  "bbox": [
+    -61.7978,
+    15.847,
+    -60.9892,
+    16.5131
+  ],
+  "camera": {
+    "center": [
+      -61.6729,
+      16.1573
+    ],
+    "zoom": 9.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "guadeloupe-basse-terre-cathedral",
+      "name": "Basse-Terre Cathedral",
+      "built": 1736,
+      "yearDisplay": "1736",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 15.995833,
+      "lng": -61.729722,
+      "condition": "Cathedral located in Guadeloupe, in France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basse-Terre_Cathedral",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Guadeloupe, Overseas France",
+      "summary": "Basse-Terre Cathedral — Cathedral located in Guadeloupe, in France."
+    },
+    {
+      "id": "guadeloupe-fort-delgr-s",
+      "name": "Fort Delgrès",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 15.9886,
+      "lng": -61.7231,
+      "condition": "Historic fort in Guadeloupe, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Delgrès",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Guadeloupe, Overseas France",
+      "summary": "Fort Delgrès — Historic fort in Guadeloupe, France."
+    },
+    {
+      "id": "guadeloupe-fort-napol-on-des-saintes",
+      "name": "Fort Napoléon des Saintes",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 15.875,
+      "lng": -61.5825,
+      "condition": "Museum and former fort in Guadeloupe, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Napoléon_des_Saintes",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Guadeloupe, Overseas France",
+      "summary": "Fort Napoléon des Saintes — Museum and former fort in Guadeloupe, France."
+    },
+    {
+      "id": "guadeloupe-carbet-falls",
+      "name": "Carbet Falls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 16.0456,
+      "lng": -61.6522,
+      "condition": "Waterfalls on the Carbet River in Guadeloupe, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Carbet_Falls",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Guadeloupe, Overseas France",
+      "summary": "Carbet Falls — Waterfalls on the Carbet River in Guadeloupe, France."
+    },
+    {
+      "id": "guadeloupe-soufri-re",
+      "name": "Soufrière",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 16.0438,
+      "lng": -61.6634,
+      "condition": "Active stratovolcano located in Basse-Terre Island, Guadeloupe, French West Indies, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Grande_Soufrière",
+      "notability": 60,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "aliases": "La Grande Soufrière",
+      "location": "Guadeloupe, Overseas France",
+      "summary": "Soufrière — Active stratovolcano located in Basse-Terre Island, Guadeloupe, French West Indies, France."
+    },
+    {
+      "id": "guadeloupe-guadeloupe-national-park",
+      "name": "Guadeloupe National Park",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 16.083333,
+      "lng": -61.683333,
+      "condition": "National park located in the French Antillas, in Guadeloupe, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guadeloupe_National_Park",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Guadeloupe, Overseas France",
+      "summary": "Guadeloupe National Park — National park located in the French Antillas, in Guadeloupe, France."
+    }
+  ]
+}

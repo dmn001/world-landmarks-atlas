@@ -1,0 +1,184 @@
+{
+  "slug": "balikesir",
+  "name": "Balıkesir",
+  "nation": "Marmara",
+  "tagline": "Marmara · 8 Notable Landmarks",
+  "bbox": [
+    26.6092,
+    39.0502,
+    28.9672,
+    40.6635
+  ],
+  "camera": {
+    "center": [
+      27.7882,
+      39.7936
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "balikesir-zagan-pasha-mosque",
+      "name": "Zagan Pasha Mosque",
+      "built": 1461,
+      "yearDisplay": "1461",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 39.648611,
+      "lng": 27.879722,
+      "condition": "Mosque in Balıkesir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zagan_Pasha_Mosque",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Balıkesir, Marmara",
+      "summary": "Zagan Pasha Mosque — Mosque in Balıkesir, Turkey."
+    },
+    {
+      "id": "balikesir-adramyttion",
+      "name": "Adramyttion",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.498889,
+      "lng": 26.935833,
+      "condition": "Ancient city of Aeolis in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Adramyttium",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Adramyttium",
+      "location": "Balıkesir, Marmara",
+      "summary": "Adramyttion — Ancient city of Aeolis in modern-day Turkey."
+    },
+    {
+      "id": "balikesir-antandrus",
+      "name": "Antandrus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.575833,
+      "lng": 26.790556,
+      "condition": "Ancient city of Troas in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Antandrus",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Balıkesir, Marmara",
+      "summary": "Antandrus — Ancient city of Troas in modern-day Turkey."
+    },
+    {
+      "id": "balikesir-cyzicus",
+      "name": "Cyzicus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 40.387778,
+      "lng": 27.870556,
+      "location": "Balıkesir, Marmara",
+      "condition": "Ancient city of Mysia in modern-day Turkey",
+      "summary": "Cyzicus — Ancient city of Mysia in modern-day Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cyzicus",
+      "notability": 65
+    },
+    {
+      "id": "balikesir-dascylium",
+      "name": "Dascylium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.132194,
+      "lng": 28.052167,
+      "condition": "Ancient city of Mysia in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dascylium",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Balıkesir, Marmara",
+      "summary": "Dascylium — Ancient city of Mysia in modern-day Turkey."
+    },
+    {
+      "id": "balikesir-lyrnessus",
+      "name": "Lyrnessus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.508231,
+      "lng": 27.082027,
+      "condition": "Ancient city of Troas in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lyrnessus",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Balıkesir, Marmara",
+      "summary": "Lyrnessus — Ancient city of Troas in modern-day Turkey."
+    },
+    {
+      "id": "balikesir-zeleia",
+      "name": "Zeleia",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.203564,
+      "lng": 27.595073,
+      "condition": "Ancient city of Mysia in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zeleia",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Balıkesir, Marmara",
+      "summary": "Zeleia — Ancient city of Mysia in modern-day Turkey."
+    },
+    {
+      "id": "balikesir-lake-ku",
+      "name": "Lake Kuş",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.1953,
+      "lng": 27.9678,
+      "condition": "Lake in Balıkesir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Kuş",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Balıkesir, Marmara",
+      "summary": "Lake Kuş — Lake in Balıkesir, Turkey."
+    }
+  ]
+}

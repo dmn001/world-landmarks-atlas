@@ -1,0 +1,146 @@
+{
+  "slug": "lorestan",
+  "name": "Lorestan",
+  "nation": "Western Iran",
+  "tagline": "Western Iran · 6 Notable Landmarks",
+  "bbox": [
+    46.8266,
+    32.6015,
+    50.0015,
+    34.3574
+  ],
+  "camera": {
+    "center": [
+      48.4141,
+      33.4794
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "lorestan-falak-ol-aflak",
+      "name": "Falak-ol-Aflak",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 33.483667,
+      "lng": 48.35325,
+      "condition": "Castle in Khorramabad, Iranian national heritage site in Lorestan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Falak-ol-Aflak",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lorestan, Western Iran",
+      "summary": "Falak-ol-Aflak — Castle in Khorramabad, Iranian national heritage site in Lorestan, Iran."
+    },
+    {
+      "id": "lorestan-imamzadeh-jafar",
+      "name": "Imamzadeh Jafar",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 33.896389,
+      "lng": 48.770556,
+      "condition": "Imamzadeh in Borujerd, Iranian national heritage site in Lorestan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Imamzadeh_Ja'far,_Borujerd",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Imamzadeh Ja'far, Borujerd",
+      "location": "Lorestan, Western Iran",
+      "summary": "Imamzadeh Jafar — Imamzadeh in Borujerd, Iranian national heritage site in Lorestan, Iran."
+    },
+    {
+      "id": "lorestan-jameh-mosque-of-borujerd",
+      "name": "Jameh Mosque of Borujerd",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 33.895917,
+      "lng": 48.763444,
+      "condition": "Mosque in Borujerd, Iranian national heritage site in Lorestan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jameh_Mosque_of_Borujerd",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lorestan, Western Iran",
+      "summary": "Jameh Mosque of Borujerd — Mosque in Borujerd, Iranian national heritage site in Lorestan, Iran."
+    },
+    {
+      "id": "lorestan-soltani-mosque",
+      "name": "Soltani Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 33.894833,
+      "lng": 48.758778,
+      "condition": "Mosque in Borujerd, Iranian national heritage site in Lorestan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Soltani_Mosque_of_Borujerd",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Soltani Mosque of Borujerd",
+      "location": "Lorestan, Western Iran",
+      "summary": "Soltani Mosque — Mosque in Borujerd, Iranian national heritage site in Lorestan, Iran."
+    },
+    {
+      "id": "lorestan-gahar-lake",
+      "name": "Gahar Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 33.3075,
+      "lng": 49.281667,
+      "condition": "Lake in Dorud County, Lorestan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gahar_Lake",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Lorestan, Western Iran",
+      "summary": "Gahar Lake — Lake in Dorud County, Lorestan, Iran."
+    },
+    {
+      "id": "lorestan-mount-oshtoran",
+      "name": "Mount Oshtoran",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 33.344167,
+      "lng": 49.289167,
+      "condition": "Ultra-prominent ridge-shape mountain in Iran, Zagros mountain range",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oshtorankuh",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Oshtorankuh",
+      "location": "Lorestan, Western Iran",
+      "summary": "Mount Oshtoran — Ultra-prominent ridge-shape mountain in Iran, Zagros mountain range."
+    }
+  ]
+}

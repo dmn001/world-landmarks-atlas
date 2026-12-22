@@ -1,0 +1,64 @@
+{
+  "slug": "rize",
+  "name": "Rize",
+  "nation": "Black Sea",
+  "tagline": "Black Sea · 2 Notable Landmarks",
+  "bbox": [
+    40.3523,
+    40.5421,
+    41.3858,
+    41.3013
+  ],
+  "camera": {
+    "center": [
+      40.8691,
+      40.9217
+    ],
+    "zoom": 9.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "rize-zilkale",
+      "name": "Zilkale",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 40.95925,
+      "lng": 40.96298,
+      "condition": "Castle in Rize, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zilkale",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rize, Black Sea",
+      "summary": "Zilkale — Castle in Rize, Turkey."
+    },
+    {
+      "id": "rize-yeni-rize-ehir-stad",
+      "name": "Yeni Rize Şehir Stadı",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 41.042,
+      "lng": 40.5732,
+      "condition": "Football stadium in Rize, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rize_City_Stadium",
+      "notability": 39,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Rize City Stadium",
+      "location": "Rize, Black Sea",
+      "summary": "Yeni Rize Şehir Stadı — Football stadium in Rize, Turkey."
+    }
+  ]
+}

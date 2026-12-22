@@ -1,0 +1,1038 @@
+{
+  "slug": "lower-saxony",
+  "name": "Lower Saxony",
+  "nation": "Northern Germany",
+  "tagline": "Northern Germany · 50 Notable Landmarks",
+  "bbox": [
+    6.6595,
+    51.2905,
+    11.5813,
+    53.8925
+  ],
+  "camera": {
+    "center": [
+      9.1265,
+      52.5915
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "lower-saxony-st-peter-s-cathedral",
+      "name": "St. Peter's Cathedral",
+      "built": 701,
+      "yearDisplay": "701",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 52.277569,
+      "lng": 8.044722,
+      "condition": "Cathedral of the Roman Catholic Diocese of Osnabrück in Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Peter's_Cathedral,_Osnabrück",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "St. Peter's Cathedral, Osnabrück",
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "St. Peter's Cathedral — Cathedral of the Roman Catholic Diocese of Osnabrück in Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-hildesheim-cathedral",
+      "name": "Hildesheim Cathedral",
+      "built": 900,
+      "yearDisplay": "900",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 52.148889,
+      "lng": 9.947222,
+      "condition": "Cathedral church in Hildesheim, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hildesheim_Cathedral",
+      "notability": 69,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Hildesheim Cathedral — Cathedral church in Hildesheim, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-st-michael-s-church",
+      "name": "St. Michael's Church",
+      "built": 1010,
+      "yearDisplay": "1010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 52.1529,
+      "lng": 9.9435,
+      "condition": "Church in Hildesheim, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Michael's_Church,_Hildesheim",
+      "notability": 70,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "St. Michael's Church, Hildesheim",
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "St. Michael's Church — Church in Hildesheim, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-brunswick-lion",
+      "name": "Brunswick Lion",
+      "built": 1100,
+      "yearDisplay": "1100",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "medieval",
+      "lat": 52.264861,
+      "lng": 10.524167,
+      "condition": "Medieval bronze sculpture in Brunswick, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brunswick_Lion",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Brunswick Lion — Medieval bronze sculpture in Brunswick, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-brunswick-cathedral",
+      "name": "Brunswick Cathedral",
+      "built": 1173,
+      "yearDisplay": "1173",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 52.264167,
+      "lng": 10.524167,
+      "condition": "Church building in Brunswick, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brunswick_Cathedral",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Brunswick Cathedral — Church building in Brunswick, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-schloss-wolfenb-ttel",
+      "name": "Schloss Wolfenbüttel",
+      "built": 1283,
+      "yearDisplay": "1283",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 52.1627,
+      "lng": 10.5299,
+      "condition": "Castle in Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Schloss_Wolfenbüttel",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Schloss Wolfenbüttel — Castle in Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-st-john-s-church",
+      "name": "St. John's Church",
+      "built": 1289,
+      "yearDisplay": "1289",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 53.247831,
+      "lng": 10.412772,
+      "condition": "Lutheran church in Lüneburg, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._John's_Church,_Lüneburg",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "St. John's Church, Lüneburg",
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "St. John's Church — Lutheran church in Lüneburg, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-celle-castle",
+      "name": "Celle Castle",
+      "built": 1292,
+      "yearDisplay": "1292",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 52.6239,
+      "lng": 10.0775,
+      "condition": "Château in Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Celle_Castle",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Celle Castle — Château in Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-wolfsburg-castle",
+      "name": "Wolfsburg Castle",
+      "built": 1302,
+      "yearDisplay": "1302",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 52.4392,
+      "lng": 10.7994,
+      "condition": "Castle in Wolfsburg, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wolfsburg_Castle",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Wolfsburg Castle — Castle in Wolfsburg, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-aegidienkirche",
+      "name": "Aegidienkirche",
+      "built": 1347,
+      "yearDisplay": "1347",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 52.369404,
+      "lng": 9.739299,
+      "condition": "Church ruin in Hannover, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aegidienkirche,_Hanover",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Aegidienkirche, Hanover",
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Aegidienkirche — Church ruin in Hannover, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-herzog-august-library",
+      "name": "Herzog August Library",
+      "built": 1572,
+      "yearDisplay": "1572",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 52.167,
+      "lng": 10.533,
+      "condition": "Library in Wolfenbüttel, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Herzog_August_Library",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Herzog August Library — Library in Wolfenbüttel, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-leineschloss",
+      "name": "Leineschloss",
+      "built": 1746,
+      "yearDisplay": "1746",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 52.3706,
+      "lng": 9.73361,
+      "condition": "Chateau in Hannover, seat of the state parliament of Lower-Saxony in Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Leineschloss",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Leineschloss — Chateau in Hannover, seat of the state parliament of Lower-Saxony in Germany."
+    },
+    {
+      "id": "lower-saxony-herzog-anton-ulrich-museum",
+      "name": "Herzog Anton Ulrich Museum",
+      "built": 1754,
+      "yearDisplay": "1754",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 52.2635,
+      "lng": 10.533,
+      "condition": "Art museum in Braunschweig, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Herzog_Anton_Ulrich_Museum",
+      "notability": 51,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Herzog Anton Ulrich Museum — Art museum in Braunschweig, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-arbeitsdorf-concentration-camp",
+      "name": "Arbeitsdorf concentration camp",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.43333,
+      "lng": 10.76667,
+      "condition": "Nazi concentration camp in Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arbeitsdorf_concentration_camp",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Arbeitsdorf concentration camp — Nazi concentration camp in Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-asse-ii-mine",
+      "name": "Asse II mine",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.12889,
+      "lng": 10.67083,
+      "condition": "Former salt mine; deep geological repository in Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Asse_II_mine",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Asse II mine — Former salt mine; deep geological repository in Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-bergen-belsen-concentration-camp",
+      "name": "Bergen-Belsen concentration camp",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 52.758899,
+      "lng": 9.907099,
+      "location": "Lower Saxony, Northern Germany",
+      "condition": "Nazi concentration camp in Lower Saxony",
+      "summary": "Bergen-Belsen concentration camp — Nazi concentration camp in Lower Saxony.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bergen-Belsen_concentration_camp",
+      "notability": 94
+    },
+    {
+      "id": "lower-saxony-brunswick-palace",
+      "name": "Brunswick Palace",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.2631,
+      "lng": 10.5272,
+      "condition": "Palace in Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brunswick_Palace",
+      "notability": 39,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Brunswick Palace — Palace in Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-calenberg-castle",
+      "name": "Calenberg Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 52.1964,
+      "lng": 9.79639,
+      "condition": "Castle in Schulenburg, Region Hannover, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Calenberg_Castle",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Calenberg Castle — Castle in Schulenburg, Region Hannover, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-eilenriedestadion",
+      "name": "Eilenriedestadion",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.3766,
+      "lng": 9.7729,
+      "condition": "Football stadium in Hanover, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eilenriedestadion",
+      "notability": 35,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Eilenriedestadion — Football stadium in Hanover, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-g-ttingen-observatory",
+      "name": "Göttingen Observatory",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 51.5285,
+      "lng": 9.94308,
+      "condition": "Astronomical institution in Göttingen, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Göttingen_Observatory",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Göttingen Observatory — Astronomical institution in Göttingen, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-g-ttingen-railway-station",
+      "name": "Göttingen railway station",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 51.5367,
+      "lng": 9.92694,
+      "condition": "Railway station in Göttingen, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Göttingen_station",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Göttingen station",
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Göttingen railway station — Railway station in Göttingen, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-hamelin-prison",
+      "name": "Hamelin Prison",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.1008,
+      "lng": 9.35415,
+      "condition": "Former prison and penitentiary in Hamelin, Hamelin-Pyrmont District, Lower Saxony, Germany from 1827 to 1980; between December 1945 and 1949 site of executions carried out by the occupying British forces; since 1993 hotel",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hamelin_Prison",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Hamelin Prison — Former prison and penitentiary in Hamelin, Hamelin-Pyrmont District, Lower Saxony, Germany from 1827 to 1980; between December 1945 and 1949 site of executions carried out by the occupying British forces; since 1993 hotel."
+    },
+    {
+      "id": "lower-saxony-hannover-hauptbahnhof",
+      "name": "Hannover Hauptbahnhof",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 52.3772,
+      "lng": 9.74167,
+      "condition": "Main railway station for the city of Hanover in Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hannover_Hauptbahnhof",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Hannover Hauptbahnhof — Main railway station for the city of Hanover in Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-hanover-fairground",
+      "name": "Hanover Fairground",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.323889,
+      "lng": 9.802778,
+      "condition": "Exhibition area in Hanover, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hanover_Fairground",
+      "notability": 36,
+      "themes": [],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Hanover Fairground — Exhibition area in Hanover, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-herrenhausen-gardens",
+      "name": "Herrenhausen Gardens",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.391667,
+      "lng": 9.698333,
+      "condition": "Park in Hanover, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Herrenhausen_Gardens",
+      "notability": 49,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Herrenhausen Gardens — Park in Hanover, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-market-church",
+      "name": "Market Church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 52.371789,
+      "lng": 9.735329,
+      "condition": "Church in Hanover, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Marktkirche,_Hanover",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Marktkirche, Hanover",
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Market Church — Church in Hanover, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-m-lders",
+      "name": "Mölders",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 53.513772,
+      "lng": 8.138976,
+      "condition": "1967 Lütjens-class destroyer, now museum ship in WIlhelmshaven, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/German_destroyer_Mölders",
+      "notability": 37,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "German destroyer Mölders",
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Mölders — 1967 Lütjens-class destroyer, now museum ship in WIlhelmshaven, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-sch-ningen-spears",
+      "name": "Schöningen Spears",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 52.1335,
+      "lng": 10.9893,
+      "condition": "8 wooden throwing spears from the Palaeolithic, excavated in 1994–1998 in Schöningen, Helmstedt district, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Schöningen_spears",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Schöningen Spears — 8 wooden throwing spears from the Palaeolithic, excavated in 1994–1998 in Schöningen, Helmstedt district, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-upstalsboom",
+      "name": "Upstalsboom",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 53.453889,
+      "lng": 7.431111,
+      "condition": "Archaeological site in Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Upstalsboom",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Upstalsboom — Archaeological site in Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-opera-house",
+      "name": "Opera House",
+      "built": 1851,
+      "yearDisplay": "1851",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.373333,
+      "lng": 9.740833,
+      "condition": "Opera house in Hanover, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Staatsoper_Hannover",
+      "notability": 35,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Staatsoper Hannover",
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Opera House — Opera house in Hanover, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-roter-sand",
+      "name": "Roter Sand",
+      "built": 1885,
+      "yearDisplay": "1885",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 53.855,
+      "lng": 8.081667,
+      "condition": "Lighthouse in Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roter_Sand_Lighthouse",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Roter Sand Lighthouse",
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Roter Sand — Lighthouse in Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-fagus-factory",
+      "name": "Fagus Factory",
+      "built": 1911,
+      "yearDisplay": "1911",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 51.9837,
+      "lng": 9.81256,
+      "location": "Lower Saxony, Northern Germany",
+      "condition": "UNESCO World Heritage Site · Factory in Alfeld, Lower Saxony, Germany",
+      "summary": "Fagus Factory — UNESCO World Heritage Site · Factory in Alfeld, Lower Saxony, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fagus_Factory",
+      "notability": 92
+    },
+    {
+      "id": "lower-saxony-new-town-hall-q573618",
+      "name": "New Town Hall",
+      "built": 1913,
+      "yearDisplay": "1913",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 52.367249,
+      "lng": 9.737355,
+      "condition": "Building in Hanover, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Town_Hall_(Hanover)",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "New Town Hall — Building in Hanover, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-eintracht-stadion",
+      "name": "Eintracht-Stadion",
+      "built": 1923,
+      "yearDisplay": "1923",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.29,
+      "lng": 10.521389,
+      "condition": "Football stadium in Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eintracht-Stadion",
+      "notability": 47,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Eintracht-Stadion — Football stadium in Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-stadion-an-der-bremer-br-cke",
+      "name": "Stadion an der Bremer Brücke",
+      "built": 1931,
+      "yearDisplay": "1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.280833,
+      "lng": 8.071111,
+      "condition": "Football stadium in Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadion_an_der_Bremer_Brücke",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Stadion an der Bremer Brücke — Football stadium in Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-esterwegen-concentration-camp",
+      "name": "Esterwegen concentration camp",
+      "built": 1933,
+      "yearDisplay": "1933",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 53.0081,
+      "lng": 7.63972,
+      "condition": "Nazi concentration camp in Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Esterwegen_concentration_camp",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Esterwegen concentration camp — Nazi concentration camp in Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-maschsee",
+      "name": "Maschsee",
+      "built": 1936,
+      "yearDisplay": "1936",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 52.353144,
+      "lng": 9.744674,
+      "condition": "Artificial lake situated south of the city centre of Hanover in Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maschsee",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Maschsee — Artificial lake situated south of the city centre of Hanover in Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-d-mmer",
+      "name": "Dümmer",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 52.5,
+      "lng": 8.35,
+      "condition": "Lake in Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dümmer",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Dümmer — Lake in Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-steinhuder-meer",
+      "name": "Steinhuder Meer",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 52.466667,
+      "lng": 9.333333,
+      "condition": "Lake in Wunstorf, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Steinhuder_Meer",
+      "notability": 53,
+      "themes": [
+        "nature"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Steinhuder Meer — Lake in Wunstorf, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-unicorn-cave",
+      "name": "Unicorn Cave",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.635,
+      "lng": 10.4042,
+      "condition": "Cave in Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Unicorn_Cave",
+      "notability": 37,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Unicorn Cave — Cave in Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-upper-harz-water-regale",
+      "name": "Upper Harz Water Regale",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.82,
+      "lng": 10.34,
+      "condition": "Part of a World Heritage site in Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Upper_Harz_Water_Regale",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Upper Harz Water Regale — Part of a World Heritage site in Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-niedersachsenstadion",
+      "name": "Niedersachsenstadion",
+      "built": 1954,
+      "yearDisplay": "1954",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 52.36,
+      "lng": 9.731111,
+      "location": "Lower Saxony, Northern Germany",
+      "condition": "Football stadium in Hannover, Lower Saxony",
+      "summary": "Niedersachsenstadion — Football stadium in Hannover, Lower Saxony.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Niedersachsenstadion",
+      "notability": 75
+    },
+    {
+      "id": "lower-saxony-walsrode-world-bird-park",
+      "name": "Walsrode World Bird Park",
+      "built": 1962,
+      "yearDisplay": "1962",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 52.881679,
+      "lng": 9.59834,
+      "condition": "Bird park near Walsrode, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Weltvogelpark_Walsrode",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Weltvogelpark Walsrode",
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Walsrode World Bird Park — Bird park near Walsrode, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-heide-park",
+      "name": "Heide Park",
+      "built": 1978,
+      "yearDisplay": "1978",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 53.0253,
+      "lng": 9.879,
+      "condition": "Theme park in Soltau, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Heide_Park",
+      "notability": 43,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Heide Park — Theme park in Soltau, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-sprengel-museum",
+      "name": "Sprengel Museum",
+      "built": 1979,
+      "yearDisplay": "1979",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 52.362812,
+      "lng": 9.740149,
+      "condition": "Art museum in Hannover, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sprengel_Museum",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Sprengel Museum — Art museum in Hannover, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-lower-saxon-wadden-sea-national-park",
+      "name": "Lower Saxon Wadden Sea National Park",
+      "built": 1986,
+      "yearDisplay": "1986",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 53.7,
+      "lng": 7.333333,
+      "condition": "German national park in Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lower_Saxon_Wadden_Sea_National_Park",
+      "notability": 49,
+      "themes": [
+        "nature"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Lower Saxon Wadden Sea National Park — German national park in Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-hamburg-wadden-sea-national-park",
+      "name": "Hamburg Wadden Sea National Park",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 53.921111,
+      "lng": 8.500556,
+      "condition": "National park in Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hamburg_Wadden_Sea_National_Park",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Hamburg Wadden Sea National Park — National park in Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-harz-national-park",
+      "name": "Harz National Park",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.7833,
+      "lng": 10.5667,
+      "condition": "National park of Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Harz_National_Park",
+      "notability": 53,
+      "themes": [
+        "nature"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Harz National Park — National park of Germany."
+    },
+    {
+      "id": "lower-saxony-autostadt",
+      "name": "Autostadt",
+      "built": 2000,
+      "yearDisplay": "2000",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 52.4311,
+      "lng": 10.7919,
+      "condition": "Museum and park in Wolfsburg, Lower Saxony, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Autostadt",
+      "notability": 48,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Lower Saxony, Northern Germany",
+      "summary": "Autostadt — Museum and park in Wolfsburg, Lower Saxony, Germany."
+    },
+    {
+      "id": "lower-saxony-volkswagen-arena",
+      "name": "Volkswagen Arena",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 52.431944,
+      "lng": 10.803889,
+      "location": "Lower Saxony, Northern Germany",
+      "condition": "Football stadium in Wolfsburg, Lower Saxony, Germany",
+      "summary": "Volkswagen Arena — Football stadium in Wolfsburg, Lower Saxony, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Volkswagen_Arena",
+      "notability": 74
+    }
+  ]
+}

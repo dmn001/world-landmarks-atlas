@@ -1,0 +1,83 @@
+{
+  "slug": "oryol",
+  "name": "Oryol",
+  "nation": "Central Russia",
+  "tagline": "Central Russia · 3 Notable Landmarks",
+  "bbox": [
+    34.7947,
+    51.9266,
+    38.0384,
+    53.644
+  ],
+  "camera": {
+    "center": [
+      36.4166,
+      52.7853
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "oryol-medvedev-forest-massacre",
+      "name": "Medvedev Forest massacre",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 53.017765,
+      "lng": 36.163242,
+      "condition": "1941 NKVD mass execution of Oryol prisoners in Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Medvedev_Forest_massacre",
+      "notability": 48,
+      "themes": [],
+      "location": "Oryol, Central Russia",
+      "summary": "Medvedev Forest massacre — 1941 NKVD mass execution of Oryol prisoners in Russia."
+    },
+    {
+      "id": "oryol-spasskoye-lutovinovo",
+      "name": "Spasskoye-Lutovinovo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 53.373167,
+      "lng": 36.631803,
+      "condition": "Museum and estate in Oryol Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Spasskoye-Lutovinovo",
+      "notability": 33,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Oryol, Central Russia",
+      "summary": "Spasskoye-Lutovinovo — Museum and estate in Oryol Oblast, Russia."
+    },
+    {
+      "id": "oryol-orlovskoye-polesye",
+      "name": "Orlovskoye Polesye",
+      "built": 1994,
+      "yearDisplay": "1994",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 53.2833,
+      "lng": 35.3,
+      "condition": "National park in Oryol, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Orlovskoye_Polesye_National_Park",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Orlovskoye Polesye National Park",
+      "location": "Oryol, Central Russia",
+      "summary": "Orlovskoye Polesye — National park in Oryol, Russia."
+    }
+  ]
+}

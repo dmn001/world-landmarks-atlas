@@ -1,0 +1,287 @@
+{
+  "slug": "veracruz",
+  "name": "Veracruz",
+  "nation": "Southern Mexico",
+  "tagline": "Southern Mexico · 13 Notable Landmarks",
+  "bbox": [
+    -98.6423,
+    17.1502,
+    -93.5895,
+    22.4805
+  ],
+  "camera": {
+    "center": [
+      -96.1159,
+      19.8154
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "veracruz-castle-of-san-juan-de-ul-a",
+      "name": "Castle of San Juan de Ulúa",
+      "built": 1565,
+      "yearDisplay": "1565",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 19.209167,
+      "lng": -96.131389,
+      "condition": "Colonial Spanish group of defensive military settlements in Veracruz, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Juan_de_Ulúa",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Veracruz, Southern Mexico",
+      "summary": "Castle of San Juan de Ulúa — Colonial Spanish group of defensive military settlements in Veracruz, Mexico."
+    },
+    {
+      "id": "veracruz-tlacotalpan",
+      "name": "Tlacotalpan",
+      "built": 1847,
+      "yearDisplay": "1847",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 18.613025,
+      "lng": -95.656274,
+      "location": "Veracruz, Southern Mexico",
+      "condition": "UNESCO World Heritage Site · Municipal seat of Tlacotalpan, State of Veracruz, Mexico",
+      "summary": "Tlacotalpan — UNESCO World Heritage Site · Municipal seat of Tlacotalpan, State of Veracruz, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tlacotalpan",
+      "notability": 88
+    },
+    {
+      "id": "veracruz-cempoala",
+      "name": "Cempoala",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 19.447083,
+      "lng": -96.404111,
+      "condition": "Mesoamerican archaeological site in Veracruz, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cempoala",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Veracruz, Southern Mexico",
+      "summary": "Cempoala — Mesoamerican archaeological site in Veracruz, Mexico."
+    },
+    {
+      "id": "veracruz-el-azuzul",
+      "name": "El Azuzul",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 17.712165,
+      "lng": -94.749221,
+      "condition": "Archeological site in Veracruz, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Azuzul",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Veracruz, Southern Mexico",
+      "summary": "El Azuzul — Archeological site in Veracruz, Mexico."
+    },
+    {
+      "id": "veracruz-el-manat",
+      "name": "El Manatí",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 17.622427,
+      "lng": -94.641552,
+      "condition": "Archaeological site in Veracruz, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Manatí",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Veracruz, Southern Mexico",
+      "summary": "El Manatí — Archaeological site in Veracruz, Mexico."
+    },
+    {
+      "id": "veracruz-el-taj-n",
+      "name": "El Tajín",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 20.448058,
+      "lng": -97.378242,
+      "location": "Veracruz, Southern Mexico",
+      "condition": "UNESCO World Heritage Site · Archaeological site in Veracruz, Mexico",
+      "summary": "El Tajín — UNESCO World Heritage Site · Archaeological site in Veracruz, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Tajín",
+      "notability": 100
+    },
+    {
+      "id": "veracruz-museo-de-antropolog-a-de-xalapa",
+      "name": "Museo de Antropología de Xalapa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 19.5505,
+      "lng": -96.931,
+      "condition": "Museum in Xalapa, Veracruz, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xalapa_Museum_of_Anthropology",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Xalapa Museum of Anthropology",
+      "location": "Veracruz, Southern Mexico",
+      "summary": "Museo de Antropología de Xalapa — Museum in Xalapa, Veracruz, Mexico."
+    },
+    {
+      "id": "veracruz-remojadas",
+      "name": "Remojadas",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 18.983333,
+      "lng": -96.316667,
+      "condition": "Culture, archaeological site and artistic style in first-millenium Veracruz, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Remojadas",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Veracruz, Southern Mexico",
+      "summary": "Remojadas — Culture, archaeological site and artistic style in first-millenium Veracruz, Mexico."
+    },
+    {
+      "id": "veracruz-san-lorenzo-tenochtitl-n",
+      "name": "San Lorenzo Tenochtitlán",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 17.733333,
+      "lng": -94.8,
+      "location": "Veracruz, Southern Mexico",
+      "condition": "Three related archaeological sites in Veracruz",
+      "summary": "San Lorenzo Tenochtitlán — Three related archaeological sites in Veracruz.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Lorenzo_Tenochtitlán",
+      "notability": 53
+    },
+    {
+      "id": "veracruz-tres-zapotes",
+      "name": "Tres Zapotes",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 18.466667,
+      "lng": -95.433333,
+      "condition": "Archeological site in Veracruz, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tres_Zapotes",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Veracruz, Southern Mexico",
+      "summary": "Tres Zapotes — Archeological site in Veracruz, Mexico."
+    },
+    {
+      "id": "veracruz-cofre-de-peru-en-tanga",
+      "name": "Cofre de Peru en tanga",
+      "aliases": "Cofre de Perote",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 19.491944,
+      "lng": -97.15,
+      "location": "Veracruz, Southern Mexico",
+      "condition": "Mountain in Veracruz, Mexico",
+      "summary": "Cofre de Peru en tanga — Mountain in Veracruz, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cofre_de_Perote",
+      "notability": 50
+    },
+    {
+      "id": "veracruz-laguna-catemaco",
+      "name": "Laguna Catemaco",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 18.4,
+      "lng": -95.06,
+      "condition": "Lake in Veracruz, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Laguna_Catemaco",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Veracruz, Southern Mexico",
+      "summary": "Laguna Catemaco — Lake in Veracruz, Mexico."
+    },
+    {
+      "id": "veracruz-san-mart-n-tuxtla",
+      "name": "San Martín Tuxtla",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 18.557456,
+      "lng": -95.200403,
+      "condition": "Shield volcano in Veracruz, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Martin_Tuxtla",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Veracruz, Southern Mexico",
+      "summary": "San Martín Tuxtla — Shield volcano in Veracruz, Mexico."
+    }
+  ]
+}

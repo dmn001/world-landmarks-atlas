@@ -1,0 +1,63 @@
+{
+  "slug": "bushehr",
+  "name": "Bushehr",
+  "nation": "Southern Iran",
+  "tagline": "Southern Iran · 2 Notable Landmarks",
+  "bbox": [
+    50.0506,
+    27.3224,
+    52.9709,
+    30.25
+  ],
+  "camera": {
+    "center": [
+      51.5108,
+      28.7862
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "bushehr-gur-e-dokhtar",
+      "name": "Gur-e Dokhtar",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 29.217028,
+      "lng": 51.651111,
+      "condition": "Tomb in Bushehr Province, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gur-e-Dokhtar",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bushehr, Southern Iran",
+      "summary": "Gur-e Dokhtar — Tomb in Bushehr Province, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "bushehr-jashak-salt-dome",
+      "name": "Jashak salt dome",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 28.255833,
+      "lng": 51.697222,
+      "condition": "Salt dome in Bushehr, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jashak_salt_dome",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bushehr, Southern Iran",
+      "summary": "Jashak salt dome — Salt dome in Bushehr, Iran."
+    }
+  ]
+}

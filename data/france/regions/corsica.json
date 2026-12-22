@@ -1,0 +1,449 @@
+{
+  "slug": "corsica",
+  "name": "Corsica",
+  "nation": "Southern France",
+  "tagline": "Southern France · 21 Notable Landmarks",
+  "bbox": [
+    8.5453,
+    41.3659,
+    9.5596,
+    43.0174
+  ],
+  "camera": {
+    "center": [
+      9.0525,
+      42.1917
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "corsica-glise-saint-dominique-de-bonifacio",
+      "name": "Église Saint-Dominique de Bonifacio",
+      "built": 1201,
+      "yearDisplay": "1201",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 41.387,
+      "lng": 9.15567,
+      "condition": "Church located in Corse-du-Sud, in France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Église_Saint-Dominique_de_Bonifacio",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Corsica, Southern France",
+      "summary": "Église Saint-Dominique de Bonifacio — Church located in Corse-du-Sud, in France."
+    },
+    {
+      "id": "corsica-ajaccio-cathedral",
+      "name": "Ajaccio Cathedral",
+      "built": 1577,
+      "yearDisplay": "1577",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 41.917495,
+      "lng": 8.737961,
+      "condition": "Cathedral located in Corse-du-Sud, in France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ajaccio_Cathedral",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Corsica, Southern France",
+      "summary": "Ajaccio Cathedral — Cathedral located in Corse-du-Sud, in France."
+    },
+    {
+      "id": "corsica-bastia-pro-cathedral",
+      "name": "Bastia Pro-Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 42.692361,
+      "lng": 9.451667,
+      "condition": "Pro-cathedral located in Haute-Corse, in France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bastia_Cathedral",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Bastia Cathedral",
+      "location": "Corsica, Southern France",
+      "summary": "Bastia Pro-Cathedral — Pro-cathedral located in Haute-Corse, in France."
+    },
+    {
+      "id": "corsica-calvi-cathedral",
+      "name": "Calvi Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 42.568333,
+      "lng": 8.760556,
+      "condition": "Pro-cathedral located in Haute-Corse, in France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Calvi_Cathedral",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Corsica, Southern France",
+      "summary": "Calvi Cathedral — Pro-cathedral located in Haute-Corse, in France."
+    },
+    {
+      "id": "corsica-citadelle-d-ajaccio",
+      "name": "Citadelle d'Ajaccio",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 41.916667,
+      "lng": 8.740278,
+      "condition": "Fortress at Ajaccio, Corsica, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Citadelle_d'Ajaccio",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Corsica, Southern France",
+      "summary": "Citadelle d'Ajaccio — Fortress at Ajaccio, Corsica, France."
+    },
+    {
+      "id": "corsica-cucuruzzu",
+      "name": "Cucuruzzu",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.724722,
+      "lng": 9.126667,
+      "condition": "Archaeological site in Corsica, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cucuruzzu",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Corsica, Southern France",
+      "summary": "Cucuruzzu — Archaeological site in Corsica, France."
+    },
+    {
+      "id": "corsica-filitosa",
+      "name": "Filitosa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.747222,
+      "lng": 8.871389,
+      "condition": "Archaeological site in Corsica, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Filitosa",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Corsica, Southern France",
+      "summary": "Filitosa — Archaeological site in Corsica, France."
+    },
+    {
+      "id": "corsica-mariana",
+      "name": "Mariana",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 42.539167,
+      "lng": 9.495833,
+      "condition": "Ancient Roman city in Corsica, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mariana,_Corsica",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Mariana, Corsica",
+      "location": "Corsica, Southern France",
+      "summary": "Mariana — Ancient Roman city in Corsica, France."
+    },
+    {
+      "id": "corsica-mus-e-fesch",
+      "name": "Musée Fesch",
+      "built": 1850,
+      "yearDisplay": "1850",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.921667,
+      "lng": 8.738333,
+      "condition": "Art museum in Ajaccio on Corsica, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Musée_Fesch",
+      "notability": 34,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Corsica, Southern France",
+      "summary": "Musée Fesch — Art museum in Ajaccio on Corsica, France."
+    },
+    {
+      "id": "corsica-rinaghju",
+      "name": "Rinaghju",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.526667,
+      "lng": 8.921389,
+      "condition": "Archaeological site in Sartène, Corsica, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rinaghju",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Corsica, Southern France",
+      "summary": "Rinaghju — Archaeological site in Sartène, Corsica, France."
+    },
+    {
+      "id": "corsica-glise-saint-michel-de-murato",
+      "name": "Église Saint-Michel de Murato",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 42.58607,
+      "lng": 9.3335,
+      "condition": "Church located in Haute-Corse, in France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Michele_de_Murato",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "San Michele de Murato",
+      "location": "Corsica, Southern France",
+      "summary": "Église Saint-Michel de Murato — Church located in Haute-Corse, in France."
+    },
+    {
+      "id": "corsica-glise-sainte-marie-de-calvi",
+      "name": "Église Sainte-Marie de Calvi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 42.5666,
+      "lng": 8.75756,
+      "condition": "Church located in Haute-Corse, in France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Église_Sainte-Marie_de_Calvi",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Corsica, Southern France",
+      "summary": "Église Sainte-Marie de Calvi — Church located in Haute-Corse, in France."
+    },
+    {
+      "id": "corsica-stade-armand-cesari",
+      "name": "Stade Armand Cesari",
+      "built": 1932,
+      "yearDisplay": "1932",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 42.65196,
+      "lng": 9.44303,
+      "condition": "France football stadium",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Armand-Cesari",
+      "notability": 49,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Corsica, Southern France",
+      "summary": "Stade Armand Cesari — France football stadium."
+    },
+    {
+      "id": "corsica-cap-corse",
+      "name": "Cap Corse",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.833984,
+      "lng": 9.416656,
+      "condition": "Cape in Corsica, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cap_Corse",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Corsica, Southern France",
+      "summary": "Cap Corse — Cape in Corsica, France."
+    },
+    {
+      "id": "corsica-monte-cinto",
+      "name": "Monte Cinto",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.379722,
+      "lng": 8.945833,
+      "condition": "Mountain on the island of Corsica in France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_Cinto",
+      "notability": 54,
+      "themes": [
+        "nature"
+      ],
+      "location": "Corsica, Southern France",
+      "summary": "Monte Cinto — Mountain on the island of Corsica in France."
+    },
+    {
+      "id": "corsica-mount-rotondo",
+      "name": "Mount Rotondo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.216111,
+      "lng": 9.058056,
+      "condition": "Mountain in Corsica, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_Rotondo",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Monte Rotondo",
+      "location": "Corsica, Southern France",
+      "summary": "Mount Rotondo — Mountain in Corsica, France."
+    },
+    {
+      "id": "corsica-stade-ange-casanova",
+      "name": "Stade Ange Casanova",
+      "built": 1961,
+      "yearDisplay": "1961",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 41.95138,
+      "lng": 8.77204,
+      "condition": "Football stadium in Corsica, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Ange_Casanova",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Corsica, Southern France",
+      "summary": "Stade Ange Casanova — Football stadium in Corsica, France."
+    },
+    {
+      "id": "corsica-maison-bonaparte",
+      "name": "Maison Bonaparte",
+      "built": 1967,
+      "yearDisplay": "1967",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 41.9179,
+      "lng": 8.7383,
+      "condition": "Museum in Corsica, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maison_Bonaparte",
+      "notability": 57,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Corsica, Southern France",
+      "summary": "Maison Bonaparte — Museum in Corsica, France."
+    },
+    {
+      "id": "corsica-stade-michel-moretti",
+      "name": "Stade Michel Moretti",
+      "built": 1968,
+      "yearDisplay": "1968",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 41.93157,
+      "lng": 8.77887,
+      "condition": "Football stadium in Ajaccio, Corsica, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Michel_Moretti",
+      "notability": 49,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Corsica, Southern France",
+      "summary": "Stade Michel Moretti — Football stadium in Ajaccio, Corsica, France."
+    },
+    {
+      "id": "corsica-scandola-nature-reserve",
+      "name": "Scandola Nature Reserve",
+      "built": 1975,
+      "yearDisplay": "1975",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.35694,
+      "lng": 8.56667,
+      "condition": "Natural reserves of Corsica in France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Scandola_Nature_Reserve",
+      "notability": 49,
+      "themes": [
+        "nature"
+      ],
+      "location": "Corsica, Southern France",
+      "summary": "Scandola Nature Reserve — Natural reserves of Corsica in France."
+    },
+    {
+      "id": "corsica-ligurian-sea-cetacean-sanctuary",
+      "name": "Ligurian Sea Cetacean Sanctuary",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.0,
+      "lng": 9.0,
+      "condition": "Marine Protected Area in Europe, Corsica, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ligurian_Sea_Cetacean_Sanctuary",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Corsica, Southern France",
+      "summary": "Ligurian Sea Cetacean Sanctuary — Marine Protected Area in Europe, Corsica, France."
+    }
+  ]
+}

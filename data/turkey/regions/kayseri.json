@@ -1,0 +1,84 @@
+{
+  "slug": "kayseri",
+  "name": "Kayseri",
+  "nation": "Central Anatolia",
+  "tagline": "Central Anatolia · 3 Notable Landmarks",
+  "bbox": [
+    34.915,
+    37.7505,
+    36.9363,
+    39.3344
+  ],
+  "camera": {
+    "center": [
+      35.9257,
+      38.5425
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "kayseri-k-ltepe",
+      "name": "Kültepe",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 38.85,
+      "lng": 35.633333,
+      "location": "Kayseri, Central Anatolia",
+      "condition": "Important Bronze Age administrative center in Kayseri, Turkey",
+      "summary": "Kültepe — Important Bronze Age administrative center in Kayseri, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kültepe",
+      "notability": 72
+    },
+    {
+      "id": "kayseri-mount-erciyes",
+      "name": "Mount Erciyes",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 38.531667,
+      "lng": 35.45,
+      "location": "Kayseri, Central Anatolia",
+      "condition": "Volcano in Kayseri, Turkey",
+      "summary": "Mount Erciyes — Volcano in Kayseri, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Erciyes",
+      "notability": 82
+    },
+    {
+      "id": "kayseri-kadir-has-stadium",
+      "name": "Kadir Has Stadium",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 38.736944,
+      "lng": 35.423056,
+      "condition": "Football stadium in Kayseri, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kadir_Has_Stadium",
+      "notability": 44,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Kayseri, Central Anatolia",
+      "summary": "Kadir Has Stadium — Football stadium in Kayseri, Turkey."
+    }
+  ]
+}

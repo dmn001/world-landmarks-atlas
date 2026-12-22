@@ -1,0 +1,494 @@
+{
+  "slug": "cantabria",
+  "name": "Cantabria",
+  "nation": "Northern Spain",
+  "tagline": "Northern Spain · 23 Notable Landmarks",
+  "bbox": [
+    -4.836,
+    42.7625,
+    -3.1495,
+    43.5183
+  ],
+  "camera": {
+    "center": [
+      -3.9928,
+      43.1404
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "cantabria-santander-cathedral",
+      "name": "Santander Cathedral",
+      "built": 1200,
+      "yearDisplay": "1200",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 43.460556,
+      "lng": -3.8075,
+      "condition": "Cathedral in Santander, Cantabria, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santander_Cathedral",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Cantabria, Northern Spain",
+      "summary": "Santander Cathedral — Cathedral in Santander, Cantabria, Spain."
+    },
+    {
+      "id": "cantabria-central-library-of-cantabria",
+      "name": "Central Library of Cantabria",
+      "built": 1844,
+      "yearDisplay": "1844",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.45429,
+      "lng": -3.814428,
+      "condition": "Library in Cantabria, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Central_Library_of_Cantabria",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Cantabria, Northern Spain",
+      "summary": "Central Library of Cantabria — Library in Cantabria, Spain."
+    },
+    {
+      "id": "cantabria-cave-of-altamira",
+      "name": "Cave of Altamira",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 43.376944,
+      "lng": -4.11975,
+      "location": "Cantabria, Northern Spain",
+      "condition": "UNESCO World Heritage Site · Cave with prehistoric paintings in Cantabria, Spain",
+      "summary": "Cave of Altamira — UNESCO World Heritage Site · Cave with prehistoric paintings in Cantabria, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cave_of_Altamira",
+      "notability": 140
+    },
+    {
+      "id": "cantabria-cave-of-chuf-n",
+      "name": "Cave of Chufín",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 43.290556,
+      "lng": -4.458056,
+      "condition": "Cave in Cantabria, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cave_of_Chufín",
+      "notability": 34,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Cantabria, Northern Spain",
+      "summary": "Cave of Chufín — Cave in Cantabria, Spain."
+    },
+    {
+      "id": "cantabria-cave-of-el-castillo",
+      "name": "Cave of El Castillo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 43.2923,
+      "lng": -3.9655,
+      "condition": "Cave with prehistoric art in Cantabria, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cave_of_El_Castillo",
+      "notability": 60,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Cantabria, Northern Spain",
+      "summary": "Cave of El Castillo — Cave with prehistoric art in Cantabria, Spain."
+    },
+    {
+      "id": "cantabria-church-of-santa-mar-a-lebe-a",
+      "name": "Church of Santa María (Lebeña)",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.215343,
+      "lng": -4.590505,
+      "condition": "Cultural property in Cillorigo de Liébana, Cantabria, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Santa_María_(Lebeña)",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Cantabria, Northern Spain",
+      "summary": "Church of Santa María (Lebeña) — Cultural property in Cillorigo de Liébana, Cantabria, Spain."
+    },
+    {
+      "id": "cantabria-collegiate-church-of-santa-juliana",
+      "name": "Collegiate Church of Santa Juliana",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.392217,
+      "lng": -4.106006,
+      "condition": "Cultural property in Santillana del Mar, Cantabria, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Collegiate_church_and_cloister_of_St_Juliana",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Collegiate church and cloister of St Juliana",
+      "location": "Cantabria, Northern Spain",
+      "summary": "Collegiate Church of Santa Juliana — Cultural property in Santillana del Mar, Cantabria, Spain."
+    },
+    {
+      "id": "cantabria-collegiate-church-of-san-pedro-de-cervatos",
+      "name": "Collegiate church of San Pedro de Cervatos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 42.955887,
+      "lng": -4.148718,
+      "condition": "Church in Cantabria, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Collegiate_Church_of_San_Pedro_de_Cervatos",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Cantabria, Northern Spain",
+      "summary": "Collegiate church of San Pedro de Cervatos — Church in Cantabria, Spain."
+    },
+    {
+      "id": "cantabria-cueva-de-la-pasiega",
+      "name": "Cueva de La Pasiega",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 43.2889,
+      "lng": -3.9658,
+      "condition": "Cultural property in Puente Viesgo, Cantabria, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cave_of_La_Pasiega",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Cave of La Pasiega",
+      "location": "Cantabria, Northern Spain",
+      "summary": "Cueva de La Pasiega — Cultural property in Puente Viesgo, Cantabria, Spain."
+    },
+    {
+      "id": "cantabria-el-mir-n-cave",
+      "name": "El Mirón Cave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 43.2465,
+      "lng": -3.45125,
+      "condition": "Cave in Ramales de la Victoria, Cantabria, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Mirón_Cave",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Cantabria, Northern Spain",
+      "summary": "El Mirón Cave — Cave in Ramales de la Victoria, Cantabria, Spain."
+    },
+    {
+      "id": "cantabria-juliobriga",
+      "name": "Juliobriga",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 42.9866,
+      "lng": -4.1123,
+      "condition": "Former urban centre in Roman Cantabria, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Juliobriga",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Cantabria, Northern Spain",
+      "summary": "Juliobriga — Former urban centre in Roman Cantabria, Spain."
+    },
+    {
+      "id": "cantabria-la-garma-cave-complex",
+      "name": "La Garma cave complex",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 43.430556,
+      "lng": -3.665833,
+      "condition": "Cave in Cantabria, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Garma_cave_complex",
+      "notability": 41,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "location": "Cantabria, Northern Spain",
+      "summary": "La Garma cave complex — Cave in Cantabria, Spain."
+    },
+    {
+      "id": "cantabria-monastery-of-santo-toribio-de-li-bana",
+      "name": "Monastery of Santo Toribio de Liébana",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.150333,
+      "lng": -4.654339,
+      "condition": "Cultural property in Camaleño, Cantabria, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santo_Toribio_de_Liébana",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Cantabria, Northern Spain",
+      "summary": "Monastery of Santo Toribio de Liébana — Cultural property in Camaleño, Cantabria, Spain."
+    },
+    {
+      "id": "cantabria-el-capricho",
+      "name": "El Capricho",
+      "built": 1883,
+      "yearDisplay": "1883",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.383679,
+      "lng": -4.292743,
+      "condition": "Museum in Cantabria, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Capricho",
+      "notability": 56,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Cantabria, Northern Spain",
+      "summary": "El Capricho — Museum in Cantabria, Spain."
+    },
+    {
+      "id": "cantabria-palacio-de-sobrellano",
+      "name": "Palacio de Sobrellano",
+      "built": 1888,
+      "yearDisplay": "1888",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.3835,
+      "lng": -4.2944,
+      "condition": "Cultural property in Comillas, Cantabria, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palacio_de_Sobrellano",
+      "notability": 37,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Cantabria, Northern Spain",
+      "summary": "Palacio de Sobrellano — Cultural property in Comillas, Cantabria, Spain."
+    },
+    {
+      "id": "cantabria-museo-de-arte-moderno-y-contempor-neo-de-santander-y-cantabr",
+      "name": "Museo de Arte Moderno y Contemporáneo de Santander y Cantabria",
+      "built": 1908,
+      "yearDisplay": "1908",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.462406,
+      "lng": -3.812536,
+      "condition": "Spanish museum of contemporary art in Cantabria, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museo_de_Arte_Moderno_y_Contemporáneo_de_Santander_y_Cantabria",
+      "notability": 31,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Cantabria, Northern Spain",
+      "summary": "Museo de Arte Moderno y Contemporáneo de Santander y Cantabria — Spanish museum of contemporary art in Cantabria, Spain."
+    },
+    {
+      "id": "cantabria-palacio-de-la-magdalena",
+      "name": "Palacio de la Magdalena",
+      "built": 1909,
+      "yearDisplay": "1909",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.469167,
+      "lng": -3.766111,
+      "condition": "Cultural property in Santander, Cantabria, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palacio_de_la_Magdalena",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Cantabria, Northern Spain",
+      "summary": "Palacio de la Magdalena — Cultural property in Santander, Cantabria, Spain."
+    },
+    {
+      "id": "cantabria-gran-casino-del-sardinero",
+      "name": "Gran Casino del Sardinero",
+      "built": 1910,
+      "yearDisplay": "1910",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.471667,
+      "lng": -3.782778,
+      "condition": "Human settlement in Cantabria, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gran_Casino_del_Sardinero",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Cantabria, Northern Spain",
+      "summary": "Gran Casino del Sardinero — Human settlement in Cantabria, Spain."
+    },
+    {
+      "id": "cantabria-cave-of-el-soplao",
+      "name": "Cave of El Soplao",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.296389,
+      "lng": -4.41,
+      "condition": "Cave in Cantabria, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cave_of_El_Soplao",
+      "notability": 35,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "location": "Cantabria, Northern Spain",
+      "summary": "Cave of El Soplao — Cave in Cantabria, Spain."
+    },
+    {
+      "id": "cantabria-sardinero",
+      "name": "Sardinero",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.474167,
+      "lng": -3.7875,
+      "condition": "Cultural property in Santander, Cantabria, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sardinero",
+      "notability": 47,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Cantabria, Northern Spain",
+      "summary": "Sardinero — Cultural property in Santander, Cantabria, Spain."
+    },
+    {
+      "id": "cantabria-cave-of-altamira-and-paleolithic-cave-art-of-northern-spain",
+      "name": "Cave of Altamira and Paleolithic Cave Art of Northern Spain",
+      "built": 1985,
+      "yearDisplay": "1985",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 43.3825,
+      "lng": -4.116111,
+      "location": "Cantabria, Northern Spain",
+      "condition": "Cave with prehistoric art and World Heritage Site in Cantabria, Spain",
+      "summary": "Cave of Altamira and Paleolithic Cave Art of Northern Spain — Cave with prehistoric art and World Heritage Site in Cantabria, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cave_of_Altamira_and_Paleolithic_Cave_Art_of_Northern_Spain",
+      "notability": 78
+    },
+    {
+      "id": "cantabria-campos-de-sport-de-el-sardinero",
+      "name": "Campos de Sport de El Sardinero",
+      "built": 1988,
+      "yearDisplay": "1988",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.476389,
+      "lng": -3.793333,
+      "condition": "Football stadium in Cantabria, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Campos_de_Sport_de_El_Sardinero",
+      "notability": 63,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Cantabria, Northern Spain",
+      "summary": "Campos de Sport de El Sardinero — Football stadium in Cantabria, Spain."
+    },
+    {
+      "id": "cantabria-cabarceno-natural-park",
+      "name": "Cabarceno Natural Park",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.35,
+      "lng": -3.852222,
+      "condition": "Zoo in Cantabria, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cabárceno_Natural_Park",
+      "notability": 33,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Cantabria, Northern Spain",
+      "summary": "Cabarceno Natural Park — Zoo in Cantabria, Spain."
+    }
+  ]
+}

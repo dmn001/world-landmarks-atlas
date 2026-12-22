@@ -1,0 +1,81 @@
+{
+  "slug": "chuvashia",
+  "name": "Chuvashia",
+  "nation": "Volga",
+  "tagline": "Volga · 3 Notable Landmarks",
+  "bbox": [
+    45.9201,
+    54.6303,
+    48.4124,
+    56.3352
+  ],
+  "camera": {
+    "center": [
+      47.1662,
+      55.4827
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "chuvashia-chuvash-state-opera-and-ballet-theater",
+      "name": "Chuvash State Opera and Ballet Theater",
+      "built": 1960,
+      "yearDisplay": "1960",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 56.14464,
+      "lng": 47.23701,
+      "condition": "Opera and ballet theater in Cheboksary, Chuvashia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chuvash_State_Opera_and_Ballet_Theater",
+      "notability": 45,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Chuvashia, Volga",
+      "summary": "Chuvash State Opera and Ballet Theater — Opera and ballet theater in Cheboksary, Chuvashia, Russia."
+    },
+    {
+      "id": "chuvashia-chuvash-national-congress",
+      "name": "Chuvash National Congress",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 56.14371,
+      "lng": 47.25205,
+      "condition": "Library in Cheboksary, Chuvashia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chuvash_National_Congress",
+      "notability": 31,
+      "themes": [],
+      "location": "Chuvashia, Volga",
+      "summary": "Chuvash National Congress — Library in Cheboksary, Chuvashia, Russia."
+    },
+    {
+      "id": "chuvashia-chavash-varmane-bor-national-park",
+      "name": "Chavash Varmane Bor National Park",
+      "built": 1993,
+      "yearDisplay": "1993",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 54.75,
+      "lng": 47.133333,
+      "condition": "National park of Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chavash_Varmane",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Chuvashia, Volga",
+      "summary": "Chavash Varmane Bor National Park — National park of Russia."
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "slug": "east-nusa-tenggara",
+  "name": "East Nusa Tenggara",
+  "nation": "Bali and Nusa Tenggara",
+  "tagline": "Bali and Nusa Tenggara · 17 Notable Landmarks",
+  "bbox": [
+    118.9354,
+    -10.9226,
+    125.1624,
+    -8.0696
+  ],
+  "camera": {
+    "center": [
+      121.4159,
+      -8.5069
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "east-nusa-tenggara-liang-bua",
+      "name": "Liang Bua",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "era": "industrial",
+      "lat": -8.534167,
+      "lng": 120.460278,
+      "location": "East Nusa Tenggara, Bali and Nusa Tenggara",
+      "condition": "Indonesian cave in East Nusa Tenggara",
+      "summary": "Liang Bua — Indonesian cave in East Nusa Tenggara.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Liang_Bua",
+      "notability": 48
+    },
+    {
+      "id": "east-nusa-tenggara-batu-tara",
+      "name": "Batu Tara",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -7.791667,
+      "lng": 123.579167,
+      "condition": "Stratovolcano on Komba island, Flores sea, East Nusa Tenggara, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Batutara",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Mount Batutara",
+      "location": "East Nusa Tenggara, Bali and Nusa Tenggara",
+      "summary": "Batu Tara — Stratovolcano on Komba island, Flores sea, East Nusa Tenggara, Indonesia."
+    },
+    {
+      "id": "east-nusa-tenggara-inerie",
+      "name": "Inerie",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.875,
+      "lng": 120.95,
+      "condition": "Mountain in East Nusa Tenggara, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Inierie",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Inierie",
+      "location": "East Nusa Tenggara, Bali and Nusa Tenggara",
+      "summary": "Inerie — Mountain in East Nusa Tenggara, Indonesia."
+    },
+    {
+      "id": "east-nusa-tenggara-keli-ebulobo",
+      "name": "Keli Ebulobo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.82,
+      "lng": 121.18,
+      "condition": "Mountain in East Nusa Tenggara, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ebulobo",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "East Nusa Tenggara, Bali and Nusa Tenggara",
+      "summary": "Keli Ebulobo — Mountain in East Nusa Tenggara, Indonesia."
+    },
+    {
+      "id": "east-nusa-tenggara-keli-mutubuurai",
+      "name": "Keli Mutubuurai",
+      "aliases": "Kelimutu",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -8.77,
+      "lng": 121.82,
+      "location": "East Nusa Tenggara, Bali and Nusa Tenggara",
+      "condition": "Volcano on the island of Flores in East Nusa Tenggara, Indonesia",
+      "summary": "Keli Mutubuurai — Volcano on the island of Flores in East Nusa Tenggara, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kelimutu",
+      "notability": 63
+    },
+    {
+      "id": "east-nusa-tenggara-lewotobi",
+      "name": "Lewotobi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -8.533333,
+      "lng": 122.766667,
+      "location": "East Nusa Tenggara, Bali and Nusa Tenggara",
+      "condition": "Mountain in East Nusa Tenggara, Indonesia",
+      "summary": "Lewotobi — Mountain in East Nusa Tenggara, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lewotobi",
+      "notability": 54
+    },
+    {
+      "id": "east-nusa-tenggara-lewotolo",
+      "name": "Lewotolo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.272,
+      "lng": 123.505,
+      "condition": "Mountain in East Nusa Tenggara, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Ile_Lewotolok",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Mount Ile Lewotolok",
+      "location": "East Nusa Tenggara, Bali and Nusa Tenggara",
+      "summary": "Lewotolo — Mountain in East Nusa Tenggara, Indonesia."
+    },
+    {
+      "id": "east-nusa-tenggara-mata-menge",
+      "name": "Mata Menge",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.704,
+      "lng": 121.1061,
+      "condition": "Lagoon in East Nusa Tenggara, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mata_Menge",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "East Nusa Tenggara, Bali and Nusa Tenggara",
+      "summary": "Mata Menge — Lagoon in East Nusa Tenggara, Indonesia."
+    },
+    {
+      "id": "east-nusa-tenggara-mount-egon",
+      "name": "Mount Egon",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.666667,
+      "lng": 122.45,
+      "condition": "Mountain in East Nusa Tenggara, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Egon",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "East Nusa Tenggara, Bali and Nusa Tenggara",
+      "summary": "Mount Egon — Mountain in East Nusa Tenggara, Indonesia."
+    },
+    {
+      "id": "east-nusa-tenggara-mount-iya",
+      "name": "Mount Iya",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.897,
+      "lng": 121.645,
+      "condition": "Volcano in East Nusa Tenggara, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Iya",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "East Nusa Tenggara, Bali and Nusa Tenggara",
+      "summary": "Mount Iya — Volcano in East Nusa Tenggara, Indonesia."
+    },
+    {
+      "id": "east-nusa-tenggara-mount-mutis",
+      "name": "Mount Mutis",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -9.526111,
+      "lng": 124.238611,
+      "condition": "Mountain in East Nusa Tenggara, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Mutis",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "East Nusa Tenggara, Bali and Nusa Tenggara",
+      "summary": "Mount Mutis — Mountain in East Nusa Tenggara, Indonesia."
+    },
+    {
+      "id": "east-nusa-tenggara-poco-ranaka",
+      "name": "Poco Ranaka",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.63664,
+      "lng": 120.53095,
+      "condition": "Mountain in East Nusa Tenggara, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ranakah",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Ranakah",
+      "location": "East Nusa Tenggara, Bali and Nusa Tenggara",
+      "summary": "Poco Ranaka — Mountain in East Nusa Tenggara, Indonesia."
+    },
+    {
+      "id": "east-nusa-tenggara-rokatenda",
+      "name": "Rokatenda",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.316667,
+      "lng": 121.708333,
+      "condition": "Mountain in East Nusa Tenggara, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paluweh",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Paluweh",
+      "location": "East Nusa Tenggara, Bali and Nusa Tenggara",
+      "summary": "Rokatenda — Mountain in East Nusa Tenggara, Indonesia."
+    },
+    {
+      "id": "east-nusa-tenggara-komodo-national-park",
+      "name": "Komodo National Park",
+      "built": 1980,
+      "yearDisplay": "1980",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -8.651625,
+      "lng": 119.576569,
+      "location": "East Nusa Tenggara, Bali and Nusa Tenggara",
+      "condition": "UNESCO World Heritage Site · National park in East Nusa Tenggara, Indonesia",
+      "summary": "Komodo National Park — UNESCO World Heritage Site · National park in East Nusa Tenggara, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Komodo_National_Park",
+      "notability": 127
+    },
+    {
+      "id": "east-nusa-tenggara-kelimutu-national-park",
+      "name": "Kelimutu National Park",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.758333,
+      "lng": 121.844722,
+      "condition": "National park in East Nusa Tenggara, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kelimutu_National_Park",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "East Nusa Tenggara, Bali and Nusa Tenggara",
+      "summary": "Kelimutu National Park — National park in East Nusa Tenggara, Indonesia."
+    },
+    {
+      "id": "east-nusa-tenggara-laiwangi-wanggameti-national-park",
+      "name": "Laiwangi Wanggameti National Park",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -10.066667,
+      "lng": 120.183333,
+      "condition": "National park in East Nusa Tenggara, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Laiwangi_Wanggameti_National_Park",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "East Nusa Tenggara, Bali and Nusa Tenggara",
+      "summary": "Laiwangi Wanggameti National Park — National park in East Nusa Tenggara, Indonesia."
+    },
+    {
+      "id": "east-nusa-tenggara-manupeu-tanah-daru-national-park",
+      "name": "Manupeu Tanah Daru National Park",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -9.733333,
+      "lng": 119.683333,
+      "condition": "National park in East Nusa Tenggara, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Manupeu_Tanah_Daru_National_Park",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "East Nusa Tenggara, Bali and Nusa Tenggara",
+      "summary": "Manupeu Tanah Daru National Park — National park in East Nusa Tenggara, Indonesia."
+    }
+  ]
+}

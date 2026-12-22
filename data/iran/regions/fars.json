@@ -1,0 +1,744 @@
+{
+  "slug": "fars",
+  "name": "Fars",
+  "nation": "Southern Iran",
+  "tagline": "Southern Iran · 35 Notable Landmarks",
+  "bbox": [
+    50.6014,
+    27.1394,
+    55.5573,
+    31.7125
+  ],
+  "camera": {
+    "center": [
+      53.0793,
+      29.426
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "fars-anshan-persia",
+      "name": "Anshan Persia",
+      "built": -4000,
+      "yearDisplay": "4000 BC",
+      "ruinedYear": 675,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 30.011667,
+      "lng": 52.407778,
+      "location": "Fars, Southern Iran",
+      "condition": "Ancient city of Elam in Fars",
+      "summary": "Anshan Persia — Ancient city of Elam in Fars.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anshan_(Persia)",
+      "notability": 74
+    },
+    {
+      "id": "fars-tomb-of-cyrus-the-great",
+      "name": "Tomb of Cyrus the Great",
+      "built": -530,
+      "yearDisplay": "530 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 30.193921,
+      "lng": 53.167188,
+      "location": "Fars, Southern Iran",
+      "condition": "Tomb in Pasargadae, Fars, Iran",
+      "summary": "Tomb of Cyrus the Great — Tomb in Pasargadae, Fars, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Cyrus_the_Great",
+      "notability": 85
+    },
+    {
+      "id": "fars-persepolis",
+      "name": "Persepolis",
+      "built": -510,
+      "yearDisplay": "510 BC",
+      "ruinedYear": -330,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 29.935,
+      "lng": 52.89,
+      "location": "Fars, Southern Iran",
+      "condition": "Ancient city in Marvdasht County, Iranian national heritage site and World heritage site in Fars",
+      "summary": "Persepolis — Ancient city in Marvdasht County, Iranian national heritage site and World heritage site in Fars.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Persepolis",
+      "notability": 173
+    },
+    {
+      "id": "fars-iwan-e-mosaic",
+      "name": "Iwan-e Mosaic",
+      "built": 266,
+      "yearDisplay": "266",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 29.780044,
+      "lng": 51.576456,
+      "condition": "UNESCO world heritage site in Fars, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mosaic_Ayvan",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Mosaic Ayvan",
+      "location": "Fars, Southern Iran",
+      "summary": "Iwan-e Mosaic — UNESCO world heritage site in Fars, Iran."
+    },
+    {
+      "id": "fars-valerian-palace",
+      "name": "Valerian Palace",
+      "built": 266,
+      "yearDisplay": "266",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 29.780012,
+      "lng": 51.577221,
+      "condition": "UNESCO world heritage site in Fars, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Valerian_Palace",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Fars, Southern Iran",
+      "summary": "Valerian Palace — UNESCO world heritage site in Fars, Iran."
+    },
+    {
+      "id": "fars-aghazadeh-mansion",
+      "name": "Aghazadeh Mansion",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 31.12625,
+      "lng": 53.288611,
+      "condition": "Mansion in Abarkuh, Iranian national heritage site in Fars, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aghazadeh_Mansion",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Fars, Southern Iran",
+      "summary": "Aghazadeh Mansion — Mansion in Abarkuh, Iranian national heritage site in Fars, Iran."
+    },
+    {
+      "id": "fars-ardashir-palace",
+      "name": "Ardashir Palace",
+      "aliases": "Palace of Ardashir",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 28.898056,
+      "lng": 52.539167,
+      "location": "Fars, Southern Iran",
+      "condition": "Palace in Firuzabad County, Iranian national heritage site in Fars",
+      "summary": "Ardashir Palace — Palace in Firuzabad County, Iranian national heritage site in Fars.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Ardashir",
+      "notability": 54
+    },
+    {
+      "id": "fars-atiq-jameh-mosque-of-shiraz",
+      "name": "Atiq Jameh Mosque of Shiraz",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 29.608153,
+      "lng": 52.544803,
+      "condition": "Mosque in Shiraz, Iranian national heritage site in Fars, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ancient_Congregational_Mosque_of_Shiraz",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Ancient Congregational Mosque of Shiraz",
+      "location": "Fars, Southern Iran",
+      "summary": "Atiq Jameh Mosque of Shiraz — Mosque in Shiraz, Iranian national heritage site in Fars, Iran."
+    },
+    {
+      "id": "fars-imamzadeh-husayn-q5872961",
+      "name": "Imamzadeh Husayn",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 29.605306,
+      "lng": 52.548667,
+      "condition": "Imamzadeh in Shiraz, Iranian national heritage site in Fars, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Seyed_Alaeddin_Husayn",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Tomb of Seyed Alaeddin Husayn",
+      "location": "Fars, Southern Iran",
+      "summary": "Imamzadeh Husayn — Imamzadeh in Shiraz, Iranian national heritage site in Fars, Iran."
+    },
+    {
+      "id": "fars-istakhr",
+      "name": "Istakhr",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 29.981667,
+      "lng": 52.909444,
+      "location": "Fars, Southern Iran",
+      "condition": "An ancient city in Fars Province, Iran, a monument registered in the National Monuments List of Iran",
+      "summary": "Istakhr — An ancient city in Fars Province, Iran, a monument registered in the National Monuments List of Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Istakhr",
+      "notability": 71
+    },
+    {
+      "id": "fars-izadkhast-castle",
+      "name": "Izadkhast Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 31.512778,
+      "lng": 52.128611,
+      "condition": "Castle in Izadkhast, Iranian national heritage site in Fars, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Izad-Khast_Castle",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Fars, Southern Iran",
+      "summary": "Izadkhast Castle — Castle in Izadkhast, Iranian national heritage site in Fars, Iran."
+    },
+    {
+      "id": "fars-ka-ba-ye-zartosht",
+      "name": "Ka'ba-ye Zartosht",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 29.988448,
+      "lng": 52.874017,
+      "condition": "Stepped structure in the Naqsh-e Rustam compound in Fars, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ka'ba-ye_Zartosht",
+      "notability": 59,
+      "themes": [
+        "historic"
+      ],
+      "location": "Fars, Southern Iran",
+      "summary": "Ka'ba-ye Zartosht — Stepped structure in the Naqsh-e Rustam compound in Fars, Iran."
+    },
+    {
+      "id": "fars-karim-khan-citadel",
+      "name": "Karim Khan Citadel",
+      "aliases": "Arg of Karim Khan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 29.6174,
+      "lng": 52.5446,
+      "location": "Fars, Southern Iran",
+      "condition": "Citadel in Shiraz, Iranian national heritage site in Fars",
+      "summary": "Karim Khan Citadel — Citadel in Shiraz, Iranian national heritage site in Fars.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arg_of_Karim_Khan",
+      "notability": 52
+    },
+    {
+      "id": "fars-minar-of-firuzabad",
+      "name": "Minar of Firuzabad",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 28.852861,
+      "lng": 52.532417,
+      "condition": "Tower-like structure in Gor (modern Firuzabad, Iran)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Minar_(Firuzabad)",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Minar (Firuzabad)",
+      "location": "Fars, Southern Iran",
+      "summary": "Minar of Firuzabad — Tower-like structure in Gor (modern Firuzabad, Iran)."
+    },
+    {
+      "id": "fars-naqsh-e-rajab",
+      "name": "Naqsh-e Rajab",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 29.966528,
+      "lng": 52.887306,
+      "condition": "Iranian national heritage site in Fars, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Naqsh-e_Rajab",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Fars, Southern Iran",
+      "summary": "Naqsh-e Rajab — Iranian national heritage site in Fars, Iran."
+    },
+    {
+      "id": "fars-naqsh-e-rustam",
+      "name": "Naqsh-e Rustam",
+      "aliases": "Naqsh-e Rostam",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 29.988889,
+      "lng": 52.874722,
+      "location": "Fars, Southern Iran",
+      "condition": "Necropolis in Fars Province, Iranian national heritage site",
+      "summary": "Naqsh-e Rustam — Necropolis in Fars Province, Iranian national heritage site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Naqsh-e_Rostam",
+      "notability": 90
+    },
+    {
+      "id": "fars-pars-museum",
+      "name": "Pars Museum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 29.616028,
+      "lng": 52.544972,
+      "condition": "Museum in Shiraz, Iranian national heritage site in Fars, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pars_Museum",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Fars, Southern Iran",
+      "summary": "Pars Museum — Museum in Shiraz, Iranian national heritage site in Fars, Iran."
+    },
+    {
+      "id": "fars-pars-stadium",
+      "name": "Pars Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 29.565,
+      "lng": 52.491389,
+      "condition": "Multi-use stadium located in Shiraz, Fars, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pars_Shiraz_Stadium",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Pars Shiraz Stadium",
+      "location": "Fars, Southern Iran",
+      "summary": "Pars Stadium — Multi-use stadium located in Shiraz, Fars, Iran."
+    },
+    {
+      "id": "fars-pasargadae",
+      "name": "Pasargadae",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 30.2,
+      "lng": 53.179444,
+      "location": "Fars, Southern Iran",
+      "condition": "UNESCO World Heritage Site · Ancient city and archaeological site in Fars Province, Iranian national heritage site",
+      "summary": "Pasargadae — UNESCO World Heritage Site · Ancient city and archaeological site in Fars Province, Iranian national heritage site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pasargadae",
+      "notability": 129
+    },
+    {
+      "id": "fars-qadamgah",
+      "name": "Qadamgah",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 29.7341,
+      "lng": 53.2122,
+      "condition": "Rock-cut monument in Fars, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qadamgah_(ancient_site)",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Fars, Southern Iran",
+      "summary": "Qadamgah — Rock-cut monument in Fars, Iran."
+    },
+    {
+      "id": "fars-qal-eh-dokhtar",
+      "name": "Qal'eh Dokhtar",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 28.920997,
+      "lng": 52.530136,
+      "condition": "Castle in Firuzabad County, Iranian national heritage site in Fars, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qal'eh_Dokhtar",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Fars, Southern Iran",
+      "summary": "Qal'eh Dokhtar — Castle in Firuzabad County, Iranian national heritage site in Fars, Iran."
+    },
+    {
+      "id": "fars-saadi-mausoleum",
+      "name": "Saadi Mausoleum",
+      "aliases": "Tomb of Saadi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 29.622539,
+      "lng": 52.583183,
+      "location": "Fars, Southern Iran",
+      "condition": "Mausoleum in Shiraz, Iranian national heritage site in Fars",
+      "summary": "Saadi Mausoleum — Mausoleum in Shiraz, Iranian national heritage site in Fars.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Saadi",
+      "notability": 48
+    },
+    {
+      "id": "fars-sarvestan-palace",
+      "name": "Sarvestan Palace",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 29.195556,
+      "lng": 53.230833,
+      "location": "Fars, Southern Iran",
+      "condition": "Palace in Fars",
+      "summary": "Sarvestan Palace — Palace in Fars.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarvestan_Palace",
+      "notability": 47
+    },
+    {
+      "id": "fars-sassanid-archaeological-landscape-of-fars-region",
+      "name": "Sassanid Archaeological Landscape of Fars Region",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 29.777481,
+      "lng": 51.57045,
+      "location": "Fars, Southern Iran",
+      "condition": "UNESCO World Heritage Site in Fars, Iran",
+      "summary": "Sassanid Archaeological Landscape of Fars Region — UNESCO World Heritage Site in Fars, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sassanid_Archaeological_Landscape_of_Fars_Region",
+      "notability": 71
+    },
+    {
+      "id": "fars-shah-cheragh-shrine",
+      "name": "Shah Cheragh shrine",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 29.609606,
+      "lng": 52.5433,
+      "location": "Fars, Southern Iran",
+      "condition": "Shrine complex in Shiraz, Iranian national heritage site in Fars",
+      "summary": "Shah Cheragh shrine — Shrine complex in Shiraz, Iranian national heritage site in Fars.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shah_Cheragh",
+      "notability": 60
+    },
+    {
+      "id": "fars-tachara",
+      "name": "Tachara",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 29.934382,
+      "lng": 52.889554,
+      "condition": "Palace in Persepolis, Fars, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tachara",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Fars, Southern Iran",
+      "summary": "Tachara — Palace in Persepolis, Fars, Iran."
+    },
+    {
+      "id": "fars-vakil-mosque",
+      "name": "Vakil Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 29.614167,
+      "lng": 52.545278,
+      "location": "Fars, Southern Iran",
+      "condition": "Mosque in Shiraz, Iranian national heritage site in Fars",
+      "summary": "Vakil Mosque — Mosque in Shiraz, Iranian national heritage site in Fars.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vakil_Mosque",
+      "notability": 49
+    },
+    {
+      "id": "fars-nasir-ol-molk-mosque",
+      "name": "Nasir-ol-Molk Mosque",
+      "built": 1876,
+      "yearDisplay": "1876",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 29.608556,
+      "lng": 52.548472,
+      "location": "Fars, Southern Iran",
+      "condition": "Mosque in Shiraz, Iranian national heritage site in Fars",
+      "summary": "Nasir-ol-Molk Mosque — Mosque in Shiraz, Iranian national heritage site in Fars.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nasir-ol-Molk_Mosque",
+      "notability": 80
+    },
+    {
+      "id": "fars-tomb-of-hafez",
+      "name": "Tomb of Hafez",
+      "built": 1935,
+      "yearDisplay": "1935",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 29.625806,
+      "lng": 52.558444,
+      "location": "Fars, Southern Iran",
+      "condition": "Tomb in Shiraz, Iranian national heritage site in Fars",
+      "summary": "Tomb of Hafez — Tomb in Shiraz, Iranian national heritage site in Fars.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Hafez",
+      "notability": 59
+    },
+    {
+      "id": "fars-bakhtegan-lake",
+      "name": "Bakhtegan Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 29.3654,
+      "lng": 53.8385,
+      "condition": "Lake in Fars, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bakhtegan_Lake",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Fars, Southern Iran",
+      "summary": "Bakhtegan Lake — Lake in Fars, Iran."
+    },
+    {
+      "id": "fars-cypress-of-abarkuh",
+      "name": "Cypress of Abarkuh",
+      "aliases": "Sarv-e Abarkuh",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 31.122583,
+      "lng": 53.279736,
+      "location": "Fars, Southern Iran",
+      "condition": "Exceptionally old cypress tree in Abarkuh, Iranian national natural heritage site in Fars",
+      "summary": "Cypress of Abarkuh — Exceptionally old cypress tree in Abarkuh, Iranian national natural heritage site in Fars.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarv-e_Abarkuh",
+      "notability": 57
+    },
+    {
+      "id": "fars-maharlu-lake",
+      "name": "Maharlu Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 29.466667,
+      "lng": 52.8,
+      "condition": "Salt lake in Fars Province, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maharloo_Lake",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Maharloo Lake",
+      "location": "Fars, Southern Iran",
+      "summary": "Maharlu Lake — Salt lake in Fars Province, Iran."
+    },
+    {
+      "id": "fars-margoon-waterfall",
+      "name": "Margoon Waterfall",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 30.49121,
+      "lng": 51.89372,
+      "condition": "Waterfall in Fars, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Margoon_Waterfall",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Fars, Southern Iran",
+      "summary": "Margoon Waterfall — Waterfall in Fars, Iran."
+    },
+    {
+      "id": "fars-parishan-lake",
+      "name": "Parishan Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 29.518611,
+      "lng": 51.796389,
+      "condition": "Lake in Kazerun County, Fars, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Parishan",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Parishan",
+      "location": "Fars, Southern Iran",
+      "summary": "Parishan Lake — Lake in Kazerun County, Fars, Iran."
+    },
+    {
+      "id": "fars-shapur-cave",
+      "name": "Shapur Cave",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 29.807778,
+      "lng": 51.611944,
+      "condition": "Cave in Kazerun County, Fars, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shapur_Cave",
+      "notability": 40,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "location": "Fars, Southern Iran",
+      "summary": "Shapur Cave — Cave in Kazerun County, Fars, Iran."
+    }
+  ]
+}

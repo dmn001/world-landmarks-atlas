@@ -1,0 +1,1052 @@
+{
+  "slug": "lombardy",
+  "name": "Lombardy",
+  "nation": "Northwest Italy",
+  "tagline": "Northwest Italy · 50 Notable Landmarks",
+  "bbox": [
+    8.4984,
+    44.6788,
+    11.4215,
+    46.627
+  ],
+  "camera": {
+    "center": [
+      9.9599,
+      45.6529
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "lombardy-basilica-of-sant-ambrogio",
+      "name": "Basilica of Sant'Ambrogio",
+      "built": 300,
+      "yearDisplay": "300",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 45.4625,
+      "lng": 9.175833,
+      "condition": "Romanesque church in Milan, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Sant'Ambrogio",
+      "notability": 67,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Basilica of Sant'Ambrogio — Romanesque church in Milan, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-basilica-of-san-lorenzo-q810080",
+      "name": "Basilica of San Lorenzo",
+      "built": 372,
+      "yearDisplay": "372",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 45.45806,
+      "lng": 9.182121,
+      "condition": "Church building in Milan, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_San_Lorenzo,_Milan",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Basilica of San Lorenzo, Milan",
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Basilica of San Lorenzo — Church building in Milan, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-monza-cathedral",
+      "name": "Monza Cathedral",
+      "built": 501,
+      "yearDisplay": "501",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 45.583699,
+      "lng": 9.275863,
+      "condition": "Cathedral church of Monza, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Duomo_of_Monza",
+      "notability": 59,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Duomo of Monza",
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Monza Cathedral — Cathedral church of Monza, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-san-pietro-in-ciel-d-oro",
+      "name": "San Pietro in Ciel d'Oro",
+      "built": 800,
+      "yearDisplay": "800",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 45.191278,
+      "lng": 9.154944,
+      "condition": "Church in Pavia, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Pietro_in_Ciel_d'Oro",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "San Pietro in Ciel d'Oro — Church in Pavia, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-bologna-cathedral",
+      "name": "Bologna Cathedral",
+      "built": 1000,
+      "yearDisplay": "1000",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 46.301986,
+      "lng": 10.279713,
+      "condition": "Cathedral in Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bologna_Cathedral",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Bologna Cathedral — Cathedral in Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-cremona-cathedral",
+      "name": "Cremona Cathedral",
+      "built": 1107,
+      "yearDisplay": "1107",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 45.1335,
+      "lng": 10.0255,
+      "condition": "Cathedral in Cremona, Lombardy, northern Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cremona_Cathedral",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Cremona Cathedral — Cathedral in Cremona, Lombardy, northern Italy."
+    },
+    {
+      "id": "lombardy-san-bernardino-alle-ossa",
+      "name": "San Bernardino alle Ossa",
+      "built": 1269,
+      "yearDisplay": "1269",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 45.462553,
+      "lng": 9.195611,
+      "condition": "Church in Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Bernardino_alle_Ossa",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "San Bernardino alle Ossa — Church in Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-sforza-castle",
+      "name": "Sforza Castle",
+      "built": 1360,
+      "yearDisplay": "1360",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 45.471005,
+      "lng": 9.179693,
+      "location": "Lombardy, Northwest Italy",
+      "condition": "Castle in Milan, Lombardy, Italy",
+      "summary": "Sforza Castle — Castle in Milan, Lombardy, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sforza_Castle",
+      "notability": 88
+    },
+    {
+      "id": "lombardy-milan-cathedral",
+      "name": "Milan Cathedral",
+      "built": 1386,
+      "yearDisplay": "1386",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 45.463968,
+      "lng": 9.190578,
+      "location": "Lombardy, Northwest Italy",
+      "condition": "Cathedral church of Milan, Lombardy, Italy",
+      "summary": "Milan Cathedral — Cathedral church of Milan, Lombardy, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Milan_Cathedral",
+      "notability": 129
+    },
+    {
+      "id": "lombardy-certosa-di-pavia",
+      "name": "Certosa di Pavia",
+      "built": 1396,
+      "yearDisplay": "1396",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 45.257,
+      "lng": 9.148278,
+      "condition": "Monastery in Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Certosa_di_Pavia",
+      "notability": 66,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Certosa di Pavia — Monastery in Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-como-cathedral",
+      "name": "Como Cathedral",
+      "built": 1396,
+      "yearDisplay": "1396",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 45.811799,
+      "lng": 9.083659,
+      "condition": "Master cathedral in Como, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Como_Cathedral",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Como Cathedral — Master cathedral in Como, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-santa-maria-delle-grazie",
+      "name": "Santa Maria delle Grazie",
+      "aliases": "Santa Maria delle Grazie, Milan",
+      "built": 1401,
+      "yearDisplay": "1401",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 45.465833,
+      "lng": 9.171111,
+      "location": "Lombardy, Northwest Italy",
+      "condition": "UNESCO World Heritage Site · Church in Milan, Lombardy",
+      "summary": "Santa Maria delle Grazie — UNESCO World Heritage Site · Church in Milan, Lombardy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Maria_delle_Grazie,_Milan",
+      "notability": 115
+    },
+    {
+      "id": "lombardy-basilica-of-sant-andrea",
+      "name": "Basilica of Sant'Andrea",
+      "built": 1472,
+      "yearDisplay": "1472",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 45.159011,
+      "lng": 10.794469,
+      "condition": "Minor basilica in Mantua, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Sant'Andrea,_Mantua",
+      "notability": 62,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Basilica of Sant'Andrea, Mantua",
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Basilica of Sant'Andrea — Minor basilica in Mantua, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-palazzo-del-te",
+      "name": "Palazzo del Te",
+      "built": 1536,
+      "yearDisplay": "1536",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 45.147554,
+      "lng": 10.786583,
+      "condition": "Palace in the suburbs of Mantua, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_del_Te",
+      "notability": 62,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Palazzo del Te — Palace in the suburbs of Mantua, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-rondanini-piet",
+      "name": "Rondanini Pietà",
+      "built": 1564,
+      "yearDisplay": "1564",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 45.46972,
+      "lng": 9.17889,
+      "condition": "Sculpture by Michelangelo, 1564 in Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rondanini_Pietà",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Rondanini Pietà — Sculpture by Michelangelo, 1564 in Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-santa-maria-presso-san-satiro",
+      "name": "Santa Maria presso San Satiro",
+      "built": 1600,
+      "yearDisplay": "1600",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 45.462608,
+      "lng": 9.188035,
+      "condition": "Church in Milan, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Maria_presso_San_Satiro",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Santa Maria presso San Satiro — Church in Milan, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-pinacoteca-di-brera",
+      "name": "Pinacoteca di Brera",
+      "built": 1776,
+      "yearDisplay": "1776",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 45.471943,
+      "lng": 9.187683,
+      "location": "Lombardy, Northwest Italy",
+      "condition": "Art museum in Milan, Lombardy, Italy",
+      "summary": "Pinacoteca di Brera — Art museum in Milan, Lombardy, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pinacoteca_di_Brera",
+      "notability": 77
+    },
+    {
+      "id": "lombardy-la-scala",
+      "name": "La Scala",
+      "built": 1778,
+      "yearDisplay": "1778",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 45.4675,
+      "lng": 9.189167,
+      "location": "Lombardy, Northwest Italy",
+      "condition": "Opera house in Milan, Lombardy, Italy",
+      "summary": "La Scala — Opera house in Milan, Lombardy, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Scala",
+      "notability": 120
+    },
+    {
+      "id": "lombardy-villa-balbianello",
+      "name": "Villa Balbianello",
+      "built": 1787,
+      "yearDisplay": "1787",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 45.970142,
+      "lng": 9.196551,
+      "condition": "Villa in Lenno, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Villa_del_Balbianello",
+      "notability": 59,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Villa del Balbianello",
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Villa Balbianello — Villa in Lenno, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-accademia-carrara",
+      "name": "Accademia Carrara",
+      "built": 1793,
+      "yearDisplay": "1793",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 45.70386,
+      "lng": 9.675609,
+      "condition": "Italian art gallery and academy of fine arts in Bergamo, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Accademia_Carrara",
+      "notability": 61,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Accademia Carrara — Italian art gallery and academy of fine arts in Bergamo, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-arena-civica",
+      "name": "Arena Civica",
+      "built": 1806,
+      "yearDisplay": "1806",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 45.475463,
+      "lng": 9.178544,
+      "condition": "Multi-purpose stadium in Milan, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_Civica",
+      "notability": 53,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Arena Civica — Multi-purpose stadium in Milan, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-museo-civico-di-storia-naturale-di-milano",
+      "name": "Museo Civico di Storia Naturale di Milano",
+      "built": 1838,
+      "yearDisplay": "1838",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 45.472777,
+      "lng": 9.202457,
+      "condition": "Milan Natural History Museum, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museo_Civico_di_Storia_Naturale_di_Milano",
+      "notability": 51,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Museo Civico di Storia Naturale di Milano — Milan Natural History Museum, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-fiera-milano",
+      "name": "Fiera Milano",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 45.5203,
+      "lng": 9.078828,
+      "condition": "Trade fair and exhibition in Milan, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fiera_Milano",
+      "notability": 51,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Fiera Milano — Trade fair and exhibition in Milan, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-mediolanum",
+      "name": "Mediolanum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 45.462907,
+      "lng": 9.185321,
+      "condition": "Ancient Milan, an Insubrian, later Roman city in Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mediolanum",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Mediolanum — Ancient Milan, an Insubrian, later Roman city in Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-monza-circuit",
+      "name": "Monza Circuit",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 45.620556,
+      "lng": 9.289444,
+      "location": "Lombardy, Northwest Italy",
+      "condition": "Motorsport racetrack in Monza, Lombardy, Italy",
+      "summary": "Monza Circuit — Motorsport racetrack in Monza, Lombardy, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monza_Circuit",
+      "notability": 97
+    },
+    {
+      "id": "lombardy-palazzo-ducale-mantua",
+      "name": "Palazzo Ducale Mantua",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 45.160336,
+      "lng": 10.798799,
+      "condition": "Palace and museum in Mantua, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ducal_Palace,_Mantua",
+      "notability": 58,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Ducal Palace, Mantua",
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Palazzo Ducale Mantua — Palace and museum in Mantua, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-piazzale-loreto",
+      "name": "Piazzale Loreto",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 45.486231,
+      "lng": 9.216767,
+      "condition": "Square in Milan, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Piazzale_Loreto",
+      "notability": 61,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Piazzale Loreto — Square in Milan, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-rock-drawings-in-valcamonica",
+      "name": "Rock Drawings in Valcamonica",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 46.023889,
+      "lng": 10.35,
+      "location": "Lombardy, Northwest Italy",
+      "condition": "UNESCO World Heritage Site · Collection of prehistoric petroglyphs in Brescia, Lombardy, Italy",
+      "summary": "Rock Drawings in Valcamonica — UNESCO World Heritage Site · Collection of prehistoric petroglyphs in Brescia, Lombardy, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rock_Drawings_in_Valcamonica",
+      "notability": 100
+    },
+    {
+      "id": "lombardy-royal-palace-of-milan",
+      "name": "Royal Palace of Milan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 45.463054,
+      "lng": 9.191153,
+      "condition": "Art museum in Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palace_of_Milan",
+      "notability": 60,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Royal Palace of Milan — Art museum in Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-sacri-monti-of-piedmont-and-lombardy",
+      "name": "Sacri Monti of Piedmont and Lombardy",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 45.974556,
+      "lng": 9.169556,
+      "location": "Lombardy, Northwest Italy",
+      "condition": "UNESCO World Heritage Site in Lombardy",
+      "summary": "Sacri Monti of Piedmont and Lombardy — UNESCO World Heritage Site in Lombardy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacri_Monti_of_Piedmont_and_Lombardy",
+      "notability": 87
+    },
+    {
+      "id": "lombardy-venetian-works-of-defence-between-the-16th-and-17th-centurie",
+      "name": "Venetian Works of Defence between the 16th and 17th centuries: Stato da Terra – Western Stato da Mar",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 45.703333,
+      "lng": 9.663611,
+      "location": "Lombardy, Northwest Italy",
+      "condition": "Serial World Heritage Site in Italy, Croatia and Montenegro",
+      "summary": "Venetian Works of Defence between the 16th and 17th centuries: Stato da Terra – Western Stato da Mar — Serial World Heritage Site in Italy, Croatia and Montenegro.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Venetian_Works_of_Defence_between_the_16th_and_17th_centuries:_Stato_da_Terra_–_Western_Stato_da_Mar",
+      "notability": 85
+    },
+    {
+      "id": "lombardy-galleria-vittorio-emanuele-ii",
+      "name": "Galleria Vittorio Emanuele II",
+      "built": 1867,
+      "yearDisplay": "1867",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 45.465639,
+      "lng": 9.19,
+      "location": "Lombardy, Northwest Italy",
+      "condition": "Shopping mall in Milan, Lombardy",
+      "summary": "Galleria Vittorio Emanuele II — Shopping mall in Milan, Lombardy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Galleria_Vittorio_Emanuele_II",
+      "notability": 87
+    },
+    {
+      "id": "lombardy-monumental-cemetery-of-milan",
+      "name": "monumental cemetery of Milan",
+      "built": 1867,
+      "yearDisplay": "1867",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 45.485768,
+      "lng": 9.179072,
+      "condition": "Cemetery in the Italian municipality of Milan in Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cimitero_Monumentale_di_Milano",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Cimitero Monumentale di Milano",
+      "location": "Lombardy, Northwest Italy",
+      "summary": "monumental cemetery of Milan — Cemetery in the Italian municipality of Milan in Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-crespi-d-adda",
+      "name": "Crespi d'Adda",
+      "built": 1877,
+      "yearDisplay": "1877",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 45.596667,
+      "lng": 9.536111,
+      "location": "Lombardy, Northwest Italy",
+      "condition": "UNESCO World Heritage Site · Frazione of Italy",
+      "summary": "Crespi d'Adda — UNESCO World Heritage Site · Frazione of Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Crespi_d'Adda",
+      "notability": 95
+    },
+    {
+      "id": "lombardy-museo-poldi-pezzoli",
+      "name": "Museo Poldi Pezzoli",
+      "built": 1881,
+      "yearDisplay": "1881",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 45.468664,
+      "lng": 9.191583,
+      "condition": "Art museum in Milan, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museo_Poldi_Pezzoli",
+      "notability": 57,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Museo Poldi Pezzoli — Art museum in Milan, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-triennale-di-milano",
+      "name": "Triennale di Milano",
+      "built": 1923,
+      "yearDisplay": "1923",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 45.471813,
+      "lng": 9.173708,
+      "condition": "Cultural organization and museum in Milan, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Triennale_di_Milano",
+      "notability": 52,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Triennale di Milano — Cultural organization and museum in Milan, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-giuseppe-meazza-stadium",
+      "name": "Giuseppe Meazza Stadium",
+      "aliases": "San Siro",
+      "built": 1925,
+      "yearDisplay": "1925",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 45.478056,
+      "lng": 9.123889,
+      "location": "Lombardy, Northwest Italy",
+      "condition": "Multisports venue in Milan, Lombardy, Italy",
+      "summary": "Giuseppe Meazza Stadium — Multisports venue in Milan, Lombardy, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Siro",
+      "notability": 134
+    },
+    {
+      "id": "lombardy-stadio-atleti-azzurri-d-italia",
+      "name": "Stadio Atleti Azzurri d'Italia",
+      "aliases": "Stadio di Bergamo",
+      "built": 1927,
+      "yearDisplay": "1927",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 45.708889,
+      "lng": 9.680833,
+      "location": "Lombardy, Northwest Italy",
+      "condition": "Football stadium in Bergamo, Lombardy, Italy",
+      "summary": "Stadio Atleti Azzurri d'Italia — Football stadium in Bergamo, Lombardy, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_di_Bergamo",
+      "notability": 74
+    },
+    {
+      "id": "lombardy-stadio-giuseppe-sinigaglia",
+      "name": "Stadio Giuseppe Sinigaglia",
+      "built": 1927,
+      "yearDisplay": "1927",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 45.813889,
+      "lng": 9.072222,
+      "location": "Lombardy, Northwest Italy",
+      "condition": "Football stadium in Lombardy",
+      "summary": "Stadio Giuseppe Sinigaglia — Football stadium in Lombardy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Giuseppe_Sinigaglia",
+      "notability": 73
+    },
+    {
+      "id": "lombardy-casa-del-fascio",
+      "name": "Casa del Fascio",
+      "built": 1932,
+      "yearDisplay": "1932",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 45.812315,
+      "lng": 9.085934,
+      "condition": "Rationalist building located in Como, nowadays seat of the Guardia di Finanza provincial command in Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Casa_del_Fascio_(Como)",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Casa del Fascio — Rationalist building located in Como, nowadays seat of the Guardia di Finanza provincial command in Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-stelvio-national-park",
+      "name": "Stelvio National Park",
+      "built": 1935,
+      "yearDisplay": "1935",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 46.466,
+      "lng": 10.506,
+      "condition": "National park in Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stelvio_National_Park",
+      "notability": 55,
+      "themes": [
+        "nature"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Stelvio National Park — National park in Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-lake-como",
+      "name": "Lake Como",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 46.0,
+      "lng": 9.266667,
+      "location": "Lombardy, Northwest Italy",
+      "condition": "Lake in Lombardy, Italy",
+      "summary": "Lake Como — Lake in Lombardy, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Como",
+      "notability": 129
+    },
+    {
+      "id": "lombardy-lake-iseo",
+      "name": "Lake Iseo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 45.711667,
+      "lng": 10.071944,
+      "location": "Lombardy, Northwest Italy",
+      "condition": "Fourth largest lake in Lombardy, Italy",
+      "summary": "Lake Iseo — Fourth largest lake in Lombardy, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Iseo",
+      "notability": 83
+    },
+    {
+      "id": "lombardy-pizzo-badile",
+      "name": "Pizzo Badile",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 46.294722,
+      "lng": 9.586111,
+      "condition": "Mountain between Italy and Switzerland",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Piz_Badile",
+      "notability": 53,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Piz Badile",
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Pizzo Badile — Mountain between Italy and Switzerland."
+    },
+    {
+      "id": "lombardy-torre-velasca",
+      "name": "Torre Velasca",
+      "built": 1958,
+      "yearDisplay": "1958",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 45.46,
+      "lng": 9.190556,
+      "condition": "Skyscraper in Milan, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Torre_Velasca",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Torre Velasca — Skyscraper in Milan, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-stadio-mario-rigamonti",
+      "name": "Stadio Mario Rigamonti",
+      "built": 1959,
+      "yearDisplay": "1959",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 45.570556,
+      "lng": 10.236944,
+      "condition": "Football stadium located in Brescia, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Mario_Rigamonti",
+      "notability": 56,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Stadio Mario Rigamonti — Football stadium located in Brescia, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-pirelli-tower",
+      "name": "Pirelli Tower",
+      "built": 1960,
+      "yearDisplay": "1960",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 45.484788,
+      "lng": 9.201221,
+      "condition": "Building in Milan, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pirelli_Tower",
+      "notability": 64,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Pirelli Tower — Building in Milan, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-forum-di-milano",
+      "name": "Forum di Milano",
+      "built": 1988,
+      "yearDisplay": "1988",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 45.401111,
+      "lng": 9.142222,
+      "condition": "Indoor sports arena located in Assago, near Milan, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Forum_di_Milano",
+      "notability": 64,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Forum di Milano — Indoor sports arena located in Assago, near Milan, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-stadio-brianteo",
+      "name": "Stadio Brianteo",
+      "built": 1988,
+      "yearDisplay": "1988",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 45.582778,
+      "lng": 9.308056,
+      "condition": "Stadium in Monza, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Brianteo",
+      "notability": 56,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Stadio Brianteo — Stadium in Monza, Lombardy, Italy."
+    },
+    {
+      "id": "lombardy-bosco-verticale",
+      "name": "Bosco Verticale",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 45.485833,
+      "lng": 9.190278,
+      "condition": "Building in Milan, Lombardy, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bosco_Verticale",
+      "notability": 61,
+      "themes": [],
+      "location": "Lombardy, Northwest Italy",
+      "summary": "Bosco Verticale — Building in Milan, Lombardy, Italy."
+    }
+  ]
+}

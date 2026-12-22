@@ -1,0 +1,592 @@
+{
+  "regions": [
+    {
+      "slug": "adygea",
+      "name": "Adygea",
+      "nation": "Southern Russia",
+      "tagline": "Southern Russia · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "altai-krai",
+      "name": "Altai Krai",
+      "nation": "Siberia",
+      "tagline": "Siberia · 4 Notable Landmarks",
+      "count": 4
+    },
+    {
+      "slug": "altai-republic",
+      "name": "Altai Republic",
+      "nation": "Siberia",
+      "tagline": "Siberia · 7 Notable Landmarks",
+      "count": 7
+    },
+    {
+      "slug": "amur",
+      "name": "Amur",
+      "nation": "Russian Far East",
+      "tagline": "Russian Far East · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "arkhangelsk",
+      "name": "Arkhangelsk",
+      "nation": "Northwest Russia",
+      "tagline": "Northwest Russia · 12 Notable Landmarks",
+      "count": 12
+    },
+    {
+      "slug": "astrakhan",
+      "name": "Astrakhan",
+      "nation": "Southern Russia",
+      "tagline": "Southern Russia · 5 Notable Landmarks",
+      "count": 5
+    },
+    {
+      "slug": "bashkortostan",
+      "name": "Bashkortostan",
+      "nation": "Volga",
+      "tagline": "Volga · 20 Notable Landmarks",
+      "count": 20
+    },
+    {
+      "slug": "belgorod",
+      "name": "Belgorod",
+      "nation": "Central Russia",
+      "tagline": "Central Russia · 0 Notable Landmarks",
+      "count": 0
+    },
+    {
+      "slug": "bryansk",
+      "name": "Bryansk",
+      "nation": "Central Russia",
+      "tagline": "Central Russia · 2 Notable Landmarks",
+      "count": 2
+    },
+    {
+      "slug": "buryatia",
+      "name": "Buryatia",
+      "nation": "Russian Far East",
+      "tagline": "Russian Far East · 13 Notable Landmarks",
+      "count": 13
+    },
+    {
+      "slug": "chechnya",
+      "name": "Chechnya",
+      "nation": "North Caucasus",
+      "tagline": "North Caucasus · 8 Notable Landmarks",
+      "count": 8
+    },
+    {
+      "slug": "chelyabinsk",
+      "name": "Chelyabinsk",
+      "nation": "Ural",
+      "tagline": "Ural · 14 Notable Landmarks",
+      "count": 14
+    },
+    {
+      "slug": "chukotka",
+      "name": "Chukotka",
+      "nation": "Russian Far East",
+      "tagline": "Russian Far East · 8 Notable Landmarks",
+      "count": 8
+    },
+    {
+      "slug": "chuvashia",
+      "name": "Chuvashia",
+      "nation": "Volga",
+      "tagline": "Volga · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "crimea-disputed",
+      "name": "Crimea (disputed)",
+      "nation": "Southern Russia",
+      "tagline": "Southern Russia · 50 Notable Landmarks",
+      "count": 50
+    },
+    {
+      "slug": "dagestan",
+      "name": "Dagestan",
+      "nation": "North Caucasus",
+      "tagline": "North Caucasus · 15 Notable Landmarks",
+      "count": 15
+    },
+    {
+      "slug": "ingushetia",
+      "name": "Ingushetia",
+      "nation": "North Caucasus",
+      "tagline": "North Caucasus · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "irkutsk",
+      "name": "Irkutsk",
+      "nation": "Siberia",
+      "tagline": "Siberia · 10 Notable Landmarks",
+      "count": 10
+    },
+    {
+      "slug": "ivanovo",
+      "name": "Ivanovo",
+      "nation": "Central Russia",
+      "tagline": "Central Russia · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "jewish-autonomous-oblast",
+      "name": "Jewish Autonomous Oblast",
+      "nation": "Russian Far East",
+      "tagline": "Russian Far East · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "kabardino-balkaria",
+      "name": "Kabardino-Balkaria",
+      "nation": "North Caucasus",
+      "tagline": "North Caucasus · 5 Notable Landmarks",
+      "count": 5
+    },
+    {
+      "slug": "kaliningrad",
+      "name": "Kaliningrad",
+      "nation": "Northwest Russia",
+      "tagline": "Northwest Russia · 28 Notable Landmarks",
+      "count": 28
+    },
+    {
+      "slug": "kalmykia",
+      "name": "Kalmykia",
+      "nation": "Southern Russia",
+      "tagline": "Southern Russia · 4 Notable Landmarks",
+      "count": 4
+    },
+    {
+      "slug": "kaluga",
+      "name": "Kaluga",
+      "nation": "Central Russia",
+      "tagline": "Central Russia · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "kamchatka-krai",
+      "name": "Kamchatka Krai",
+      "nation": "Russian Far East",
+      "tagline": "Russian Far East · 34 Notable Landmarks",
+      "count": 34
+    },
+    {
+      "slug": "karachay-cherkessia",
+      "name": "Karachay-Cherkessia",
+      "nation": "North Caucasus",
+      "tagline": "North Caucasus · 7 Notable Landmarks",
+      "count": 7
+    },
+    {
+      "slug": "karelia",
+      "name": "Karelia",
+      "nation": "Northwest Russia",
+      "tagline": "Northwest Russia · 32 Notable Landmarks",
+      "count": 32
+    },
+    {
+      "slug": "kemerovo",
+      "name": "Kemerovo",
+      "nation": "Siberia",
+      "tagline": "Siberia · 2 Notable Landmarks",
+      "count": 2
+    },
+    {
+      "slug": "khabarovsk-krai",
+      "name": "Khabarovsk Krai",
+      "nation": "Russian Far East",
+      "tagline": "Russian Far East · 14 Notable Landmarks",
+      "count": 14
+    },
+    {
+      "slug": "khakassia",
+      "name": "Khakassia",
+      "nation": "Siberia",
+      "tagline": "Siberia · 2 Notable Landmarks",
+      "count": 2
+    },
+    {
+      "slug": "khanty-mansi",
+      "name": "Khanty-Mansi",
+      "nation": "Ural",
+      "tagline": "Ural · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "kirov",
+      "name": "Kirov",
+      "nation": "Volga",
+      "tagline": "Volga · 0 Notable Landmarks",
+      "count": 0
+    },
+    {
+      "slug": "komi-republic",
+      "name": "Komi Republic",
+      "nation": "Northwest Russia",
+      "tagline": "Northwest Russia · 4 Notable Landmarks",
+      "count": 4
+    },
+    {
+      "slug": "kostroma",
+      "name": "Kostroma",
+      "nation": "Central Russia",
+      "tagline": "Central Russia · 2 Notable Landmarks",
+      "count": 2
+    },
+    {
+      "slug": "krasnodar-krai",
+      "name": "Krasnodar Krai",
+      "nation": "Southern Russia",
+      "tagline": "Southern Russia · 24 Notable Landmarks",
+      "count": 24
+    },
+    {
+      "slug": "krasnoyarsk-krai",
+      "name": "Krasnoyarsk Krai",
+      "nation": "Siberia",
+      "tagline": "Siberia · 31 Notable Landmarks",
+      "count": 31
+    },
+    {
+      "slug": "kurgan",
+      "name": "Kurgan",
+      "nation": "Ural",
+      "tagline": "Ural · 0 Notable Landmarks",
+      "count": 0
+    },
+    {
+      "slug": "kursk",
+      "name": "Kursk",
+      "nation": "Central Russia",
+      "tagline": "Central Russia · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "leningrad-oblast",
+      "name": "Leningrad Oblast",
+      "nation": "Northwest Russia",
+      "tagline": "Northwest Russia · 33 Notable Landmarks",
+      "count": 33
+    },
+    {
+      "slug": "lipetsk",
+      "name": "Lipetsk",
+      "nation": "Central Russia",
+      "tagline": "Central Russia · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "magadan",
+      "name": "Magadan",
+      "nation": "Russian Far East",
+      "tagline": "Russian Far East · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "mari-el",
+      "name": "Mari El",
+      "nation": "Volga",
+      "tagline": "Volga · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "mordovia",
+      "name": "Mordovia",
+      "nation": "Volga",
+      "tagline": "Volga · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "moscow",
+      "name": "Moscow",
+      "nation": "Central Russia",
+      "tagline": "Central Russia · 50 Notable Landmarks",
+      "count": 50
+    },
+    {
+      "slug": "moscow-oblast",
+      "name": "Moscow Oblast",
+      "nation": "Central Russia",
+      "tagline": "Central Russia · 26 Notable Landmarks",
+      "count": 26
+    },
+    {
+      "slug": "murmansk",
+      "name": "Murmansk",
+      "nation": "Northwest Russia",
+      "tagline": "Northwest Russia · 15 Notable Landmarks",
+      "count": 15
+    },
+    {
+      "slug": "nenets",
+      "name": "Nenets",
+      "nation": "Northwest Russia",
+      "tagline": "Northwest Russia · 2 Notable Landmarks",
+      "count": 2
+    },
+    {
+      "slug": "nizhny-novgorod",
+      "name": "Nizhny Novgorod",
+      "nation": "Volga",
+      "tagline": "Volga · 15 Notable Landmarks",
+      "count": 15
+    },
+    {
+      "slug": "north-ossetia",
+      "name": "North Ossetia",
+      "nation": "North Caucasus",
+      "tagline": "North Caucasus · 6 Notable Landmarks",
+      "count": 6
+    },
+    {
+      "slug": "novgorod",
+      "name": "Novgorod",
+      "nation": "Northwest Russia",
+      "tagline": "Northwest Russia · 18 Notable Landmarks",
+      "count": 18
+    },
+    {
+      "slug": "novosibirsk",
+      "name": "Novosibirsk",
+      "nation": "Siberia",
+      "tagline": "Siberia · 11 Notable Landmarks",
+      "count": 11
+    },
+    {
+      "slug": "omsk",
+      "name": "Omsk",
+      "nation": "Siberia",
+      "tagline": "Siberia · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "orenburg",
+      "name": "Orenburg",
+      "nation": "Volga",
+      "tagline": "Volga · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "oryol",
+      "name": "Oryol",
+      "nation": "Central Russia",
+      "tagline": "Central Russia · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "penza",
+      "name": "Penza",
+      "nation": "Volga",
+      "tagline": "Volga · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "perm-krai",
+      "name": "Perm Krai",
+      "nation": "Volga",
+      "tagline": "Volga · 11 Notable Landmarks",
+      "count": 11
+    },
+    {
+      "slug": "primorsky-krai",
+      "name": "Primorsky Krai",
+      "nation": "Russian Far East",
+      "tagline": "Russian Far East · 21 Notable Landmarks",
+      "count": 21
+    },
+    {
+      "slug": "pskov",
+      "name": "Pskov",
+      "nation": "Northwest Russia",
+      "tagline": "Northwest Russia · 11 Notable Landmarks",
+      "count": 11
+    },
+    {
+      "slug": "rostov",
+      "name": "Rostov",
+      "nation": "Southern Russia",
+      "tagline": "Southern Russia · 27 Notable Landmarks",
+      "count": 27
+    },
+    {
+      "slug": "ryazan",
+      "name": "Ryazan",
+      "nation": "Central Russia",
+      "tagline": "Central Russia · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "saint-petersburg",
+      "name": "Saint Petersburg",
+      "nation": "Northwest Russia",
+      "tagline": "Northwest Russia · 50 Notable Landmarks",
+      "count": 50
+    },
+    {
+      "slug": "sakha-republic",
+      "name": "Sakha Republic",
+      "nation": "Russian Far East",
+      "tagline": "Russian Far East · 15 Notable Landmarks",
+      "count": 15
+    },
+    {
+      "slug": "sakhalin",
+      "name": "Sakhalin",
+      "nation": "Russian Far East",
+      "tagline": "Russian Far East · 24 Notable Landmarks",
+      "count": 24
+    },
+    {
+      "slug": "samara",
+      "name": "Samara",
+      "nation": "Volga",
+      "tagline": "Volga · 9 Notable Landmarks",
+      "count": 9
+    },
+    {
+      "slug": "saratov",
+      "name": "Saratov",
+      "nation": "Volga",
+      "tagline": "Volga · 7 Notable Landmarks",
+      "count": 7
+    },
+    {
+      "slug": "smolensk",
+      "name": "Smolensk",
+      "nation": "Central Russia",
+      "tagline": "Central Russia · 5 Notable Landmarks",
+      "count": 5
+    },
+    {
+      "slug": "stavropol-krai",
+      "name": "Stavropol Krai",
+      "nation": "North Caucasus",
+      "tagline": "North Caucasus · 6 Notable Landmarks",
+      "count": 6
+    },
+    {
+      "slug": "sverdlovsk",
+      "name": "Sverdlovsk",
+      "nation": "Ural",
+      "tagline": "Ural · 17 Notable Landmarks",
+      "count": 17
+    },
+    {
+      "slug": "tambov",
+      "name": "Tambov",
+      "nation": "Central Russia",
+      "tagline": "Central Russia · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "tatarstan",
+      "name": "Tatarstan",
+      "nation": "Volga",
+      "tagline": "Volga · 33 Notable Landmarks",
+      "count": 33
+    },
+    {
+      "slug": "tomsk",
+      "name": "Tomsk",
+      "nation": "Siberia",
+      "tagline": "Siberia · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "tula",
+      "name": "Tula",
+      "nation": "Central Russia",
+      "tagline": "Central Russia · 4 Notable Landmarks",
+      "count": 4
+    },
+    {
+      "slug": "tuva",
+      "name": "Tuva",
+      "nation": "Siberia",
+      "tagline": "Siberia · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "tver",
+      "name": "Tver",
+      "nation": "Central Russia",
+      "tagline": "Central Russia · 10 Notable Landmarks",
+      "count": 10
+    },
+    {
+      "slug": "tyumen",
+      "name": "Tyumen",
+      "nation": "Ural",
+      "tagline": "Ural · 4 Notable Landmarks",
+      "count": 4
+    },
+    {
+      "slug": "udmurtia",
+      "name": "Udmurtia",
+      "nation": "Volga",
+      "tagline": "Volga · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "ulyanovsk",
+      "name": "Ulyanovsk",
+      "nation": "Volga",
+      "tagline": "Volga · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "vladimir",
+      "name": "Vladimir",
+      "nation": "Central Russia",
+      "tagline": "Central Russia · 14 Notable Landmarks",
+      "count": 14
+    },
+    {
+      "slug": "volgograd",
+      "name": "Volgograd",
+      "nation": "Southern Russia",
+      "tagline": "Southern Russia · 11 Notable Landmarks",
+      "count": 11
+    },
+    {
+      "slug": "vologda",
+      "name": "Vologda",
+      "nation": "Northwest Russia",
+      "tagline": "Northwest Russia · 6 Notable Landmarks",
+      "count": 6
+    },
+    {
+      "slug": "voronezh",
+      "name": "Voronezh",
+      "nation": "Central Russia",
+      "tagline": "Central Russia · 4 Notable Landmarks",
+      "count": 4
+    },
+    {
+      "slug": "yamalo-nenets",
+      "name": "Yamalo-Nenets",
+      "nation": "Ural",
+      "tagline": "Ural · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "yaroslavl",
+      "name": "Yaroslavl",
+      "nation": "Central Russia",
+      "tagline": "Central Russia · 11 Notable Landmarks",
+      "count": 11
+    },
+    {
+      "slug": "zabaykalsky-krai",
+      "name": "Zabaykalsky Krai",
+      "nation": "Russian Far East",
+      "tagline": "Russian Far East · 4 Notable Landmarks",
+      "count": 4
+    }
+  ]
+}

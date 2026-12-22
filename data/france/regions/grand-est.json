@@ -1,0 +1,1033 @@
+{
+  "slug": "grand-est",
+  "name": "Grand Est",
+  "nation": "Eastern France",
+  "tagline": "Eastern France · 50 Notable Landmarks",
+  "bbox": [
+    3.3895,
+    47.4168,
+    8.2003,
+    50.1613
+  ],
+  "camera": {
+    "center": [
+      5.7949,
+      48.7891
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "grand-est-verdun-cathedral",
+      "name": "Verdun Cathedral",
+      "built": 990,
+      "yearDisplay": "990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 49.159517,
+      "lng": 5.382336,
+      "condition": "Cathedral located in Meuse, in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Verdun_Cathedral",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Verdun Cathedral — Cathedral located in Meuse, in Grand Est, France."
+    },
+    {
+      "id": "grand-est-cathedral-of-our-lady-of-strasbourg",
+      "name": "Cathedral of Our Lady of Strasbourg",
+      "aliases": "Strasbourg Cathedral",
+      "built": 1015,
+      "yearDisplay": "1015",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 48.58189,
+      "lng": 7.751056,
+      "location": "Grand Est, Eastern France",
+      "condition": "Cathedral located in Bas-Rhin, in Grand Est, France",
+      "summary": "Cathedral of Our Lady of Strasbourg — Cathedral located in Bas-Rhin, in Grand Est, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Strasbourg_Cathedral",
+      "notability": 99
+    },
+    {
+      "id": "grand-est-ch-teau-du-haut-koenigsbourg",
+      "name": "Château du Haut-Koenigsbourg",
+      "built": 1114,
+      "yearDisplay": "1114",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 48.249444,
+      "lng": 7.344167,
+      "condition": "Castle in Alsace, Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_du_Haut-Koenigsbourg",
+      "notability": 67,
+      "themes": [
+        "historic"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Château du Haut-Koenigsbourg — Castle in Alsace, Grand Est, France."
+    },
+    {
+      "id": "grand-est-langres-cathedral",
+      "name": "Langres Cathedral",
+      "built": 1150,
+      "yearDisplay": "1150",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 47.864167,
+      "lng": 5.335278,
+      "condition": "Cathedral located in Haute-Marne, in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Langres_Cathedral",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Langres Cathedral — Cathedral located in Haute-Marne, in Grand Est, France."
+    },
+    {
+      "id": "grand-est-saint-thomas-church-strasbourg",
+      "name": "Saint Thomas Church, Strasbourg",
+      "built": 1196,
+      "yearDisplay": "1196",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 48.579722,
+      "lng": 7.745278,
+      "condition": "Church located in Bas-Rhin, in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Thomas'_Church,_Strasbourg",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "St Thomas' Church, Strasbourg",
+      "location": "Grand Est, Eastern France",
+      "summary": "Saint Thomas Church, Strasbourg — Church located in Bas-Rhin, in Grand Est, France."
+    },
+    {
+      "id": "grand-est-reims-cathedral",
+      "name": "Reims Cathedral",
+      "built": 1201,
+      "yearDisplay": "1201",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 49.253889,
+      "lng": 4.034167,
+      "location": "Grand Est, Eastern France",
+      "condition": "Roman Catholic cathedral of Reims in Grand Est, France",
+      "summary": "Reims Cathedral — Roman Catholic cathedral of Reims in Grand Est, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Reims_Cathedral",
+      "notability": 107
+    },
+    {
+      "id": "grand-est-troyes-cathedral",
+      "name": "Troyes Cathedral",
+      "built": 1208,
+      "yearDisplay": "1208",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 48.300278,
+      "lng": 4.081389,
+      "condition": "Cathedral located in Aube, in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Troyes_Cathedral",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Troyes Cathedral — Cathedral located in Aube, in Grand Est, France."
+    },
+    {
+      "id": "grand-est-toul-cathedral",
+      "name": "Toul Cathedral",
+      "built": 1210,
+      "yearDisplay": "1210",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 48.675278,
+      "lng": 5.894444,
+      "condition": "Cathedral located in Meurthe-et-Moselle, in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Toul_Cathedral",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Toul Cathedral — Cathedral located in Meurthe-et-Moselle, in Grand Est, France."
+    },
+    {
+      "id": "grand-est-germans-gate",
+      "name": "Germans' Gate",
+      "built": 1230,
+      "yearDisplay": "1230",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "medieval",
+      "lat": 49.117847,
+      "lng": 6.185597,
+      "condition": "City gate in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Germans'_Gate",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Germans' Gate — City gate in Grand Est, France."
+    },
+    {
+      "id": "grand-est-metz-cathedral",
+      "name": "Metz Cathedral",
+      "built": 1240,
+      "yearDisplay": "1240",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 49.120278,
+      "lng": 6.175556,
+      "condition": "Cathedral located in Moselle, in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Metz_Cathedral",
+      "notability": 65,
+      "themes": [
+        "historic"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Metz Cathedral — Cathedral located in Moselle, in Grand Est, France."
+    },
+    {
+      "id": "grand-est-basilica-of-st-urbain",
+      "name": "Basilica of St. Urbain",
+      "built": 1262,
+      "yearDisplay": "1262",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 48.298056,
+      "lng": 4.076667,
+      "condition": "Basilica located in Aube, in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilique_Saint-Urbain_de_Troyes",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Basilique Saint-Urbain de Troyes",
+      "location": "Grand Est, Eastern France",
+      "summary": "Basilica of St. Urbain — Basilica located in Aube, in Grand Est, France."
+    },
+    {
+      "id": "grand-est-ch-teau-de-sedan",
+      "name": "Château de Sedan",
+      "built": 1424,
+      "yearDisplay": "1424",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 49.701944,
+      "lng": 4.949444,
+      "condition": "Castle in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sedan_Castle",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Sedan Castle",
+      "location": "Grand Est, Eastern France",
+      "summary": "Château de Sedan — Castle in Grand Est, France."
+    },
+    {
+      "id": "grand-est-saint-nicolas-saint-nicolas-de-port",
+      "name": "Saint-Nicolas, Saint-Nicolas-de-Port",
+      "built": 1481,
+      "yearDisplay": "1481",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 48.631667,
+      "lng": 6.303889,
+      "condition": "Basilica located in Meurthe-et-Moselle, in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Nicolas,_Saint-Nicolas-de-Port",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Basilica of Saint-Nicolas, Saint-Nicolas-de-Port",
+      "location": "Grand Est, Eastern France",
+      "summary": "Saint-Nicolas, Saint-Nicolas-de-Port — Basilica located in Meurthe-et-Moselle, in Grand Est, France."
+    },
+    {
+      "id": "grand-est-nancy-cathedral",
+      "name": "Nancy Cathedral",
+      "built": 1703,
+      "yearDisplay": "1703",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 48.691389,
+      "lng": 6.186111,
+      "condition": "Cathedral located in Meurthe-et-Moselle, in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nancy_Cathedral",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Nancy Cathedral — Cathedral located in Meurthe-et-Moselle, in Grand Est, France."
+    },
+    {
+      "id": "grand-est-palais-rohan-strasbourg",
+      "name": "Palais Rohan, Strasbourg",
+      "built": 1742,
+      "yearDisplay": "1742",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 48.581,
+      "lng": 7.752,
+      "condition": "18th-century palace, home of MBAS, MADS, and MAS in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palais_Rohan,_Strasbourg",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Palais Rohan, Strasbourg — 18th-century palace, home of MBAS, MADS, and MAS in Grand Est, France."
+    },
+    {
+      "id": "grand-est-place-stanislas",
+      "name": "Place Stanislas",
+      "built": 1755,
+      "yearDisplay": "1755",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 48.693611,
+      "lng": 6.183333,
+      "location": "Grand Est, Eastern France",
+      "condition": "Square in Nancy, Grand Est, France",
+      "summary": "Place Stanislas — Square in Nancy, Grand Est, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Place_Stanislas",
+      "notability": 70
+    },
+    {
+      "id": "grand-est-museum-of-fine-arts-of-nancy",
+      "name": "Museum of Fine Arts of Nancy",
+      "built": 1793,
+      "yearDisplay": "1793",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 48.69346,
+      "lng": 6.18234,
+      "condition": "Museum in Nancy, Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_of_Fine_Arts_of_Nancy",
+      "notability": 47,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Museum of Fine Arts of Nancy — Museum in Nancy, Grand Est, France."
+    },
+    {
+      "id": "grand-est-unterlinden-museum",
+      "name": "Unterlinden Museum",
+      "built": 1847,
+      "yearDisplay": "1847",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 48.079841,
+      "lng": 7.355535,
+      "condition": "Art and history museum in Colmar, Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Unterlinden_Museum",
+      "notability": 47,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Unterlinden Museum — Art and history museum in Colmar, Grand Est, France."
+    },
+    {
+      "id": "grand-est-basilica-of-saint-pierre-aux-nonnains",
+      "name": "Basilica of Saint-Pierre-aux-Nonnains",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 49.115035,
+      "lng": 6.169446,
+      "condition": "Church located in Moselle, in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Pierre-aux-Nonnains",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Basilica of Saint-Pierre-aux-Nonnains — Church located in Moselle, in Grand Est, France."
+    },
+    {
+      "id": "grand-est-basilica-of-saint-remi",
+      "name": "Basilica of Saint-Remi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 49.243056,
+      "lng": 4.041944,
+      "condition": "Basilica located in Marne, in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Remi",
+      "notability": 62,
+      "themes": [
+        "historic"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Basilica of Saint-Remi — Basilica located in Marne, in Grand Est, France."
+    },
+    {
+      "id": "grand-est-bayonet-trench",
+      "name": "Bayonet Trench",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 49.2139,
+      "lng": 5.42528,
+      "condition": "UNESCO World Heritage Site · French WWI memorial in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bayonet_Trench",
+      "notability": 63,
+      "themes": [
+        "historic"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Bayonet Trench — UNESCO World Heritage Site · French WWI memorial in Grand Est, France."
+    },
+    {
+      "id": "grand-est-champagne-hillsides-houses-and-cellars",
+      "name": "Champagne hillsides, houses and cellars",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 49.0775,
+      "lng": 3.94611,
+      "condition": "World Heritage site in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Champagne_hillsides,_houses_and_cellars",
+      "notability": 61,
+      "themes": [
+        "historic"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Champagne hillsides, houses and cellars — World Heritage site in Grand Est, France."
+    },
+    {
+      "id": "grand-est-ch-teau-de-lun-ville",
+      "name": "Château de Lunéville",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 48.594722,
+      "lng": 6.4925,
+      "condition": "Castle in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Lunéville",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Château de Lunéville — Castle in Grand Est, France."
+    },
+    {
+      "id": "grand-est-fort-douaumont",
+      "name": "Fort Douaumont",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 49.216667,
+      "lng": 5.438889,
+      "location": "Grand Est, Eastern France",
+      "condition": "UNESCO World Heritage Site · Fort protecting the city of Verdun, Grand Est, France",
+      "summary": "Fort Douaumont — UNESCO World Heritage Site · Fort protecting the city of Verdun, Grand Est, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Douaumont",
+      "notability": 78
+    },
+    {
+      "id": "grand-est-fort-vaux",
+      "name": "Fort Vaux",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 49.199939,
+      "lng": 5.469975,
+      "condition": "Fort located in Vaux-Devant-Damloup, Meuse, Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Vaux",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Fort Vaux — Fort located in Vaux-Devant-Damloup, Meuse, Grand Est, France."
+    },
+    {
+      "id": "grand-est-kammerzell-house",
+      "name": "Kammerzell House",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 48.581944,
+      "lng": 7.749722,
+      "condition": "Medieval building in Strasbourg, Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kammerzell_House",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Kammerzell House — Medieval building in Strasbourg, Grand Est, France."
+    },
+    {
+      "id": "grand-est-natzweiler-struthof-concentration-camp",
+      "name": "Natzweiler-Struthof concentration camp",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 48.455,
+      "lng": 7.2546,
+      "location": "Grand Est, Eastern France",
+      "condition": "Nazi concentration camp in the Alsace region, France (1941-1944)",
+      "summary": "Natzweiler-Struthof concentration camp — Nazi concentration camp in the Alsace region, France (1941-1944).",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Natzweiler-Struthof_concentration_camp",
+      "notability": 74
+    },
+    {
+      "id": "grand-est-neuf-brisach",
+      "name": "Neuf-Brisach",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 48.018056,
+      "lng": 7.528333,
+      "location": "Grand Est, Eastern France",
+      "condition": "Commune in Haut-Rhin, Grand Est, France",
+      "summary": "Neuf-Brisach — Commune in Haut-Rhin, Grand Est, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Neuf-Brisach",
+      "notability": 94
+    },
+    {
+      "id": "grand-est-palace-of-tau",
+      "name": "Palace of Tau",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 49.253056,
+      "lng": 4.034444,
+      "condition": "Palace in Reims, Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Tau",
+      "notability": 66,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Palace of Tau — Palace in Reims, Grand Est, France."
+    },
+    {
+      "id": "grand-est-palais-du-rhin",
+      "name": "Palais du Rhin",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 48.587778,
+      "lng": 7.7525,
+      "condition": "Palace in Strasbourg, Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palais_du_Rhin",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Palais du Rhin — Palace in Strasbourg, Grand Est, France."
+    },
+    {
+      "id": "grand-est-porte-de-mars",
+      "name": "Porte de Mars",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 49.260611,
+      "lng": 4.029944,
+      "condition": "Ancient Roman triumphal arch in Reims, Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Porte_de_Mars",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Porte de Mars — Ancient Roman triumphal arch in Reims, Grand Est, France."
+    },
+    {
+      "id": "grand-est-reims-gueux",
+      "name": "Reims-Gueux",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 49.254167,
+      "lng": 3.930833,
+      "condition": "Race track in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Reims-Gueux",
+      "notability": 66,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Reims-Gueux — Race track in Grand Est, France."
+    },
+    {
+      "id": "grand-est-st-mihiel-american-cemetery",
+      "name": "St. Mihiel American Cemetery",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 48.956983,
+      "lng": 5.853067,
+      "condition": "UNESCO World Heritage Site · United States World War I cemetery in Meurthe-et-Moselle, Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Mihiel_American_Cemetery_and_Memorial",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "St. Mihiel American Cemetery and Memorial",
+      "location": "Grand Est, Eastern France",
+      "summary": "St. Mihiel American Cemetery — UNESCO World Heritage Site · United States World War I cemetery in Meurthe-et-Moselle, Grand Est, France."
+    },
+    {
+      "id": "grand-est-st-paul-s-church-strasbourg",
+      "name": "St. Paul's Church, Strasbourg",
+      "built": 1897,
+      "yearDisplay": "1897",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 48.586389,
+      "lng": 7.759722,
+      "condition": "Church located in Bas-Rhin, in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Paul's_Church,_Strasbourg",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "St. Paul's Church, Strasbourg — Church located in Bas-Rhin, in Grand Est, France."
+    },
+    {
+      "id": "grand-est-stade-de-la-meinau",
+      "name": "Stade de la Meinau",
+      "built": 1914,
+      "yearDisplay": "1914",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 48.55942,
+      "lng": 7.75738,
+      "condition": "Football stadium in Strasbourg, Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_de_la_Meinau",
+      "notability": 62,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Stade de la Meinau — Football stadium in Strasbourg, Grand Est, France."
+    },
+    {
+      "id": "grand-est-meuse-argonne-american-cemetery",
+      "name": "Meuse-Argonne American Cemetery",
+      "built": 1918,
+      "yearDisplay": "1918",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 49.334167,
+      "lng": 5.093333,
+      "condition": "UNESCO World Heritage Site · United States World War I cemetery in Meuse, Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Meuse-Argonne_American_Cemetery",
+      "notability": 61,
+      "themes": [
+        "historic"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Meuse-Argonne American Cemetery — UNESCO World Heritage Site · United States World War I cemetery in Meuse, Grand Est, France."
+    },
+    {
+      "id": "grand-est-douaumont-ossuary",
+      "name": "Douaumont Ossuary",
+      "built": 1920,
+      "yearDisplay": "1920",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 49.20826,
+      "lng": 5.423671,
+      "location": "Grand Est, Eastern France",
+      "condition": "UNESCO World Heritage Site · Ossuary located in Meuse, in Grand Est, France",
+      "summary": "Douaumont Ossuary — UNESCO World Heritage Site · Ossuary located in Meuse, in Grand Est, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Douaumont_Ossuary",
+      "notability": 77
+    },
+    {
+      "id": "grand-est-stade-marcel-picot",
+      "name": "Stade Marcel Picot",
+      "built": 1921,
+      "yearDisplay": "1921",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 48.696,
+      "lng": 6.21222,
+      "condition": "Stadium in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Marcel_Picot",
+      "notability": 47,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Stade Marcel Picot — Stadium in Grand Est, France."
+    },
+    {
+      "id": "grand-est-stade-saint-symphorien",
+      "name": "Stade Saint-Symphorien",
+      "built": 1923,
+      "yearDisplay": "1923",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 49.109945,
+      "lng": 6.159532,
+      "condition": "Stadium in Longeville-lès-Metz, Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Saint-Symphorien",
+      "notability": 53,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Stade Saint-Symphorien — Stadium in Longeville-lès-Metz, Grand Est, France."
+    },
+    {
+      "id": "grand-est-stade-de-l-aube",
+      "name": "Stade de l'Aube",
+      "built": 1924,
+      "yearDisplay": "1924",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 48.30616,
+      "lng": 4.0982,
+      "condition": "Multi-use stadium in Troyes, Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_de_l'Aube",
+      "notability": 52,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Stade de l'Aube — Multi-use stadium in Troyes, Grand Est, France."
+    },
+    {
+      "id": "grand-est-ballon-d-alsace",
+      "name": "Ballon d'Alsace",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 47.822222,
+      "lng": 6.845278,
+      "condition": "Mountain in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ballon_d'Alsace",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Ballon d'Alsace — Mountain in Grand Est, France."
+    },
+    {
+      "id": "grand-est-grand-ballon",
+      "name": "Grand Ballon",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 47.900833,
+      "lng": 7.098056,
+      "condition": "Highest mountain of the Vosges Mountains in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Ballon",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Grand Ballon — Highest mountain of the Vosges Mountains in Grand Est, France."
+    },
+    {
+      "id": "grand-est-mont-donon",
+      "name": "Mont Donon",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 48.513333,
+      "lng": 7.165,
+      "condition": "Mountain in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mont_Donon",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Mont Donon — Mountain in Grand Est, France."
+    },
+    {
+      "id": "grand-est-mont-sainte-odile",
+      "name": "Mont Sainte-Odile",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 48.437458,
+      "lng": 7.404491,
+      "condition": "Mountain in Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mont_Sainte-Odile",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Mont Sainte-Odile — Mountain in Grand Est, France."
+    },
+    {
+      "id": "grand-est-palace-of-europe",
+      "name": "Palace of Europe",
+      "built": 1970,
+      "yearDisplay": "1970",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 48.595,
+      "lng": 7.771944,
+      "condition": "Parliament building in Strasbourg, Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Europe",
+      "notability": 49,
+      "themes": [],
+      "location": "Grand Est, Eastern France",
+      "summary": "Palace of Europe — Parliament building in Strasbourg, Grand Est, France."
+    },
+    {
+      "id": "grand-est-cit-du-train",
+      "name": "Cité du train",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 47.750556,
+      "lng": 7.293889,
+      "condition": "National railway museum of France, in Mulhouse",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cité_du_Train",
+      "notability": 45,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Cité du train — National railway museum of France, in Mulhouse."
+    },
+    {
+      "id": "grand-est-seat-of-the-european-parliament-in-strasbourg",
+      "name": "Seat of the European Parliament in Strasbourg",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 48.5974,
+      "lng": 7.76958,
+      "condition": "Parliament's buildings in Strasbourg, Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Seat_of_the_European_Parliament_in_Strasbourg",
+      "notability": 45,
+      "themes": [],
+      "location": "Grand Est, Eastern France",
+      "summary": "Seat of the European Parliament in Strasbourg — Parliament's buildings in Strasbourg, Grand Est, France."
+    },
+    {
+      "id": "grand-est-three-countries-bridge",
+      "name": "Three Countries Bridge",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 47.591667,
+      "lng": 7.590278,
+      "condition": "Bridge in France, Switzerland, and Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Three_Countries_Bridge",
+      "notability": 48,
+      "themes": [],
+      "location": "Grand Est, Eastern France",
+      "summary": "Three Countries Bridge — Bridge in France, Switzerland, and Germany."
+    },
+    {
+      "id": "grand-est-stade-auguste-delaune",
+      "name": "Stade Auguste Delaune",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 49.24716,
+      "lng": 4.02478,
+      "condition": "Stadium in Reims, Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Auguste-Delaune",
+      "notability": 54,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Stade Auguste Delaune — Stadium in Reims, Grand Est, France."
+    },
+    {
+      "id": "grand-est-centre-pompidou-metz",
+      "name": "Centre Pompidou-Metz",
+      "built": 2010,
+      "yearDisplay": "2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 49.108056,
+      "lng": 6.18,
+      "condition": "Museum in Metz, Grand Est, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Centre_Pompidou-Metz",
+      "notability": 47,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Grand Est, Eastern France",
+      "summary": "Centre Pompidou-Metz — Museum in Metz, Grand Est, France."
+    }
+  ]
+}

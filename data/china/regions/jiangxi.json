@@ -1,0 +1,327 @@
+{
+  "slug": "jiangxi",
+  "name": "Jiangxi",
+  "nation": "East China",
+  "tagline": "East China · 15 Notable Landmarks",
+  "bbox": [
+    113.5585,
+    24.4996,
+    118.4763,
+    30.0565
+  ],
+  "camera": {
+    "center": [
+      116.0174,
+      27.2781
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "jiangxi-donglin-temple",
+      "name": "Donglin Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 29.6011,
+      "lng": 115.9441,
+      "condition": "Temple in Jiujiang, Jiangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Donglin_Temple_(Jiujiang)",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Jiangxi, East China",
+      "summary": "Donglin Temple — Temple in Jiujiang, Jiangxi, China."
+    },
+    {
+      "id": "jiangxi-jizhou-ware",
+      "name": "Jizhou ware",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 27.02898,
+      "lng": 115.01491,
+      "condition": "Pottery from Jiangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jizhou_ware",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Jiangxi, East China",
+      "summary": "Jizhou ware — Pottery from Jiangxi, China."
+    },
+    {
+      "id": "jiangxi-white-deer-grotto-academy",
+      "name": "White Deer Grotto Academy",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 29.51961,
+      "lng": 116.03719,
+      "condition": "School building in Jiangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/White_Deer_Grotto_Academy",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Jiangxi, East China",
+      "summary": "White Deer Grotto Academy — School building in Jiangxi, China."
+    },
+    {
+      "id": "jiangxi-wucheng-culture",
+      "name": "Wucheng culture",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 29.18,
+      "lng": 116.01,
+      "condition": "Bronze Age Chinese culture in Jiangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wucheng_culture",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Jiangxi, East China",
+      "summary": "Wucheng culture — Bronze Age Chinese culture in Jiangxi, China."
+    },
+    {
+      "id": "jiangxi-xianren-cave",
+      "name": "Xianren Cave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 28.736079,
+      "lng": 117.173222,
+      "condition": "Cave and archaeological site in Jiangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xianren_Cave",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Jiangxi, East China",
+      "summary": "Xianren Cave — Cave and archaeological site in Jiangxi, China."
+    },
+    {
+      "id": "jiangxi-jinggang-mountains",
+      "name": "Jinggang Mountains",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 26.603611,
+      "lng": 114.195833,
+      "condition": "Mountain range in Jinggangshan, Ji'an, Jiangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jinggang_Mountains",
+      "notability": 58,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Jiangxi, East China",
+      "summary": "Jinggang Mountains — Mountain range in Jinggangshan, Ji'an, Jiangxi, China."
+    },
+    {
+      "id": "jiangxi-lushan-quaternary-glaciation-national-geopark",
+      "name": "Lushan Quaternary Glaciation National Geopark",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 29.566667,
+      "lng": 115.966667,
+      "condition": "UNESCO World Heritage Site · Park in Jiangxi Province, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lushan_Geopark",
+      "notability": 60,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lushan Geopark",
+      "location": "Jiangxi, East China",
+      "summary": "Lushan Quaternary Glaciation National Geopark — UNESCO World Heritage Site · Park in Jiangxi Province, China."
+    },
+    {
+      "id": "jiangxi-mount-huanggang",
+      "name": "Mount Huanggang",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 27.8606,
+      "lng": 117.784,
+      "condition": "Mountain in Jiangxi, People's Republic of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Huanggang",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Jiangxi, East China",
+      "summary": "Mount Huanggang — Mountain in Jiangxi, People's Republic of China."
+    },
+    {
+      "id": "jiangxi-mount-longhu",
+      "name": "Mount Longhu",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 28.113611,
+      "lng": 116.958333,
+      "condition": "Mountain in Jiangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Longhu",
+      "notability": 46,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "location": "Jiangxi, East China",
+      "summary": "Mount Longhu — Mountain in Jiangxi, China."
+    },
+    {
+      "id": "jiangxi-mount-lu",
+      "name": "Mount Lu",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 29.5725,
+      "lng": 115.973333,
+      "location": "Jiangxi, East China",
+      "condition": "Mountain in central China",
+      "summary": "Mount Lu — Mountain in central China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Lu",
+      "notability": 80
+    },
+    {
+      "id": "jiangxi-pavilion-of-prince-teng",
+      "name": "Pavilion of Prince Teng",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 28.684042,
+      "lng": 115.87565,
+      "condition": "Building in Jiangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pavilion_of_Prince_Teng",
+      "notability": 47,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Jiangxi, East China",
+      "summary": "Pavilion of Prince Teng — Building in Jiangxi, China."
+    },
+    {
+      "id": "jiangxi-poyang-lake",
+      "name": "Poyang Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 29.066667,
+      "lng": 116.383333,
+      "location": "Jiangxi, East China",
+      "condition": "Freshwater lake in Jiangxi, China",
+      "summary": "Poyang Lake — Freshwater lake in Jiangxi, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Poyang_Lake",
+      "notability": 102
+    },
+    {
+      "id": "jiangxi-wugong-mountains",
+      "name": "Wugong Mountains",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 27.455278,
+      "lng": 114.173333,
+      "condition": "Mountain range in Jiangxi, People's Republic of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wugong_Mountains",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Jiangxi, East China",
+      "summary": "Wugong Mountains — Mountain range in Jiangxi, People's Republic of China."
+    },
+    {
+      "id": "jiangxi-zhelin-reservoir",
+      "name": "Zhelin Reservoir",
+      "built": 1975,
+      "yearDisplay": "1975",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 29.29,
+      "lng": 115.34,
+      "condition": "Lake in Jiangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zhelin_Reservoir",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Jiangxi, East China",
+      "summary": "Zhelin Reservoir — Lake in Jiangxi, China."
+    },
+    {
+      "id": "jiangxi-mount-sanqing",
+      "name": "Mount Sanqing",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 28.951944,
+      "lng": 118.051944,
+      "location": "Jiangxi, East China",
+      "condition": "UNESCO World Heritage Site · Mountain range in Jiangxi, China",
+      "summary": "Mount Sanqing — UNESCO World Heritage Site · Mountain range in Jiangxi, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Sanqing",
+      "notability": 100
+    }
+  ]
+}

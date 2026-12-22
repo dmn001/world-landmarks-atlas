@@ -1,0 +1,43 @@
+{
+  "slug": "hakkari",
+  "name": "Hakkâri",
+  "nation": "Eastern Anatolia",
+  "tagline": "Eastern Anatolia · 1 Notable Landmarks",
+  "bbox": [
+    43.3597,
+    36.9692,
+    44.8016,
+    37.913
+  ],
+  "camera": {
+    "center": [
+      44.0806,
+      37.4411
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "hakkari-mount-cilo",
+      "name": "Mount Cilo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.48573,
+      "lng": 44.00416,
+      "condition": "Mountain in Hakkâri, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Cilo",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hakkâri, Eastern Anatolia",
+      "summary": "Mount Cilo — Mountain in Hakkâri, Turkey."
+    }
+  ]
+}

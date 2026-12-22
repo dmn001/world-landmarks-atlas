@@ -1,0 +1,143 @@
+{
+  "slug": "qom",
+  "name": "Qom",
+  "nation": "Northern Iran",
+  "tagline": "Northern Iran · 6 Notable Landmarks",
+  "bbox": [
+    50.06,
+    34.1058,
+    51.8959,
+    35.2184
+  ],
+  "camera": {
+    "center": [
+      50.9779,
+      34.6621
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "qom-azam-mosque-of-qom",
+      "name": "Azam Mosque of Qom",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 34.641944,
+      "lng": 50.878056,
+      "condition": "Mosque in Qom, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Azam_Mosque_of_Qom",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Qom, Northern Iran",
+      "summary": "Azam Mosque of Qom — Mosque in Qom, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "qom-fatima-masumeh-shrine",
+      "name": "Fatima Masumeh Shrine",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 34.6417,
+      "lng": 50.879,
+      "location": "Qom, Northern Iran",
+      "condition": "Imamzadeh in Qom, Iranian national heritage site",
+      "summary": "Fatima Masumeh Shrine — Imamzadeh in Qom, Iranian national heritage site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fatima_Masumeh_Shrine",
+      "notability": 61
+    },
+    {
+      "id": "qom-jameh-mosque-of-qom",
+      "name": "Jameh Mosque of Qom",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 34.643028,
+      "lng": 50.894528,
+      "condition": "Mosque in Qom, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jameh_Mosque_of_Qom",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Qom, Northern Iran",
+      "summary": "Jameh Mosque of Qom — Mosque in Qom, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "qom-jamkaran-mosque",
+      "name": "Jamkaran Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 34.583889,
+      "lng": 50.914722,
+      "location": "Qom, Northern Iran",
+      "condition": "Mosque in Qom County, Iran",
+      "summary": "Jamkaran Mosque — Mosque in Qom County, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jamkaran_Mosque",
+      "notability": 56
+    },
+    {
+      "id": "qom-kobar-dam",
+      "name": "Kobar Dam",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 34.47,
+      "lng": 51.012778,
+      "condition": "Dam in Qom, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kebar_Dam",
+      "notability": 32,
+      "themes": [],
+      "aliases": "Kebar Dam",
+      "location": "Qom, Northern Iran",
+      "summary": "Kobar Dam — Dam in Qom, Iran."
+    },
+    {
+      "id": "qom-persian-caravanserai",
+      "name": "Persian Caravanserai",
+      "aliases": "The Persian Caravanserai",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 35.058353,
+      "lng": 51.420136,
+      "location": "Qom, Northern Iran",
+      "condition": "UNESCO World Heritage Site in Qom, Iran",
+      "summary": "Persian Caravanserai — UNESCO World Heritage Site in Qom, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Persian_Caravanserai",
+      "notability": 66
+    }
+  ]
+}

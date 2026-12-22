@@ -1,0 +1,968 @@
+{
+  "slug": "izmir",
+  "name": "Izmir",
+  "nation": "Aegean",
+  "tagline": "Aegean · 47 Notable Landmarks",
+  "bbox": [
+    26.2331,
+    37.8881,
+    28.5623,
+    39.4645
+  ],
+  "camera": {
+    "center": [
+      27.3977,
+      38.6763
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "izmir-karabel-relief",
+      "name": "Karabel relief",
+      "built": -1300,
+      "yearDisplay": "1300 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 38.370556,
+      "lng": 27.455972,
+      "condition": "Bronze Age rock relief near modern Izmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karabel_relief",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Karabel relief — Bronze Age rock relief near modern Izmir, Turkey."
+    },
+    {
+      "id": "izmir-colophon",
+      "name": "Colophon",
+      "built": -1100,
+      "yearDisplay": "1100 BC",
+      "ruinedYear": -302,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 38.115556,
+      "lng": 27.142222,
+      "condition": "Ancient city of Ionia, in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Colophon_(city)",
+      "notability": 59,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Colophon — Ancient city of Ionia, in modern-day Turkey."
+    },
+    {
+      "id": "izmir-ephesus",
+      "name": "Ephesus",
+      "built": -1000,
+      "yearDisplay": "1000 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.94058,
+      "lng": 27.33939,
+      "location": "Izmir, Aegean",
+      "condition": "Ancient Greek city in Anatolia, Izmir",
+      "summary": "Ephesus — Ancient Greek city in Anatolia, Izmir.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ephesus",
+      "notability": 147
+    },
+    {
+      "id": "izmir-pergamon",
+      "name": "Pergamon",
+      "built": -800,
+      "yearDisplay": "800 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 39.12947,
+      "lng": 27.18412,
+      "location": "Izmir, Aegean",
+      "condition": "Ancient city of Ionia in modern-day Turkey and UNESCO World Heritage Site",
+      "summary": "Pergamon — Ancient city of Ionia in modern-day Turkey and UNESCO World Heritage Site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pergamon",
+      "notability": 118
+    },
+    {
+      "id": "izmir-temple-of-ephesian-artemis",
+      "name": "Temple of Ephesian Artemis",
+      "aliases": "Temple of Artemis",
+      "built": -323,
+      "yearDisplay": "323 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.949722,
+      "lng": 27.363889,
+      "location": "Izmir, Aegean",
+      "condition": "Temple in Ephesus, one of the Seven Wonders of the Ancient World in Izmir",
+      "summary": "Temple of Ephesian Artemis — Temple in Ephesus, one of the Seven Wonders of the Ancient World in Izmir.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Artemis",
+      "notability": 143
+    },
+    {
+      "id": "izmir-library-of-pergamum",
+      "name": "Library of Pergamum",
+      "built": -200,
+      "yearDisplay": "200 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "ancient",
+      "lat": 39.1325,
+      "lng": 27.1842,
+      "condition": "Ancient Greek library in Pergamon, Anatolia, c. 300 BC-100 AD in Izmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Library_of_Pergamum",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Library of Pergamum — Ancient Greek library in Pergamon, Anatolia, c. 300 BC-100 AD in Izmir, Turkey."
+    },
+    {
+      "id": "izmir-house-of-the-virgin-mary",
+      "name": "House of the Virgin Mary",
+      "built": 100,
+      "yearDisplay": "100",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.911528,
+      "lng": 27.333972,
+      "location": "Izmir, Aegean",
+      "condition": "Catholic and Muslim shrine located on Mt. Koressos, Izmir",
+      "summary": "House of the Virgin Mary — Catholic and Muslim shrine located on Mt. Koressos, Izmir.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/House_of_the_Virgin_Mary",
+      "notability": 79
+    },
+    {
+      "id": "izmir-church-of-mary",
+      "name": "Church of Mary",
+      "built": 401,
+      "yearDisplay": "401",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 37.944939,
+      "lng": 27.339203,
+      "condition": "Very large church complex and adjoining buildings in Ephesus, Izmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Mary",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Church of Mary — Very large church complex and adjoining buildings in Ephesus, Izmir, Turkey."
+    },
+    {
+      "id": "izmir-basilica-of-st-john",
+      "name": "Basilica of St. John",
+      "built": 501,
+      "yearDisplay": "501",
+      "ruinedYear": 1402,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 37.9525,
+      "lng": 27.367778,
+      "condition": "Church building located on the Ayasoluk by Ephesus in Izmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Saint_John_the_Theologian",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Basilica of Saint John the Theologian",
+      "location": "Izmir, Aegean",
+      "summary": "Basilica of St. John — Church building located on the Ayasoluk by Ephesus in Izmir, Turkey."
+    },
+    {
+      "id": "izmir-i-sa-bey-mosque",
+      "name": "İsa Bey Mosque",
+      "built": 1374,
+      "yearDisplay": "1374",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 37.952222,
+      "lng": 27.365833,
+      "condition": "Mosque in İzmir, western Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/İsa_Bey_Mosque",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "İsa Bey Mosque — Mosque in İzmir, western Turkey."
+    },
+    {
+      "id": "izmir-hisar-mosque",
+      "name": "Hisar Mosque",
+      "built": 1597,
+      "yearDisplay": "1597",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 38.421472,
+      "lng": 27.133583,
+      "condition": "Mosque in İzmir, western Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hisar_Mosque",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Hisar Mosque — Mosque in İzmir, western Turkey."
+    },
+    {
+      "id": "izmir-saint-polycarp-church",
+      "name": "Saint Polycarp Church",
+      "built": 1625,
+      "yearDisplay": "1625",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 38.425611,
+      "lng": 27.135694,
+      "condition": "Church building in İzmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Polycarp_Church",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Saint Polycarp Church — Church building in İzmir, Turkey."
+    },
+    {
+      "id": "izmir-agora-of-smyrna",
+      "name": "Agora of Smyrna",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.418889,
+      "lng": 27.137778,
+      "condition": "Square in the classical-era city of Smyrna in Izmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Agora_of_Smyrna",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Agora of Smyrna — Square in the classical-era city of Smyrna in Izmir, Turkey."
+    },
+    {
+      "id": "izmir-aigai",
+      "name": "Aigai",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.831111,
+      "lng": 27.188611,
+      "condition": "Ancient city of Aeolis in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aigai_(Aeolis)",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Aigai — Ancient city of Aeolis in modern-day Turkey."
+    },
+    {
+      "id": "izmir-allianoi",
+      "name": "Allianoi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.234846,
+      "lng": 27.305574,
+      "condition": "Ancient Roman settlement in modern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Allianoi",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Allianoi — Ancient Roman settlement in modern Turkey."
+    },
+    {
+      "id": "izmir-asclepieion-of-pergamon",
+      "name": "Asclepieion of Pergamon",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.118857,
+      "lng": 27.165475,
+      "condition": "Temple complex with a Greek theatre in Pergamon, Izmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Asclepieion_of_Pergamon",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Asclepieion of Pergamon — Temple complex with a Greek theatre in Pergamon, Izmir, Turkey."
+    },
+    {
+      "id": "izmir-atarneus",
+      "name": "Atarneus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.091358,
+      "lng": 26.92131,
+      "condition": "Ancient city of Ionia, in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Atarneus",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Atarneus — Ancient city of Ionia, in modern-day Turkey."
+    },
+    {
+      "id": "izmir-ayasuluk-hill",
+      "name": "Ayasuluk Hill",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.9555,
+      "lng": 27.368111,
+      "condition": "Ancient mound and part of Ephesus UNESCO World Heritage Site in Izmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ayasuluk_Hill",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Ayasuluk Hill — Ancient mound and part of Ephesus UNESCO World Heritage Site in Izmir, Turkey."
+    },
+    {
+      "id": "izmir-claros",
+      "name": "Claros",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.005,
+      "lng": 27.193056,
+      "condition": "Ancient Greek sanctuary on Ionian coast in Izmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Claros",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Claros — Ancient Greek sanctuary on Ionian coast in Izmir, Turkey."
+    },
+    {
+      "id": "izmir-cyme",
+      "name": "Cyme",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.759167,
+      "lng": 26.936389,
+      "condition": "Ancient city of Ionia, in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cyme_(Aeolis)",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Cyme — Ancient city of Ionia, in modern-day Turkey."
+    },
+    {
+      "id": "izmir-elaea",
+      "name": "Elaea",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.9425,
+      "lng": 27.044167,
+      "condition": "Ancient city of Aeolis in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elaea_(Aeolis)",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Elaea — Ancient city of Aeolis in modern-day Turkey."
+    },
+    {
+      "id": "izmir-erythrae",
+      "name": "Erythrae",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.382709,
+      "lng": 26.480827,
+      "condition": "Ruined city of the Ionian League in present day Izmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Erythrae",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Erythrae — Ruined city of the Ionian League in present day Izmir, Turkey."
+    },
+    {
+      "id": "izmir-klazomenai",
+      "name": "Klazomenai",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.358167,
+      "lng": 26.767583,
+      "condition": "Ancient city of Ionia, in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Klazomenai",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Klazomenai — Ancient city of Ionia, in modern-day Turkey."
+    },
+    {
+      "id": "izmir-lebedus",
+      "name": "Lebedus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.073611,
+      "lng": 26.967222,
+      "condition": "Ancient city of Ionia, in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lebedus",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Lebedus — Ancient city of Ionia, in modern-day Turkey."
+    },
+    {
+      "id": "izmir-library-of-celsus",
+      "name": "Library of Celsus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 37.939139,
+      "lng": 27.34075,
+      "location": "Izmir, Aegean",
+      "condition": "Library constructed over the burial of the Roman senator Ti. Iulius Celsus Polemaeanus in Ephesus, Izmir",
+      "summary": "Library of Celsus — Library constructed over the burial of the Roman senator Ti. Iulius Celsus Polemaeanus in Ephesus, Izmir.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Library_of_Celsus",
+      "notability": 78
+    },
+    {
+      "id": "izmir-metropolis",
+      "name": "Metropolis",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.125,
+      "lng": 27.3225,
+      "condition": "Classical city in western Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Metropolis_(Anatolia)",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Metropolis — Classical city in western Turkey."
+    },
+    {
+      "id": "izmir-myrina",
+      "name": "Myrina",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.845278,
+      "lng": 26.984444,
+      "condition": "Ancient city of Aeolis, in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Myrina_(Aeolis)",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Myrina — Ancient city of Aeolis, in modern-day Turkey."
+    },
+    {
+      "id": "izmir-notion",
+      "name": "Notion",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.992778,
+      "lng": 27.1975,
+      "condition": "Ancient city of Ionia, in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Notion_(ancient_city)",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Notion — Ancient city of Ionia, in modern-day Turkey."
+    },
+    {
+      "id": "izmir-phocaea",
+      "name": "Phocaea",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 38.6675,
+      "lng": 26.758056,
+      "location": "Izmir, Aegean",
+      "condition": "Ancient city of Ionia, in modern-day Turkey",
+      "summary": "Phocaea — Ancient city of Ionia, in modern-day Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Phocaea",
+      "notability": 66
+    },
+    {
+      "id": "izmir-pitane",
+      "name": "Pitane",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.933333,
+      "lng": 26.933333,
+      "condition": "Ancient city of Aeolis in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pitane_(Aeolis)",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Pitane — Ancient city of Aeolis in modern-day Turkey."
+    },
+    {
+      "id": "izmir-smyrna",
+      "name": "Smyrna",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 38.418611,
+      "lng": 27.142836,
+      "location": "Izmir, Aegean",
+      "condition": "Ancient Greek city, located in present day İzmir, Turkey",
+      "summary": "Smyrna — Ancient Greek city, located in present day İzmir, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Smyrna",
+      "notability": 72
+    },
+    {
+      "id": "izmir-teos",
+      "name": "Teos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.177222,
+      "lng": 26.785,
+      "condition": "Maritime city of Ionia in Izmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teos",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Teos — Maritime city of Ionia in Izmir, Turkey."
+    },
+    {
+      "id": "izmir-uss-tang",
+      "name": "USS Tang",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 38.4124,
+      "lng": 27.03485,
+      "condition": "1951 Tang-class submarine in Izmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Tang_(SS-563)",
+      "notability": 39,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "USS Tang — 1951 Tang-class submarine in Izmir, Turkey."
+    },
+    {
+      "id": "izmir-st-john-s-cathedral",
+      "name": "St. John's Cathedral",
+      "built": 1862,
+      "yearDisplay": "1862",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 38.428667,
+      "lng": 27.139667,
+      "condition": "Cathedral in İzmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._John's_Cathedral_(İzmir)",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "St. John's Cathedral — Cathedral in İzmir, Turkey."
+    },
+    {
+      "id": "izmir-i-zmir-clock-tower",
+      "name": "İzmir Clock Tower",
+      "built": 1901,
+      "yearDisplay": "1901",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 38.418861,
+      "lng": 27.128667,
+      "condition": "Clock tower in İzmir, western Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/İzmir_Clock_Tower",
+      "notability": 46,
+      "themes": [],
+      "location": "Izmir, Aegean",
+      "summary": "İzmir Clock Tower — Clock tower in İzmir, western Turkey."
+    },
+    {
+      "id": "izmir-asans-r",
+      "name": "Asansör",
+      "built": 1907,
+      "yearDisplay": "1907",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 38.408798,
+      "lng": 27.117489,
+      "condition": "Elevator in İzmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Asansör",
+      "notability": 39,
+      "themes": [],
+      "location": "Izmir, Aegean",
+      "summary": "Asansör — Elevator in İzmir, Turkey."
+    },
+    {
+      "id": "izmir-i-zmir-archaeological-museum",
+      "name": "İzmir Archaeological Museum",
+      "built": 1924,
+      "yearDisplay": "1924",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 38.413889,
+      "lng": 27.128056,
+      "condition": "Museum in İzmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/İzmir_Archaeological_Museum",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "İzmir Archaeological Museum — Museum in İzmir, Turkey."
+    },
+    {
+      "id": "izmir-alsancak-mustafa-denizli-stadium",
+      "name": "Alsancak Mustafa Denizli Stadium",
+      "built": 1929,
+      "yearDisplay": "1929",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 38.4373,
+      "lng": 27.1508,
+      "condition": "Football stadium in İzmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alsancak_Mustafa_Denizli_Stadium",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Alsancak Mustafa Denizli Stadium — Football stadium in İzmir, Turkey."
+    },
+    {
+      "id": "izmir-k-lt-rpark",
+      "name": "Kültürpark",
+      "built": 1936,
+      "yearDisplay": "1936",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 38.427778,
+      "lng": 27.144722,
+      "condition": "Public park in İzmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kültürpark",
+      "notability": 33,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Kültürpark — Public park in İzmir, Turkey."
+    },
+    {
+      "id": "izmir-mount-sipylus",
+      "name": "Mount Sipylus",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.56698,
+      "lng": 27.45484,
+      "condition": "Mountain in Manisa, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Sipylus",
+      "notability": 57,
+      "themes": [
+        "nature"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Mount Sipylus — Mountain in Manisa, Turkey."
+    },
+    {
+      "id": "izmir-mount-yamanlar",
+      "name": "Mount Yamanlar",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.5346,
+      "lng": 27.18697,
+      "condition": "Mountain in İzmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yamanlar",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Mount Yamanlar — Mountain in İzmir, Turkey."
+    },
+    {
+      "id": "izmir-tmolus",
+      "name": "Tmolus",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.35525,
+      "lng": 27.73949,
+      "condition": "Mountain in Izmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Tmolus",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Mount Tmolus",
+      "location": "Izmir, Aegean",
+      "summary": "Tmolus — Mountain in Izmir, Turkey."
+    },
+    {
+      "id": "izmir-ephesus-archaeological-museum",
+      "name": "Ephesus Archaeological Museum",
+      "built": 1964,
+      "yearDisplay": "1964",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 37.948994,
+      "lng": 27.367854,
+      "condition": "Museum in Selçuk District, Izmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ephesus_Archaeological_Museum",
+      "notability": 39,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Ephesus Archaeological Museum — Museum in Selçuk District, Izmir, Turkey."
+    },
+    {
+      "id": "izmir-i-zmir-atat-rk-stadium",
+      "name": "İzmir Atatürk Stadium",
+      "built": 1971,
+      "yearDisplay": "1971",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 38.435,
+      "lng": 27.178056,
+      "condition": "Multi-purpose stadium in İzmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/İzmir_Atatürk_Stadium",
+      "notability": 51,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "İzmir Atatürk Stadium — Multi-purpose stadium in İzmir, Turkey."
+    },
+    {
+      "id": "izmir-gediz-delta",
+      "name": "Gediz Delta",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.516667,
+      "lng": 26.883333,
+      "condition": "River delta in İzmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gediz_Delta",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Gediz Delta — River delta in İzmir, Turkey."
+    },
+    {
+      "id": "izmir-atat-rk-mask",
+      "name": "Atatürk Mask",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 38.406056,
+      "lng": 27.145806,
+      "condition": "Sculpture in İzmir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Atatürk_Mask",
+      "notability": 39,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Atatürk Mask — Sculpture in İzmir, Turkey."
+    },
+    {
+      "id": "izmir-g-rsel-aksel-stadium",
+      "name": "Gürsel Aksel Stadium",
+      "built": 2020,
+      "yearDisplay": "2020",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 38.3969,
+      "lng": 27.0757,
+      "condition": "Association football stadium in İzmir, Turkiye, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gürsel_Aksel_Stadium",
+      "notability": 50,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Izmir, Aegean",
+      "summary": "Gürsel Aksel Stadium — Association football stadium in İzmir, Turkiye, Turkey."
+    }
+  ]
+}

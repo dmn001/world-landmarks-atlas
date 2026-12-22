@@ -1,0 +1,310 @@
+{
+  "slug": "chelyabinsk",
+  "name": "Chelyabinsk",
+  "nation": "Ural",
+  "tagline": "Ural · 14 Notable Landmarks",
+  "bbox": [
+    57.1363,
+    51.9926,
+    63.3404,
+    56.3758
+  ],
+  "camera": {
+    "center": [
+      60.2383,
+      54.1842
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "chelyabinsk-arkaim",
+      "name": "Arkaim",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 52.64926,
+      "lng": 59.5715,
+      "condition": "Archaeological site in Chelyabinsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arkaim",
+      "notability": 67,
+      "themes": [
+        "historic"
+      ],
+      "location": "Chelyabinsk, Ural",
+      "summary": "Arkaim — Archaeological site in Chelyabinsk, Russia."
+    },
+    {
+      "id": "chelyabinsk-chelyabinsk-airport",
+      "name": "Chelyabinsk Airport",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 55.297886,
+      "lng": 61.512207,
+      "condition": "Airport in Chelyabinsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kurchatov_Chelyabinsk_International_Airport",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Kurchatov Chelyabinsk International Airport",
+      "location": "Chelyabinsk, Ural",
+      "summary": "Chelyabinsk Airport — Airport in Chelyabinsk, Russia."
+    },
+    {
+      "id": "chelyabinsk-ignateva-cave",
+      "name": "Ignateva Cave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 54.899447,
+      "lng": 57.781221,
+      "condition": "Limestone cave in the Ural mountains of Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ignatievskaya_Cave",
+      "notability": 34,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "aliases": "Ignatievskaya Cave",
+      "location": "Chelyabinsk, Ural",
+      "summary": "Ignateva Cave — Limestone cave in the Ural mountains of Russia."
+    },
+    {
+      "id": "chelyabinsk-sintashta",
+      "name": "Sintashta",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 52.492083,
+      "lng": 60.177944,
+      "condition": "Archeological location in Chelyabinsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sintashta",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "location": "Chelyabinsk, Ural",
+      "summary": "Sintashta — Archeological location in Chelyabinsk, Russia."
+    },
+    {
+      "id": "chelyabinsk-ilmen-nature-reserve",
+      "name": "Ilmen Nature Reserve",
+      "built": 1920,
+      "yearDisplay": "1920",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 55.015317,
+      "lng": 60.159108,
+      "condition": "Nature reserve in Chelyabinsk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ilmensky_Nature_Reserve",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Ilmensky Nature Reserve",
+      "location": "Chelyabinsk, Ural",
+      "summary": "Ilmen Nature Reserve — Nature reserve in Chelyabinsk Oblast, Russia."
+    },
+    {
+      "id": "chelyabinsk-molnija",
+      "name": "Molnija",
+      "built": 1947,
+      "yearDisplay": "1947",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 55.16389,
+      "lng": 61.40527,
+      "condition": "Russian watchmaker in Chelyabinsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Molnija",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Chelyabinsk, Ural",
+      "summary": "Molnija — Russian watchmaker in Chelyabinsk, Russia."
+    },
+    {
+      "id": "chelyabinsk-chebarkul-lake",
+      "name": "Chebarkul Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 54.964722,
+      "lng": 60.316944,
+      "condition": "Lake in Chelyabinsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Chebarkul",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Chebarkul",
+      "location": "Chelyabinsk, Ural",
+      "summary": "Chebarkul Lake — Lake in Chelyabinsk, Russia."
+    },
+    {
+      "id": "chelyabinsk-lake-karachay",
+      "name": "Lake Karachay",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 55.677222,
+      "lng": 60.799444,
+      "location": "Chelyabinsk, Ural",
+      "condition": "Former lake in the southern Ural mountains in Russia, used as a disposal site for high-radioactive waste",
+      "summary": "Lake Karachay — Former lake in the southern Ural mountains in Russia, used as a disposal site for high-radioactive waste.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Karachay",
+      "notability": 75
+    },
+    {
+      "id": "chelyabinsk-magnitnaya",
+      "name": "Magnitnaya",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 53.435556,
+      "lng": 59.142222,
+      "condition": "Mountain in Chelyabninsk Oblast, Chelyabinsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Magnetic_Mountain",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Magnetic Mountain",
+      "location": "Chelyabinsk, Ural",
+      "summary": "Magnitnaya — Mountain in Chelyabninsk Oblast, Chelyabinsk, Russia."
+    },
+    {
+      "id": "chelyabinsk-turgoyak",
+      "name": "Turgoyak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 55.15,
+      "lng": 60.066667,
+      "condition": "Lake in Chelyabinsk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Turgoyak",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Turgoyak",
+      "location": "Chelyabinsk, Ural",
+      "summary": "Turgoyak — Lake in Chelyabinsk Oblast, Russia."
+    },
+    {
+      "id": "chelyabinsk-taganay",
+      "name": "Taganay",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 55.2597,
+      "lng": 59.7925,
+      "condition": "Mountain range in Chelyabinsk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taganay",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Chelyabinsk, Ural",
+      "summary": "Taganay — Mountain range in Chelyabinsk Oblast, Russia."
+    },
+    {
+      "id": "chelyabinsk-zyuratkul-national-park",
+      "name": "Zyuratkul National Park",
+      "built": 1993,
+      "yearDisplay": "1993",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 54.8489,
+      "lng": 58.9406,
+      "condition": "Russian national park in Chelyabinsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zyuratkul_National_Park",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Chelyabinsk, Ural",
+      "summary": "Zyuratkul National Park — Russian national park in Chelyabinsk, Russia."
+    },
+    {
+      "id": "chelyabinsk-arena-metallurg",
+      "name": "Arena Metallurg",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 53.381667,
+      "lng": 58.993056,
+      "condition": "Ice hockey indoor stadium in Magnitogorsk, Chelyabinsk Region, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_Metallurg",
+      "notability": 37,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Chelyabinsk, Ural",
+      "summary": "Arena Metallurg — Ice hockey indoor stadium in Magnitogorsk, Chelyabinsk Region, Russia."
+    },
+    {
+      "id": "chelyabinsk-traktor-ice-arena",
+      "name": "Traktor Ice Arena",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 55.174918,
+      "lng": 61.287283,
+      "condition": "Indoor sporting arena in Chelyabinsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Traktor_Ice_Arena",
+      "notability": 39,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Chelyabinsk, Ural",
+      "summary": "Traktor Ice Arena — Indoor sporting arena in Chelyabinsk, Russia."
+    }
+  ]
+}

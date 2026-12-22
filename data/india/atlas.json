@@ -1,0 +1,80 @@
+{
+  "title": "India",
+  "unit": "state",
+  "unitPlural": "States & Territories",
+  "allSlug": "all-india",
+  "allName": "All India",
+  "allCamera": {
+    "center": [
+      82.7501,
+      21.7871
+    ],
+    "zoom": 4.0,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "groups": [
+    "North India",
+    "Central India",
+    "East India",
+    "Northeast India",
+    "West India",
+    "South India"
+  ],
+  "groupCameras": {
+    "North India": {
+      "center": [
+        77.0387,
+        29.2657
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Central India": {
+      "center": [
+        79.1891,
+        22.3179
+      ],
+      "zoom": 5.5,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "East India": {
+      "center": [
+        85.6396,
+        22.652
+      ],
+      "zoom": 5.5,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Northeast India": {
+      "center": [
+        92.6835,
+        25.6632
+      ],
+      "zoom": 5.5,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "West India": {
+      "center": [
+        74.5202,
+        19.798
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "South India": {
+      "center": [
+        83.2317,
+        13.3185
+      ],
+      "zoom": 4.0,
+      "pitch": 40,
+      "bearing": 0
+    }
+  }
+}

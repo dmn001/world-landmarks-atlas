@@ -1,0 +1,140 @@
+{
+  "slug": "kocaeli",
+  "name": "Kocaeli",
+  "nation": "Marmara",
+  "tagline": "Marmara · 6 Notable Landmarks",
+  "bbox": [
+    29.2537,
+    40.5498,
+    30.488,
+    41.2155
+  ],
+  "camera": {
+    "center": [
+      29.8708,
+      40.8826
+    ],
+    "zoom": 9.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "kocaeli-nicomedia",
+      "name": "Nicomedia",
+      "built": -264,
+      "yearDisplay": "264 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 40.7625,
+      "lng": 29.9175,
+      "location": "Kocaeli, Marmara",
+      "condition": "Ancient city of Bithynia in modern-day Turkey",
+      "summary": "Nicomedia — Ancient city of Bithynia in modern-day Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nicomedia",
+      "notability": 83
+    },
+    {
+      "id": "kocaeli-uss-gudgeon",
+      "name": "USS Gudgeon",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 40.7601,
+      "lng": 29.9166,
+      "condition": "1952 Tang-class submarine in Kocaeli, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Gudgeon_(SS-567)",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Kocaeli, Marmara",
+      "summary": "USS Gudgeon — 1952 Tang-class submarine in Kocaeli, Turkey."
+    },
+    {
+      "id": "kocaeli-i-zmit-clock-tower",
+      "name": "İzmit Clock Tower",
+      "built": 1902,
+      "yearDisplay": "1902",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 40.762806,
+      "lng": 29.919611,
+      "condition": "Clock tower in İzmit, Kocaeli, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/İzmit_Clock_Tower",
+      "notability": 31,
+      "themes": [],
+      "location": "Kocaeli, Marmara",
+      "summary": "İzmit Clock Tower — Clock tower in İzmit, Kocaeli, Turkey."
+    },
+    {
+      "id": "kocaeli-istanbul-park",
+      "name": "Istanbul Park",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 40.951667,
+      "lng": 29.405,
+      "location": "Kocaeli, Marmara",
+      "condition": "Motor sports race track in Istanbul, Turkey",
+      "summary": "Istanbul Park — Motor sports race track in Istanbul, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Istanbul_Park",
+      "notability": 77
+    },
+    {
+      "id": "kocaeli-osmangazi-bridge",
+      "name": "Osmangazi Bridge",
+      "built": 2016,
+      "yearDisplay": "2016",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 40.755,
+      "lng": 29.515556,
+      "condition": "Suspension bridge between Yalova and Kocaeli in Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Osman_Gazi_Bridge",
+      "notability": 54,
+      "themes": [],
+      "location": "Kocaeli, Marmara",
+      "summary": "Osmangazi Bridge — Suspension bridge between Yalova and Kocaeli in Turkey."
+    },
+    {
+      "id": "kocaeli-kocaeli-stadium",
+      "name": "Kocaeli Stadium",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 40.774722,
+      "lng": 30.0175,
+      "condition": "Association football stadium in Izmit, Kocaeli, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kocaeli_Stadium",
+      "notability": 41,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Kocaeli, Marmara",
+      "summary": "Kocaeli Stadium — Association football stadium in Izmit, Kocaeli, Turkey."
+    }
+  ]
+}

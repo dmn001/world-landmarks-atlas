@@ -1,0 +1,327 @@
+{
+  "slug": "dagestan",
+  "name": "Dagestan",
+  "nation": "North Caucasus",
+  "tagline": "North Caucasus · 15 Notable Landmarks",
+  "bbox": [
+    45.105,
+    41.1927,
+    48.5789,
+    45.0005
+  ],
+  "camera": {
+    "center": [
+      46.8419,
+      43.0966
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "dagestan-derbent",
+      "name": "Derbent",
+      "built": 438,
+      "yearDisplay": "438",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 42.057778,
+      "lng": 48.288889,
+      "location": "Dagestan, North Caucasus",
+      "condition": "UNESCO World Heritage Site · City in Dagestan, Russia",
+      "summary": "Derbent — UNESCO World Heritage Site · City in Dagestan, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Derbent",
+      "notability": 164
+    },
+    {
+      "id": "dagestan-naryn-castle",
+      "name": "Naryn Castle",
+      "built": 501,
+      "yearDisplay": "501",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 42.05302,
+      "lng": 48.27412,
+      "condition": "UNESCO World Heritage Site · Castle in Derbent, Dagestan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Naryn-Kala",
+      "notability": 67,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Naryn-Kala",
+      "location": "Dagestan, North Caucasus",
+      "summary": "Naryn Castle — UNESCO World Heritage Site · Castle in Derbent, Dagestan, Russia."
+    },
+    {
+      "id": "dagestan-kyrkhlyar",
+      "name": "Kyrkhlyar",
+      "built": 700,
+      "yearDisplay": "700",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "medieval",
+      "lat": 42.06238,
+      "lng": 48.28346,
+      "condition": "Cemetery in Derbent, Dagestan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kyrkhlyar",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Dagestan, North Caucasus",
+      "summary": "Kyrkhlyar — Cemetery in Derbent, Dagestan, Russia."
+    },
+    {
+      "id": "dagestan-anji-arena",
+      "name": "Anji Arena",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 42.907901,
+      "lng": 47.618587,
+      "condition": "Football stadium in Dagestan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anzhi_Arena",
+      "notability": 50,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Anzhi Arena",
+      "location": "Dagestan, North Caucasus",
+      "summary": "Anji Arena — Football stadium in Dagestan, Russia."
+    },
+    {
+      "id": "dagestan-datuna-church",
+      "name": "Datuna Church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 42.470285,
+      "lng": 46.620861,
+      "condition": "National heritage site in Dagestan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Datuna_Church",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Dagestan, North Caucasus",
+      "summary": "Datuna Church — National heritage site in Dagestan, Russia."
+    },
+    {
+      "id": "dagestan-derbent-mosque",
+      "name": "Derbent Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 42.055278,
+      "lng": 48.279722,
+      "condition": "UNESCO World Heritage Site · Mosque in Dagestan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Juma_Mosque_of_Derbent",
+      "notability": 65,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Juma Mosque of Derbent",
+      "location": "Dagestan, North Caucasus",
+      "summary": "Derbent Mosque — UNESCO World Heritage Site · Mosque in Dagestan, Russia."
+    },
+    {
+      "id": "dagestan-derbent-wall",
+      "name": "Derbent Wall",
+      "aliases": "Fortifications of Derbent",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 42.044013,
+      "lng": 48.258756,
+      "location": "Dagestan, North Caucasus",
+      "condition": "UNESCO World Heritage Site · Old structure in Derbent, Dagestan, Russia",
+      "summary": "Derbent Wall — UNESCO World Heritage Site · Old structure in Derbent, Dagestan, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fortifications_of_Derbent",
+      "notability": 72
+    },
+    {
+      "id": "dagestan-dynamo-stadium",
+      "name": "Dynamo Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 42.979822,
+      "lng": 47.507206,
+      "condition": "Football stadium in Dagestan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dynamo_Stadium_(Makhachkala)",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Dagestan, North Caucasus",
+      "summary": "Dynamo Stadium — Football stadium in Dagestan, Russia."
+    },
+    {
+      "id": "dagestan-derbent-lighthouse",
+      "name": "Derbent Lighthouse",
+      "built": 1853,
+      "yearDisplay": "1853",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 42.06134,
+      "lng": 48.29601,
+      "condition": "UNESCO World Heritage Site · Lighthouse in Dagestan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Derbent_Lighthouse",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Dagestan, North Caucasus",
+      "summary": "Derbent Lighthouse — UNESCO World Heritage Site · Lighthouse in Dagestan, Russia."
+    },
+    {
+      "id": "dagestan-cathedral-of-our-lady-of-the-sign",
+      "name": "Cathedral of Our Lady of the Sign",
+      "built": 1903,
+      "yearDisplay": "1903",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.2452,
+      "lng": 46.5811,
+      "condition": "Eastern Orthodox church building in Khasavyurt, Dagestan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_of_the_Sign_(Khasavyurt)",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Dagestan, North Caucasus",
+      "summary": "Cathedral of Our Lady of the Sign — Eastern Orthodox church building in Khasavyurt, Dagestan, Russia."
+    },
+    {
+      "id": "dagestan-orthodox-cathedral-of-the-dormition-of-our-lady-in-makhachka",
+      "name": "Orthodox cathedral of the Dormition of Our Lady in Makhachkala",
+      "built": 1906,
+      "yearDisplay": "1906",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 42.999808,
+      "lng": 47.463353,
+      "condition": "Church in Dagestan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_the_Assumption_of_Makhachkala",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Cathedral of the Assumption of Makhachkala",
+      "location": "Dagestan, North Caucasus",
+      "summary": "Orthodox cathedral of the Dormition of Our Lady in Makhachkala — Church in Dagestan, Russia."
+    },
+    {
+      "id": "dagestan-derbent-synagogue",
+      "name": "Derbent Synagogue",
+      "built": 1914,
+      "yearDisplay": "1914",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 42.0572,
+      "lng": 48.29126,
+      "condition": "Synagogue in Derbent, Dagestan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Derbent_Synagogue",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Dagestan, North Caucasus",
+      "summary": "Derbent Synagogue — Synagogue in Derbent, Dagestan, Russia."
+    },
+    {
+      "id": "dagestan-sulak-canyon",
+      "name": "Sulak Canyon",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.0095,
+      "lng": 46.8278,
+      "condition": "Canyon in Dagestan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sulak_Canyon",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Dagestan, North Caucasus",
+      "summary": "Sulak Canyon — Canyon in Dagestan, Russia."
+    },
+    {
+      "id": "dagestan-chirkey-dam",
+      "name": "Chirkey Dam",
+      "built": 1963,
+      "yearDisplay": "1963",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 42.977222,
+      "lng": 46.871389,
+      "condition": "HES in Dagestan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chirkey_Dam",
+      "notability": 32,
+      "themes": [],
+      "location": "Dagestan, North Caucasus",
+      "summary": "Chirkey Dam — HES in Dagestan, Russia."
+    },
+    {
+      "id": "dagestan-makhachkala-grand-mosque",
+      "name": "Makhachkala Grand Mosque",
+      "built": 1996,
+      "yearDisplay": "1996",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 42.969167,
+      "lng": 47.493889,
+      "condition": "Main mosque in Republic of Dagestan, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Mosque_of_Makhachkala",
+      "notability": 47,
+      "themes": [],
+      "aliases": "Grand Mosque of Makhachkala",
+      "location": "Dagestan, North Caucasus",
+      "summary": "Makhachkala Grand Mosque — Main mosque in Republic of Dagestan, Russia."
+    }
+  ]
+}

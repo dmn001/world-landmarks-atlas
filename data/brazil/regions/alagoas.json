@@ -1,0 +1,83 @@
+{
+  "slug": "alagoas",
+  "name": "Alagoas",
+  "nation": "Northeast Brazil",
+  "tagline": "Northeast Brazil · 3 Notable Landmarks",
+  "bbox": [
+    -38.2352,
+    -10.5021,
+    -35.1483,
+    -8.8326
+  ],
+  "camera": {
+    "center": [
+      -36.6917,
+      -9.6673
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "alagoas-paulo-afonso-falls",
+      "name": "Paulo Afonso Falls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -9.389089,
+      "lng": -38.195769,
+      "condition": "Waterfalls on the São Francisco River in Alagoas and Bahia, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paulo_Afonso_Falls",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Alagoas, Northeast Brazil",
+      "summary": "Paulo Afonso Falls — Waterfalls on the São Francisco River in Alagoas and Bahia, Brazil."
+    },
+    {
+      "id": "alagoas-praia-do-gunga",
+      "name": "Praia do Gunga",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -9.859722,
+      "lng": -35.904722,
+      "condition": "Beach in Alagoas, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Praia_do_Gunga",
+      "notability": 37,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Alagoas, Northeast Brazil",
+      "summary": "Praia do Gunga — Beach in Alagoas, Brazil."
+    },
+    {
+      "id": "alagoas-est-dio-rei-pel",
+      "name": "Estádio Rei Pelé",
+      "built": 1970,
+      "yearDisplay": "1970",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -9.670556,
+      "lng": -35.759167,
+      "condition": "Multi-purpose stadium in Maceió, Alagoas, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estádio_Rei_Pelé",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Alagoas, Northeast Brazil",
+      "summary": "Estádio Rei Pelé — Multi-purpose stadium in Maceió, Alagoas, Brazil."
+    }
+  ]
+}

@@ -1,0 +1,1039 @@
+{
+  "slug": "hauts-de-france",
+  "name": "Hauts-de-France",
+  "nation": "Northern France",
+  "tagline": "Northern France · 50 Notable Landmarks",
+  "bbox": [
+    1.3731,
+    48.8469,
+    4.2502,
+    51.0875
+  ],
+  "camera": {
+    "center": [
+      2.8117,
+      49.9672
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "hauts-de-france-corbie-abbey",
+      "name": "Corbie Abbey",
+      "built": 601,
+      "yearDisplay": "601",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 49.90899,
+      "lng": 2.51005,
+      "condition": "Abbey located in Somme, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Corbie_Abbey",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Corbie Abbey — Abbey located in Somme, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-laon-cathedral",
+      "name": "Laon Cathedral",
+      "built": 701,
+      "yearDisplay": "701",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 49.5643,
+      "lng": 3.625,
+      "location": "Hauts-de-France, Northern France",
+      "condition": "Cathedral located in Aisne, in Hauts-de-France, France",
+      "summary": "Laon Cathedral — Cathedral located in Aisne, in Hauts-de-France, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Laon_Cathedral",
+      "notability": 71
+    },
+    {
+      "id": "hauts-de-france-ch-teau-de-gisors",
+      "name": "Château de Gisors",
+      "built": 1100,
+      "yearDisplay": "1100",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 49.2808,
+      "lng": 1.7745,
+      "condition": "Castle in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Gisors",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Château de Gisors — Castle in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-soissons-cathedral",
+      "name": "Soissons Cathedral",
+      "built": 1101,
+      "yearDisplay": "1101",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 49.3808,
+      "lng": 3.3252,
+      "condition": "Cathedral located in Aisne, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Soissons_Cathedral",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Soissons Cathedral — Cathedral located in Aisne, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-noyon-cathedral",
+      "name": "Noyon Cathedral",
+      "built": 1145,
+      "yearDisplay": "1145",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 49.5821,
+      "lng": 3.0006,
+      "condition": "Cathedral located in Oise, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Noyon_Cathedral",
+      "notability": 59,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Noyon Cathedral — Cathedral located in Oise, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-senlis-cathedral",
+      "name": "Senlis Cathedral",
+      "built": 1153,
+      "yearDisplay": "1153",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 49.206944,
+      "lng": 2.586111,
+      "condition": "Cathedral located in Oise, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Senlis_Cathedral",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Senlis Cathedral — Cathedral located in Oise, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-amiens-cathedral",
+      "name": "Amiens Cathedral",
+      "built": 1220,
+      "yearDisplay": "1220",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 49.89457,
+      "lng": 2.3021,
+      "location": "Hauts-de-France, Northern France",
+      "condition": "UNESCO World Heritage Site · Cathedral located in Somme, in Hauts-de-France, France",
+      "summary": "Amiens Cathedral — UNESCO World Heritage Site · Cathedral located in Somme, in Hauts-de-France, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amiens_Cathedral",
+      "notability": 119
+    },
+    {
+      "id": "hauts-de-france-beauvais-cathedral",
+      "name": "Beauvais Cathedral",
+      "built": 1225,
+      "yearDisplay": "1225",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 49.4325,
+      "lng": 2.081389,
+      "location": "Hauts-de-France, Northern France",
+      "condition": "Incomplete Roman Catholic cathedral located in Beauvais, Hauts-de-France, France",
+      "summary": "Beauvais Cathedral — Incomplete Roman Catholic cathedral located in Beauvais, Hauts-de-France, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beauvais_Cathedral",
+      "notability": 80
+    },
+    {
+      "id": "hauts-de-france-ch-teau-de-coucy",
+      "name": "Château de Coucy",
+      "built": 1300,
+      "yearDisplay": "1300",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 49.521667,
+      "lng": 3.318611,
+      "condition": "13th-century castle in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Coucy",
+      "notability": 64,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Château de Coucy — 13th-century castle in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-castle-of-pierrefonds",
+      "name": "Castle of Pierrefonds",
+      "built": 1393,
+      "yearDisplay": "1393",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 49.346944,
+      "lng": 2.980278,
+      "condition": "French castle in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Pierrefonds",
+      "notability": 69,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Château de Pierrefonds",
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Castle of Pierrefonds — French castle in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-cambrai-cathedral",
+      "name": "Cambrai Cathedral",
+      "built": 1695,
+      "yearDisplay": "1695",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 50.172222,
+      "lng": 3.233333,
+      "condition": "Cathedral located in Nord, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cambrai_Cathedral",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Cambrai Cathedral — Cathedral located in Nord, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-arras-cathedral",
+      "name": "Arras Cathedral",
+      "built": 1778,
+      "yearDisplay": "1778",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 50.29309,
+      "lng": 2.77474,
+      "condition": "Cathedral located in Pas-de-Calais, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arras_Cathedral",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Arras Cathedral — Cathedral located in Pas-de-Calais, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-ch-teau-de-compi-gne",
+      "name": "Château de Compiègne",
+      "built": 1788,
+      "yearDisplay": "1788",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 49.419167,
+      "lng": 2.831111,
+      "condition": "Castle in Compiègne, Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Compiègne",
+      "notability": 56,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Château de Compiègne — Castle in Compiègne, Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-palais-des-beaux-arts-de-lille",
+      "name": "Palais des Beaux-Arts de Lille",
+      "built": 1809,
+      "yearDisplay": "1809",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 50.630923,
+      "lng": 3.061173,
+      "condition": "Art museum in Lille, Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palais_des_Beaux-Arts_de_Lille",
+      "notability": 54,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Palais des Beaux-Arts de Lille — Art museum in Lille, Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-aisne-marne-american-cemetery",
+      "name": "Aisne-Marne American Cemetery",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 49.07945,
+      "lng": 3.291433,
+      "condition": "UNESCO World Heritage Site · United States World War I cemetery in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aisne-Marne_American_Cemetery_and_Memorial",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Aisne-Marne American Cemetery and Memorial",
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Aisne-Marne American Cemetery — UNESCO World Heritage Site · United States World War I cemetery in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-basilica-of-saint-quentin",
+      "name": "Basilica of Saint-Quentin",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 49.847778,
+      "lng": 3.29,
+      "condition": "Basilica located in Aisne, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Quentin",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Basilica of Saint-Quentin — Basilica located in Aisne, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-beaumont-hamel-newfoundland-memorial",
+      "name": "Beaumont-Hamel Newfoundland Memorial",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 50.073838,
+      "lng": 2.648229,
+      "condition": "UNESCO World Heritage Site · Memorial site in France dedicated to the commemoration of Dominion of Newfoundland forces members who were killed during World War I",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beaumont-Hamel_Newfoundland_Memorial",
+      "notability": 64,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Beaumont-Hamel Newfoundland Memorial — UNESCO World Heritage Site · Memorial site in France dedicated to the commemoration of Dominion of Newfoundland forces members who were killed during World War I."
+    },
+    {
+      "id": "hauts-de-france-canadian-national-vimy-memorial",
+      "name": "Canadian National Vimy Memorial",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 50.379444,
+      "lng": 2.773611,
+      "location": "Hauts-de-France, Northern France",
+      "condition": "UNESCO World Heritage Site · Memorial located in Pas-de-Calais, in Hauts-de-France, France",
+      "summary": "Canadian National Vimy Memorial — UNESCO World Heritage Site · Memorial located in Pas-de-Calais, in Hauts-de-France, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canadian_National_Vimy_Memorial",
+      "notability": 75
+    },
+    {
+      "id": "hauts-de-france-citadel-of-lille",
+      "name": "Citadel of Lille",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 50.641111,
+      "lng": 3.044444,
+      "condition": "Fort in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Citadel_of_Lille",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Citadel of Lille — Fort in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-fortifications-of-vauban",
+      "name": "Fortifications of Vauban",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 50.2825,
+      "lng": 2.758889,
+      "location": "Hauts-de-France, Northern France",
+      "condition": "World Heritage site in Hauts-de-France, France",
+      "summary": "Fortifications of Vauban — World Heritage site in Hauts-de-France, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fortifications_of_Vauban",
+      "notability": 91
+    },
+    {
+      "id": "hauts-de-france-neuve-chapelle-indian-memorial",
+      "name": "Neuve-Chapelle Indian Memorial",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 50.575103,
+      "lng": 2.77513,
+      "condition": "UNESCO World Heritage Site · Cemetery located in Pas-de-Calais, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Neuve-Chapelle_Indian_Memorial",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Neuve-Chapelle Indian Memorial — UNESCO World Heritage Site · Cemetery located in Pas-de-Calais, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-nord-pas-de-calais-mining-basin",
+      "name": "Nord-Pas de Calais Mining Basin",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 50.4625,
+      "lng": 3.54611,
+      "location": "Hauts-de-France, Northern France",
+      "condition": "UNESCO World Heritage Site · Former coal mining region in northern France",
+      "summary": "Nord-Pas de Calais Mining Basin — UNESCO World Heritage Site · Former coal mining region in northern France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nord-Pas_de_Calais_Mining_Basin",
+      "notability": 79
+    },
+    {
+      "id": "hauts-de-france-pozieres-memorial",
+      "name": "Pozieres Memorial",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 50.034499,
+      "lng": 2.714829,
+      "condition": "UNESCO World Heritage Site · Memorial located in Somme, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pozières_Memorial",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Pozieres Memorial — UNESCO World Heritage Site · Memorial located in Somme, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-stade-bollaert-delelis",
+      "name": "Stade Bollaert-Delelis",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 50.4329,
+      "lng": 2.81491,
+      "location": "Hauts-de-France, Northern France",
+      "condition": "Football stadium in Lens, Hauts-de-France, France",
+      "summary": "Stade Bollaert-Delelis — Football stadium in Lens, Hauts-de-France, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Bollaert-Delelis",
+      "notability": 80
+    },
+    {
+      "id": "hauts-de-france-v-c-corner-australian-cemetery-and-memorial",
+      "name": "V.C. Corner Australian Cemetery and Memorial",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 50.61957,
+      "lng": 2.83367,
+      "condition": "UNESCO World Heritage Site · Cemetery located in Nord, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/V.C._Corner_Australian_Cemetery_and_Memorial",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "V.C. Corner Australian Cemetery and Memorial — UNESCO World Heritage Site · Cemetery located in Nord, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-cond-museum",
+      "name": "Condé Museum",
+      "built": 1898,
+      "yearDisplay": "1898",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 49.193944,
+      "lng": 2.485278,
+      "condition": "Museum in France in the Château de Chantilly",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Musée_Condé",
+      "notability": 53,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Musée Condé",
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Condé Museum — Museum in France in the Château de Chantilly."
+    },
+    {
+      "id": "hauts-de-france-taples-military-cemetery",
+      "name": "Étaples Military Cemetery",
+      "built": 1915,
+      "yearDisplay": "1915",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 50.535278,
+      "lng": 1.6225,
+      "condition": "UNESCO World Heritage Site · Cemetery located in Pas-de-Calais, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Étaples_Military_Cemetery",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Étaples Military Cemetery — UNESCO World Heritage Site · Cemetery located in Pas-de-Calais, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-canadian-cemetery-no-2",
+      "name": "Canadian Cemetery No. 2",
+      "built": 1917,
+      "yearDisplay": "1917",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 50.377291,
+      "lng": 2.764133,
+      "condition": "UNESCO World Heritage Site · Cemetery located in Pas-de-Calais, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canadian_Cemetery_No._2",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Canadian Cemetery No. 2 — UNESCO World Heritage Site · Cemetery located in Pas-de-Calais, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-mill-road-cemetery",
+      "name": "Mill Road Cemetery",
+      "built": 1917,
+      "yearDisplay": "1917",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 50.061188,
+      "lng": 2.683248,
+      "condition": "UNESCO World Heritage Site · Cemetery located in Somme, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mill_Road_Cemetery",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Mill Road Cemetery — UNESCO World Heritage Site · Cemetery located in Somme, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-neuville-st-vaast-german-war-cemetery",
+      "name": "Neuville-St Vaast German war cemetery",
+      "built": 1919,
+      "yearDisplay": "1919",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 50.342222,
+      "lng": 2.754167,
+      "condition": "UNESCO World Heritage Site · Cemetery located in Pas-de-Calais, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Neuville-St_Vaast_German_war_cemetery",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Neuville-St Vaast German war cemetery — UNESCO World Heritage Site · Cemetery located in Pas-de-Calais, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-delville-wood-cemetery",
+      "name": "Delville Wood Cemetery",
+      "built": 1920,
+      "yearDisplay": "1920",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 50.0239,
+      "lng": 2.81277,
+      "condition": "UNESCO World Heritage Site · Cemetery located in Somme, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Delville_Wood_Cemetery",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Delville Wood Cemetery — UNESCO World Heritage Site · Cemetery located in Somme, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-notre-dame-de-lorette-national-cemetery",
+      "name": "Notre Dame de Lorette National Cemetery",
+      "built": 1920,
+      "yearDisplay": "1920",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 50.401111,
+      "lng": 2.718889,
+      "condition": "UNESCO World Heritage Site · Cemetery located in Pas-de-Calais, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Notre_Dame_de_Lorette",
+      "notability": 59,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Notre Dame de Lorette National Cemetery — UNESCO World Heritage Site · Cemetery located in Pas-de-Calais, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-richebourg-l-avoue-portuguese-national-cemetery",
+      "name": "Richebourg-L'Avoue Portuguese National Cemetery",
+      "built": 1923,
+      "yearDisplay": "1923",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 50.57347,
+      "lng": 2.77586,
+      "condition": "UNESCO World Heritage Site · Cemetery located in Pas-de-Calais, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Portuguese_Military_Cemetery,_Richebourg",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Portuguese Military Cemetery, Richebourg",
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Richebourg-L'Avoue Portuguese National Cemetery — UNESCO World Heritage Site · Cemetery located in Pas-de-Calais, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-delville-wood-south-african-national-memorial",
+      "name": "Delville Wood South African National Memorial",
+      "built": 1926,
+      "yearDisplay": "1926",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 50.024482,
+      "lng": 2.812678,
+      "condition": "UNESCO World Heritage Site · Memorial located in Somme, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Delville_Wood_South_African_National_Memorial",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Delville Wood South African National Memorial — UNESCO World Heritage Site · Memorial located in Somme, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-cambrai-memorial-to-the-missing",
+      "name": "Cambrai Memorial to the Missing",
+      "built": 1930,
+      "yearDisplay": "1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 50.136667,
+      "lng": 3.015278,
+      "condition": "UNESCO World Heritage Site · Cemetery located in Nord, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cambrai_Memorial_to_the_Missing",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Cambrai Memorial to the Missing — UNESCO World Heritage Site · Cemetery located in Nord, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-loos-memorial",
+      "name": "Loos Memorial",
+      "built": 1930,
+      "yearDisplay": "1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 50.460853,
+      "lng": 2.77177,
+      "condition": "UNESCO World Heritage Site · Memorial located in Pas-de-Calais, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Loos_Memorial",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Loos Memorial — UNESCO World Heritage Site · Memorial located in Pas-de-Calais, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-arras-memorial",
+      "name": "Arras Memorial",
+      "built": 1932,
+      "yearDisplay": "1932",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 50.286982,
+      "lng": 2.760652,
+      "condition": "UNESCO World Heritage Site · Memorial located in Pas-de-Calais, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arras_Memorial",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Arras Memorial — UNESCO World Heritage Site · Memorial located in Pas-de-Calais, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-thiepval-memorial",
+      "name": "Thiepval Memorial",
+      "built": 1932,
+      "yearDisplay": "1932",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 50.050556,
+      "lng": 2.685833,
+      "location": "Hauts-de-France, Northern France",
+      "condition": "UNESCO World Heritage Site · Memorial located in Somme, in Hauts-de-France, France",
+      "summary": "Thiepval Memorial — UNESCO World Heritage Site · Memorial located in Somme, in Hauts-de-France, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thiepval_Memorial",
+      "notability": 71
+    },
+    {
+      "id": "hauts-de-france-villa-cavrois",
+      "name": "Villa Cavrois",
+      "built": 1932,
+      "yearDisplay": "1932",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 50.666736,
+      "lng": 3.164053,
+      "condition": "Large mansion built in 1932 for Paul Cavrois by French architect Robert Mallet-Stevens in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Villa_Cavrois",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Villa Cavrois — Large mansion built in 1932 for Paul Cavrois by French architect Robert Mallet-Stevens in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-villers-bretonneux-australian-national-memorial",
+      "name": "Villers–Bretonneux Australian National Memorial",
+      "built": 1938,
+      "yearDisplay": "1938",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 49.887008,
+      "lng": 2.51291,
+      "condition": "UNESCO World Heritage Site · Memorial located in Somme, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Villers-Bretonneux_Australian_National_Memorial",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Villers–Bretonneux Australian National Memorial — UNESCO World Heritage Site · Memorial located in Somme, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-la-coupole",
+      "name": "La Coupole",
+      "built": 1943,
+      "yearDisplay": "1943",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 50.705262,
+      "lng": 2.243622,
+      "condition": "WWII Nazi-built bunker complex in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Coupole",
+      "notability": 45,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "La Coupole — WWII Nazi-built bunker complex in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-cap-gris-nez",
+      "name": "Cap Gris Nez",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 50.870833,
+      "lng": 1.583611,
+      "condition": "Cape in northern France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cap_Gris-Nez",
+      "notability": 49,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Cap Gris Nez — Cape in northern France."
+    },
+    {
+      "id": "hauts-de-france-forest-of-compi-gne",
+      "name": "Forest of Compiègne",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.38003,
+      "lng": 2.8834,
+      "condition": "Forest in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Forest_of_Compiègne",
+      "notability": 56,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Forest of Compiègne — Forest in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-parc-ast-rix",
+      "name": "Parc Astérix",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 49.135278,
+      "lng": 2.571667,
+      "condition": "Amusement park in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Parc_Astérix",
+      "notability": 63,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Parc Astérix — Amusement park in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-lille-cathedral",
+      "name": "Lille Cathedral",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 50.640212,
+      "lng": 3.062794,
+      "condition": "Cathedral located in Nord, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lille_Cathedral",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Lille Cathedral — Cathedral located in Nord, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-stade-de-la-licorne",
+      "name": "Stade de la Licorne",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 49.89422,
+      "lng": 2.2633,
+      "condition": "Football stadium in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_de_la_Licorne",
+      "notability": 46,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Stade de la Licorne — Football stadium in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-pierre-mauroy-stadium",
+      "name": "Pierre Mauroy Stadium",
+      "aliases": "Stade Pierre-Mauroy",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 50.611962,
+      "lng": 3.130631,
+      "location": "Hauts-de-France, Northern France",
+      "condition": "Multi-use retractable roof stadium and Arena in Villeneuve-d'Ascq, Hauts-de-France, France",
+      "summary": "Pierre Mauroy Stadium — Multi-use retractable roof stadium and Arena in Villeneuve-d'Ascq, Hauts-de-France, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Pierre-Mauroy",
+      "notability": 83
+    },
+    {
+      "id": "hauts-de-france-fromelles-pheasant-wood-military-cemetery",
+      "name": "Fromelles (Pheasant Wood) Military Cemetery",
+      "built": 2010,
+      "yearDisplay": "2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "modern",
+      "lat": 50.607772,
+      "lng": 2.851058,
+      "condition": "UNESCO World Heritage Site · Cemetery located in Nord, in Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fromelles_(Pheasant_Wood)_Military_Cemetery",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Fromelles (Pheasant Wood) Military Cemetery — UNESCO World Heritage Site · Cemetery located in Nord, in Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-louvre-lens",
+      "name": "Louvre-Lens",
+      "built": 2010,
+      "yearDisplay": "2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 50.430556,
+      "lng": 2.803333,
+      "condition": "Art museum in Lens, Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Louvre-Lens",
+      "notability": 48,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Louvre-Lens — Art museum in Lens, Hauts-de-France, France."
+    },
+    {
+      "id": "hauts-de-france-stade-du-hainaut",
+      "name": "Stade du Hainaut",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 50.34851,
+      "lng": 3.53178,
+      "condition": "Football stadium in Valenciennes, Hauts-de-France, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_du_Hainaut",
+      "notability": 50,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Hauts-de-France, Northern France",
+      "summary": "Stade du Hainaut — Football stadium in Valenciennes, Hauts-de-France, France."
+    }
+  ]
+}

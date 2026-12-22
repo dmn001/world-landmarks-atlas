@@ -1,0 +1,207 @@
+{
+  "slug": "denizli",
+  "name": "Denizli",
+  "nation": "Aegean",
+  "tagline": "Aegean · 9 Notable Landmarks",
+  "bbox": [
+    28.5628,
+    36.9116,
+    30.0409,
+    38.4502
+  ],
+  "camera": {
+    "center": [
+      29.3019,
+      37.6809
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "denizli-beycesultan-hill",
+      "name": "Beycesultan Hill",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.25,
+      "lng": 29.7,
+      "condition": "Hill in Denizli, southwestern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beycesultan",
+      "notability": 34,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "location": "Denizli, Aegean",
+      "summary": "Beycesultan Hill — Hill in Denizli, southwestern Turkey."
+    },
+    {
+      "id": "denizli-hierapolis",
+      "name": "Hierapolis",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 37.925,
+      "lng": 29.125833,
+      "location": "Denizli, Aegean",
+      "condition": "Ancient city of Phrygia in modern-day Turkey",
+      "summary": "Hierapolis — Ancient city of Phrygia in modern-day Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hierapolis",
+      "notability": 96
+    },
+    {
+      "id": "denizli-laodicea-on-the-lycus",
+      "name": "Laodicea on the Lycus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 37.835833,
+      "lng": 29.1075,
+      "location": "Denizli, Aegean",
+      "condition": "Ancient city of Phrygia in modern-day Turkey",
+      "summary": "Laodicea on the Lycus — Ancient city of Phrygia in modern-day Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Laodicea_on_the_Lycus",
+      "notability": 74
+    },
+    {
+      "id": "denizli-ploutonion-at-hierapolis",
+      "name": "Ploutonion at Hierapolis",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.926667,
+      "lng": 29.126111,
+      "condition": "Ancient shrine to god Pluto in Denizli, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ploutonion_at_Hierapolis",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Denizli, Aegean",
+      "summary": "Ploutonion at Hierapolis — Ancient shrine to god Pluto in Denizli, Turkey."
+    },
+    {
+      "id": "denizli-tripolis",
+      "name": "Tripolis",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.038898,
+      "lng": 28.951034,
+      "condition": "Ancient city at the crossroads of Caria, Lydia, and Phrygia in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tripolis_on_the_Meander",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Tripolis on the Meander",
+      "location": "Denizli, Aegean",
+      "summary": "Tripolis — Ancient city at the crossroads of Caria, Lydia, and Phrygia in modern-day Turkey."
+    },
+    {
+      "id": "denizli-denizli-atat-rk-stadium",
+      "name": "Denizli Atatürk Stadium",
+      "built": 1950,
+      "yearDisplay": "1950",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 37.7659,
+      "lng": 29.0823,
+      "condition": "Association football stadium in Denizli, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Denizli_Atatürk_Stadium",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Denizli, Aegean",
+      "summary": "Denizli Atatürk Stadium — Association football stadium in Denizli, Turkey."
+    },
+    {
+      "id": "denizli-lake-i-kl",
+      "name": "Lake Işıklı",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.2316,
+      "lng": 29.9003,
+      "condition": "Lake in Denizli, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Işıklı",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Denizli, Aegean",
+      "summary": "Lake Işıklı — Lake in Denizli, Turkey."
+    },
+    {
+      "id": "denizli-mount-honaz",
+      "name": "Mount Honaz",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.678611,
+      "lng": 29.2845,
+      "condition": "Mountain in Honaz, Denizli, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Honaz",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Denizli, Aegean",
+      "summary": "Mount Honaz — Mountain in Honaz, Denizli, Turkey."
+    },
+    {
+      "id": "denizli-pamukkale",
+      "name": "Pamukkale",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 37.9236,
+      "lng": 29.1223,
+      "location": "Denizli, Aegean",
+      "condition": "Hot springs in Denizli, Turkey",
+      "summary": "Pamukkale — Hot springs in Denizli, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pamukkale",
+      "notability": 110
+    }
+  ]
+}

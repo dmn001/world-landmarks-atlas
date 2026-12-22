@@ -1,0 +1,43 @@
+{
+  "slug": "south-kalimantan",
+  "name": "South Kalimantan",
+  "nation": "Kalimantan",
+  "tagline": "Kalimantan · 1 Notable Landmarks",
+  "bbox": [
+    114.3107,
+    -4.8278,
+    116.5729,
+    -1.3607
+  ],
+  "camera": {
+    "center": [
+      115.4418,
+      -2.7725
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "south-kalimantan-meratus-mountains",
+      "name": "Meratus Mountains",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -2.75,
+      "lng": 115.666667,
+      "condition": "Mountain in South Kalimantan, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Meratus_Mountains",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "South Kalimantan, Kalimantan",
+      "summary": "Meratus Mountains — Mountain in South Kalimantan, Indonesia."
+    }
+  ]
+}

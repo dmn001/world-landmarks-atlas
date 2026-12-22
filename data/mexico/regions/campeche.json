@@ -1,0 +1,264 @@
+{
+  "slug": "campeche",
+  "name": "Campeche",
+  "nation": "Southern Mexico",
+  "tagline": "Southern Mexico · 12 Notable Landmarks",
+  "bbox": [
+    -92.4861,
+    17.802,
+    -89.0135,
+    20.824
+  ],
+  "camera": {
+    "center": [
+      -90.7498,
+      19.313
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "campeche-balamku",
+      "name": "Balamku",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 18.560194,
+      "lng": -89.944361,
+      "condition": "Archaeological Maya site in Campeche, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Balamku",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campeche, Southern Mexico",
+      "summary": "Balamku — Archaeological Maya site in Campeche, Mexico."
+    },
+    {
+      "id": "campeche-becan",
+      "name": "Becan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 18.516667,
+      "lng": -89.466667,
+      "condition": "Archaeological site in Campeche, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Becan",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campeche, Southern Mexico",
+      "summary": "Becan — Archaeological site in Campeche, Mexico."
+    },
+    {
+      "id": "campeche-calakmul",
+      "name": "Calakmul",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 18.105,
+      "lng": -89.810556,
+      "location": "Campeche, Southern Mexico",
+      "condition": "UNESCO World Heritage Site · Maya archaeological site in Campeche, Mexico",
+      "summary": "Calakmul — UNESCO World Heritage Site · Maya archaeological site in Campeche, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Calakmul",
+      "notability": 113
+    },
+    {
+      "id": "campeche-calakmul-biosphere-reserve",
+      "name": "Calakmul Biosphere Reserve",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 18.612,
+      "lng": -89.548,
+      "location": "Campeche, Southern Mexico",
+      "condition": "UNESCO World Heritage Site · Reserve in Yucatan, Campeche, Mexico",
+      "summary": "Calakmul Biosphere Reserve — UNESCO World Heritage Site · Reserve in Yucatan, Campeche, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Calakmul_Biosphere_Reserve",
+      "notability": 61
+    },
+    {
+      "id": "campeche-chicann",
+      "name": "Chicanná",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 18.506917,
+      "lng": -89.486333,
+      "condition": "Ancient Mayan town in Campeche, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chicanná",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campeche, Southern Mexico",
+      "summary": "Chicanná — Ancient Mayan town in Campeche, Mexico."
+    },
+    {
+      "id": "campeche-edzna",
+      "name": "Edzna",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 19.596778,
+      "lng": -90.229083,
+      "condition": "Maya archaeological site in Campeche, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Edzna",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campeche, Southern Mexico",
+      "summary": "Edzna — Maya archaeological site in Campeche, Mexico."
+    },
+    {
+      "id": "campeche-jaina-island",
+      "name": "Jaina Island",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 20.208611,
+      "lng": -90.484167,
+      "condition": "Island in Campeche, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jaina_Island",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campeche, Southern Mexico",
+      "summary": "Jaina Island — Island in Campeche, Mexico."
+    },
+    {
+      "id": "campeche-r-o-bec",
+      "name": "Río Bec",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 18.373333,
+      "lng": -89.358889,
+      "condition": "Maya archaeological site in Campeche, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Río_Bec",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campeche, Southern Mexico",
+      "summary": "Río Bec — Maya archaeological site in Campeche, Mexico."
+    },
+    {
+      "id": "campeche-valeriana",
+      "name": "Valeriana",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 18.9025,
+      "lng": -89.3175,
+      "condition": "Ancient Maya city in Campeche, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Valeriana_(archaeological_site)",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campeche, Southern Mexico",
+      "summary": "Valeriana — Ancient Maya city in Campeche, Mexico."
+    },
+    {
+      "id": "campeche-xpuhil",
+      "name": "Xpuhil",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 18.510028,
+      "lng": -89.404472,
+      "condition": "Maya archaeological site in Campeche, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xpuhil",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campeche, Southern Mexico",
+      "summary": "Xpuhil — Maya archaeological site in Campeche, Mexico."
+    },
+    {
+      "id": "campeche-xtampak",
+      "name": "Xtampak",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 19.771889,
+      "lng": -89.598694,
+      "condition": "Mayan archaeological site in Campeche, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xtampak",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campeche, Southern Mexico",
+      "summary": "Xtampak — Mayan archaeological site in Campeche, Mexico."
+    },
+    {
+      "id": "campeche-laguna-de-t-rminos",
+      "name": "Laguna de Términos",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 18.607861,
+      "lng": -91.555833,
+      "condition": "Largest and one of biologically the richest tidal lagoons located entirely on the Gulf Coast of Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Laguna_de_Términos",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Campeche, Southern Mexico",
+      "summary": "Laguna de Términos — Largest and one of biologically the richest tidal lagoons located entirely on the Gulf Coast of Mexico."
+    }
+  ]
+}

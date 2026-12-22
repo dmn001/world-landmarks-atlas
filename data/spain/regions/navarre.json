@@ -1,0 +1,410 @@
+{
+  "slug": "navarre",
+  "name": "Navarre",
+  "nation": "Northern Spain",
+  "tagline": "Northern Spain · 19 Notable Landmarks",
+  "bbox": [
+    -2.4945,
+    41.9089,
+    -0.745,
+    43.3049
+  ],
+  "camera": {
+    "center": [
+      -1.6198,
+      42.6069
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "navarre-monastery-of-irache",
+      "name": "Monastery of Irache",
+      "built": 800,
+      "yearDisplay": "800",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "medieval",
+      "lat": 42.650055,
+      "lng": -2.0432,
+      "condition": "Cultural property in Ayegui, Navarre, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_Irache",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Navarre, Northern Spain",
+      "summary": "Monastery of Irache — Cultural property in Ayegui, Navarre, Spain."
+    },
+    {
+      "id": "navarre-church-of-saint-mary-of-eunate",
+      "name": "Church of Saint Mary of Eunate",
+      "built": 1170,
+      "yearDisplay": "1170",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.672222,
+      "lng": -1.761667,
+      "condition": "Church in Navarre, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Saint_Mary_of_Eunate",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Navarre, Northern Spain",
+      "summary": "Church of Saint Mary of Eunate — Church in Navarre, Spain."
+    },
+    {
+      "id": "navarre-tudela-cathedral",
+      "name": "Tudela Cathedral",
+      "built": 1200,
+      "yearDisplay": "1200",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.0637,
+      "lng": -1.60517,
+      "condition": "Cultural property in Tudela, Navarre, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tudela_Cathedral",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Navarre, Northern Spain",
+      "summary": "Tudela Cathedral — Cultural property in Tudela, Navarre, Spain."
+    },
+    {
+      "id": "navarre-pamplona-cathedral",
+      "name": "Pamplona Cathedral",
+      "built": 1394,
+      "yearDisplay": "1394",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.819722,
+      "lng": -1.641111,
+      "condition": "Cathedral in Navarre, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pamplona_Cathedral",
+      "notability": 65,
+      "themes": [
+        "historic"
+      ],
+      "location": "Navarre, Northern Spain",
+      "summary": "Pamplona Cathedral — Cathedral in Navarre, Spain."
+    },
+    {
+      "id": "navarre-citadel-of-pamplona",
+      "name": "Citadel of Pamplona",
+      "built": 1571,
+      "yearDisplay": "1571",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 42.811944,
+      "lng": -1.649167,
+      "condition": "Cultural property in Pamplona, Navarre, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Citadel_of_Pamplona",
+      "notability": 37,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Navarre, Northern Spain",
+      "summary": "Citadel of Pamplona — Cultural property in Pamplona, Navarre, Spain."
+    },
+    {
+      "id": "navarre-castle-of-xabier",
+      "name": "Castle of Xabier",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 42.594028,
+      "lng": -1.215833,
+      "condition": "Castle in Javier, Navarre, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Xavier",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Castle of Xavier",
+      "location": "Navarre, Northern Spain",
+      "summary": "Castle of Xabier — Castle in Javier, Navarre, Spain."
+    },
+    {
+      "id": "navarre-church-of-santa-mar-a-la-real",
+      "name": "Church of Santa María la Real",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 42.577037,
+      "lng": -1.285301,
+      "condition": "Cultural property in Sangüesa, Navarre, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Santa_María_la_Real,_Sangüesa",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Church of Santa María la Real, Sangüesa",
+      "location": "Navarre, Northern Spain",
+      "summary": "Church of Santa María la Real — Cultural property in Sangüesa, Navarre, Spain."
+    },
+    {
+      "id": "navarre-circuito-de-navarra",
+      "name": "Circuito de Navarra",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 42.561058,
+      "lng": -2.163614,
+      "condition": "Motorsport track in Navarre, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Circuito_de_Navarra",
+      "notability": 42,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Navarre, Northern Spain",
+      "summary": "Circuito de Navarra — Motorsport track in Navarre, Spain."
+    },
+    {
+      "id": "navarre-imperial-canal-of-aragon",
+      "name": "Imperial Canal of Aragon",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 42.026264,
+      "lng": -1.560233,
+      "condition": "Irrigation and navigation channel in Navarra and in the province of Zaragoza, Spain. Asset of Cultural Interest",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Imperial_Canal_of_Aragon",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Navarre, Northern Spain",
+      "summary": "Imperial Canal of Aragon — Irrigation and navigation channel in Navarra and in the province of Zaragoza, Spain. Asset of Cultural Interest."
+    },
+    {
+      "id": "navarre-palacio-de-los-reyes-de-navarra-estella",
+      "name": "Palacio de los Reyes de Navarra, Estella",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 42.6694,
+      "lng": -2.0297,
+      "condition": "Cultural property in Estella, Navarre, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_the_Kings_of_Navarre,_Estella",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Palace of the Kings of Navarre, Estella",
+      "location": "Navarre, Northern Spain",
+      "summary": "Palacio de los Reyes de Navarra, Estella — Cultural property in Estella, Navarre, Spain."
+    },
+    {
+      "id": "navarre-san-esteban-de-deyo",
+      "name": "San Esteban de Deyo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 42.633889,
+      "lng": -2.106389,
+      "condition": "Cultural property in Villamayor de Monjardín, Navarre, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Esteban_de_Deyo",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Navarre, Northern Spain",
+      "summary": "San Esteban de Deyo — Cultural property in Villamayor de Monjardín, Navarre, Spain."
+    },
+    {
+      "id": "navarre-san-nicol-s",
+      "name": "San Nicolás",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 42.815767,
+      "lng": -1.644975,
+      "condition": "Cultural property in Pamplona, Navarre, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Nicholas'_Church,_Pamplona",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "St Nicholas' Church, Pamplona",
+      "location": "Navarre, Northern Spain",
+      "summary": "San Nicolás — Cultural property in Pamplona, Navarre, Spain."
+    },
+    {
+      "id": "navarre-fort-san-crist-bal",
+      "name": "Fort San Cristóbal",
+      "built": 1910,
+      "yearDisplay": "1910",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 42.855972,
+      "lng": -1.66633,
+      "condition": "Cultural property in Pamplona, Navarre, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_San_Cristóbal_(Spain)",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Navarre, Northern Spain",
+      "summary": "Fort San Cristóbal — Cultural property in Pamplona, Navarre, Spain."
+    },
+    {
+      "id": "navarre-harpea-s-cave",
+      "name": "Harpea's Cave",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.033102,
+      "lng": -1.179998,
+      "condition": "Anticline cave on the Franco-Spanish border in Navarre, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Harpea's_Cave",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Navarre, Northern Spain",
+      "summary": "Harpea's Cave — Anticline cave on the Franco-Spanish border in Navarre, Spain."
+    },
+    {
+      "id": "navarre-irati-forest",
+      "name": "Irati Forest",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.0,
+      "lng": -1.08333,
+      "condition": "Forest in Spain and France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Irati_Forest",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Navarre, Northern Spain",
+      "summary": "Irati Forest — Forest in Spain and France."
+    },
+    {
+      "id": "navarre-montejurra",
+      "name": "Montejurra",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.631111,
+      "lng": -2.044722,
+      "condition": "Mountain of the Basque Mountains in Navarre, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Montejurra",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Navarre, Northern Spain",
+      "summary": "Montejurra — Mountain of the Basque Mountains in Navarre, Spain."
+    },
+    {
+      "id": "navarre-museum-of-navarre",
+      "name": "Museum of Navarre",
+      "built": 1956,
+      "yearDisplay": "1956",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 42.8195,
+      "lng": -1.6464,
+      "condition": "Cultural property in Pamplona, Navarre, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_of_Navarre,_Pamplona",
+      "notability": 36,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Museum of Navarre, Pamplona",
+      "location": "Navarre, Northern Spain",
+      "summary": "Museum of Navarre — Cultural property in Pamplona, Navarre, Spain."
+    },
+    {
+      "id": "navarre-el-sadar-stadium",
+      "name": "El Sadar Stadium",
+      "built": 1967,
+      "yearDisplay": "1967",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 42.796667,
+      "lng": -1.636944,
+      "condition": "Association football stadium in Pamplona, Navarre, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Sadar_Stadium",
+      "notability": 67,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Navarre, Northern Spain",
+      "summary": "El Sadar Stadium — Association football stadium in Pamplona, Navarre, Spain."
+    },
+    {
+      "id": "navarre-bardenas-reales",
+      "name": "Bardenas Reales",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.19,
+      "lng": -1.5,
+      "condition": "Semi-desert natural region in Navarre, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bardenas_Reales",
+      "notability": 66,
+      "themes": [
+        "nature"
+      ],
+      "location": "Navarre, Northern Spain",
+      "summary": "Bardenas Reales — Semi-desert natural region in Navarre, Spain."
+    }
+  ]
+}

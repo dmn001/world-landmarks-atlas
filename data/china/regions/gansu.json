@@ -1,0 +1,494 @@
+{
+  "slug": "gansu",
+  "name": "Gansu",
+  "nation": "Northwest China",
+  "tagline": "Northwest China · 23 Notable Landmarks",
+  "bbox": [
+    92.7645,
+    32.5943,
+    108.7053,
+    42.7871
+  ],
+  "camera": {
+    "center": [
+      100.7349,
+      37.6907
+    ],
+    "zoom": 4.8,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "gansu-yangguan",
+      "name": "Yangguan",
+      "built": -120,
+      "yearDisplay": "120 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 39.92725,
+      "lng": 94.05904,
+      "condition": "Western Han dynasty pass and watch tower near Dunhuang, Gansu province, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yang_Pass",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Yang Pass",
+      "location": "Gansu, Northwest China",
+      "summary": "Yangguan — Western Han dynasty pass and watch tower near Dunhuang, Gansu province, China."
+    },
+    {
+      "id": "gansu-yongtai-fortress",
+      "name": "Yongtai Fortress",
+      "built": 1608,
+      "yearDisplay": "1608",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "renaissance",
+      "lat": 37.1359,
+      "lng": 103.8463,
+      "condition": "Fortress in Jingtai, Baiyin, Gansu, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yongtai_Fortress",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gansu, Northwest China",
+      "summary": "Yongtai Fortress — Fortress in Jingtai, Baiyin, Gansu, China."
+    },
+    {
+      "id": "gansu-labrang-monastery",
+      "name": "Labrang Monastery",
+      "built": 1709,
+      "yearDisplay": "1709",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 35.194122,
+      "lng": 102.504918,
+      "condition": "Monastery in Xiahe County, Gansu, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Labrang_Monastery",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gansu, Northwest China",
+      "summary": "Labrang Monastery — Monastery in Xiahe County, Gansu, China."
+    },
+    {
+      "id": "gansu-baishiya-karst-cave",
+      "name": "Baishiya Karst Cave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 35.448056,
+      "lng": 102.571389,
+      "condition": "Buddhist sanctuary and paleoanthrological site on the Tibetan Plateau in Gansu, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baishiya_Karst_Cave",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gansu, Northwest China",
+      "summary": "Baishiya Karst Cave — Buddhist sanctuary and paleoanthrological site on the Tibetan Plateau in Gansu, China."
+    },
+    {
+      "id": "gansu-bingling-temple",
+      "name": "Bingling Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 35.80551,
+      "lng": 103.044378,
+      "condition": "Buddhist caves and sculptures in Yongjing County, Gansu, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bingling_Temple",
+      "notability": 55,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Gansu, Northwest China",
+      "summary": "Bingling Temple — Buddhist caves and sculptures in Yongjing County, Gansu, China."
+    },
+    {
+      "id": "gansu-dadiwan-culture",
+      "name": "Dadiwan culture",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 35.010278,
+      "lng": 105.913611,
+      "condition": "Neolithic culture in Gansu, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dadiwan_culture",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gansu, Northwest China",
+      "summary": "Dadiwan culture — Neolithic culture in Gansu, China."
+    },
+    {
+      "id": "gansu-dafo-temple-q1563554",
+      "name": "Dafo Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 38.93,
+      "lng": 100.454167,
+      "condition": "Building in Zhangye, Gansu, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dafo_Temple_(Zhangye)",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gansu, Northwest China",
+      "summary": "Dafo Temple — Building in Zhangye, Gansu, China."
+    },
+    {
+      "id": "gansu-fangmatan",
+      "name": "Fangmatan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 34.412902,
+      "lng": 106.100042,
+      "condition": "Archeological site located near Tianshui in China's Gansu province",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fangmatan",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gansu, Northwest China",
+      "summary": "Fangmatan — Archeological site located near Tianshui in China's Gansu province."
+    },
+    {
+      "id": "gansu-jiayuguan",
+      "name": "Jiayuguan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 39.80146,
+      "lng": 98.21618,
+      "condition": "Mountain pass in Gansu, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jiayu_Pass",
+      "notability": 66,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Jiayu Pass",
+      "location": "Gansu, Northwest China",
+      "summary": "Jiayuguan — Mountain pass in Gansu, China."
+    },
+    {
+      "id": "gansu-liqian",
+      "name": "Liqian",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.1952,
+      "lng": 101.8698,
+      "condition": "Village in Gansu province, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Liqian",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gansu, Northwest China",
+      "summary": "Liqian — Village in Gansu province, China."
+    },
+    {
+      "id": "gansu-maijishan-grottoes",
+      "name": "Maijishan Grottoes",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 34.350136,
+      "lng": 106.005973,
+      "condition": "Cave in Gansu, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maijishan_Grottoes",
+      "notability": 55,
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "location": "Gansu, Northwest China",
+      "summary": "Maijishan Grottoes — Cave in Gansu, China."
+    },
+    {
+      "id": "gansu-mogao-caves",
+      "name": "Mogao Caves",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "era": "industrial",
+      "lat": 40.037222,
+      "lng": 94.804167,
+      "location": "Gansu, Northwest China",
+      "condition": "UNESCO World Heritage Site · Caves in Dunhuang City, Gansu, China",
+      "summary": "Mogao Caves — UNESCO World Heritage Site · Caves in Dunhuang City, Gansu, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mogao_Caves",
+      "notability": 129
+    },
+    {
+      "id": "gansu-suoyang-city",
+      "name": "Suoyang City",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.2467,
+      "lng": 96.2027,
+      "condition": "Suoyang City, Gansu, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Suoyang_City",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gansu, Northwest China",
+      "summary": "Suoyang City — Suoyang City, Gansu, China."
+    },
+    {
+      "id": "gansu-tiantishan-grottoes",
+      "name": "Tiantishan Grottoes",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.565556,
+      "lng": 102.740278,
+      "condition": "Building in Tiantishan Grottoes, Gansu, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tiantishan_Caves",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Tiantishan Caves",
+      "location": "Gansu, Northwest China",
+      "summary": "Tiantishan Grottoes — Building in Tiantishan Grottoes, Gansu, China."
+    },
+    {
+      "id": "gansu-western-thousand-buddha-caves",
+      "name": "Western Thousand Buddha Caves",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 39.976857,
+      "lng": 94.36655,
+      "condition": "Buddhist site in Gansu, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Western_Thousand_Buddha_Caves",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gansu, Northwest China",
+      "summary": "Western Thousand Buddha Caves — Buddhist site in Gansu, China."
+    },
+    {
+      "id": "gansu-white-horse-pagoda-dunhuang",
+      "name": "White Horse Pagoda, Dunhuang",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.1308,
+      "lng": 94.6485,
+      "condition": "Notable landmark in Gansu, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/White_Horse_Pagoda,_Dunhuang",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gansu, Northwest China",
+      "summary": "White Horse Pagoda, Dunhuang — Notable landmark in Gansu, China."
+    },
+    {
+      "id": "gansu-xiguan-mosque",
+      "name": "Xiguan Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.0596,
+      "lng": 103.812,
+      "condition": "Mosque in Gansu, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xiguan_Mosque",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gansu, Northwest China",
+      "summary": "Xiguan Mosque — Mosque in Gansu, China."
+    },
+    {
+      "id": "gansu-yulin-caves",
+      "name": "Yulin Caves",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.059154,
+      "lng": 95.936136,
+      "condition": "Painted caves in Guazhou County, Gansu province, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yulin_Caves",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gansu, Northwest China",
+      "summary": "Yulin Caves — Painted caves in Guazhou County, Gansu province, China."
+    },
+    {
+      "id": "gansu-yumen-pass",
+      "name": "Yumen Pass",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.352172,
+      "lng": 93.863826,
+      "condition": "Mountain pass in Gansu, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yumen_Pass",
+      "notability": 61,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gansu, Northwest China",
+      "summary": "Yumen Pass — Mountain pass in Gansu, China."
+    },
+    {
+      "id": "gansu-zhongshan-bridge",
+      "name": "Zhongshan Bridge",
+      "built": 1909,
+      "yearDisplay": "1909",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.064722,
+      "lng": 103.814528,
+      "condition": "Steel bridge in Gansu, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zhongshan_Bridge",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gansu, Northwest China",
+      "summary": "Zhongshan Bridge — Steel bridge in Gansu, China."
+    },
+    {
+      "id": "gansu-crescent-lake",
+      "name": "Crescent Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.086667,
+      "lng": 94.669444,
+      "condition": "Lake in Dunhuang, Gansu, People's Republic of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Crescent_Lake_(Dunhuang)",
+      "notability": 58,
+      "themes": [
+        "nature"
+      ],
+      "location": "Gansu, Northwest China",
+      "summary": "Crescent Lake — Lake in Dunhuang, Gansu, People's Republic of China."
+    },
+    {
+      "id": "gansu-kongtongshan-national-park",
+      "name": "Kongtongshan National Park",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 35.5767,
+      "lng": 106.5192,
+      "condition": "Mountain in Gansu, People's Republic of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kongtong_Mountains",
+      "notability": 32,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "aliases": "Kongtong Mountains",
+      "location": "Gansu, Northwest China",
+      "summary": "Kongtongshan National Park — Mountain in Gansu, People's Republic of China."
+    },
+    {
+      "id": "gansu-singing-sand-dunes",
+      "name": "Singing Sand Dunes",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.084553,
+      "lng": 94.675111,
+      "condition": "Sand hill in Dunhuang, Jiuquan, Gansu, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Singing_Sand_Dunes_(Dunhuang)",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Gansu, Northwest China",
+      "summary": "Singing Sand Dunes — Sand hill in Dunhuang, Jiuquan, Gansu, China."
+    }
+  ]
+}

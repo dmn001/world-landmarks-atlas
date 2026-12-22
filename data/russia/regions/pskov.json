@@ -1,0 +1,247 @@
+{
+  "slug": "pskov",
+  "name": "Pskov",
+  "nation": "Northwest Russia",
+  "tagline": "Northwest Russia · 11 Notable Landmarks",
+  "bbox": [
+    27.328,
+    55.5778,
+    31.5106,
+    59.0144
+  ],
+  "camera": {
+    "center": [
+      29.4193,
+      57.2961
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "pskov-mirozhsky-monastery",
+      "name": "Mirozhsky Monastery",
+      "built": 1156,
+      "yearDisplay": "1156",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 57.8056,
+      "lng": 28.3292,
+      "condition": "Monastery complex in Pskov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mirozhsky_Monastery",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Pskov, Northwest Russia",
+      "summary": "Mirozhsky Monastery — Monastery complex in Pskov, Russia."
+    },
+    {
+      "id": "pskov-pskovo-pechersky-dormition-monastery",
+      "name": "Pskovo-Pechersky Dormition Monastery",
+      "built": 1401,
+      "yearDisplay": "1401",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 57.810278,
+      "lng": 27.614722,
+      "condition": "Russian Orthodox male monastery in Pechory, Pskov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pskov-Caves_Monastery",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Pskov-Caves Monastery",
+      "location": "Pskov, Northwest Russia",
+      "summary": "Pskovo-Pechersky Dormition Monastery — Russian Orthodox male monastery in Pechory, Pskov, Russia."
+    },
+    {
+      "id": "pskov-gdov-kremlin",
+      "name": "Gdov Kremlin",
+      "built": 1431,
+      "yearDisplay": "1431",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 58.74,
+      "lng": 27.82,
+      "condition": "Middle ages fortress in Gdov, Pskov Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gdov_Kremlin",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Pskov, Northwest Russia",
+      "summary": "Gdov Kremlin — Middle ages fortress in Gdov, Pskov Oblast, Russia."
+    },
+    {
+      "id": "pskov-trinity-cathedral-in-pskov",
+      "name": "Trinity Cathedral in Pskov",
+      "built": 1682,
+      "yearDisplay": "1682",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 57.82216,
+      "lng": 28.32904,
+      "condition": "Cathedral in Pskov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trinity_Cathedral,_Pskov",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Trinity Cathedral, Pskov",
+      "location": "Pskov, Northwest Russia",
+      "summary": "Trinity Cathedral in Pskov — Cathedral in Pskov, Russia."
+    },
+    {
+      "id": "pskov-churches-of-the-pskov-school-of-architecture",
+      "name": "Churches of the Pskov School of Architecture",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 57.8072,
+      "lng": 28.3286,
+      "condition": "World Heritage site in Pskov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Churches_of_the_Pskov_School_of_Architecture",
+      "notability": 69,
+      "themes": [
+        "historic"
+      ],
+      "location": "Pskov, Northwest Russia",
+      "summary": "Churches of the Pskov School of Architecture — World Heritage site in Pskov, Russia."
+    },
+    {
+      "id": "pskov-pskov-krom",
+      "name": "Pskov Krom",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 57.821389,
+      "lng": 28.329444,
+      "condition": "Ancient citadel in Pskov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pskov_Krom",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Pskov, Northwest Russia",
+      "summary": "Pskov Krom — Ancient citadel in Pskov, Russia."
+    },
+    {
+      "id": "pskov-mikhaylovskoye-museum-reserve",
+      "name": "Mikhaylovskoye Museum Reserve",
+      "built": 1922,
+      "yearDisplay": "1922",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 57.060978,
+      "lng": 28.91939,
+      "condition": "Museum in Pskov, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mikhaylovskoye_Museum_Reserve",
+      "notability": 36,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Pskov, Northwest Russia",
+      "summary": "Mikhaylovskoye Museum Reserve — Museum in Pskov, Russia."
+    },
+    {
+      "id": "pskov-lake-peipus",
+      "name": "Lake Peipus",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 58.676667,
+      "lng": 27.491667,
+      "location": "Pskov, Northwest Russia",
+      "condition": "Lake in Estonia and Russia, including Lake Pihkva",
+      "summary": "Lake Peipus — Lake in Estonia and Russia, including Lake Pihkva.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Peipus",
+      "notability": 101
+    },
+    {
+      "id": "pskov-lake-peipus-q2627792",
+      "name": "Lake Peipus",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 58.637792,
+      "lng": 27.503428,
+      "condition": "Lake in Estonia and Russia, excluding Lake Pskov",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Peipsi",
+      "notability": 48,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Peipsi",
+      "location": "Pskov, Northwest Russia",
+      "summary": "Lake Peipus — Lake in Estonia and Russia, excluding Lake Pskov."
+    },
+    {
+      "id": "pskov-lake-pihkva",
+      "name": "Lake Pihkva",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 58.004518,
+      "lng": 28.01195,
+      "condition": "Lake in Russia and Estonia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Pihkva",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Pskov, Northwest Russia",
+      "summary": "Lake Pihkva — Lake in Russia and Estonia."
+    },
+    {
+      "id": "pskov-sebezhsky-national-park",
+      "name": "Sebezhsky National Park",
+      "built": 1996,
+      "yearDisplay": "1996",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 56.266667,
+      "lng": 28.5,
+      "condition": "National park in the Pskov region in Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sebezhsky_National_Park",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Pskov, Northwest Russia",
+      "summary": "Sebezhsky National Park — National park in the Pskov region in Russia."
+    }
+  ]
+}

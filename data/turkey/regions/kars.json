@@ -1,0 +1,248 @@
+{
+  "slug": "kars",
+  "name": "Kars",
+  "nation": "Eastern Anatolia",
+  "tagline": "Eastern Anatolia · 11 Notable Landmarks",
+  "bbox": [
+    42.1504,
+    39.9221,
+    43.7294,
+    41.1066
+  ],
+  "camera": {
+    "center": [
+      42.9399,
+      40.5144
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "kars-tekor-basilica",
+      "name": "Tekor Basilica",
+      "built": 500,
+      "yearDisplay": "500",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 40.371389,
+      "lng": 43.414722,
+      "condition": "Church building in Kars Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tekor_Church",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Tekor Church",
+      "location": "Kars, Eastern Anatolia",
+      "summary": "Tekor Basilica — Church building in Kars Province, Turkey."
+    },
+    {
+      "id": "kars-khtzkonk-monastery",
+      "name": "Khtzkonk Monastery",
+      "built": 601,
+      "yearDisplay": "601",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.380556,
+      "lng": 43.376389,
+      "condition": "Armenian monastery in Kars, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khtzkonk_Monastery",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kars, Eastern Anatolia",
+      "summary": "Khtzkonk Monastery — Armenian monastery in Kars, Turkey."
+    },
+    {
+      "id": "kars-men-ehr-mosque",
+      "name": "Menüçehr Mosque",
+      "built": 900,
+      "yearDisplay": "900",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.5052,
+      "lng": 43.5701,
+      "condition": "Mosque in Kars, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Menucihr_Mosque",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Menucihr Mosque",
+      "location": "Kars, Eastern Anatolia",
+      "summary": "Menüçehr Mosque — Mosque in Kars, Turkey."
+    },
+    {
+      "id": "kars-church-of-the-holy-apostles-of-ani",
+      "name": "Church of the Holy Apostles of Ani",
+      "built": 1000,
+      "yearDisplay": "1000",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 40.5087,
+      "lng": 43.5707,
+      "condition": "Armenian Church in Ani, Kars, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Apostles_(Ani)",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Church of the Holy Apostles (Ani)",
+      "location": "Kars, Eastern Anatolia",
+      "summary": "Church of the Holy Apostles of Ani — Armenian Church in Ani, Kars, Turkey."
+    },
+    {
+      "id": "kars-cathedral-of-ani",
+      "name": "Cathedral of Ani",
+      "built": 1001,
+      "yearDisplay": "1001",
+      "ruinedYear": 1319,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 40.506111,
+      "lng": 43.572778,
+      "condition": "Armenian cathedral in Kars, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_Ani",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kars, Eastern Anatolia",
+      "summary": "Cathedral of Ani — Armenian cathedral in Kars, Turkey."
+    },
+    {
+      "id": "kars-castle-of-kars",
+      "name": "Castle of Kars",
+      "built": 1153,
+      "yearDisplay": "1153",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 40.613611,
+      "lng": 43.089722,
+      "condition": "Castle in Kars, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Kars",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kars, Eastern Anatolia",
+      "summary": "Castle of Kars — Castle in Kars, Turkey."
+    },
+    {
+      "id": "kars-ani",
+      "name": "Ani",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": 1319,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.5075,
+      "lng": 43.572778,
+      "location": "Kars, Eastern Anatolia",
+      "condition": "Ruined medieval Armenian city in Kars, Turkey, and UNESCO World Heritage Site",
+      "summary": "Ani — Ruined medieval Armenian city in Kars, Turkey, and UNESCO World Heritage Site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ani",
+      "notability": 121
+    },
+    {
+      "id": "kars-bagaran",
+      "name": "Bagaran",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.2,
+      "lng": 43.65,
+      "condition": "Capital in Kars, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bagaran_(ancient_city)",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kars, Eastern Anatolia",
+      "summary": "Bagaran — Capital in Kars, Turkey."
+    },
+    {
+      "id": "kars-cathedral-of-kars",
+      "name": "Cathedral of Kars",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.611306,
+      "lng": 43.091444,
+      "condition": "Armenian Cathedral converted into a Mosque in Kars, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_Kars",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kars, Eastern Anatolia",
+      "summary": "Cathedral of Kars — Armenian Cathedral converted into a Mosque in Kars, Turkey."
+    },
+    {
+      "id": "kars-cathedral-of-mren",
+      "name": "Cathedral of Mren",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.242125,
+      "lng": 43.662953,
+      "condition": "Armenian church built in the 7th century in Digor, Kars, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_Mren",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kars, Eastern Anatolia",
+      "summary": "Cathedral of Mren — Armenian church built in the 7th century in Digor, Kars, Turkey."
+    },
+    {
+      "id": "kars-church-of-saint-gregory-of-tigran-honents",
+      "name": "Church of Saint Gregory of Tigran Honents",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.5059,
+      "lng": 43.5787,
+      "condition": "Armenian Church in Ani, Kars, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Gregory_of_Tigran_Honents",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "St Gregory of Tigran Honents",
+      "location": "Kars, Eastern Anatolia",
+      "summary": "Church of Saint Gregory of Tigran Honents — Armenian Church in Ani, Kars, Turkey."
+    }
+  ]
+}

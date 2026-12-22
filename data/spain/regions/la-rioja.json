@@ -1,0 +1,247 @@
+{
+  "slug": "la-rioja",
+  "name": "La Rioja",
+  "nation": "Northern Spain",
+  "tagline": "Northern Spain · 11 Notable Landmarks",
+  "bbox": [
+    -3.121,
+    41.9184,
+    -1.6858,
+    42.6441
+  ],
+  "camera": {
+    "center": [
+      -2.4034,
+      42.2812
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "la-rioja-cathedral-of-santo-domingo-de-la-calzada",
+      "name": "Cathedral of Santo Domingo de la Calzada",
+      "built": 1100,
+      "yearDisplay": "1100",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.441083,
+      "lng": -2.953528,
+      "condition": "Medieval cathedral in Santo Domingo de la Calzada, Spain. Has heritage listing",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santo_Domingo_de_la_Calzada_Cathedral",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Santo Domingo de la Calzada Cathedral",
+      "location": "La Rioja, Northern Spain",
+      "summary": "Cathedral of Santo Domingo de la Calzada — Medieval cathedral in Santo Domingo de la Calzada, Spain. Has heritage listing."
+    },
+    {
+      "id": "la-rioja-santa-mar-a-la-real-of-n-jera",
+      "name": "Santa María la Real of Nájera",
+      "built": 1100,
+      "yearDisplay": "1100",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.416111,
+      "lng": -2.735639,
+      "condition": "Cultural property in Nájera, La Rioja, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_María_la_Real_of_Nájera",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "La Rioja, Northern Spain",
+      "summary": "Santa María la Real of Nájera — Cultural property in Nájera, La Rioja, Spain."
+    },
+    {
+      "id": "la-rioja-hermitage-of-santa-mar-a-de-la-piscina",
+      "name": "Hermitage of Santa María de La Piscina",
+      "built": 1136,
+      "yearDisplay": "1136",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.578056,
+      "lng": -2.725833,
+      "condition": "Church in La Rioja, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hermitage_of_Santa_María_de_La_Piscina",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "La Rioja, Northern Spain",
+      "summary": "Hermitage of Santa María de La Piscina — Church in La Rioja, Spain."
+    },
+    {
+      "id": "la-rioja-church-of-san-bartolom",
+      "name": "Church of San Bartolomé",
+      "built": 1150,
+      "yearDisplay": "1150",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.467278,
+      "lng": -2.443639,
+      "condition": "Cultural property in Logroño, La Rioja, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_San_Bartolomé_(Logroño)",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "La Rioja, Northern Spain",
+      "summary": "Church of San Bartolomé — Cultural property in Logroño, La Rioja, Spain."
+    },
+    {
+      "id": "la-rioja-cathedral-of-santa-mar-a-of-calahorra",
+      "name": "Cathedral of Santa María of Calahorra",
+      "built": 1401,
+      "yearDisplay": "1401",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.298919,
+      "lng": -1.957528,
+      "condition": "Church building in Calahorra, La Rioja, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Calahorra_Cathedral",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Calahorra Cathedral",
+      "location": "La Rioja, Northern Spain",
+      "summary": "Cathedral of Santa María of Calahorra — Church building in Calahorra, La Rioja, Spain."
+    },
+    {
+      "id": "la-rioja-church-of-santa-mar-a-de-palacio",
+      "name": "Church of Santa María de Palacio",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 42.468083,
+      "lng": -2.444389,
+      "condition": "Cultural property in Logroño, La Rioja, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Santa_María_de_Palacio_(Logroño)",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "La Rioja, Northern Spain",
+      "summary": "Church of Santa María de Palacio — Cultural property in Logroño, La Rioja, Spain."
+    },
+    {
+      "id": "la-rioja-co-cathedral-of-santa-mar-a-de-la-redonda",
+      "name": "Co-cathedral of Santa María de la Redonda",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 42.46652,
+      "lng": -2.445526,
+      "condition": "Cathedral in La Rioja, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Co-Cathedral_of_Logroño",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Co-Cathedral of Logroño",
+      "location": "La Rioja, Northern Spain",
+      "summary": "Co-cathedral of Santa María de la Redonda — Cathedral in La Rioja, Spain."
+    },
+    {
+      "id": "la-rioja-monasteries-of-san-mill-n-de-la-cogolla",
+      "name": "Monasteries of San Millán de la Cogolla",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 42.325833,
+      "lng": -2.86505,
+      "location": "La Rioja, Northern Spain",
+      "condition": "UNESCO World Heritage Site · Religious institution in La Rioja, Spain",
+      "summary": "Monasteries of San Millán de la Cogolla — UNESCO World Heritage Site · Religious institution in La Rioja, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monasteries_of_San_Millán_de_la_Cogolla",
+      "notability": 73
+    },
+    {
+      "id": "la-rioja-monastery-of-san-mill-n-de-suso",
+      "name": "Monastery of San Millán de Suso",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 42.329389,
+      "lng": -2.872694,
+      "condition": "Notable landmark in La Rioja, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Millán_de_Suso",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "La Rioja, Northern Spain",
+      "summary": "Monastery of San Millán de Suso — Notable landmark in La Rioja, Spain."
+    },
+    {
+      "id": "la-rioja-monastery-of-santa-mar-a",
+      "name": "Monastery of Santa María",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 42.3925,
+      "lng": -2.844444,
+      "condition": "Cultural property in Cañas, La Rioja, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_Santa_María_(Cañas)",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "La Rioja, Northern Spain",
+      "summary": "Monastery of Santa María — Cultural property in Cañas, La Rioja, Spain."
+    },
+    {
+      "id": "la-rioja-estadio-las-gaunas",
+      "name": "Estadio Las Gaunas",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 42.453333,
+      "lng": -2.453333,
+      "condition": "Football stadium in Logroño, La Rioja, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Las_Gaunas",
+      "notability": 43,
+      "themes": [
+        "attraction"
+      ],
+      "location": "La Rioja, Northern Spain",
+      "summary": "Estadio Las Gaunas — Football stadium in Logroño, La Rioja, Spain."
+    }
+  ]
+}

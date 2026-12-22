@@ -1,0 +1,85 @@
+{
+  "slug": "zanjan",
+  "name": "Zanjan",
+  "nation": "Western Iran",
+  "tagline": "Western Iran · 3 Notable Landmarks",
+  "bbox": [
+    47.1876,
+    35.5558,
+    49.4043,
+    37.2315
+  ],
+  "camera": {
+    "center": [
+      48.296,
+      36.3936
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "zanjan-dashkasan-temple",
+      "name": "Dashkasan Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.330417,
+      "lng": 48.864861,
+      "condition": "Three cave complex in Soltaniyeh County, Iranian national heritage site in Zanjan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dashkasan",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Zanjan, Western Iran",
+      "summary": "Dashkasan Temple — Three cave complex in Soltaniyeh County, Iranian national heritage site in Zanjan, Iran."
+    },
+    {
+      "id": "zanjan-soltaniyeh",
+      "name": "Soltaniyeh",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 36.434722,
+      "lng": 48.7975,
+      "location": "Zanjan, Western Iran",
+      "condition": "UNESCO World Heritage Site · City in Zanjan Province, Iran",
+      "summary": "Soltaniyeh — UNESCO World Heritage Site · City in Zanjan Province, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Soltaniyeh",
+      "notability": 110
+    },
+    {
+      "id": "zanjan-soltaniyeh-dome",
+      "name": "Soltaniyeh Dome",
+      "aliases": "Dome of Soltaniyeh",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 36.433805,
+      "lng": 48.795943,
+      "location": "Zanjan, Western Iran",
+      "condition": "Mausoleum in Soltaniyeh, Iranian national heritage site in Zanjan",
+      "summary": "Soltaniyeh Dome — Mausoleum in Soltaniyeh, Iranian national heritage site in Zanjan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dome_of_Soltaniyeh",
+      "notability": 65
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "title": "France",
+  "unit": "region",
+  "unitPlural": "Regions",
+  "allSlug": "all-france",
+  "allName": "All France",
+  "allCamera": {
+    "center": [
+      2.2,
+      46.6
+    ],
+    "zoom": 5.4,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "groups": [
+    "Northern France",
+    "Western France",
+    "Eastern France",
+    "Southern France",
+    "Overseas France"
+  ],
+  "groupCameras": {
+    "Northern France": {
+      "center": [
+        1.1523,
+        49.6046
+      ],
+      "zoom": 6.2,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Western France": {
+      "center": [
+        -1.0074,
+        45.856
+      ],
+      "zoom": 5.5,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Eastern France": {
+      "center": [
+        5.1295,
+        47.1415
+      ],
+      "zoom": 5.5,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Southern France": {
+      "center": [
+        4.6212,
+        43.2454
+      ],
+      "zoom": 5.5,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Overseas France": {
+      "center": [
+        -2.9717,
+        -2.4288
+      ],
+      "zoom": 3.2,
+      "pitch": 40,
+      "bearing": 0
+    }
+  }
+}

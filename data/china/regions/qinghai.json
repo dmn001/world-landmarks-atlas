@@ -1,0 +1,283 @@
+{
+  "slug": "qinghai",
+  "name": "Qinghai",
+  "nation": "Northwest China",
+  "tagline": "Northwest China · 13 Notable Landmarks",
+  "bbox": [
+    89.4351,
+    31.5347,
+    103.0404,
+    39.3243
+  ],
+  "camera": {
+    "center": [
+      96.2378,
+      35.4295
+    ],
+    "zoom": 4.8,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "qinghai-dongguan-mosque",
+      "name": "Dongguan Mosque",
+      "built": 1380,
+      "yearDisplay": "1380",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 36.61542,
+      "lng": 101.79555,
+      "condition": "Mosque in Xining, Qinghai, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dongguan_Mosque",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Qinghai, Northwest China",
+      "summary": "Dongguan Mosque — Mosque in Xining, Qinghai, China."
+    },
+    {
+      "id": "qinghai-kumbum-monastery",
+      "name": "Kumbum Monastery",
+      "built": 1560,
+      "yearDisplay": "1560",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 36.49011,
+      "lng": 101.567121,
+      "condition": "Tibetan monastery in Lusar, Huangzhong County, Xining, Qinghai, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kumbum_Monastery",
+      "notability": 50,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Qinghai, Northwest China",
+      "summary": "Kumbum Monastery — Tibetan monastery in Lusar, Huangzhong County, Xining, Qinghai, China."
+    },
+    {
+      "id": "qinghai-fenghuoshan-tunnel",
+      "name": "Fenghuoshan Tunnel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 34.7,
+      "lng": 92.916667,
+      "condition": "Railway tunnel in Qinghai, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fenghuoshan_Tunnel",
+      "notability": 31,
+      "themes": [],
+      "location": "Qinghai, Northwest China",
+      "summary": "Fenghuoshan Tunnel — Railway tunnel in Qinghai, China."
+    },
+    {
+      "id": "qinghai-hoh-xil",
+      "name": "Hoh Xil",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 35.15,
+      "lng": 91.0,
+      "location": "Qinghai, Northwest China",
+      "condition": "UNESCO World Heritage Site · Plateau in Qinghai, China",
+      "summary": "Hoh Xil — UNESCO World Heritage Site · Plateau in Qinghai, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hoh_Xil",
+      "notability": 86
+    },
+    {
+      "id": "qinghai-lajia-ruins",
+      "name": "Lajia Ruins",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 35.86491,
+      "lng": 102.80441,
+      "condition": "Archaeological site in Guanting, Minhe County, Qinghai, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lajia",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Qinghai, Northwest China",
+      "summary": "Lajia Ruins — Archaeological site in Guanting, Minhe County, Qinghai, China."
+    },
+    {
+      "id": "qinghai-ma-bufang-mansion",
+      "name": "Ma Bufang Mansion",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.61744,
+      "lng": 101.80348,
+      "condition": "Building in Qinghai, People's Republic of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ma_Bufang_Mansion",
+      "notability": 31,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Qinghai, Northwest China",
+      "summary": "Ma Bufang Mansion — Building in Qinghai, People's Republic of China."
+    },
+    {
+      "id": "qinghai-amne-machin",
+      "name": "Amne Machin",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 34.798333,
+      "lng": 99.4625,
+      "condition": "Mountain in Qinghai, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amne_Machin",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Qinghai, Northwest China",
+      "summary": "Amne Machin — Mountain in Qinghai, China."
+    },
+    {
+      "id": "qinghai-chaka-salt-lake",
+      "name": "Chaka Salt Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.69765,
+      "lng": 99.09588,
+      "condition": "Lake of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chaka_Salt_Lake",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Qinghai, Northwest China",
+      "summary": "Chaka Salt Lake — Lake of China."
+    },
+    {
+      "id": "qinghai-gyaring-lake",
+      "name": "Gyaring Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 34.916667,
+      "lng": 97.266667,
+      "condition": "Lake of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gyaring_Lake",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Qinghai, Northwest China",
+      "summary": "Gyaring Lake — Lake of China."
+    },
+    {
+      "id": "qinghai-ngoring-lake",
+      "name": "Ngoring Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 34.9,
+      "lng": 97.7,
+      "condition": "Lake in Qinghai, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ngoring_Lake",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Qinghai, Northwest China",
+      "summary": "Ngoring Lake — Lake in Qinghai, China."
+    },
+    {
+      "id": "qinghai-qinghai-lake",
+      "name": "Qinghai Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 37.0,
+      "lng": 100.0,
+      "location": "Qinghai, Northwest China",
+      "condition": "Lake in Qinghai, China",
+      "summary": "Qinghai Lake — Lake in Qinghai, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qinghai_Lake",
+      "notability": 111
+    },
+    {
+      "id": "qinghai-sanjiangyuan",
+      "name": "Sanjiangyuan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 34.009167,
+      "lng": 96.206667,
+      "condition": "National park in West China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanjiangyuan",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Qinghai, Northwest China",
+      "summary": "Sanjiangyuan — National park in West China."
+    },
+    {
+      "id": "qinghai-longyangxia-dam",
+      "name": "Longyangxia Dam",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 36.122222,
+      "lng": 100.918333,
+      "condition": "Concrete dam on Yellow River in Qinghai, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Longyangxia_Dam",
+      "notability": 31,
+      "themes": [],
+      "location": "Qinghai, Northwest China",
+      "summary": "Longyangxia Dam — Concrete dam on Yellow River in Qinghai, China."
+    }
+  ]
+}

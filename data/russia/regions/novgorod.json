@@ -1,0 +1,390 @@
+{
+  "slug": "novgorod",
+  "name": "Novgorod",
+  "nation": "Northwest Russia",
+  "tagline": "Northwest Russia · 18 Notable Landmarks",
+  "bbox": [
+    29.6534,
+    56.9306,
+    36.2374,
+    59.4321
+  ],
+  "camera": {
+    "center": [
+      32.9454,
+      58.1813
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "novgorod-saint-sophia-cathedral",
+      "name": "Saint Sophia Cathedral",
+      "built": 1001,
+      "yearDisplay": "1001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 58.522222,
+      "lng": 31.276667,
+      "condition": "Novgorod in Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_Saint_Sophia,_Novgorod",
+      "notability": 68,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Cathedral of Saint Sophia, Novgorod",
+      "location": "Novgorod, Northwest Russia",
+      "summary": "Saint Sophia Cathedral — Novgorod in Russia."
+    },
+    {
+      "id": "novgorod-yuriev-monastery",
+      "name": "Yuriev Monastery",
+      "built": 1030,
+      "yearDisplay": "1030",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 58.486389,
+      "lng": 31.284722,
+      "condition": "Monastery in Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yuriev_Monastery",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Novgorod, Northwest Russia",
+      "summary": "Yuriev Monastery — Monastery in Novgorod, Russia."
+    },
+    {
+      "id": "novgorod-antoniev-monastery",
+      "name": "Antoniev Monastery",
+      "built": 1101,
+      "yearDisplay": "1101",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 58.539847,
+      "lng": 31.286794,
+      "condition": "Monastery in Veliky Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Antoniev_Monastery",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Novgorod, Northwest Russia",
+      "summary": "Antoniev Monastery — Monastery in Veliky Novgorod, Russia."
+    },
+    {
+      "id": "novgorod-khutyn-monastery",
+      "name": "Khutyn Monastery",
+      "built": 1101,
+      "yearDisplay": "1101",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 58.587,
+      "lng": 31.39518,
+      "condition": "Orthodox Christian monastery in Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khutyn_Monastery",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Novgorod, Northwest Russia",
+      "summary": "Khutyn Monastery — Orthodox Christian monastery in Novgorod, Russia."
+    },
+    {
+      "id": "novgorod-saint-nicholas-cathedral-novgorod",
+      "name": "Saint Nicholas Cathedral, Novgorod",
+      "built": 1113,
+      "yearDisplay": "1113",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 58.517778,
+      "lng": 31.285278,
+      "condition": "Church in Veliky Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Nicholas_Cathedral,_Novgorod",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Novgorod, Northwest Russia",
+      "summary": "Saint Nicholas Cathedral, Novgorod — Church in Veliky Novgorod, Russia."
+    },
+    {
+      "id": "novgorod-saint-nicholas-church-on-lipno-island",
+      "name": "Saint Nicholas Church on Lipno Island",
+      "built": 1292,
+      "yearDisplay": "1292",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 58.448912,
+      "lng": 31.348768,
+      "condition": "Church in Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lipno_Church",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Lipno Church",
+      "location": "Novgorod, Northwest Russia",
+      "summary": "Saint Nicholas Church on Lipno Island — Church in Novgorod, Russia."
+    },
+    {
+      "id": "novgorod-church-of-the-transfiguration-on-ilyina-street",
+      "name": "Church of the Transfiguration on Ilyina Street",
+      "built": 1374,
+      "yearDisplay": "1374",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 58.517442,
+      "lng": 31.295477,
+      "condition": "Russian Orthodox church in Veliky Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_the_Transfiguration_on_Ilyina_Street",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Novgorod, Northwest Russia",
+      "summary": "Church of the Transfiguration on Ilyina Street — Russian Orthodox church in Veliky Novgorod, Russia."
+    },
+    {
+      "id": "novgorod-vladychnaya-granovitaya-palata",
+      "name": "Vladychnaya (Granovitaya) Palata",
+      "built": 1433,
+      "yearDisplay": "1433",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "medieval",
+      "lat": 58.522778,
+      "lng": 31.276389,
+      "condition": "Monument in Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chamber_of_Facets",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Chamber of Facets",
+      "location": "Novgorod, Northwest Russia",
+      "summary": "Vladychnaya (Granovitaya) Palata — Monument in Novgorod, Russia."
+    },
+    {
+      "id": "novgorod-valday-iversky-monastery",
+      "name": "Valday Iversky Monastery",
+      "built": 1653,
+      "yearDisplay": "1653",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 57.98933,
+      "lng": 33.304228,
+      "condition": "Monastery in Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Valday_Iversky_Monastery",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Novgorod, Northwest Russia",
+      "summary": "Valday Iversky Monastery — Monastery in Novgorod, Russia."
+    },
+    {
+      "id": "novgorod-historic-monuments-of-novgorod-and-surroundings",
+      "name": "Historic Monuments of Novgorod and Surroundings",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 58.518333,
+      "lng": 31.285556,
+      "location": "Novgorod, Northwest Russia",
+      "condition": "World Heritage site in Novgorod, Russia",
+      "summary": "Historic Monuments of Novgorod and Surroundings — World Heritage site in Novgorod, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Monuments_of_Novgorod_and_Surroundings",
+      "notability": 72
+    },
+    {
+      "id": "novgorod-novgorod-detinets",
+      "name": "Novgorod Detinets",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 58.521549,
+      "lng": 31.27568,
+      "condition": "Fortress in Veliky Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Novgorod_Detinets",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Novgorod, Northwest Russia",
+      "summary": "Novgorod Detinets — Fortress in Veliky Novgorod, Russia."
+    },
+    {
+      "id": "novgorod-peryn",
+      "name": "Peryn",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 58.472778,
+      "lng": 31.273611,
+      "condition": "Pagan site near Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Peryn",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Novgorod, Northwest Russia",
+      "summary": "Peryn — Pagan site near Novgorod, Russia."
+    },
+    {
+      "id": "novgorod-rurikovo-gorodische",
+      "name": "Rurikovo Gorodische",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 58.494241,
+      "lng": 31.29792,
+      "condition": "Archeological site near Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ryurikovo_Gorodishche",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Ryurikovo Gorodishche",
+      "location": "Novgorod, Northwest Russia",
+      "summary": "Rurikovo Gorodische — Archeological site near Novgorod, Russia."
+    },
+    {
+      "id": "novgorod-yaroslav-s-court",
+      "name": "Yaroslav's Court",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 58.518889,
+      "lng": 31.283333,
+      "condition": "Princely compound in Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yaroslav's_Court",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Novgorod, Northwest Russia",
+      "summary": "Yaroslav's Court — Princely compound in Novgorod, Russia."
+    },
+    {
+      "id": "novgorod-millennium-of-russia",
+      "name": "Millennium of Russia",
+      "built": 1862,
+      "yearDisplay": "1862",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 58.521154,
+      "lng": 31.275232,
+      "condition": "Building of Veliky Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Millennium_of_Russia",
+      "notability": 65,
+      "themes": [
+        "historic"
+      ],
+      "location": "Novgorod, Northwest Russia",
+      "summary": "Millennium of Russia — Building of Veliky Novgorod, Russia."
+    },
+    {
+      "id": "novgorod-ilmen",
+      "name": "Lake Ilmen",
+      "aliases": "Ilmen",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 58.266667,
+      "lng": 31.283333,
+      "location": "Novgorod, Northwest Russia",
+      "condition": "Lake in Novgorod Oblast, Russia",
+      "summary": "Lake Ilmen — Lake in Novgorod Oblast, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Ilmen",
+      "notability": 81
+    },
+    {
+      "id": "novgorod-valdai",
+      "name": "Valdai",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 57.9875,
+      "lng": 33.295,
+      "condition": "Lake in Novgorod Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Valdayskoye",
+      "notability": 48,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Valdayskoye",
+      "location": "Novgorod, Northwest Russia",
+      "summary": "Valdai — Lake in Novgorod Oblast, Russia."
+    },
+    {
+      "id": "novgorod-valdaysky-national-park",
+      "name": "Valdaysky National Park",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 57.62778,
+      "lng": 33.06528,
+      "condition": "Biosphere reserve in Russian Federation | designated in 2004 in Novgorod, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Valdaysky_National_Park",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Novgorod, Northwest Russia",
+      "summary": "Valdaysky National Park — Biosphere reserve in Russian Federation | designated in 2004 in Novgorod, Russia."
+    }
+  ]
+}

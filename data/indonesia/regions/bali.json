@@ -1,0 +1,762 @@
+{
+  "slug": "bali",
+  "name": "Bali",
+  "nation": "Bali and Nusa Tenggara",
+  "tagline": "Bali and Nusa Tenggara · 37 Notable Landmarks",
+  "bbox": [
+    114.4479,
+    -8.8518,
+    115.7142,
+    -8.0551
+  ],
+  "camera": {
+    "center": [
+      115.0811,
+      -8.4535
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "bali-pura-ulun-danu-bratan",
+      "name": "Pura Ulun Danu Bratan",
+      "built": 1633,
+      "yearDisplay": "1633",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": -8.27061,
+      "lng": 115.16658,
+      "location": "Bali, Bali and Nusa Tenggara",
+      "condition": "Balinese Hindu temple in Tabanan, Bali, Indonesia",
+      "summary": "Pura Ulun Danu Bratan — Balinese Hindu temple in Tabanan, Bali, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pura_Ulun_Danu_Bratan",
+      "notability": 54
+    },
+    {
+      "id": "bali-bedugul",
+      "name": "Bedugul",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -8.283333,
+      "lng": 115.166667,
+      "condition": "Resort in Bali, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bedugul",
+      "notability": 39,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Bedugul — Resort in Bali, Indonesia."
+    },
+    {
+      "id": "bali-besakih",
+      "name": "Besakih",
+      "aliases": "Besakih Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": -8.3741,
+      "lng": 115.45222,
+      "location": "Bali, Bali and Nusa Tenggara",
+      "condition": "Major Hindu temple in Bali, in Indonesia",
+      "summary": "Besakih — Major Hindu temple in Bali, in Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Besakih_Temple",
+      "notability": 65
+    },
+    {
+      "id": "bali-garuda-wisnu-kencana",
+      "name": "Garuda Wisnu Kencana",
+      "aliases": "Garuda Wisnu Kencana Cultural Park",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": -8.809808,
+      "lng": 115.168055,
+      "location": "Bali, Bali and Nusa Tenggara",
+      "condition": "Private cultural park on the Bukit Peninsula, Badung Regency, Bali, Indonesia",
+      "summary": "Garuda Wisnu Kencana — Private cultural park on the Bukit Peninsula, Badung Regency, Bali, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Garuda_Wisnu_Kencana_Cultural_Park",
+      "notability": 49
+    },
+    {
+      "id": "bali-goa-gajah",
+      "name": "Goa Gajah",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": -8.523389,
+      "lng": 115.286333,
+      "location": "Bali, Bali and Nusa Tenggara",
+      "condition": "Hindu temple in Bali, Indonesia",
+      "summary": "Goa Gajah — Hindu temple in Bali, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Goa_Gajah",
+      "notability": 57
+    },
+    {
+      "id": "bali-gunung-kawi",
+      "name": "Gunung Kawi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": -8.423361,
+      "lng": 115.312333,
+      "condition": "Hindu temple in Bali, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gunung_Kawi",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Gunung Kawi — Hindu temple in Bali, Indonesia."
+    },
+    {
+      "id": "bali-istana-tampaksiring",
+      "name": "Istana Tampaksiring",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -8.4156,
+      "lng": 115.3124,
+      "condition": "Official residence and office of the President of Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tampaksiring_Palace",
+      "notability": 35,
+      "themes": [],
+      "aliases": "Tampaksiring Palace",
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Istana Tampaksiring — Official residence and office of the President of Indonesia."
+    },
+    {
+      "id": "bali-klungkung-palace",
+      "name": "Klungkung Palace",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": -8.53564,
+      "lng": 115.40298,
+      "condition": "Palace in Bali, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Klungkung_Palace",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Klungkung Palace — Palace in Bali, Indonesia."
+    },
+    {
+      "id": "bali-pura-goa-lawah",
+      "name": "Pura Goa Lawah",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": -8.5516,
+      "lng": 115.4689,
+      "condition": "Tourist attraction in Bali, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pura_Goa_Lawah",
+      "notability": 40,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Pura Goa Lawah — Tourist attraction in Bali, Indonesia."
+    },
+    {
+      "id": "bali-pura-kehen",
+      "name": "Pura Kehen",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": -8.441827,
+      "lng": 115.359902,
+      "condition": "Hindu temple in Bali, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pura_Kehen",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Pura Kehen — Hindu temple in Bali, Indonesia."
+    },
+    {
+      "id": "bali-pura-lempuyang-luhur",
+      "name": "Pura Lempuyang Luhur",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": -8.391472,
+      "lng": 115.630556,
+      "condition": "Hindu temple in Bali, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pura_Lempuyang_Luhur",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Pura Lempuyang Luhur — Hindu temple in Bali, Indonesia."
+    },
+    {
+      "id": "bali-pura-luhur",
+      "name": "Pura Luhur",
+      "aliases": "Uluwatu Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": -8.82939,
+      "lng": 115.084405,
+      "location": "Bali, Bali and Nusa Tenggara",
+      "condition": "Balinese temple in Bali, Indonesia",
+      "summary": "Pura Luhur — Balinese temple in Bali, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Uluwatu_Temple",
+      "notability": 57
+    },
+    {
+      "id": "bali-pura-luhur-batukaru",
+      "name": "Pura Luhur Batukaru",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": -8.3725,
+      "lng": 115.102778,
+      "condition": "Hindu temple in Tabanan, Bali, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pura_Luhur_Batukaru",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Pura Luhur Batukaru — Hindu temple in Tabanan, Bali, Indonesia."
+    },
+    {
+      "id": "bali-pura-taman-ayun",
+      "name": "Pura Taman Ayun",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": -8.541608,
+      "lng": 115.172603,
+      "location": "Bali, Bali and Nusa Tenggara",
+      "condition": "Hindu temple in Bali, Indonesia",
+      "summary": "Pura Taman Ayun — Hindu temple in Bali, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pura_Taman_Ayun",
+      "notability": 50
+    },
+    {
+      "id": "bali-pura-ulun-danu-batur",
+      "name": "Pura Ulun Danu Batur",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": -8.254444,
+      "lng": 115.336111,
+      "condition": "Balinese hindu temple in Bali, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pura_Ulun_Danu_Batur",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Pura Ulun Danu Batur — Balinese hindu temple in Bali, Indonesia."
+    },
+    {
+      "id": "bali-tanah-lot",
+      "name": "Tanah Lot",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": -8.621139,
+      "lng": 115.08675,
+      "location": "Bali, Bali and Nusa Tenggara",
+      "condition": "Rock formation off the Indonesian island of Bali",
+      "summary": "Tanah Lot — Rock formation off the Indonesian island of Bali.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tanah_Lot",
+      "notability": 68
+    },
+    {
+      "id": "bali-tirta-gangga",
+      "name": "Tirta Gangga",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -8.411944,
+      "lng": 115.586944,
+      "condition": "Former royal palace in Karangasem Regency, Bali, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tirta_Gangga",
+      "notability": 44,
+      "themes": [],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Tirta Gangga — Former royal palace in Karangasem Regency, Bali, Indonesia."
+    },
+    {
+      "id": "bali-ubud-monkey-forest",
+      "name": "Ubud Monkey Forest",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -8.518822,
+      "lng": 115.258383,
+      "condition": "Bali, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ubud_Monkey_Forest",
+      "notability": 44,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Ubud Monkey Forest — Bali, Indonesia."
+    },
+    {
+      "id": "bali-ubud-palace",
+      "name": "Ubud Palace",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": -8.5068,
+      "lng": 115.2626,
+      "condition": "Building complex in Bali, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ubud_Palace",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Ubud Palace — Building complex in Bali, Indonesia."
+    },
+    {
+      "id": "bali-bali-museum",
+      "name": "Bali Museum",
+      "built": 1910,
+      "yearDisplay": "1910",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -8.6575,
+      "lng": 115.218528,
+      "condition": "Museum in Bali, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bali_Museum",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Bali Museum — Museum in Bali, Indonesia."
+    },
+    {
+      "id": "bali-bratan",
+      "name": "Bratan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.283333,
+      "lng": 115.133333,
+      "condition": "Three caldera lakes at the north of Bali island in Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bratan_(volcano)",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Bratan — Three caldera lakes at the north of Bali island in Indonesia."
+    },
+    {
+      "id": "bali-gitgit-waterfall",
+      "name": "Gitgit Waterfall",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.1913,
+      "lng": 115.1347,
+      "condition": "Waterfall on Bali, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gitgit_Waterfall",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Gitgit Waterfall — Waterfall on Bali, Indonesia."
+    },
+    {
+      "id": "bali-lake-batur",
+      "name": "Lake Batur",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -8.2569,
+      "lng": 115.4088,
+      "location": "Bali, Bali and Nusa Tenggara",
+      "condition": "Crater lake in Kintamani, Bali",
+      "summary": "Lake Batur — Crater lake in Kintamani, Bali.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Batur",
+      "notability": 47
+    },
+    {
+      "id": "bali-lake-tamblingan",
+      "name": "Lake Tamblingan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.257056,
+      "lng": 115.097003,
+      "condition": "Volcanic lake in Bali, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Tamblingan",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Lake Tamblingan — Volcanic lake in Bali, Indonesia."
+    },
+    {
+      "id": "bali-lovina-beach",
+      "name": "Lovina Beach",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.162503,
+      "lng": 115.025661,
+      "condition": "Village in Bali in Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lovina_Beach",
+      "notability": 44,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Lovina Beach — Village in Bali in Indonesia."
+    },
+    {
+      "id": "bali-mount-agung",
+      "name": "Mount Agung",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -8.341944,
+      "lng": 115.507778,
+      "location": "Bali, Bali and Nusa Tenggara",
+      "condition": "Active volcano in Bali, Indonesia",
+      "summary": "Mount Agung — Active volcano in Bali, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Agung",
+      "notability": 92
+    },
+    {
+      "id": "bali-mount-batur",
+      "name": "Mount Batur",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -8.241944,
+      "lng": 115.375,
+      "location": "Bali, Bali and Nusa Tenggara",
+      "condition": "Volcano in Bali, Indonesia",
+      "summary": "Mount Batur — Volcano in Bali, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Batur",
+      "notability": 65
+    },
+    {
+      "id": "bali-pandawa-beach",
+      "name": "Pandawa Beach",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.845296,
+      "lng": 115.186397,
+      "condition": "Beach in Bali, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pandawa_Beach",
+      "notability": 33,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Pandawa Beach — Beach in Bali, Indonesia."
+    },
+    {
+      "id": "bali-sanur-beach",
+      "name": "Sanur Beach",
+      "aliases": "Sanur, Bali",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -8.683333,
+      "lng": 115.266667,
+      "location": "Bali, Bali and Nusa Tenggara",
+      "condition": "Beach strip in Denpasar, Bali, Indonesia",
+      "summary": "Sanur Beach — Beach strip in Denpasar, Bali, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanur,_Bali",
+      "notability": 58
+    },
+    {
+      "id": "bali-tegenungan-waterfall",
+      "name": "Tegenungan Waterfall",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.575229,
+      "lng": 115.290701,
+      "condition": "Waterfall in Bali, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tegenungan_Waterfall",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Tegenungan Waterfall — Waterfall in Bali, Indonesia."
+    },
+    {
+      "id": "bali-puri-lukisan-museum",
+      "name": "Puri Lukisan Museum",
+      "built": 1953,
+      "yearDisplay": "1953",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -8.505097,
+      "lng": 115.260278,
+      "condition": "Museum in Bali, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Puri_Lukisan_Museum",
+      "notability": 30,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Puri Lukisan Museum — Museum in Bali, Indonesia."
+    },
+    {
+      "id": "bali-bali-botanic-garden",
+      "name": "Bali Botanic Garden",
+      "built": 1959,
+      "yearDisplay": "1959",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -8.2778,
+      "lng": 115.1544,
+      "condition": "The largest botanical garden in Bali, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bali_Botanic_Garden",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Bali Botanic Garden — The largest botanical garden in Bali, Indonesia."
+    },
+    {
+      "id": "bali-kapten-i-wayan-dipta-stadium",
+      "name": "Kapten I Wayan Dipta Stadium",
+      "built": 1977,
+      "yearDisplay": "1977",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -8.546881,
+      "lng": 115.306533,
+      "condition": "Football stadium in Gianyar, Bali, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kapten_I_Wayan_Dipta_Stadium",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Kapten I Wayan Dipta Stadium — Football stadium in Gianyar, Bali, Indonesia."
+    },
+    {
+      "id": "bali-west-bali-national-park",
+      "name": "West Bali National Park",
+      "built": 1995,
+      "yearDisplay": "1995",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -8.15,
+      "lng": 114.5,
+      "location": "Bali, Bali and Nusa Tenggara",
+      "condition": "National park in Bali, Indonesia",
+      "summary": "West Bali National Park — National park in Bali, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/West_Bali_National_Park",
+      "notability": 54
+    },
+    {
+      "id": "bali-bajra-sandhi-monument",
+      "name": "Bajra Sandhi Monument",
+      "built": 2001,
+      "yearDisplay": "2001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -8.671667,
+      "lng": 115.233889,
+      "condition": "Monument, museum in Denpasar, Bali, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bajra_Sandhi_Monument",
+      "notability": 37,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Bajra Sandhi Monument — Monument, museum in Denpasar, Bali, Indonesia."
+    },
+    {
+      "id": "bali-bali-mandara-toll-road",
+      "name": "Bali Mandara Toll Road",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": -8.766487,
+      "lng": 115.197233,
+      "condition": "Road in Bali, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bali_Mandara_Toll_Road",
+      "notability": 36,
+      "themes": [],
+      "location": "Bali, Bali and Nusa Tenggara",
+      "summary": "Bali Mandara Toll Road — Road in Bali, Indonesia."
+    },
+    {
+      "id": "bali-big-vishnu",
+      "name": "Big Vishnu",
+      "aliases": "Garuda Wisnu Kencana statue",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": -8.814102,
+      "lng": 115.166608,
+      "location": "Bali, Bali and Nusa Tenggara",
+      "condition": "75-meter tall statue located in Garuda Wisnu Kencana Cultural Park, Bali",
+      "summary": "Big Vishnu — 75-meter tall statue located in Garuda Wisnu Kencana Cultural Park, Bali.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Garuda_Wisnu_Kencana_statue",
+      "notability": 54
+    }
+  ]
+}

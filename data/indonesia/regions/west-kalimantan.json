@@ -1,0 +1,103 @@
+{
+  "slug": "west-kalimantan",
+  "name": "West Kalimantan",
+  "nation": "Kalimantan",
+  "tagline": "Kalimantan · 4 Notable Landmarks",
+  "bbox": [
+    108.6773,
+    -3.0807,
+    114.2089,
+    2.0832
+  ],
+  "camera": {
+    "center": [
+      111.5322,
+      -0.4988
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "west-kalimantan-the-equator-monument",
+      "name": "The Equator monument",
+      "built": 1930,
+      "yearDisplay": "1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 0.001056,
+      "lng": 109.322222,
+      "condition": "Equator marker in Pontianak, West Kalimantan, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Equator_Monument",
+      "notability": 34,
+      "themes": [],
+      "location": "West Kalimantan, Kalimantan",
+      "summary": "The Equator monument — Equator marker in Pontianak, West Kalimantan, Indonesia."
+    },
+    {
+      "id": "west-kalimantan-gunung-palung-national-park",
+      "name": "Gunung Palung National Park",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -1.24,
+      "lng": 110.239167,
+      "condition": "National park in West Kalimantan, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Palung_National_Park",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Mount Palung National Park",
+      "location": "West Kalimantan, Kalimantan",
+      "summary": "Gunung Palung National Park — National park in West Kalimantan, Indonesia."
+    },
+    {
+      "id": "west-kalimantan-betung-kerihun-national-park",
+      "name": "Betung Kerihun National Park",
+      "built": 1995,
+      "yearDisplay": "1995",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 1.220833,
+      "lng": 113.353056,
+      "condition": "National park in Borneo, West Kalimantan, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Betung_Kerihun_National_Park",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "West Kalimantan, Kalimantan",
+      "summary": "Betung Kerihun National Park — National park in Borneo, West Kalimantan, Indonesia."
+    },
+    {
+      "id": "west-kalimantan-danau-sentarum-national-park",
+      "name": "Danau Sentarum National Park",
+      "aliases": "Lake Sentarum National Park",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 0.85,
+      "lng": 112.1,
+      "location": "West Kalimantan, Kalimantan",
+      "condition": "National park in West Kalimantan, Indonesia",
+      "summary": "Danau Sentarum National Park — National park in West Kalimantan, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Sentarum_National_Park",
+      "notability": 46
+    }
+  ]
+}

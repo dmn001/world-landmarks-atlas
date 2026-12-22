@@ -1,0 +1,102 @@
+{
+  "slug": "tamaulipas",
+  "name": "Tamaulipas",
+  "nation": "Northern Mexico",
+  "tagline": "Northern Mexico · 4 Notable Landmarks",
+  "bbox": [
+    -100.1256,
+    22.2198,
+    -97.1393,
+    27.6701
+  ],
+  "camera": {
+    "center": [
+      -98.6325,
+      24.9449
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "tamaulipas-fort-mcintosh",
+      "name": "Fort McIntosh",
+      "built": 1849,
+      "yearDisplay": "1849",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 27.505278,
+      "lng": -99.520556,
+      "condition": "Historic district in Laredo, Webb County, Texas, Tamaulipas, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_McIntosh,_Texas",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Fort McIntosh, Texas",
+      "location": "Tamaulipas, Northern Mexico",
+      "summary": "Fort McIntosh — Historic district in Laredo, Webb County, Texas, Tamaulipas, Mexico."
+    },
+    {
+      "id": "tamaulipas-fort-brown",
+      "name": "Fort Brown",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 25.886234,
+      "lng": -97.494056,
+      "condition": "Former US Amy post in Texas, Tamaulipas, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Brown",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tamaulipas, Northern Mexico",
+      "summary": "Fort Brown — Former US Amy post in Texas, Tamaulipas, Mexico."
+    },
+    {
+      "id": "tamaulipas-zacat-n",
+      "name": "Zacatón",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 22.993347,
+      "lng": -98.161331,
+      "condition": "Cave in Tamaulipas, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zacatón",
+      "notability": 47,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tamaulipas, Northern Mexico",
+      "summary": "Zacatón — Cave in Tamaulipas, Mexico."
+    },
+    {
+      "id": "tamaulipas-falcon-dam",
+      "name": "Falcon Dam",
+      "built": 1954,
+      "yearDisplay": "1954",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 26.5589,
+      "lng": -99.1647,
+      "condition": "Dam in Starr County, Texas, United States of America, Tamaulipas",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Falcon_Dam",
+      "notability": 34,
+      "themes": [],
+      "location": "Tamaulipas, Northern Mexico",
+      "summary": "Falcon Dam — Dam in Starr County, Texas, United States of America, Tamaulipas."
+    }
+  ]
+}

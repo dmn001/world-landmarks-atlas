@@ -1,0 +1,103 @@
+{
+  "slug": "tlaxcala",
+  "name": "Tlaxcala",
+  "nation": "Central Mexico",
+  "tagline": "Central Mexico · 4 Notable Landmarks",
+  "bbox": [
+    -98.7091,
+    19.1065,
+    -97.6128,
+    19.7308
+  ],
+  "camera": {
+    "center": [
+      -98.1609,
+      19.4186
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "tlaxcala-cacaxtla",
+      "name": "Cacaxtla",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 19.243572,
+      "lng": -98.339949,
+      "condition": "Archeological zone in Tlaxcala, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cacaxtla",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tlaxcala, Central Mexico",
+      "summary": "Cacaxtla — Archeological zone in Tlaxcala, Mexico."
+    },
+    {
+      "id": "tlaxcala-tecoaque",
+      "name": "Tecoaque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 19.584947,
+      "lng": -98.624894,
+      "condition": "Aztec town in Tlaxcala, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tecoaque",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tlaxcala, Central Mexico",
+      "summary": "Tecoaque — Aztec town in Tlaxcala, Mexico."
+    },
+    {
+      "id": "tlaxcala-xochitecatl",
+      "name": "Xochitecatl",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 19.244727,
+      "lng": -98.349562,
+      "condition": "Archaeological site in Tlaxcala, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xochitecatl",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tlaxcala, Central Mexico",
+      "summary": "Xochitecatl — Archaeological site in Tlaxcala, Mexico."
+    },
+    {
+      "id": "tlaxcala-malinche",
+      "name": "Malinche",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 19.230833,
+      "lng": -98.031944,
+      "location": "Tlaxcala, Central Mexico",
+      "condition": "Volcano in Tlaxcala, Mexico",
+      "summary": "Malinche — Volcano in Tlaxcala, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Malinche_(volcano)",
+      "notability": 52
+    }
+  ]
+}

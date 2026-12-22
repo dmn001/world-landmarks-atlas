@@ -1,0 +1,933 @@
+{
+  "slug": "antalya",
+  "name": "Antalya",
+  "nation": "Mediterranean",
+  "tagline": "Mediterranean · 45 Notable Landmarks",
+  "bbox": [
+    29.2612,
+    36.094,
+    32.6517,
+    37.4278
+  ],
+  "camera": {
+    "center": [
+      30.9564,
+      36.7609
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "antalya-perge",
+      "name": "Perge",
+      "aliases": "Perga",
+      "built": -1000,
+      "yearDisplay": "1000 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 36.960353,
+      "lng": 30.853686,
+      "location": "Antalya, Mediterranean",
+      "condition": "Ancient city of Pamphylia in modern-day Turkey",
+      "summary": "Perge — Ancient city of Pamphylia in modern-day Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Perga",
+      "notability": 72
+    },
+    {
+      "id": "antalya-patara",
+      "name": "Patara",
+      "built": -800,
+      "yearDisplay": "800 BC",
+      "ruinedYear": 1300,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 36.260278,
+      "lng": 29.314167,
+      "location": "Antalya, Mediterranean",
+      "condition": "Lycian settlement on the Mediterranean coast of Turkey",
+      "summary": "Patara — Lycian settlement on the Mediterranean coast of Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Patara_(Lycia)",
+      "notability": 67
+    },
+    {
+      "id": "antalya-phaselis",
+      "name": "Phaselis",
+      "built": -700,
+      "yearDisplay": "700 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 36.523611,
+      "lng": 30.552222,
+      "condition": "Greek and Roman city on the coast of ancient Lycia; ruins north of the modern town Tekirova in the Kemer district of Antalya Province in Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Phaselis",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Phaselis — Greek and Roman city on the coast of ancient Lycia; ruins north of the modern town Tekirova in the Kemer district of Antalya Province in Turkey."
+    },
+    {
+      "id": "antalya-st-nicholas-church-demre",
+      "name": "St. Nicholas Church, Demre",
+      "built": 301,
+      "yearDisplay": "301",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 36.244722,
+      "lng": 29.985556,
+      "condition": "Ancient East Roman basilica church in Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Nicholas_Church,_Demre",
+      "notability": 54,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "St. Nicholas Church, Demre — Ancient East Roman basilica church in Antalya, Turkey."
+    },
+    {
+      "id": "antalya-kesik-minare",
+      "name": "Kesik Minare",
+      "built": 601,
+      "yearDisplay": "601",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 36.88258,
+      "lng": 30.70606,
+      "condition": "Structure in Kaleiçi (Old Antalya) in southern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kesik_Minare",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Kesik Minare — Structure in Kaleiçi (Old Antalya) in southern Turkey."
+    },
+    {
+      "id": "antalya-antalya-mosque",
+      "name": "Antalya Mosque",
+      "built": 1230,
+      "yearDisplay": "1230",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 36.886389,
+      "lng": 30.704444,
+      "condition": "Mosque in Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yivli_Minaret_Mosque",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Yivli Minaret Mosque",
+      "location": "Antalya, Mediterranean",
+      "summary": "Antalya Mosque — Mosque in Antalya, Turkey."
+    },
+    {
+      "id": "antalya-alanya-castle",
+      "name": "Alanya Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.533333,
+      "lng": 31.993333,
+      "condition": "Castle in Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alanya_Castle",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Alanya Castle — Castle in Antalya, Turkey."
+    },
+    {
+      "id": "antalya-antiochia-ad-cragum",
+      "name": "Antiochia ad Cragum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.15726,
+      "lng": 32.41602,
+      "condition": "Ancient city of Cilicia in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Antiochia_ad_Cragum",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Antiochia ad Cragum — Ancient city of Cilicia in modern-day Turkey."
+    },
+    {
+      "id": "antalya-arycanda",
+      "name": "Arycanda",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.513889,
+      "lng": 30.06,
+      "condition": "Ancient city of Pamphylia in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arycanda",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Arycanda — Ancient city of Pamphylia in modern-day Turkey."
+    },
+    {
+      "id": "antalya-aspendos",
+      "name": "Aspendos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 36.93889,
+      "lng": 31.17222,
+      "location": "Antalya, Mediterranean",
+      "condition": "Ancient Greco-Roman city in Antalya province of Turkey",
+      "summary": "Aspendos — Ancient Greco-Roman city in Antalya province of Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aspendos",
+      "notability": 66
+    },
+    {
+      "id": "antalya-cape-gelidonya",
+      "name": "Cape Gelidonya",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.636111,
+      "lng": 30.557222,
+      "condition": "Cape located at the south of Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Gelidonya",
+      "notability": 35,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Cape Gelidonya — Cape located at the south of Turkey."
+    },
+    {
+      "id": "antalya-hadrian-s-gate",
+      "name": "Hadrian's Gate",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 36.88531,
+      "lng": 30.70835,
+      "condition": "Triumphal arch in Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hadrian's_Gate",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Hadrian's Gate — Triumphal arch in Antalya, Turkey."
+    },
+    {
+      "id": "antalya-harpy-tomb",
+      "name": "Harpy Tomb",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.356778,
+      "lng": 29.317944,
+      "condition": "Mausoleum in Kaş District, Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Harpy_Tomb",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Harpy Tomb — Mausoleum in Kaş District, Antalya, Turkey."
+    },
+    {
+      "id": "antalya-hidirlik-tower",
+      "name": "Hidirlik Tower",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 36.881389,
+      "lng": 30.703611,
+      "condition": "Tower in Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hidirlik_Tower",
+      "notability": 38,
+      "themes": [],
+      "location": "Antalya, Mediterranean",
+      "summary": "Hidirlik Tower — Tower in Antalya, Turkey."
+    },
+    {
+      "id": "antalya-karain-cave",
+      "name": "Karain Cave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.077778,
+      "lng": 30.570833,
+      "condition": "Cave in Döşemealtı, Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karain_Cave",
+      "notability": 46,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Karain Cave — Cave in Döşemealtı, Antalya, Turkey."
+    },
+    {
+      "id": "antalya-k-z-l-kule",
+      "name": "Kızıl Kule",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 36.536444,
+      "lng": 31.998308,
+      "condition": "13th century building considered to be the symbol of Alanya, Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Red_Tower_(Alanya)",
+      "notability": 37,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Red Tower (Alanya)",
+      "location": "Antalya, Mediterranean",
+      "summary": "Kızıl Kule — 13th century building considered to be the symbol of Alanya, Antalya, Turkey."
+    },
+    {
+      "id": "antalya-limyra",
+      "name": "Limyra",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.342806,
+      "lng": 30.1705,
+      "condition": "Human settlement in Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Limyra",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Limyra — Human settlement in Antalya, Turkey."
+    },
+    {
+      "id": "antalya-mount-chimaera",
+      "name": "Mount Chimaera",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.431389,
+      "lng": 30.455833,
+      "condition": "Place in ancient Lycia, Anatolia in Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Chimaera",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Mount Chimaera — Place in ancient Lycia, Anatolia in Antalya, Turkey."
+    },
+    {
+      "id": "antalya-myra",
+      "name": "Myra",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 36.259167,
+      "lng": 29.985278,
+      "location": "Antalya, Mediterranean",
+      "condition": "Ancient city of Lycia in modern-day Turkey",
+      "summary": "Myra — Ancient city of Lycia in modern-day Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Myra",
+      "notability": 78
+    },
+    {
+      "id": "antalya-nereid-monument",
+      "name": "Nereid Monument",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.354721,
+      "lng": 29.320171,
+      "condition": "Antique sculptured tomb monument in Lycia (Turkey)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nereid_Monument",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Nereid Monument — Antique sculptured tomb monument in Lycia (Turkey)."
+    },
+    {
+      "id": "antalya-new-antalya-stadium",
+      "name": "New Antalya Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 36.888,
+      "lng": 30.668,
+      "condition": "Multi-purpose stadium in Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Antalya_Stadium",
+      "notability": 47,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "New Antalya Stadium — Multi-purpose stadium in Antalya, Turkey."
+    },
+    {
+      "id": "antalya-olympos",
+      "name": "Olympos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.396558,
+      "lng": 30.473542,
+      "condition": "Ancient city of Lycia in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Olympus_(Lycia)",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Olympus (Lycia)",
+      "location": "Antalya, Mediterranean",
+      "summary": "Olympos — Ancient city of Lycia in modern-day Turkey."
+    },
+    {
+      "id": "antalya-seleucia",
+      "name": "Seleucia",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.873725,
+      "lng": 31.475553,
+      "condition": "Ancient city of Pamphylia in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Seleucia_(Pamphylia)",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Seleucia — Ancient city of Pamphylia in modern-day Turkey."
+    },
+    {
+      "id": "antalya-selge",
+      "name": "Selge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.22923,
+      "lng": 31.127026,
+      "condition": "Archaeological site in Manavgat, Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Selge",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Selge — Archaeological site in Manavgat, Antalya, Turkey."
+    },
+    {
+      "id": "antalya-selinus",
+      "name": "Selinus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.261111,
+      "lng": 32.284722,
+      "condition": "Archaeological site in Cilicia (Turkey)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Selinus_(Cilicia)",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Selinus — Archaeological site in Cilicia (Turkey)."
+    },
+    {
+      "id": "antalya-side",
+      "name": "Side",
+      "aliases": "Side, Turkey",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 36.766667,
+      "lng": 31.388611,
+      "location": "Antalya, Mediterranean",
+      "condition": "Mahalle (administrative quarter) in Manavgat, Antalya, southwestern Turkey",
+      "summary": "Side — Mahalle (administrative quarter) in Manavgat, Antalya, southwestern Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Side,_Turkey",
+      "notability": 86
+    },
+    {
+      "id": "antalya-sillyon",
+      "name": "Sillyon",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.9925,
+      "lng": 30.989722,
+      "condition": "Human settlement in Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sillyon",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Sillyon — Human settlement in Antalya, Turkey."
+    },
+    {
+      "id": "antalya-syedra",
+      "name": "Syedra",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.441202,
+      "lng": 32.152426,
+      "condition": "Ancient city of Pamphylia in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Syedra",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Syedra — Ancient city of Pamphylia in modern-day Turkey."
+    },
+    {
+      "id": "antalya-tekeli-mehmet-pa-a-mosque",
+      "name": "Tekeli Mehmet Paşa Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.8865,
+      "lng": 30.7058,
+      "condition": "Mosque in Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tekeli_Mehmet_Pasha_Mosque",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Tekeli Mehmet Pasha Mosque",
+      "location": "Antalya, Mediterranean",
+      "summary": "Tekeli Mehmet Paşa Mosque — Mosque in Antalya, Turkey."
+    },
+    {
+      "id": "antalya-temple-of-apollo",
+      "name": "Temple of Apollo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.764284,
+      "lng": 31.386419,
+      "condition": "Roman temple in Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Apollo_(Side)",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Temple of Apollo — Roman temple in Antalya, Turkey."
+    },
+    {
+      "id": "antalya-termessus",
+      "name": "Termessus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.9825,
+      "lng": 30.464444,
+      "condition": "Ancient city of Pamphylia in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Termessos",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Termessos",
+      "location": "Antalya, Mediterranean",
+      "summary": "Termessus — Ancient city of Pamphylia in modern-day Turkey."
+    },
+    {
+      "id": "antalya-uluburun-shipwreck",
+      "name": "Uluburun shipwreck",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.128611,
+      "lng": 29.685833,
+      "condition": "Late Bronze Age shipwreck in Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Uluburun_shipwreck",
+      "notability": 61,
+      "themes": [
+        "historic"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Uluburun shipwreck — Late Bronze Age shipwreck in Antalya, Turkey."
+    },
+    {
+      "id": "antalya-xanthian-obelisk",
+      "name": "Xanthian Obelisk",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 36.357222,
+      "lng": 29.318611,
+      "condition": "Stele bearing a trilingual inscription on the acropolis of the Lycian city of Xanthos in Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xanthian_Obelisk",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Xanthian Obelisk — Stele bearing a trilingual inscription on the acropolis of the Lycian city of Xanthos in Antalya, Turkey."
+    },
+    {
+      "id": "antalya-xanthos",
+      "name": "Xanthos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 36.357132,
+      "lng": 29.319255,
+      "location": "Antalya, Mediterranean",
+      "condition": "Ancient city of lycia in modern-day Turkey and UNESCO World Heritage Site",
+      "summary": "Xanthos — Ancient city of lycia in modern-day Turkey and UNESCO World Heritage Site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xanthos",
+      "notability": 78
+    },
+    {
+      "id": "antalya-antalya-museum",
+      "name": "Antalya Museum",
+      "built": 1922,
+      "yearDisplay": "1922",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 36.8856,
+      "lng": 30.6797,
+      "condition": "Archaeology museum in Konyaaltı, Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Antalya_Museum",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Antalya Museum — Archaeology museum in Konyaaltı, Antalya, Turkey."
+    },
+    {
+      "id": "antalya-damlata-cave",
+      "name": "Damlataş Cave",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.542331,
+      "lng": 31.988222,
+      "condition": "Cave in Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Damlataş_Cave",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Damlataş Cave — Cave in Antalya, Turkey."
+    },
+    {
+      "id": "antalya-konyaalt-beach",
+      "name": "Konyaaltı Beach",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.865,
+      "lng": 30.644444,
+      "condition": "Beach in Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Konyaaltı_Beach",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Konyaaltı Beach — Beach in Antalya, Turkey."
+    },
+    {
+      "id": "antalya-manavgat-waterfall",
+      "name": "Manavgat Waterfall",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.81328,
+      "lng": 31.45449,
+      "condition": "Waterfall in Manavgat, Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Manavgat_Waterfall",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Manavgat Waterfall — Waterfall in Manavgat, Antalya, Turkey."
+    },
+    {
+      "id": "antalya-tahtal-da",
+      "name": "Tahtalı Dağı",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.536269,
+      "lng": 30.442189,
+      "condition": "Mountain in Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tahtalı_Dağı",
+      "notability": 48,
+      "themes": [
+        "nature"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Tahtalı Dağı — Mountain in Antalya, Turkey."
+    },
+    {
+      "id": "antalya-k-pr-l-canyon",
+      "name": "Köprülü Canyon",
+      "built": 1973,
+      "yearDisplay": "1973",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.295906,
+      "lng": 31.140747,
+      "condition": "Canyon and a national park in Antalya Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Köprülü_Canyon",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Köprülü Canyon — Canyon and a national park in Antalya Province, Turkey."
+    },
+    {
+      "id": "antalya-oymapinar-dam",
+      "name": "Oymapinar Dam",
+      "built": 1977,
+      "yearDisplay": "1977",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 36.90872,
+      "lng": 31.53168,
+      "condition": "Dam in Antalya Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oymapinar_Dam",
+      "notability": 38,
+      "themes": [],
+      "location": "Antalya, Mediterranean",
+      "summary": "Oymapinar Dam — Dam in Antalya Province, Turkey."
+    },
+    {
+      "id": "antalya-sakl-kent-canyon",
+      "name": "Saklıkent Canyon",
+      "built": 1996,
+      "yearDisplay": "1996",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.468784,
+      "lng": 29.403419,
+      "condition": "National park in Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saklıkent_National_Park",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Saklıkent National Park",
+      "location": "Antalya, Mediterranean",
+      "summary": "Saklıkent Canyon — National park in Antalya, Turkey."
+    },
+    {
+      "id": "antalya-mardan-sports-complex",
+      "name": "Mardan Sports Complex",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 36.907,
+      "lng": 30.8929,
+      "condition": "Football stadium in Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mardan_Sports_Complex",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Mardan Sports Complex — Football stadium in Antalya, Turkey."
+    },
+    {
+      "id": "antalya-mardan-palace",
+      "name": "Mardan Palace",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 36.857167,
+      "lng": 30.9201,
+      "condition": "Luxury hotel in Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mardan_Palace",
+      "notability": 37,
+      "themes": [],
+      "location": "Antalya, Mediterranean",
+      "summary": "Mardan Palace — Luxury hotel in Antalya, Turkey."
+    },
+    {
+      "id": "antalya-alanya-oba-stadium",
+      "name": "Alanya Oba Stadium",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 36.5626,
+      "lng": 32.0791,
+      "condition": "Sports stadium in Alanya, Antalya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alanya_Oba_Stadium",
+      "notability": 41,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Antalya, Mediterranean",
+      "summary": "Alanya Oba Stadium — Sports stadium in Alanya, Antalya, Turkey."
+    }
+  ]
+}

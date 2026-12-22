@@ -1,0 +1,571 @@
+{
+  "regions": [
+    {
+      "slug": "adana",
+      "name": "Adana",
+      "nation": "Mediterranean",
+      "tagline": "Mediterranean · 14 Notable Landmarks",
+      "count": 14
+    },
+    {
+      "slug": "adiyaman",
+      "name": "Adıyaman",
+      "nation": "Southeastern Anatolia",
+      "tagline": "Southeastern Anatolia · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "afyonkarahisar",
+      "name": "Afyonkarahisar",
+      "nation": "Aegean",
+      "tagline": "Aegean · 8 Notable Landmarks",
+      "count": 8
+    },
+    {
+      "slug": "aksaray",
+      "name": "Aksaray",
+      "nation": "Central Anatolia",
+      "tagline": "Central Anatolia · 6 Notable Landmarks",
+      "count": 6
+    },
+    {
+      "slug": "amasya",
+      "name": "Amasya",
+      "nation": "Black Sea",
+      "tagline": "Black Sea · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "ankara",
+      "name": "Ankara",
+      "nation": "Central Anatolia",
+      "tagline": "Central Anatolia · 28 Notable Landmarks",
+      "count": 28
+    },
+    {
+      "slug": "antalya",
+      "name": "Antalya",
+      "nation": "Mediterranean",
+      "tagline": "Mediterranean · 45 Notable Landmarks",
+      "count": 45
+    },
+    {
+      "slug": "ardahan",
+      "name": "Ardahan",
+      "nation": "Eastern Anatolia",
+      "tagline": "Eastern Anatolia · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "artvin",
+      "name": "Artvin",
+      "nation": "Black Sea",
+      "tagline": "Black Sea · 8 Notable Landmarks",
+      "count": 8
+    },
+    {
+      "slug": "aydin",
+      "name": "Aydın",
+      "nation": "Aegean",
+      "tagline": "Aegean · 14 Notable Landmarks",
+      "count": 14
+    },
+    {
+      "slug": "agri",
+      "name": "Ağrı",
+      "nation": "Eastern Anatolia",
+      "tagline": "Eastern Anatolia · 5 Notable Landmarks",
+      "count": 5
+    },
+    {
+      "slug": "balikesir",
+      "name": "Balıkesir",
+      "nation": "Marmara",
+      "tagline": "Marmara · 8 Notable Landmarks",
+      "count": 8
+    },
+    {
+      "slug": "bartin",
+      "name": "Bartın",
+      "nation": "Black Sea",
+      "tagline": "Black Sea · 0 Notable Landmarks",
+      "count": 0
+    },
+    {
+      "slug": "batman",
+      "name": "Batman",
+      "nation": "Southeastern Anatolia",
+      "tagline": "Southeastern Anatolia · 2 Notable Landmarks",
+      "count": 2
+    },
+    {
+      "slug": "bayburt",
+      "name": "Bayburt",
+      "nation": "Black Sea",
+      "tagline": "Black Sea · 0 Notable Landmarks",
+      "count": 0
+    },
+    {
+      "slug": "bilecik",
+      "name": "Bilecik",
+      "nation": "Marmara",
+      "tagline": "Marmara · 0 Notable Landmarks",
+      "count": 0
+    },
+    {
+      "slug": "bingol",
+      "name": "Bingöl",
+      "nation": "Eastern Anatolia",
+      "tagline": "Eastern Anatolia · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "bitlis",
+      "name": "Bitlis",
+      "nation": "Eastern Anatolia",
+      "tagline": "Eastern Anatolia · 6 Notable Landmarks",
+      "count": 6
+    },
+    {
+      "slug": "bolu",
+      "name": "Bolu",
+      "nation": "Black Sea",
+      "tagline": "Black Sea · 0 Notable Landmarks",
+      "count": 0
+    },
+    {
+      "slug": "burdur",
+      "name": "Burdur",
+      "nation": "Mediterranean",
+      "tagline": "Mediterranean · 6 Notable Landmarks",
+      "count": 6
+    },
+    {
+      "slug": "bursa",
+      "name": "Bursa",
+      "nation": "Marmara",
+      "tagline": "Marmara · 16 Notable Landmarks",
+      "count": 16
+    },
+    {
+      "slug": "denizli",
+      "name": "Denizli",
+      "nation": "Aegean",
+      "tagline": "Aegean · 9 Notable Landmarks",
+      "count": 9
+    },
+    {
+      "slug": "diyarbakir",
+      "name": "Diyarbakır",
+      "nation": "Southeastern Anatolia",
+      "tagline": "Southeastern Anatolia · 12 Notable Landmarks",
+      "count": 12
+    },
+    {
+      "slug": "duzce",
+      "name": "Düzce",
+      "nation": "Black Sea",
+      "tagline": "Black Sea · 0 Notable Landmarks",
+      "count": 0
+    },
+    {
+      "slug": "edirne",
+      "name": "Edirne",
+      "nation": "Marmara",
+      "tagline": "Marmara · 8 Notable Landmarks",
+      "count": 8
+    },
+    {
+      "slug": "elazig",
+      "name": "Elazığ",
+      "nation": "Eastern Anatolia",
+      "tagline": "Eastern Anatolia · 5 Notable Landmarks",
+      "count": 5
+    },
+    {
+      "slug": "erzincan",
+      "name": "Erzincan",
+      "nation": "Eastern Anatolia",
+      "tagline": "Eastern Anatolia · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "erzurum",
+      "name": "Erzurum",
+      "nation": "Eastern Anatolia",
+      "tagline": "Eastern Anatolia · 5 Notable Landmarks",
+      "count": 5
+    },
+    {
+      "slug": "eskisehir",
+      "name": "Eskişehir",
+      "nation": "Central Anatolia",
+      "tagline": "Central Anatolia · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "gaziantep",
+      "name": "Gaziantep",
+      "nation": "Southeastern Anatolia",
+      "tagline": "Southeastern Anatolia · 10 Notable Landmarks",
+      "count": 10
+    },
+    {
+      "slug": "giresun",
+      "name": "Giresun",
+      "nation": "Black Sea",
+      "tagline": "Black Sea · 0 Notable Landmarks",
+      "count": 0
+    },
+    {
+      "slug": "gumushane",
+      "name": "Gümüşhane",
+      "nation": "Black Sea",
+      "tagline": "Black Sea · 0 Notable Landmarks",
+      "count": 0
+    },
+    {
+      "slug": "hakkari",
+      "name": "Hakkâri",
+      "nation": "Eastern Anatolia",
+      "tagline": "Eastern Anatolia · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "hatay",
+      "name": "Hatay",
+      "nation": "Mediterranean",
+      "tagline": "Mediterranean · 18 Notable Landmarks",
+      "count": 18
+    },
+    {
+      "slug": "isparta",
+      "name": "Isparta",
+      "nation": "Mediterranean",
+      "tagline": "Mediterranean · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "istanbul",
+      "name": "Istanbul",
+      "nation": "Marmara",
+      "tagline": "Marmara · 50 Notable Landmarks",
+      "count": 50
+    },
+    {
+      "slug": "izmir",
+      "name": "Izmir",
+      "nation": "Aegean",
+      "tagline": "Aegean · 47 Notable Landmarks",
+      "count": 47
+    },
+    {
+      "slug": "igdir",
+      "name": "Iğdır",
+      "nation": "Eastern Anatolia",
+      "tagline": "Eastern Anatolia · 2 Notable Landmarks",
+      "count": 2
+    },
+    {
+      "slug": "kahramanmaras",
+      "name": "Kahramanmaraş",
+      "nation": "Mediterranean",
+      "tagline": "Mediterranean · 2 Notable Landmarks",
+      "count": 2
+    },
+    {
+      "slug": "karabuk",
+      "name": "Karabük",
+      "nation": "Black Sea",
+      "tagline": "Black Sea · 0 Notable Landmarks",
+      "count": 0
+    },
+    {
+      "slug": "karaman",
+      "name": "Karaman",
+      "nation": "Central Anatolia",
+      "tagline": "Central Anatolia · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "kars",
+      "name": "Kars",
+      "nation": "Eastern Anatolia",
+      "tagline": "Eastern Anatolia · 11 Notable Landmarks",
+      "count": 11
+    },
+    {
+      "slug": "kastamonu",
+      "name": "Kastamonu",
+      "nation": "Black Sea",
+      "tagline": "Black Sea · 2 Notable Landmarks",
+      "count": 2
+    },
+    {
+      "slug": "kayseri",
+      "name": "Kayseri",
+      "nation": "Central Anatolia",
+      "tagline": "Central Anatolia · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "kilis",
+      "name": "Kilis",
+      "nation": "Southeastern Anatolia",
+      "tagline": "Southeastern Anatolia · 0 Notable Landmarks",
+      "count": 0
+    },
+    {
+      "slug": "kocaeli",
+      "name": "Kocaeli",
+      "nation": "Marmara",
+      "tagline": "Marmara · 6 Notable Landmarks",
+      "count": 6
+    },
+    {
+      "slug": "konya",
+      "name": "Konya",
+      "nation": "Central Anatolia",
+      "tagline": "Central Anatolia · 16 Notable Landmarks",
+      "count": 16
+    },
+    {
+      "slug": "kutahya",
+      "name": "Kütahya",
+      "nation": "Aegean",
+      "tagline": "Aegean · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "kirklareli",
+      "name": "Kırklareli",
+      "nation": "Marmara",
+      "tagline": "Marmara · 2 Notable Landmarks",
+      "count": 2
+    },
+    {
+      "slug": "kirikkale",
+      "name": "Kırıkkale",
+      "nation": "Central Anatolia",
+      "tagline": "Central Anatolia · 0 Notable Landmarks",
+      "count": 0
+    },
+    {
+      "slug": "kirsehir",
+      "name": "Kırşehir",
+      "nation": "Central Anatolia",
+      "tagline": "Central Anatolia · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "malatya",
+      "name": "Malatya",
+      "nation": "Eastern Anatolia",
+      "tagline": "Eastern Anatolia · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "manisa",
+      "name": "Manisa",
+      "nation": "Aegean",
+      "tagline": "Aegean · 6 Notable Landmarks",
+      "count": 6
+    },
+    {
+      "slug": "mardin",
+      "name": "Mardin",
+      "nation": "Southeastern Anatolia",
+      "tagline": "Southeastern Anatolia · 7 Notable Landmarks",
+      "count": 7
+    },
+    {
+      "slug": "mersin",
+      "name": "Mersin",
+      "nation": "Mediterranean",
+      "tagline": "Mediterranean · 17 Notable Landmarks",
+      "count": 17
+    },
+    {
+      "slug": "mugla",
+      "name": "Muğla",
+      "nation": "Aegean",
+      "tagline": "Aegean · 26 Notable Landmarks",
+      "count": 26
+    },
+    {
+      "slug": "mus",
+      "name": "Muş",
+      "nation": "Eastern Anatolia",
+      "tagline": "Eastern Anatolia · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "nevsehir",
+      "name": "Nevşehir",
+      "nation": "Central Anatolia",
+      "tagline": "Central Anatolia · 4 Notable Landmarks",
+      "count": 4
+    },
+    {
+      "slug": "nigde",
+      "name": "Niğde",
+      "nation": "Central Anatolia",
+      "tagline": "Central Anatolia · 9 Notable Landmarks",
+      "count": 9
+    },
+    {
+      "slug": "ordu",
+      "name": "Ordu",
+      "nation": "Black Sea",
+      "tagline": "Black Sea · 0 Notable Landmarks",
+      "count": 0
+    },
+    {
+      "slug": "osmaniye",
+      "name": "Osmaniye",
+      "nation": "Mediterranean",
+      "tagline": "Mediterranean · 3 Notable Landmarks",
+      "count": 3
+    },
+    {
+      "slug": "rize",
+      "name": "Rize",
+      "nation": "Black Sea",
+      "tagline": "Black Sea · 2 Notable Landmarks",
+      "count": 2
+    },
+    {
+      "slug": "sakarya",
+      "name": "Sakarya",
+      "nation": "Marmara",
+      "tagline": "Marmara · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "samsun",
+      "name": "Samsun",
+      "nation": "Black Sea",
+      "tagline": "Black Sea · 5 Notable Landmarks",
+      "count": 5
+    },
+    {
+      "slug": "siirt",
+      "name": "Siirt",
+      "nation": "Southeastern Anatolia",
+      "tagline": "Southeastern Anatolia · 0 Notable Landmarks",
+      "count": 0
+    },
+    {
+      "slug": "sinop",
+      "name": "Sinop",
+      "nation": "Black Sea",
+      "tagline": "Black Sea · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "sivas",
+      "name": "Sivas",
+      "nation": "Central Anatolia",
+      "tagline": "Central Anatolia · 5 Notable Landmarks",
+      "count": 5
+    },
+    {
+      "slug": "tekirdag",
+      "name": "Tekirdağ",
+      "nation": "Marmara",
+      "tagline": "Marmara · 2 Notable Landmarks",
+      "count": 2
+    },
+    {
+      "slug": "tokat",
+      "name": "Tokat",
+      "nation": "Black Sea",
+      "tagline": "Black Sea · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "trabzon",
+      "name": "Trabzon",
+      "nation": "Black Sea",
+      "tagline": "Black Sea · 13 Notable Landmarks",
+      "count": 13
+    },
+    {
+      "slug": "tunceli",
+      "name": "Tunceli",
+      "nation": "Eastern Anatolia",
+      "tagline": "Eastern Anatolia · 0 Notable Landmarks",
+      "count": 0
+    },
+    {
+      "slug": "usak",
+      "name": "Uşak",
+      "nation": "Aegean",
+      "tagline": "Aegean · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "van",
+      "name": "Van",
+      "nation": "Eastern Anatolia",
+      "tagline": "Eastern Anatolia · 14 Notable Landmarks",
+      "count": 14
+    },
+    {
+      "slug": "yalova",
+      "name": "Yalova",
+      "nation": "Marmara",
+      "tagline": "Marmara · 0 Notable Landmarks",
+      "count": 0
+    },
+    {
+      "slug": "yozgat",
+      "name": "Yozgat",
+      "nation": "Central Anatolia",
+      "tagline": "Central Anatolia · 1 Notable Landmarks",
+      "count": 1
+    },
+    {
+      "slug": "zonguldak",
+      "name": "Zonguldak",
+      "nation": "Black Sea",
+      "tagline": "Black Sea · 2 Notable Landmarks",
+      "count": 2
+    },
+    {
+      "slug": "canakkale",
+      "name": "Çanakkale",
+      "nation": "Marmara",
+      "tagline": "Marmara · 24 Notable Landmarks",
+      "count": 24
+    },
+    {
+      "slug": "cankiri",
+      "name": "Çankırı",
+      "nation": "Central Anatolia",
+      "tagline": "Central Anatolia · 0 Notable Landmarks",
+      "count": 0
+    },
+    {
+      "slug": "corum",
+      "name": "Çorum",
+      "nation": "Black Sea",
+      "tagline": "Black Sea · 4 Notable Landmarks",
+      "count": 4
+    },
+    {
+      "slug": "sanliurfa",
+      "name": "Şanlıurfa",
+      "nation": "Southeastern Anatolia",
+      "tagline": "Southeastern Anatolia · 12 Notable Landmarks",
+      "count": 12
+    },
+    {
+      "slug": "sirnak",
+      "name": "Şırnak",
+      "nation": "Southeastern Anatolia",
+      "tagline": "Southeastern Anatolia · 1 Notable Landmarks",
+      "count": 1
+    }
+  ]
+}

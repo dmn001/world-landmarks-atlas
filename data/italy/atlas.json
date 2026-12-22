@@ -1,0 +1,70 @@
+{
+  "title": "Italy",
+  "unit": "region",
+  "unitPlural": "Regions",
+  "allSlug": "all-italy",
+  "allName": "All Italy",
+  "allCamera": {
+    "center": [
+      12.5477,
+      42.5106
+    ],
+    "zoom": 5.5,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "groups": [
+    "Northwest Italy",
+    "Northeast Italy",
+    "Central Italy",
+    "Southern Italy",
+    "Italian Islands"
+  ],
+  "groupCameras": {
+    "Northwest Italy": {
+      "center": [
+        9.0121,
+        45.2058
+      ],
+      "zoom": 7.0,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Northeast Italy": {
+      "center": [
+        11.548,
+        45.4141
+      ],
+      "zoom": 7.0,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Central Italy": {
+      "center": [
+        11.8485,
+        42.6345
+      ],
+      "zoom": 6.2,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Southern Italy": {
+      "center": [
+        15.7647,
+        40.4103
+      ],
+      "zoom": 6.2,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Italian Islands": {
+      "center": [
+        11.8927,
+        38.3759
+      ],
+      "zoom": 6.2,
+      "pitch": 40,
+      "bearing": 0
+    }
+  }
+}

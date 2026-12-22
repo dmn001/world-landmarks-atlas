@@ -1,0 +1,241 @@
+{
+  "slug": "amazonas",
+  "name": "Amazonas",
+  "nation": "North Brazil",
+  "tagline": "North Brazil · 11 Notable Landmarks",
+  "bbox": [
+    -73.8123,
+    -9.838,
+    -56.3119,
+    2.2359
+  ],
+  "camera": {
+    "center": [
+      -65.0621,
+      -3.801
+    ],
+    "zoom": 4.8,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "amazonas-amazon-tall-tower-observatory",
+      "name": "Amazon Tall Tower Observatory",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": -2.143,
+      "lng": -59.001,
+      "condition": "Scientific research facility in the Amazon rainforest of Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amazon_Tall_Tower_Observatory",
+      "notability": 37,
+      "themes": [],
+      "location": "Amazonas, North Brazil",
+      "summary": "Amazon Tall Tower Observatory — Scientific research facility in the Amazon rainforest of Brazil."
+    },
+    {
+      "id": "amazonas-catedral-metropolitana-de-manaus",
+      "name": "Catedral Metropolitana de Manaus",
+      "built": 1877,
+      "yearDisplay": "1877",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": -3.1352,
+      "lng": -60.0255,
+      "condition": "Church building in Amazonas, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Metropolitan_Cathedral_of_Our_Lady_of_the_Conception,_Manaus",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Metropolitan Cathedral of Our Lady of the Conception, Manaus",
+      "location": "Amazonas, North Brazil",
+      "summary": "Catedral Metropolitana de Manaus — Church building in Amazonas, Brazil."
+    },
+    {
+      "id": "amazonas-amazon-theatre",
+      "name": "Amazon Theatre",
+      "built": 1896,
+      "yearDisplay": "1896",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": -3.130278,
+      "lng": -60.023333,
+      "location": "Amazonas, North Brazil",
+      "condition": "Opera house in Manaus, Amazonas, Brazil",
+      "summary": "Amazon Theatre — Opera house in Manaus, Amazonas, Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amazon_Theatre",
+      "notability": 64
+    },
+    {
+      "id": "amazonas-pico-31-de-mar-o",
+      "name": "Pico 31 de Março",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 0.8,
+      "lng": -66.0,
+      "condition": "Mountain in Brazil and Venezuela",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pico_31_de_Março",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Amazonas, North Brazil",
+      "summary": "Pico 31 de Março — Mountain in Brazil and Venezuela."
+    },
+    {
+      "id": "amazonas-pico-da-neblina",
+      "name": "Pico da Neblina",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 0.805494,
+      "lng": -66.005358,
+      "location": "Amazonas, North Brazil",
+      "condition": "(highest) peak in Amazonas, Brazil",
+      "summary": "Pico da Neblina — (highest) peak in Amazonas, Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pico_da_Neblina",
+      "notability": 77
+    },
+    {
+      "id": "amazonas-pico-da-neblina-national-park",
+      "name": "Pico da Neblina National Park",
+      "built": 1979,
+      "yearDisplay": "1979",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 0.342409,
+      "lng": -65.9006,
+      "condition": "National Park in Amazonas, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pico_da_Neblina_National_Park",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Amazonas, North Brazil",
+      "summary": "Pico da Neblina National Park — National Park in Amazonas, Brazil."
+    },
+    {
+      "id": "amazonas-ja-national-park",
+      "name": "Jaú National Park",
+      "built": 1980,
+      "yearDisplay": "1980",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -2.170278,
+      "lng": -62.617222,
+      "location": "Amazonas, North Brazil",
+      "condition": "UNESCO World Heritage Site · National park of Brazil",
+      "summary": "Jaú National Park — UNESCO World Heritage Site · National park of Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jaú_National_Park",
+      "notability": 100
+    },
+    {
+      "id": "amazonas-anavilhanas-national-park",
+      "name": "Anavilhanas National Park",
+      "built": 1981,
+      "yearDisplay": "1981",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -2.394722,
+      "lng": -60.920556,
+      "location": "Amazonas, North Brazil",
+      "condition": "National park in Amazonas, Brazil",
+      "summary": "Anavilhanas National Park — National park in Amazonas, Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anavilhanas_National_Park",
+      "notability": 50
+    },
+    {
+      "id": "amazonas-balbina-hydroelectric-power-plant",
+      "name": "Balbina Hydroelectric Power Plant",
+      "built": 1981,
+      "yearDisplay": "1981",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": -1.917222,
+      "lng": -59.473611,
+      "condition": "Dam and hydroelectric power plant on the Uatumã River, Presidente Figueiredo, Amazonas, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Balbina_Dam",
+      "notability": 34,
+      "themes": [],
+      "aliases": "Balbina Dam",
+      "location": "Amazonas, North Brazil",
+      "summary": "Balbina Hydroelectric Power Plant — Dam and hydroelectric power plant on the Uatumã River, Presidente Figueiredo, Amazonas, Brazil."
+    },
+    {
+      "id": "amazonas-rio-negro-bridge",
+      "name": "Rio Negro Bridge",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": -3.121944,
+      "lng": -60.079444,
+      "condition": "Cable-stayed bridge in Amazonas, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rio_Negro_Bridge",
+      "notability": 45,
+      "themes": [],
+      "location": "Amazonas, North Brazil",
+      "summary": "Rio Negro Bridge — Cable-stayed bridge in Amazonas, Brazil."
+    },
+    {
+      "id": "amazonas-arena-amaz-nia",
+      "name": "Arena Amazônia",
+      "aliases": "Arena da Amazônia",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -3.083056,
+      "lng": -60.028056,
+      "location": "Amazonas, North Brazil",
+      "condition": "Football stadium in Manaus, Amazonas, Brazil",
+      "summary": "Arena Amazônia — Football stadium in Manaus, Amazonas, Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_da_Amazônia",
+      "notability": 79
+    }
+  ]
+}

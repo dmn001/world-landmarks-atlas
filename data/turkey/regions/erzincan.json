@@ -1,0 +1,43 @@
+{
+  "slug": "erzincan",
+  "name": "Erzincan",
+  "nation": "Eastern Anatolia",
+  "tagline": "Eastern Anatolia · 1 Notable Landmarks",
+  "bbox": [
+    38.3442,
+    39.023,
+    40.68,
+    40.0727
+  ],
+  "camera": {
+    "center": [
+      39.5121,
+      39.5478
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "erzincan-alt-ntepe",
+      "name": "Altıntepe",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.696542,
+      "lng": 39.646625,
+      "condition": "Urartian fortress in Erzincan, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Altıntepe",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Erzincan, Eastern Anatolia",
+      "summary": "Altıntepe — Urartian fortress in Erzincan, Turkey."
+    }
+  ]
+}

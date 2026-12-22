@@ -1,0 +1,333 @@
+{
+  "slug": "northwest-territories",
+  "name": "Northwest Territories",
+  "nation": "Northern Canada",
+  "tagline": "Northern Canada · 16 Notable Landmarks",
+  "bbox": [
+    -136.4454,
+    60.0001,
+    -101.9866,
+    78.7663
+  ],
+  "camera": {
+    "center": [
+      -119.216,
+      65.2965
+    ],
+    "zoom": 4.8,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "northwest-territories-deh-cho-bridge",
+      "name": "Deh Cho Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 61.2625,
+      "lng": -117.525,
+      "condition": "Bridge across the Mackenzie River in Northwest Territories, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Deh_Cho_Bridge",
+      "notability": 34,
+      "themes": [],
+      "location": "Northwest Territories, Northern Canada",
+      "summary": "Deh Cho Bridge — Bridge across the Mackenzie River in Northwest Territories, Canada."
+    },
+    {
+      "id": "northwest-territories-diavik-diamond-mine",
+      "name": "Diavik Diamond Mine",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 64.4961,
+      "lng": -110.273,
+      "condition": "Diamond mine in Northwest Territories, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Diavik_Diamond_Mine",
+      "notability": 42,
+      "themes": [],
+      "location": "Northwest Territories, Northern Canada",
+      "summary": "Diavik Diamond Mine — Diamond mine in Northwest Territories, Canada."
+    },
+    {
+      "id": "northwest-territories-giant-mine",
+      "name": "Giant Mine",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 62.4997,
+      "lng": -114.359,
+      "condition": "Gold mine in Northwest Territories, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Giant_Mine",
+      "notability": 35,
+      "themes": [],
+      "location": "Northwest Territories, Northern Canada",
+      "summary": "Giant Mine — Gold mine in Northwest Territories, Canada."
+    },
+    {
+      "id": "northwest-territories-great-bear-lake",
+      "name": "Great Bear Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 66.0,
+      "lng": -121.0,
+      "location": "Northwest Territories, Northern Canada",
+      "condition": "Large glacial lake in the Northwest Territories, Canada",
+      "summary": "Great Bear Lake — Large glacial lake in the Northwest Territories, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Bear_Lake",
+      "notability": 112
+    },
+    {
+      "id": "northwest-territories-great-slave-lake",
+      "name": "Great Slave Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 61.666667,
+      "lng": -114.0,
+      "location": "Northwest Territories, Northern Canada",
+      "condition": "Lake in the Northwest Territories of Canada",
+      "summary": "Great Slave Lake — Lake in the Northwest Territories of Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Slave_Lake",
+      "notability": 116
+    },
+    {
+      "id": "northwest-territories-kasba-lake",
+      "name": "Kasba Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 60.283333,
+      "lng": -102.006111,
+      "condition": "Lake in Northwest Territories, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kasba_Lake",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Northwest Territories, Northern Canada",
+      "summary": "Kasba Lake — Lake in Northwest Territories, Canada."
+    },
+    {
+      "id": "northwest-territories-lac-la-martre",
+      "name": "Lac La Martre",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 63.316667,
+      "lng": -117.95,
+      "condition": "Lake in Northwest Territories, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lac_La_Martre",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Northwest Territories, Northern Canada",
+      "summary": "Lac La Martre — Lake in Northwest Territories, Canada."
+    },
+    {
+      "id": "northwest-territories-lac-de-gras",
+      "name": "Lac de Gras",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 64.5,
+      "lng": -110.516667,
+      "condition": "Lake in Northwest Territories, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lac_de_Gras",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Northwest Territories, Northern Canada",
+      "summary": "Lac de Gras — Lake in Northwest Territories, Canada."
+    },
+    {
+      "id": "northwest-territories-mount-nirvana",
+      "name": "Mount Nirvana",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 61.8747,
+      "lng": -127.68,
+      "condition": "Mountain in Northwest Territories, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Nirvana",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Northwest Territories, Northern Canada",
+      "summary": "Mount Nirvana — Mountain in Northwest Territories, Canada."
+    },
+    {
+      "id": "northwest-territories-virginia-falls",
+      "name": "Virginia Falls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 61.6072,
+      "lng": -125.737,
+      "condition": "Waterfall on the South Nahanni River in Northwest Territories, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Virginia_Falls_(Northwest_Territories)",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Northwest Territories, Northern Canada",
+      "summary": "Virginia Falls — Waterfall on the South Nahanni River in Northwest Territories, Canada."
+    },
+    {
+      "id": "northwest-territories-nahanni-national-park-reserve",
+      "name": "Nahanni National Park Reserve",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 61.5971,
+      "lng": -125.852,
+      "location": "Northwest Territories, Northern Canada",
+      "condition": "UNESCO World Heritage Site · National park in Northwest Territories, Canada",
+      "summary": "Nahanni National Park Reserve — UNESCO World Heritage Site · National park in Northwest Territories, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nahanni_National_Park_Reserve",
+      "notability": 114
+    },
+    {
+      "id": "northwest-territories-ekati-diamond-mine",
+      "name": "Ekati Diamond Mine",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 64.698333,
+      "lng": -110.6475,
+      "condition": "Diamond mine in Northwest Territories, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ekati_Diamond_Mine",
+      "notability": 39,
+      "themes": [],
+      "location": "Northwest Territories, Northern Canada",
+      "summary": "Ekati Diamond Mine — Diamond mine in Northwest Territories, Canada."
+    },
+    {
+      "id": "northwest-territories-tuktut-nogait-national-park",
+      "name": "Tuktut Nogait National Park",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 68.8187,
+      "lng": -121.749,
+      "condition": "National park in the Northwest Territories, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tuktut_Nogait_National_Park",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Northwest Territories, Northern Canada",
+      "summary": "Tuktut Nogait National Park — National park in the Northwest Territories, Canada."
+    },
+    {
+      "id": "northwest-territories-aulavik-national-park",
+      "name": "Aulavik National Park",
+      "built": 2001,
+      "yearDisplay": "2001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 73.7003,
+      "lng": -119.919,
+      "condition": "National park in the Northwest Territories, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aulavik_National_Park",
+      "notability": 54,
+      "themes": [
+        "nature"
+      ],
+      "location": "Northwest Territories, Northern Canada",
+      "summary": "Aulavik National Park — National park in the Northwest Territories, Canada."
+    },
+    {
+      "id": "northwest-territories-midnight-sun-mosque",
+      "name": "Midnight Sun Mosque",
+      "built": 2010,
+      "yearDisplay": "2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 68.36857,
+      "lng": -133.73792,
+      "condition": "Mosque in Inuvik, Northwest Territories, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Midnight_Sun_Mosque",
+      "notability": 36,
+      "themes": [],
+      "location": "Northwest Territories, Northern Canada",
+      "summary": "Midnight Sun Mosque — Mosque in Inuvik, Northwest Territories, Canada."
+    },
+    {
+      "id": "northwest-territories-n-ts-hch-oh-national-park-reserve",
+      "name": "Nááts'įhch'oh National Park Reserve",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 62.25,
+      "lng": -128.25,
+      "condition": "National park of Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nááts'ihch'oh_National_Park_Reserve",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Northwest Territories, Northern Canada",
+      "summary": "Nááts'įhch'oh National Park Reserve — National park of Canada."
+    }
+  ]
+}

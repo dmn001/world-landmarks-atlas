@@ -1,0 +1,43 @@
+{
+  "slug": "roraima",
+  "name": "Roraima",
+  "nation": "North Brazil",
+  "tagline": "North Brazil · 1 Notable Landmarks",
+  "bbox": [
+    -64.8155,
+    -1.4183,
+    -58.8705,
+    5.2672
+  ],
+  "camera": {
+    "center": [
+      -61.843,
+      1.9244
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "roraima-monte-roraima-national-park",
+      "name": "Monte Roraima National Park",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 5.166667,
+      "lng": -60.383333,
+      "condition": "National park of Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_Roraima_National_Park",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Roraima, North Brazil",
+      "summary": "Monte Roraima National Park — National park of Brazil."
+    }
+  ]
+}

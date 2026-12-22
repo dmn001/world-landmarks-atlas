@@ -1,0 +1,83 @@
+{
+  "slug": "ingushetia",
+  "name": "Ingushetia",
+  "nation": "North Caucasus",
+  "tagline": "North Caucasus · 3 Notable Landmarks",
+  "bbox": [
+    44.4975,
+    42.6096,
+    45.1802,
+    43.6198
+  ],
+  "camera": {
+    "center": [
+      44.8389,
+      43.1147
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "ingushetia-tkhaba-yerdy-church",
+      "name": "Tkhaba-Yerdy Church",
+      "built": 801,
+      "yearDisplay": "801",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.809167,
+      "lng": 44.939167,
+      "condition": "Medieval church in Ingushetia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tkhaba-Yerdy_Church",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Ingushetia, North Caucasus",
+      "summary": "Tkhaba-Yerdy Church — Medieval church in Ingushetia, Russia."
+    },
+    {
+      "id": "ingushetia-vovnushki",
+      "name": "Vovnushki",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 42.800533,
+      "lng": 44.995279,
+      "condition": "Rural locality in Ingushetia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vovnushki",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Ingushetia, North Caucasus",
+      "summary": "Vovnushki — Rural locality in Ingushetia, Russia."
+    },
+    {
+      "id": "ingushetia-mount-shani",
+      "name": "Mount Shani",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.675833,
+      "lng": 44.7575,
+      "condition": "Mountain between Georgia and Ingushetia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Shani",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Ingushetia, North Caucasus",
+      "summary": "Mount Shani — Mountain between Georgia and Ingushetia, Russia."
+    }
+  ]
+}

@@ -1,0 +1,1040 @@
+{
+  "slug": "rhineland-palatinate",
+  "name": "Rhineland-Palatinate",
+  "nation": "Western Germany",
+  "tagline": "Western Germany · 50 Notable Landmarks",
+  "bbox": [
+    6.0964,
+    48.9582,
+    8.5046,
+    50.9327
+  ],
+  "camera": {
+    "center": [
+      7.3005,
+      49.9454
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "rhineland-palatinate-drususstein",
+      "name": "Drususstein",
+      "built": 1,
+      "yearDisplay": "1",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 49.9921,
+      "lng": 8.27421,
+      "condition": "An ancient marble building in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Drususstein",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Drususstein — An ancient marble building in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-porta-nigra",
+      "name": "Porta Nigra",
+      "built": 180,
+      "yearDisplay": "180",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 49.759722,
+      "lng": 6.643889,
+      "location": "Rhineland-Palatinate, Western Germany",
+      "condition": "City gate of Trier in Rhineland-Palatinate",
+      "summary": "Porta Nigra — City gate of Trier in Rhineland-Palatinate.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Porta_Nigra",
+      "notability": 90
+    },
+    {
+      "id": "rhineland-palatinate-mainz-cathedral",
+      "name": "Mainz Cathedral",
+      "built": 901,
+      "yearDisplay": "901",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 49.998889,
+      "lng": 8.273889,
+      "location": "Rhineland-Palatinate, Western Germany",
+      "condition": "Cathedral in Rhineland-Palatinate, Germany",
+      "summary": "Mainz Cathedral — Cathedral in Rhineland-Palatinate, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mainz_Cathedral",
+      "notability": 74
+    },
+    {
+      "id": "rhineland-palatinate-st-stephen-s-church",
+      "name": "St. Stephen's Church",
+      "built": 901,
+      "yearDisplay": "901",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 49.995556,
+      "lng": 8.268611,
+      "condition": "Church in Mainz, Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Stephan,_Mainz",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "St. Stephan, Mainz",
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "St. Stephen's Church — Church in Mainz, Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-maria-laach-abbey",
+      "name": "Maria Laach Abbey",
+      "built": 1001,
+      "yearDisplay": "1001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 50.402261,
+      "lng": 7.252098,
+      "condition": "Monastery in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maria_Laach_Abbey",
+      "notability": 63,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Maria Laach Abbey — Monastery in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-worms-synagogue",
+      "name": "Worms Synagogue",
+      "built": 1034,
+      "yearDisplay": "1034",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 49.6336,
+      "lng": 8.36634,
+      "condition": "Synagogue in Worms, Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Worms_Synagogue",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Worms Synagogue — Synagogue in Worms, Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-speyer-cathedral",
+      "name": "Speyer Cathedral",
+      "built": 1080,
+      "yearDisplay": "1080",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 49.317222,
+      "lng": 8.4425,
+      "location": "Rhineland-Palatinate, Western Germany",
+      "condition": "UNESCO World Heritage Site · Cathedral in Speyer, Rhineland-Palatinate, Germany",
+      "summary": "Speyer Cathedral — UNESCO World Heritage Site · Cathedral in Speyer, Rhineland-Palatinate, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Speyer_Cathedral",
+      "notability": 117
+    },
+    {
+      "id": "rhineland-palatinate-hambach-castle",
+      "name": "Hambach Castle",
+      "built": 1100,
+      "yearDisplay": "1100",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 49.325,
+      "lng": 8.11861,
+      "condition": "Castle near the urban district Hambach of Neustadt an der Weinstraße in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hambach_Castle",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Hambach Castle — Castle near the urban district Hambach of Neustadt an der Weinstraße in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-sch-nburg",
+      "name": "Schönburg",
+      "built": 1100,
+      "yearDisplay": "1100",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 50.1012,
+      "lng": 7.73222,
+      "condition": "Castle in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Schönburg_(Rhine)",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Schönburg — Castle in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-marksburg",
+      "name": "Marksburg",
+      "built": 1117,
+      "yearDisplay": "1117",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 50.271917,
+      "lng": 7.649444,
+      "condition": "Castle in Braubach, Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Marksburg",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Marksburg — Castle in Braubach, Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-n-rburg-castle",
+      "name": "Nürburg Castle",
+      "built": 1166,
+      "yearDisplay": "1166",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 50.3465,
+      "lng": 6.95407,
+      "condition": "Castle ruin in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nürburg_Castle",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Nürburg Castle — Castle ruin in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-worms-cathedral",
+      "name": "Worms Cathedral",
+      "built": 1181,
+      "yearDisplay": "1181",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 49.630278,
+      "lng": 8.359722,
+      "condition": "Cathedral in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Worms_Cathedral",
+      "notability": 65,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Worms Cathedral — Cathedral in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-lissingen-castle",
+      "name": "Lissingen Castle",
+      "built": 1212,
+      "yearDisplay": "1212",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 50.2166,
+      "lng": 6.63978,
+      "condition": "Castle in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lissingen_Castle",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Lissingen Castle — Castle in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-lahneck-castle",
+      "name": "Lahneck Castle",
+      "built": 1226,
+      "yearDisplay": "1226",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 50.3063,
+      "lng": 7.61246,
+      "condition": "German Castle within the Middle Rhine Valley in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lahneck_Castle",
+      "notability": 42,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Lahneck Castle — German Castle within the Middle Rhine Valley in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-cathedral-of-trier",
+      "name": "Cathedral of Trier",
+      "aliases": "Trier Cathedral",
+      "built": 1235,
+      "yearDisplay": "1235",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 49.756111,
+      "lng": 6.643056,
+      "location": "Rhineland-Palatinate, Western Germany",
+      "condition": "Roman-Catholic cathedral in Trier, Rhineland-Palatinate, Germany",
+      "summary": "Cathedral of Trier — Roman-Catholic cathedral in Trier, Rhineland-Palatinate, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trier_Cathedral",
+      "notability": 79
+    },
+    {
+      "id": "rhineland-palatinate-liebfrauenkirche",
+      "name": "Liebfrauenkirche",
+      "built": 1260,
+      "yearDisplay": "1260",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 49.7558,
+      "lng": 6.64306,
+      "condition": "Parish church in Trier, Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Liebfrauenkirche,_Trier",
+      "notability": 65,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Liebfrauenkirche, Trier",
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Liebfrauenkirche — Parish church in Trier, Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-katz-castle",
+      "name": "Katz Castle",
+      "built": 1301,
+      "yearDisplay": "1301",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 50.1518,
+      "lng": 7.72414,
+      "condition": "Castle in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Katz_Castle",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Katz Castle — Castle in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-pfalzgrafenstein-castle",
+      "name": "Pfalzgrafenstein Castle",
+      "built": 1326,
+      "yearDisplay": "1326",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 50.083056,
+      "lng": 7.765833,
+      "condition": "Castle in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pfalzgrafenstein_Castle",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Pfalzgrafenstein Castle — Castle in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-maus-castle",
+      "name": "Maus Castle",
+      "built": 1353,
+      "yearDisplay": "1353",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 50.1719,
+      "lng": 7.69599,
+      "condition": "Castle in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maus_Castle",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Maus Castle — Castle in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-ehrenbreitstein-fortress",
+      "name": "Ehrenbreitstein Fortress",
+      "built": 1828,
+      "yearDisplay": "1828",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 50.365,
+      "lng": 7.61528,
+      "condition": "German fortress in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ehrenbreitstein_Fortress",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Ehrenbreitstein Fortress — German fortress in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-augusta-treverorum",
+      "name": "Augusta Treverorum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 49.7597,
+      "lng": 6.64402,
+      "condition": "Roman site, in modern-day Trier, Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Augusta_Treverorum",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Augusta Treverorum — Roman site, in modern-day Trier, Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-aula-palatina",
+      "name": "Aula Palatina",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 49.753333,
+      "lng": 6.643333,
+      "location": "Rhineland-Palatinate, Western Germany",
+      "condition": "Ecclesiastical building in Trier, Rhineland-Palatinate, Germany",
+      "summary": "Aula Palatina — Ecclesiastical building in Trier, Rhineland-Palatinate, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aula_Palatina",
+      "notability": 77
+    },
+    {
+      "id": "rhineland-palatinate-barbara-baths",
+      "name": "Barbara Baths",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 49.75,
+      "lng": 6.63028,
+      "condition": "Roman baths in Trier, Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Barbara_Baths",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Barbara Baths — Roman baths in Trier, Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-basilica-of-st-castor",
+      "name": "Basilica of St. Castor",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 50.362206,
+      "lng": 7.604392,
+      "condition": "Parish church in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Saint_Castor",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Basilica of Saint Castor",
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Basilica of St. Castor — Parish church in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-b-rresheim-castle",
+      "name": "Bürresheim Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 50.3528,
+      "lng": 7.17971,
+      "condition": "Castle in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bürresheim_Castle",
+      "notability": 48,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Bürresheim Castle — Castle in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-electoral-palace-koblenz",
+      "name": "Electoral Palace Koblenz",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 50.3556,
+      "lng": 7.60222,
+      "condition": "Palace in Koblenz, Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Electoral_Palace,_Koblenz",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Electoral Palace Koblenz — Palace in Koblenz, Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-eltz-castle",
+      "name": "Eltz Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 50.205,
+      "lng": 7.336667,
+      "location": "Rhineland-Palatinate, Western Germany",
+      "condition": "Castle in Rhineland-Palatinate, Germany",
+      "summary": "Eltz Castle — Castle in Rhineland-Palatinate, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eltz_Castle",
+      "notability": 83
+    },
+    {
+      "id": "rhineland-palatinate-hinzert-concentration-camp",
+      "name": "Hinzert concentration camp",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 49.69889,
+      "lng": 6.89278,
+      "condition": "Concentration camp in Nazi Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hinzert_concentration_camp",
+      "notability": 59,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Hinzert concentration camp — Concentration camp in Nazi Germany."
+    },
+    {
+      "id": "rhineland-palatinate-igel-column",
+      "name": "Igel Column",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 49.7092,
+      "lng": 6.54944,
+      "condition": "Roman tomb in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Igel_Column",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Igel Column — Roman tomb in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-mouse-tower",
+      "name": "Mouse Tower",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 49.9719,
+      "lng": 7.88083,
+      "condition": "Tower on island in the Rhine, Bingen am Rhein, Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mouse_Tower",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Mouse Tower — Tower on island in the Rhine, Bingen am Rhein, Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-nassau-castle",
+      "name": "Nassau Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 50.310833,
+      "lng": 7.792222,
+      "condition": "Castle in Nassau, Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nassau_Castle",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Nassau Castle — Castle in Nassau, Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-rhine-gorge",
+      "name": "Rhine Gorge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 50.1736,
+      "lng": 7.694169,
+      "location": "Rhineland-Palatinate, Western Germany",
+      "condition": "Cultural landscape in the Middle Rhine, part of the World Heritage of UNESCO in Rhineland-Palatinate",
+      "summary": "Rhine Gorge — Cultural landscape in the Middle Rhine, part of the World Heritage of UNESCO in Rhineland-Palatinate.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rhine_Gorge",
+      "notability": 89
+    },
+    {
+      "id": "rhineland-palatinate-roman-bridge",
+      "name": "Roman Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 49.751667,
+      "lng": 6.626111,
+      "condition": "Ancient structure in Trier, Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Bridge_(Trier)",
+      "notability": 58,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Roman Bridge — Ancient structure in Trier, Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-roman-monuments-cathedral-of-st-peter-and-church-of-our-lady",
+      "name": "Roman Monuments, Cathedral of St Peter and Church of Our Lady in Trier",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 49.75,
+      "lng": 6.63306,
+      "location": "Rhineland-Palatinate, Western Germany",
+      "condition": "UNESCO World Heritage Site · Example of a large Roman capital after the division of the empire in Rhineland-Palatinate",
+      "summary": "Roman Monuments, Cathedral of St Peter and Church of Our Lady in Trier — UNESCO World Heritage Site · Example of a large Roman capital after the division of the empire in Rhineland-Palatinate.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Monuments,_Cathedral_of_St_Peter_and_Church_of_Our_Lady_in_Trier",
+      "notability": 73
+    },
+    {
+      "id": "rhineland-palatinate-roman-amphitheatre-of-trier",
+      "name": "Roman amphitheatre of Trier",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 49.7481,
+      "lng": 6.64889,
+      "condition": "Roman amphitheatre in Trier, Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trier_Amphitheater",
+      "notability": 58,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Trier Amphitheater",
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Roman amphitheatre of Trier — Roman amphitheatre in Trier, Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-st-matthias-abbey",
+      "name": "St. Matthias' Abbey",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 49.737975,
+      "lng": 6.631486,
+      "condition": "Benedictine monastery in Trier, Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Matthias'_Abbey",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "St. Matthias' Abbey — Benedictine monastery in Trier, Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-staffelter-hof",
+      "name": "Staffelter Hof",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 49.976576,
+      "lng": 7.079554,
+      "condition": "Winery, distillery and guest house in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Staffelter_Hof",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Staffelter Hof — Winery, distillery and guest house in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-stahleck-castle",
+      "name": "Stahleck Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 50.058056,
+      "lng": 7.765556,
+      "condition": "Castle in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stahleck_Castle",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Stahleck Castle — Castle in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-trier-imperial-baths",
+      "name": "Trier Imperial Baths",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 49.7497,
+      "lng": 6.64222,
+      "condition": "UNESCO World Heritage Site in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trier_Imperial_Baths",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Trier Imperial Baths — UNESCO World Heritage Site in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-luther-monument-worms",
+      "name": "Luther monument Worms",
+      "built": 1868,
+      "yearDisplay": "1868",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 49.6323,
+      "lng": 8.3601,
+      "condition": "Large group monument for Martin Luther in Worms, often copied in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Luther_Monument_(Worms)",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Luther monument Worms — Large group monument for Martin Luther in Worms, often copied in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-ludendorff-bridge",
+      "name": "Ludendorff Bridge",
+      "built": 1919,
+      "yearDisplay": "1919",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 50.579167,
+      "lng": 7.244167,
+      "condition": "Former railway bridge in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ludendorff_Bridge",
+      "notability": 64,
+      "themes": [
+        "historic"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Ludendorff Bridge — Former railway bridge in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-fritz-walter-stadium",
+      "name": "Fritz Walter Stadium",
+      "aliases": "Fritz-Walter-Stadion",
+      "built": 1920,
+      "yearDisplay": "1920",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 49.434444,
+      "lng": 7.775833,
+      "location": "Rhineland-Palatinate, Western Germany",
+      "condition": "Football stadium in Kaiserslautern, Rhineland-Palatinate, Germany",
+      "summary": "Fritz Walter Stadium — Football stadium in Kaiserslautern, Rhineland-Palatinate, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fritz-Walter-Stadion",
+      "notability": 71
+    },
+    {
+      "id": "rhineland-palatinate-n-rburgring",
+      "name": "Nürburgring",
+      "built": 1925,
+      "yearDisplay": "1925",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 50.335556,
+      "lng": 6.9475,
+      "location": "Rhineland-Palatinate, Western Germany",
+      "condition": "Race track in Nürburg, Rhineland-Palatinate, Germany",
+      "summary": "Nürburgring — Race track in Nürburg, Rhineland-Palatinate, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nürburgring",
+      "notability": 90
+    },
+    {
+      "id": "rhineland-palatinate-karl-marx-house-museum",
+      "name": "Karl-Marx-House museum",
+      "built": 1947,
+      "yearDisplay": "1947",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 49.753889,
+      "lng": 6.635556,
+      "condition": "Museum in Trier, Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karl_Marx_House",
+      "notability": 58,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Karl-Marx-House museum — Museum in Trier, Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-emperor-william-memorial-at-deutsches-eck",
+      "name": "Emperor William Memorial at Deutsches Eck",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 50.364167,
+      "lng": 7.605639,
+      "condition": "Historical site in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Deutsches_Eck",
+      "notability": 63,
+      "themes": [
+        "nature"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Emperor William Memorial at Deutsches Eck — Historical site in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-laacher-see",
+      "name": "Laacher See",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 50.4125,
+      "lng": 7.27,
+      "location": "Rhineland-Palatinate, Western Germany",
+      "condition": "Volcanic crater lake in Rhineland-Palatinate, Germany",
+      "summary": "Laacher See — Volcanic crater lake in Rhineland-Palatinate, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Laacher_See",
+      "notability": 138
+    },
+    {
+      "id": "rhineland-palatinate-loreley",
+      "name": "Loreley",
+      "aliases": "Lorelei",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 50.139287,
+      "lng": 7.72869,
+      "location": "Rhineland-Palatinate, Western Germany",
+      "condition": "Rock on the eastern bank of the River Rhine in Rhineland-Palatinate, Germany",
+      "summary": "Loreley — Rock on the eastern bank of the River Rhine in Rhineland-Palatinate, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lorelei",
+      "notability": 88
+    },
+    {
+      "id": "rhineland-palatinate-palatinate-forest",
+      "name": "Palatinate Forest",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.29,
+      "lng": 7.875,
+      "condition": "Low mountain range in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palatinate_Forest",
+      "notability": 61,
+      "themes": [
+        "nature"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Palatinate Forest — Low mountain range in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-technik-museum-speyer",
+      "name": "Technik Museum Speyer",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 49.3125,
+      "lng": 8.44639,
+      "condition": "Technology museum in Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Technik_Museum_Speyer",
+      "notability": 48,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Technik Museum Speyer — Technology museum in Rhineland-Palatinate, Germany."
+    },
+    {
+      "id": "rhineland-palatinate-mewa-arena",
+      "name": "Mewa Arena",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 49.984167,
+      "lng": 8.224167,
+      "condition": "Stadium in Mainz, Rhineland-Palatinate, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mewa_Arena",
+      "notability": 62,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Rhineland-Palatinate, Western Germany",
+      "summary": "Mewa Arena — Stadium in Mainz, Rhineland-Palatinate, Germany."
+    }
+  ]
+}

@@ -1,0 +1,1032 @@
+{
+  "slug": "bourgogne-franche-comte",
+  "name": "Bourgogne-Franche-Comté",
+  "nation": "Eastern France",
+  "tagline": "Eastern France · 50 Notable Landmarks",
+  "bbox": [
+    2.8309,
+    46.1718,
+    7.1515,
+    48.4117
+  ],
+  "camera": {
+    "center": [
+      4.9912,
+      47.2918
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "bourgogne-franche-comte-vix-grave",
+      "name": "Vix grave",
+      "built": -550,
+      "yearDisplay": "550 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 47.902518,
+      "lng": 4.543375,
+      "condition": "Archaeological tomb at Vix in Côte-d'Or (France)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vix_Grave",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Vix grave — Archaeological tomb at Vix in Côte-d'Or (France)."
+    },
+    {
+      "id": "bourgogne-franche-comte-bibracte",
+      "name": "Bibracte",
+      "built": -200,
+      "yearDisplay": "200 BC",
+      "ruinedYear": 100,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 46.923056,
+      "lng": 4.0375,
+      "condition": "Oppidum in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bibracte",
+      "notability": 70,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Bibracte — Oppidum in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-royal-abbey-of-saint-germain-d-auxerre",
+      "name": "Royal Abbey of Saint-Germain d'Auxerre",
+      "built": 500,
+      "yearDisplay": "500",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 47.800423,
+      "lng": 3.573054,
+      "condition": "Abbey located in Auxerre, Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abbey_of_Saint-Germain_d'Auxerre",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Royal Abbey of Saint-Germain d'Auxerre — Abbey located in Auxerre, Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-luxeuil-abbey",
+      "name": "Luxeuil Abbey",
+      "built": 501,
+      "yearDisplay": "501",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 47.816389,
+      "lng": 6.381389,
+      "condition": "Abbey in Luxeuil-les-Bains, Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Luxeuil_Abbey",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Luxeuil Abbey — Abbey in Luxeuil-les-Bains, Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-church-of-st-philibert",
+      "name": "Church of St Philibert",
+      "built": 801,
+      "yearDisplay": "801",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 46.565581,
+      "lng": 4.909108,
+      "condition": "Abbey in Tournus, Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St._Philibert,_Tournus",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Church of St. Philibert, Tournus",
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Church of St Philibert — Abbey in Tournus, Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-v-zelay-abbey",
+      "name": "Vézelay Abbey",
+      "built": 801,
+      "yearDisplay": "801",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 47.466389,
+      "lng": 3.748333,
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "condition": "Benedictine and Cluniac monastery in Vézelay, Bourgogne-Franche-Comté, France",
+      "summary": "Vézelay Abbey — Benedictine and Cluniac monastery in Vézelay, Bourgogne-Franche-Comté, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vézelay_Abbey",
+      "notability": 80
+    },
+    {
+      "id": "bourgogne-franche-comte-cluny-abbey",
+      "name": "Cluny Abbey",
+      "built": 909,
+      "yearDisplay": "909",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 46.434051,
+      "lng": 4.659221,
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "condition": "Abbey located in Saône-et-Loire, in Bourgogne-Franche-Comté, France",
+      "summary": "Cluny Abbey — Abbey located in Saône-et-Loire, in Bourgogne-Franche-Comté, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cluny_Abbey",
+      "notability": 97
+    },
+    {
+      "id": "bourgogne-franche-comte-well-of-moses",
+      "name": "Well of Moses",
+      "built": 1000,
+      "yearDisplay": "1000",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "medieval",
+      "lat": 47.32125,
+      "lng": 5.01665,
+      "condition": "Sculpture by Claus Sluter in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Well_of_Moses",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Well of Moses — Sculpture by Claus Sluter in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-basilica-of-paray-le-monial",
+      "name": "Basilica of Paray-le-Monial",
+      "built": 1101,
+      "yearDisplay": "1101",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 46.44983,
+      "lng": 4.12176,
+      "condition": "Basilica located in Saône-et-Loire, in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_the_Sacred_Heart_of_Paray-le-Monial",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Basilica of the Sacred Heart of Paray-le-Monial",
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Basilica of Paray-le-Monial — Basilica located in Saône-et-Loire, in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-abbey-of-fontenay",
+      "name": "Abbey of Fontenay",
+      "built": 1118,
+      "yearDisplay": "1118",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 47.639661,
+      "lng": 4.389327,
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "condition": "UNESCO World Heritage Site · Abbey located in Côte-d'Or, in Bourgogne-Franche-Comté, France",
+      "summary": "Abbey of Fontenay — UNESCO World Heritage Site · Abbey located in Côte-d'Or, in Bourgogne-Franche-Comté, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abbey_of_Fontenay",
+      "notability": 93
+    },
+    {
+      "id": "bourgogne-franche-comte-autun-cathedral",
+      "name": "Autun Cathedral",
+      "built": 1120,
+      "yearDisplay": "1120",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 46.945,
+      "lng": 4.299167,
+      "condition": "Cathedral located in Saône-et-Loire, in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Autun_Cathedral",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Autun Cathedral — Cathedral located in Saône-et-Loire, in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-sens-cathedral",
+      "name": "Sens Cathedral",
+      "built": 1135,
+      "yearDisplay": "1135",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 48.198039,
+      "lng": 3.284033,
+      "condition": "Cathedral located in Yonne, in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sens_Cathedral",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Sens Cathedral — Cathedral located in Yonne, in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-auxerre-cathedral",
+      "name": "Auxerre Cathedral",
+      "built": 1215,
+      "yearDisplay": "1215",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 47.7979,
+      "lng": 3.5729,
+      "condition": "Cathedral located in Yonne, in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Auxerre_Cathedral",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Auxerre Cathedral — Cathedral located in Yonne, in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-church-of-notre-dame-of-dijon",
+      "name": "Church of Notre-Dame of Dijon",
+      "built": 1220,
+      "yearDisplay": "1220",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 47.32265,
+      "lng": 5.041528,
+      "condition": "Church located in Dijon, Côte-d'Or, Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Notre-Dame_of_Dijon",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Church of Notre-Dame of Dijon — Church located in Dijon, Côte-d'Or, Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-dijon-cathedral",
+      "name": "Dijon Cathedral",
+      "built": 1280,
+      "yearDisplay": "1280",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 47.321389,
+      "lng": 5.034444,
+      "condition": "Cathedral located in Dijon, Burgundy, Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dijon_Cathedral",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Dijon Cathedral — Cathedral located in Dijon, Burgundy, Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-ch-teau-de-germolles",
+      "name": "Château de Germolles",
+      "built": 1385,
+      "yearDisplay": "1385",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 46.805833,
+      "lng": 4.751389,
+      "condition": "Castle in Saône-et-Loire, Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Germolles",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Château de Germolles — Castle in Saône-et-Loire, Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-hospices-de-beaune",
+      "name": "Hospices de Beaune",
+      "built": 1443,
+      "yearDisplay": "1443",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "medieval",
+      "lat": 47.021944,
+      "lng": 4.836667,
+      "condition": "Former hospital in Beaune, Côte-d'Or department of France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hospices_de_Beaune",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Hospices de Beaune — Former hospital in Beaune, Côte-d'Or department of France."
+    },
+    {
+      "id": "bourgogne-franche-comte-citadel-of-besan-on",
+      "name": "Citadel of Besançon",
+      "built": 1668,
+      "yearDisplay": "1668",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 47.231389,
+      "lng": 6.0325,
+      "condition": "Museum in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Citadel_of_Besançon",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Citadel of Besançon — Museum in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-mus-e-des-beaux-arts-et-d-arch-ologie-de-besan-on",
+      "name": "Musée des Beaux-Arts et d'Archéologie de Besançon",
+      "built": 1694,
+      "yearDisplay": "1694",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 47.240278,
+      "lng": 6.023056,
+      "condition": "Museum in Besançon, Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Musée_des_Beaux-Arts_et_d'Archéologie_de_Besançon",
+      "notability": 40,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Musée des Beaux-Arts et d'Archéologie de Besançon — Museum in Besançon, Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-belfort-cathedral",
+      "name": "Belfort Cathedral",
+      "built": 1727,
+      "yearDisplay": "1727",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 47.638625,
+      "lng": 6.863622,
+      "condition": "Cathedral located in Territoire de Belfort, in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Belfort_Cathedral",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Belfort Cathedral — Cathedral located in Territoire de Belfort, in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-palace-of-the-dukes-of-burgundy",
+      "name": "Palace of the Dukes of Burgundy",
+      "built": 1737,
+      "yearDisplay": "1737",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 47.321944,
+      "lng": 5.041389,
+      "condition": "Palace in Dijon (Côte-d'Or) in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_the_Dukes_of_Burgundy",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Palace of the Dukes of Burgundy — Palace in Dijon (Côte-d'Or) in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-mus-e-des-beaux-arts-de-dijon",
+      "name": "Musée des Beaux-Arts de Dijon",
+      "built": 1787,
+      "yearDisplay": "1787",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 47.3216,
+      "lng": 5.04267,
+      "condition": "Art museum in Dijon, Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Musée_des_Beaux-Arts_de_Dijon",
+      "notability": 42,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Musée des Beaux-Arts de Dijon — Art museum in Dijon, Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-alesia",
+      "name": "Alesia",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 47.539167,
+      "lng": 4.500556,
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "condition": "Antique Gallo-Roman town in Bourgogne-Franche-Comté",
+      "summary": "Alesia — Antique Gallo-Roman town in Bourgogne-Franche-Comté.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alesia_(city)",
+      "notability": 78
+    },
+    {
+      "id": "bourgogne-franche-comte-besan-on-cathedral",
+      "name": "Besançon Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 47.233611,
+      "lng": 6.030556,
+      "condition": "Cathedral located in Doubs, in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Besançon_Cathedral",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Besançon Cathedral — Cathedral located in Doubs, in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-canal-du-centre",
+      "name": "Canal du Centre",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 46.798056,
+      "lng": 4.88,
+      "condition": "Canal connecting Loire and Saône in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canal_du_Centre_(France)",
+      "notability": 36,
+      "themes": [],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Canal du Centre — Canal connecting Loire and Saône in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-chalon-cathedral",
+      "name": "Chalon Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 46.7825,
+      "lng": 4.859167,
+      "condition": "Cathedral located in Saône-et-Loire, in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chalon_Cathedral",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Chalon Cathedral — Cathedral located in Saône-et-Loire, in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-ch-teau-d-ancy-le-franc",
+      "name": "Château d'Ancy-le-Franc",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 47.773889,
+      "lng": 4.161667,
+      "condition": "Castle in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_d'Ancy-le-Franc",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Château d'Ancy-le-Franc — Castle in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-ch-teau-de-bussy-rabutin",
+      "name": "Château de Bussy-Rabutin",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 47.561389,
+      "lng": 4.523611,
+      "condition": "Castle in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Bussy-Rabutin",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Château de Bussy-Rabutin — Castle in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-ch-teau-de-ch-teauneuf",
+      "name": "Château de Châteauneuf",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 47.2175,
+      "lng": 4.64,
+      "condition": "Castle in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Châteauneuf",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Château de Châteauneuf — Castle in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-ch-teau-de-montb-liard",
+      "name": "Château de Montbéliard",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 47.509444,
+      "lng": 6.801111,
+      "condition": "Museum in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Montbéliard",
+      "notability": 37,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Château de Montbéliard — Museum in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-ch-teau-de-saint-fargeau",
+      "name": "Château de Saint-Fargeau",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 47.639444,
+      "lng": 3.071944,
+      "condition": "Castle in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Saint-Fargeau",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Château de Saint-Fargeau — Castle in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-climats-terroirs-of-burgundy",
+      "name": "Climats, terroirs of Burgundy",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 47.058056,
+      "lng": 4.864444,
+      "condition": "UNESCO World Heritage Site in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Climats,_terroirs_of_Burgundy",
+      "notability": 58,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Climats, terroirs of Burgundy — UNESCO World Heritage Site in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-fort-de-giromagny",
+      "name": "Fort de Giromagny",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 47.730769,
+      "lng": 6.813068,
+      "condition": "Military museum in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_de_Giromagny",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Fort de Giromagny — Military museum in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-fort-de-joux",
+      "name": "Fort de Joux",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 46.8725,
+      "lng": 6.3742,
+      "condition": "French castle in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_de_Joux",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Fort de Joux — French castle in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-nevers-cathedral",
+      "name": "Nevers Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 46.987222,
+      "lng": 3.157222,
+      "condition": "Cathedral located in Nièvre, in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nevers_Cathedral",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Nevers Cathedral — Cathedral located in Nièvre, in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-rhone-rhine-canal",
+      "name": "Rhone–Rhine Canal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 47.107778,
+      "lng": 5.313611,
+      "condition": "Canal in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rhône–Rhine_Canal",
+      "notability": 41,
+      "themes": [],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Rhone–Rhine Canal — Canal in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-stade-de-l-abb-deschamps",
+      "name": "Stade de l'Abbé-Deschamps",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 47.78672,
+      "lng": 3.58871,
+      "condition": "Stadium in Auxerre, Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_de_l'Abbé-Deschamps",
+      "notability": 54,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Stade de l'Abbé-Deschamps — Stadium in Auxerre, Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-temple-of-janus",
+      "name": "Temple of Janus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 46.961222,
+      "lng": 4.2885,
+      "condition": "Romano-Celtic Temple in Autun, Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Janus_(Autun)",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Temple of Janus — Romano-Celtic Temple in Autun, Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-caves-of-arcy-sur-cure",
+      "name": "caves of Arcy-sur-Cure",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 47.5915,
+      "lng": 3.7666,
+      "condition": "Caves with parietal art in Arcy-sur-Cure, Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Caves_of_Arcy-sur-Cure",
+      "notability": 38,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "caves of Arcy-sur-Cure — Caves with parietal art in Arcy-sur-Cure, Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-vercingetorix-monument",
+      "name": "Vercingetorix Monument",
+      "built": 1865,
+      "yearDisplay": "1865",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 47.5386,
+      "lng": 4.49057,
+      "condition": "Sculpture in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vercingetorix_Monument",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Vercingetorix Monument — Sculpture in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-synagogue-of-besan-on",
+      "name": "Synagogue of Besançon",
+      "built": 1871,
+      "yearDisplay": "1871",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 47.241333,
+      "lng": 6.021444,
+      "condition": "Synagogue located in Doubs, in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Synagogue_of_Besançon",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Synagogue of Besançon — Synagogue located in Doubs, in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-stade-auguste-bonal",
+      "name": "Stade Auguste Bonal",
+      "built": 1931,
+      "yearDisplay": "1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 47.51238,
+      "lng": 6.81116,
+      "condition": "Football stadium in Montbéliard, Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Auguste-Bonal",
+      "notability": 44,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Stade Auguste Bonal — Football stadium in Montbéliard, Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-stade-gaston-g-rard",
+      "name": "Stade Gaston Gérard",
+      "built": 1934,
+      "yearDisplay": "1934",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 47.3261,
+      "lng": 5.06793,
+      "condition": "Stadium in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Gaston_Gérard",
+      "notability": 47,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Stade Gaston Gérard — Stadium in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-jura-mountains",
+      "name": "Jura Mountains",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 47.2431,
+      "lng": 6.0219,
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "condition": "Mountain chain in Switzerland and France",
+      "summary": "Jura Mountains — Mountain chain in Switzerland and France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jura_Mountains",
+      "notability": 105
+    },
+    {
+      "id": "bourgogne-franche-comte-morvan",
+      "name": "Morvan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 47.08333,
+      "lng": 4.0,
+      "condition": "Geographical feature in Burgundy, Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Morvan",
+      "notability": 52,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Morvan — Geographical feature in Burgundy, Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-planche-des-belles-filles",
+      "name": "Planche des Belles Filles",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 47.7672,
+      "lng": 6.77417,
+      "condition": "Mountain in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Planche_des_Belles_Filles",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "La Planche des Belles Filles",
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Planche des Belles Filles — Mountain in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-notre-dame-du-haut",
+      "name": "Notre Dame du Haut",
+      "built": 1956,
+      "yearDisplay": "1956",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 47.70451,
+      "lng": 6.62057,
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "condition": "Chapel in Ronchamp, Bourgogne-Franche-Comté, France",
+      "summary": "Notre Dame du Haut — Chapel in Ronchamp, Bourgogne-Franche-Comté, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Notre-Dame_du_Haut",
+      "notability": 79
+    },
+    {
+      "id": "bourgogne-franche-comte-circuit-de-nevers-magny-cours",
+      "name": "Circuit de Nevers Magny-Cours",
+      "built": 1959,
+      "yearDisplay": "1959",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 46.86395,
+      "lng": 3.16231,
+      "condition": "Motorsport track in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_de_Nevers_Magny-Cours",
+      "notability": 69,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Circuit de Nevers Magny-Cours — Motorsport track in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-dijon-prenois",
+      "name": "Dijon-Prenois",
+      "built": 1974,
+      "yearDisplay": "1974",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 47.36199,
+      "lng": 4.89962,
+      "condition": "Race track in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dijon-Prenois",
+      "notability": 57,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Dijon-Prenois — Race track in Bourgogne-Franche-Comté, France."
+    },
+    {
+      "id": "bourgogne-franche-comte-gu-delon-castle",
+      "name": "Guédelon Castle",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "modern",
+      "lat": 47.58333,
+      "lng": 3.15583,
+      "condition": "Rebuilt medieval castle in Bourgogne-Franche-Comté, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guédelon_Castle",
+      "notability": 59,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bourgogne-Franche-Comté, Eastern France",
+      "summary": "Guédelon Castle — Rebuilt medieval castle in Bourgogne-Franche-Comté, France."
+    }
+  ]
+}

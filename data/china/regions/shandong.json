@@ -1,0 +1,708 @@
+{
+  "slug": "shandong",
+  "name": "Shandong",
+  "nation": "East China",
+  "tagline": "East China · 34 Notable Landmarks",
+  "bbox": [
+    114.8342,
+    34.3972,
+    122.6887,
+    38.3955
+  ],
+  "camera": {
+    "center": [
+      118.7614,
+      36.334
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "shandong-yinqueshan-han-slips",
+      "name": "Yinqueshan Han Slips",
+      "built": -202,
+      "yearDisplay": "202 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 35.05594,
+      "lng": 118.34117,
+      "condition": "Ancient Chinese writings in Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yinqueshan_Han_Slips",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Yinqueshan Han Slips — Ancient Chinese writings in Shandong, China."
+    },
+    {
+      "id": "shandong-lingyan-temple",
+      "name": "Lingyan Temple",
+      "built": 300,
+      "yearDisplay": "300",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 36.364722,
+      "lng": 116.979722,
+      "condition": "Building in Lingyan Temple, Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lingyan_Temple_(Jinan)",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Lingyan Temple — Building in Lingyan Temple, Shandong, China."
+    },
+    {
+      "id": "shandong-four-gates-pagoda",
+      "name": "Four Gates Pagoda",
+      "built": 611,
+      "yearDisplay": "611",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 36.45294,
+      "lng": 117.12982,
+      "condition": "Pagoda in Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Four_Gates_Pagoda",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Four Gates Pagoda — Pagoda in Shandong, China."
+    },
+    {
+      "id": "shandong-ancient-linzi",
+      "name": "Ancient Linzi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.889756,
+      "lng": 118.337908,
+      "condition": "Archaeological site in Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ancient_Linzi",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Ancient Linzi — Archaeological site in Shandong, China."
+    },
+    {
+      "id": "shandong-baotu-spring",
+      "name": "Baotu Spring",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.6607,
+      "lng": 117.0094,
+      "condition": "Karst spring in Jinan, Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baotu_Spring",
+      "notability": 31,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Baotu Spring — Karst spring in Jinan, Shandong, China."
+    },
+    {
+      "id": "shandong-cemetery-of-confucius",
+      "name": "Cemetery of Confucius",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 35.618611,
+      "lng": 116.986389,
+      "condition": "Cemetery in Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cemetery_of_Confucius",
+      "notability": 58,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Cemetery of Confucius — Cemetery in Shandong, China."
+    },
+    {
+      "id": "shandong-chengziya",
+      "name": "Chengziya",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.7358,
+      "lng": 117.35415,
+      "condition": "Chinese archaeological site in Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chengziya",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Chengziya — Chinese archaeological site in Shandong, China."
+    },
+    {
+      "id": "shandong-dai-temple",
+      "name": "Dai Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.195,
+      "lng": 117.125,
+      "condition": "Temple in Tai'an, Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dai_Temple",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Dai Temple — Temple in Tai'an, Shandong, China."
+    },
+    {
+      "id": "shandong-daminghu",
+      "name": "Daminghu",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.674444,
+      "lng": 117.017778,
+      "condition": "Dam in Jinan, Shandong, People's Republic of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Daming_Lake",
+      "notability": 39,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "aliases": "Daming Lake",
+      "location": "Shandong, East China",
+      "summary": "Daminghu — Dam in Jinan, Shandong, People's Republic of China."
+    },
+    {
+      "id": "shandong-great-wall-of-qi",
+      "name": "Great Wall of Qi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 35.970072,
+      "lng": 120.076103,
+      "condition": "Building in Great Wall of Qi, Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Wall_of_Qi",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Great Wall of Qi — Building in Great Wall of Qi, Shandong, China."
+    },
+    {
+      "id": "shandong-greenland-shandong-international-financial-center",
+      "name": "Greenland Shandong International Financial Center",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 36.669611,
+      "lng": 117.097861,
+      "condition": "Building in Shandong IFC, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shandong_IFC",
+      "notability": 33,
+      "themes": [],
+      "aliases": "Shandong IFC",
+      "location": "Shandong, East China",
+      "summary": "Greenland Shandong International Financial Center — Building in Shandong IFC, China."
+    },
+    {
+      "id": "shandong-jinan-great-southern-mosque",
+      "name": "Jinan Great Southern Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.658483,
+      "lng": 117.003669,
+      "condition": "Building in Jinan Great Southern Mosque, Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jinan_Great_Southern_Mosque",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Jinan Great Southern Mosque — Building in Jinan Great Southern Mosque, Shandong, China."
+    },
+    {
+      "id": "shandong-kong-family-mansion",
+      "name": "Kong Family Mansion",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 35.596944,
+      "lng": 116.986111,
+      "condition": "UNESCO World Heritage Site in Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kong_Family_Mansion",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Kong Family Mansion — UNESCO World Heritage Site in Shandong, China."
+    },
+    {
+      "id": "shandong-may-fourth-square",
+      "name": "May Fourth Square",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 36.061214,
+      "lng": 120.380189,
+      "condition": "Public square in Qingdao, Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/May_Fourth_Square",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Shandong, East China",
+      "summary": "May Fourth Square — Public square in Qingdao, Shandong, China."
+    },
+    {
+      "id": "shandong-mount-ni",
+      "name": "Mount Ni",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 35.503025,
+      "lng": 117.217361,
+      "condition": "Mountain in Shandong, People's Republic of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Ni",
+      "notability": 33,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Mount Ni — Mountain in Shandong, People's Republic of China."
+    },
+    {
+      "id": "shandong-penglai-pavilion",
+      "name": "Penglai Pavilion",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 37.829989,
+      "lng": 120.750732,
+      "condition": "Tower in Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Penglai_Pavilion",
+      "notability": 38,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Penglai Pavilion — Tower in Shandong, China."
+    },
+    {
+      "id": "shandong-qingdao-international-sailing-centre",
+      "name": "Qingdao International Sailing Centre",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.056944,
+      "lng": 120.386111,
+      "condition": "Sailing venue in Qingdao, Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qingdao_International_Sailing_Centre",
+      "notability": 34,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Qingdao International Sailing Centre — Sailing venue in Qingdao, Shandong, China."
+    },
+    {
+      "id": "shandong-qingdao-youth-football-stadium",
+      "name": "Qingdao Youth Football Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 36.281512,
+      "lng": 120.409792,
+      "condition": "Football stadium in Qingdao, Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qingdao_Youth_Football_Stadium",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Qingdao Youth Football Stadium — Football stadium in Qingdao, Shandong, China."
+    },
+    {
+      "id": "shandong-temple-and-cemetery-of-confucius-and-the-kong-family-mansion",
+      "name": "Temple and Cemetery of Confucius and the Kong Family Mansion in Qufu",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 35.596512,
+      "lng": 116.984449,
+      "condition": "UNESCO World Heritage Site · Group of structures and buildings in Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_and_Cemetery_of_Confucius_and_the_Kong_Family_Mansion_in_Qufu",
+      "notability": 66,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Temple and Cemetery of Confucius and the Kong Family Mansion in Qufu — UNESCO World Heritage Site · Group of structures and buildings in Shandong, China."
+    },
+    {
+      "id": "shandong-thousand-buddha-mountain",
+      "name": "Thousand Buddha Mountain",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.645278,
+      "lng": 117.026944,
+      "condition": "Hill in Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thousand_Buddha_Mountain",
+      "notability": 34,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Thousand Buddha Mountain — Hill in Shandong, China."
+    },
+    {
+      "id": "shandong-thousand-buddha-cliff",
+      "name": "Thousand-Buddha Cliff",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.45418,
+      "lng": 117.127236,
+      "condition": "Notable landmark in Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thousand-Buddha_Cliff",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Thousand-Buddha Cliff — Notable landmark in Shandong, China."
+    },
+    {
+      "id": "shandong-weixian-internment-camp",
+      "name": "Weixian Internment Camp",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.702222,
+      "lng": 119.126389,
+      "condition": "WW2 Japanese internment camp for enemy civilians in Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Weixian_Internment_Camp",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Weixian Internment Camp — WW2 Japanese internment camp for enemy civilians in Shandong, China."
+    },
+    {
+      "id": "shandong-wu-family-shrines",
+      "name": "Wu Family Shrines",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 35.283046,
+      "lng": 116.34249,
+      "condition": "Archaeological site in Shandong, People's Republic of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wu_Family_Shrines",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Wu Family Shrines — Archaeological site in Shandong, People's Republic of China."
+    },
+    {
+      "id": "shandong-sacred-heart-cathedral-q2615258",
+      "name": "Sacred Heart Cathedral",
+      "built": 1901,
+      "yearDisplay": "1901",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.685775,
+      "lng": 117.05955,
+      "condition": "Cathedral of the Roman Catholic Archdiocese of Jinan in the city of Jinan in Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacred_Heart_Cathedral_(Jinan)",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Sacred Heart Cathedral — Cathedral of the Roman Catholic Archdiocese of Jinan in the city of Jinan in Shandong, China."
+    },
+    {
+      "id": "shandong-st-michael-s-cathedral-qingdao",
+      "name": "St. Michael's Cathedral, Qingdao",
+      "built": 1934,
+      "yearDisplay": "1934",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.06776,
+      "lng": 120.31536,
+      "condition": "Church building in Qingdao, Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Michael's_Cathedral,_Qingdao",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shandong, East China",
+      "summary": "St. Michael's Cathedral, Qingdao — Church building in Qingdao, Shandong, China."
+    },
+    {
+      "id": "shandong-dongping-lake",
+      "name": "Dongping Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 35.964722,
+      "lng": 116.195833,
+      "condition": "Lake of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dongping_Lake",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Dongping Lake — Lake of China."
+    },
+    {
+      "id": "shandong-mount-lao",
+      "name": "Mount Lao",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.191667,
+      "lng": 120.591667,
+      "condition": "Mountain in Shandong, People's Republic of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Lao",
+      "notability": 45,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Mount Lao — Mountain in Shandong, People's Republic of China."
+    },
+    {
+      "id": "shandong-mount-liang",
+      "name": "Mount Liang",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 35.786628,
+      "lng": 116.092528,
+      "condition": "Mountain in Liangshan County, Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Liang",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Mount Liang — Mountain in Liangshan County, Shandong, China."
+    },
+    {
+      "id": "shandong-mount-tai",
+      "name": "Mount Tai",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 36.266667,
+      "lng": 117.1,
+      "location": "Shandong, East China",
+      "condition": "UNESCO World Heritage Site · Mountain in Shandong, China",
+      "summary": "Mount Tai — UNESCO World Heritage Site · Mountain in Shandong, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Tai",
+      "notability": 135
+    },
+    {
+      "id": "shandong-nansi-lake",
+      "name": "Nansi Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 34.6,
+      "lng": 117.2,
+      "condition": "Lake of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nansi_Lake",
+      "notability": 33,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Nansi Lake — Lake of China."
+    },
+    {
+      "id": "shandong-shandong-provincial-stadium",
+      "name": "Shandong Provincial Stadium",
+      "built": 1988,
+      "yearDisplay": "1988",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 36.646667,
+      "lng": 117.005833,
+      "condition": "Building in Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shandong_Provincial_Stadium",
+      "notability": 30,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Shandong Provincial Stadium — Building in Shandong, China."
+    },
+    {
+      "id": "shandong-jinan-olympic-sports-center-stadium",
+      "name": "Jinan Olympic Sports Center Stadium",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 36.656646,
+      "lng": 117.110052,
+      "condition": "Stadium in Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jinan_Olympic_Sports_Center_Stadium",
+      "notability": 42,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Jinan Olympic Sports Center Stadium — Stadium in Shandong, China."
+    },
+    {
+      "id": "shandong-qingdao-jiaozhou-bay-bridge",
+      "name": "Qingdao Jiaozhou Bay Bridge",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 36.170482,
+      "lng": 120.299864,
+      "condition": "Bridge in Qingdao, Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qingdao_Jiaozhou_Bay_Bridge",
+      "notability": 68,
+      "themes": [],
+      "location": "Shandong, East China",
+      "summary": "Qingdao Jiaozhou Bay Bridge — Bridge in Qingdao, Shandong, China."
+    },
+    {
+      "id": "shandong-greenland-puli-center",
+      "name": "Greenland Puli Center",
+      "built": 2015,
+      "yearDisplay": "2015",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 36.66275,
+      "lng": 117.001667,
+      "condition": "Building in Jinan, Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Greenland_Puli_Center",
+      "notability": 33,
+      "themes": [],
+      "location": "Shandong, East China",
+      "summary": "Greenland Puli Center — Building in Jinan, Shandong, China."
+    }
+  ]
+}

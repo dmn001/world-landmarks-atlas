@@ -1,0 +1,175 @@
+{
+  "slug": "artvin",
+  "name": "Artvin",
+  "nation": "Black Sea",
+  "tagline": "Black Sea · 8 Notable Landmarks",
+  "bbox": [
+    41.1274,
+    40.5556,
+    42.5387,
+    41.5142
+  ],
+  "camera": {
+    "center": [
+      41.8331,
+      41.0349
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "artvin-oshki",
+      "name": "Oshki",
+      "built": 901,
+      "yearDisplay": "901",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.613711,
+      "lng": 41.542111,
+      "condition": "Monastery in Artvin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oshki",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Artvin, Black Sea",
+      "summary": "Oshki — Monastery in Artvin, Turkey."
+    },
+    {
+      "id": "artvin-ishkhani",
+      "name": "Ishkhani",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.78565,
+      "lng": 41.74698,
+      "condition": "Monastery in Artvin Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ishkhani",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Artvin, Black Sea",
+      "summary": "Ishkhani — Monastery in Artvin Province, Turkey."
+    },
+    {
+      "id": "artvin-mount-ka-kar",
+      "name": "Mount Kaçkar",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.83547,
+      "lng": 41.16131,
+      "condition": "Mountain in Artvin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Kaçkar",
+      "notability": 48,
+      "themes": [
+        "nature"
+      ],
+      "location": "Artvin, Black Sea",
+      "summary": "Mount Kaçkar — Mountain in Artvin, Turkey."
+    },
+    {
+      "id": "artvin-tortum-waterfall",
+      "name": "Tortum Waterfall",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.6607,
+      "lng": 41.6687,
+      "condition": "Waterfall in Artvin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tortum_Waterfall",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Artvin, Black Sea",
+      "summary": "Tortum Waterfall — Waterfall in Artvin, Turkey."
+    },
+    {
+      "id": "artvin-deriner-dam",
+      "name": "Deriner Dam",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 41.16995,
+      "lng": 41.87027,
+      "condition": "Dam in Artvin, Artvin Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Deriner_Dam",
+      "notability": 41,
+      "themes": [],
+      "location": "Artvin, Black Sea",
+      "summary": "Deriner Dam — Dam in Artvin, Artvin Province, Turkey."
+    },
+    {
+      "id": "artvin-bor-ka-dam",
+      "name": "Borçka Dam",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 41.34959,
+      "lng": 41.68661,
+      "condition": "Dam in Artvin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Borçka_Dam",
+      "notability": 33,
+      "themes": [],
+      "location": "Artvin, Black Sea",
+      "summary": "Borçka Dam — Dam in Artvin, Turkey."
+    },
+    {
+      "id": "artvin-artvin-dam",
+      "name": "Artvin Dam",
+      "built": 2010,
+      "yearDisplay": "2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 40.9324,
+      "lng": 41.76922,
+      "condition": "Dam in Artvin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Artvin_Dam",
+      "notability": 33,
+      "themes": [],
+      "location": "Artvin, Black Sea",
+      "summary": "Artvin Dam — Dam in Artvin, Turkey."
+    },
+    {
+      "id": "artvin-yusufeli-dam",
+      "name": "Yusufeli Dam",
+      "built": 2022,
+      "yearDisplay": "2022",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 40.816111,
+      "lng": 41.644722,
+      "condition": "Dam in Yusufeli, Artvin Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yusufeli_Dam",
+      "notability": 46,
+      "themes": [],
+      "location": "Artvin, Black Sea",
+      "summary": "Yusufeli Dam — Dam in Yusufeli, Artvin Province, Turkey."
+    }
+  ]
+}

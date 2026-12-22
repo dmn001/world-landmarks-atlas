@@ -1,0 +1,145 @@
+{
+  "slug": "vologda",
+  "name": "Vologda",
+  "nation": "Northwest Russia",
+  "tagline": "Northwest Russia · 6 Notable Landmarks",
+  "bbox": [
+    34.7299,
+    58.4902,
+    47.1367,
+    61.5944
+  ],
+  "camera": {
+    "center": [
+      40.9333,
+      60.0423
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "vologda-kirillo-belozersky-monastery",
+      "name": "Kirillo-Belozersky Monastery",
+      "built": 1397,
+      "yearDisplay": "1397",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 59.857222,
+      "lng": 38.368611,
+      "condition": "Monastery in Vologda, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kirillo-Belozersky_Monastery",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Vologda, Northwest Russia",
+      "summary": "Kirillo-Belozersky Monastery — Monastery in Vologda, Russia."
+    },
+    {
+      "id": "vologda-ferapontov-monastery",
+      "name": "Ferapontov Monastery",
+      "built": 1398,
+      "yearDisplay": "1398",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 59.956389,
+      "lng": 38.5675,
+      "location": "Vologda, Northwest Russia",
+      "condition": "UNESCO World Heritage Site · Monastery in Vologda Oblast, Russia",
+      "summary": "Ferapontov Monastery — UNESCO World Heritage Site · Monastery in Vologda Oblast, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ferapontov_Monastery",
+      "notability": 90
+    },
+    {
+      "id": "vologda-beloye-lake",
+      "name": "Beloye Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 60.166667,
+      "lng": 37.633333,
+      "condition": "Lake in Vologda Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Beloye_(Vologda_Oblast)",
+      "notability": 63,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Beloye (Vologda Oblast)",
+      "location": "Vologda, Northwest Russia",
+      "summary": "Beloye Lake — Lake in Vologda Oblast, Russia."
+    },
+    {
+      "id": "vologda-kubenskoe",
+      "name": "Kubenskoe",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 59.640278,
+      "lng": 39.446944,
+      "condition": "Lake in Vologda Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Kubenskoye",
+      "notability": 55,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Kubenskoye",
+      "location": "Vologda, Northwest Russia",
+      "summary": "Kubenskoe — Lake in Vologda Oblast, Russia."
+    },
+    {
+      "id": "vologda-vozhe",
+      "name": "Vozhe",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 60.589444,
+      "lng": 39.0925,
+      "condition": "Lake in Vologda Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Vozhe",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Vozhe",
+      "location": "Vologda, Northwest Russia",
+      "summary": "Vozhe — Lake in Vologda Oblast, Russia."
+    },
+    {
+      "id": "vologda-ice-palace-q1319509",
+      "name": "Ice Palace",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 59.089164,
+      "lng": 37.919164,
+      "condition": "Multi-purpose arena in Cherepovets, Vologda Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ice_Palace_(Cherepovets)",
+      "notability": 32,
+      "themes": [],
+      "location": "Vologda, Northwest Russia",
+      "summary": "Ice Palace — Multi-purpose arena in Cherepovets, Vologda Oblast, Russia."
+    }
+  ]
+}

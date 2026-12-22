@@ -1,0 +1,43 @@
+{
+  "slug": "kirsehir",
+  "name": "Kırşehir",
+  "nation": "Central Anatolia",
+  "tagline": "Central Anatolia · 1 Notable Landmarks",
+  "bbox": [
+    33.5245,
+    38.8531,
+    34.7371,
+    39.8257
+  ],
+  "camera": {
+    "center": [
+      34.1308,
+      39.3394
+    ],
+    "zoom": 9.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "kirsehir-kaman-kaleh-y-k",
+      "name": "Kaman-Kalehöyük",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.362854,
+      "lng": 33.786714,
+      "condition": "Archaeological site in Kırşehir Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaman-Kalehöyük",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kırşehir, Central Anatolia",
+      "summary": "Kaman-Kalehöyük — Archaeological site in Kırşehir Province, Turkey."
+    }
+  ]
+}

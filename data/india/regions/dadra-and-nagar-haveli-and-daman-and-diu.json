@@ -1,0 +1,64 @@
+{
+  "slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+  "name": "Dadra and Nagar Haveli and Daman and Diu",
+  "nation": "West India",
+  "tagline": "West India · 2 Notable Landmarks",
+  "bbox": [
+    70.9716,
+    20.0266,
+    73.17,
+    20.7396
+  ],
+  "camera": {
+    "center": [
+      73.029,
+      20.182
+    ],
+    "zoom": 10.6,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "dadra-and-nagar-haveli-and-daman-and-diu-st-paul-s-church",
+      "name": "St. Paul's Church",
+      "built": 1807,
+      "yearDisplay": "1807",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 20.714544,
+      "lng": 70.990672,
+      "condition": "Church in Diu, Dadra and Nagar Haveli and Daman and Diu, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Paul's_Church,_Diu",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "St. Paul's Church, Diu",
+      "location": "Dadra and Nagar Haveli and Daman and Diu, West India",
+      "summary": "St. Paul's Church — Church in Diu, Dadra and Nagar Haveli and Daman and Diu, India."
+    },
+    {
+      "id": "dadra-and-nagar-haveli-and-daman-and-diu-diu-fortress",
+      "name": "Diu Fortress",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 20.714789,
+      "lng": 70.996031,
+      "condition": "Fort in Dadra and Nagar Haveli and Daman and Diu, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Diu_Fortress",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Dadra and Nagar Haveli and Daman and Diu, West India",
+      "summary": "Diu Fortress — Fort in Dadra and Nagar Haveli and Daman and Diu, India."
+    }
+  ]
+}

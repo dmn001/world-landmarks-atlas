@@ -1,0 +1,145 @@
+{
+  "slug": "burdur",
+  "name": "Burdur",
+  "nation": "Mediterranean",
+  "tagline": "Mediterranean · 6 Notable Landmarks",
+  "bbox": [
+    29.3904,
+    36.9143,
+    30.935,
+    37.8461
+  ],
+  "camera": {
+    "center": [
+      30.1627,
+      37.3802
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "burdur-hac-lar-mound",
+      "name": "Hacılar Mound",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": -5000,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.5843,
+      "lng": 30.0845,
+      "condition": "Archaeological site in Burdur, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hacılar_Höyük",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Hacılar Höyük",
+      "location": "Burdur, Mediterranean",
+      "summary": "Hacılar Mound — Archaeological site in Burdur, Turkey."
+    },
+    {
+      "id": "burdur-kibyra",
+      "name": "Kibyra",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.160128,
+      "lng": 29.489214,
+      "condition": "Ancient city of Pisidia, in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cibyra",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Cibyra",
+      "location": "Burdur, Mediterranean",
+      "summary": "Kibyra — Ancient city of Pisidia, in modern-day Turkey."
+    },
+    {
+      "id": "burdur-sagalassos",
+      "name": "Sagalassos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.678056,
+      "lng": 30.519444,
+      "condition": "Ancient city of Pisidia in modern-day Turkey; tentative UNESCO World Heritage Site",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sagalassos",
+      "notability": 59,
+      "themes": [
+        "historic"
+      ],
+      "location": "Burdur, Mediterranean",
+      "summary": "Sagalassos — Ancient city of Pisidia in modern-day Turkey; tentative UNESCO World Heritage Site."
+    },
+    {
+      "id": "burdur-lake-burdur",
+      "name": "Lake Burdur",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.7337,
+      "lng": 30.1781,
+      "condition": "Lake in Burdur and Isparta provinces, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Burdur",
+      "notability": 51,
+      "themes": [
+        "nature"
+      ],
+      "location": "Burdur, Mediterranean",
+      "summary": "Lake Burdur — Lake in Burdur and Isparta provinces, Turkey."
+    },
+    {
+      "id": "burdur-lake-salda",
+      "name": "Lake Salda",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.5508,
+      "lng": 29.6833,
+      "condition": "Lake in Burdur Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Salda",
+      "notability": 58,
+      "themes": [
+        "nature"
+      ],
+      "location": "Burdur, Mediterranean",
+      "summary": "Lake Salda — Lake in Burdur Province, Turkey."
+    },
+    {
+      "id": "burdur-lake-yar-l",
+      "name": "Lake Yarışlı",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.5665,
+      "lng": 29.9661,
+      "condition": "Lake in Burdur, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Yarışlı",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Burdur, Mediterranean",
+      "summary": "Lake Yarışlı — Lake in Burdur, Turkey."
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "slug": "vladimir",
+  "name": "Vladimir",
+  "nation": "Central Russia",
+  "tagline": "Central Russia · 14 Notable Landmarks",
+  "bbox": [
+    38.2934,
+    55.1089,
+    42.9479,
+    56.8247
+  ],
+  "camera": {
+    "center": [
+      40.6206,
+      55.9668
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "vladimir-church-of-boris-and-gleb",
+      "name": "Church of Boris and Gleb",
+      "built": 1152,
+      "yearDisplay": "1152",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 56.424998,
+      "lng": 40.52779,
+      "condition": "Church in Vladimir, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Boris_and_Gleb_Church,_Kideksha",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Boris and Gleb Church, Kideksha",
+      "location": "Vladimir, Central Russia",
+      "summary": "Church of Boris and Gleb — Church in Vladimir, Russia."
+    },
+    {
+      "id": "vladimir-dormition-cathedral-q775487",
+      "name": "Dormition Cathedral",
+      "built": 1158,
+      "yearDisplay": "1158",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 56.127142,
+      "lng": 40.409244,
+      "condition": "Cathedral in Vladimir, Russia (13th and 14th centuries)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dormition_Cathedral,_Vladimir",
+      "notability": 62,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Dormition Cathedral, Vladimir",
+      "location": "Vladimir, Central Russia",
+      "summary": "Dormition Cathedral — Cathedral in Vladimir, Russia (13th and 14th centuries)."
+    },
+    {
+      "id": "vladimir-golden-gate",
+      "name": "Golden Gate",
+      "built": 1164,
+      "yearDisplay": "1164",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "medieval",
+      "lat": 56.126667,
+      "lng": 40.396944,
+      "condition": "Russian monument in Vladimir, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Golden_Gate,_Vladimir",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Golden Gate, Vladimir",
+      "location": "Vladimir, Central Russia",
+      "summary": "Golden Gate — Russian monument in Vladimir, Russia."
+    },
+    {
+      "id": "vladimir-cathedral-of-saint-demetrius",
+      "name": "Cathedral of Saint Demetrius",
+      "built": 1194,
+      "yearDisplay": "1194",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 56.12925,
+      "lng": 40.410944,
+      "condition": "Cathedral in the ancient Russian city of Vladimir in Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_Saint_Demetrius",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Vladimir, Central Russia",
+      "summary": "Cathedral of Saint Demetrius — Cathedral in the ancient Russian city of Vladimir in Russia."
+    },
+    {
+      "id": "vladimir-church-of-the-intercession-on-the-nerl",
+      "name": "Church of the Intercession on the Nerl",
+      "built": 1200,
+      "yearDisplay": "1200",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 56.196269,
+      "lng": 40.561422,
+      "condition": "Church in Vladimir, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_the_Intercession_on_the_Nerl",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "location": "Vladimir, Central Russia",
+      "summary": "Church of the Intercession on the Nerl — Church in Vladimir, Russia."
+    },
+    {
+      "id": "vladimir-saint-george-cathedral",
+      "name": "Saint George Cathedral",
+      "built": 1201,
+      "yearDisplay": "1201",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 56.496449,
+      "lng": 39.679929,
+      "condition": "Church in Yuryev-Polsky, Vladimir, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_George_Cathedral,_Yuryev-Polsky",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Saint George Cathedral, Yuryev-Polsky",
+      "location": "Vladimir, Central Russia",
+      "summary": "Saint George Cathedral — Church in Yuryev-Polsky, Vladimir, Russia."
+    },
+    {
+      "id": "vladimir-cathedral-of-the-nativity-in-suzdal",
+      "name": "Cathedral of the Nativity in Suzdal",
+      "built": 1222,
+      "yearDisplay": "1222",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 56.416667,
+      "lng": 40.4425,
+      "condition": "UNESCO World Heritage Site · Orthodox cathedral in Suzdal, Vladimir Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_the_Nativity_of_the_Theotokos,_Suzdal",
+      "notability": 59,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Cathedral of the Nativity of the Theotokos, Suzdal",
+      "location": "Vladimir, Central Russia",
+      "summary": "Cathedral of the Nativity in Suzdal — UNESCO World Heritage Site · Orthodox cathedral in Suzdal, Vladimir Oblast, Russia."
+    },
+    {
+      "id": "vladimir-monastery-of-saint-euthymius",
+      "name": "Monastery of Saint Euthymius",
+      "built": 1352,
+      "yearDisplay": "1352",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 56.433112,
+      "lng": 40.440246,
+      "condition": "Monastery in Vladimir, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Euthymius",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Vladimir, Central Russia",
+      "summary": "Monastery of Saint Euthymius — Monastery in Vladimir, Russia."
+    },
+    {
+      "id": "vladimir-vladimir-central-prison",
+      "name": "Vladimir Central Prison",
+      "built": 1783,
+      "yearDisplay": "1783",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 56.141036,
+      "lng": 40.434276,
+      "condition": "Prison in Vladimir, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vladimir_Central_Prison",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Vladimir, Central Russia",
+      "summary": "Vladimir Central Prison — Prison in Vladimir, Russia."
+    },
+    {
+      "id": "vladimir-alexandrov-kremlin",
+      "name": "Alexandrov Kremlin",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 56.400556,
+      "lng": 38.740278,
+      "condition": "Kremlin of the city of Alexandrov in Vladimir, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alexandrov_Kremlin",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Vladimir, Central Russia",
+      "summary": "Alexandrov Kremlin — Kremlin of the city of Alexandrov in Vladimir, Russia."
+    },
+    {
+      "id": "vladimir-starodub-on-the-klyazma",
+      "name": "Starodub-on-the-Klyazma",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 56.448998,
+      "lng": 41.501867,
+      "condition": "Former city in Vladimir Oblast, Russia, est. 1152 and destroyed in 1609",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Starodub-on-the-Klyazma",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Vladimir, Central Russia",
+      "summary": "Starodub-on-the-Klyazma — Former city in Vladimir Oblast, Russia, est. 1152 and destroyed in 1609."
+    },
+    {
+      "id": "vladimir-sungir",
+      "name": "Sungir",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 56.175833,
+      "lng": 40.509167,
+      "condition": "Upper Paleolithic archaeological site in Vladimir, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sungir",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Vladimir, Central Russia",
+      "summary": "Sungir — Upper Paleolithic archaeological site in Vladimir, Russia."
+    },
+    {
+      "id": "vladimir-white-monuments-of-vladimir-and-suzdal",
+      "name": "White Monuments of Vladimir and Suzdal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 56.15,
+      "lng": 40.4167,
+      "location": "Vladimir, Central Russia",
+      "condition": "UNESCO World Heritage Site · Group of buildings in Vladimir, Russia",
+      "summary": "White Monuments of Vladimir and Suzdal — UNESCO World Heritage Site · Group of buildings in Vladimir, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/White_Monuments_of_Vladimir_and_Suzdal",
+      "notability": 86
+    },
+    {
+      "id": "vladimir-meshchyora-national-park",
+      "name": "Meshchyora National Park",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 55.561111,
+      "lng": 40.253889,
+      "condition": "National park in Vladimir, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Meshchyora_National_Park",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Vladimir, Central Russia",
+      "summary": "Meshchyora National Park — National park in Vladimir, Russia."
+    }
+  ]
+}

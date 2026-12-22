@@ -1,0 +1,83 @@
+{
+  "slug": "mordovia",
+  "name": "Mordovia",
+  "nation": "Volga",
+  "tagline": "Volga · 3 Notable Landmarks",
+  "bbox": [
+    42.1836,
+    53.6613,
+    46.7425,
+    55.1768
+  ],
+  "camera": {
+    "center": [
+      44.463,
+      54.419
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "mordovia-sarov-monastery",
+      "name": "Sarov Monastery",
+      "built": 1705,
+      "yearDisplay": "1705",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 54.925374,
+      "lng": 43.327555,
+      "condition": "Monastery in Sarov, Mordovia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarov_Monastery",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Mordovia, Volga",
+      "summary": "Sarov Monastery — Monastery in Sarov, Mordovia, Russia."
+    },
+    {
+      "id": "mordovia-mordovia-arena",
+      "name": "Mordovia Arena",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 54.1828,
+      "lng": 45.2014,
+      "location": "Mordovia, Volga",
+      "condition": "Russian stadium in Mordovia",
+      "summary": "Mordovia Arena — Russian stadium in Mordovia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mordovia_Arena",
+      "notability": 82
+    },
+    {
+      "id": "mordovia-smolny-national-park",
+      "name": "Smolny National Park",
+      "built": 1995,
+      "yearDisplay": "1995",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 54.81,
+      "lng": 45.4,
+      "condition": "National park in Mordovia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Smolny_National_Park",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Mordovia, Volga",
+      "summary": "Smolny National Park — National park in Mordovia, Russia."
+    }
+  ]
+}

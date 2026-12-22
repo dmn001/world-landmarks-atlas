@@ -1,0 +1,547 @@
+{
+  "slug": "mugla",
+  "name": "Muğla",
+  "nation": "Aegean",
+  "tagline": "Aegean · 26 Notable Landmarks",
+  "bbox": [
+    27.2288,
+    36.2936,
+    29.6889,
+    37.5774
+  ],
+  "camera": {
+    "center": [
+      28.4588,
+      36.9355
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "mugla-halicarnassus",
+      "name": "Halicarnassus",
+      "built": -1100,
+      "yearDisplay": "1100 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.037778,
+      "lng": 27.424167,
+      "location": "Muğla, Aegean",
+      "condition": "Ancient Greek city in Caria, present day Bodrum in Muğla, Turkey",
+      "summary": "Halicarnassus — Ancient Greek city in Caria, present day Bodrum in Muğla, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Halicarnassus",
+      "notability": 90
+    },
+    {
+      "id": "mugla-knidos",
+      "name": "Knidos",
+      "built": -1100,
+      "yearDisplay": "1100 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 36.685833,
+      "lng": 27.375,
+      "condition": "Ancient city of Caria in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Knidos",
+      "notability": 62,
+      "themes": [
+        "historic"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Knidos — Ancient city of Caria in modern-day Turkey."
+    },
+    {
+      "id": "mugla-mausoleum-at-halicarnassus",
+      "name": "Mausoleum at Halicarnassus",
+      "built": -351,
+      "yearDisplay": "351 BC",
+      "ruinedYear": 1494,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.037942,
+      "lng": 27.424097,
+      "location": "Muğla, Aegean",
+      "condition": "One of the Seven Wonders of the Ancient World in Muğla",
+      "summary": "Mausoleum at Halicarnassus — One of the Seven Wonders of the Ancient World in Muğla.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_at_Halicarnassus",
+      "notability": 135
+    },
+    {
+      "id": "mugla-bodrum-castle",
+      "name": "Bodrum Castle",
+      "built": 1522,
+      "yearDisplay": "1522",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 37.031667,
+      "lng": 27.429444,
+      "location": "Muğla, Aegean",
+      "condition": "Fortification in Muğla",
+      "summary": "Bodrum Castle — Fortification in Muğla.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bodrum_Castle",
+      "notability": 64
+    },
+    {
+      "id": "mugla-ancient-theatre-of-halicarnassus",
+      "name": "Ancient Theatre of Halicarnassus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.040121,
+      "lng": 27.421543,
+      "condition": "Ancient Greek theatre of Halicarnassos, altered in Roman times, in Bodrum, Muğla, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Theatre_at_Halicarnassus",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Theatre at Halicarnassus",
+      "location": "Muğla, Aegean",
+      "summary": "Ancient Theatre of Halicarnassus — Ancient Greek theatre of Halicarnassos, altered in Roman times, in Bodrum, Muğla, Turkey."
+    },
+    {
+      "id": "mugla-caryanda",
+      "name": "Caryanda",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.133333,
+      "lng": 27.383333,
+      "condition": "Ancient city of Caria in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Caryanda",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Caryanda — Ancient city of Caria in modern-day Turkey."
+    },
+    {
+      "id": "mugla-euromus",
+      "name": "Euromus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.374167,
+      "lng": 27.675,
+      "condition": "Ancient city of Caria in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Euromus",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Euromus — Ancient city of Caria in modern-day Turkey."
+    },
+    {
+      "id": "mugla-gemiler-island",
+      "name": "Gemiler Island",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.553448,
+      "lng": 29.069352,
+      "condition": "Island in Muğla, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gemiler_Island",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Gemiler Island — Island in Muğla, Turkey."
+    },
+    {
+      "id": "mugla-heraclea-at-latmus",
+      "name": "Heraclea at Latmus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.501944,
+      "lng": 27.524722,
+      "condition": "Ancient city of Caria in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Heraclea_at_Latmus",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Heraclea at Latmus — Ancient city of Caria in modern-day Turkey."
+    },
+    {
+      "id": "mugla-iasos",
+      "name": "Iasos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.277778,
+      "lng": 27.586389,
+      "condition": "Ancient city of Caria in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Iasos",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Iasos — Ancient city of Caria in modern-day Turkey."
+    },
+    {
+      "id": "mugla-kaunos",
+      "name": "Kaunos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.828275,
+      "lng": 28.625838,
+      "condition": "Ancient city in Muğla, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaunos",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Kaunos — Ancient city in Muğla, Turkey."
+    },
+    {
+      "id": "mugla-labraunda",
+      "name": "Labraunda",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.41892,
+      "lng": 27.81999,
+      "condition": "Ancient city of Caria in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Labraunda",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Labraunda — Ancient city of Caria in modern-day Turkey."
+    },
+    {
+      "id": "mugla-lagina",
+      "name": "Lagina",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.378611,
+      "lng": 28.039444,
+      "condition": "Ancient city of Caria in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lagina",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Lagina — Ancient city of Caria in modern-day Turkey."
+    },
+    {
+      "id": "mugla-letoon",
+      "name": "Letoon",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 36.331944,
+      "lng": 29.289722,
+      "location": "Muğla, Aegean",
+      "condition": "Ancient Lycian city and part of UNESCO World Heritage site in Muğla, Turkey",
+      "summary": "Letoon — Ancient Lycian city and part of UNESCO World Heritage site in Muğla, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Letoon",
+      "notability": 67
+    },
+    {
+      "id": "mugla-myndus",
+      "name": "Myndus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.054722,
+      "lng": 27.228056,
+      "condition": "Ancient city of Caria in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Myndus",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Myndus — Ancient city of Caria in modern-day Turkey."
+    },
+    {
+      "id": "mugla-nimos",
+      "name": "Nimos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.6527,
+      "lng": 27.8465,
+      "condition": "Islet of the Dodecanese, Greece in Muğla",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nimos",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Nimos — Islet of the Dodecanese, Greece in Muğla."
+    },
+    {
+      "id": "mugla-oenoanda",
+      "name": "Oenoanda",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.809628,
+      "lng": 29.550004,
+      "condition": "Archeological site in Muğla, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oenoanda",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Oenoanda — Archeological site in Muğla, Turkey."
+    },
+    {
+      "id": "mugla-pinara",
+      "name": "Pinara",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.48915,
+      "lng": 29.25835,
+      "condition": "Large ancient city of Lycia in Muğla, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pinara",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Pinara — Large ancient city of Lycia in Muğla, Turkey."
+    },
+    {
+      "id": "mugla-sedir-island",
+      "name": "Sedir Island",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.993056,
+      "lng": 28.206111,
+      "condition": "Island in the Gulf of Gökova, Muğla, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sedir_Island",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Sedir Island — Island in the Gulf of Gökova, Muğla, Turkey."
+    },
+    {
+      "id": "mugla-stratonicea",
+      "name": "Stratonicea",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.313056,
+      "lng": 28.064167,
+      "condition": "Ancient city of Caria in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stratonicea_(Caria)",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Stratonicea — Ancient city of Caria in modern-day Turkey."
+    },
+    {
+      "id": "mugla-telmessos",
+      "name": "Telmessos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.618333,
+      "lng": 29.117778,
+      "condition": "Ancient city of Lycia in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Telmessos",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Telmessos — Ancient city of Lycia in modern-day Turkey."
+    },
+    {
+      "id": "mugla-temple-of-aphrodite-knidos",
+      "name": "Temple of Aphrodite, Knidos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.688889,
+      "lng": 27.373333,
+      "condition": "A sanctuary in ancient Knidos dedicated to the goddess Aphrodite in Muğla, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Aphrodite,_Knidos",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Temple of Aphrodite, Knidos — A sanctuary in ancient Knidos dedicated to the goddess Aphrodite in Muğla, Turkey."
+    },
+    {
+      "id": "mugla-tlos",
+      "name": "Tlos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.55389,
+      "lng": 29.42079,
+      "condition": "Lycian ruins in Muğla, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tlos",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Tlos — Lycian ruins in Muğla, Turkey."
+    },
+    {
+      "id": "mugla-babada",
+      "name": "Babadağ",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.53032,
+      "lng": 29.18093,
+      "condition": "Mountain in Muğla Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Babadağ_(mountain,_Muğla)",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Babadağ — Mountain in Muğla Province, Turkey."
+    },
+    {
+      "id": "mugla-lake-k-yce-iz",
+      "name": "Lake Köyceğiz",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.91224,
+      "lng": 28.65534,
+      "condition": "Lake in Muğla, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Köyceğiz",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Lake Köyceğiz — Lake in Muğla, Turkey."
+    },
+    {
+      "id": "mugla-butterfly-valley",
+      "name": "Butterfly Valley",
+      "built": 1995,
+      "yearDisplay": "1995",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.4968,
+      "lng": 29.1273,
+      "condition": "Valley in Fethiye, Muğla, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Butterfly_Valley,_Fethiye",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Butterfly Valley, Fethiye",
+      "location": "Muğla, Aegean",
+      "summary": "Butterfly Valley — Valley in Fethiye, Muğla, Turkey."
+    }
+  ]
+}

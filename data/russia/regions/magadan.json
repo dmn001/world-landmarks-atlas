@@ -1,0 +1,81 @@
+{
+  "slug": "magadan",
+  "name": "Magadan",
+  "nation": "Russian Far East",
+  "tagline": "Russian Far East · 3 Notable Landmarks",
+  "bbox": [
+    144.7186,
+    58.8326,
+    163.4609,
+    66.3594
+  ],
+  "camera": {
+    "center": [
+      154.0898,
+      62.596
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "magadan-butugychag",
+      "name": "Butugychag",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 61.316667,
+      "lng": 149.188889,
+      "condition": "Tin, gold and uranium mine in North-Eastern Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Butugychag",
+      "notability": 36,
+      "themes": [],
+      "location": "Magadan, Russian Far East",
+      "summary": "Butugychag — Tin, gold and uranium mine in North-Eastern Russia."
+    },
+    {
+      "id": "magadan-jack-london-lake",
+      "name": "Jack London Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 62.080278,
+      "lng": 149.528611,
+      "condition": "Lake in Magadan Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jack_London_Lake",
+      "notability": 49,
+      "themes": [
+        "nature"
+      ],
+      "location": "Magadan, Russian Far East",
+      "summary": "Jack London Lake — Lake in Magadan Oblast, Russia."
+    },
+    {
+      "id": "magadan-magadan-nature-reserve",
+      "name": "Magadan Nature Reserve",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 59.641944,
+      "lng": 147.448611,
+      "condition": "Protected area of Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Magadan_Nature_Reserve",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Magadan, Russian Far East",
+      "summary": "Magadan Nature Reserve — Protected area of Russia."
+    }
+  ]
+}

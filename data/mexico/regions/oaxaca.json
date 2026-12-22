@@ -1,0 +1,247 @@
+{
+  "slug": "oaxaca",
+  "name": "Oaxaca",
+  "nation": "Southern Mexico",
+  "tagline": "Southern Mexico · 11 Notable Landmarks",
+  "bbox": [
+    -98.5545,
+    15.6581,
+    -93.8648,
+    18.6689
+  ],
+  "camera": {
+    "center": [
+      -96.2097,
+      17.1635
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "oaxaca-tututepec",
+      "name": "Tututepec",
+      "built": 1063,
+      "yearDisplay": "1063",
+      "ruinedYear": 1522,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 16.1167,
+      "lng": -97.6,
+      "condition": "Mesoamerican archaeological site in Oaxaca, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tututepec",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Oaxaca, Southern Mexico",
+      "summary": "Tututepec — Mesoamerican archaeological site in Oaxaca, Mexico."
+    },
+    {
+      "id": "oaxaca-church-of-santo-domingo-de-guzm-n",
+      "name": "Church of Santo Domingo de Guzmán",
+      "built": 1731,
+      "yearDisplay": "1731",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 17.065556,
+      "lng": -96.723056,
+      "condition": "Church building in Oaxaca de Juárez, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Santo_Domingo_de_Guzmán",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Oaxaca, Southern Mexico",
+      "summary": "Church of Santo Domingo de Guzmán — Church building in Oaxaca de Juárez, Mexico."
+    },
+    {
+      "id": "oaxaca-cathedral-of-our-lady-of-the-assumption-oaxaca",
+      "name": "Cathedral of Our Lady of the Assumption, Oaxaca",
+      "built": 1733,
+      "yearDisplay": "1733",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 17.061518,
+      "lng": -96.725093,
+      "condition": "Catholic Cathedral in Oaxaca, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oaxaca_Cathedral",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Oaxaca Cathedral",
+      "location": "Oaxaca, Southern Mexico",
+      "summary": "Cathedral of Our Lady of the Assumption, Oaxaca — Catholic Cathedral in Oaxaca, Mexico."
+    },
+    {
+      "id": "oaxaca-mitla",
+      "name": "Mitla",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 16.926389,
+      "lng": -96.359444,
+      "location": "Oaxaca, Southern Mexico",
+      "condition": "Human settlement in Oaxaca",
+      "summary": "Mitla — Human settlement in Oaxaca.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mitla",
+      "notability": 60
+    },
+    {
+      "id": "oaxaca-monte-alb-n",
+      "name": "Monte Albán",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 17.043889,
+      "lng": -96.767778,
+      "location": "Oaxaca, Southern Mexico",
+      "condition": "Pre-Columbian archaeological site in Oaxaca, Mexico",
+      "summary": "Monte Albán — Pre-Columbian archaeological site in Oaxaca, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_Albán",
+      "notability": 93
+    },
+    {
+      "id": "oaxaca-san-jos-mogote",
+      "name": "San José Mogote",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 17.1675,
+      "lng": -96.803333,
+      "condition": "Pre-Columbian archaeological site of the Zapotec in Oaxaca, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_José_Mogote",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Oaxaca, Southern Mexico",
+      "summary": "San José Mogote — Pre-Columbian archaeological site of the Zapotec in Oaxaca, Mexico."
+    },
+    {
+      "id": "oaxaca-yagul",
+      "name": "Yagul",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 16.958361,
+      "lng": -96.450139,
+      "condition": "Archaeological site and former city-state associated with the Zapotec civilization of pre-Columbian Mesoamerica, located in the Mexican state of Oaxaca in Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yagul",
+      "notability": 46,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "location": "Oaxaca, Southern Mexico",
+      "summary": "Yagul — Archaeological site and former city-state associated with the Zapotec civilization of pre-Columbian Mesoamerica, located in the Mexican state of Oaxaca in Mexico."
+    },
+    {
+      "id": "oaxaca-zaachila",
+      "name": "Zaachila",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 16.952667,
+      "lng": -96.748833,
+      "condition": "Human settlement in Oaxaca, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zaachila",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Oaxaca, Southern Mexico",
+      "summary": "Zaachila — Human settlement in Oaxaca, Mexico."
+    },
+    {
+      "id": "oaxaca-chev-cave",
+      "name": "Chevé Cave",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 17.85,
+      "lng": -96.8,
+      "condition": "Cave in Oaxaca, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sistema_Cheve",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Sistema Cheve",
+      "location": "Oaxaca, Southern Mexico",
+      "summary": "Chevé Cave — Cave in Oaxaca, Mexico."
+    },
+    {
+      "id": "oaxaca-hierve-el-agua",
+      "name": "Hierve el Agua",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 16.865519,
+      "lng": -96.276004,
+      "condition": "Waterfall in Oaxaca, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hierve_el_Agua",
+      "notability": 47,
+      "themes": [
+        "nature"
+      ],
+      "location": "Oaxaca, Southern Mexico",
+      "summary": "Hierve el Agua — Waterfall in Oaxaca, Mexico."
+    },
+    {
+      "id": "oaxaca-sistema-huautla",
+      "name": "Sistema Huautla",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 18.121214,
+      "lng": -96.800008,
+      "condition": "Cave system in the southern Mexican state of Oaxaca in Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sistema_Huautla",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Oaxaca, Southern Mexico",
+      "summary": "Sistema Huautla — Cave system in the southern Mexican state of Oaxaca in Mexico."
+    }
+  ]
+}

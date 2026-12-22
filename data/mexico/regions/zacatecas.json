@@ -1,0 +1,85 @@
+{
+  "slug": "zacatecas",
+  "name": "Zacatecas",
+  "nation": "Central Mexico",
+  "tagline": "Central Mexico · 3 Notable Landmarks",
+  "bbox": [
+    -104.3298,
+    21.0418,
+    -100.8284,
+    25.1655
+  ],
+  "camera": {
+    "center": [
+      -102.5791,
+      23.1037
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "zacatecas-camino-real-de-tierra-adentro",
+      "name": "Camino Real de Tierra Adentro",
+      "built": 1500,
+      "yearDisplay": "1500",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 22.608056,
+      "lng": -102.379167,
+      "location": "Zacatecas, Central Mexico",
+      "condition": "UNESCO World Heritage Site · Northernmost of Mexico City‘s four \"royal roads\"",
+      "summary": "Camino Real de Tierra Adentro — UNESCO World Heritage Site · Northernmost of Mexico City‘s four \"royal roads\".",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Camino_Real_de_Tierra_Adentro",
+      "notability": 89
+    },
+    {
+      "id": "zacatecas-zacatecas-cathedral",
+      "name": "Zacatecas Cathedral",
+      "built": 1772,
+      "yearDisplay": "1772",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 22.775583,
+      "lng": -102.57225,
+      "condition": "Church in Zacatecas, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_Zacatecas",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Cathedral Basilica of Zacatecas",
+      "location": "Zacatecas, Central Mexico",
+      "summary": "Zacatecas Cathedral — Church in Zacatecas, Mexico."
+    },
+    {
+      "id": "zacatecas-la-quemada",
+      "name": "La Quemada",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 22.456389,
+      "lng": -102.821111,
+      "condition": "Archaeological site in Zacatecas, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Quemada",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Zacatecas, Central Mexico",
+      "summary": "La Quemada — Archaeological site in Zacatecas, Mexico."
+    }
+  ]
+}

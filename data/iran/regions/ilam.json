@@ -1,0 +1,83 @@
+{
+  "slug": "ilam",
+  "name": "Ilam",
+  "nation": "Western Iran",
+  "tagline": "Western Iran · 3 Notable Landmarks",
+  "bbox": [
+    45.7246,
+    32.1035,
+    47.8988,
+    34.0444
+  ],
+  "camera": {
+    "center": [
+      46.8117,
+      33.0739
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "ilam-ali-kosh",
+      "name": "Ali Kosh",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 32.557814,
+      "lng": 47.324922,
+      "condition": "Iranian national heritage site in Ilam, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ali_Kosh",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Ilam, Western Iran",
+      "summary": "Ali Kosh — Iranian national heritage site in Ilam, Iran."
+    },
+    {
+      "id": "ilam-chogha-golan",
+      "name": "Chogha Golan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 33.377361,
+      "lng": 46.271092,
+      "condition": "ChoghaGolan Hill in Ilam, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chogha_Golan",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Ilam, Western Iran",
+      "summary": "Chogha Golan — ChoghaGolan Hill in Ilam, Iran."
+    },
+    {
+      "id": "ilam-gavmishan-bridge",
+      "name": "Gavmishan Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 33.083889,
+      "lng": 47.5375,
+      "condition": "Iranian national heritage site in Ilam, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gavmishan_Bridge",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Ilam, Western Iran",
+      "summary": "Gavmishan Bridge — Iranian national heritage site in Ilam, Iran."
+    }
+  ]
+}

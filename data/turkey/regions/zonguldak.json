@@ -1,0 +1,63 @@
+{
+  "slug": "zonguldak",
+  "name": "Zonguldak",
+  "nation": "Black Sea",
+  "tagline": "Black Sea · 2 Notable Landmarks",
+  "bbox": [
+    31.3464,
+    41.0192,
+    32.3072,
+    41.5994
+  ],
+  "camera": {
+    "center": [
+      31.8268,
+      41.3093
+    ],
+    "zoom": 9.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "zonguldak-heraclea-pontica",
+      "name": "Heraclea Pontica",
+      "built": -558,
+      "yearDisplay": "558 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 41.284722,
+      "lng": 31.414722,
+      "location": "Zonguldak, Black Sea",
+      "condition": "Ancient city of Bithynia in modern-day Turkey",
+      "summary": "Heraclea Pontica — Ancient city of Bithynia in modern-day Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Heraclea_Pontica",
+      "notability": 63
+    },
+    {
+      "id": "zonguldak-tium",
+      "name": "Tium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.561257,
+      "lng": 32.023112,
+      "condition": "Ancient city of Bithynia in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tium",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Zonguldak, Black Sea",
+      "summary": "Tium — Ancient city of Bithynia in modern-day Turkey."
+    }
+  ]
+}

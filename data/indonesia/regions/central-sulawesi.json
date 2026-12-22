@@ -1,0 +1,124 @@
+{
+  "slug": "central-sulawesi",
+  "name": "Central Sulawesi",
+  "nation": "Sulawesi",
+  "tagline": "Sulawesi · 5 Notable Landmarks",
+  "bbox": [
+    119.4869,
+    -3.2459,
+    123.8897,
+    1.3537
+  ],
+  "camera": {
+    "center": [
+      121.4707,
+      -0.9461
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "central-sulawesi-floating-mosque-of-palu",
+      "name": "Floating Mosque of Palu",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": -0.884028,
+      "lng": 119.853861,
+      "condition": "Former mosque in Palu, Central Sulawesi, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Floating_Mosque_of_Palu",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Central Sulawesi, Sulawesi",
+      "summary": "Floating Mosque of Palu — Former mosque in Palu, Central Sulawesi, Indonesia."
+    },
+    {
+      "id": "central-sulawesi-colo",
+      "name": "Colo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -0.17,
+      "lng": 121.608,
+      "condition": "Volcano in Central Sulawesi, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Colo",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Mount Colo",
+      "location": "Central Sulawesi, Sulawesi",
+      "summary": "Colo — Volcano in Central Sulawesi, Indonesia."
+    },
+    {
+      "id": "central-sulawesi-lake-poso",
+      "name": "Lake Poso",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -1.97955,
+      "lng": 120.6601,
+      "location": "Central Sulawesi, Sulawesi",
+      "condition": "Lake in Central Sulawesi, Indonesia",
+      "summary": "Lake Poso — Lake in Central Sulawesi, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Poso",
+      "notability": 47
+    },
+    {
+      "id": "central-sulawesi-lore-lindu-national-park",
+      "name": "Lore Lindu National Park",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -1.23,
+      "lng": 119.85,
+      "location": "Central Sulawesi, Sulawesi",
+      "condition": "National park in Central Sulawesi, Indonesia",
+      "summary": "Lore Lindu National Park — National park in Central Sulawesi, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lore_Lindu_National_Park",
+      "notability": 50
+    },
+    {
+      "id": "central-sulawesi-kepulauan-togean-national-park",
+      "name": "Kepulauan Togean National Park",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -0.35,
+      "lng": 121.983333,
+      "condition": "National park in Central Sulawesi, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kepulauan_Togean_National_Park",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Central Sulawesi, Sulawesi",
+      "summary": "Kepulauan Togean National Park — National park in Central Sulawesi, Indonesia."
+    }
+  ]
+}

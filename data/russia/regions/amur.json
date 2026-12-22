@@ -1,0 +1,79 @@
+{
+  "slug": "amur",
+  "name": "Amur",
+  "nation": "Russian Far East",
+  "tagline": "Russian Far East · 3 Notable Landmarks",
+  "bbox": [
+    119.6695,
+    48.8535,
+    134.9564,
+    57.0407
+  ],
+  "camera": {
+    "center": [
+      127.313,
+      52.9471
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "amur-zeya-nature-reserve",
+      "name": "Zeya Nature Reserve",
+      "built": 1963,
+      "yearDisplay": "1963",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 53.962864,
+      "lng": 127.372522,
+      "condition": "Nature reserve in Amur Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zeya_Nature_Reserve",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Amur, Russian Far East",
+      "summary": "Zeya Nature Reserve — Nature reserve in Amur Oblast, Russia."
+    },
+    {
+      "id": "amur-bureya-dam",
+      "name": "Bureya Dam",
+      "built": 1978,
+      "yearDisplay": "1978",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 50.270556,
+      "lng": 130.313056,
+      "condition": "Dam in Amur, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bureya_Dam",
+      "notability": 33,
+      "themes": [],
+      "location": "Amur, Russian Far East",
+      "summary": "Bureya Dam — Dam in Amur, Russia."
+    },
+    {
+      "id": "amur-blagoveshchensk-heihe-bridge",
+      "name": "Blagoveshchensk–Heihe Bridge",
+      "built": 2019,
+      "yearDisplay": "2019",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 50.2011,
+      "lng": 127.60046,
+      "condition": "Road bridge that connects China and Russia by the Amur River",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Blagoveshchensk–Heihe_Bridge",
+      "notability": 40,
+      "themes": [],
+      "location": "Amur, Russian Far East",
+      "summary": "Blagoveshchensk–Heihe Bridge — Road bridge that connects China and Russia by the Amur River."
+    }
+  ]
+}

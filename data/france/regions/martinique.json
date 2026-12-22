@@ -1,0 +1,144 @@
+{
+  "slug": "martinique",
+  "name": "Martinique",
+  "nation": "Overseas France",
+  "tagline": "Overseas France · 6 Notable Landmarks",
+  "bbox": [
+    -61.2288,
+    14.4081,
+    -60.8104,
+    14.8769
+  ],
+  "camera": {
+    "center": [
+      -61.0196,
+      14.6425
+    ],
+    "zoom": 9.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "martinique-co-cathedral-of-our-lady-of-assumption-saint-pierre",
+      "name": "Co-Cathedral of Our Lady of Assumption, Saint-Pierre",
+      "built": 1654,
+      "yearDisplay": "1654",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 14.74049,
+      "lng": -61.175644,
+      "condition": "Cathedral located in Martinique, in France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Co-Cathedral_of_Our_Lady_of_Assumption,_Saint-Pierre",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Martinique, Overseas France",
+      "summary": "Co-Cathedral of Our Lady of Assumption, Saint-Pierre — Cathedral located in Martinique, in France."
+    },
+    {
+      "id": "martinique-fort-desaix",
+      "name": "Fort Desaix",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 14.633333,
+      "lng": -61.083333,
+      "condition": "Fort in Fort-de-France, Martinique",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Desaix",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Martinique, Overseas France",
+      "summary": "Fort Desaix — Fort in Fort-de-France, Martinique."
+    },
+    {
+      "id": "martinique-fort-saint-louis",
+      "name": "Fort Saint Louis",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 14.5999,
+      "lng": -61.0664,
+      "condition": "17th-century fortress in Fort-de-France, Martinique",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Saint_Louis_(Martinique)",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Martinique, Overseas France",
+      "summary": "Fort Saint Louis — 17th-century fortress in Fort-de-France, Martinique."
+    },
+    {
+      "id": "martinique-fort-de-france-cathedral",
+      "name": "Fort-de-France Cathedral",
+      "built": 1894,
+      "yearDisplay": "1894",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 14.604167,
+      "lng": -61.07,
+      "condition": "Cathedral located in Martinique, in France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Louis_Cathedral,_Fort-de-France",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "St. Louis Cathedral, Fort-de-France",
+      "location": "Martinique, Overseas France",
+      "summary": "Fort-de-France Cathedral — Cathedral located in Martinique, in France."
+    },
+    {
+      "id": "martinique-mount-pel-e",
+      "name": "Mount Pelée",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 14.813056,
+      "lng": -61.165556,
+      "location": "Martinique, Overseas France",
+      "condition": "Active volcano in Martinique",
+      "summary": "Mount Pelée — Active volcano in Martinique.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Pelée",
+      "notability": 99
+    },
+    {
+      "id": "martinique-stade-pierre-aliker",
+      "name": "Stade Pierre-Aliker",
+      "built": 1993,
+      "yearDisplay": "1993",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 14.60334,
+      "lng": -61.0462,
+      "condition": "Multi-purpose stadium in Fort-de-France, Martinique",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Pierre-Aliker",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Martinique, Overseas France",
+      "summary": "Stade Pierre-Aliker — Multi-purpose stadium in Fort-de-France, Martinique."
+    }
+  ]
+}

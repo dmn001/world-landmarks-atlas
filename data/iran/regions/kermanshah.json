@@ -1,0 +1,249 @@
+{
+  "slug": "kermanshah",
+  "name": "Kermanshah",
+  "nation": "Western Iran",
+  "tagline": "Western Iran · 11 Notable Landmarks",
+  "bbox": [
+    45.3804,
+    33.633,
+    47.9985,
+    35.285
+  ],
+  "camera": {
+    "center": [
+      46.6895,
+      34.459
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "kermanshah-behistun-inscription",
+      "name": "Behistun inscription",
+      "built": -600,
+      "yearDisplay": "600 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 34.390361,
+      "lng": 47.435889,
+      "location": "Kermanshah, Western Iran",
+      "condition": "Inscription in Bisotun, Iranian national heritage site and World heritage site in Kermanshah",
+      "summary": "Behistun inscription — Inscription in Bisotun, Iranian national heritage site and World heritage site in Kermanshah.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Behistun_inscription",
+      "notability": 111
+    },
+    {
+      "id": "kermanshah-heracles-statue",
+      "name": "Heracles statue",
+      "built": -148,
+      "yearDisplay": "148 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "ancient",
+      "lat": 34.390444,
+      "lng": 47.437389,
+      "condition": "Statue in Behistun, Iranian national heritage site in Kermanshah, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Statue_of_Hercules_in_Behistun",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Statue of Hercules in Behistun",
+      "location": "Kermanshah, Western Iran",
+      "summary": "Heracles statue — Statue in Behistun, Iranian national heritage site in Kermanshah, Iran."
+    },
+    {
+      "id": "kermanshah-anobanini-rock-relief",
+      "name": "Anobanini rock relief",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 34.463259,
+      "lng": 45.868349,
+      "condition": "Rock relief from the Isin-Larsa period in Kermanshah, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anubanini_rock_relief",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Anubanini rock relief",
+      "location": "Kermanshah, Western Iran",
+      "summary": "Anobanini rock relief — Rock relief from the Isin-Larsa period in Kermanshah, Iran."
+    },
+    {
+      "id": "kermanshah-bisotun-old-caravanserai",
+      "name": "Bisotun Old Caravanserai",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 34.386583,
+      "lng": 47.43525,
+      "condition": "Caravanserai in Bisotun, Iranian national heritage site in Kermanshah, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Behistun_Palace",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Behistun Palace",
+      "location": "Kermanshah, Western Iran",
+      "summary": "Bisotun Old Caravanserai — Caravanserai in Bisotun, Iranian national heritage site in Kermanshah, Iran."
+    },
+    {
+      "id": "kermanshah-farhad-tarash",
+      "name": "Farhad Tarash",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 34.388333,
+      "lng": 47.431944,
+      "condition": "Unfinished relief in Bisotun, Iranian national heritage site in Kermanshah, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Farhād_Tarāsh",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kermanshah, Western Iran",
+      "summary": "Farhad Tarash — Unfinished relief in Bisotun, Iranian national heritage site in Kermanshah, Iran."
+    },
+    {
+      "id": "kermanshah-ganj-dareh",
+      "name": "Ganj Dareh",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 34.2721,
+      "lng": 47.4758,
+      "location": "Kermanshah, Western Iran",
+      "condition": "Iranian national heritage site in Kermanshah",
+      "summary": "Ganj Dareh — Iranian national heritage site in Kermanshah.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ganj_Dareh",
+      "notability": 53
+    },
+    {
+      "id": "kermanshah-imad-al-dawla-mosque",
+      "name": "Imad al-Dawla Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 34.317472,
+      "lng": 47.070056,
+      "condition": "Mosque in Kermanshah, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Emad_od-Dowleh_Mosque",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Emad od-Dowleh Mosque",
+      "location": "Kermanshah, Western Iran",
+      "summary": "Imad al-Dawla Mosque — Mosque in Kermanshah, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "kermanshah-kangavar-palace",
+      "name": "Kangavar Palace",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 34.50175,
+      "lng": 47.959583,
+      "condition": "Palace in Kangavar, Iranian national heritage site in Kermanshah, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Anahita,_Kangavar",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Temple of Anahita, Kangavar",
+      "location": "Kermanshah, Western Iran",
+      "summary": "Kangavar Palace — Palace in Kangavar, Iranian national heritage site in Kermanshah, Iran."
+    },
+    {
+      "id": "kermanshah-taq-e-bostan",
+      "name": "Taq-e Bostan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 34.387528,
+      "lng": 47.132083,
+      "location": "Kermanshah, Western Iran",
+      "condition": "Archaeological site in Kermanshah, Iranian national heritage site",
+      "summary": "Taq-e Bostan — Archaeological site in Kermanshah, Iranian national heritage site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taq-e_Bostan",
+      "notability": 59
+    },
+    {
+      "id": "kermanshah-mount-behistun",
+      "name": "Mount Behistun",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 34.389814,
+      "lng": 47.427264,
+      "condition": "Mountain in Harsin County, Kermanshah, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Behistun",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kermanshah, Western Iran",
+      "summary": "Mount Behistun — Mountain in Harsin County, Kermanshah, Iran."
+    },
+    {
+      "id": "kermanshah-wezmeh-cave",
+      "name": "Wezmeh Cave",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 34.058576,
+      "lng": 46.647949,
+      "condition": "Cave in Eslamabad-e Gharb County, Iranian national heritage site in Kermanshah, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wezmeh",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kermanshah, Western Iran",
+      "summary": "Wezmeh Cave — Cave in Eslamabad-e Gharb County, Iranian national heritage site in Kermanshah, Iran."
+    }
+  ]
+}

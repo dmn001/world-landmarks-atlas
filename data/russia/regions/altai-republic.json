@@ -1,0 +1,164 @@
+{
+  "slug": "altai-republic",
+  "name": "Altai Republic",
+  "nation": "Siberia",
+  "tagline": "Siberia · 7 Notable Landmarks",
+  "bbox": [
+    84.0049,
+    49.071,
+    89.8692,
+    52.6678
+  ],
+  "camera": {
+    "center": [
+      86.937,
+      50.8694
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "altai-republic-altai-nature-reserve",
+      "name": "Altai Nature Reserve",
+      "built": 1932,
+      "yearDisplay": "1932",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 51.9516,
+      "lng": 87.9705,
+      "condition": "Nature reserve in Altai Republic, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Altai_Nature_Reserve",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Altai Republic, Siberia",
+      "summary": "Altai Nature Reserve — Nature reserve in Altai Republic, Russia."
+    },
+    {
+      "id": "altai-republic-belukha-mountain",
+      "name": "Belukha Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 49.806944,
+      "lng": 86.589722,
+      "location": "Altai Republic, Siberia",
+      "condition": "Mountain on the border of Russia and Kazakhstan",
+      "summary": "Belukha Mountain — Mountain on the border of Russia and Kazakhstan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Belukha_Mountain",
+      "notability": 87
+    },
+    {
+      "id": "altai-republic-chuya-steppe",
+      "name": "Chuya Steppe",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.916667,
+      "lng": 88.5,
+      "condition": "Steppe in Altai Republic, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chuya_Steppe",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Altai Republic, Siberia",
+      "summary": "Chuya Steppe — Steppe in Altai Republic, Russia."
+    },
+    {
+      "id": "altai-republic-golden-mountains-of-altai",
+      "name": "Golden Mountains of Altai",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 50.466667,
+      "lng": 86.0,
+      "location": "Altai Republic, Siberia",
+      "condition": "UNESCO World Heritage Site in Altai Republic, Russia",
+      "summary": "Golden Mountains of Altai — UNESCO World Heritage Site in Altai Republic, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Golden_Mountains_of_Altai",
+      "notability": 93
+    },
+    {
+      "id": "altai-republic-lake-kucherla",
+      "name": "Lake Kucherla",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.874444,
+      "lng": 86.414722,
+      "condition": "Lake in Altai Republic, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Kucherla",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Altai Republic, Siberia",
+      "summary": "Lake Kucherla — Lake in Altai Republic, Russia."
+    },
+    {
+      "id": "altai-republic-teletskoye",
+      "name": "Teletskoye",
+      "aliases": "Lake Teletskoye",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 51.529167,
+      "lng": 87.714722,
+      "location": "Altai Republic, Siberia",
+      "condition": "Lake in Altai Republic, Russia",
+      "summary": "Teletskoye — Lake in Altai Republic, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Teletskoye",
+      "notability": 70
+    },
+    {
+      "id": "altai-republic-saylyugemsky-national-park",
+      "name": "Saylyugemsky National Park",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 50.007927,
+      "lng": 87.032594,
+      "condition": "National park in Altai Republic, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saylyugemsky_National_Park",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Altai Republic, Siberia",
+      "summary": "Saylyugemsky National Park — National park in Altai Republic, Russia."
+    }
+  ]
+}

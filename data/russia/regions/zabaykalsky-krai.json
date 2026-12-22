@@ -1,0 +1,104 @@
+{
+  "slug": "zabaykalsky-krai",
+  "name": "Zabaykalsky Krai",
+  "nation": "Russian Far East",
+  "tagline": "Russian Far East · 4 Notable Landmarks",
+  "bbox": [
+    107.7446,
+    49.1345,
+    122.1391,
+    58.4078
+  ],
+  "camera": {
+    "center": [
+      114.9419,
+      53.7712
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "zabaykalsky-krai-landscapes-of-dauria",
+      "name": "Landscapes of Dauria",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 49.93022,
+      "lng": 115.42544,
+      "condition": "World Heritage site in Mongolia and Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Landscapes_of_Dauria",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Zabaykalsky Krai, Russian Far East",
+      "summary": "Landscapes of Dauria — World Heritage site in Mongolia and Russia."
+    },
+    {
+      "id": "zabaykalsky-krai-chita-ii",
+      "name": "Chita II",
+      "built": 1899,
+      "yearDisplay": "1899",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 52.028422,
+      "lng": 113.4951,
+      "condition": "Railway station & terminus in Zabaykalsky Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chita_railway_station",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Chita railway station",
+      "location": "Zabaykalsky Krai, Russian Far East",
+      "summary": "Chita II — Railway station & terminus in Zabaykalsky Krai, Russia."
+    },
+    {
+      "id": "zabaykalsky-krai-alkhanay-national-park",
+      "name": "Alkhanay National Park",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 50.833333,
+      "lng": 113.416667,
+      "condition": "National park in Zabaykalsky Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alkhanay_National_Park",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Zabaykalsky Krai, Russian Far East",
+      "summary": "Alkhanay National Park — National park in Zabaykalsky Krai, Russia."
+    },
+    {
+      "id": "zabaykalsky-krai-chikoy-national-park",
+      "name": "Chikoy National Park",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.766667,
+      "lng": 110.3,
+      "condition": "Conservation area in Chukotka, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chikoy_National_Park",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Zabaykalsky Krai, Russian Far East",
+      "summary": "Chikoy National Park — Conservation area in Chukotka, Russia."
+    }
+  ]
+}

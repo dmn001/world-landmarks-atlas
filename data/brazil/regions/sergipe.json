@@ -1,0 +1,44 @@
+{
+  "slug": "sergipe",
+  "name": "Sergipe",
+  "nation": "Northeast Brazil",
+  "tagline": "Northeast Brazil · 1 Notable Landmarks",
+  "bbox": [
+    -38.2448,
+    -11.5689,
+    -36.4081,
+    -9.5268
+  ],
+  "camera": {
+    "center": [
+      -37.3264,
+      -10.5479
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "sergipe-s-o-francisco-square",
+      "name": "São Francisco Square",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": -11.013611,
+      "lng": -37.205556,
+      "location": "Sergipe, Northeast Brazil",
+      "condition": "UNESCO World Heritage Site · Plaza in São Cristóvão, Sergipe, Brazil",
+      "summary": "São Francisco Square — UNESCO World Heritage Site · Plaza in São Cristóvão, Sergipe, Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/São_Francisco_Square",
+      "notability": 60
+    }
+  ]
+}

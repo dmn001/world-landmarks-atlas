@@ -1,0 +1,348 @@
+{
+  "slug": "konya",
+  "name": "Konya",
+  "nation": "Central Anatolia",
+  "tagline": "Central Anatolia · 16 Notable Landmarks",
+  "bbox": [
+    31.2544,
+    36.6734,
+    34.5122,
+    39.2221
+  ],
+  "camera": {
+    "center": [
+      32.8833,
+      37.9477
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "konya-al-eddin-mosque",
+      "name": "Alâeddin Mosque",
+      "built": 1235,
+      "yearDisplay": "1235",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 37.873472,
+      "lng": 32.492778,
+      "condition": "Mosque in Konya, central Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alâeddin_Mosque",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Konya, Central Anatolia",
+      "summary": "Alâeddin Mosque — Mosque in Konya, central Turkey."
+    },
+    {
+      "id": "konya-e-refo-lu-mosque",
+      "name": "Eşrefoğlu Mosque",
+      "built": 1299,
+      "yearDisplay": "1299",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 37.6832,
+      "lng": 31.7197,
+      "condition": "Mosque in Konya, central Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eşrefoğlu_Mosque",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Konya, Central Anatolia",
+      "summary": "Eşrefoğlu Mosque — Mosque in Konya, central Turkey."
+    },
+    {
+      "id": "konya-selim-konya-mosque",
+      "name": "Selim Konya Mosque",
+      "built": 1558,
+      "yearDisplay": "1558",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 37.870417,
+      "lng": 32.504111,
+      "condition": "Mosque in Konya, central Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Selimiye_Mosque,_Konya",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Selimiye Mosque, Konya",
+      "location": "Konya, Central Anatolia",
+      "summary": "Selim Konya Mosque — Mosque in Konya, central Turkey."
+    },
+    {
+      "id": "konya-boncuklu-h-y-k",
+      "name": "Boncuklu Höyük",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.75183,
+      "lng": 32.86478,
+      "condition": "Neolithic archaeological site in Karatay, Konya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Boncuklu_Höyük",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Konya, Central Anatolia",
+      "summary": "Boncuklu Höyük — Neolithic archaeological site in Karatay, Konya, Turkey."
+    },
+    {
+      "id": "konya-eflatunp-nar",
+      "name": "Eflatunpınar",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.8257,
+      "lng": 31.6747,
+      "condition": "Ancient Hittite monument in Konya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eflatun_Pınar",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Konya, Central Anatolia",
+      "summary": "Eflatunpınar — Ancient Hittite monument in Konya, Turkey."
+    },
+    {
+      "id": "konya-kubadabad-palace",
+      "name": "Kubadabad Palace",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 37.743334,
+      "lng": 31.438837,
+      "condition": "Former palace in Beyşehir, Konya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kubadabad_Palace",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Konya, Central Anatolia",
+      "summary": "Kubadabad Palace — Former palace in Beyşehir, Konya, Turkey."
+    },
+    {
+      "id": "konya-lystra",
+      "name": "Lystra",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.664119,
+      "lng": 32.210711,
+      "condition": "Historic settlement in Konya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lystra",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Konya, Central Anatolia",
+      "summary": "Lystra — Historic settlement in Konya, Turkey."
+    },
+    {
+      "id": "konya-atalh-y-k",
+      "name": "Çatalhöyük",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 37.6675,
+      "lng": 32.828333,
+      "location": "Konya, Central Anatolia",
+      "condition": "UNESCO World Heritage Site · Archaeological site in Konya Province, Turkey",
+      "summary": "Çatalhöyük — UNESCO World Heritage Site · Archaeological site in Konya Province, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Çatalhöyük",
+      "notability": 139
+    },
+    {
+      "id": "konya-aziziye-mosque",
+      "name": "Aziziye Mosque",
+      "built": 1874,
+      "yearDisplay": "1874",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 37.869944,
+      "lng": 32.500778,
+      "condition": "Mosque in Konya, central Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aziziye_Mosque,_Konya",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Aziziye Mosque, Konya",
+      "location": "Konya, Central Anatolia",
+      "summary": "Aziziye Mosque — Mosque in Konya, central Turkey."
+    },
+    {
+      "id": "konya-mevl-na-museum",
+      "name": "Mevlâna Museum",
+      "built": 1926,
+      "yearDisplay": "1926",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 37.870556,
+      "lng": 32.504722,
+      "condition": "Museum dedicated to the poet Rumi, including Rumi's tomb in Konya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mevlâna_Museum",
+      "notability": 54,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Konya, Central Anatolia",
+      "summary": "Mevlâna Museum — Museum dedicated to the poet Rumi, including Rumi's tomb in Konya, Turkey."
+    },
+    {
+      "id": "konya-karap-nar-field",
+      "name": "Karapınar Field",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.67,
+      "lng": 33.65,
+      "condition": "Mountain in Konya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karapınar_Field",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Konya, Central Anatolia",
+      "summary": "Karapınar Field — Mountain in Konya, Turkey."
+    },
+    {
+      "id": "konya-lake-bey-ehir",
+      "name": "Lake Beyşehir",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 37.782,
+      "lng": 31.5076,
+      "location": "Konya, Central Anatolia",
+      "condition": "Lake in Konya, Turkey",
+      "summary": "Lake Beyşehir — Lake in Konya, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Beyşehir",
+      "notability": 66
+    },
+    {
+      "id": "konya-lake-tuz",
+      "name": "Lake Tuz",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 38.833333,
+      "lng": 33.333333,
+      "location": "Konya, Central Anatolia",
+      "condition": "Endorheic basin in Konya",
+      "summary": "Lake Tuz — Endorheic basin in Konya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Tuz",
+      "notability": 86
+    },
+    {
+      "id": "konya-ince-minaret-medrese",
+      "name": "Ince Minaret Medrese",
+      "built": 1956,
+      "yearDisplay": "1956",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 37.872822,
+      "lng": 32.490195,
+      "condition": "13th-century madrasa (and now museum) in Konya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/İnce_Minareli_Medrese",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "İnce Minareli Medrese",
+      "location": "Konya, Central Anatolia",
+      "summary": "Ince Minaret Medrese — 13th-century madrasa (and now museum) in Konya, Turkey."
+    },
+    {
+      "id": "konya-lake-meke",
+      "name": "Lake Meke",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.686111,
+      "lng": 33.640281,
+      "condition": "Crater lake in Konya Province, central Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Meke",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Konya, Central Anatolia",
+      "summary": "Lake Meke — Crater lake in Konya Province, central Turkey."
+    },
+    {
+      "id": "konya-konya-b-y-k-ehir-stadium",
+      "name": "Konya Büyükşehir Stadium",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 37.9462,
+      "lng": 32.4881,
+      "condition": "Stadium in Konya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Konya_Metropolitan_Municipality_Stadium",
+      "notability": 47,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Konya Metropolitan Municipality Stadium",
+      "location": "Konya, Central Anatolia",
+      "summary": "Konya Büyükşehir Stadium — Stadium in Konya, Turkey."
+    }
+  ]
+}

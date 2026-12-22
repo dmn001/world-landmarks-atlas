@@ -1,0 +1,545 @@
+{
+  "slug": "moscow-oblast",
+  "name": "Moscow Oblast",
+  "nation": "Central Russia",
+  "tagline": "Central Russia · 26 Notable Landmarks",
+  "bbox": [
+    35.1713,
+    54.2447,
+    40.2065,
+    56.9536
+  ],
+  "camera": {
+    "center": [
+      37.6889,
+      55.5992
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "moscow-oblast-ugresha-monastery",
+      "name": "Ugresha Monastery",
+      "built": 1301,
+      "yearDisplay": "1301",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 55.621667,
+      "lng": 37.84,
+      "condition": "Monastery in Dzerzhinsky, Moscow Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ugresha_Monastery",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Ugresha Monastery — Monastery in Dzerzhinsky, Moscow Oblast, Russia."
+    },
+    {
+      "id": "moscow-oblast-trinity-lavra-of-st-sergius",
+      "name": "Trinity Lavra of St. Sergius",
+      "built": 1337,
+      "yearDisplay": "1337",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 56.31035,
+      "lng": 38.13065,
+      "location": "Moscow Oblast, Central Russia",
+      "condition": "UNESCO World Heritage Site · Russian monastery and the spiritual centre of the Russian Orthodox Church in Moscow Oblast",
+      "summary": "Trinity Lavra of St. Sergius — UNESCO World Heritage Site · Russian monastery and the spiritual centre of the Russian Orthodox Church in Moscow Oblast.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trinity_Lavra_of_St._Sergius",
+      "notability": 107
+    },
+    {
+      "id": "moscow-oblast-savvino-storozhevsky-monastery",
+      "name": "Savvino-Storozhevsky Monastery",
+      "built": 1398,
+      "yearDisplay": "1398",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 55.727778,
+      "lng": 36.816111,
+      "condition": "Orthodox monastery in Zvenigorod, Moscow Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Savvino-Storozhevsky_Monastery",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Savvino-Storozhevsky Monastery — Orthodox monastery in Zvenigorod, Moscow Oblast, Russia."
+    },
+    {
+      "id": "moscow-oblast-old-katholikon-of-the-trinity-lavra",
+      "name": "Old Katholikon of the Trinity Lavra",
+      "built": 1422,
+      "yearDisplay": "1422",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 56.309722,
+      "lng": 38.129444,
+      "condition": "Church in Sergiyev Posad, Moscow Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Katholikon_of_the_Trinity_Lavra",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Old Katholikon of the Trinity Lavra — Church in Sergiyev Posad, Moscow Oblast, Russia."
+    },
+    {
+      "id": "moscow-oblast-kolomna-kremlin",
+      "name": "Kolomna Kremlin",
+      "built": 1525,
+      "yearDisplay": "1525",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 55.103397,
+      "lng": 38.752647,
+      "condition": "Human settlement in Moscow Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kolomna_Kremlin",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Kolomna Kremlin — Human settlement in Moscow Oblast, Russia."
+    },
+    {
+      "id": "moscow-oblast-zaraysk-kremlin",
+      "name": "Zaraysk Kremlin",
+      "built": 1528,
+      "yearDisplay": "1528",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 54.75723,
+      "lng": 38.87178,
+      "condition": "Fort in Zaraysk, Moscow Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zaraysk_Kremlin",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Zaraysk Kremlin — Fort in Zaraysk, Moscow Oblast, Russia."
+    },
+    {
+      "id": "moscow-oblast-new-jerusalem-monastery",
+      "name": "New Jerusalem Monastery",
+      "built": 1656,
+      "yearDisplay": "1656",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 55.921667,
+      "lng": 36.845278,
+      "condition": "Monastery in Moscow Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Jerusalem_Monastery",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "New Jerusalem Monastery — Monastery in Moscow Oblast, Russia."
+    },
+    {
+      "id": "moscow-oblast-arkhangelskoye-estate",
+      "name": "Arkhangelskoye Estate",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 55.785278,
+      "lng": 37.284167,
+      "condition": "Historical estate near Moscow, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arkhangelskoye_Palace",
+      "notability": 48,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Arkhangelskoye Palace",
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Arkhangelskoye Estate — Historical estate near Moscow, Russia."
+    },
+    {
+      "id": "moscow-oblast-meyendorff-castle",
+      "name": "Meyendorff Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 55.7242,
+      "lng": 37.2722,
+      "condition": "Villa in Moscow oblast in Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Meyendorff_Castle",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Meyendorff Castle — Villa in Moscow oblast in Russia."
+    },
+    {
+      "id": "moscow-oblast-novo-ogaryovo",
+      "name": "Novo-Ogaryovo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 55.733556,
+      "lng": 37.198278,
+      "condition": "Official suburban residence of the President of Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Novo-Ogaryovo",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Novo-Ogaryovo — Official suburban residence of the President of Russia."
+    },
+    {
+      "id": "moscow-oblast-tchaikovsky-state-house-museum",
+      "name": "Tchaikovsky State House-Museum",
+      "built": 1894,
+      "yearDisplay": "1894",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 56.32923,
+      "lng": 36.74718,
+      "condition": "Former house of Pyotr Ilyich Tchaikovsky, now a museum in Moscow Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tchaikovsky_State_House-Museum",
+      "notability": 36,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Tchaikovsky State House-Museum — Former house of Pyotr Ilyich Tchaikovsky, now a museum in Moscow Oblast, Russia."
+    },
+    {
+      "id": "moscow-oblast-abramtsevo",
+      "name": "Abramtsevo",
+      "built": 1918,
+      "yearDisplay": "1918",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 56.23406,
+      "lng": 37.96861,
+      "condition": "Park and museum in Moscow Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abramtsevo_Colony",
+      "notability": 46,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Abramtsevo Colony",
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Abramtsevo — Park and museum in Moscow Oblast, Russia."
+    },
+    {
+      "id": "moscow-oblast-moscow-canal",
+      "name": "Moscow Canal",
+      "built": 1932,
+      "yearDisplay": "1932",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 56.716667,
+      "lng": 37.133333,
+      "location": "Moscow Oblast, Central Russia",
+      "condition": "Waterway in Moscow Oblast, Russia",
+      "summary": "Moscow Canal — Waterway in Moscow Oblast, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Moscow_Canal",
+      "notability": 76
+    },
+    {
+      "id": "moscow-oblast-melikhovo",
+      "name": "Melikhovo",
+      "built": 1940,
+      "yearDisplay": "1940",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 55.11537,
+      "lng": 37.64854,
+      "condition": "Museum, protected area of Russia, estate in Melikhovo, Moscow Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Melikhovo",
+      "notability": 38,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Melikhovo — Museum, protected area of Russia, estate in Melikhovo, Moscow Oblast, Russia."
+    },
+    {
+      "id": "moscow-oblast-gosfilmofond-of-russia",
+      "name": "Gosfilmofond of Russia",
+      "built": 1948,
+      "yearDisplay": "1948",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 55.32304,
+      "lng": 37.82966,
+      "condition": "Main film archive of the Russian Federation in Moscow Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gosfilmofond",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Gosfilmofond of Russia — Main film archive of the Russian Federation in Moscow Oblast, Russia."
+    },
+    {
+      "id": "moscow-oblast-khimki-forest",
+      "name": "Khimki Forest",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 55.935,
+      "lng": 37.446667,
+      "condition": "Forest near Moscow, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khimki_Forest",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Khimki Forest — Forest near Moscow, Russia."
+    },
+    {
+      "id": "moscow-oblast-senezh",
+      "name": "Senezh",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 56.2,
+      "lng": 37.0,
+      "condition": "Lake in Moscow Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Senezh_Lake",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Senezh Lake",
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Senezh — Lake in Moscow Oblast, Russia."
+    },
+    {
+      "id": "moscow-oblast-central-air-force-museum",
+      "name": "Central Air Force Museum",
+      "built": 1958,
+      "yearDisplay": "1958",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 55.842778,
+      "lng": 38.181389,
+      "condition": "Military museum in Moscow Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Central_Air_Force_Museum",
+      "notability": 53,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Central Air Force Museum — Military museum in Moscow Oblast, Russia."
+    },
+    {
+      "id": "moscow-oblast-kubinka-tank-museum",
+      "name": "Kubinka Tank Museum",
+      "built": 1978,
+      "yearDisplay": "1978",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 55.565136,
+      "lng": 36.715525,
+      "condition": "Museum of armoured fighting vehicles in Kubinka, Odintsovsky District, Moscow Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kubinka_Tank_Museum",
+      "notability": 62,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Kubinka Tank Museum — Museum of armoured fighting vehicles in Kubinka, Odintsovsky District, Moscow Oblast, Russia."
+    },
+    {
+      "id": "moscow-oblast-mitinskoe-cemetery",
+      "name": "Mitinskoe Cemetery",
+      "built": 1978,
+      "yearDisplay": "1978",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 55.875,
+      "lng": 37.35,
+      "condition": "Cemetery in Moscow, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mitinskoe_Cemetery",
+      "notability": 41,
+      "themes": [],
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Mitinskoe Cemetery — Cemetery in Moscow, Russia."
+    },
+    {
+      "id": "moscow-oblast-losiny-ostrov-national-park",
+      "name": "Losiny Ostrov National Park",
+      "built": 1983,
+      "yearDisplay": "1983",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 55.863611,
+      "lng": 37.7775,
+      "condition": "National park in Moscow, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Losiny_Ostrov_National_Park",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Losiny Ostrov National Park — National park in Moscow, Russia."
+    },
+    {
+      "id": "moscow-oblast-mytishchi-arena",
+      "name": "Mytishchi Arena",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 55.910839,
+      "lng": 37.726514,
+      "condition": "Architectural structure in Moscow Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mytishchi_Arena",
+      "notability": 44,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Mytishchi Arena — Architectural structure in Moscow Oblast, Russia."
+    },
+    {
+      "id": "moscow-oblast-moscow-raceway",
+      "name": "Moscow Raceway",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 55.996472,
+      "lng": 36.267889,
+      "condition": "Motorsport track in Moscow Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Moscow_Raceway",
+      "notability": 48,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Moscow Raceway — Motorsport track in Moscow Oblast, Russia."
+    },
+    {
+      "id": "moscow-oblast-federal-military-memorial-cemetery",
+      "name": "Federal Military Memorial Cemetery",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 55.927222,
+      "lng": 37.675278,
+      "condition": "Federal cemetery in Moscow, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Federal_Military_Memorial_Cemetery",
+      "notability": 37,
+      "themes": [],
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Federal Military Memorial Cemetery — Federal cemetery in Moscow, Russia."
+    },
+    {
+      "id": "moscow-oblast-patriot-park",
+      "name": "Patriot (Park)",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 55.57,
+      "lng": 36.82,
+      "condition": "Amusement park in Kubinka, Moscow Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Patriot_Park",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Patriot (Park) — Amusement park in Kubinka, Moscow Oblast, Russia."
+    },
+    {
+      "id": "moscow-oblast-main-cathedral-of-the-russian-armed-forces",
+      "name": "Main Cathedral of the Russian Armed Forces",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 55.579167,
+      "lng": 36.821944,
+      "condition": "Church in Moscow Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Main_Cathedral_of_the_Russian_Armed_Forces",
+      "notability": 66,
+      "themes": [],
+      "location": "Moscow Oblast, Central Russia",
+      "summary": "Main Cathedral of the Russian Armed Forces — Church in Moscow Oblast, Russia."
+    }
+  ]
+}

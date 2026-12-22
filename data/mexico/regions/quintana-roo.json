@@ -1,0 +1,445 @@
+{
+  "slug": "quintana-roo",
+  "name": "Quintana Roo",
+  "nation": "Southern Mexico",
+  "tagline": "Southern Mexico · 21 Notable Landmarks",
+  "bbox": [
+    -89.4154,
+    17.8885,
+    -86.7006,
+    21.6234
+  ],
+  "camera": {
+    "center": [
+      -88.0785,
+      19.7559
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "quintana-roo-chacchoben",
+      "name": "Chacchoben",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 19.000833,
+      "lng": -88.2325,
+      "location": "Quintana Roo, Southern Mexico",
+      "condition": "Mayan site in Quintana Roo, Mexico",
+      "summary": "Chacchoben — Mayan site in Quintana Roo, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chacchoben",
+      "notability": 51
+    },
+    {
+      "id": "quintana-roo-coba",
+      "name": "Coba",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 20.4898,
+      "lng": -87.7251,
+      "location": "Quintana Roo, Southern Mexico",
+      "condition": "Archeological site of Pre-Columbian Maya in Quintana Roo",
+      "summary": "Coba — Archeological site of Pre-Columbian Maya in Quintana Roo.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Coba",
+      "notability": 66
+    },
+    {
+      "id": "quintana-roo-dzibanche",
+      "name": "Dzibanche",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 18.6375,
+      "lng": -88.759028,
+      "condition": "Dominant Maya city of the Early Classic period and capital of the Kaan kingdom in Quintana Roo, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dzibanche",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Quintana Roo, Southern Mexico",
+      "summary": "Dzibanche — Dominant Maya city of the Early Classic period and capital of the Kaan kingdom in Quintana Roo, Mexico."
+    },
+    {
+      "id": "quintana-roo-el-rey-archaeological-site",
+      "name": "El Rey archaeological site",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 21.060833,
+      "lng": -86.781111,
+      "condition": "Archaeological site in Quintana Roo, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Rey_archaeological_site",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Quintana Roo, Southern Mexico",
+      "summary": "El Rey archaeological site — Archaeological site in Quintana Roo, Mexico."
+    },
+    {
+      "id": "quintana-roo-ichkabal",
+      "name": "Ichkabal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 18.684444,
+      "lng": -88.668611,
+      "condition": "Maya site in Quintana Roo, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ichkabal",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Quintana Roo, Southern Mexico",
+      "summary": "Ichkabal — Maya site in Quintana Roo, Mexico."
+    },
+    {
+      "id": "quintana-roo-kohunlich",
+      "name": "Kohunlich",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 18.416667,
+      "lng": -88.783333,
+      "condition": "Human settlement in Quintana Roo, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kohunlich",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Quintana Roo, Southern Mexico",
+      "summary": "Kohunlich — Human settlement in Quintana Roo, Mexico."
+    },
+    {
+      "id": "quintana-roo-maya-ruins-of-tulum",
+      "name": "Maya Ruins of Tulum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 20.214722,
+      "lng": -87.428889,
+      "location": "Quintana Roo, Southern Mexico",
+      "condition": "Protected area in Quintana Roo, Mexico",
+      "summary": "Maya Ruins of Tulum — Protected area in Quintana Roo, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tulum",
+      "notability": 87
+    },
+    {
+      "id": "quintana-roo-san-gervasio",
+      "name": "San Gervasio",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 20.500351,
+      "lng": -86.848297,
+      "condition": "Archaeological Maya site on Cozumel in Mexico‎",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Gervasio_(Maya_site)",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Quintana Roo, Southern Mexico",
+      "summary": "San Gervasio — Archaeological Maya site on Cozumel in Mexico‎."
+    },
+    {
+      "id": "quintana-roo-sian-ka-an-biosphere-reserve",
+      "name": "Sian Kaʼan Biosphere Reserve",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 19.383333,
+      "lng": -87.791667,
+      "location": "Quintana Roo, Southern Mexico",
+      "condition": "UNESCO World Heritage Site · Biosphere reserve in Quintana Roo, Mexico",
+      "summary": "Sian Kaʼan Biosphere Reserve — UNESCO World Heritage Site · Biosphere reserve in Quintana Roo, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sian_Kaʼan_Biosphere_Reserve",
+      "notability": 91
+    },
+    {
+      "id": "quintana-roo-spiral-island",
+      "name": "Spiral Island",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 21.23043,
+      "lng": -86.737189,
+      "condition": "Artificial island in Quintana Roo, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Spiral_Island",
+      "notability": 36,
+      "themes": [],
+      "location": "Quintana Roo, Southern Mexico",
+      "summary": "Spiral Island — Artificial island in Quintana Roo, Mexico."
+    },
+    {
+      "id": "quintana-roo-xel-ha-park",
+      "name": "Xel-Ha Park",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 20.3173,
+      "lng": -87.3568,
+      "condition": "Theme park in Quintana Roo, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xel-Ha_Park",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Quintana Roo, Southern Mexico",
+      "summary": "Xel-Ha Park — Theme park in Quintana Roo, Mexico."
+    },
+    {
+      "id": "quintana-roo-xelha",
+      "name": "Xelha",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 20.319722,
+      "lng": -87.366944,
+      "condition": "Archaeological site in Quintana Roo, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xelha",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Quintana Roo, Southern Mexico",
+      "summary": "Xelha — Archaeological site in Quintana Roo, Mexico."
+    },
+    {
+      "id": "quintana-roo-cabo-catoche",
+      "name": "Cabo Catoche",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 21.6058,
+      "lng": -87.1033,
+      "condition": "Cape of Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cabo_Catoche",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Quintana Roo, Southern Mexico",
+      "summary": "Cabo Catoche — Cape of Mexico."
+    },
+    {
+      "id": "quintana-roo-lake-bacalar",
+      "name": "Lake Bacalar",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 18.75,
+      "lng": -88.315,
+      "condition": "Lake in Quintana Roo, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Bacalar",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Quintana Roo, Southern Mexico",
+      "summary": "Lake Bacalar — Lake in Quintana Roo, Mexico."
+    },
+    {
+      "id": "quintana-roo-sistema-dos-ojos",
+      "name": "Sistema Dos Ojos",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 20.324722,
+      "lng": -87.391944,
+      "condition": "Geographical object in Quintana Roo, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sistema_Dos_Ojos",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Quintana Roo, Southern Mexico",
+      "summary": "Sistema Dos Ojos — Geographical object in Quintana Roo, Mexico."
+    },
+    {
+      "id": "quintana-roo-sistema-ox-bel-ha",
+      "name": "Sistema Ox Bel Ha",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 20.160278,
+      "lng": -87.4875,
+      "condition": "Cave in Quintana Roo, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sistema_Ox_Bel_Ha",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Quintana Roo, Southern Mexico",
+      "summary": "Sistema Ox Bel Ha — Cave in Quintana Roo, Mexico."
+    },
+    {
+      "id": "quintana-roo-sistema-sac-actun",
+      "name": "Sistema Sac Actun",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 20.246556,
+      "lng": -87.464111,
+      "condition": "Flooded cave system in the Yucatan Peninsula, Quintana Roo, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sistema_Sac_Actun",
+      "notability": 48,
+      "themes": [
+        "nature"
+      ],
+      "location": "Quintana Roo, Southern Mexico",
+      "summary": "Sistema Sac Actun — Flooded cave system in the Yucatan Peninsula, Quintana Roo, Mexico."
+    },
+    {
+      "id": "quintana-roo-hotel-zone",
+      "name": "Hotel Zone",
+      "built": 1974,
+      "yearDisplay": "1974",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 21.134444,
+      "lng": -86.746111,
+      "condition": "Tourist area in Cancún, Quintana Roo, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hotel_Zone_(Cancún)",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Quintana Roo, Southern Mexico",
+      "summary": "Hotel Zone — Tourist area in Cancún, Quintana Roo, Mexico."
+    },
+    {
+      "id": "quintana-roo-xcaret",
+      "name": "Xcaret",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 20.578056,
+      "lng": -87.119167,
+      "condition": "Theme park in Quintana Roo, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xcaret_Park",
+      "notability": 41,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Xcaret Park",
+      "location": "Quintana Roo, Southern Mexico",
+      "summary": "Xcaret — Theme park in Quintana Roo, Mexico."
+    },
+    {
+      "id": "quintana-roo-andr-s-quintana-roo-olympic-stadium",
+      "name": "Andrés Quintana Roo Olympic Stadium",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 21.15095,
+      "lng": -86.838422,
+      "condition": "Football (soccer) stadium in Cancún, Mexico, home venue for Atlante FC",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Andrés_Quintana_Roo",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Estadio Andrés Quintana Roo",
+      "location": "Quintana Roo, Southern Mexico",
+      "summary": "Andrés Quintana Roo Olympic Stadium — Football (soccer) stadium in Cancún, Mexico, home venue for Atlante FC."
+    },
+    {
+      "id": "quintana-roo-cancun-underwater-museum",
+      "name": "Cancun Underwater Museum",
+      "built": 2010,
+      "yearDisplay": "2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 21.0763,
+      "lng": -86.8463,
+      "condition": "Underwater museum in Cancún, Quintana Roo, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cancún_Underwater_Museum",
+      "notability": 41,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Quintana Roo, Southern Mexico",
+      "summary": "Cancun Underwater Museum — Underwater museum in Cancún, Quintana Roo, Mexico."
+    }
+  ]
+}

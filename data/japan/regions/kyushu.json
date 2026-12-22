@@ -1,0 +1,1031 @@
+{
+  "slug": "kyushu",
+  "name": "Kyushu",
+  "nation": "Southern Japan",
+  "tagline": "Southern Japan · 50 Notable Landmarks",
+  "bbox": [
+    128.6004,
+    29.4433,
+    132.0841,
+    34.701
+  ],
+  "camera": {
+    "center": [
+      130.8181,
+      32.4847
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "kyushu-mount-kaimon",
+      "name": "Mount Kaimon",
+      "built": -2400,
+      "yearDisplay": "2400 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "ancient",
+      "lat": 31.18,
+      "lng": 130.528333,
+      "condition": "Mountain in Kagoshima Prefecture, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Kaimon",
+      "notability": 47,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Mount Kaimon — Mountain in Kagoshima Prefecture, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-yoshinogari-site",
+      "name": "Yoshinogari site",
+      "built": -400,
+      "yearDisplay": "400 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 33.325,
+      "lng": 130.384,
+      "condition": "Prehistoric site located in Yoshinogari, Saga, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yoshinogari_site",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Yoshinogari site — Prehistoric site located in Yoshinogari, Saga, Japan."
+    },
+    {
+      "id": "kyushu-usa-jing",
+      "name": "Usa Jingū",
+      "built": 725,
+      "yearDisplay": "725",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 33.526019,
+      "lng": 131.374627,
+      "condition": "Shinto shrines in Ōita Prefecture, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Usa_Jingū",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Usa Jingū — Shinto shrines in Ōita Prefecture, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-dazaifu-tenmang",
+      "name": "Dazaifu Tenmangū",
+      "built": 919,
+      "yearDisplay": "919",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 33.521433,
+      "lng": 130.535002,
+      "condition": "Shinto shrine in Fukuoka Prefecture, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dazaifu_Tenmangū",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Dazaifu Tenmangū — Shinto shrine in Fukuoka Prefecture, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-hakozaki-shrine",
+      "name": "Hakozaki Shrine",
+      "built": 923,
+      "yearDisplay": "923",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 33.614749,
+      "lng": 130.422887,
+      "condition": "Shinto shrine in Fukuoka Prefecture, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hakozaki_Shrine",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Hakozaki Shrine — Shinto shrine in Fukuoka Prefecture, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-hara-castle",
+      "name": "Hara Castle",
+      "built": 1496,
+      "yearDisplay": "1496",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 32.6333,
+      "lng": 130.256,
+      "condition": "Castle in Hizen Province, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hara_Castle",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Hara Castle — Castle in Hizen Province, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-nagoya-castle-q711685",
+      "name": "Nagoya Castle",
+      "built": 1592,
+      "yearDisplay": "1592",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 33.530316,
+      "lng": 129.869264,
+      "condition": "Japanese castle located in Hizen province (now Saga prefecture) in Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nagoya_Castle_(Hizen_Province)",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Nagoya Castle — Japanese castle located in Hizen province (now Saga prefecture) in Japan."
+    },
+    {
+      "id": "kyushu-fukuoka-castle",
+      "name": "Fukuoka Castle",
+      "built": 1601,
+      "yearDisplay": "1601",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 33.584381,
+      "lng": 130.383103,
+      "condition": "Japanese castle in Fukuoka city in Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fukuoka_Castle",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Fukuoka Castle — Japanese castle in Fukuoka city in Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-kagoshima-castle",
+      "name": "Kagoshima Castle",
+      "built": 1601,
+      "yearDisplay": "1601",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 31.598485,
+      "lng": 130.554611,
+      "condition": "Castle in Kagoshima, Kagoshima prefecture, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kagoshima_Castle",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Kagoshima Castle — Castle in Kagoshima, Kagoshima prefecture, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-kumamoto-castle",
+      "name": "Kumamoto Castle",
+      "built": 1601,
+      "yearDisplay": "1601",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 32.806064,
+      "lng": 130.705972,
+      "location": "Kyushu, Southern Japan",
+      "condition": "Castle in Kyushu",
+      "summary": "Kumamoto Castle — Castle in Kyushu.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kumamoto_Castle",
+      "notability": 78
+    },
+    {
+      "id": "kyushu-kokura-castle",
+      "name": "Kokura Castle",
+      "built": 1602,
+      "yearDisplay": "1602",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 33.884444,
+      "lng": 130.874256,
+      "condition": "Japanese castle in Kokura, Kitakyushu City, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kokura_Castle",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Kokura Castle — Japanese castle in Kokura, Kitakyushu City, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-saga-castle",
+      "name": "Saga Castle",
+      "built": 1602,
+      "yearDisplay": "1602",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 33.245744,
+      "lng": 130.302153,
+      "condition": "Japanese castle in Saga city, Saga prefecture in Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saga_Castle",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Saga Castle — Japanese castle in Saga city, Saga prefecture in Japan."
+    },
+    {
+      "id": "kyushu-shimabara-castle",
+      "name": "Shimabara Castle",
+      "built": 1618,
+      "yearDisplay": "1618",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 32.789161,
+      "lng": 130.367222,
+      "condition": "Japanese castle in Shimabara, Nagasaki prefecture in Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shimabara_Castle",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Shimabara Castle — Japanese castle in Shimabara, Nagasaki prefecture in Japan."
+    },
+    {
+      "id": "kyushu-s-fuku-ji-temple",
+      "name": "Sōfuku-ji Temple",
+      "built": 1629,
+      "yearDisplay": "1629",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 32.742256,
+      "lng": 129.883681,
+      "condition": "Buddhist temple in Nagasaki Prefecture, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sōfuku-ji_(Nagasaki)",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Sōfuku-ji (Nagasaki)",
+      "location": "Kyushu, Southern Japan",
+      "summary": "Sōfuku-ji Temple — Buddhist temple in Nagasaki Prefecture, Japan."
+    },
+    {
+      "id": "kyushu-hirado-castle",
+      "name": "Hirado Castle",
+      "built": 1718,
+      "yearDisplay": "1718",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 33.36868,
+      "lng": 129.55752,
+      "condition": "Japanese castle in Hirado, Nagasaki prefecture in Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hirado_Castle",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Hirado Castle — Japanese castle in Hirado, Nagasaki prefecture in Japan."
+    },
+    {
+      "id": "kyushu-miike-coal-mine",
+      "name": "Miike coal mine",
+      "built": 1721,
+      "yearDisplay": "1721",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 33.014,
+      "lng": 130.456,
+      "condition": "Coal mine in Fukuoka, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Miike_coal_mine",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Miike coal mine — Coal mine in Fukuoka, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-aso-shrine",
+      "name": "Aso Shrine",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 32.947778,
+      "lng": 131.115972,
+      "condition": "Shinto shrine in Aso, Kumamoto prefecture, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aso_Shrine",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Aso Shrine — Shinto shrine in Aso, Kumamoto prefecture, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-fukuoka-convention-center",
+      "name": "Fukuoka Convention Center",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 33.603998,
+      "lng": 130.403857,
+      "condition": "Convention center complex in Fukuoka, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fukuoka_Convention_Center",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Fukuoka Convention Center — Convention center complex in Fukuoka, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-hakatanomori-football-stadium",
+      "name": "Hakatanomori Football Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 33.585888,
+      "lng": 130.460625,
+      "condition": "Multipurpose stadium in Fukuoka City, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Best_Denki_Stadium",
+      "notability": 37,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Best Denki Stadium",
+      "location": "Kyushu, Southern Japan",
+      "summary": "Hakatanomori Football Stadium — Multipurpose stadium in Fukuoka City, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-hidden-christian-sites-in-the-nagasaki-region",
+      "name": "Hidden Christian Sites in the Nagasaki Region",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 32.802222,
+      "lng": 128.903889,
+      "location": "Kyushu, Southern Japan",
+      "condition": "UNESCO World Heritage Site · Group of twelve sites in Nagasaki and Kumamoto Prefectures, Japan",
+      "summary": "Hidden Christian Sites in the Nagasaki Region — UNESCO World Heritage Site · Group of twelve sites in Nagasaki and Kumamoto Prefectures, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hidden_Christian_Sites_in_the_Nagasaki_Region",
+      "notability": 83
+    },
+    {
+      "id": "kyushu-japan-korea-undersea-tunnel",
+      "name": "Japan–Korea Undersea Tunnel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 34.0,
+      "lng": 129.5,
+      "condition": "A proposed tunnel connecting Japan and Korea",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Japan–Korea_Undersea_Tunnel",
+      "notability": 52,
+      "themes": [],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Japan–Korea Undersea Tunnel — A proposed tunnel connecting Japan and Korea."
+    },
+    {
+      "id": "kyushu-kirishima-jing",
+      "name": "Kirishima Jingū",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 31.858641,
+      "lng": 130.871321,
+      "condition": "Shinto shrine in Miyazaki Prefecture, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kirishima_Shrine",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Kirishima Shrine",
+      "location": "Kyushu, Southern Japan",
+      "summary": "Kirishima Jingū — Shinto shrine in Miyazaki Prefecture, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-munakata-taisha",
+      "name": "Munakata Taisha",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 33.830833,
+      "lng": 130.514167,
+      "condition": "Shinto shrine in Fukuoka Prefecture, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Munakata_Taisha",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Munakata Taisha — Shinto shrine in Fukuoka Prefecture, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-sacred-island-of-okinoshima-and-associated-sites-in-the-muna",
+      "name": "Sacred Island of Okinoshima and Associated Sites in the Munakata Region",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 34.245,
+      "lng": 130.1056,
+      "location": "Kyushu, Southern Japan",
+      "condition": "World Heritage site in Kyushu, Japan",
+      "summary": "Sacred Island of Okinoshima and Associated Sites in the Munakata Region — World Heritage site in Kyushu, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacred_Island_of_Okinoshima_and_Associated_Sites_in_the_Munakata_Region",
+      "notability": 66
+    },
+    {
+      "id": "kyushu-sann-shrine",
+      "name": "Sannō Shrine",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 32.7675,
+      "lng": 129.868611,
+      "condition": "Shinto shrine in Nagasaki Prefecture, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sannō_Shrine",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Sannō Shrine — Shinto shrine in Nagasaki Prefecture, Japan."
+    },
+    {
+      "id": "kyushu-yakushima",
+      "name": "Yakushima",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 30.358611,
+      "lng": 130.528611,
+      "location": "Kyushu, Southern Japan",
+      "condition": "UNESCO World Heritage Site · Island in Kagoshima, Kyushu, Japan",
+      "summary": "Yakushima — UNESCO World Heritage Site · Island in Kagoshima, Kyushu, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yakushima",
+      "notability": 122
+    },
+    {
+      "id": "kyushu-glover-garden",
+      "name": "Glover Garden",
+      "built": 1863,
+      "yearDisplay": "1863",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 32.734444,
+      "lng": 129.868889,
+      "condition": "Park in Nagasaki, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glover_Garden",
+      "notability": 48,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Glover Garden — Park in Nagasaki, Japan."
+    },
+    {
+      "id": "kyushu-ura-church",
+      "name": "Ōura Church",
+      "built": 1863,
+      "yearDisplay": "1863",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 32.734167,
+      "lng": 129.870278,
+      "condition": "Roman Catholic church in Nagasaki, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oura_Church",
+      "notability": 62,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Ōura Church — Roman Catholic church in Nagasaki, Japan."
+    },
+    {
+      "id": "kyushu-kirishima-kink-wan-national-park",
+      "name": "Kirishima-Kinkōwan National Park",
+      "built": 1934,
+      "yearDisplay": "1934",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 31.2629,
+      "lng": 130.706,
+      "condition": "National park of Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kirishima-Kinkowan_National_Park",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Kirishima-Kinkōwan National Park — National park of Japan."
+    },
+    {
+      "id": "kyushu-unzen-amakusa-national-park",
+      "name": "Unzen-Amakusa National Park",
+      "built": 1934,
+      "yearDisplay": "1934",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 32.75,
+      "lng": 130.267,
+      "condition": "National park of Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Unzen-Amakusa_National_Park",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Unzen-Amakusa National Park — National park of Japan."
+    },
+    {
+      "id": "kyushu-aira-caldera",
+      "name": "Aira Caldera",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 31.65,
+      "lng": 130.7,
+      "condition": "Supervolcano in Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aira_Caldera",
+      "notability": 47,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Aira Caldera — Supervolcano in Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-cape-sata",
+      "name": "Cape Sata",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 30.995333,
+      "lng": 130.660878,
+      "condition": "Cape on Kyūshū, Japan, the southernmost point of the main islands",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Sata",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Cape Sata — Cape on Kyūshū, Japan, the southernmost point of the main islands."
+    },
+    {
+      "id": "kyushu-hells-of-beppu",
+      "name": "Hells of Beppu",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 33.316111,
+      "lng": 131.468889,
+      "condition": "Hot springs area in Beppu, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hells_of_Beppu",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Hells of Beppu — Hot springs area in Beppu, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-kuju-mountains",
+      "name": "Kuju Mountains",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 33.082222,
+      "lng": 131.240833,
+      "condition": "Volcanic mountain range in Oita Prefecture, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Kujū",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Mount Kujū",
+      "location": "Kyushu, Southern Japan",
+      "summary": "Kuju Mountains — Volcanic mountain range in Oita Prefecture, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-lake-ikeda",
+      "name": "Lake Ikeda",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 31.233333,
+      "lng": 130.566667,
+      "condition": "Lake on Kyūshū island, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Ikeda",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Lake Ikeda — Lake on Kyūshū island, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-mount-aso",
+      "name": "Mount Aso",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 32.885,
+      "lng": 131.104167,
+      "location": "Kyushu, Southern Japan",
+      "condition": "Volcano in Kumamoto Prefecture, Kyushu, Japan",
+      "summary": "Mount Aso — Volcano in Kumamoto Prefecture, Kyushu, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Aso",
+      "notability": 86
+    },
+    {
+      "id": "kyushu-mount-hiko",
+      "name": "Mount Hiko",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 33.48,
+      "lng": 130.932222,
+      "condition": "Mountain in Fukuoka Prefecture, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Hiko",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Mount Hiko — Mountain in Fukuoka Prefecture, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-mount-kirishima",
+      "name": "Mount Kirishima",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 31.916667,
+      "lng": 130.866667,
+      "condition": "Mountain in Kagoshima Prefecture, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Kirishima",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Mount Kirishima — Mountain in Kagoshima Prefecture, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-mount-unzen",
+      "name": "Mount Unzen",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 32.761342,
+      "lng": 130.298694,
+      "location": "Kyushu, Southern Japan",
+      "condition": "Mountain in Nagasaki Prefecture, Japan",
+      "summary": "Mount Unzen — Mountain in Nagasaki Prefecture, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Unzen",
+      "notability": 84
+    },
+    {
+      "id": "kyushu-mount-yufu",
+      "name": "Mount Yufu",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 33.282778,
+      "lng": 131.390278,
+      "condition": "Mountain in Ōita Prefecture, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Yufu",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Mount Yufu — Mountain in Ōita Prefecture, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-reigand",
+      "name": "Reigandō",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 32.82,
+      "lng": 130.621389,
+      "condition": "Cave in Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Reigandō",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Reigandō — Cave in Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-sakurajima",
+      "name": "Sakurajima",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 31.580556,
+      "lng": 130.658056,
+      "location": "Kyushu, Southern Japan",
+      "condition": "Volcano and island located in Kagoshima prefecture, Kyushu, Japan",
+      "summary": "Sakurajima — Volcano and island located in Kagoshima prefecture, Kyushu, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sakurajima",
+      "notability": 90
+    },
+    {
+      "id": "kyushu-saikai-national-park",
+      "name": "Saikai National Park",
+      "built": 1955,
+      "yearDisplay": "1955",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 32.669722,
+      "lng": 128.627222,
+      "condition": "National park of Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saikai_National_Park",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Saikai National Park — National park of Japan."
+    },
+    {
+      "id": "kyushu-fukuoka-tower",
+      "name": "Fukuoka Tower",
+      "built": 1987,
+      "yearDisplay": "1987",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 33.593306,
+      "lng": 130.3515,
+      "condition": "Broadcasting and observation tower in Fukuoka, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fukuoka_Tower",
+      "notability": 45,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Fukuoka Tower — Broadcasting and observation tower in Fukuoka, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-huis-ten-bosch",
+      "name": "Huis Ten Bosch",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 33.0865,
+      "lng": 129.786889,
+      "condition": "Theme-park in Japan with rebuild buildings from the Netherlands",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Huis_Ten_Bosch_(theme_park)",
+      "notability": 47,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Huis Ten Bosch — Theme-park in Japan with rebuild buildings from the Netherlands."
+    },
+    {
+      "id": "kyushu-tosu-stadium",
+      "name": "Tosu Stadium",
+      "built": 1996,
+      "yearDisplay": "1996",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 33.371944,
+      "lng": 130.520278,
+      "condition": "Football stadium in Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ekimae_Real_Estate_Stadium",
+      "notability": 39,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Ekimae Real Estate Stadium",
+      "location": "Kyushu, Southern Japan",
+      "summary": "Tosu Stadium — Football stadium in Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-ita-stadium",
+      "name": "Ōita Stadium",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 33.200556,
+      "lng": 131.6575,
+      "condition": "Sports venue in Oita Prefecture, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Crasus_Dome_Oita",
+      "notability": 54,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Crasus Dome Oita",
+      "location": "Kyushu, Southern Japan",
+      "summary": "Ōita Stadium — Sports venue in Oita Prefecture, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-autopolis",
+      "name": "Autopolis",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 33.036944,
+      "lng": 130.973028,
+      "condition": "Motorsport track in Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Autopolis",
+      "notability": 47,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Autopolis — Motorsport track in Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-kyushu-national-museum",
+      "name": "Kyushu National Museum",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 33.518356,
+      "lng": 130.538297,
+      "condition": "National museum in Fukuoka, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kyushu_National_Museum",
+      "notability": 43,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Kyushu National Museum — National museum in Fukuoka, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-yakushima-national-park",
+      "name": "Yakushima National Park",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 30.337306,
+      "lng": 130.503833,
+      "condition": "National park in Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yakushima_National_Park",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Yakushima National Park — National park in Kyushu, Japan."
+    }
+  ]
+}

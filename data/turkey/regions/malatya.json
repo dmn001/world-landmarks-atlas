@@ -1,0 +1,44 @@
+{
+  "slug": "malatya",
+  "name": "Malatya",
+  "nation": "Eastern Anatolia",
+  "tagline": "Eastern Anatolia · 1 Notable Landmarks",
+  "bbox": [
+    37.2259,
+    37.8205,
+    39.1485,
+    39.1503
+  ],
+  "camera": {
+    "center": [
+      38.1872,
+      38.4854
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "malatya-arslantepe",
+      "name": "Arslantepe",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 38.381944,
+      "lng": 38.361111,
+      "location": "Malatya, Eastern Anatolia",
+      "condition": "UNESCO World Heritage Site · Archeological site in Malatya, Turkey",
+      "summary": "Arslantepe — UNESCO World Heritage Site · Archeological site in Malatya, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arslantepe",
+      "notability": 88
+    }
+  ]
+}

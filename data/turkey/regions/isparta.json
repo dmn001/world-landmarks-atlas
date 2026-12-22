@@ -1,0 +1,83 @@
+{
+  "slug": "isparta",
+  "name": "Isparta",
+  "nation": "Mediterranean",
+  "tagline": "Mediterranean · 3 Notable Landmarks",
+  "bbox": [
+    30.0153,
+    37.3514,
+    31.6207,
+    38.5152
+  ],
+  "camera": {
+    "center": [
+      30.818,
+      37.9333
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "isparta-antioch-of-pisidia",
+      "name": "Antioch of Pisidia",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.306111,
+      "lng": 31.189167,
+      "condition": "Ancient city of Pisidia, in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Antioch_of_Pisidia",
+      "notability": 61,
+      "themes": [
+        "historic"
+      ],
+      "location": "Isparta, Mediterranean",
+      "summary": "Antioch of Pisidia — Ancient city of Pisidia, in modern-day Turkey."
+    },
+    {
+      "id": "isparta-lake-e-irdir",
+      "name": "Lake Eğirdir",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 37.9936,
+      "lng": 30.8884,
+      "location": "Isparta, Mediterranean",
+      "condition": "Lake in Isparta, Turkey",
+      "summary": "Lake Eğirdir — Lake in Isparta, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Eğirdir",
+      "notability": 66
+    },
+    {
+      "id": "isparta-p-narg-z-cave",
+      "name": "Pınargözü Cave",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.695556,
+      "lng": 31.309167,
+      "condition": "Cave in Isparta, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pınargözü_Cave",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Isparta, Mediterranean",
+      "summary": "Pınargözü Cave — Cave in Isparta, Turkey."
+    }
+  ]
+}

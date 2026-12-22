@@ -130,6 +130,15 @@ ATLAS_CONFIG = {
     },
 }
 
+# Countries split by scripts/build_country_atlas.py. They use the periods of the world atlas.
+SPLIT_ATLASES = sorted(path.parent.name for path in DATA_DIR.glob("*/atlas.json"))
+for _atlas in SPLIT_ATLASES:
+    ATLAS_CONFIG[_atlas] = {
+        "timelineStops": ATLAS_CONFIG["world"]["timelineStops"],
+        "eras": ATLAS_CONFIG["world"]["eras"],
+        **json.loads((DATA_DIR / _atlas / "atlas.json").read_text(encoding="utf-8")),
+    }
+
 
 def get_regions_dir(atlas):
     if atlas == "uk":
@@ -280,8 +289,14 @@ def api_atlas_search_index():
     if key in _CACHE:
         return jsonify(_CACHE[key])
     rows = []
-    for atlas in ("world", "us", "uk"):
+    # Places copied from the world atlas are found once, in their country
+    copied = {(lm["name"], lm["lat"], lm["lng"]) for atlas in SPLIT_ATLASES for lm in load_all_landmarks(atlas)}
+    for atlas in ATLAS_CONFIG:
+        if atlas == "vegas":
+            continue
         for lm in load_all_landmarks(atlas):
+            if atlas == "world" and (lm["name"], lm["lat"], lm["lng"]) in copied:
+                continue
             rows.append([
                 atlas,
                 lm["regionSlug"],
@@ -304,12 +319,14 @@ def api_atlas_search_index():
             lm.get("category", ""),
             lm.get("notability", 1),
         ])
-    # The world extras cover the US and UK too. Coordinates tell the app which tile to load.
+    # The world extras cover the other atlases too. Coordinates tell the app which tile to load.
     region_names = {r["slug"]: r["name"] for r in get_index_list("world")}
     fields, tiles = load_extra_tiles("world")
     for tile in tiles.values():
         for row in tile:
             lm = dict(zip(fields, row))
+            if (lm["name"], lm["lat"], lm["lng"]) in copied:
+                continue
             rows.append([
                 "world",
                 lm["regionSlug"],

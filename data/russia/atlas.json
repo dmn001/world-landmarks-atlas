@@ -1,0 +1,100 @@
+{
+  "title": "Russia",
+  "unit": "region",
+  "unitPlural": "Regions",
+  "allSlug": "all-russia",
+  "allName": "All Russia",
+  "allCamera": {
+    "center": [
+      60.0,
+      58.0
+    ],
+    "zoom": 3.0,
+    "pitch": 38,
+    "bearing": 0
+  },
+  "groups": [
+    "Central Russia",
+    "Northwest Russia",
+    "Southern Russia",
+    "North Caucasus",
+    "Volga",
+    "Ural",
+    "Siberia",
+    "Russian Far East"
+  ],
+  "groupCameras": {
+    "Central Russia": {
+      "center": [
+        39.1835,
+        54.587
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Northwest Russia": {
+      "center": [
+        44.3217,
+        68.1008
+      ],
+      "zoom": 4.0,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Southern Russia": {
+      "center": [
+        40.8938,
+        47.3147
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "North Caucasus": {
+      "center": [
+        44.6345,
+        43.7171
+      ],
+      "zoom": 6.2,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Volga": {
+      "center": [
+        51.7227,
+        55.746
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Ural": {
+      "center": [
+        71.5834,
+        62.7858
+      ],
+      "zoom": 4.0,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Siberia": {
+      "center": [
+        94.7584,
+        65.1799
+      ],
+      "zoom": 3.2,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Russian Far East": {
+      "center": [
+        0.0,
+        59.7104
+      ],
+      "zoom": 3.2,
+      "pitch": 40,
+      "bearing": 0
+    }
+  }
+}

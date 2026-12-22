@@ -1,0 +1,418 @@
+{
+  "slug": "new-brunswick",
+  "name": "New Brunswick",
+  "nation": "Atlantic Canada",
+  "tagline": "Atlantic Canada · 20 Notable Landmarks",
+  "bbox": [
+    -69.0636,
+    44.6028,
+    -63.7711,
+    48.0751
+  ],
+  "camera": {
+    "center": [
+      -66.4173,
+      46.5673
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "new-brunswick-fort-nashwaak",
+      "name": "Fort Nashwaak",
+      "built": 1691,
+      "yearDisplay": "1691",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 45.9617,
+      "lng": -66.6258,
+      "condition": "17th-century fort in New Brunswick, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Nashwaak",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "New Brunswick, Atlantic Canada",
+      "summary": "Fort Nashwaak — 17th-century fort in New Brunswick, Canada."
+    },
+    {
+      "id": "new-brunswick-fort-beaus-jour",
+      "name": "Fort Beauséjour",
+      "built": 1751,
+      "yearDisplay": "1751",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 45.8646,
+      "lng": -64.2916,
+      "condition": "French-built fort in Acadia now a park in New Brunswick, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Beauséjour",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "New Brunswick, Atlantic Canada",
+      "summary": "Fort Beauséjour — French-built fort in Acadia now a park in New Brunswick, Canada."
+    },
+    {
+      "id": "new-brunswick-west-quoddy-head-light",
+      "name": "West Quoddy Head Light",
+      "built": 1808,
+      "yearDisplay": "1808",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 44.815111,
+      "lng": -66.950472,
+      "condition": "Lighthouse in Maine, United States, New Brunswick",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/West_Quoddy_Head_Light",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "New Brunswick, Atlantic Canada",
+      "summary": "West Quoddy Head Light — Lighthouse in Maine, United States, New Brunswick."
+    },
+    {
+      "id": "new-brunswick-dorchester-penitentiary",
+      "name": "Dorchester Penitentiary",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 45.9114,
+      "lng": -64.5105,
+      "condition": "Canadian federal corrections facility located in the village of Dorchester, New Brunswick in Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dorchester_Penitentiary",
+      "notability": 34,
+      "themes": [],
+      "location": "New Brunswick, Atlantic Canada",
+      "summary": "Dorchester Penitentiary — Canadian federal corrections facility located in the village of Dorchester, New Brunswick in Canada."
+    },
+    {
+      "id": "new-brunswick-mactaquac-dam",
+      "name": "Mactaquac Dam",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 45.9542,
+      "lng": -66.8683,
+      "condition": "Dam in New Brunswick, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mactaquac_Dam",
+      "notability": 33,
+      "themes": [],
+      "location": "New Brunswick, Atlantic Canada",
+      "summary": "Mactaquac Dam — Dam in New Brunswick, Canada."
+    },
+    {
+      "id": "new-brunswick-new-brunswick-legislative-building",
+      "name": "New Brunswick Legislative Building",
+      "built": 1882,
+      "yearDisplay": "1882",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 45.9593,
+      "lng": -66.6361,
+      "condition": "Building in Fredericton, New Brunswick, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Brunswick_Legislative_Building",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "New Brunswick, Atlantic Canada",
+      "summary": "New Brunswick Legislative Building — Building in Fredericton, New Brunswick, Canada."
+    },
+    {
+      "id": "new-brunswick-the-algonquin-resort",
+      "name": "The Algonquin Resort",
+      "built": 1889,
+      "yearDisplay": "1889",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 45.080278,
+      "lng": -67.054722,
+      "condition": "Historic hotel in St. Andrews, New Brunswick, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Algonquin_Resort",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "New Brunswick, Atlantic Canada",
+      "summary": "The Algonquin Resort — Historic hotel in St. Andrews, New Brunswick, Canada."
+    },
+    {
+      "id": "new-brunswick-hartland-bridge",
+      "name": "Hartland Bridge",
+      "built": 1901,
+      "yearDisplay": "1901",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 46.29673,
+      "lng": -67.53016,
+      "condition": "Bridge in Hartland, New Brunswick, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hartland_Covered_Bridge",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Hartland Covered Bridge",
+      "location": "New Brunswick, Atlantic Canada",
+      "summary": "Hartland Bridge — Bridge in Hartland, New Brunswick, Canada."
+    },
+    {
+      "id": "new-brunswick-st-michael-s-basilica",
+      "name": "St. Michael's Basilica",
+      "built": 1922,
+      "yearDisplay": "1922",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 47.0261,
+      "lng": -65.4656,
+      "condition": "Church in New Brunswick, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Michael's_Basilica_(Miramichi,_New_Brunswick)",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "New Brunswick, Atlantic Canada",
+      "summary": "St. Michael's Basilica — Church in New Brunswick, Canada."
+    },
+    {
+      "id": "new-brunswick-fundy-national-park",
+      "name": "Fundy National Park",
+      "built": 1948,
+      "yearDisplay": "1948",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.595278,
+      "lng": -64.953889,
+      "condition": "Located on the Bay of Fundy, near the village of Alma, New Brunswick in Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fundy_National_Park",
+      "notability": 48,
+      "themes": [
+        "nature"
+      ],
+      "location": "New Brunswick, Atlantic Canada",
+      "summary": "Fundy National Park — Located on the Bay of Fundy, near the village of Alma, New Brunswick in Canada."
+    },
+    {
+      "id": "new-brunswick-mount-carleton",
+      "name": "Mount Carleton",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 47.3833,
+      "lng": -66.8833,
+      "condition": "Mountain in New Brunswick, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Carleton",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "New Brunswick, Atlantic Canada",
+      "summary": "Mount Carleton — Mountain in New Brunswick, Canada."
+    },
+    {
+      "id": "new-brunswick-reversing-falls",
+      "name": "Reversing Falls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.260278,
+      "lng": -66.09,
+      "condition": "Series of rapids on the Saint John River located in central eastern Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Reversing_Falls",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "New Brunswick, Atlantic Canada",
+      "summary": "Reversing Falls — Series of rapids on the Saint John River located in central eastern Canada."
+    },
+    {
+      "id": "new-brunswick-roosevelt-campobello-international-park",
+      "name": "Roosevelt Campobello International Park",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.875833,
+      "lng": -66.959167,
+      "condition": "Protected area on Campobello Island, New Brunswick, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roosevelt_Campobello_International_Park",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "New Brunswick, Atlantic Canada",
+      "summary": "Roosevelt Campobello International Park — Protected area on Campobello Island, New Brunswick, Canada."
+    },
+    {
+      "id": "new-brunswick-beaverbrook-art-gallery",
+      "name": "Beaverbrook Art Gallery",
+      "built": 1959,
+      "yearDisplay": "1959",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 45.9598,
+      "lng": -66.6356,
+      "condition": "Museum in New Brunswick, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beaverbrook_Art_Gallery",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "New Brunswick, Atlantic Canada",
+      "summary": "Beaverbrook Art Gallery — Museum in New Brunswick, Canada."
+    },
+    {
+      "id": "new-brunswick-kouchibouguac-national-park",
+      "name": "Kouchibouguac National Park",
+      "built": 1969,
+      "yearDisplay": "1969",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 46.8497,
+      "lng": -64.9669,
+      "condition": "National park in New Brunswick, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kouchibouguac_National_Park",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "New Brunswick, Atlantic Canada",
+      "summary": "Kouchibouguac National Park — National park in New Brunswick, Canada."
+    },
+    {
+      "id": "new-brunswick-moncton-coliseum",
+      "name": "Moncton Coliseum",
+      "built": 1973,
+      "yearDisplay": "1973",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 46.096243,
+      "lng": -64.828905,
+      "condition": "Architectural structure in New Brunswick, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Moncton_Coliseum",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "New Brunswick, Atlantic Canada",
+      "summary": "Moncton Coliseum — Architectural structure in New Brunswick, Canada."
+    },
+    {
+      "id": "new-brunswick-td-station",
+      "name": "TD Station",
+      "built": 1993,
+      "yearDisplay": "1993",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 45.276111,
+      "lng": -66.064167,
+      "condition": "Sports complex in Saint-John (New Brunswick, Canada)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/TD_Station",
+      "notability": 32,
+      "themes": [],
+      "location": "New Brunswick, Atlantic Canada",
+      "summary": "TD Station — Sports complex in Saint-John (New Brunswick, Canada)."
+    },
+    {
+      "id": "new-brunswick-confederation-bridge",
+      "name": "Confederation Bridge",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 46.199695,
+      "lng": -63.765703,
+      "location": "New Brunswick, Atlantic Canada",
+      "condition": "Fixed link connecting Canadian province of Prince Edward Island with the mainland, at New Brunswick",
+      "summary": "Confederation Bridge — Fixed link connecting Canadian province of Prince Edward Island with the mainland, at New Brunswick.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Confederation_Bridge",
+      "notability": 70
+    },
+    {
+      "id": "new-brunswick-moncton-stadium",
+      "name": "Moncton Stadium",
+      "built": 2010,
+      "yearDisplay": "2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 46.1083,
+      "lng": -64.7833,
+      "condition": "University track and field stadium in Moncton, New Brunswick, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Croix-Bleue_Medavie_Stadium",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Croix-Bleue Medavie Stadium",
+      "location": "New Brunswick, Atlantic Canada",
+      "summary": "Moncton Stadium — University track and field stadium in Moncton, New Brunswick, Canada."
+    },
+    {
+      "id": "new-brunswick-avenir-centre",
+      "name": "Avenir Centre",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 46.085501,
+      "lng": -64.784923,
+      "condition": "Indoor multi sports arena in Moncton, New Brunswick, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Avenir_Centre",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "New Brunswick, Atlantic Canada",
+      "summary": "Avenir Centre — Indoor multi sports arena in Moncton, New Brunswick, Canada."
+    }
+  ]
+}

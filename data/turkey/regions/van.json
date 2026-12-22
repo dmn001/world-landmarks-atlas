@@ -1,0 +1,303 @@
+{
+  "slug": "van",
+  "name": "Van",
+  "nation": "Eastern Anatolia",
+  "tagline": "Eastern Anatolia · 14 Notable Landmarks",
+  "bbox": [
+    42.678,
+    37.7273,
+    44.4592,
+    39.4099
+  ],
+  "camera": {
+    "center": [
+      43.5686,
+      38.5686
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "van-varagavank",
+      "name": "Varagavank",
+      "built": 653,
+      "yearDisplay": "653",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 38.449636,
+      "lng": 43.460825,
+      "condition": "Monastery in Bakraçlı, İpekyolu, Van, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Varagavank",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Van, Eastern Anatolia",
+      "summary": "Varagavank — Monastery in Bakraçlı, İpekyolu, Van, Turkey."
+    },
+    {
+      "id": "van-narekavank",
+      "name": "Narekavank",
+      "built": 901,
+      "yearDisplay": "901",
+      "ruinedYear": 1915,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 38.296799,
+      "lng": 42.928189,
+      "condition": "Former monastery in Gevaş, Van, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Narekavank",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Van, Eastern Anatolia",
+      "summary": "Narekavank — Former monastery in Gevaş, Van, Turkey."
+    },
+    {
+      "id": "van-armenian-cathedral-of-the-holy-cross",
+      "name": "Armenian Cathedral of the Holy Cross",
+      "built": 915,
+      "yearDisplay": "915",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 38.341667,
+      "lng": 43.035278,
+      "condition": "Armenian Cathedral on Akdamar Island in Van, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_the_Holy_Cross,_Aghtamar",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Cathedral of the Holy Cross, Aghtamar",
+      "location": "Van, Eastern Anatolia",
+      "summary": "Armenian Cathedral of the Holy Cross — Armenian Cathedral on Akdamar Island in Van, Turkey."
+    },
+    {
+      "id": "van-saint-bartholomew-monastery",
+      "name": "Saint Bartholomew Monastery",
+      "built": 1201,
+      "yearDisplay": "1201",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 38.145036,
+      "lng": 44.210071,
+      "condition": "Medieval Armenian monestery in present-day Başkale, Van, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Bartholomew_Monastery",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Van, Eastern Anatolia",
+      "summary": "Saint Bartholomew Monastery — Medieval Armenian monestery in present-day Başkale, Van, Turkey."
+    },
+    {
+      "id": "van-ktuts-monastery",
+      "name": "Ktuts monastery",
+      "built": 1401,
+      "yearDisplay": "1401",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 38.609622,
+      "lng": 43.084985,
+      "condition": "Former Armenian monastery on an island in Lake Van, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ktuts_Monastery",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Van, Eastern Anatolia",
+      "summary": "Ktuts monastery — Former Armenian monastery on an island in Lake Van, Turkey."
+    },
+    {
+      "id": "van-ho-ap-castle",
+      "name": "Hoşap Castle",
+      "built": 1643,
+      "yearDisplay": "1643",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "renaissance",
+      "lat": 38.316944,
+      "lng": 43.801667,
+      "condition": "Fortification in Gürpınar, Van, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hoşap_Castle",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Van, Eastern Anatolia",
+      "summary": "Hoşap Castle — Fortification in Gürpınar, Van, Turkey."
+    },
+    {
+      "id": "van-fortress-of-ayanis",
+      "name": "Fortress of Ayanis",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.70827,
+      "lng": 43.21118,
+      "condition": "Urartian fortress from the 7th century, currently in the Van district of Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ayanis",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Van, Eastern Anatolia",
+      "summary": "Fortress of Ayanis — Urartian fortress from the 7th century, currently in the Van district of Turkey."
+    },
+    {
+      "id": "van-shamiram-canal",
+      "name": "Shamiram canal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 38.5103,
+      "lng": 43.3661,
+      "condition": "Ancient canal in modern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Menua_Canal",
+      "notability": 33,
+      "themes": [],
+      "aliases": "Menua Canal",
+      "location": "Van, Eastern Anatolia",
+      "summary": "Shamiram canal — Ancient canal in modern Turkey."
+    },
+    {
+      "id": "van-tushpa",
+      "name": "Tushpa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.5,
+      "lng": 43.3425,
+      "condition": "Ruined capital city of Urartu in Van, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tushpa",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Van, Eastern Anatolia",
+      "summary": "Tushpa — Ruined capital city of Urartu in Van, Turkey."
+    },
+    {
+      "id": "van-van-fortress",
+      "name": "Van Fortress",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.5025,
+      "lng": 43.34,
+      "condition": "Massive stone fortification in Van, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Van_Fortress",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Van, Eastern Anatolia",
+      "summary": "Van Fortress — Massive stone fortification in Van, Turkey."
+    },
+    {
+      "id": "van-avu-tepe",
+      "name": "Çavuştepe",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.352972,
+      "lng": 43.461111,
+      "condition": "Fortification in Van, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Çavuştepe",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Van, Eastern Anatolia",
+      "summary": "Çavuştepe — Fortification in Van, Turkey."
+    },
+    {
+      "id": "van-van-museum",
+      "name": "Van Museum",
+      "built": 1945,
+      "yearDisplay": "1945",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 38.504722,
+      "lng": 43.341111,
+      "condition": "Museum in İpekyolu District, Van, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Van_Museum",
+      "notability": 30,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Van, Eastern Anatolia",
+      "summary": "Van Museum — Museum in İpekyolu District, Van, Turkey."
+    },
+    {
+      "id": "van-lake-er-ek",
+      "name": "Lake Erçek",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.6717,
+      "lng": 43.5783,
+      "condition": "Lake in Van, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Erçek",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Van, Eastern Anatolia",
+      "summary": "Lake Erçek — Lake in Van, Turkey."
+    },
+    {
+      "id": "van-mount-artos",
+      "name": "Mount Artos",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.24631,
+      "lng": 43.10657,
+      "condition": "Mountain in Van province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Artos",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Van, Eastern Anatolia",
+      "summary": "Mount Artos — Mountain in Van province, Turkey."
+    }
+  ]
+}

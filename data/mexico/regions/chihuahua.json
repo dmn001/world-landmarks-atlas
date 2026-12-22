@@ -1,0 +1,300 @@
+{
+  "slug": "chihuahua",
+  "name": "Chihuahua",
+  "nation": "Northern Mexico",
+  "tagline": "Northern Mexico · 14 Notable Landmarks",
+  "bbox": [
+    -109.1536,
+    25.6203,
+    -103.31,
+    31.7778
+  ],
+  "camera": {
+    "center": [
+      -106.2318,
+      28.699
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "chihuahua-cathedral-of-chihuahua",
+      "name": "Cathedral of Chihuahua",
+      "built": 1826,
+      "yearDisplay": "1826",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 28.6358,
+      "lng": -106.0773,
+      "condition": "Main ecclesiastical building of the Catholic Church in Chihuahua City, Chihuahua, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_Chihuahua",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Chihuahua, Northern Mexico",
+      "summary": "Cathedral of Chihuahua — Main ecclesiastical building of the Catholic Church in Chihuahua City, Chihuahua, Mexico."
+    },
+    {
+      "id": "chihuahua-bridge-of-the-americas",
+      "name": "Bridge of the Americas",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 31.7647,
+      "lng": -106.451,
+      "condition": "Bridge connecting the Mexican state of Chihuahua with the U.S. state of Texas in Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bridge_of_the_Americas_(El_Paso–Ciudad_Juárez)",
+      "notability": 36,
+      "themes": [],
+      "location": "Chihuahua, Northern Mexico",
+      "summary": "Bridge of the Americas — Bridge connecting the Mexican state of Chihuahua with the U.S. state of Texas in Mexico."
+    },
+    {
+      "id": "chihuahua-casas-grandes",
+      "name": "Casas Grandes",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 30.37583,
+      "lng": -107.95556,
+      "location": "Chihuahua, Northern Mexico",
+      "condition": "UNESCO World Heritage Site · Prehistoric archaeological site in the northern Mexican state of Chihuahua",
+      "summary": "Casas Grandes — UNESCO World Heritage Site · Prehistoric archaeological site in the northern Mexican state of Chihuahua.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Casas_Grandes",
+      "notability": 85
+    },
+    {
+      "id": "chihuahua-hotel-paso-del-norte",
+      "name": "Hotel Paso del Norte",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 31.757778,
+      "lng": -106.489167,
+      "condition": "Building in El Paso, El Paso County, Texas, Chihuahua, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hotel_Paso_del_Norte",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Chihuahua, Northern Mexico",
+      "summary": "Hotel Paso del Norte — Building in El Paso, El Paso County, Texas, Chihuahua, Mexico."
+    },
+    {
+      "id": "chihuahua-monument-to-the-mexican-people",
+      "name": "Monument to the Mexican People",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 31.757,
+      "lng": -106.4407,
+      "condition": "Monument in Ciudad Juárez, Chihuahua, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_X_(sculpture)",
+      "notability": 31,
+      "themes": [],
+      "aliases": "La X (sculpture)",
+      "location": "Chihuahua, Northern Mexico",
+      "summary": "Monument to the Mexican People — Monument in Ciudad Juárez, Chihuahua, Mexico."
+    },
+    {
+      "id": "chihuahua-naica-mine",
+      "name": "Naica Mine",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 27.845278,
+      "lng": -105.506667,
+      "condition": "Mine in Chihuahua, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Naica_Mine",
+      "notability": 47,
+      "themes": [],
+      "location": "Chihuahua, Northern Mexico",
+      "summary": "Naica Mine — Mine in Chihuahua, Mexico."
+    },
+    {
+      "id": "chihuahua-plaza-hotel",
+      "name": "Plaza Hotel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 31.758611,
+      "lng": -106.488333,
+      "condition": "Building in El Paso, El Paso County, Texas, Chihuahua, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Plaza_Hotel_(El_Paso,_Texas)",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Chihuahua, Northern Mexico",
+      "summary": "Plaza Hotel — Building in El Paso, El Paso County, Texas, Chihuahua, Mexico."
+    },
+    {
+      "id": "chihuahua-basaseachic-falls",
+      "name": "Basaseachic Falls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 28.174167,
+      "lng": -108.212778,
+      "condition": "Waterfall in Chihuahua, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basaseachic_Falls",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Chihuahua, Northern Mexico",
+      "summary": "Basaseachic Falls — Waterfall in Chihuahua, Mexico."
+    },
+    {
+      "id": "chihuahua-cave-of-the-crystals",
+      "name": "Cave of the Crystals",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 27.850833,
+      "lng": -105.496389,
+      "location": "Chihuahua, Northern Mexico",
+      "condition": "Cave in Chihuahua, Mexico",
+      "summary": "Cave of the Crystals — Cave in Chihuahua, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cave_of_the_Crystals",
+      "notability": 71
+    },
+    {
+      "id": "chihuahua-cerro-mohinora",
+      "name": "Cerro Mohinora",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 25.956111,
+      "lng": -107.047778,
+      "condition": "Extinct volcano in the Mexican state of Chihuahua in Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cerro_Mohinora",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Chihuahua, Northern Mexico",
+      "summary": "Cerro Mohinora — Extinct volcano in the Mexican state of Chihuahua in Mexico."
+    },
+    {
+      "id": "chihuahua-cueva-de-la-olla",
+      "name": "Cueva de la Olla",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 30.162578,
+      "lng": -108.321403,
+      "condition": "Archaeological site in Chihuahua, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cueva_de_la_Olla_(archaeological_site)",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Chihuahua, Northern Mexico",
+      "summary": "Cueva de la Olla — Archaeological site in Chihuahua, Mexico."
+    },
+    {
+      "id": "chihuahua-samalayuca-dune-fields",
+      "name": "Samalayuca Dune Fields",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 31.14,
+      "lng": -106.9,
+      "condition": "Sand dune field in Chihuahua, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Samalayuca_Dune_Fields",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Chihuahua, Northern Mexico",
+      "summary": "Samalayuca Dune Fields — Sand dune field in Chihuahua, Mexico."
+    },
+    {
+      "id": "chihuahua-estadio-ol-mpico-benito-ju-rez",
+      "name": "Estadio Olímpico Benito Juárez",
+      "built": 1981,
+      "yearDisplay": "1981",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 31.75305,
+      "lng": -106.467814,
+      "condition": "Stadium in Chihuahua, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Olímpico_Benito_Juárez",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Chihuahua, Northern Mexico",
+      "summary": "Estadio Olímpico Benito Juárez — Stadium in Chihuahua, Mexico."
+    },
+    {
+      "id": "chihuahua-new-el-paso-ballpark",
+      "name": "New El Paso Ballpark",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 31.759,
+      "lng": -106.493,
+      "condition": "Baseball park in El Paso, Texas, USA, Chihuahua",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Southwest_University_Park",
+      "notability": 33,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Southwest University Park",
+      "location": "Chihuahua, Northern Mexico",
+      "summary": "New El Paso Ballpark — Baseball park in El Paso, Texas, USA, Chihuahua."
+    }
+  ]
+}

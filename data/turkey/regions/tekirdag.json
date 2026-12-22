@@ -1,0 +1,61 @@
+{
+  "slug": "tekirdag",
+  "name": "Tekirdağ",
+  "nation": "Marmara",
+  "tagline": "Marmara · 2 Notable Landmarks",
+  "bbox": [
+    26.7163,
+    40.561,
+    28.193,
+    41.4922
+  ],
+  "camera": {
+    "center": [
+      27.4547,
+      41.0266
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "tekirdag-perinthus",
+      "name": "Perinthus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.97089,
+      "lng": 27.95454,
+      "condition": "Ancient city of Thrace in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Perinthus",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tekirdağ, Marmara",
+      "summary": "Perinthus — Ancient city of Thrace in modern-day Turkey."
+    },
+    {
+      "id": "tekirdag-marmara-prison",
+      "name": "Marmara Prison",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 41.089167,
+      "lng": 28.153333,
+      "condition": "Prison in İstanbul, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Marmara_Prison",
+      "notability": 36,
+      "themes": [],
+      "location": "Tekirdağ, Marmara",
+      "summary": "Marmara Prison — Prison in İstanbul, Turkey."
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "slug": "parana",
+  "name": "Paraná",
+  "nation": "South Brazil",
+  "tagline": "South Brazil · 14 Notable Landmarks",
+  "bbox": [
+    -54.6125,
+    -26.7048,
+    -48.0325,
+    -22.5217
+  ],
+  "camera": {
+    "center": [
+      -51.3225,
+      -24.6133
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "parana-aut-dromo-internacional-zilmar-beux-cascavel-pr",
+      "name": "Autódromo Internacional Zilmar Beux - Cascavel/PR",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -24.981139,
+      "lng": -53.381917,
+      "condition": "Automobile racing complex in Paraná, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Autódromo_Internacional_de_Cascavel",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Autódromo Internacional de Cascavel",
+      "location": "Paraná, South Brazil",
+      "summary": "Autódromo Internacional Zilmar Beux - Cascavel/PR — Automobile racing complex in Paraná, Brazil."
+    },
+    {
+      "id": "parana-aut-dromo-internacional-de-curitiba",
+      "name": "Autódromo Internacional de Curitiba",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -25.444722,
+      "lng": -49.196944,
+      "condition": "Former racing circuit in Paraná, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Autódromo_Internacional_de_Curitiba",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Paraná, South Brazil",
+      "summary": "Autódromo Internacional de Curitiba — Former racing circuit in Paraná, Brazil."
+    },
+    {
+      "id": "parana-botanical-garden-of-curitiba",
+      "name": "Botanical Garden of Curitiba",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -25.442778,
+      "lng": -49.239444,
+      "condition": "Botanical garden in Paraná, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Botanical_Garden_of_Curitiba",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Paraná, South Brazil",
+      "summary": "Botanical Garden of Curitiba — Botanical garden in Paraná, Brazil."
+    },
+    {
+      "id": "parana-est-dio-couto-pereira",
+      "name": "Estádio Couto Pereira",
+      "built": 1932,
+      "yearDisplay": "1932",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": -25.421111,
+      "lng": -49.2595,
+      "location": "Paraná, South Brazil",
+      "condition": "Football stadium in Paraná",
+      "summary": "Estádio Couto Pereira — Football stadium in Paraná.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estádio_Couto_Pereira",
+      "notability": 83
+    },
+    {
+      "id": "parana-igua-u-national-park",
+      "name": "Iguaçu National Park",
+      "built": 1939,
+      "yearDisplay": "1939",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "industrial",
+      "lat": -25.5,
+      "lng": -53.95,
+      "location": "Paraná, South Brazil",
+      "condition": "UNESCO World Heritage Site · National park in Paraná, Brazil",
+      "summary": "Iguaçu National Park — UNESCO World Heritage Site · National park in Paraná, Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Iguaçu_National_Park",
+      "notability": 98
+    },
+    {
+      "id": "parana-est-dio-vila-capanema",
+      "name": "Estádio Vila Capanema",
+      "built": 1947,
+      "yearDisplay": "1947",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -25.439444,
+      "lng": -49.255833,
+      "condition": "Football stadium in Paraná, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estádio_Vila_Capanema",
+      "notability": 41,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Paraná, South Brazil",
+      "summary": "Estádio Vila Capanema — Football stadium in Paraná, Brazil."
+    },
+    {
+      "id": "parana-pico-paran",
+      "name": "Pico Paraná",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -25.252724,
+      "lng": -48.808755,
+      "condition": "Mountain in Paraná, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pico_Paraná",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Paraná, South Brazil",
+      "summary": "Pico Paraná — Mountain in Paraná, Brazil."
+    },
+    {
+      "id": "parana-cathedral-of-maring",
+      "name": "Cathedral of Maringá",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": -23.426286,
+      "lng": -51.938208,
+      "condition": "Cathedral in Paraná, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_Maringá",
+      "notability": 46,
+      "themes": [],
+      "location": "Paraná, South Brazil",
+      "summary": "Cathedral of Maringá — Cathedral in Paraná, Brazil."
+    },
+    {
+      "id": "parana-est-dio-do-caf",
+      "name": "Estádio do Café",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -23.282222,
+      "lng": -51.165,
+      "condition": "Football stadium in Paraná, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estádio_do_Café",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Paraná, South Brazil",
+      "summary": "Estádio do Café — Football stadium in Paraná, Brazil."
+    },
+    {
+      "id": "parana-omar-ibn-al-khatab-mosque",
+      "name": "Omar Ibn Al-Khatab Mosque",
+      "built": 1983,
+      "yearDisplay": "1983",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": -25.520556,
+      "lng": -54.578611,
+      "condition": "Mosque in Paraná, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mesquita_Omar_Ibn_Al-Khatab",
+      "notability": 33,
+      "themes": [],
+      "aliases": "Mesquita Omar Ibn Al-Khatab",
+      "location": "Paraná, South Brazil",
+      "summary": "Omar Ibn Al-Khatab Mosque — Mosque in Paraná, Brazil."
+    },
+    {
+      "id": "parana-superagui-national-park",
+      "name": "Superagui National Park",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -25.3333,
+      "lng": -48.1667,
+      "condition": "National park in Paraná, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Superagüi_National_Park",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Paraná, South Brazil",
+      "summary": "Superagui National Park — National park in Paraná, Brazil."
+    },
+    {
+      "id": "parana-ilha-grande-national-park",
+      "name": "Ilha Grande National Park",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -23.733333,
+      "lng": -54.0,
+      "condition": "National park of Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ilha_Grande_National_Park",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Paraná, South Brazil",
+      "summary": "Ilha Grande National Park — National park of Brazil."
+    },
+    {
+      "id": "parana-arena-da-baixada",
+      "name": "Arena da Baixada",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -25.448333,
+      "lng": -49.276944,
+      "location": "Paraná, South Brazil",
+      "condition": "Football stadium in Curitiba, Paraná",
+      "summary": "Arena da Baixada — Football stadium in Curitiba, Paraná.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_da_Baixada",
+      "notability": 77
+    },
+    {
+      "id": "parana-oscar-niemeyer-museum",
+      "name": "Oscar Niemeyer Museum",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -25.409722,
+      "lng": -49.267222,
+      "condition": "Art museum in Curitiba, Paraná, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oscar_Niemeyer_Museum",
+      "notability": 42,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Paraná, South Brazil",
+      "summary": "Oscar Niemeyer Museum — Art museum in Curitiba, Paraná, Brazil."
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "slug": "qazvin",
+  "name": "Qazvin",
+  "nation": "Northern Iran",
+  "tagline": "Northern Iran · 10 Notable Landmarks",
+  "bbox": [
+    48.5983,
+    35.4376,
+    50.801,
+    36.8131
+  ],
+  "camera": {
+    "center": [
+      49.6997,
+      36.1253
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "qazvin-al-nabi-mosque",
+      "name": "Al-Nabi Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.268333,
+      "lng": 49.998889,
+      "condition": "Mosque in Qazvin, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Nabi_Mosque,_Qazvin",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Al-Nabi Mosque, Qazvin",
+      "location": "Qazvin, Northern Iran",
+      "summary": "Al-Nabi Mosque — Mosque in Qazvin, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "qazvin-alamut-castle",
+      "name": "Alamut Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": 1256,
+      "status": "ruined",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 36.444722,
+      "lng": 50.586111,
+      "location": "Qazvin, Northern Iran",
+      "condition": "Castle in Qazvin County, Iranian national heritage site and World heritage site",
+      "summary": "Alamut Castle — Castle in Qazvin County, Iranian national heritage site and World heritage site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alamut_Castle",
+      "notability": 94
+    },
+    {
+      "id": "qazvin-cantor-church",
+      "name": "Cantor Church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.269444,
+      "lng": 50.010139,
+      "condition": "Church in Qazvin, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Russian_Church,_Qazvin",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Russian Church, Qazvin",
+      "location": "Qazvin, Northern Iran",
+      "summary": "Cantor Church — Church in Qazvin, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "qazvin-chehel-sotun-q5954904",
+      "name": "Chehel Sotun",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.268611,
+      "lng": 50.004028,
+      "condition": "Pavilion in Qazvin, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chehel_Sotun,_Qazvin",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Chehel Sotun, Qazvin",
+      "location": "Qazvin, Northern Iran",
+      "summary": "Chehel Sotun — Pavilion in Qazvin, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "qazvin-heydariyeh-mosque",
+      "name": "Heydariyeh Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.265167,
+      "lng": 50.005722,
+      "condition": "Mosque in Qazvin, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Heidarieh_Mosque,_Qazvin",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Heidarieh Mosque, Qazvin",
+      "location": "Qazvin, Northern Iran",
+      "summary": "Heydariyeh Mosque — Mosque in Qazvin, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "qazvin-imamzadeh-husayn",
+      "name": "Imamzadeh Husayn",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.257167,
+      "lng": 50.000639,
+      "condition": "Imamzadeh in Qazvin, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Imamzadeh_Hossein,_Qazvin",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Imamzadeh Hossein, Qazvin",
+      "location": "Qazvin, Northern Iran",
+      "summary": "Imamzadeh Husayn — Imamzadeh in Qazvin, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "qazvin-jameh-mosque-of-qazvin",
+      "name": "Jameh Mosque of Qazvin",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.260833,
+      "lng": 50.001667,
+      "condition": "Mosque in Qazvin, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jameh_Mosque_of_Qazvin",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Qazvin, Northern Iran",
+      "summary": "Jameh Mosque of Qazvin — Mosque in Qazvin, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "qazvin-kharaqan-towers",
+      "name": "Kharaqan Towers",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 35.840056,
+      "lng": 49.009028,
+      "condition": "Twin towers in Avaj County, Qazvin, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kharraqan_Towers",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Kharraqan Towers",
+      "location": "Qazvin, Northern Iran",
+      "summary": "Kharaqan Towers — Twin towers in Avaj County, Qazvin, Iran."
+    },
+    {
+      "id": "qazvin-lambsar-castle",
+      "name": "Lambsar Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 36.5475,
+      "lng": 50.227222,
+      "condition": "Castle in Qazvin County, Iranian national heritage site and World heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lambsar_Castle",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Qazvin, Northern Iran",
+      "summary": "Lambsar Castle — Castle in Qazvin County, Iranian national heritage site and World heritage site in Iran."
+    },
+    {
+      "id": "qazvin-ovan-lake",
+      "name": "Ovan Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.483056,
+      "lng": 50.444167,
+      "condition": "Lake in Qazvin County, Iranian national natural heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ovan_Lake",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Qazvin, Northern Iran",
+      "summary": "Ovan Lake — Lake in Qazvin County, Iranian national natural heritage site in Iran."
+    }
+  ]
+}

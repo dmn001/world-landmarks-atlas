@@ -1,0 +1,167 @@
+{
+  "slug": "anhui",
+  "name": "Anhui",
+  "nation": "East China",
+  "tagline": "East China · 7 Notable Landmarks",
+  "bbox": [
+    114.8759,
+    29.4079,
+    119.6298,
+    34.6428
+  ],
+  "camera": {
+    "center": [
+      117.2528,
+      32.0254
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "anhui-xidi",
+      "name": "Xidi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 29.904444,
+      "lng": 117.9875,
+      "condition": "Village in Anhui province, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xidi",
+      "notability": 67,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Anhui, East China",
+      "summary": "Xidi — Village in Anhui province, China."
+    },
+    {
+      "id": "anhui-chao-lake",
+      "name": "Chao Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 31.5282,
+      "lng": 117.522739,
+      "condition": "Lake in Anhui, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chao_Lake",
+      "notability": 49,
+      "themes": [
+        "nature"
+      ],
+      "location": "Anhui, East China",
+      "summary": "Chao Lake — Lake in Anhui, China."
+    },
+    {
+      "id": "anhui-hongcun",
+      "name": "Hongcun",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 30.003611,
+      "lng": 117.981667,
+      "location": "Anhui, East China",
+      "condition": "Village in Yi County, Huangshan, Anhui, China",
+      "summary": "Hongcun — Village in Yi County, Huangshan, Anhui, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hongcun",
+      "notability": 73
+    },
+    {
+      "id": "anhui-huangshan",
+      "name": "Huangshan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 30.125,
+      "lng": 118.166667,
+      "location": "Anhui, East China",
+      "condition": "UNESCO World Heritage Site · Mountain range in southern Anhui province in eastern China",
+      "summary": "Huangshan — UNESCO World Heritage Site · Mountain range in southern Anhui province in eastern China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Huangshan",
+      "notability": 130
+    },
+    {
+      "id": "anhui-mount-jiuhua",
+      "name": "Mount Jiuhua",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 30.482222,
+      "lng": 117.804444,
+      "condition": "Mountain in Anhui, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Jiuhua",
+      "notability": 61,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "location": "Anhui, East China",
+      "summary": "Mount Jiuhua — Mountain in Anhui, China."
+    },
+    {
+      "id": "anhui-mount-qiyun",
+      "name": "Mount Qiyun",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 29.8083,
+      "lng": 118.033,
+      "condition": "Mountain in Anhui, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Qiyun",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Anhui, East China",
+      "summary": "Mount Qiyun — Mountain in Anhui, China."
+    },
+    {
+      "id": "anhui-mount-tianzhu",
+      "name": "Mount Tianzhu",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 30.74525,
+      "lng": 116.45014,
+      "condition": "Mountain In Qianshan, Anqing, Anhui in China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Tianzhu",
+      "notability": 43,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "location": "Anhui, East China",
+      "summary": "Mount Tianzhu — Mountain In Qianshan, Anqing, Anhui in China."
+    }
+  ]
+}

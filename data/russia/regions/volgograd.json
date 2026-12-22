@@ -1,0 +1,241 @@
+{
+  "slug": "volgograd",
+  "name": "Volgograd",
+  "nation": "Southern Russia",
+  "tagline": "Southern Russia · 11 Notable Landmarks",
+  "bbox": [
+    41.1658,
+    47.4447,
+    47.4345,
+    51.2404
+  ],
+  "camera": {
+    "center": [
+      44.3002,
+      49.3426
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "volgograd-gerhardt-mill",
+      "name": "Gerhardt Mill",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 48.715565,
+      "lng": 44.532974,
+      "condition": "Historic building in Volgograd, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gerhardt's_Mill",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Gerhardt's Mill",
+      "location": "Volgograd, Southern Russia",
+      "summary": "Gerhardt Mill — Historic building in Volgograd, Russia."
+    },
+    {
+      "id": "volgograd-volga-don-canal",
+      "name": "Volga–Don Canal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 48.6665,
+      "lng": 43.7876,
+      "location": "Volgograd, Southern Russia",
+      "condition": "Canal in Volgograd and Rostov Oblasts, Russia",
+      "summary": "Volga–Don Canal — Canal in Volgograd and Rostov Oblasts, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Volga–Don_Canal",
+      "notability": 87
+    },
+    {
+      "id": "volgograd-volgograd-arena",
+      "name": "Volgograd Arena",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 48.7346,
+      "lng": 44.5481,
+      "location": "Volgograd, Southern Russia",
+      "condition": "Stadium in Volgograd, Russia",
+      "summary": "Volgograd Arena — Stadium in Volgograd, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Volgograd_Arena",
+      "notability": 82
+    },
+    {
+      "id": "volgograd-volgograd-railway-station",
+      "name": "Volgograd railway station",
+      "built": 1862,
+      "yearDisplay": "1862",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 48.7125,
+      "lng": 44.513611,
+      "condition": "Russian railway station in Volgograd, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Volgograd_railway_station",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Volgograd, Southern Russia",
+      "summary": "Volgograd railway station — Russian railway station in Volgograd, Russia."
+    },
+    {
+      "id": "volgograd-lake-elton",
+      "name": "Lake Elton",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.133333,
+      "lng": 46.7,
+      "condition": "Russian salt lake and the largest in Europe, Volgograd, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Elton",
+      "notability": 66,
+      "themes": [
+        "nature"
+      ],
+      "location": "Volgograd, Southern Russia",
+      "summary": "Lake Elton — Russian salt lake and the largest in Europe, Volgograd, Russia."
+    },
+    {
+      "id": "volgograd-tsimlyansk-reservoir",
+      "name": "Tsimlyansk Reservoir",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 47.833333,
+      "lng": 42.833333,
+      "condition": "Reservoir in Volgograd and Rostov Oblasts, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tsimlyansk_Reservoir",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "location": "Volgograd, Southern Russia",
+      "summary": "Tsimlyansk Reservoir — Reservoir in Volgograd and Rostov Oblasts, Russia."
+    },
+    {
+      "id": "volgograd-volgograd-reservoir",
+      "name": "Volgograd Reservoir",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.372778,
+      "lng": 45.018056,
+      "condition": "Reservoir in Volgograd and Saratov Oblasts, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Volgograd_Reservoir",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Volgograd, Southern Russia",
+      "summary": "Volgograd Reservoir — Reservoir in Volgograd and Saratov Oblasts, Russia."
+    },
+    {
+      "id": "volgograd-the-motherland-calls",
+      "name": "The Motherland Calls",
+      "built": 1959,
+      "yearDisplay": "1959",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 48.742278,
+      "lng": 44.537083,
+      "location": "Volgograd, Southern Russia",
+      "condition": "Volgograd monumental sculpture for heroes of the Battle of Stalingrad",
+      "summary": "The Motherland Calls — Volgograd monumental sculpture for heroes of the Battle of Stalingrad.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Motherland_Calls",
+      "notability": 101
+    },
+    {
+      "id": "volgograd-volga-hydroelectric-station",
+      "name": "Volga Hydroelectric Station",
+      "built": 1961,
+      "yearDisplay": "1961",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 48.826111,
+      "lng": 44.671944,
+      "condition": "Dam in Volgograd, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Volga_Hydroelectric_Station",
+      "notability": 45,
+      "themes": [],
+      "location": "Volgograd, Southern Russia",
+      "summary": "Volga Hydroelectric Station — Dam in Volgograd, Russia."
+    },
+    {
+      "id": "volgograd-mamayev-kurgan",
+      "name": "Mamayev Kurgan",
+      "built": 1967,
+      "yearDisplay": "1967",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 48.741389,
+      "lng": 44.535278,
+      "location": "Volgograd, Southern Russia",
+      "condition": "Historical hill in Volgograd, Russia",
+      "summary": "Mamayev Kurgan — Historical hill in Volgograd, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mamayev_Kurgan",
+      "notability": 83
+    },
+    {
+      "id": "volgograd-volgograd-bridge",
+      "name": "Volgograd Bridge",
+      "built": 1994,
+      "yearDisplay": "1994",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 48.721272,
+      "lng": 44.551446,
+      "condition": "Bridge in Volgograd, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Volgograd_Bridge",
+      "notability": 33,
+      "themes": [],
+      "location": "Volgograd, Southern Russia",
+      "summary": "Volgograd Bridge — Bridge in Volgograd, Russia."
+    }
+  ]
+}

@@ -1,0 +1,1048 @@
+{
+  "slug": "campania",
+  "name": "Campania",
+  "nation": "Southern Italy",
+  "tagline": "Southern Italy · 50 Notable Landmarks",
+  "bbox": [
+    13.7437,
+    39.994,
+    15.7905,
+    41.4957
+  ],
+  "camera": {
+    "center": [
+      14.7671,
+      40.7448
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "campania-paestum",
+      "name": "Paestum",
+      "built": -600,
+      "yearDisplay": "600 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 40.42,
+      "lng": 15.005556,
+      "location": "Campania, Southern Italy",
+      "condition": "Ancient Greek city in present-day village Paestum, Campania, Italy",
+      "summary": "Paestum — Ancient Greek city in present-day village Paestum, Campania, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paestum",
+      "notability": 98
+    },
+    {
+      "id": "campania-pompeii",
+      "name": "Pompeii",
+      "built": -600,
+      "yearDisplay": "600 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 40.750556,
+      "lng": 14.489722,
+      "location": "Campania, Southern Italy",
+      "condition": "Ancient Roman city near modern Naples, Campania, Italy",
+      "summary": "Pompeii — Ancient Roman city near modern Naples, Campania, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pompeii",
+      "notability": 170
+    },
+    {
+      "id": "campania-velia",
+      "name": "Velia",
+      "built": -538,
+      "yearDisplay": "538 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 40.159444,
+      "lng": 15.154444,
+      "location": "Campania, Southern Italy",
+      "condition": "Ancient city of Magna Graecia in Campania",
+      "summary": "Velia — Ancient city of Magna Graecia in Campania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Velia",
+      "notability": 86
+    },
+    {
+      "id": "campania-house-of-the-faun",
+      "name": "House of the Faun",
+      "built": -200,
+      "yearDisplay": "200 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 40.75125,
+      "lng": 14.484583,
+      "condition": "Roman domus in Pompeii, perhaps the largest in the city at the time of its destruction in Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/House_of_the_Faun",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "House of the Faun — Roman domus in Pompeii, perhaps the largest in the city at the time of its destruction in Campania, Italy."
+    },
+    {
+      "id": "campania-villa-poppaea",
+      "name": "Villa Poppaea",
+      "built": -50,
+      "yearDisplay": "50 BC",
+      "ruinedYear": 79,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 40.757222,
+      "lng": 14.4525,
+      "condition": "Roman villa in Torre Annunziata, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Villa_Poppaea",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Villa Poppaea — Roman villa in Torre Annunziata, Campania, Italy."
+    },
+    {
+      "id": "campania-villa-jovis",
+      "name": "Villa Jovis",
+      "built": 27,
+      "yearDisplay": "27",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 40.55823,
+      "lng": 14.262628,
+      "condition": "Historical building in Capri, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Villa_Jovis",
+      "notability": 60,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Villa Jovis — Historical building in Capri, Campania, Italy."
+    },
+    {
+      "id": "campania-amalfi-cathedral",
+      "name": "Amalfi Cathedral",
+      "built": 801,
+      "yearDisplay": "801",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.634444,
+      "lng": 14.603056,
+      "condition": "Cathedral in Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amalfi_Cathedral",
+      "notability": 62,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Amalfi Cathedral — Cathedral in Campania, Italy."
+    },
+    {
+      "id": "campania-naples-cathedral",
+      "name": "Naples Cathedral",
+      "built": 1272,
+      "yearDisplay": "1272",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 40.852606,
+      "lng": 14.259528,
+      "location": "Campania, Southern Italy",
+      "condition": "Cathedral in Naples, Campania",
+      "summary": "Naples Cathedral — Cathedral in Naples, Campania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Naples_Cathedral",
+      "notability": 71
+    },
+    {
+      "id": "campania-castel-nuovo",
+      "name": "Castel Nuovo",
+      "built": 1282,
+      "yearDisplay": "1282",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 40.838376,
+      "lng": 14.253807,
+      "location": "Campania, Southern Italy",
+      "condition": "Castle in Naples, Campania",
+      "summary": "Castel Nuovo — Castle in Naples, Campania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castel_Nuovo",
+      "notability": 76
+    },
+    {
+      "id": "campania-basilica-of-st-dominic",
+      "name": "Basilica of St. Dominic",
+      "built": 1283,
+      "yearDisplay": "1283",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.848731,
+      "lng": 14.254407,
+      "condition": "Church building in Naples, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Domenico_Maggiore",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "San Domenico Maggiore",
+      "location": "Campania, Southern Italy",
+      "summary": "Basilica of St. Dominic — Church building in Naples, Campania, Italy."
+    },
+    {
+      "id": "campania-santa-chiara",
+      "name": "Santa Chiara",
+      "built": 1301,
+      "yearDisplay": "1301",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.84688,
+      "lng": 14.25287,
+      "condition": "Church in Naples, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Chiara,_Naples",
+      "notability": 58,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Santa Chiara, Naples",
+      "location": "Campania, Southern Italy",
+      "summary": "Santa Chiara — Church in Naples, Campania, Italy."
+    },
+    {
+      "id": "campania-certosa-di-san-martino",
+      "name": "Certosa di San Martino",
+      "built": 1325,
+      "yearDisplay": "1325",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.84341,
+      "lng": 14.241129,
+      "condition": "Former Carthusian monastery in Naples, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Certosa_di_San_Martino",
+      "notability": 58,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Certosa di San Martino — Former Carthusian monastery in Naples, Campania, Italy."
+    },
+    {
+      "id": "campania-aragonese-castle",
+      "name": "Aragonese Castle",
+      "built": 1442,
+      "yearDisplay": "1442",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 40.73162,
+      "lng": 13.96493,
+      "condition": "Fortified volcanic islet near the island of Ischia, northwest of the bay of Naples in Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aragonese_Castle",
+      "notability": 59,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Aragonese Castle — Fortified volcanic islet near the island of Ischia, northwest of the bay of Naples in Campania, Italy."
+    },
+    {
+      "id": "campania-castel-sant-elmo",
+      "name": "Castel Sant'Elmo",
+      "built": 1537,
+      "yearDisplay": "1537",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 40.84362,
+      "lng": 14.239329,
+      "condition": "Fortification in Naples, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castel_Sant'Elmo",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Castel Sant'Elmo — Fortification in Naples, Campania, Italy."
+    },
+    {
+      "id": "campania-cappella-sansevero",
+      "name": "Cappella Sansevero",
+      "built": 1593,
+      "yearDisplay": "1593",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 40.84919,
+      "lng": 14.25488,
+      "condition": "Chapel and museum in Naples, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cappella_Sansevero",
+      "notability": 62,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Cappella Sansevero — Chapel and museum in Naples, Campania, Italy."
+    },
+    {
+      "id": "campania-teatro-di-san-carlo",
+      "name": "Teatro di San Carlo",
+      "built": 1737,
+      "yearDisplay": "1737",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 40.837388,
+      "lng": 14.249687,
+      "location": "Campania, Southern Italy",
+      "condition": "Opera house in Naples, Campania, Italy",
+      "summary": "Teatro di San Carlo — Opera house in Naples, Campania, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teatro_di_San_Carlo",
+      "notability": 84
+    },
+    {
+      "id": "campania-royal-palace-of-caserta",
+      "name": "Royal Palace of Caserta",
+      "built": 1752,
+      "yearDisplay": "1752",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 41.073167,
+      "lng": 14.327111,
+      "location": "Campania, Southern Italy",
+      "condition": "Former royal residence in Caserta, Campania, Italy",
+      "summary": "Royal Palace of Caserta — Former royal residence in Caserta, Campania, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palace_of_Caserta",
+      "notability": 91
+    },
+    {
+      "id": "campania-aqueduct-of-vanvitelli",
+      "name": "Aqueduct of Vanvitelli",
+      "built": 1762,
+      "yearDisplay": "1762",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "renaissance",
+      "lat": 41.059259,
+      "lng": 14.402041,
+      "condition": "Aqueduct in Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aqueduct_of_Vanvitelli",
+      "notability": 66,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Aqueduct of Vanvitelli — Aqueduct in Campania, Italy."
+    },
+    {
+      "id": "campania-naples-national-archaeological-museum",
+      "name": "Naples National Archaeological Museum",
+      "aliases": "National Archaeological Museum, Naples",
+      "built": 1777,
+      "yearDisplay": "1777",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 40.853611,
+      "lng": 14.250556,
+      "location": "Campania, Southern Italy",
+      "condition": "Italian archeological museum known for Roman materials in Campania",
+      "summary": "Naples National Archaeological Museum — Italian archeological museum known for Roman materials in Campania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Archaeological_Museum,_Naples",
+      "notability": 79
+    },
+    {
+      "id": "campania-san-francesco-di-paola",
+      "name": "San Francesco di Paola",
+      "built": 1816,
+      "yearDisplay": "1816",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.8353,
+      "lng": 14.2475,
+      "condition": "Church building in Naples, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Francesco_di_Paola,_Naples",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "San Francesco di Paola, Naples",
+      "location": "Campania, Southern Italy",
+      "summary": "San Francesco di Paola — Church building in Naples, Campania, Italy."
+    },
+    {
+      "id": "campania-amalfi-coast",
+      "name": "Amalfi Coast",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.633333,
+      "lng": 14.6,
+      "location": "Campania, Southern Italy",
+      "condition": "UNESCO World Heritage Site · Coastal area in the Campania region, Italy",
+      "summary": "Amalfi Coast — UNESCO World Heritage Site · Coastal area in the Campania region, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amalfi_Coast",
+      "notability": 125
+    },
+    {
+      "id": "campania-amphitheatre-of-pompeii",
+      "name": "Amphitheatre of Pompeii",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.751264,
+      "lng": 14.494969,
+      "condition": "Roman amphitheatre in Pompeii, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amphitheatre_of_Pompeii",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Amphitheatre of Pompeii — Roman amphitheatre in Pompeii, Campania, Italy."
+    },
+    {
+      "id": "campania-arch-of-trajan",
+      "name": "Arch of Trajan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 41.1325,
+      "lng": 14.779167,
+      "condition": "Roman arch located in Benevento, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arch_of_Trajan_(Benevento)",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Arch of Trajan — Roman arch located in Benevento, Campania, Italy."
+    },
+    {
+      "id": "campania-blue-grotto",
+      "name": "Blue Grotto",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.56102,
+      "lng": 14.205419,
+      "location": "Campania, Southern Italy",
+      "condition": "Sea cave on the coast of Capri, Campania, Italy",
+      "summary": "Blue Grotto — Sea cave on the coast of Capri, Campania, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Blue_Grotto_(Capri)",
+      "notability": 83
+    },
+    {
+      "id": "campania-casa-del-menandro",
+      "name": "Casa del Menandro",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.749722,
+      "lng": 14.49,
+      "condition": "Building in Pompei, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/House_of_Menander",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "House of Menander",
+      "location": "Campania, Southern Italy",
+      "summary": "Casa del Menandro — Building in Pompei, Campania, Italy."
+    },
+    {
+      "id": "campania-castel-capuano",
+      "name": "Castel Capuano",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 40.853544,
+      "lng": 14.264441,
+      "condition": "Castle in Naples, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castel_Capuano",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Castel Capuano — Castle in Naples, Campania, Italy."
+    },
+    {
+      "id": "campania-castel-dell-ovo",
+      "name": "Castel dell'Ovo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 40.828315,
+      "lng": 14.247656,
+      "condition": "Castle in Naples, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castel_dell'Ovo",
+      "notability": 68,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Castel dell'Ovo — Castle in Naples, Campania, Italy."
+    },
+    {
+      "id": "campania-cumae",
+      "name": "Cumae",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": 1207,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.848611,
+      "lng": 14.053611,
+      "location": "Campania, Southern Italy",
+      "condition": "Ancient Roman city near Naples, Campania, Italy",
+      "summary": "Cumae — Ancient Roman city near Naples, Campania, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cumae",
+      "notability": 83
+    },
+    {
+      "id": "campania-herculaneum",
+      "name": "Herculaneum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": 79,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.806111,
+      "lng": 14.3475,
+      "location": "Campania, Southern Italy",
+      "condition": "Roman town destroyed by eruption of Mount Vesuvius in Campania",
+      "summary": "Herculaneum — Roman town destroyed by eruption of Mount Vesuvius in Campania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Herculaneum",
+      "notability": 118
+    },
+    {
+      "id": "campania-historic-centre-of-naples",
+      "name": "Historic Centre of Naples",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.85139,
+      "lng": 14.26278,
+      "condition": "World Heritage site in Naples, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Centre_of_Naples",
+      "notability": 69,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Historic Centre of Naples — World Heritage site in Naples, Campania, Italy."
+    },
+    {
+      "id": "campania-house-of-julia-felix",
+      "name": "House of Julia Felix",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.7519,
+      "lng": 14.4933,
+      "condition": "Large Roman villa in Pompeii, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/House_of_Julia_Felix",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "House of Julia Felix — Large Roman villa in Pompeii, Campania, Italy."
+    },
+    {
+      "id": "campania-house-of-the-tragic-poet",
+      "name": "House of the Tragic Poet",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.750672,
+      "lng": 14.483814,
+      "condition": "Building in Pompei, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/House_of_the_Tragic_Poet",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "House of the Tragic Poet — Building in Pompei, Campania, Italy."
+    },
+    {
+      "id": "campania-house-of-the-vettii",
+      "name": "House of the Vettii",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.752083,
+      "lng": 14.484583,
+      "condition": "Building in Pompei, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/House_of_the_Vettii",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "House of the Vettii — Building in Pompei, Campania, Italy."
+    },
+    {
+      "id": "campania-lupanar",
+      "name": "Lupanar",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.75025,
+      "lng": 14.486778,
+      "condition": "Ruined brothel in Pompeii, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lupanar",
+      "notability": 62,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Lupanar — Ruined brothel in Pompeii, Campania, Italy."
+    },
+    {
+      "id": "campania-museo-di-capodimonte",
+      "name": "Museo di Capodimonte",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.86699,
+      "lng": 14.250346,
+      "location": "Campania, Southern Italy",
+      "condition": "Art museum and historic site in Naples, Campania, Italy",
+      "summary": "Museo di Capodimonte — Art museum and historic site in Naples, Campania, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museo_di_Capodimonte",
+      "notability": 74
+    },
+    {
+      "id": "campania-poggiomarino",
+      "name": "Poggiomarino",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.8,
+      "lng": 14.55,
+      "location": "Campania, Southern Italy",
+      "condition": "Italian comune in the Province of Naples, Campania",
+      "summary": "Poggiomarino — Italian comune in the Province of Naples, Campania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Poggiomarino",
+      "notability": 74
+    },
+    {
+      "id": "campania-royal-palace-of-naples",
+      "name": "Royal Palace of Naples",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.836136,
+      "lng": 14.249283,
+      "location": "Campania, Southern Italy",
+      "condition": "Building in Naples, Campania, Italy",
+      "summary": "Royal Palace of Naples — Building in Naples, Campania, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palace_of_Naples",
+      "notability": 70
+    },
+    {
+      "id": "campania-stabiae",
+      "name": "Stabiae",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.703056,
+      "lng": 14.498889,
+      "condition": "Ancient city, located near the current Castellammare di Stabia in Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stabiae",
+      "notability": 69,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Stabiae — Ancient city, located near the current Castellammare di Stabia in Campania, Italy."
+    },
+    {
+      "id": "campania-temple-of-apollo",
+      "name": "Temple of Apollo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.7492,
+      "lng": 14.4844,
+      "condition": "Temple in Pompei, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Apollo_(Pompeii)",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Temple of Apollo — Temple in Pompei, Campania, Italy."
+    },
+    {
+      "id": "campania-temple-of-isis",
+      "name": "Temple of Isis",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.7492,
+      "lng": 14.4883,
+      "condition": "A Roman temple dedicated to the Egyptian goddess Isis. This small and almost intact temple was one of the first discoveries during the excavation of Pompeii in 1764 in Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Isis_(Pompeii)",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Temple of Isis — A Roman temple dedicated to the Egyptian goddess Isis. This small and almost intact temple was one of the first discoveries during the excavation of Pompeii in 1764 in Campania, Italy."
+    },
+    {
+      "id": "campania-temple-of-jupiter",
+      "name": "Temple of Jupiter",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.7499,
+      "lng": 14.4845,
+      "condition": "The main temple on the forum of Pompeii in Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Jupiter_(Pompeii)",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Temple of Jupiter — The main temple on the forum of Pompeii in Campania, Italy."
+    },
+    {
+      "id": "campania-villa-of-the-mysteries",
+      "name": "Villa of the Mysteries",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.753694,
+      "lng": 14.477444,
+      "condition": "Building in Pompei, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Villa_of_the_Mysteries",
+      "notability": 69,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Villa of the Mysteries — Building in Pompei, Campania, Italy."
+    },
+    {
+      "id": "campania-villa-of-the-papyri",
+      "name": "Villa of the Papyri",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.806667,
+      "lng": 14.345556,
+      "condition": "Ancient Roman villa in Ercolano, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Villa_of_the_Papyri",
+      "notability": 69,
+      "themes": [
+        "historic"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Villa of the Papyri — Ancient Roman villa in Ercolano, Campania, Italy."
+    },
+    {
+      "id": "campania-lake-avernus",
+      "name": "Lake Avernus",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.838333,
+      "lng": 14.075,
+      "condition": "Crater lake in Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Avernus",
+      "notability": 60,
+      "themes": [
+        "nature"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Lake Avernus — Crater lake in Campania, Italy."
+    },
+    {
+      "id": "campania-mount-vesuvius",
+      "name": "Mount Vesuvius",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 40.82261,
+      "lng": 14.42919,
+      "location": "Campania, Southern Italy",
+      "condition": "Active stratovolcano in the Gulf of Naples, Campania, Italy",
+      "summary": "Mount Vesuvius — Active stratovolcano in the Gulf of Naples, Campania, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Vesuvius",
+      "notability": 182
+    },
+    {
+      "id": "campania-solfatara",
+      "name": "Solfatara",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.827222,
+      "lng": 14.139167,
+      "condition": "Mountain in Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Solfatara_(volcano)",
+      "notability": 60,
+      "themes": [
+        "nature"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Solfatara — Mountain in Campania, Italy."
+    },
+    {
+      "id": "campania-national-archaeological-museum-of-paestum",
+      "name": "National Archaeological Museum of Paestum",
+      "built": 1952,
+      "yearDisplay": "1952",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 40.42339,
+      "lng": 15.006858,
+      "condition": "UNESCO World Heritage Site · Museum in Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Archaeological_Museum_of_Paestum",
+      "notability": 56,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "National Archaeological Museum of Paestum — UNESCO World Heritage Site · Museum in Campania, Italy."
+    },
+    {
+      "id": "campania-stadio-diego-armando-maradona",
+      "name": "Stadio Diego Armando Maradona",
+      "built": 1952,
+      "yearDisplay": "1952",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 40.827967,
+      "lng": 14.193008,
+      "location": "Campania, Southern Italy",
+      "condition": "Multi-use stadium in Naples, Campania, Italy",
+      "summary": "Stadio Diego Armando Maradona — Multi-use stadium in Naples, Campania, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Diego_Armando_Maradona",
+      "notability": 89
+    },
+    {
+      "id": "campania-stadio-arechi",
+      "name": "Stadio Arechi",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 40.645,
+      "lng": 14.823889,
+      "condition": "Football stadium in Salerno, Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Arechi",
+      "notability": 52,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Campania, Southern Italy",
+      "summary": "Stadio Arechi — Football stadium in Salerno, Campania, Italy."
+    },
+    {
+      "id": "campania-cilento-vallo-di-diano-and-alburni-national-park",
+      "name": "Cilento, Vallo di Diano and Alburni National Park",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.2,
+      "lng": 15.2,
+      "condition": "Italian national park in Campania, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Parco_Nazionale_del_Cilento,_Vallo_di_Diano_e_Alburni",
+      "notability": 54,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Parco Nazionale del Cilento, Vallo di Diano e Alburni",
+      "location": "Campania, Southern Italy",
+      "summary": "Cilento, Vallo di Diano and Alburni National Park — Italian national park in Campania, Italy."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "sivas",
+  "name": "Sivas",
+  "nation": "Central Anatolia",
+  "tagline": "Central Anatolia · 5 Notable Landmarks",
+  "bbox": [
+    35.8199,
+    38.5881,
+    38.7616,
+    40.5235
+  ],
+  "camera": {
+    "center": [
+      37.2908,
+      39.5558
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "sivas-g-k-medrese",
+      "name": "Gök Medrese",
+      "built": 1201,
+      "yearDisplay": "1201",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 39.744291,
+      "lng": 37.016727,
+      "condition": "Madrasa in Sivas, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gök_Medrese,_Sivas",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Gök Medrese, Sivas",
+      "location": "Sivas, Central Anatolia",
+      "summary": "Gök Medrese — Madrasa in Sivas, Turkey."
+    },
+    {
+      "id": "sivas-divri-i-great-mosque-and-hospital",
+      "name": "Divriği Great Mosque and Hospital",
+      "built": 1229,
+      "yearDisplay": "1229",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 39.371222,
+      "lng": 38.121583,
+      "location": "Sivas, Central Anatolia",
+      "condition": "UNESCO World Heritage Site · Mosque in Sivas, Turkey",
+      "summary": "Divriği Great Mosque and Hospital — UNESCO World Heritage Site · Mosque in Sivas, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Divriği_Great_Mosque_and_Hospital",
+      "notability": 95
+    },
+    {
+      "id": "sivas-sivas-mosque",
+      "name": "Sivas Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 39.747139,
+      "lng": 37.017583,
+      "condition": "Mosque in Sivas, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Mosque_of_Sivas",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Great Mosque of Sivas",
+      "location": "Sivas, Central Anatolia",
+      "summary": "Sivas Mosque — Mosque in Sivas, Turkey."
+    },
+    {
+      "id": "sivas-amu-a",
+      "name": "Šamuḫa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.619672,
+      "lng": 36.52815,
+      "condition": "Archeological site in Sivas, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Šamuḫa",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sivas, Central Anatolia",
+      "summary": "Šamuḫa — Archeological site in Sivas, Turkey."
+    },
+    {
+      "id": "sivas-k-l-kaya-dam",
+      "name": "Kılıçkaya Dam",
+      "built": 1980,
+      "yearDisplay": "1980",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 40.24205,
+      "lng": 38.18708,
+      "condition": "Dam in Sivas, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kılıçkaya_Dam",
+      "notability": 33,
+      "themes": [],
+      "location": "Sivas, Central Anatolia",
+      "summary": "Kılıçkaya Dam — Dam in Sivas, Turkey."
+    }
+  ]
+}

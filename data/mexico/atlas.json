@@ -1,0 +1,50 @@
+{
+  "title": "Mexico",
+  "unit": "state",
+  "unitPlural": "States",
+  "allSlug": "all-mexico",
+  "allName": "All Mexico",
+  "allCamera": {
+    "center": [
+      -101.9501,
+      23.6303
+    ],
+    "zoom": 4.0,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "groups": [
+    "Northern Mexico",
+    "Central Mexico",
+    "Southern Mexico"
+  ],
+  "groupCameras": {
+    "Northern Mexico": {
+      "center": [
+        -107.7541,
+        27.4663
+      ],
+      "zoom": 4.0,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Central Mexico": {
+      "center": [
+        -105.7634,
+        21.5288
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Southern Mexico": {
+      "center": [
+        -94.4401,
+        18.5134
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    }
+  }
+}

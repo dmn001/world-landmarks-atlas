@@ -1,0 +1,81 @@
+{
+  "slug": "coahuila",
+  "name": "Coahuila",
+  "nation": "Northern Mexico",
+  "tagline": "Northern Mexico · 3 Notable Landmarks",
+  "bbox": [
+    -103.9635,
+    24.565,
+    -99.807,
+    29.8939
+  ],
+  "camera": {
+    "center": [
+      -101.8852,
+      27.2294
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "coahuila-fort-duncan",
+      "name": "Fort Duncan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 28.701438,
+      "lng": -100.505265,
+      "condition": "Historic district in Eagle Pass, Maverick County, Texas, Coahuila, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Duncan",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Coahuila, Northern Mexico",
+      "summary": "Fort Duncan — Historic district in Eagle Pass, Maverick County, Texas, Coahuila, Mexico."
+    },
+    {
+      "id": "coahuila-parque-nacional-maderas-del-carmen",
+      "name": "Parque Nacional Maderas del Carmen",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 29.14924,
+      "lng": -102.6735,
+      "condition": "National park in Coahuila, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maderas_del_Carmen",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Coahuila, Northern Mexico",
+      "summary": "Parque Nacional Maderas del Carmen — National park in Coahuila, Mexico."
+    },
+    {
+      "id": "coahuila-suraya-mosque",
+      "name": "Suraya Mosque",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 25.558333,
+      "lng": -103.440833,
+      "condition": "Mosque in Coahuila, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Suraya_Mosque",
+      "notability": 36,
+      "themes": [],
+      "location": "Coahuila, Northern Mexico",
+      "summary": "Suraya Mosque — Mosque in Coahuila, Mexico."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "prince-edward-island",
+  "name": "Prince Edward Island",
+  "nation": "Atlantic Canada",
+  "tagline": "Atlantic Canada · 5 Notable Landmarks",
+  "bbox": [
+    -64.4168,
+    45.9508,
+    -61.977,
+    47.0673
+  ],
+  "camera": {
+    "center": [
+      -63.1969,
+      46.5091
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "prince-edward-island-green-gables",
+      "name": "Green Gables",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 46.491667,
+      "lng": -63.385,
+      "condition": "19th century farm in Prince Edward Island, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Green_Gables_(Prince_Edward_Island)",
+      "notability": 48,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Prince Edward Island, Atlantic Canada",
+      "summary": "Green Gables — 19th century farm in Prince Edward Island, Canada."
+    },
+    {
+      "id": "prince-edward-island-province-house",
+      "name": "Province House",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 46.234927,
+      "lng": -63.126084,
+      "condition": "Seat of the Legislative Assembly of Prince Edward Island, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Province_House_(Prince_Edward_Island)",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Prince Edward Island, Atlantic Canada",
+      "summary": "Province House — Seat of the Legislative Assembly of Prince Edward Island, Canada."
+    },
+    {
+      "id": "prince-edward-island-st-dunstan-s-basilica",
+      "name": "St. Dunstan's Basilica",
+      "built": 1919,
+      "yearDisplay": "1919",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 46.2336,
+      "lng": -63.1254,
+      "condition": "Church in Prince Edward Island, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Dunstan's_Basilica",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Prince Edward Island, Atlantic Canada",
+      "summary": "St. Dunstan's Basilica — Church in Prince Edward Island, Canada."
+    },
+    {
+      "id": "prince-edward-island-prince-edward-island-national-park",
+      "name": "Prince Edward Island National Park",
+      "built": 1937,
+      "yearDisplay": "1937",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 46.4167,
+      "lng": -63.075,
+      "condition": "National park in Prince Edward Island, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Prince_Edward_Island_National_Park",
+      "notability": 47,
+      "themes": [
+        "nature"
+      ],
+      "location": "Prince Edward Island, Atlantic Canada",
+      "summary": "Prince Edward Island National Park — National park in Prince Edward Island, Canada."
+    },
+    {
+      "id": "prince-edward-island-eastlink-centre",
+      "name": "Eastlink Centre",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 46.24582,
+      "lng": -63.117168,
+      "condition": "Sports and event complex in Charlottetown, Prince Edward Island, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eastlink_Centre",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Prince Edward Island, Atlantic Canada",
+      "summary": "Eastlink Centre — Sports and event complex in Charlottetown, Prince Edward Island, Canada."
+    }
+  ]
+}

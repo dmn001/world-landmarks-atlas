@@ -1,0 +1,60 @@
+{
+  "title": "Canada",
+  "unit": "province",
+  "unitPlural": "Provinces & Territories",
+  "allSlug": "all-canada",
+  "allName": "All Canada",
+  "allCamera": {
+    "center": [
+      -98.3375,
+      56.8309
+    ],
+    "zoom": 3.2,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "groups": [
+    "Western Canada",
+    "Central Canada",
+    "Atlantic Canada",
+    "Northern Canada"
+  ],
+  "groupCameras": {
+    "Western Canada": {
+      "center": [
+        -114.0036,
+        54.1531
+      ],
+      "zoom": 4.0,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Central Canada": {
+      "center": [
+        -76.1307,
+        52.1617
+      ],
+      "zoom": 4.0,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Atlantic Canada": {
+      "center": [
+        -60.8401,
+        51.8974
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Northern Canada": {
+      "center": [
+        -101.0455,
+        67.5175
+      ],
+      "zoom": 3.2,
+      "pitch": 40,
+      "bearing": 0
+    }
+  }
+}

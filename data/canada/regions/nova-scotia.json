@@ -1,0 +1,869 @@
+{
+  "slug": "nova-scotia",
+  "name": "Nova Scotia",
+  "nation": "Atlantic Canada",
+  "tagline": "Atlantic Canada · 42 Notable Landmarks",
+  "bbox": [
+    -66.3277,
+    43.4221,
+    -59.6886,
+    47.0348
+  ],
+  "camera": {
+    "center": [
+      -63.5896,
+      44.7382
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "nova-scotia-fort-anne",
+      "name": "Fort Anne",
+      "built": 1629,
+      "yearDisplay": "1629",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 44.7411,
+      "lng": -65.5189,
+      "condition": "Four-star fort built to protect the harbour of Annapolis Royal, Nova Scotia in Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Anne",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Fort Anne — Four-star fort built to protect the harbour of Annapolis Royal, Nova Scotia in Canada."
+    },
+    {
+      "id": "nova-scotia-grand-pr",
+      "name": "Grand-Pré",
+      "aliases": "Grand-Pré, Nova Scotia",
+      "built": 1680,
+      "yearDisplay": "1680",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 45.108889,
+      "lng": -64.309167,
+      "location": "Nova Scotia, Atlantic Canada",
+      "condition": "UNESCO World Heritage Site · Cultural landscape in Nova Scotia",
+      "summary": "Grand-Pré — UNESCO World Heritage Site · Cultural landscape in Nova Scotia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand-Pré,_Nova_Scotia",
+      "notability": 74
+    },
+    {
+      "id": "nova-scotia-fortress-of-louisbourg",
+      "name": "Fortress of Louisbourg",
+      "built": 1713,
+      "yearDisplay": "1713",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 45.8925,
+      "lng": -59.985,
+      "location": "Nova Scotia, Atlantic Canada",
+      "condition": "Fort on Cape Breton Island in Nova Scotia",
+      "summary": "Fortress of Louisbourg — Fort on Cape Breton Island in Nova Scotia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fortress_of_Louisbourg",
+      "notability": 62
+    },
+    {
+      "id": "nova-scotia-fort-edward",
+      "name": "Fort Edward",
+      "built": 1750,
+      "yearDisplay": "1750",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 44.9954,
+      "lng": -64.1327,
+      "condition": "Fort in Windsor, Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Edward_(Nova_Scotia)",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Fort Edward — Fort in Windsor, Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-st-paul-s-church",
+      "name": "St. Paul's Church",
+      "built": 1750,
+      "yearDisplay": "1750",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 44.6475,
+      "lng": -63.574722,
+      "condition": "Anglican church in Halifax, Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Paul's_Church_(Halifax,_Nova_Scotia)",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "St. Paul's Church — Anglican church in Halifax, Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-sambro-island-light",
+      "name": "Sambro Island Light",
+      "built": 1759,
+      "yearDisplay": "1759",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "renaissance",
+      "lat": 44.436667,
+      "lng": -63.563333,
+      "condition": "Lighthouse in Nova Scotia, Canada; oldest surviving lighthouse in North America",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sambro_Island_Light",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Sambro Island Light — Lighthouse in Nova Scotia, Canada; oldest surviving lighthouse in North America."
+    },
+    {
+      "id": "nova-scotia-halifax-town-clock",
+      "name": "Halifax Town Clock",
+      "built": 1803,
+      "yearDisplay": "1803",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 44.6472,
+      "lng": -63.5775,
+      "condition": "Landmark in Halifax, Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Halifax_Town_Clock",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Halifax Town Clock — Landmark in Halifax, Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-acadia",
+      "name": "Acadia",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 44.647917,
+      "lng": -63.569944,
+      "condition": "Museum ship built in 1913 in Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/CSS_Acadia",
+      "notability": 35,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "CSS Acadia",
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Acadia — Museum ship built in 1913 in Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-beaubassin",
+      "name": "Beaubassin",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 45.849128,
+      "lng": -64.260919,
+      "condition": "Former Acadian village on NS NB border in Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beaubassin",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Beaubassin — Former Acadian village on NS NB border in Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-canso-causeway",
+      "name": "Canso Causeway",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 45.643889,
+      "lng": -61.419722,
+      "condition": "Bridge in Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canso_Causeway",
+      "notability": 35,
+      "themes": [],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Canso Causeway — Bridge in Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-citadel-hill",
+      "name": "Citadel Hill",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 44.6475,
+      "lng": -63.580278,
+      "condition": "Fort and military museum in Halifax, Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Citadel_Hill_(Fort_George)",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Citadel Hill — Fort and military museum in Halifax, Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-georges-island",
+      "name": "Georges Island",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 44.64105,
+      "lng": -63.559337,
+      "condition": "Island in Halifax Harbour, Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Georges_Island_(Nova_Scotia)",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Georges Island — Island in Halifax Harbour, Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-grand-pr-national-historic-site",
+      "name": "Grand-Pré National Historic Site",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 45.1094,
+      "lng": -64.3103,
+      "condition": "Commemorative park in Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand-Pré_National_Historic_Site",
+      "notability": 43,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Grand-Pré National Historic Site — Commemorative park in Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-hmcs-sackville",
+      "name": "HMCS Sackville",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 44.647458,
+      "lng": -63.569264,
+      "condition": "1941 Flower-class corvette in Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/HMCS_Sackville",
+      "notability": 45,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "HMCS Sackville — 1941 Flower-class corvette in Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-halifax-city-hall",
+      "name": "Halifax City Hall",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 44.648931,
+      "lng": -63.575327,
+      "condition": "City hall in Halifax, Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Halifax_City_Hall",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Halifax City Hall — City hall in Halifax, Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-joggins-fossil-cliffs",
+      "name": "Joggins Fossil Cliffs",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 45.751944,
+      "lng": -64.418056,
+      "condition": "UNESCO World Heritage Site · Site in Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Joggins_Fossil_Cliffs",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Joggins Fossil Cliffs — UNESCO World Heritage Site · Site in Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-old-burying-ground",
+      "name": "Old Burying Ground",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 44.6434,
+      "lng": -63.5728,
+      "condition": "Cemetery in Halifax, Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Burying_Ground_(Halifax,_Nova_Scotia)",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Old Burying Ground — Cemetery in Halifax, Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-province-house-q3408310",
+      "name": "Province House",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 44.64791,
+      "lng": -63.573396,
+      "condition": "Building in Halifax, Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Province_House_(Nova_Scotia)",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Province House — Building in Halifax, Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-st-mary-s-basilica",
+      "name": "St. Mary's Basilica",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 44.6444,
+      "lng": -63.5732,
+      "condition": "Church in Halifax, Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Mary's_Basilica_(Halifax,_Nova_Scotia)",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "St. Mary's Basilica — Church in Halifax, Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-wanderers-grounds",
+      "name": "Wanderers Grounds",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 44.6444,
+      "lng": -63.5836,
+      "condition": "Sporting complex in Halifax, Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wanderers_Grounds",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Wanderers Grounds — Sporting complex in Halifax, Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-westray-mine",
+      "name": "Westray Mine",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 45.5539,
+      "lng": -62.6456,
+      "condition": "Canadian coal mine in Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Westray_Mine",
+      "notability": 33,
+      "themes": [],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Westray Mine — Canadian coal mine in Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-halifax-public-gardens",
+      "name": "Halifax Public Gardens",
+      "built": 1867,
+      "yearDisplay": "1867",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 44.6428,
+      "lng": -63.5822,
+      "condition": "Public park in Halifax, Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Halifax_Public_Gardens",
+      "notability": 34,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Halifax Public Gardens — Public park in Halifax, Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-peggy-s-point-lighthouse",
+      "name": "Peggy's Point Lighthouse",
+      "built": 1868,
+      "yearDisplay": "1868",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 44.491825,
+      "lng": -63.918611,
+      "condition": "Lighthouse in Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Peggys_Point_Lighthouse",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Peggy's Point Lighthouse — Lighthouse in Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-fairview-cemetery",
+      "name": "Fairview Cemetery",
+      "built": 1893,
+      "yearDisplay": "1893",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 44.659972,
+      "lng": -63.622333,
+      "condition": "Cemetery in Halifax, Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fairview_Lawn_Cemetery",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Fairview Lawn Cemetery",
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Fairview Cemetery — Cemetery in Halifax, Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-art-gallery-of-nova-scotia",
+      "name": "Art Gallery of Nova Scotia",
+      "built": 1908,
+      "yearDisplay": "1908",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 44.648008,
+      "lng": -63.57265,
+      "condition": "Art museum in Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Art_Gallery_of_Nova_Scotia",
+      "notability": 33,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Art Gallery of Nova Scotia — Art museum in Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-halifax-forum",
+      "name": "Halifax Forum",
+      "built": 1927,
+      "yearDisplay": "1927",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 44.655278,
+      "lng": -63.604194,
+      "condition": "Arena and multi-purpose facility in Halifax, Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Halifax_Forum",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Halifax Forum — Arena and multi-purpose facility in Halifax, Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-halifax-railway-station",
+      "name": "Halifax railway station",
+      "built": 1928,
+      "yearDisplay": "1928",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 44.6394,
+      "lng": -63.5681,
+      "condition": "Railway station in Halifax, Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Halifax_station_(Nova_Scotia)",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Halifax station (Nova Scotia)",
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Halifax railway station — Railway station in Halifax, Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-pier-21",
+      "name": "Pier 21",
+      "built": 1928,
+      "yearDisplay": "1928",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 44.637749,
+      "lng": -63.566054,
+      "condition": "Museum building and former passenger ship terminal in Halifax, Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pier_21",
+      "notability": 39,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Pier 21 — Museum building and former passenger ship terminal in Halifax, Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-cape-breton-highlands-national-park",
+      "name": "Cape Breton Highlands National Park",
+      "built": 1936,
+      "yearDisplay": "1936",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 46.7167,
+      "lng": -60.6597,
+      "condition": "National park in Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Breton_Highlands_National_Park",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Cape Breton Highlands National Park — National park in Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-maritime-museum-of-the-atlantic",
+      "name": "Maritime Museum of the Atlantic",
+      "built": 1948,
+      "yearDisplay": "1948",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 44.647694,
+      "lng": -63.571056,
+      "condition": "Maritime museum in Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maritime_Museum_of_the_Atlantic",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Maritime Museum of the Atlantic — Maritime museum in Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-beinn-bhreagh",
+      "name": "Beinn Bhreagh",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 46.104444,
+      "lng": -60.717778,
+      "condition": "Human settlement and mountain in Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beinn_Bhreagh",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Beinn Bhreagh — Human settlement and mountain in Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-big-ass-lake",
+      "name": "Big Ass Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.92574,
+      "lng": -62.93394,
+      "condition": "Lake in Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Big_Ass_Lake",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Big Ass Lake — Lake in Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-bras-d-or-lake",
+      "name": "Bras d'Or Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.860278,
+      "lng": -60.778889,
+      "condition": "Lake in Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bras_d'Or_Lake",
+      "notability": 48,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Bras d'Or Lake — Lake in Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-lake-ainslie",
+      "name": "Lake Ainslie",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 46.126667,
+      "lng": -61.176111,
+      "condition": "Lake in Cape Breton Regional Municipality, Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Ainslie",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Lake Ainslie — Lake in Cape Breton Regional Municipality, Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-montagnais-crater",
+      "name": "Montagnais crater",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.883333,
+      "lng": -64.216667,
+      "condition": "Impact crater in Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Montagnais_crater",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Montagnais crater — Impact crater in Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-north-mountain",
+      "name": "North Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.1,
+      "lng": -64.75,
+      "condition": "Mountain in Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/North_Mountain_(Nova_Scotia)",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "North Mountain — Mountain in Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-white-hill",
+      "name": "White Hill",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 46.7,
+      "lng": -60.6,
+      "condition": "Hill, highest elevation point in Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/White_Hill_(Nova_Scotia)",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "White Hill — Hill, highest elevation point in Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-alexander-graham-bell-national-historic-site",
+      "name": "Alexander Graham Bell National Historic Site",
+      "built": 1954,
+      "yearDisplay": "1954",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 46.102778,
+      "lng": -60.745833,
+      "condition": "Historic site in Baddeck, Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell_National_Historic_Site",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Alexander Graham Bell National Historic Site — Historic site in Baddeck, Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-angus-l-macdonald-bridge",
+      "name": "Angus L. Macdonald Bridge",
+      "built": 1955,
+      "yearDisplay": "1955",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 44.663306,
+      "lng": -63.584972,
+      "condition": "Suspension bridge crossing Halifax Harbour in Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Angus_L._Macdonald_Bridge",
+      "notability": 32,
+      "themes": [],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Angus L. Macdonald Bridge — Suspension bridge crossing Halifax Harbour in Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-kejimkujik-national-park",
+      "name": "Kejimkujik National Park",
+      "built": 1974,
+      "yearDisplay": "1974",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.3992,
+      "lng": -65.2183,
+      "condition": "National park in Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kejimkujik_National_Park",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Kejimkujik National Park — National park in Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-scotiabank-centre",
+      "name": "Scotiabank Centre",
+      "built": 1978,
+      "yearDisplay": "1978",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 44.648333,
+      "lng": -63.576667,
+      "condition": "Multi-purpose facility in Halifax, Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Scotiabank_Centre",
+      "notability": 47,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Scotiabank Centre — Multi-purpose facility in Halifax, Nova Scotia, Canada."
+    },
+    {
+      "id": "nova-scotia-centre-200",
+      "name": "Centre 200",
+      "built": 1987,
+      "yearDisplay": "1987",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 46.1375,
+      "lng": -60.190278,
+      "condition": "Indoor arena in Sydney, Nova Scotia, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Centre_200",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Nova Scotia, Atlantic Canada",
+      "summary": "Centre 200 — Indoor arena in Sydney, Nova Scotia, Canada."
+    }
+  ]
+}

@@ -1,0 +1,502 @@
+{
+  "slug": "sakhalin",
+  "name": "Sakhalin",
+  "nation": "Russian Far East",
+  "tagline": "Russian Far East · 24 Notable Landmarks",
+  "bbox": [
+    141.639,
+    43.4022,
+    156.511,
+    54.4268
+  ],
+  "camera": {
+    "center": [
+      143.1978,
+      50.1638
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "sakhalin-sakhalin-hokkaid-tunnel",
+      "name": "Sakhalin–Hokkaidō Tunnel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 46.0,
+      "lng": 142.0,
+      "condition": "A proposed tunnel between Russia and Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sakhalin–Hokkaido_Tunnel",
+      "notability": 38,
+      "themes": [],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Sakhalin–Hokkaidō Tunnel — A proposed tunnel between Russia and Japan."
+    },
+    {
+      "id": "sakhalin-aniva-lighthouse",
+      "name": "Aniva lighthouse",
+      "built": 1939,
+      "yearDisplay": "1939",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 46.018885,
+      "lng": 143.414077,
+      "condition": "Lighthouse in Sakhalin, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aniva_Lighthouse",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Aniva lighthouse — Lighthouse in Sakhalin, Russia."
+    },
+    {
+      "id": "sakhalin-alaid",
+      "name": "Alaid",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 50.858889,
+      "lng": 155.557222,
+      "condition": "Volcano on Atlasov Island, Kuril Islands, Sakhalin, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alaid_volcano",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Alaid volcano",
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Alaid — Volcano on Atlasov Island, Kuril Islands, Sakhalin, Russia."
+    },
+    {
+      "id": "sakhalin-antsiferov-island",
+      "name": "Antsiferov Island",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 50.2,
+      "lng": 154.983333,
+      "condition": "Island in Sakhalin, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Antsiferov_Island",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Antsiferov Island — Island in Sakhalin, Russia."
+    },
+    {
+      "id": "sakhalin-atlasov-island",
+      "name": "Atlasov Island",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 50.866667,
+      "lng": 155.566667,
+      "condition": "Island in Sakhalin, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Atlasov_Island",
+      "notability": 67,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Atlasov Island — Island in Sakhalin, Russia."
+    },
+    {
+      "id": "sakhalin-atsonupuri",
+      "name": "Atsonupuri",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.807222,
+      "lng": 147.1275,
+      "condition": "Mountain in Sakhalin, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Atsonupuri",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Atsonupuri — Mountain in Sakhalin, Russia."
+    },
+    {
+      "id": "sakhalin-baransky",
+      "name": "Baransky",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.103333,
+      "lng": 148.015556,
+      "condition": "Volcano on the Iturup Island under Russian administration in Sakhalin, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baransky",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Baransky — Volcano on the Iturup Island under Russian administration in Sakhalin, Russia."
+    },
+    {
+      "id": "sakhalin-berutarube",
+      "name": "Berutarube",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.475,
+      "lng": 146.927222,
+      "condition": "Volcano on Iturup Island under Russian administration in Sakhalin, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berutarube",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Berutarube — Volcano on Iturup Island under Russian administration in Sakhalin, Russia."
+    },
+    {
+      "id": "sakhalin-broutona",
+      "name": "Broutona",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 46.716667,
+      "lng": 150.733333,
+      "condition": "Island in Kuril Islands, Sakhalin, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Broutona",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Broutona — Island in Kuril Islands, Sakhalin, Russia."
+    },
+    {
+      "id": "sakhalin-cape-crillon",
+      "name": "Cape Crillon",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.9,
+      "lng": 142.083333,
+      "condition": "Cape in Sakhalin Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Crillon",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Cape Crillon — Cape in Sakhalin Oblast, Russia."
+    },
+    {
+      "id": "sakhalin-cape-elizabeth",
+      "name": "Cape Elizabeth",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 54.425278,
+      "lng": 142.706042,
+      "condition": "Cape in Sakhalin Oblast, Russian Federation, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Elizabeth_(Sakhalin)",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Cape Elizabeth — Cape in Sakhalin Oblast, Russian Federation, Russia."
+    },
+    {
+      "id": "sakhalin-cape-stolbchaty",
+      "name": "Cape Stolbchaty",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.024444,
+      "lng": 145.675833,
+      "condition": "Cape on Kunashir Island, Sakhalin, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Stolbchaty",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Cape Stolbchaty — Cape on Kunashir Island, Sakhalin, Russia."
+    },
+    {
+      "id": "sakhalin-chikurachki",
+      "name": "Chikurachki",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 50.321667,
+      "lng": 155.461667,
+      "condition": "Volcano on Paramushir, Kuril Islands, Sakhalin, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chikurachki",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Chikurachki — Volcano on Paramushir, Kuril Islands, Sakhalin, Russia."
+    },
+    {
+      "id": "sakhalin-ebeko",
+      "name": "Ebeko",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 50.688889,
+      "lng": 156.015,
+      "condition": "Volcano on Paramushir, Kuril Islands, Sakhalin, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ebeko",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Ebeko — Volcano on Paramushir, Kuril Islands, Sakhalin, Russia."
+    },
+    {
+      "id": "sakhalin-fuss-peak",
+      "name": "Fuss Peak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 50.269722,
+      "lng": 155.2475,
+      "condition": "Mountain in Sakhalin, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fuss_Peak",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Fuss Peak — Mountain in Sakhalin, Russia."
+    },
+    {
+      "id": "sakhalin-golovnin",
+      "name": "Golovnin",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.843056,
+      "lng": 145.505556,
+      "condition": "Volcano in the Kuril Islands, Sakhalin, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Golovnin",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Golovnin — Volcano in the Kuril Islands, Sakhalin, Russia."
+    },
+    {
+      "id": "sakhalin-ilya-muromets-waterfall",
+      "name": "Ilya Muromets Waterfall",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.516667,
+      "lng": 148.888889,
+      "condition": "Waterfall on Iturup Island, Sakhalin, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ilya_Muromets_Waterfall",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Ilya Muromets Waterfall — Waterfall on Iturup Island, Sakhalin, Russia."
+    },
+    {
+      "id": "sakhalin-mendeleyeva",
+      "name": "Mendeleyeva",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.976389,
+      "lng": 145.736111,
+      "condition": "Stratovolcano in the Kuril Islands, Sakhalin, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mendeleyeva",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Mendeleyeva — Stratovolcano in the Kuril Islands, Sakhalin, Russia."
+    },
+    {
+      "id": "sakhalin-mount-lopatin",
+      "name": "Mount Lopatin",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 50.851667,
+      "lng": 143.141667,
+      "condition": "Mountain in Sakhalin, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Lopatin_(Sakhalin)",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Mount Lopatin — Mountain in Sakhalin, Russia."
+    },
+    {
+      "id": "sakhalin-nemo-peak",
+      "name": "Nemo Peak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.563611,
+      "lng": 154.814167,
+      "condition": "Mountain in Sakhalin, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nemo_Peak",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Nemo Peak — Mountain in Sakhalin, Russia."
+    },
+    {
+      "id": "sakhalin-sarychev-peak",
+      "name": "Sarychev Peak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 48.090556,
+      "lng": 153.201389,
+      "condition": "Volcano in Sakhalin, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarychev_Peak",
+      "notability": 51,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Sarychev Peak — Volcano in Sakhalin, Russia."
+    },
+    {
+      "id": "sakhalin-tyatya",
+      "name": "Tyatya",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.353889,
+      "lng": 146.250833,
+      "condition": "Volcano on Kunashir Island, Sakhalin, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tyatya",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Tyatya — Volcano on Kunashir Island, Sakhalin, Russia."
+    },
+    {
+      "id": "sakhalin-zavaritski-caldera",
+      "name": "Zavaritski Caldera",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 46.916667,
+      "lng": 151.95,
+      "condition": "Volcanic crater in the Kuril Islands, Sakhalin, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zavaritski_Caldera",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Zavaritski Caldera — Volcanic crater in the Kuril Islands, Sakhalin, Russia."
+    },
+    {
+      "id": "sakhalin-kurils-nature-reserve",
+      "name": "Kurils Nature Reserve",
+      "built": 1984,
+      "yearDisplay": "1984",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.083333,
+      "lng": 145.983333,
+      "condition": "Russian strict nature reserve in the Kuril Islands, Sakhalin, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kurils_Nature_Reserve",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakhalin, Russian Far East",
+      "summary": "Kurils Nature Reserve — Russian strict nature reserve in the Kuril Islands, Sakhalin, Russia."
+    }
+  ]
+}

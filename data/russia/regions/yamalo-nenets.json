@@ -1,0 +1,43 @@
+{
+  "slug": "yamalo-nenets",
+  "name": "Yamalo-Nenets",
+  "nation": "Ural",
+  "tagline": "Ural · 1 Notable Landmarks",
+  "bbox": [
+    62.0185,
+    62.178,
+    86.0305,
+    73.579
+  ],
+  "camera": {
+    "center": [
+      74.0245,
+      67.5766
+    ],
+    "zoom": 4.8,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "yamalo-nenets-mangazeya",
+      "name": "Mangazeya",
+      "built": 1601,
+      "yearDisplay": "1601",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "renaissance",
+      "lat": 66.689441,
+      "lng": 82.253343,
+      "condition": "Human settlement in Yamalo-Nenets, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mangazeya",
+      "notability": 62,
+      "themes": [
+        "historic"
+      ],
+      "location": "Yamalo-Nenets, Ural",
+      "summary": "Mangazeya — Human settlement in Yamalo-Nenets, Russia."
+    }
+  ]
+}

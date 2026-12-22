@@ -1,0 +1,1045 @@
+{
+  "slug": "aragon",
+  "name": "Aragon",
+  "nation": "Eastern Spain",
+  "tagline": "Eastern Spain · 50 Notable Landmarks",
+  "bbox": [
+    -2.1734,
+    39.8522,
+    0.7695,
+    42.9187
+  ],
+  "camera": {
+    "center": [
+      -0.702,
+      41.3855
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "aragon-santa-mar-a-de-obarra",
+      "name": "Santa María de Obarra",
+      "built": 801,
+      "yearDisplay": "801",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.397889,
+      "lng": 0.597389,
+      "condition": "Monastery in Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_María_de_Obarra",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Santa María de Obarra — Monastery in Aragon, Spain."
+    },
+    {
+      "id": "aragon-church-of-san-vicente-in-roda-de-isabena",
+      "name": "Church of San Vicente in Roda de Isabena",
+      "built": 956,
+      "yearDisplay": "956",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.291489,
+      "lng": 0.528342,
+      "condition": "Church in Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roda_de_Isábena_Cathedral",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Roda de Isábena Cathedral",
+      "location": "Aragon, Eastern Spain",
+      "summary": "Church of San Vicente in Roda de Isabena — Church in Aragon, Spain."
+    },
+    {
+      "id": "aragon-monz-n-castle",
+      "name": "Monzón Castle",
+      "built": 1000,
+      "yearDisplay": "1000",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 41.9091,
+      "lng": 0.191633,
+      "condition": "Spanish fortress in Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monzón_Castle",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Monzón Castle — Spanish fortress in Aragon, Spain."
+    },
+    {
+      "id": "aragon-santa-mar-a-de-santa-cruz-de-la-ser-s",
+      "name": "Santa María de Santa Cruz de la Serós",
+      "built": 1001,
+      "yearDisplay": "1001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.522694,
+      "lng": -0.674278,
+      "condition": "Cultural property in Santa Cruz de la Serós, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_María_de_Santa_Cruz_de_la_Serós",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Santa María de Santa Cruz de la Serós — Cultural property in Santa Cruz de la Serós, Aragon, Spain."
+    },
+    {
+      "id": "aragon-loarre-castle",
+      "name": "Loarre Castle",
+      "built": 1020,
+      "yearDisplay": "1020",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 42.325556,
+      "lng": -0.611944,
+      "condition": "Romanesque castle in Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Loarre",
+      "notability": 64,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Castle of Loarre",
+      "location": "Aragon, Eastern Spain",
+      "summary": "Loarre Castle — Romanesque castle in Aragon, Spain."
+    },
+    {
+      "id": "aragon-castle-of-montearag-n",
+      "name": "Castle of Montearagón",
+      "built": 1085,
+      "yearDisplay": "1085",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.153611,
+      "lng": -0.344167,
+      "condition": "Castle in Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Montearagón",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Castle of Montearagón — Castle in Aragon, Spain."
+    },
+    {
+      "id": "aragon-cathedral-of-jaca",
+      "name": "Cathedral of Jaca",
+      "built": 1100,
+      "yearDisplay": "1100",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.570722,
+      "lng": -0.549194,
+      "condition": "Cultural property in Jaca, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jaca_Cathedral",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Jaca Cathedral",
+      "location": "Aragon, Eastern Spain",
+      "summary": "Cathedral of Jaca — Cultural property in Jaca, Aragon, Spain."
+    },
+    {
+      "id": "aragon-tarazona-cathedral",
+      "name": "Tarazona Cathedral",
+      "built": 1162,
+      "yearDisplay": "1162",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 41.902806,
+      "lng": -1.725083,
+      "condition": "Roman Catholic church in Tarazona, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tarazona_Cathedral",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Tarazona Cathedral — Roman Catholic church in Tarazona, Aragon, Spain."
+    },
+    {
+      "id": "aragon-cathedral-of-the-savior-in-his-epiphany-of-zaragoza",
+      "name": "Cathedral of the Savior in his Epiphany of Zaragoza",
+      "aliases": "Cathedral of the Savior of Zaragoza",
+      "built": 1166,
+      "yearDisplay": "1166",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 41.65456,
+      "lng": -0.87585,
+      "location": "Aragon, Eastern Spain",
+      "condition": "UNESCO World Heritage Site · Cathedral of the Roman Catholic Church in Zaragoza, Spain. cultural property in Zaragoza, Aragon, Spain",
+      "summary": "Cathedral of the Savior in his Epiphany of Zaragoza — UNESCO World Heritage Site · Cathedral of the Roman Catholic Church in Zaragoza, Spain. cultural property in Zaragoza, Aragon, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_the_Savior_of_Zaragoza",
+      "notability": 79
+    },
+    {
+      "id": "aragon-teruel-cathedral",
+      "name": "Teruel Cathedral",
+      "built": 1171,
+      "yearDisplay": "1171",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 40.3439,
+      "lng": -1.10722,
+      "location": "Aragon, Eastern Spain",
+      "condition": "UNESCO World Heritage Site · Cathedral in Aragon",
+      "summary": "Teruel Cathedral — UNESCO World Heritage Site · Cathedral in Aragon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teruel_Cathedral",
+      "notability": 73
+    },
+    {
+      "id": "aragon-monastery-of-piedra",
+      "name": "Monastery of Piedra",
+      "built": 1194,
+      "yearDisplay": "1194",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "medieval",
+      "lat": 41.193333,
+      "lng": -1.7825,
+      "condition": "Cultural heritage in Spain. old monastery, founded in the 12th century and disappeared on the occasion of the Spanish confiscation of 1835",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monasterio_de_Piedra",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Monasterio de Piedra",
+      "location": "Aragon, Eastern Spain",
+      "summary": "Monastery of Piedra — Cultural heritage in Spain. old monastery, founded in the 12th century and disappeared on the occasion of the Spanish confiscation of 1835."
+    },
+    {
+      "id": "aragon-albarrac-n-cathedral",
+      "name": "Albarracín Cathedral",
+      "built": 1200,
+      "yearDisplay": "1200",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.406738,
+      "lng": -1.444345,
+      "condition": "Roman Catholic church in Albarracín, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Albarracín_Cathedral",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Albarracín Cathedral — Roman Catholic church in Albarracín, Aragon, Spain."
+    },
+    {
+      "id": "aragon-co-cathedral-of-st-mary",
+      "name": "Co-Cathedral of St. Mary",
+      "built": 1200,
+      "yearDisplay": "1200",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 41.91015,
+      "lng": 0.194497,
+      "condition": "Cultural property in Monzón, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monzón_Cathedral",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Monzón Cathedral",
+      "location": "Aragon, Eastern Spain",
+      "summary": "Co-Cathedral of St. Mary — Cultural property in Monzón, Aragon, Spain."
+    },
+    {
+      "id": "aragon-holy-cathedral-church-of-the-transfiguration-of-the-lord",
+      "name": "Holy Cathedral Church of the Transfiguration of the Lord",
+      "built": 1294,
+      "yearDisplay": "1294",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.140444,
+      "lng": -0.408083,
+      "condition": "Cultural property in Huesca, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Huesca_Cathedral",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Huesca Cathedral",
+      "location": "Aragon, Eastern Spain",
+      "summary": "Holy Cathedral Church of the Transfiguration of the Lord — Cultural property in Huesca, Aragon, Spain."
+    },
+    {
+      "id": "aragon-leaning-tower-of-zaragoza",
+      "name": "Leaning Tower of Zaragoza",
+      "built": 1504,
+      "yearDisplay": "1504",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "renaissance",
+      "lat": 41.6549,
+      "lng": -0.88207,
+      "condition": "Tower in Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Zaragoza",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Leaning Tower of Zaragoza — Tower in Aragon, Spain."
+    },
+    {
+      "id": "aragon-barbastro-cathedral",
+      "name": "Barbastro Cathedral",
+      "built": 1517,
+      "yearDisplay": "1517",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 42.036,
+      "lng": 0.1224,
+      "condition": "Cultural property in Barbastro, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Barbastro_Cathedral",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Barbastro Cathedral — Cultural property in Barbastro, Aragon, Spain."
+    },
+    {
+      "id": "aragon-charterhouse-of-aula-dei",
+      "name": "Charterhouse of Aula Dei",
+      "built": 1563,
+      "yearDisplay": "1563",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 41.731575,
+      "lng": -0.812419,
+      "condition": "Monastery in Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Charterhouse_of_Aula_Dei",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Charterhouse of Aula Dei — Monastery in Aragon, Spain."
+    },
+    {
+      "id": "aragon-basilica-of-our-lady-of-the-pillar",
+      "name": "Basilica of Our Lady of the Pillar",
+      "aliases": "Cathedral-Basilica of Our Lady of the Pillar",
+      "built": 1681,
+      "yearDisplay": "1681",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 41.656882,
+      "lng": -0.878327,
+      "location": "Aragon, Eastern Spain",
+      "condition": "Co-cathedral and minor basilica of the Roman Catholic Church in Zaragoza, Aragon, Spain",
+      "summary": "Basilica of Our Lady of the Pillar — Co-cathedral and minor basilica of the Roman Catholic Church in Zaragoza, Aragon, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral-Basilica_of_Our_Lady_of_the_Pillar",
+      "notability": 80
+    },
+    {
+      "id": "aragon-birth-house-of-goya",
+      "name": "birth house of Goya",
+      "built": 1800,
+      "yearDisplay": "1800",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 41.342389,
+      "lng": -0.95875,
+      "condition": "Cultural property in Fuendetodos, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Casa_natal_de_Goya",
+      "notability": 31,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Casa natal de Goya",
+      "location": "Aragon, Eastern Spain",
+      "summary": "birth house of Goya — Cultural property in Fuendetodos, Aragon, Spain."
+    },
+    {
+      "id": "aragon-saragossa-museum",
+      "name": "Saragossa Museum",
+      "built": 1836,
+      "yearDisplay": "1836",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.6482,
+      "lng": -0.8786,
+      "condition": "Cultural property in Zaragoza, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zaragoza_Museum",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Zaragoza Museum",
+      "location": "Aragon, Eastern Spain",
+      "summary": "Saragossa Museum — Cultural property in Zaragoza, Aragon, Spain."
+    },
+    {
+      "id": "aragon-aljafer-a",
+      "name": "Aljafería",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.65649,
+      "lng": -0.89708,
+      "location": "Aragon, Eastern Spain",
+      "condition": "UNESCO World Heritage Site · Cultural property in Zaragoza, Aragon, Spain",
+      "summary": "Aljafería — UNESCO World Heritage Site · Cultural property in Zaragoza, Aragon, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aljafería",
+      "notability": 91
+    },
+    {
+      "id": "aragon-almonacid-de-la-cuba-dam",
+      "name": "Almonacid de la Cuba Dam",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.274833,
+      "lng": -0.788191,
+      "condition": "Gravity dam in Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Almonacid_de_la_Cuba_Dam",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Almonacid de la Cuba Dam — Gravity dam in Aragon, Spain."
+    },
+    {
+      "id": "aragon-augusta-bilbilis",
+      "name": "Augusta Bilbilis",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.381389,
+      "lng": -1.603056,
+      "condition": "City of Ancient Rome in Hispania, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bilbilis",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Augusta Bilbilis — City of Ancient Rome in Hispania, Aragon, Spain."
+    },
+    {
+      "id": "aragon-canfranc-international-railway-station",
+      "name": "Canfranc International railway station",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 42.751389,
+      "lng": -0.514167,
+      "condition": "Railway station in Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canfranc_International_railway_station",
+      "notability": 58,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Canfranc International railway station — Railway station in Aragon, Spain."
+    },
+    {
+      "id": "aragon-castle-of-peracense",
+      "name": "Castle of Peracense",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 40.637,
+      "lng": -1.4805,
+      "condition": "Castle in Peracense, province of Teruel, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Peracense",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Castle of Peracense — Castle in Peracense, province of Teruel, Aragon, Spain."
+    },
+    {
+      "id": "aragon-castle-of-the-calatravos",
+      "name": "Castle of the Calatravos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 41.048311,
+      "lng": -0.13265,
+      "condition": "Cultural property in Alcañiz, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_the_Calatravos",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Castle of the Calatravos — Cultural property in Alcañiz, Aragon, Spain."
+    },
+    {
+      "id": "aragon-celsa",
+      "name": "Celsa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.373673,
+      "lng": -0.432675,
+      "condition": "Human settlement in Velilla de Ebro, Zaragoza Province, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Celsa_(Roman_city)",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Celsa — Human settlement in Velilla de Ebro, Zaragoza Province, Aragon, Spain."
+    },
+    {
+      "id": "aragon-collegiate-church-of-santa-mar-a",
+      "name": "Collegiate church of Santa María",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.354056,
+      "lng": -1.645056,
+      "condition": "UNESCO World Heritage Site · Catholic parish church in the town of Zaragoza, Calatayud, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Colegiata_de_Santa_Maria_la_Mayor,_Calatayud",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Colegiata de Santa Maria la Mayor, Calatayud",
+      "location": "Aragon, Eastern Spain",
+      "summary": "Collegiate church of Santa María — UNESCO World Heritage Site · Catholic parish church in the town of Zaragoza, Calatayud, Aragon, Spain."
+    },
+    {
+      "id": "aragon-plaza-de-nuestra-se-ora-del-pilar",
+      "name": "Plaza de Nuestra Señora del Pilar",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.656389,
+      "lng": -0.878611,
+      "condition": "Square in Zaragoza, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Plaza_of_Our_Lady_of_the_Pillar",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Plaza of Our Lady of the Pillar",
+      "location": "Aragon, Eastern Spain",
+      "summary": "Plaza de Nuestra Señora del Pilar — Square in Zaragoza, Aragon, Spain."
+    },
+    {
+      "id": "aragon-pr-ncipe-felipe-arena",
+      "name": "Príncipe Felipe Arena",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.635339,
+      "lng": -0.866272,
+      "condition": "Pabellón multifuncional en Zaragoza in Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pabellón_Príncipe_Felipe",
+      "notability": 39,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Pabellón Príncipe Felipe",
+      "location": "Aragon, Eastern Spain",
+      "summary": "Príncipe Felipe Arena — Pabellón multifuncional en Zaragoza in Aragon, Spain."
+    },
+    {
+      "id": "aragon-pyr-n-es-mont-perdu-world-heritage-site",
+      "name": "Pyrénées – Mont Perdu World Heritage Site",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 42.65,
+      "lng": 0.05,
+      "condition": "UNESCO World Heritage Site in Spain and France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyrénées_–_Mont_Perdu_World_Heritage_Site",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Pyrénées – Mont Perdu World Heritage Site — UNESCO World Heritage Site in Spain and France."
+    },
+    {
+      "id": "aragon-san-pablo-zaragoza",
+      "name": "San Pablo (Zaragoza)",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.656083,
+      "lng": -0.886111,
+      "condition": "UNESCO World Heritage Site · Catholic parish church in Zaragoza, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Pablo_(Zaragoza)",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "San Pablo (Zaragoza) — UNESCO World Heritage Site · Catholic parish church in Zaragoza, Aragon, Spain."
+    },
+    {
+      "id": "aragon-san-pedro-church",
+      "name": "San Pedro Church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.342556,
+      "lng": -1.106333,
+      "condition": "UNESCO World Heritage Site · Cultural property in Teruel, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Pedro,_Teruel",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "San Pedro, Teruel",
+      "location": "Aragon, Eastern Spain",
+      "summary": "San Pedro Church — UNESCO World Heritage Site · Cultural property in Teruel, Aragon, Spain."
+    },
+    {
+      "id": "aragon-torre-de-san-mart-n",
+      "name": "Torre de San Martín",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 40.3443,
+      "lng": -1.10933,
+      "condition": "UNESCO World Heritage Site · Cultural property in Teruel, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Torre_de_San_Martín",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Torre de San Martín — UNESCO World Heritage Site · Cultural property in Teruel, Aragon, Spain."
+    },
+    {
+      "id": "aragon-basilica-of-saint-engratia",
+      "name": "Basilica of Saint Engratia",
+      "built": 1891,
+      "yearDisplay": "1891",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 41.648889,
+      "lng": -0.882778,
+      "condition": "Basilica church in Zaragoza, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Santa_Engracia_de_Zaragoza",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Church of Santa Engracia de Zaragoza",
+      "location": "Aragon, Eastern Spain",
+      "summary": "Basilica of Saint Engratia — Basilica church in Zaragoza, Aragon, Spain."
+    },
+    {
+      "id": "aragon-tower-of-iglesia-de-san-salvador",
+      "name": "Tower of Iglesia de San Salvador",
+      "built": 1911,
+      "yearDisplay": "1911",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 40.342096,
+      "lng": -1.108091,
+      "condition": "UNESCO World Heritage Site · Mudéjar bell tower located in Teruel, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tower_of_the_church_of_San_Salvador",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Tower of the church of San Salvador",
+      "location": "Aragon, Eastern Spain",
+      "summary": "Tower of Iglesia de San Salvador — UNESCO World Heritage Site · Mudéjar bell tower located in Teruel, Aragon, Spain."
+    },
+    {
+      "id": "aragon-ordesa-y-monte-perdido-national-park",
+      "name": "Ordesa y Monte Perdido National Park",
+      "built": 1918,
+      "yearDisplay": "1918",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 42.671667,
+      "lng": 0.055556,
+      "condition": "National park in Aragón, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ordesa_y_Monte_Perdido_National_Park",
+      "notability": 65,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Ordesa y Monte Perdido National Park — National park in Aragón, Spain."
+    },
+    {
+      "id": "aragon-aneto",
+      "name": "Aneto",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 42.630992,
+      "lng": 0.656686,
+      "location": "Aragon, Eastern Spain",
+      "condition": "Highest mountain of the Pyrenees in Aragon",
+      "summary": "Aneto — Highest mountain of the Pyrenees in Aragon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aneto",
+      "notability": 84
+    },
+    {
+      "id": "aragon-cilindro-de-marbor",
+      "name": "Cilindro de Marboré",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.684722,
+      "lng": 0.023889,
+      "condition": "Mountain in the Spanish Pyrenees, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cilindro_de_Marboré",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Cilindro de Marboré — Mountain in the Spanish Pyrenees, Aragon, Spain."
+    },
+    {
+      "id": "aragon-collarada",
+      "name": "Collarada",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.714181,
+      "lng": -0.470547,
+      "condition": "Mountain in the Spanish Pyrenees, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Collarada",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Collarada — Mountain in the Spanish Pyrenees, Aragon, Spain."
+    },
+    {
+      "id": "aragon-el-turb-n",
+      "name": "El Turbón",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.418889,
+      "lng": 0.513889,
+      "condition": "Mountain in the Spanish Pyrenees, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Turbón",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "El Turbón — Mountain in the Spanish Pyrenees, Aragon, Spain."
+    },
+    {
+      "id": "aragon-laguna-de-gallocanta",
+      "name": "Laguna de Gallocanta",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.966667,
+      "lng": -1.497222,
+      "condition": "Lake in Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Laguna_de_Gallocanta",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Laguna de Gallocanta — Lake in Aragon, Spain."
+    },
+    {
+      "id": "aragon-maladeta",
+      "name": "Maladeta",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.647222,
+      "lng": 0.639444,
+      "condition": "Mountain in the Spanish Pyrenees, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maladeta",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Maladeta — Mountain in the Spanish Pyrenees, Aragon, Spain."
+    },
+    {
+      "id": "aragon-mallos-de-riglos",
+      "name": "Mallos de Riglos",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.351389,
+      "lng": -0.724167,
+      "condition": "Mountain in Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mallos_de_Riglos",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Mallos de Riglos — Mountain in Aragon, Spain."
+    },
+    {
+      "id": "aragon-monte-perdido",
+      "name": "Monte Perdido",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 42.673889,
+      "lng": 0.033333,
+      "location": "Aragon, Eastern Spain",
+      "condition": "Mountain in Huesca, next to the border with France in Aragon",
+      "summary": "Monte Perdido — Mountain in Huesca, next to the border with France in Aragon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_Perdido",
+      "notability": 71
+    },
+    {
+      "id": "aragon-pic-du-taillon",
+      "name": "Pic du Taillon",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.6936,
+      "lng": -0.05139,
+      "condition": "Mountain in France, Aragon",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pic_du_Taillon",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Pic du Taillon — Mountain in France, Aragon."
+    },
+    {
+      "id": "aragon-pico-posets",
+      "name": "Pico Posets",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.654481,
+      "lng": 0.4352,
+      "condition": "Mountain in the Spanish Pyrenees, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pico_Posets",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Pico Posets — Mountain in the Spanish Pyrenees, Aragon, Spain."
+    },
+    {
+      "id": "aragon-sierra-de-javalambre",
+      "name": "Sierra de Javalambre",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.097139,
+      "lng": -1.024722,
+      "condition": "Mountain in Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sierra_de_Javalambre",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Sierra de Javalambre — Mountain in Aragon, Spain."
+    },
+    {
+      "id": "aragon-estadio-el-alcoraz",
+      "name": "Estadio El Alcoraz",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 42.131944,
+      "lng": -0.424444,
+      "condition": "Football stadium in Huesca, Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_El_Alcoraz",
+      "notability": 48,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "Estadio El Alcoraz — Football stadium in Huesca, Aragon, Spain."
+    },
+    {
+      "id": "aragon-motorland-arag-n",
+      "name": "MotorLand Aragón",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 41.07968,
+      "lng": -0.18724,
+      "condition": "Race track in Aragon, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/MotorLand_Aragón",
+      "notability": 59,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Aragon, Eastern Spain",
+      "summary": "MotorLand Aragón — Race track in Aragon, Spain."
+    }
+  ]
+}

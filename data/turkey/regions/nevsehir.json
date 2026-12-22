@@ -1,0 +1,108 @@
+{
+  "slug": "nevsehir",
+  "name": "Nevşehir",
+  "nation": "Central Anatolia",
+  "tagline": "Central Anatolia · 4 Notable Landmarks",
+  "bbox": [
+    34.2062,
+    38.3484,
+    35.0754,
+    39.4044
+  ],
+  "camera": {
+    "center": [
+      34.6408,
+      38.8764
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "nevsehir-kaymakli-underground-city",
+      "name": "Kaymakli Underground City",
+      "built": 500,
+      "yearDisplay": "500",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 38.459995,
+      "lng": 34.752265,
+      "condition": "Archeological site in Nevşehir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaymakli_underground_city",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Nevşehir, Central Anatolia",
+      "summary": "Kaymakli Underground City — Archeological site in Nevşehir, Turkey."
+    },
+    {
+      "id": "nevsehir-g-reme-national-park",
+      "name": "Göreme National Park",
+      "aliases": "Göreme Historical National Park",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 38.652778,
+      "lng": 34.863056,
+      "location": "Nevşehir, Central Anatolia",
+      "condition": "National park in Nevşehir, Turkey",
+      "summary": "Göreme National Park — National park in Nevşehir, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Göreme_Historical_National_Park",
+      "notability": 69
+    },
+    {
+      "id": "nevsehir-zelve-village",
+      "name": "Zelve village",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.669167,
+      "lng": 34.864167,
+      "condition": "Byzantine-era settlement in Cappadocia, Nevşehir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zelve_Monastery",
+      "notability": 34,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Zelve Monastery",
+      "location": "Nevşehir, Central Anatolia",
+      "summary": "Zelve village — Byzantine-era settlement in Cappadocia, Nevşehir, Turkey."
+    },
+    {
+      "id": "nevsehir-haji-bektash-veli-complex",
+      "name": "Haji Bektash Veli complex",
+      "built": 1964,
+      "yearDisplay": "1964",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "modern",
+      "lat": 38.942778,
+      "lng": 34.562222,
+      "condition": "Cultural monument in Nevşehir province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Haji_Bektash_Veli_Complex",
+      "notability": 39,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Nevşehir, Central Anatolia",
+      "summary": "Haji Bektash Veli complex — Cultural monument in Nevşehir province, Turkey."
+    }
+  ]
+}

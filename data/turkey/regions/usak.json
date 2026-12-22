@@ -1,0 +1,43 @@
+{
+  "slug": "usak",
+  "name": "Uşak",
+  "nation": "Aegean",
+  "tagline": "Aegean · 1 Notable Landmarks",
+  "bbox": [
+    28.8385,
+    38.2122,
+    29.8888,
+    38.8851
+  ],
+  "camera": {
+    "center": [
+      29.3636,
+      38.5487
+    ],
+    "zoom": 9.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "usak-pepuza",
+      "name": "Pepuza",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.408056,
+      "lng": 29.461389,
+      "condition": "Ancient city of Phrygia in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pepuza",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Uşak, Aegean",
+      "summary": "Pepuza — Ancient city of Phrygia in modern-day Turkey."
+    }
+  ]
+}

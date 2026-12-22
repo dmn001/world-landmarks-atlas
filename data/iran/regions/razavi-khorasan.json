@@ -1,0 +1,395 @@
+{
+  "slug": "razavi-khorasan",
+  "name": "Razavi Khorasan",
+  "nation": "Eastern Iran",
+  "tagline": "Eastern Iran · 18 Notable Landmarks",
+  "bbox": [
+    56.2105,
+    32.7486,
+    61.29,
+    37.901
+  ],
+  "camera": {
+    "center": [
+      58.7503,
+      35.3248
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "razavi-khorasan-imam-reza-shrine",
+      "name": "Imam Reza Shrine",
+      "built": 1418,
+      "yearDisplay": "1418",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 36.287972,
+      "lng": 59.615694,
+      "location": "Razavi Khorasan, Eastern Iran",
+      "condition": "Shrine in Mashhad, Iranian national heritage site in Razavi Khorasan",
+      "summary": "Imam Reza Shrine — Shrine in Mashhad, Iranian national heritage site in Razavi Khorasan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Imam_Reza_Shrine",
+      "notability": 80
+    },
+    {
+      "id": "razavi-khorasan-ahmad-e-jam-mausoleum",
+      "name": "Ahmad-e Jam Mausoleum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 35.247315,
+      "lng": 60.62947,
+      "condition": "Mausoleum in Torbat-e Jam, Iranian national heritage site in Razavi Khorasan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sheikh_Ahmad-e_Jami_Mausoleum",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Sheikh Ahmad-e Jami Mausoleum",
+      "location": "Razavi Khorasan, Eastern Iran",
+      "summary": "Ahmad-e Jam Mausoleum — Mausoleum in Torbat-e Jam, Iranian national heritage site in Razavi Khorasan, Iran."
+    },
+    {
+      "id": "razavi-khorasan-aliabad-e-keshmar-tower",
+      "name": "Aliabad-e Keshmar Tower",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 35.291944,
+      "lng": 58.103139,
+      "condition": "Mausoleum tower in Bardaskan County, Iranian national heritage site in Razavi Khorasan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aliabad_Tower",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Aliabad Tower",
+      "location": "Razavi Khorasan, Eastern Iran",
+      "summary": "Aliabad-e Keshmar Tower — Mausoleum tower in Bardaskan County, Iranian national heritage site in Razavi Khorasan, Iran."
+    },
+    {
+      "id": "razavi-khorasan-atashgah-castle",
+      "name": "Atashgah Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 35.316722,
+      "lng": 58.385833,
+      "condition": "Castle in Kashmar County, Razavi Khorasan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Atashgah_Castle",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Razavi Khorasan, Eastern Iran",
+      "summary": "Atashgah Castle — Castle in Kashmar County, Razavi Khorasan, Iran."
+    },
+    {
+      "id": "razavi-khorasan-attar-mausoleum",
+      "name": "Attar Mausoleum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.167142,
+      "lng": 58.807036,
+      "condition": "Mausoleum in Nishapur County, Iranian national heritage site in Razavi Khorasan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Attar_of_Nishapur",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Mausoleum of Attar of Nishapur",
+      "location": "Razavi Khorasan, Eastern Iran",
+      "summary": "Attar Mausoleum — Mausoleum in Nishapur County, Iranian national heritage site in Razavi Khorasan, Iran."
+    },
+    {
+      "id": "razavi-khorasan-ferdowsi-mausoleum",
+      "name": "Ferdowsi Mausoleum",
+      "aliases": "Tomb of Ferdowsi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 36.486131,
+      "lng": 59.517539,
+      "location": "Razavi Khorasan, Eastern Iran",
+      "condition": "Mausoleum in Tus, Iranian national heritage site in Razavi Khorasan",
+      "summary": "Ferdowsi Mausoleum — Mausoleum in Tus, Iranian national heritage site in Razavi Khorasan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Ferdowsi",
+      "notability": 58
+    },
+    {
+      "id": "razavi-khorasan-goharshad-mosque",
+      "name": "Goharshad Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.2875,
+      "lng": 59.614722,
+      "condition": "A historic mosque in Mashhad, Razavi Khorasan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Goharshad_Mosque",
+      "notability": 63,
+      "themes": [
+        "historic"
+      ],
+      "location": "Razavi Khorasan, Eastern Iran",
+      "summary": "Goharshad Mosque — A historic mosque in Mashhad, Razavi Khorasan, Iran."
+    },
+    {
+      "id": "razavi-khorasan-haruniyeh-mausoleum",
+      "name": "Haruniyeh Mausoleum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.479861,
+      "lng": 59.506806,
+      "condition": "Mausoleum and khanqah in Tus, Iranian national heritage site in Razavi Khorasan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Haruniyeh_Dome",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Haruniyeh Dome",
+      "location": "Razavi Khorasan, Eastern Iran",
+      "summary": "Haruniyeh Mausoleum — Mausoleum and khanqah in Tus, Iranian national heritage site in Razavi Khorasan, Iran."
+    },
+    {
+      "id": "razavi-khorasan-hassan-modarres-mausoleum",
+      "name": "Hassan Modarres Mausoleum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 35.231111,
+      "lng": 58.453444,
+      "condition": "Mausoleum in Kashmar, Iranian national heritage site in Razavi Khorasan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Hassan_Modarres",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Tomb of Hassan Modarres",
+      "location": "Razavi Khorasan, Eastern Iran",
+      "summary": "Hassan Modarres Mausoleum — Mausoleum in Kashmar, Iranian national heritage site in Razavi Khorasan, Iran."
+    },
+    {
+      "id": "razavi-khorasan-imamzadeh-hamzah",
+      "name": "Imamzadeh Hamzah",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 35.241583,
+      "lng": 58.472222,
+      "condition": "Imamzadeh in Kashmar, Iranian national heritage site in Razavi Khorasan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Imamzadeh_Hamzeh,_Kashmar",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Imamzadeh Hamzeh, Kashmar",
+      "location": "Razavi Khorasan, Eastern Iran",
+      "summary": "Imamzadeh Hamzah — Imamzadeh in Kashmar, Iranian national heritage site in Razavi Khorasan, Iran."
+    },
+    {
+      "id": "razavi-khorasan-nader-shah-mausoleum",
+      "name": "Nader Shah Mausoleum",
+      "aliases": "Tomb of Nader Shah",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 36.294861,
+      "lng": 59.610439,
+      "location": "Razavi Khorasan, Eastern Iran",
+      "condition": "Mausoleum in Mashhad, Iranian national heritage site in Razavi Khorasan",
+      "summary": "Nader Shah Mausoleum — Mausoleum in Mashhad, Iranian national heritage site in Razavi Khorasan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Nader_Shah",
+      "notability": 48
+    },
+    {
+      "id": "razavi-khorasan-omar-khayyam-mausoleum",
+      "name": "Omar Khayyam Mausoleum",
+      "aliases": "Mausoleum of Omar Khayyám",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 36.165886,
+      "lng": 58.822231,
+      "location": "Razavi Khorasan, Eastern Iran",
+      "condition": "Mausoleum in Nishapur County, Iranian national heritage site in Razavi Khorasan",
+      "summary": "Omar Khayyam Mausoleum — Mausoleum in Nishapur County, Iranian national heritage site in Razavi Khorasan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Omar_Khayyám",
+      "notability": 48
+    },
+    {
+      "id": "razavi-khorasan-persian-qanat",
+      "name": "Persian Qanat",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 34.29,
+      "lng": 58.654444,
+      "location": "Razavi Khorasan, Eastern Iran",
+      "condition": "UNESCO World Heritage Site in Razavi Khorasan, Iran",
+      "summary": "Persian Qanat — UNESCO World Heritage Site in Razavi Khorasan, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Persian_Qanat",
+      "notability": 54
+    },
+    {
+      "id": "razavi-khorasan-sharaf-caravanserai",
+      "name": "Sharaf Caravanserai",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.266389,
+      "lng": 60.655278,
+      "condition": "Caravanserai in Sarakhs County, Iranian national heritage site and World heritage site in Razavi Khorasan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ribat-i_Sharaf",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Ribat-i Sharaf",
+      "location": "Razavi Khorasan, Eastern Iran",
+      "summary": "Sharaf Caravanserai — Caravanserai in Sarakhs County, Iranian national heritage site and World heritage site in Razavi Khorasan, Iran."
+    },
+    {
+      "id": "razavi-khorasan-sun-palace",
+      "name": "Sun Palace",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.995083,
+      "lng": 59.766917,
+      "condition": "Palace in Kalat, Iranian national heritage site in Razavi Khorasan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sun_Palace",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Razavi Khorasan, Eastern Iran",
+      "summary": "Sun Palace — Palace in Kalat, Iranian national heritage site in Razavi Khorasan, Iran."
+    },
+    {
+      "id": "razavi-khorasan-zozan",
+      "name": "Zozan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 34.3475,
+      "lng": 59.869444,
+      "condition": "Village in Khaf County, Razavi Khorasan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zuzan",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Zuzan",
+      "location": "Razavi Khorasan, Eastern Iran",
+      "summary": "Zozan — Village in Khaf County, Razavi Khorasan, Iran."
+    },
+    {
+      "id": "razavi-khorasan-mount-binalud",
+      "name": "Mount Binalud",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.426389,
+      "lng": 58.849167,
+      "condition": "Mountain in Razavi Khorasan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Binalud",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Razavi Khorasan, Eastern Iran",
+      "summary": "Mount Binalud — Mountain in Razavi Khorasan, Iran."
+    },
+    {
+      "id": "razavi-khorasan-imam-reza-stadium",
+      "name": "Imam Reza Stadium",
+      "built": 2017,
+      "yearDisplay": "2017",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 36.326111,
+      "lng": 59.570278,
+      "condition": "Stadium in Mashhad, Razavi Khorasan, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Imam_Reza_Stadium",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Razavi Khorasan, Eastern Iran",
+      "summary": "Imam Reza Stadium — Stadium in Mashhad, Razavi Khorasan, Iran."
+    }
+  ]
+}

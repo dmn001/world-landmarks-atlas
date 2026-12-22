@@ -1,0 +1,1056 @@
+{
+  "slug": "catalonia",
+  "name": "Catalonia",
+  "nation": "Eastern Spain",
+  "tagline": "Eastern Spain · 50 Notable Landmarks",
+  "bbox": [
+    0.1675,
+    40.5262,
+    3.3177,
+    42.8466
+  ],
+  "camera": {
+    "center": [
+      1.7426,
+      41.6864
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "catalonia-girona-cathedral",
+      "name": "Girona Cathedral",
+      "built": 1100,
+      "yearDisplay": "1100",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 41.9875,
+      "lng": 2.826389,
+      "condition": "Roman Catholic church in Girona, Catalonia (Spain)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Girona_Cathedral",
+      "notability": 62,
+      "themes": [
+        "historic"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Girona Cathedral — Roman Catholic church in Girona, Catalonia (Spain)."
+    },
+    {
+      "id": "catalonia-poblet-abbey",
+      "name": "Poblet Abbey",
+      "built": 1150,
+      "yearDisplay": "1150",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 41.380833,
+      "lng": 1.0825,
+      "location": "Catalonia, Eastern Spain",
+      "condition": "UNESCO World Heritage Site · Monastery in Prades mountains, Catalonia. Spain",
+      "summary": "Poblet Abbey — UNESCO World Heritage Site · Monastery in Prades mountains, Catalonia. Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Poblet_Abbey",
+      "notability": 101
+    },
+    {
+      "id": "catalonia-cathedral-of-the-holy-cross-and-saint-eulalia",
+      "name": "Barcelona Cathedral",
+      "aliases": "Cathedral of the Holy Cross and Saint Eulalia",
+      "built": 1298,
+      "yearDisplay": "1298",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 41.383889,
+      "lng": 2.176389,
+      "location": "Catalonia, Eastern Spain",
+      "condition": "Gothic cathedral and seat of the Archbishop of Barcelona, Catalonia, Spain",
+      "summary": "Barcelona Cathedral — Gothic cathedral and seat of the Archbishop of Barcelona, Catalonia, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Barcelona_Cathedral",
+      "notability": 90
+    },
+    {
+      "id": "catalonia-basilica-of-our-lady-of-the-pine-tree",
+      "name": "Basilica of Our Lady of the Pine Tree",
+      "built": 1320,
+      "yearDisplay": "1320",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 41.382222,
+      "lng": 2.173889,
+      "condition": "Cultural property in Barcelona, Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Maria_del_Pi,_Barcelona",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Santa Maria del Pi, Barcelona",
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Basilica of Our Lady of the Pine Tree — Cultural property in Barcelona, Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-basilica-of-our-lady-of-the-sea",
+      "name": "Basilica of Our Lady of the Sea",
+      "built": 1329,
+      "yearDisplay": "1329",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 41.383611,
+      "lng": 2.181944,
+      "condition": "Church in Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Maria_del_Mar,_Barcelona",
+      "notability": 70,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Santa Maria del Mar, Barcelona",
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Basilica of Our Lady of the Sea — Church in Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-montju-c-castle",
+      "name": "Montjuïc Castle",
+      "built": 1641,
+      "yearDisplay": "1641",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 41.36342,
+      "lng": 2.16617,
+      "condition": "Cultural property in Barcelona, Spain (European Union)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Montjuïc_Castle",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Montjuïc Castle — Cultural property in Barcelona, Spain (European Union)."
+    },
+    {
+      "id": "catalonia-archaeological-ensemble-of-t-rraco",
+      "name": "Archaeological Ensemble of Tárraco",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 41.114722,
+      "lng": 1.259306,
+      "condition": "World Heritage site in Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Archaeological_Ensemble_of_Tárraco",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Archaeological Ensemble of Tárraco — World Heritage site in Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-camp-nou",
+      "name": "Camp Nou",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.380833,
+      "lng": 2.122778,
+      "location": "Catalonia, Eastern Spain",
+      "condition": "Football stadium in Barcelona, Catalonia, Spain",
+      "summary": "Camp Nou — Football stadium in Barcelona, Catalonia, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Camp_Nou",
+      "notability": 138
+    },
+    {
+      "id": "catalonia-casa-vicens",
+      "name": "Casa Vicens",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.403487,
+      "lng": 2.150643,
+      "location": "Catalonia, Eastern Spain",
+      "condition": "Family residence in Barcelona (Catalonia, Spain), designed by Antoni Gaudí",
+      "summary": "Casa Vicens — Family residence in Barcelona (Catalonia, Spain), designed by Antoni Gaudí.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Casa_Vicens",
+      "notability": 74
+    },
+    {
+      "id": "catalonia-catalan-romanesque-churches-of-the-vall-de-bo",
+      "name": "Catalan Romanesque Churches of the Vall de Boí",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 42.504722,
+      "lng": 0.803611,
+      "condition": "UNESCO World Heritage Site · Set of nine Early Romanesque churches in the Vall de Boí, Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Catalan_Romanesque_Churches_of_the_Vall_de_Boí",
+      "notability": 70,
+      "themes": [
+        "historic"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Catalan Romanesque Churches of the Vall de Boí — UNESCO World Heritage Site · Set of nine Early Romanesque churches in the Vall de Boí, Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-emp-ries",
+      "name": "Empúries",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 42.134722,
+      "lng": 3.120556,
+      "condition": "Archaeological site on coast of the Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Empúries",
+      "notability": 67,
+      "themes": [
+        "historic"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Empúries — Archaeological site on coast of the Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-gran-teatre-del-liceu",
+      "name": "Gran Teatre del Liceu",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.380278,
+      "lng": 2.173611,
+      "condition": "Opera house in Barcelona, Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Liceu",
+      "notability": 63,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Gran Teatre del Liceu — Opera house in Barcelona, Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-la-rambla",
+      "name": "La Rambla",
+      "aliases": "La Rambla, Barcelona",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.381389,
+      "lng": 2.173056,
+      "location": "Catalonia, Eastern Spain",
+      "condition": "Thoroughfare in Barcelona, Catalonia, Spain",
+      "summary": "La Rambla — Thoroughfare in Barcelona, Catalonia, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Rambla,_Barcelona",
+      "notability": 79
+    },
+    {
+      "id": "catalonia-montju-c-circuit",
+      "name": "Montjuïc circuit",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.36611,
+      "lng": 2.15194,
+      "condition": "Former street circuit located on the Montjuïc mountain in Barcelona, Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Montjuïc_Circuit",
+      "notability": 53,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Montjuïc circuit — Former street circuit located on the Montjuïc mountain in Barcelona, Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-national-expiatory-basilica-of-the-sacred-heart-of-jesus",
+      "name": "National Expiatory Basilica of the Sacred Heart of Jesus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 41.422075,
+      "lng": 2.118861,
+      "condition": "Church in Barcelona, Spain (European Union)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_Expiatori_del_Sagrat_Cor",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Temple Expiatori del Sagrat Cor",
+      "location": "Catalonia, Eastern Spain",
+      "summary": "National Expiatory Basilica of the Sacred Heart of Jesus — Church in Barcelona, Spain (European Union)."
+    },
+    {
+      "id": "catalonia-palau-blaugrana",
+      "name": "Palau Blaugrana",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.380081,
+      "lng": 2.12005,
+      "condition": "Sporting arena in Barcelona, Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palau_Blaugrana",
+      "notability": 58,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Palau Blaugrana — Sporting arena in Barcelona, Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-palau-de-la-m-sica-catalana",
+      "name": "Palau de la Música Catalana",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.387667,
+      "lng": 2.175278,
+      "location": "Catalonia, Eastern Spain",
+      "condition": "Concert hall in Barcelona, Catalonia, Spain",
+      "summary": "Palau de la Música Catalana — Concert hall in Barcelona, Catalonia, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palau_de_la_Música_Catalana",
+      "notability": 86
+    },
+    {
+      "id": "catalonia-park-g-ell",
+      "name": "Park Güell",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.413611,
+      "lng": 2.152778,
+      "location": "Catalonia, Eastern Spain",
+      "condition": "Public park system in Barcelona, Catalonia, Spain",
+      "summary": "Park Güell — Public park system in Barcelona, Catalonia, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Park_Güell",
+      "notability": 102
+    },
+    {
+      "id": "catalonia-pla-a-de-catalunya",
+      "name": "Plaça de Catalunya",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.387031,
+      "lng": 2.170079,
+      "condition": "Historical public square in Barcelona, Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Plaça_de_Catalunya",
+      "notability": 67,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Plaça de Catalunya — Historical public square in Barcelona, Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-tarraco",
+      "name": "Tarraco",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.116478,
+      "lng": 1.255231,
+      "location": "Catalonia, Eastern Spain",
+      "condition": "UNESCO World Heritage Site · Ancient city on the site of modern Tarragona, Catalonia, Spain",
+      "summary": "Tarraco — UNESCO World Heritage Site · Ancient city on the site of modern Tarragona, Catalonia, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tarraco",
+      "notability": 88
+    },
+    {
+      "id": "catalonia-torre-de-collserola",
+      "name": "Torre de Collserola",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 41.417222,
+      "lng": 2.114167,
+      "condition": "A telecommunications tower in Barcelona, Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Torre_de_Collserola",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Torre de Collserola — A telecommunications tower in Barcelona, Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-parc-de-la-ciutadella",
+      "name": "Parc de la Ciutadella",
+      "built": 1872,
+      "yearDisplay": "1872",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.388111,
+      "lng": 2.187517,
+      "condition": "Urban park in Barcelona, Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Parc_de_la_Ciutadella",
+      "notability": 65,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Parc de la Ciutadella — Urban park in Barcelona, Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-casa-batll",
+      "name": "Casa Batlló",
+      "built": 1877,
+      "yearDisplay": "1877",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.39158,
+      "lng": 2.16492,
+      "location": "Catalonia, Eastern Spain",
+      "condition": "Modernist building in Barcelona, Catalonia",
+      "summary": "Casa Batlló — Modernist building in Barcelona, Catalonia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Casa_Batlló",
+      "notability": 100
+    },
+    {
+      "id": "catalonia-basilica-and-expiatory-church-of-the-holy-family",
+      "name": "Sagrada Família",
+      "aliases": "Basilica and Expiatory Church of the Holy Family",
+      "built": 1882,
+      "yearDisplay": "1882",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.40369,
+      "lng": 2.17433,
+      "location": "Catalonia, Eastern Spain",
+      "condition": "UNESCO World Heritage Site · Basilica under construction since 1882 in Barcelona, Catalonia, Spain",
+      "summary": "Sagrada Família — UNESCO World Heritage Site · Basilica under construction since 1882 in Barcelona, Catalonia, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sagrada_Família",
+      "notability": 185
+    },
+    {
+      "id": "catalonia-columbus-monument",
+      "name": "Columbus Monument",
+      "built": 1888,
+      "yearDisplay": "1888",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.375803,
+      "lng": 2.177761,
+      "condition": "Monument in Barcelona, Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Columbus_Monument,_Barcelona",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Columbus Monument, Barcelona",
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Columbus Monument — Monument in Barcelona, Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-palau-g-ell",
+      "name": "Palau Güell",
+      "built": 1890,
+      "yearDisplay": "1890",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.37882,
+      "lng": 2.17439,
+      "location": "Catalonia, Eastern Spain",
+      "condition": "Mansion in Barcelona, Spain, designed by Antoni Gaudi",
+      "summary": "Palau Güell — Mansion in Barcelona, Spain, designed by Antoni Gaudi.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palau_Güell",
+      "notability": 74
+    },
+    {
+      "id": "catalonia-casa-calvet",
+      "name": "Casa Calvet",
+      "built": 1898,
+      "yearDisplay": "1898",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 41.390833,
+      "lng": 2.173056,
+      "condition": "Architectural structure in Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Casa_Calvet",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Casa Calvet — Architectural structure in Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-arc-de-triomf",
+      "name": "Arc de Triomf",
+      "built": 1910,
+      "yearDisplay": "1910",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 41.391111,
+      "lng": 2.180556,
+      "condition": "Triumphal arch in Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arc_de_Triomf",
+      "notability": 67,
+      "themes": [
+        "historic"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Arc de Triomf — Triumphal arch in Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-church-of-col-nia-g-ell",
+      "name": "Church of Colònia Güell",
+      "built": 1914,
+      "yearDisplay": "1914",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 41.363797,
+      "lng": 2.027847,
+      "condition": "Cultural property in Santa Coloma de Cervelló, Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Colònia_Güell",
+      "notability": 58,
+      "themes": [
+        "historic"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Church of Colònia Güell — Cultural property in Santa Coloma de Cervelló, Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-llu-s-companys-olympic-stadium",
+      "name": "Lluís Companys Olympic Stadium",
+      "aliases": "Estadi Olímpic Lluís Companys",
+      "built": 1929,
+      "yearDisplay": "1929",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.364722,
+      "lng": 2.155556,
+      "location": "Catalonia, Eastern Spain",
+      "condition": "Olympic stadium at Montjuïc, Barcelona, Catalonia, Spain",
+      "summary": "Lluís Companys Olympic Stadium — Olympic stadium at Montjuïc, Barcelona, Catalonia, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadi_Olímpic_Lluís_Companys",
+      "notability": 83
+    },
+    {
+      "id": "catalonia-magic-fountain-of-montju-c",
+      "name": "Magic Fountain of Montjuïc",
+      "built": 1929,
+      "yearDisplay": "1929",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.371139,
+      "lng": 2.151727,
+      "condition": "Fountain in Barcelona, Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Magic_Fountain_of_Montjuïc",
+      "notability": 55,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Magic Fountain of Montjuïc — Fountain in Barcelona, Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-museu-nacional-d-art-de-catalunya",
+      "name": "Museu Nacional d'Art de Catalunya",
+      "built": 1934,
+      "yearDisplay": "1934",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.368333,
+      "lng": 2.153306,
+      "location": "Catalonia, Eastern Spain",
+      "condition": "Art museum in Barcelona, Catalonia",
+      "summary": "Museu Nacional d'Art de Catalunya — Art museum in Barcelona, Catalonia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museu_Nacional_d'Art_de_Catalunya",
+      "notability": 71
+    },
+    {
+      "id": "catalonia-museu-d-hist-ria-de-barcelona",
+      "name": "Museu d'Història de Barcelona",
+      "built": 1943,
+      "yearDisplay": "1943",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.383904,
+      "lng": 2.177691,
+      "condition": "History museum in Barcelona, Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_of_the_History_of_Barcelona",
+      "notability": 53,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Museum of the History of Barcelona",
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Museu d'Història de Barcelona — History museum in Barcelona, Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-cape-of-creus",
+      "name": "Cape of Creus",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.319167,
+      "lng": 3.321944,
+      "condition": "Cape in Costa Brava, Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cap_de_Creus",
+      "notability": 56,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Cap de Creus",
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Cape of Creus — Cape in Costa Brava, Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-montju-c",
+      "name": "Montjuïc",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 41.364167,
+      "lng": 2.158056,
+      "condition": "Mountain in Barcelona, Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Montjuïc",
+      "notability": 65,
+      "themes": [
+        "nature"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Montjuïc — Mountain in Barcelona, Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-montserrat",
+      "name": "Montserrat",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 41.605376,
+      "lng": 1.811495,
+      "location": "Catalonia, Eastern Spain",
+      "condition": "Multi-peaked mountain in Catalonia, Spain",
+      "summary": "Montserrat — Multi-peaked mountain in Catalonia, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Montserrat_(mountain)",
+      "notability": 84
+    },
+    {
+      "id": "catalonia-tibidabo",
+      "name": "Tibidabo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 41.4225,
+      "lng": 2.118611,
+      "condition": "Mountain in Barcelona, Spain (European Union)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tibidabo",
+      "notability": 65,
+      "themes": [
+        "nature"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Tibidabo — Mountain in Barcelona, Spain (European Union)."
+    },
+    {
+      "id": "catalonia-aig-estortes-i-estany-de-sant-maurici-national-park",
+      "name": "Aigüestortes i Estany de Sant Maurici National Park",
+      "built": 1955,
+      "yearDisplay": "1955",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.577222,
+      "lng": 0.947778,
+      "condition": "National park in Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aigüestortes_i_Estany_de_Sant_Maurici_National_Park",
+      "notability": 60,
+      "themes": [
+        "nature"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Aigüestortes i Estany de Sant Maurici National Park — National park in Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-museu-picasso",
+      "name": "Museu Picasso",
+      "built": 1963,
+      "yearDisplay": "1963",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 41.385216,
+      "lng": 2.180893,
+      "condition": "Art museum in Barcelona, Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museu_Picasso",
+      "notability": 60,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Museu Picasso — Art museum in Barcelona, Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-montilivi-stadium",
+      "name": "Montilivi Stadium",
+      "built": 1970,
+      "yearDisplay": "1970",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 41.961389,
+      "lng": 2.828611,
+      "condition": "Football stadium in Girona, Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadi_Montilivi",
+      "notability": 55,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Estadi Montilivi",
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Montilivi Stadium — Football stadium in Girona, Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-dal-theatre-and-museum",
+      "name": "Dalí Theatre and Museum",
+      "built": 1974,
+      "yearDisplay": "1974",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 42.268056,
+      "lng": 2.959444,
+      "condition": "Museum in Figueras, Catalonia, Spain dedicated to Salvador Dalí, built by converting a theatre",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dalí_Theatre_and_Museum",
+      "notability": 67,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Dalí Theatre and Museum — Museum in Figueras, Catalonia, Spain dedicated to Salvador Dalí, built by converting a theatre."
+    },
+    {
+      "id": "catalonia-fundaci-joan-mir",
+      "name": "Fundació Joan Miró",
+      "built": 1975,
+      "yearDisplay": "1975",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 41.368611,
+      "lng": 2.16,
+      "condition": "Museum of modern art about Joan Miró located in Barcelona (Spain)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fundació_Joan_Miró",
+      "notability": 58,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Fundació Joan Miró — Museum of modern art about Joan Miró located in Barcelona (Spain)."
+    },
+    {
+      "id": "catalonia-circuit-de-barcelona-catalunya",
+      "name": "Circuit de Barcelona-Catalunya",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 41.57,
+      "lng": 2.261111,
+      "location": "Catalonia, Eastern Spain",
+      "condition": "Motorsport track in Catalonia, Spain",
+      "summary": "Circuit de Barcelona-Catalunya — Motorsport track in Catalonia, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_de_Barcelona-Catalunya",
+      "notability": 82
+    },
+    {
+      "id": "catalonia-palau-sant-jordi",
+      "name": "Palau Sant Jordi",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 41.363389,
+      "lng": 2.152556,
+      "condition": "Sporting arena in Barcelona, Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palau_Sant_Jordi",
+      "notability": 69,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Palau Sant Jordi — Sporting arena in Barcelona, Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-hotel-arts",
+      "name": "Hotel Arts",
+      "built": 1994,
+      "yearDisplay": "1994",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 41.386667,
+      "lng": 2.196111,
+      "condition": "Skyscraper hotel in Barcelona, Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hotel_Arts",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Hotel Arts — Skyscraper hotel in Barcelona, Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-macba-barcelona-museum-of-contemporary-art",
+      "name": "MACBA Barcelona Museum of Contemporary Art",
+      "built": 1995,
+      "yearDisplay": "1995",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 41.38311,
+      "lng": 2.16679,
+      "condition": "Contemporary art museum in Barcelona, Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Barcelona_Museum_of_Contemporary_Art",
+      "notability": 58,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "MACBA Barcelona Museum of Contemporary Art — Contemporary art museum in Barcelona, Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-portaventura-world",
+      "name": "PortAventura World",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 41.084722,
+      "lng": 1.151389,
+      "condition": "Entertainment resort located in Salou and Vila-seca, Tarragona, Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/PortAventura_World",
+      "notability": 55,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Catalonia, Eastern Spain",
+      "summary": "PortAventura World — Entertainment resort located in Salou and Vila-seca, Tarragona, Catalonia, Spain."
+    },
+    {
+      "id": "catalonia-torre-gl-ries",
+      "name": "Torre Glòries",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 41.403489,
+      "lng": 2.189519,
+      "location": "Catalonia, Eastern Spain",
+      "condition": "38-story skyscraper in Barcelona, Catalonia",
+      "summary": "Torre Glòries — 38-story skyscraper in Barcelona, Catalonia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Torre_Glòries",
+      "notability": 78
+    },
+    {
+      "id": "catalonia-rcde-stadium",
+      "name": "RCDE Stadium",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 41.347861,
+      "lng": 2.075667,
+      "location": "Catalonia, Eastern Spain",
+      "condition": "Stadium in Barcelona, Catalonia, Spain",
+      "summary": "RCDE Stadium — Stadium in Barcelona, Catalonia, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/RCDE_Stadium",
+      "notability": 74
+    },
+    {
+      "id": "catalonia-johan-cruijff-stadium",
+      "name": "Johan Cruijff Stadium",
+      "built": 2017,
+      "yearDisplay": "2017",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 41.374224,
+      "lng": 2.050506,
+      "condition": "Stadium in Catalonia, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Johan_Cruyff_Stadium",
+      "notability": 60,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Johan Cruyff Stadium",
+      "location": "Catalonia, Eastern Spain",
+      "summary": "Johan Cruijff Stadium — Stadium in Catalonia, Spain."
+    }
+  ]
+}

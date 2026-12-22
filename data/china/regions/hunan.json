@@ -1,0 +1,562 @@
+{
+  "slug": "hunan",
+  "name": "Hunan",
+  "nation": "South Central China",
+  "tagline": "South Central China · 27 Notable Landmarks",
+  "bbox": [
+    108.7879,
+    24.6427,
+    114.2343,
+    30.0984
+  ],
+  "camera": {
+    "center": [
+      111.5111,
+      27.3706
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "hunan-yuelu-academy",
+      "name": "Yuelu Academy",
+      "built": 976,
+      "yearDisplay": "976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 28.1839,
+      "lng": 112.936,
+      "condition": "Academy in Hunan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yuelu_Academy",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hunan, South Central China",
+      "summary": "Yuelu Academy — Academy in Hunan, China."
+    },
+    {
+      "id": "hunan-aizhai-bridge",
+      "name": "Aizhai Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 28.331944,
+      "lng": 109.598333,
+      "condition": "Bridge in Hunan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aizhai_Bridge",
+      "notability": 40,
+      "themes": [],
+      "location": "Hunan, South Central China",
+      "summary": "Aizhai Bridge — Bridge in Hunan, China."
+    },
+    {
+      "id": "hunan-chengtoushan",
+      "name": "Chengtoushan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 29.691667,
+      "lng": 111.655556,
+      "condition": "Archaeological site in Hunan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chengtoushan",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hunan, South Central China",
+      "summary": "Chengtoushan — Archaeological site in Hunan, China."
+    },
+    {
+      "id": "hunan-grand-temple-of-mount-heng",
+      "name": "Grand Temple of Mount Heng",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 27.24852,
+      "lng": 112.72886,
+      "condition": "Building in Grand Temple of Mount Heng, Hunan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Temple_of_Mount_Heng",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hunan, South Central China",
+      "summary": "Grand Temple of Mount Heng — Building in Grand Temple of Mount Heng, Hunan, China."
+    },
+    {
+      "id": "hunan-helong-stadium",
+      "name": "Helong Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 28.181756,
+      "lng": 112.977303,
+      "condition": "Stadium in Changsha, Hunan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Helong_Sports_Center_Stadium",
+      "notability": 33,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Helong Sports Center Stadium",
+      "location": "Hunan, South Central China",
+      "summary": "Helong Stadium — Stadium in Changsha, Hunan, China."
+    },
+    {
+      "id": "hunan-laosicheng",
+      "name": "Laosicheng",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 29.015765,
+      "lng": 109.935271,
+      "condition": "Archaeological site in Hunan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Laosicheng",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hunan, South Central China",
+      "summary": "Laosicheng — Archaeological site in Hunan, China."
+    },
+    {
+      "id": "hunan-mao-zedong-s-former-residence",
+      "name": "Mao Zedong's Former Residence",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 27.911602,
+      "lng": 112.489614,
+      "condition": "House in Hunan, China, in which Mao Zedong was born and raised",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Former_Residence_of_Mao_Zedong",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Former Residence of Mao Zedong",
+      "location": "Hunan, South Central China",
+      "summary": "Mao Zedong's Former Residence — House in Hunan, China, in which Mao Zedong was born and raised."
+    },
+    {
+      "id": "hunan-mawangdui",
+      "name": "Mawangdui",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 28.208611,
+      "lng": 113.021667,
+      "condition": "Archaeological site in Changsha, Hunan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mawangdui",
+      "notability": 65,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hunan, South Central China",
+      "summary": "Mawangdui — Archaeological site in Changsha, Hunan, China."
+    },
+    {
+      "id": "hunan-tianmenshan-temple",
+      "name": "Tianmenshan Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 29.0407,
+      "lng": 110.4778,
+      "condition": "Buddhist temple in Hunan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tianmenshan_Temple",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hunan, South Central China",
+      "summary": "Tianmenshan Temple — Buddhist temple in Hunan, China."
+    },
+    {
+      "id": "hunan-tusi-sites",
+      "name": "Tusi Sites",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 28.998611,
+      "lng": 109.966944,
+      "location": "Hunan, South Central China",
+      "condition": "UNESCO World Heritage Site in Hunan, China",
+      "summary": "Tusi Sites — UNESCO World Heritage Site in Hunan, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tusi_Sites",
+      "notability": 88
+    },
+    {
+      "id": "hunan-yuchanyan",
+      "name": "Yuchanyan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 25.581606,
+      "lng": 111.47607,
+      "condition": "Archaeological site in Hunan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yuchanyan",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hunan, South Central China",
+      "summary": "Yuchanyan — Archaeological site in Hunan, China."
+    },
+    {
+      "id": "hunan-yueyang-tower",
+      "name": "Yueyang Tower",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 29.38473,
+      "lng": 113.08834,
+      "condition": "Tower in Yueyang, Hunan Province, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yueyang_Tower",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hunan, South Central China",
+      "summary": "Yueyang Tower — Tower in Yueyang, Hunan Province, China."
+    },
+    {
+      "id": "hunan-zhangjiajie-glass-bridge",
+      "name": "Zhangjiajie Glass Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 29.3987,
+      "lng": 110.6982,
+      "condition": "Glass-bottom bridge in Hunan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zhangjiajie_Glass_Bridge",
+      "notability": 61,
+      "themes": [],
+      "location": "Hunan, South Central China",
+      "summary": "Zhangjiajie Glass Bridge — Glass-bottom bridge in Hunan, China."
+    },
+    {
+      "id": "hunan-hu-yaobang-s-former-residence",
+      "name": "Hu Yaobang's Former Residence",
+      "built": 1851,
+      "yearDisplay": "1851",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 28.081898,
+      "lng": 113.883274,
+      "condition": "Traditional folk houses in Hunan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Former_Residence_of_Hu_Yaobang",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Former Residence of Hu Yaobang",
+      "location": "Hunan, South Central China",
+      "summary": "Hu Yaobang's Former Residence — Traditional folk houses in Hunan, China."
+    },
+    {
+      "id": "hunan-dongting-lake",
+      "name": "Dongting Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 29.316667,
+      "lng": 112.95,
+      "location": "Hunan, South Central China",
+      "condition": "Large, shallow lake in northeastern Hunan province, China",
+      "summary": "Dongting Lake — Large, shallow lake in northeastern Hunan province, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dongting_Lake",
+      "notability": 84
+    },
+    {
+      "id": "hunan-huanglong-cave",
+      "name": "Huanglong Cave",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 29.266667,
+      "lng": 110.366667,
+      "condition": "Karst cave in Wulingyuan, Zhangjiajie, Hunan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Huanglong_Cave",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Hunan, South Central China",
+      "summary": "Huanglong Cave — Karst cave in Wulingyuan, Zhangjiajie, Hunan, China."
+    },
+    {
+      "id": "hunan-mount-heng",
+      "name": "Mount Heng",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 27.301667,
+      "lng": 112.684722,
+      "condition": "Mountain in Hunan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Heng_(Hunan)",
+      "notability": 55,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "location": "Hunan, South Central China",
+      "summary": "Mount Heng — Mountain in Hunan, China."
+    },
+    {
+      "id": "hunan-mount-langshan",
+      "name": "Mount Langshan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 26.391111,
+      "lng": 110.751944,
+      "condition": "Mountain in Hunan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Langshan",
+      "notability": 38,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "location": "Hunan, South Central China",
+      "summary": "Mount Langshan — Mountain in Hunan, China."
+    },
+    {
+      "id": "hunan-tianmen-mountain",
+      "name": "Tianmen Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 29.0528,
+      "lng": 110.483,
+      "location": "Hunan, South Central China",
+      "condition": "Mountain in Hunan, People's Republic of China",
+      "summary": "Tianmen Mountain — Mountain in Hunan, People's Republic of China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tianmen_Mountain",
+      "notability": 75
+    },
+    {
+      "id": "hunan-tianzi-mountain",
+      "name": "Tianzi Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 29.39418,
+      "lng": 110.49478,
+      "condition": "Area in Hunan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tianzi_Mountain",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hunan, South Central China",
+      "summary": "Tianzi Mountain — Area in Hunan, China."
+    },
+    {
+      "id": "hunan-wulingyuan",
+      "name": "Wulingyuan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 29.345556,
+      "lng": 110.466667,
+      "location": "Hunan, South Central China",
+      "condition": "UNESCO World Heritage Site · Scenic and historic interest area in Hunan Province, China",
+      "summary": "Wulingyuan — UNESCO World Heritage Site · Scenic and historic interest area in Hunan Province, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wulingyuan",
+      "notability": 117
+    },
+    {
+      "id": "hunan-hunan-museum",
+      "name": "Hunan Museum",
+      "built": 1956,
+      "yearDisplay": "1956",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 28.21526,
+      "lng": 112.98784,
+      "condition": "Provincial museum in Hunan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hunan_Museum",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Hunan, South Central China",
+      "summary": "Hunan Museum — Provincial museum in Hunan, China."
+    },
+    {
+      "id": "hunan-changsha-railway-station",
+      "name": "Changsha railway station",
+      "built": 1975,
+      "yearDisplay": "1975",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 28.1958,
+      "lng": 113.011,
+      "condition": "Railway station in Changsha, China (for metro station, see Q38876707)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Changsha_railway_station",
+      "notability": 33,
+      "themes": [],
+      "location": "Hunan, South Central China",
+      "summary": "Changsha railway station — Railway station in Changsha, China (for metro station, see Q38876707)."
+    },
+    {
+      "id": "hunan-zhangjiajie-national-forest-park",
+      "name": "Zhangjiajie National Forest Park",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 29.3274,
+      "lng": 110.416,
+      "location": "Hunan, South Central China",
+      "condition": "Park in Hunan province in China",
+      "summary": "Zhangjiajie National Forest Park — Park in Hunan province in China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zhangjiajie_National_Forest_Park",
+      "notability": 80
+    },
+    {
+      "id": "hunan-guishan-guanyin-of-the-thousand-hands-and-eyes",
+      "name": "Guishan Guanyin of the Thousand Hands and Eyes",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 28.184997,
+      "lng": 111.963347,
+      "condition": "Colossal statue of Guanyin in Ningxiang, Hunan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guishan_Guanyin",
+      "notability": 47,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Hunan, South Central China",
+      "summary": "Guishan Guanyin of the Thousand Hands and Eyes — Colossal statue of Guanyin in Ningxiang, Hunan, China."
+    },
+    {
+      "id": "hunan-young-mao-zedong-statue",
+      "name": "Young Mao Zedong Statue",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 28.17103,
+      "lng": 112.95466,
+      "condition": "Statue in Changsha, Hunan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Young_Mao_Zedong_statue",
+      "notability": 50,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Hunan, South Central China",
+      "summary": "Young Mao Zedong Statue — Statue in Changsha, Hunan, China."
+    },
+    {
+      "id": "hunan-changsha-ifs",
+      "name": "Changsha IFS",
+      "built": 2017,
+      "yearDisplay": "2017",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 28.19542,
+      "lng": 112.97342,
+      "condition": "Building in Hunan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Changsha_IFS_Tower",
+      "notability": 44,
+      "themes": [],
+      "aliases": "Changsha IFS Tower",
+      "location": "Hunan, South Central China",
+      "summary": "Changsha IFS — Building in Hunan, China."
+    }
+  ]
+}

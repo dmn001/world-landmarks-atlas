@@ -1,0 +1,1033 @@
+{
+  "slug": "normandy",
+  "name": "Normandy",
+  "nation": "Northern France",
+  "tagline": "Northern France · 50 Notable Landmarks",
+  "bbox": [
+    -1.9456,
+    48.1808,
+    1.7834,
+    50.0657
+  ],
+  "camera": {
+    "center": [
+      -0.0811,
+      49.1232
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "normandy-mont-saint-michel-abbey",
+      "name": "Mont-Saint-Michel Abbey",
+      "built": 709,
+      "yearDisplay": "709",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 48.636051,
+      "lng": -1.511385,
+      "condition": "Abbey in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mont-Saint-Michel_Abbey",
+      "notability": 64,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Mont-Saint-Michel Abbey — Abbey in Normandy, France."
+    },
+    {
+      "id": "normandy-ch-teau-de-falaise",
+      "name": "Château de Falaise",
+      "built": 1000,
+      "yearDisplay": "1000",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 48.8932,
+      "lng": -0.2039,
+      "condition": "Castle in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Falaise",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Château de Falaise — Castle in Normandy, France."
+    },
+    {
+      "id": "normandy-abbey-of-sainte-trinit",
+      "name": "Abbey of Sainte-Trinité",
+      "built": 1001,
+      "yearDisplay": "1001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 49.186371,
+      "lng": -0.352925,
+      "condition": "Abbey located in Calvados, in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abbey_of_Sainte-Trinité,_Caen",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Abbey of Sainte-Trinité, Caen",
+      "location": "Normandy, Northern France",
+      "summary": "Abbey of Sainte-Trinité — Abbey located in Calvados, in Normandy, France."
+    },
+    {
+      "id": "normandy-bayeux-cathedral",
+      "name": "Bayeux Cathedral",
+      "built": 1001,
+      "yearDisplay": "1001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 49.275556,
+      "lng": -0.703333,
+      "condition": "Cathedral located in Calvados, in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bayeux_Cathedral",
+      "notability": 68,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Bayeux Cathedral — Cathedral located in Calvados, in Normandy, France."
+    },
+    {
+      "id": "normandy-bec-abbey",
+      "name": "Bec Abbey",
+      "built": 1001,
+      "yearDisplay": "1001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 49.228688,
+      "lng": 0.721494,
+      "condition": "Benedictine monastic foundation in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bec_Abbey",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Bec Abbey — Benedictine monastic foundation in Normandy, France."
+    },
+    {
+      "id": "normandy-rouen-cathedral",
+      "name": "Rouen Cathedral",
+      "built": 1030,
+      "yearDisplay": "1030",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 49.4402,
+      "lng": 1.095,
+      "location": "Normandy, Northern France",
+      "condition": "Cathedral located in Seine-Maritime, in Normandy, France",
+      "summary": "Rouen Cathedral — Cathedral located in Seine-Maritime, in Normandy, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rouen_Cathedral",
+      "notability": 99
+    },
+    {
+      "id": "normandy-castle-of-caen",
+      "name": "Castle of Caen",
+      "built": 1060,
+      "yearDisplay": "1060",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 49.186389,
+      "lng": -0.362778,
+      "condition": "French castle located in Caen, Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Caen",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Château de Caen",
+      "location": "Normandy, Northern France",
+      "summary": "Castle of Caen — French castle located in Caen, Normandy, France."
+    },
+    {
+      "id": "normandy-lessay-abbey",
+      "name": "Lessay Abbey",
+      "built": 1100,
+      "yearDisplay": "1100",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 49.219314,
+      "lng": -1.528989,
+      "condition": "Abbey located in Manche, in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lessay_Abbey",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Lessay Abbey — Abbey located in Manche, in Normandy, France."
+    },
+    {
+      "id": "normandy-abbey-of-saint-georges-boscherville",
+      "name": "Abbey of Saint-Georges, Boscherville",
+      "built": 1101,
+      "yearDisplay": "1101",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 49.4442,
+      "lng": 0.9645,
+      "condition": "Abbey located in Seine-Maritime, in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abbey_of_Saint-Georges,_Boscherville",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Abbey of Saint-Georges, Boscherville — Abbey located in Seine-Maritime, in Normandy, France."
+    },
+    {
+      "id": "normandy-ardenne-abbey",
+      "name": "Ardenne Abbey",
+      "built": 1101,
+      "yearDisplay": "1101",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 49.196492,
+      "lng": -0.413892,
+      "condition": "Abbey located in Calvados, in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ardenne_Abbey",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Ardenne Abbey — Abbey located in Calvados, in Normandy, France."
+    },
+    {
+      "id": "normandy-lisieux-cathedral",
+      "name": "Lisieux Cathedral",
+      "built": 1170,
+      "yearDisplay": "1170",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 49.146546,
+      "lng": 0.226887,
+      "condition": "Cathedral located in Lisieux, Calvados, Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lisieux_Cathedral",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Lisieux Cathedral — Cathedral located in Lisieux, Calvados, Normandy, France."
+    },
+    {
+      "id": "normandy-f-camp-abbey",
+      "name": "Fécamp Abbey",
+      "built": 1175,
+      "yearDisplay": "1175",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 49.755333,
+      "lng": 0.381722,
+      "condition": "Benedictine abbey in Normandy, northern France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fécamp_Abbey",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Fécamp Abbey — Benedictine abbey in Normandy, northern France."
+    },
+    {
+      "id": "normandy-ch-teau-d-harcourt",
+      "name": "Château d'Harcourt",
+      "built": 1200,
+      "yearDisplay": "1200",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 49.173889,
+      "lng": 0.786389,
+      "condition": "Castle in the Eure department of France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_d'Harcourt",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Château d'Harcourt — Castle in the Eure department of France."
+    },
+    {
+      "id": "normandy-s-es-cathedral",
+      "name": "Sées Cathedral",
+      "built": 1222,
+      "yearDisplay": "1222",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 48.605285,
+      "lng": 0.172637,
+      "condition": "Roman Catholic cathedral in Sées, Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sées_Cathedral",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Sées Cathedral — Roman Catholic cathedral in Sées, Normandy, France."
+    },
+    {
+      "id": "normandy-basilica-of-notre-dame-d-alen-on",
+      "name": "Basilica of Notre-Dame d'Alençon",
+      "built": 1356,
+      "yearDisplay": "1356",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 48.4299,
+      "lng": 0.088722,
+      "condition": "Basilica located in Orne, in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Notre-Dame_d'Alençon",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Basilica of Notre-Dame d'Alençon — Basilica located in Orne, in Normandy, France."
+    },
+    {
+      "id": "normandy-church-of-saint-maclou",
+      "name": "Church of Saint-Maclou",
+      "built": 1401,
+      "yearDisplay": "1401",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 49.4398,
+      "lng": 1.0983,
+      "condition": "Church located in Seine-Maritime, in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Saint-Maclou",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Church of Saint-Maclou — Church located in Seine-Maritime, in Normandy, France."
+    },
+    {
+      "id": "normandy-le-havre-cathedral",
+      "name": "Le Havre Cathedral",
+      "built": 1575,
+      "yearDisplay": "1575",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 49.486944,
+      "lng": 0.108333,
+      "condition": "Roman Catholic cathedral in Le Havre, Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Le_Havre_Cathedral",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Le Havre Cathedral — Roman Catholic cathedral in Le Havre, Normandy, France."
+    },
+    {
+      "id": "normandy-mus-e-des-beaux-arts-de-rouen",
+      "name": "Musée des Beaux-Arts de Rouen",
+      "built": 1801,
+      "yearDisplay": "1801",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 49.444722,
+      "lng": 1.094722,
+      "condition": "Art museum in Rouen, Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Musée_des_Beaux-Arts_de_Rouen",
+      "notability": 42,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Musée des Beaux-Arts de Rouen — Art museum in Rouen, Normandy, France."
+    },
+    {
+      "id": "normandy-basilique-notre-dame-de-bonsecours",
+      "name": "Basilique Notre-Dame de Bonsecours",
+      "built": 1844,
+      "yearDisplay": "1844",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 49.4216,
+      "lng": 1.123,
+      "condition": "Basilica located in Seine-Maritime, in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilique_Notre-Dame_de_Bonsecours",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Basilique Notre-Dame de Bonsecours — Basilica located in Seine-Maritime, in Normandy, France."
+    },
+    {
+      "id": "normandy-beaches-of-the-d-day-landings-normandy-1944",
+      "name": "Beaches of the D-Day Landings, Normandy, 1944",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 49.37085,
+      "lng": -0.87959,
+      "condition": "World Heritage Site in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/D-Day_beaches",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "D-Day beaches",
+      "location": "Normandy, Northern France",
+      "summary": "Beaches of the D-Day Landings, Normandy, 1944 — World Heritage Site in Normandy, France."
+    },
+    {
+      "id": "normandy-church-of-saint-pierre",
+      "name": "Church of Saint-Pierre",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 49.184167,
+      "lng": -0.360833,
+      "condition": "Roman Catholic church in Caen, Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Saint-Pierre,_Caen",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Church of Saint-Pierre, Caen",
+      "location": "Normandy, Northern France",
+      "summary": "Church of Saint-Pierre — Roman Catholic church in Caen, Normandy, France."
+    },
+    {
+      "id": "normandy-ch-teau-de-tancarville",
+      "name": "Château de Tancarville",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 49.484,
+      "lng": 0.464,
+      "condition": "Castle in Seine, Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Tancarville",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Château de Tancarville — Castle in Seine, Normandy, France."
+    },
+    {
+      "id": "normandy-ch-teau-du-champ-de-bataille",
+      "name": "Château du Champ de Bataille",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 49.168333,
+      "lng": 0.859167,
+      "condition": "Château in Upper Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_du_Champ_de_Bataille",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Château du Champ de Bataille — Château in Upper Normandy, France."
+    },
+    {
+      "id": "normandy-ch-ne-d-allouville",
+      "name": "Chêne d'Allouville",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 49.596376,
+      "lng": 0.676485,
+      "condition": "Pedunculate oak in Seine-Maritime, in France, hosting two tiny chapels",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chêne_chapelle",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Chêne chapelle",
+      "location": "Normandy, Northern France",
+      "summary": "Chêne d'Allouville — Pedunculate oak in Seine-Maritime, in France, hosting two tiny chapels."
+    },
+    {
+      "id": "normandy-claude-monet-foundation",
+      "name": "Claude Monet Foundation",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 49.075,
+      "lng": 1.535556,
+      "condition": "Property of Claude Monet at Giverny (Eure) in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fondation_Monet_in_Giverny",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Fondation Monet in Giverny",
+      "location": "Normandy, Northern France",
+      "summary": "Claude Monet Foundation — Property of Claude Monet at Giverny (Eure) in Normandy, France."
+    },
+    {
+      "id": "normandy-coutances-cathedral",
+      "name": "Coutances Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 49.0475,
+      "lng": -1.444167,
+      "condition": "Gothic Roman Catholic cathedral located in Manche, in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Coutances_Cathedral",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Coutances Cathedral — Gothic Roman Catholic cathedral located in Manche, in Normandy, France."
+    },
+    {
+      "id": "normandy-gros-horloge",
+      "name": "Gros Horloge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 49.441559,
+      "lng": 1.091184,
+      "condition": "14th century astronomical clock in Rouen, Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gros_Horloge",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Gros Horloge — 14th century astronomical clock in Rouen, Normandy, France."
+    },
+    {
+      "id": "normandy-rouen-les-essarts",
+      "name": "Rouen-Les-Essarts",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 49.330639,
+      "lng": 1.004583,
+      "condition": "French race track in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rouen-Les-Essarts",
+      "notability": 52,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Rouen-Les-Essarts — French race track in Normandy, France."
+    },
+    {
+      "id": "normandy-st-catherine-church-in-honfleur",
+      "name": "St. Catherine church in Honfleur",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 49.4211,
+      "lng": 0.2325,
+      "condition": "Church located in Calvados, in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Église_Sainte-Catherine",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Église Sainte-Catherine",
+      "location": "Normandy, Northern France",
+      "summary": "St. Catherine church in Honfleur — Church located in Calvados, in Normandy, France."
+    },
+    {
+      "id": "normandy-vreux-cathedral",
+      "name": "Évreux Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 49.024167,
+      "lng": 1.150833,
+      "condition": "Cathedral located in Eure, in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Évreux_Cathedral",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Évreux Cathedral — Cathedral located in Eure, in Normandy, France."
+    },
+    {
+      "id": "normandy-stade-robert-diochon",
+      "name": "Stade Robert Diochon",
+      "built": 1917,
+      "yearDisplay": "1917",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 49.411106,
+      "lng": 1.070778,
+      "condition": "Football stadium in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Robert_Diochon",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Stade Robert Diochon — Football stadium in Normandy, France."
+    },
+    {
+      "id": "normandy-stade-jules-deschaseaux",
+      "name": "Stade Jules Deschaseaux",
+      "built": 1931,
+      "yearDisplay": "1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 49.50185,
+      "lng": 0.1712,
+      "condition": "Football stadium in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Jules_Deschaseaux",
+      "notability": 41,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Stade Jules Deschaseaux — Football stadium in Normandy, France."
+    },
+    {
+      "id": "normandy-pegasus-bridge",
+      "name": "Pegasus Bridge",
+      "built": 1934,
+      "yearDisplay": "1934",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 49.242391,
+      "lng": -0.274193,
+      "condition": "Bridge in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pegasus_Bridge",
+      "notability": 62,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Pegasus Bridge — Bridge in Normandy, France."
+    },
+    {
+      "id": "normandy-gold-beach",
+      "name": "Gold Beach",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.343441,
+      "lng": -0.56736,
+      "condition": "Landing area during Operation Overlord in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gold_Beach",
+      "notability": 63,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Gold Beach — Landing area during Operation Overlord in Normandy, France."
+    },
+    {
+      "id": "normandy-hill-262",
+      "name": "Hill 262",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 48.841944,
+      "lng": 0.158056,
+      "condition": "Location critical to closure of the Falaise pocket in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hill_262",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Hill 262 — Location critical to closure of the Falaise pocket in Normandy, France."
+    },
+    {
+      "id": "normandy-juno-beach",
+      "name": "Juno Beach",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.335834,
+      "lng": -0.452509,
+      "condition": "Landing area during Operation Overlord in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Juno_Beach",
+      "notability": 70,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Juno Beach — Landing area during Operation Overlord in Normandy, France."
+    },
+    {
+      "id": "normandy-la-hague",
+      "name": "La Hague",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.726122,
+      "lng": -1.942311,
+      "condition": "Cape in Manche, Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cap_de_la_Hague",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Cap de la Hague",
+      "location": "Normandy, Northern France",
+      "summary": "La Hague — Cape in Manche, Normandy, France."
+    },
+    {
+      "id": "normandy-omaha-beach",
+      "name": "Omaha Beach",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 49.368889,
+      "lng": -0.868611,
+      "location": "Normandy, Northern France",
+      "condition": "1944 one of the five sectors of the Allied invasion of German-occupied France",
+      "summary": "Omaha Beach — 1944 one of the five sectors of the Allied invasion of German-occupied France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Omaha_Beach",
+      "notability": 86
+    },
+    {
+      "id": "normandy-pointe-du-hoc",
+      "name": "Pointe du Hoc",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.397857,
+      "lng": -0.989394,
+      "condition": "Cliff overlooking the English Channel on the northwestern coast of Normandy in Calvados, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pointe_du_Hoc",
+      "notability": 67,
+      "themes": [
+        "nature"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Pointe du Hoc — Cliff overlooking the English Channel on the northwestern coast of Normandy in Calvados, France."
+    },
+    {
+      "id": "normandy-sword-beach",
+      "name": "Sword Beach",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.306389,
+      "lng": -0.321111,
+      "condition": "Landing area during Operation Overlord in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sword_Beach",
+      "notability": 63,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Sword Beach — Landing area during Operation Overlord in Normandy, France."
+    },
+    {
+      "id": "normandy-utah-beach",
+      "name": "Utah Beach",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 49.415833,
+      "lng": -1.174722,
+      "location": "Normandy, Northern France",
+      "condition": "1944 code name for the right flank of the Allied landing beaches in Normandy",
+      "summary": "Utah Beach — 1944 code name for the right flank of the Allied landing beaches in Normandy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Utah_Beach",
+      "notability": 73
+    },
+    {
+      "id": "normandy-basilica-of-sainte-th-r-se-lisieux",
+      "name": "Basilica of Sainte-Thérèse, Lisieux",
+      "built": 1954,
+      "yearDisplay": "1954",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 49.139599,
+      "lng": 0.236621,
+      "condition": "Basilica located in Calvados, in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Sainte-Thérèse,_Lisieux",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Basilica of Sainte-Thérèse, Lisieux — Basilica located in Calvados, in Normandy, France."
+    },
+    {
+      "id": "normandy-st-joseph-s-church",
+      "name": "St. Joseph's Church",
+      "built": 1956,
+      "yearDisplay": "1956",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 49.490972,
+      "lng": 0.101111,
+      "condition": "Church building in Seine-Maritime, in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Joseph's_Church,_Le_Havre",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "St. Joseph's Church, Le Havre",
+      "location": "Normandy, Northern France",
+      "summary": "St. Joseph's Church — Church building in Seine-Maritime, in Normandy, France."
+    },
+    {
+      "id": "normandy-tancarville-bridge",
+      "name": "Tancarville Bridge",
+      "built": 1959,
+      "yearDisplay": "1959",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 49.472222,
+      "lng": 0.464722,
+      "condition": "Bridge in Tancarville and Marais-Vernier, Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tancarville_Bridge",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Tancarville Bridge — Bridge in Tancarville and Marais-Vernier, Normandy, France."
+    },
+    {
+      "id": "normandy-church-of-st-joan-of-arc",
+      "name": "Church of St Joan of Arc",
+      "built": 1979,
+      "yearDisplay": "1979",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 49.44295,
+      "lng": 1.08834,
+      "condition": "Church located in Seine-Maritime, in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St_Joan_of_Arc",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Church of St Joan of Arc — Church located in Seine-Maritime, in Normandy, France."
+    },
+    {
+      "id": "normandy-pont-de-normandie",
+      "name": "Pont de Normandie",
+      "built": 1988,
+      "yearDisplay": "1988",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 49.432222,
+      "lng": 0.273889,
+      "condition": "Cable-stayed bridge in Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pont_de_Normandie",
+      "notability": 66,
+      "themes": [],
+      "location": "Normandy, Northern France",
+      "summary": "Pont de Normandie — Cable-stayed bridge in Normandy, France."
+    },
+    {
+      "id": "normandy-tatihou",
+      "name": "Tatihou",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.588889,
+      "lng": -1.243333,
+      "condition": "Island of Normandy in France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tatihou",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Tatihou — Island of Normandy in France."
+    },
+    {
+      "id": "normandy-stade-michel-d-ornano",
+      "name": "Stade Michel d'Ornano",
+      "built": 1993,
+      "yearDisplay": "1993",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 49.17956,
+      "lng": -0.39667,
+      "condition": "Football stadium in Caen, Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Michel_d'Ornano",
+      "notability": 53,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Stade Michel d'Ornano — Football stadium in Caen, Normandy, France."
+    },
+    {
+      "id": "normandy-maritime-fluvial-and-harbor-museum-of-rouen",
+      "name": "Maritime, Fluvial and Harbor Museum of Rouen",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 49.444705,
+      "lng": 1.060739,
+      "condition": "Museum in Rouen, Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maritime,_Fluvial_and_Harbour_Museum_of_Rouen",
+      "notability": 67,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Maritime, Fluvial and Harbour Museum of Rouen",
+      "location": "Normandy, Northern France",
+      "summary": "Maritime, Fluvial and Harbor Museum of Rouen — Museum in Rouen, Normandy, France."
+    },
+    {
+      "id": "normandy-stade-oc-ane",
+      "name": "Stade Océane",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 49.4988,
+      "lng": 0.1697,
+      "condition": "Football stadium in Le Havre, Normandy, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Océane",
+      "notability": 55,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Normandy, Northern France",
+      "summary": "Stade Océane — Football stadium in Le Havre, Normandy, France."
+    }
+  ]
+}

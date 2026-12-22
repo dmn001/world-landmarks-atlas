@@ -1,0 +1,61 @@
+{
+  "slug": "chaharmahal-and-bakhtiari",
+  "name": "Chaharmahal and Bakhtiari",
+  "nation": "Central Iran",
+  "tagline": "Central Iran · 2 Notable Landmarks",
+  "bbox": [
+    49.7361,
+    31.0938,
+    51.3235,
+    32.6551
+  ],
+  "camera": {
+    "center": [
+      50.5298,
+      31.8744
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "chaharmahal-and-bakhtiari-karun-4-dam",
+      "name": "Karun-4 Dam",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 31.59925,
+      "lng": 50.472056,
+      "condition": "Dam in Chaharmahal and Bakhtiari Province, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karun-4_Dam",
+      "notability": 40,
+      "themes": [],
+      "location": "Chaharmahal and Bakhtiari, Central Iran",
+      "summary": "Karun-4 Dam — Dam in Chaharmahal and Bakhtiari Province, Iran."
+    },
+    {
+      "id": "chaharmahal-and-bakhtiari-zard-kuh",
+      "name": "Zard Kuh",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 32.364444,
+      "lng": 50.0775,
+      "location": "Chaharmahal and Bakhtiari, Central Iran",
+      "condition": "Mountain in Chaharmahal and Bakhtiari, Iran",
+      "summary": "Zard Kuh — Mountain in Chaharmahal and Bakhtiari, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zard-Kuh",
+      "notability": 48
+    }
+  ]
+}

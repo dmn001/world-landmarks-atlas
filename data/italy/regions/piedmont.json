@@ -1,0 +1,1049 @@
+{
+  "slug": "piedmont",
+  "name": "Piedmont",
+  "nation": "Northwest Italy",
+  "tagline": "Northwest Italy · 50 Notable Landmarks",
+  "bbox": [
+    6.6027,
+    44.0908,
+    9.2059,
+    46.4522
+  ],
+  "camera": {
+    "center": [
+      7.9043,
+      45.2715
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "piedmont-basilica-shrine-of-the-black-madonna",
+      "name": "Basilica Shrine of the Black Madonna",
+      "built": 400,
+      "yearDisplay": "400",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 45.6283,
+      "lng": 7.97889,
+      "condition": "Shrine in Biella, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanctuary_of_Oropa",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Sanctuary of Oropa",
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Basilica Shrine of the Black Madonna — Shrine in Biella, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-sacra-di-san-michele",
+      "name": "Sacra di San Michele",
+      "built": 901,
+      "yearDisplay": "901",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 45.097786,
+      "lng": 7.343282,
+      "condition": "Religious complex on Mount Pirchiriano, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacra_di_San_Michele",
+      "notability": 67,
+      "themes": [
+        "historic"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Sacra di San Michele — Religious complex on Mount Pirchiriano, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-basilica-di-sant-andrea",
+      "name": "Basilica di Sant'Andrea",
+      "built": 1219,
+      "yearDisplay": "1219",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 45.32874,
+      "lng": 8.41923,
+      "condition": "Church building in Vercelli, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_di_Sant'Andrea",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Basilica di Sant'Andrea — Church building in Vercelli, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-turin-cathedral",
+      "name": "Turin Cathedral",
+      "built": 1401,
+      "yearDisplay": "1401",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 45.07332,
+      "lng": 7.685435,
+      "location": "Piedmont, Northwest Italy",
+      "condition": "Church building in Turin, Piedmont, Italy",
+      "summary": "Turin Cathedral — Church building in Turin, Piedmont, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Turin_Cathedral",
+      "notability": 73
+    },
+    {
+      "id": "piedmont-sacro-monte-di-varallo",
+      "name": "Sacro Monte di Varallo",
+      "built": 1481,
+      "yearDisplay": "1481",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 45.818611,
+      "lng": 8.254722,
+      "condition": "Church building in Varallo Sesia, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacro_Monte_di_Varallo",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Sacro Monte di Varallo — Church building in Varallo Sesia, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-basilica-of-san-gaudenzio",
+      "name": "Basilica of San Gaudenzio",
+      "built": 1577,
+      "yearDisplay": "1577",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 45.448808,
+      "lng": 8.619686,
+      "condition": "Church building in Novara, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_San_Gaudenzio",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Basilica of San Gaudenzio — Church building in Novara, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-basilica-shrine-of-our-lady-of-mondovi",
+      "name": "Basilica Shrine of Our Lady of Mondovi",
+      "built": 1596,
+      "yearDisplay": "1596",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 44.36336,
+      "lng": 7.86304,
+      "condition": "Church building in Vicoforte, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanctuary_of_Vicoforte",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Sanctuary of Vicoforte",
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Basilica Shrine of Our Lady of Mondovi — Church building in Vicoforte, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-church-of-san-lorenzo-turin",
+      "name": "Church of San Lorenzo, Turin",
+      "built": 1634,
+      "yearDisplay": "1634",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 45.072111,
+      "lng": 7.684833,
+      "condition": "Church building in Turin, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Lorenzo,_Turin",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Church of San Lorenzo, Turin — Church building in Turin, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-palazzo-carignano",
+      "name": "Palazzo Carignano",
+      "built": 1679,
+      "yearDisplay": "1679",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 45.069008,
+      "lng": 7.685588,
+      "condition": "Historical building in the centre of Turin, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_Carignano",
+      "notability": 61,
+      "themes": [
+        "historic"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Palazzo Carignano — Historical building in the centre of Turin, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-sancarlone",
+      "name": "Sancarlone",
+      "built": 1698,
+      "yearDisplay": "1698",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 45.770278,
+      "lng": 8.543333,
+      "condition": "Sculpture in Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sancarlone",
+      "notability": 49,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Sancarlone — Sculpture in Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-basilica-of-superga",
+      "name": "Basilica of Superga",
+      "built": 1717,
+      "yearDisplay": "1717",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 45.08062,
+      "lng": 7.767366,
+      "location": "Piedmont, Northwest Italy",
+      "condition": "Church in the vicinity of Turin, Piedmont, Italy",
+      "summary": "Basilica of Superga — Church in the vicinity of Turin, Piedmont, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Superga",
+      "notability": 76
+    },
+    {
+      "id": "piedmont-fenestrelle-fort",
+      "name": "Fenestrelle Fort",
+      "built": 1728,
+      "yearDisplay": "1728",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 45.032413,
+      "lng": 7.056989,
+      "condition": "Fort in Fenestrelle, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fenestrelle_Fort",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Fenestrelle Fort — Fort in Fenestrelle, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-teatro-regio",
+      "name": "Teatro Regio",
+      "built": 1740,
+      "yearDisplay": "1740",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 45.070556,
+      "lng": 7.687778,
+      "condition": "Theater in Turin, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teatro_Regio_(Turin)",
+      "notability": 52,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Teatro Regio — Theater in Turin, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-museo-egizio",
+      "name": "Museo Egizio",
+      "built": 1824,
+      "yearDisplay": "1824",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 45.068333,
+      "lng": 7.684444,
+      "location": "Piedmont, Northwest Italy",
+      "condition": "Ancient Egyptian art and history museum in Turin, Piedmont, Italy",
+      "summary": "Museo Egizio — Ancient Egyptian art and history museum in Turin, Piedmont, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museo_Egizio",
+      "notability": 78
+    },
+    {
+      "id": "piedmont-galleria-sabauda",
+      "name": "Galleria Sabauda",
+      "built": 1832,
+      "yearDisplay": "1832",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 45.074167,
+      "lng": 7.686111,
+      "condition": "Art museum in Turin, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Galleria_Sabauda",
+      "notability": 52,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Galleria Sabauda — Art museum in Turin, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-royal-armoury-of-turin",
+      "name": "Royal Armoury of Turin",
+      "built": 1837,
+      "yearDisplay": "1837",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 45.070927,
+      "lng": 7.686841,
+      "condition": "UNESCO World Heritage Site · Museum in Turin, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Armoury_of_Turin",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Royal Armoury of Turin — UNESCO World Heritage Site · Museum in Turin, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-castle-of-moncalieri",
+      "name": "Castle of Moncalieri",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 45.002167,
+      "lng": 7.687225,
+      "condition": "Palace in Moncalieri, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Moncalieri_Castle",
+      "notability": 44,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Moncalieri Castle",
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Castle of Moncalieri — Palace in Moncalieri, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-castle-of-racconigi",
+      "name": "Castle of Racconigi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 44.769389,
+      "lng": 7.675972,
+      "condition": "Castle in Racconigi, Cuneo, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Racconigi_Castle",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Racconigi Castle",
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Castle of Racconigi — Castle in Racconigi, Cuneo, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-holy-mountain-of-orta",
+      "name": "Holy Mountain of Orta",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 45.797432,
+      "lng": 8.412237,
+      "condition": "Shrine in Orta San Giulio, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacro_Monte_di_Orta",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Sacro Monte di Orta",
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Holy Mountain of Orta — Shrine in Orta San Giulio, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-palace-of-venaria",
+      "name": "Palace of Venaria",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 45.135834,
+      "lng": 7.623519,
+      "condition": "Former royal residence in Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Venaria",
+      "notability": 59,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Palace of Venaria — Former royal residence in Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-palazzina-di-caccia-of-stupinigi",
+      "name": "Palazzina di caccia of Stupinigi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 44.995,
+      "lng": 7.603889,
+      "condition": "Residence of the Royal House of Savoy in Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzina_di_caccia_of_Stupinigi",
+      "notability": 58,
+      "themes": [
+        "historic"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Palazzina di caccia of Stupinigi — Residence of the Royal House of Savoy in Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-palazzo-madama-and-casaforte-degli-acaja-turin",
+      "name": "Palazzo Madama and Casaforte degli Acaja, Turin",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 45.070944,
+      "lng": 7.685778,
+      "condition": "Palace in Turin, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_Madama,_Turin",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Palazzo Madama, Turin",
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Palazzo Madama and Casaforte degli Acaja, Turin — Palace in Turin, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-residences-of-the-royal-house-of-savoy",
+      "name": "Residences of the Royal House of Savoy",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 45.0725,
+      "lng": 7.68583,
+      "location": "Piedmont, Northwest Italy",
+      "condition": "UNESCO World Heritage Site · Royal residences in Piedmont, Italy",
+      "summary": "Residences of the Royal House of Savoy — UNESCO World Heritage Site · Royal residences in Piedmont, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Residences_of_the_Royal_House_of_Savoy",
+      "notability": 92
+    },
+    {
+      "id": "piedmont-rocca-borromeo-di-angera",
+      "name": "Rocca Borromeo di Angera",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 45.775223,
+      "lng": 8.573996,
+      "condition": "Rocca in Angera, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rocca_Borromeo_di_Angera",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Rocca Borromeo di Angera — Rocca in Angera, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-royal-palace-of-turin",
+      "name": "Royal Palace of Turin",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 45.07283,
+      "lng": 7.686333,
+      "location": "Piedmont, Northwest Italy",
+      "condition": "Palace in Turin, Piedmont",
+      "summary": "Royal Palace of Turin — Palace in Turin, Piedmont.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palace_of_Turin",
+      "notability": 73
+    },
+    {
+      "id": "piedmont-villa-della-regina",
+      "name": "Villa della Regina",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 45.058037,
+      "lng": 7.707995,
+      "condition": "Palace in the city of Turin, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Villa_della_Regina",
+      "notability": 46,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Villa della Regina — Palace in the city of Turin, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-vineyard-landscape-of-piedmont-langhe-roero-and-monferrato",
+      "name": "Vineyard Landscape of Piedmont: Langhe-Roero and Monferrato",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 44.651944,
+      "lng": 7.994167,
+      "location": "Piedmont, Northwest Italy",
+      "condition": "UNESCO World Heritage Site in the region of Piedmont (Italy)",
+      "summary": "Vineyard Landscape of Piedmont: Langhe-Roero and Monferrato — UNESCO World Heritage Site in the region of Piedmont (Italy).",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vineyard_Landscape_of_Piedmont:_Langhe-Roero_and_Monferrato",
+      "notability": 73
+    },
+    {
+      "id": "piedmont-basilica-of-our-lady-help-of-christians",
+      "name": "Basilica of Our Lady Help of Christians",
+      "built": 1865,
+      "yearDisplay": "1865",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 45.0809,
+      "lng": 7.6759,
+      "condition": "Church in Turin, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_Help_of_Christians,_Turin",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Basilica of Our Lady Help of Christians, Turin",
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Basilica of Our Lady Help of Christians — Church in Turin, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-mole-antonelliana",
+      "name": "Mole Antonelliana",
+      "built": 1889,
+      "yearDisplay": "1889",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 45.06898,
+      "lng": 7.69324,
+      "location": "Piedmont, Northwest Italy",
+      "condition": "Major landmark building in Turin, Piedmont, Italy",
+      "summary": "Mole Antonelliana — Major landmark building in Turin, Piedmont, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mole_Antonelliana",
+      "notability": 80
+    },
+    {
+      "id": "piedmont-gran-paradiso-national-park",
+      "name": "Gran Paradiso National Park",
+      "built": 1922,
+      "yearDisplay": "1922",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 45.502778,
+      "lng": 7.31,
+      "condition": "Italian national park in Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gran_Paradiso_National_Park",
+      "notability": 69,
+      "themes": [
+        "nature"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Gran Paradiso National Park — Italian national park in Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-stadio-olimpico-grande-torino",
+      "name": "Stadio Olimpico Grande Torino",
+      "built": 1932,
+      "yearDisplay": "1932",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 45.041667,
+      "lng": 7.65,
+      "location": "Piedmont, Northwest Italy",
+      "condition": "Multi-purpose stadium located in Turin, Piedmont, Italy",
+      "summary": "Stadio Olimpico Grande Torino — Multi-purpose stadium located in Turin, Piedmont, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Olimpico_Grande_Torino",
+      "notability": 83
+    },
+    {
+      "id": "piedmont-torino-esposizioni",
+      "name": "Torino Esposizioni",
+      "built": 1938,
+      "yearDisplay": "1938",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 45.048611,
+      "lng": 7.682222,
+      "condition": "Architectural structure in Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Torino_Esposizioni",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Torino Esposizioni — Architectural structure in Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-colletto-fava",
+      "name": "Colletto Fava",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.24437,
+      "lng": 7.769517,
+      "condition": "Hill in Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Colletto_Fava",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Colletto Fava — Hill in Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-dufourspitze",
+      "name": "Dufourspitze",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 45.936924,
+      "lng": 7.866757,
+      "location": "Piedmont, Northwest Italy",
+      "condition": "Highest mountain of Switzerland in Piedmont",
+      "summary": "Dufourspitze — Highest mountain of Switzerland in Piedmont.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dufourspitze",
+      "notability": 85
+    },
+    {
+      "id": "piedmont-grenzgipfel",
+      "name": "Grenzgipfel",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.93675,
+      "lng": 7.868,
+      "condition": "Mountain in Italy/Switzerland",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grenzgipfel",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Grenzgipfel — Mountain in Italy/Switzerland."
+    },
+    {
+      "id": "piedmont-lake-maggiore",
+      "name": "Lake Maggiore",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 46.098056,
+      "lng": 8.714722,
+      "location": "Piedmont, Northwest Italy",
+      "condition": "Lake in Italy and Switzerland",
+      "summary": "Lake Maggiore — Lake in Italy and Switzerland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Maggiore",
+      "notability": 119
+    },
+    {
+      "id": "piedmont-lake-orta",
+      "name": "Lake Orta",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.8098,
+      "lng": 8.3963,
+      "condition": "Lake in Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Orta",
+      "notability": 69,
+      "themes": [
+        "nature"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Lake Orta — Lake in Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-monte-leone",
+      "name": "Monte Leone",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 46.249444,
+      "lng": 8.11,
+      "condition": "Mountain of the Lepontine Alps in Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_Leone",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Monte Leone — Mountain of the Lepontine Alps in Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-mottarone",
+      "name": "Mottarone",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.880278,
+      "lng": 8.451111,
+      "condition": "Mountain in Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mottarone",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Mottarone — Mountain in Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-parrotspitze",
+      "name": "Parrotspitze",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.919722,
+      "lng": 7.871389,
+      "condition": "Peak in the Pennine Alps of Italy and Switzerland",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Parrotspitze",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Parrotspitze — Peak in the Pennine Alps of Italy and Switzerland."
+    },
+    {
+      "id": "piedmont-signalkuppe",
+      "name": "Signalkuppe",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.927222,
+      "lng": 7.876944,
+      "condition": "Summit in the Pennine Alps, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Signalkuppe",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Signalkuppe — Summit in the Pennine Alps, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-viso",
+      "name": "Viso",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.6675,
+      "lng": 7.091667,
+      "condition": "The highest mountain of the Cottian Alps, located in Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_Viso",
+      "notability": 68,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Monte Viso",
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Viso — The highest mountain of the Cottian Alps, located in Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-zumsteinspitze",
+      "name": "Zumsteinspitze",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.931944,
+      "lng": 7.871389,
+      "condition": "Summit in the Pennine Alps, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zumsteinspitze",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Zumsteinspitze — Summit in the Pennine Alps, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-museo-dell-automobile",
+      "name": "Museo dell'Automobile",
+      "built": 1957,
+      "yearDisplay": "1957",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 45.03185,
+      "lng": 7.67348,
+      "condition": "Museum in Turin, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museo_Nazionale_dell'Automobile",
+      "notability": 42,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Museo Nazionale dell'Automobile",
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Museo dell'Automobile — Museum in Turin, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-pombia-safari-park",
+      "name": "Pombia Safari Park",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 45.65,
+      "lng": 8.63333,
+      "condition": "Attraction in Northern Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pombia_Safari_Park",
+      "notability": 53,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Pombia Safari Park — Attraction in Northern Italy."
+    },
+    {
+      "id": "piedmont-castle-of-rivoli",
+      "name": "Castle of Rivoli",
+      "built": 1984,
+      "yearDisplay": "1984",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "modern",
+      "lat": 45.070028,
+      "lng": 7.51025,
+      "condition": "Former Residence of the Royal House of Savoy in Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rivoli_Castle",
+      "notability": 46,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Rivoli Castle",
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Castle of Rivoli — Former Residence of the Royal House of Savoy in Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-val-grande-national-park",
+      "name": "Val Grande National Park",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 46.029167,
+      "lng": 8.459444,
+      "condition": "National park in Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Val_Grande_National_Park",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Val Grande National Park — National park in Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-torino-palasport-olimpico",
+      "name": "Torino Palasport Olimpico",
+      "built": 2003,
+      "yearDisplay": "2003",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 45.041667,
+      "lng": 7.652222,
+      "condition": "Multi-purpose indoor arena in Turin, ex olympic arena in Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Inalpi_Arena",
+      "notability": 67,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Inalpi Arena",
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Torino Palasport Olimpico — Multi-purpose indoor arena in Turin, ex olympic arena in Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-oval-lingotto",
+      "name": "Oval Lingotto",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 45.0275,
+      "lng": 7.660833,
+      "condition": "Building in Turin, Piedmont, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oval_Lingotto",
+      "notability": 41,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Piedmont, Northwest Italy",
+      "summary": "Oval Lingotto — Building in Turin, Piedmont, Italy."
+    },
+    {
+      "id": "piedmont-juventus-stadium",
+      "name": "Juventus Stadium",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 45.109594,
+      "lng": 7.641247,
+      "location": "Piedmont, Northwest Italy",
+      "condition": "Football stadium in Piedmont, Italy",
+      "summary": "Juventus Stadium — Football stadium in Piedmont, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Juventus_Stadium",
+      "notability": 94
+    }
+  ]
+}

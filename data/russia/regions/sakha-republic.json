@@ -1,0 +1,322 @@
+{
+  "slug": "sakha-republic",
+  "name": "Sakha Republic",
+  "nation": "Russian Far East",
+  "tagline": "Russian Far East · 15 Notable Landmarks",
+  "bbox": [
+    105.5402,
+    55.4652,
+    162.8469,
+    77.1258
+  ],
+  "camera": {
+    "center": [
+      134.1936,
+      64.7318
+    ],
+    "zoom": 4.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "sakha-republic-permafrost-kingdom",
+      "name": "Permafrost Kingdom",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 62.04405,
+      "lng": 129.62415,
+      "condition": "Tourist complex in Yakutsk, Sakha Republic, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Permafrost_Kingdom",
+      "notability": 30,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Sakha Republic, Russian Far East",
+      "summary": "Permafrost Kingdom — Tourist complex in Yakutsk, Sakha Republic, Russia."
+    },
+    {
+      "id": "sakha-republic-udachnaya-diamond-mine",
+      "name": "Udachnaya diamond mine",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 66.434167,
+      "lng": 112.3175,
+      "condition": "Russian diamond mine in Sakha Republic, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Udachnaya_pipe",
+      "notability": 49,
+      "themes": [],
+      "aliases": "Udachnaya pipe",
+      "location": "Sakha Republic, Russian Far East",
+      "summary": "Udachnaya diamond mine — Russian diamond mine in Sakha Republic, Russia."
+    },
+    {
+      "id": "sakha-republic-yana-rhinoceros-horn-site",
+      "name": "Yana Rhinoceros Horn Site",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 70.723611,
+      "lng": 135.429722,
+      "condition": "Upper Palaeolithic site in northeastern Siberia in Sakha Republic, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yana_Rhinoceros_Horn_Site",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sakha Republic, Russian Far East",
+      "summary": "Yana Rhinoceros Horn Site — Upper Palaeolithic site in northeastern Siberia in Sakha Republic, Russia."
+    },
+    {
+      "id": "sakha-republic-balagan-tas",
+      "name": "Balagan-Tas",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 65.958258,
+      "lng": 145.89305,
+      "condition": "Cinder cone Volcano in Sakha Republic, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Balagan-Tas",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakha Republic, Russian Far East",
+      "summary": "Balagan-Tas — Cinder cone Volcano in Sakha Republic, Russia."
+    },
+    {
+      "id": "sakha-republic-labynkyr-lake",
+      "name": "Labynkyr Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 62.504711,
+      "lng": 143.600922,
+      "condition": "Lake in Yakutia, Sakha Republic, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Labynkyr",
+      "notability": 48,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakha Republic, Russian Far East",
+      "summary": "Labynkyr Lake — Lake in Yakutia, Sakha Republic, Russia."
+    },
+    {
+      "id": "sakha-republic-lake-bolshoye-morskoye",
+      "name": "Lake Bolshoye Morskoye",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 70.066667,
+      "lng": 158.733333,
+      "condition": "Lake in Yakutia, Sakha Republic, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Bolshoye_Morskoye",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakha Republic, Russian Far East",
+      "summary": "Lake Bolshoye Morskoye — Lake in Yakutia, Sakha Republic, Russia."
+    },
+    {
+      "id": "sakha-republic-lake-bolshoye-toko",
+      "name": "Lake Bolshoye Toko",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 56.056111,
+      "lng": 130.885833,
+      "condition": "Lake in Sakha Republic, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bolshoye_Tokko",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Bolshoye Tokko",
+      "location": "Sakha Republic, Russian Far East",
+      "summary": "Lake Bolshoye Toko — Lake in Sakha Republic, Russia."
+    },
+    {
+      "id": "sakha-republic-macha-crater",
+      "name": "Macha crater",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 60.0852,
+      "lng": 117.653725,
+      "condition": "Group of meteorite in Olyokminsky Ulus, Sakha Republic, Far Eastern Federal District, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Macha_crater",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakha Republic, Russian Far East",
+      "summary": "Macha crater — Group of meteorite in Olyokminsky Ulus, Sakha Republic, Far Eastern Federal District, Russia."
+    },
+    {
+      "id": "sakha-republic-mus-khaya",
+      "name": "Mus-Khaya",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 62.583333,
+      "lng": 140.9,
+      "condition": "Mountain in Yakutia, Sakha Republic, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mus-Khaya_Mountain",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Mus-Khaya Mountain",
+      "location": "Sakha Republic, Russian Far East",
+      "summary": "Mus-Khaya — Mountain in Yakutia, Sakha Republic, Russia."
+    },
+    {
+      "id": "sakha-republic-ozhogino-lake",
+      "name": "Ozhogino Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 69.25,
+      "lng": 146.65,
+      "condition": "Lake in Yakutia, Sakha Republic, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Ozhogino",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Ozhogino",
+      "location": "Sakha Republic, Russian Far East",
+      "summary": "Ozhogino Lake — Lake in Yakutia, Sakha Republic, Russia."
+    },
+    {
+      "id": "sakha-republic-peak-pobeda-sakha",
+      "name": "Peak Pobeda, Sakha",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 65.177267,
+      "lng": 146.008644,
+      "condition": "Mountain in Sakha Republic, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Peak_Pobeda_(Sakha)",
+      "notability": 53,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakha Republic, Russian Far East",
+      "summary": "Peak Pobeda, Sakha — Mountain in Sakha Republic, Russia."
+    },
+    {
+      "id": "sakha-republic-vilyuy-dam",
+      "name": "Vilyuy Dam",
+      "built": 1960,
+      "yearDisplay": "1960",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 63.0322,
+      "lng": 112.471,
+      "condition": "Dam in Sakha Republic, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vilyuy_Dam",
+      "notability": 33,
+      "themes": [],
+      "location": "Sakha Republic, Russian Far East",
+      "summary": "Vilyuy Dam — Dam in Sakha Republic, Russia."
+    },
+    {
+      "id": "sakha-republic-lena-pillars",
+      "name": "Lena Pillars",
+      "built": 1995,
+      "yearDisplay": "1995",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 61.106944,
+      "lng": 127.361667,
+      "location": "Sakha Republic, Russian Far East",
+      "condition": "UNESCO World Heritage Site · Protected area of Russia",
+      "summary": "Lena Pillars — UNESCO World Heritage Site · Protected area of Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lena_Pillars",
+      "notability": 103
+    },
+    {
+      "id": "sakha-republic-kytalyk-national-park",
+      "name": "Kytalyk National Park",
+      "built": 2019,
+      "yearDisplay": "2019",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 70.85,
+      "lng": 147.85,
+      "condition": "National park of Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kytalyk_National_Park",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sakha Republic, Russian Far East",
+      "summary": "Kytalyk National Park — National park of Russia."
+    },
+    {
+      "id": "sakha-republic-lena-bridge",
+      "name": "Lena Bridge",
+      "built": 2028,
+      "yearDisplay": "2028",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 61.801111,
+      "lng": 129.688889,
+      "condition": "Bridge over the Lena River in Sakha Republic, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lena_Bridge",
+      "notability": 40,
+      "themes": [],
+      "location": "Sakha Republic, Russian Far East",
+      "summary": "Lena Bridge — Bridge over the Lena River in Sakha Republic, Russia."
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "slug": "irkutsk",
+  "name": "Irkutsk",
+  "nation": "Siberia",
+  "tagline": "Siberia · 10 Notable Landmarks",
+  "bbox": [
+    95.6531,
+    51.1319,
+    119.1328,
+    64.2997
+  ],
+  "camera": {
+    "center": [
+      107.3929,
+      57.7158
+    ],
+    "zoom": 4.8,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "irkutsk-irkutsk-railway-station",
+      "name": "Irkutsk railway station",
+      "built": 1899,
+      "yearDisplay": "1899",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.284054,
+      "lng": 104.259357,
+      "condition": "Train station in Irkutsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Irkutsk_railway_station",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Irkutsk, Siberia",
+      "summary": "Irkutsk railway station — Train station in Irkutsk, Russia."
+    },
+    {
+      "id": "irkutsk-bratsk-reservoir",
+      "name": "Bratsk Reservoir",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 56.25,
+      "lng": 101.75,
+      "condition": "Reservoir in Irkutsk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bratsk_Reservoir",
+      "notability": 59,
+      "themes": [
+        "nature"
+      ],
+      "location": "Irkutsk, Siberia",
+      "summary": "Bratsk Reservoir — Reservoir in Irkutsk Oblast, Russia."
+    },
+    {
+      "id": "irkutsk-lake-baikal",
+      "name": "Lake Baikal",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 53.302778,
+      "lng": 108.004722,
+      "location": "Irkutsk, Siberia",
+      "condition": "UNESCO World Heritage Site · Freshwater rift lake in southern Siberia, Russia; the greatest mountain lake in Asia and the most voluminous freshwater lake in the world",
+      "summary": "Lake Baikal — UNESCO World Heritage Site · Freshwater rift lake in southern Siberia, Russia; the greatest mountain lake in Asia and the most voluminous freshwater lake in the world.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Baikal",
+      "notability": 261
+    },
+    {
+      "id": "irkutsk-mount-chersky",
+      "name": "Mount Chersky",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 55.05989,
+      "lng": 108.685,
+      "condition": "Mountain in Irkutsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Chersky",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Irkutsk, Siberia",
+      "summary": "Mount Chersky — Mountain in Irkutsk, Russia."
+    },
+    {
+      "id": "irkutsk-patomskiy-crater",
+      "name": "Patomskiy crater",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 59.284722,
+      "lng": 116.589444,
+      "condition": "Geologic feature in Patom Highland Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Patomskiy_crater",
+      "notability": 48,
+      "themes": [
+        "nature"
+      ],
+      "location": "Irkutsk, Siberia",
+      "summary": "Patomskiy crater — Geologic feature in Patom Highland Russia."
+    },
+    {
+      "id": "irkutsk-shamanka-rock",
+      "name": "Shamanka Rock",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 53.203889,
+      "lng": 107.341389,
+      "condition": "Headland in Irkutsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shaman_Rock",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Shaman Rock",
+      "location": "Irkutsk, Siberia",
+      "summary": "Shamanka Rock — Headland in Irkutsk, Russia."
+    },
+    {
+      "id": "irkutsk-bratsk-hydroelectric-power-station",
+      "name": "Bratsk Hydroelectric Power Station",
+      "built": 1954,
+      "yearDisplay": "1954",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 56.286111,
+      "lng": 101.786111,
+      "condition": "Dam in Irkutsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bratsk_Hydroelectric_Power_Station",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Irkutsk, Siberia",
+      "summary": "Bratsk Hydroelectric Power Station — Dam in Irkutsk, Russia."
+    },
+    {
+      "id": "irkutsk-irkutsk-hydroelectric-power-station",
+      "name": "Irkutsk Hydroelectric Power Station",
+      "built": 1956,
+      "yearDisplay": "1956",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 52.242778,
+      "lng": 104.328611,
+      "condition": "Dam in Irkutsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Irkutsk_Hydroelectric_Power_Station",
+      "notability": 34,
+      "themes": [],
+      "location": "Irkutsk, Siberia",
+      "summary": "Irkutsk Hydroelectric Power Station — Dam in Irkutsk, Russia."
+    },
+    {
+      "id": "irkutsk-baikal-lena-nature-reserve",
+      "name": "Baikal-Lena nature reserve",
+      "built": 1986,
+      "yearDisplay": "1986",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 54.226389,
+      "lng": 107.893056,
+      "condition": "Nature reserve in Irkutsk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baikal-Lena_Nature_Reserve",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Irkutsk, Siberia",
+      "summary": "Baikal-Lena nature reserve — Nature reserve in Irkutsk Oblast, Russia."
+    },
+    {
+      "id": "irkutsk-pribaikalsky-national-park",
+      "name": "Pribaikalsky National Park",
+      "built": 1986,
+      "yearDisplay": "1986",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.8531,
+      "lng": 104.882,
+      "condition": "National park of Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pribaikalsky_National_Park",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Irkutsk, Siberia",
+      "summary": "Pribaikalsky National Park — National park of Russia."
+    }
+  ]
+}

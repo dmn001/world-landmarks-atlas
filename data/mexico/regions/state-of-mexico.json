@@ -1,0 +1,445 @@
+{
+  "slug": "state-of-mexico",
+  "name": "State of Mexico",
+  "nation": "Central Mexico",
+  "tagline": "Central Mexico · 21 Notable Landmarks",
+  "bbox": [
+    -100.6236,
+    18.3893,
+    -98.5965,
+    20.3089
+  ],
+  "camera": {
+    "center": [
+      -99.6101,
+      19.3491
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "state-of-mexico-teotihuacan",
+      "name": "Teotihuacan",
+      "built": -180,
+      "yearDisplay": "180 BC",
+      "ruinedYear": 750,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 19.6925,
+      "lng": -98.843889,
+      "location": "State of Mexico, Central Mexico",
+      "condition": "UNESCO World Heritage Site · Ancient Mesoamerican city in State of Mexico",
+      "summary": "Teotihuacan — UNESCO World Heritage Site · Ancient Mesoamerican city in State of Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teotihuacan",
+      "notability": 150
+    },
+    {
+      "id": "state-of-mexico-tenayuca",
+      "name": "Tenayuca",
+      "built": 1224,
+      "yearDisplay": "1224",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 19.532522,
+      "lng": -99.168525,
+      "condition": "Archaeological site in State of Mexico, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tenayuca",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "State of Mexico, Central Mexico",
+      "summary": "Tenayuca — Archaeological site in State of Mexico, Mexico."
+    },
+    {
+      "id": "state-of-mexico-santiago-ap-stol-parish-in-tequixquiac",
+      "name": "Santiago Apóstol parish in Tequixquiac",
+      "built": 1590,
+      "yearDisplay": "1590",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 19.91031,
+      "lng": -99.14745,
+      "condition": "Church in State of Mexico, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santiago_Apóstol_Parish_(Tequixquiac)",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Santiago Apóstol Parish (Tequixquiac)",
+      "location": "State of Mexico, Central Mexico",
+      "summary": "Santiago Apóstol parish in Tequixquiac — Church in State of Mexico, Mexico."
+    },
+    {
+      "id": "state-of-mexico-calixtlahuaca",
+      "name": "Calixtlahuaca",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 19.333611,
+      "lng": -99.693056,
+      "condition": "Archaeological site in Toluca Municipality, State of Mexico, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Calixtlahuaca",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "State of Mexico, Central Mexico",
+      "summary": "Calixtlahuaca — Archaeological site in Toluca Municipality, State of Mexico, Mexico."
+    },
+    {
+      "id": "state-of-mexico-nemesio-diez-stadium",
+      "name": "Nemesio Diez Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 19.287286,
+      "lng": -99.666794,
+      "location": "State of Mexico, Central Mexico",
+      "condition": "Football (soccer) stadium in Toluca, Mexico State, Mexico, home venue for Deportivo Toluca",
+      "summary": "Nemesio Diez Stadium — Football (soccer) stadium in Toluca, Mexico State, Mexico, home venue for Deportivo Toluca.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nemesio_Diez_Stadium",
+      "notability": 53
+    },
+    {
+      "id": "state-of-mexico-pyramid-of-the-moon",
+      "name": "Pyramid of the Moon",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 19.6996,
+      "lng": -98.844,
+      "location": "State of Mexico, Central Mexico",
+      "condition": "Second largest pyramid in Teotihuacan (Mexico), built by a Mesoamerican culture",
+      "summary": "Pyramid of the Moon — Second largest pyramid in Teotihuacan (Mexico), built by a Mesoamerican culture.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyramid_of_the_Moon",
+      "notability": 66
+    },
+    {
+      "id": "state-of-mexico-pyramid-of-the-sun",
+      "name": "Pyramid of the Sun",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 19.6925,
+      "lng": -98.8438,
+      "location": "State of Mexico, Central Mexico",
+      "condition": "Mesoamerica structure in Teotihuacan, first built in 100 CE in State of Mexico",
+      "summary": "Pyramid of the Sun — Mesoamerica structure in Teotihuacan, first built in 100 CE in State of Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyramid_of_the_Sun",
+      "notability": 89
+    },
+    {
+      "id": "state-of-mexico-texcotzingo",
+      "name": "Texcotzingo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 19.497083,
+      "lng": -98.818333,
+      "condition": "Botanical Garden in State of Mexico, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Texcotzingo",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "State of Mexico, Central Mexico",
+      "summary": "Texcotzingo — Botanical Garden in State of Mexico, Mexico."
+    },
+    {
+      "id": "state-of-mexico-tlapacoya",
+      "name": "Tlapacoya",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 19.301667,
+      "lng": -98.912778,
+      "condition": "Archaeological site in State of Mexico, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tlapacoya_(archeological_site)",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "State of Mexico, Central Mexico",
+      "summary": "Tlapacoya — Archaeological site in State of Mexico, Mexico."
+    },
+    {
+      "id": "state-of-mexico-tlatilco",
+      "name": "Tlatilco",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 19.5,
+      "lng": -99.25,
+      "condition": "Human settlement in State of Mexico, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tlatilco",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "State of Mexico, Central Mexico",
+      "summary": "Tlatilco — Human settlement in State of Mexico, Mexico."
+    },
+    {
+      "id": "state-of-mexico-tl-loc",
+      "name": "Tláloc",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 19.41226,
+      "lng": -98.712511,
+      "condition": "Mountain in State of México, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cerro_Tláloc",
+      "notability": 37,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "aliases": "Cerro Tláloc",
+      "location": "State of Mexico, Central Mexico",
+      "summary": "Tláloc — Mountain in State of México, Mexico."
+    },
+    {
+      "id": "state-of-mexico-pante-n-franc-s-de-san-joaqu-n",
+      "name": "Panteón Francés de San Joaquín",
+      "built": 1942,
+      "yearDisplay": "1942",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 19.44964,
+      "lng": -99.20475,
+      "condition": "Cemetery in Mexico City",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Panteón_Francés_de_San_Joaquín",
+      "notability": 31,
+      "themes": [],
+      "location": "State of Mexico, Central Mexico",
+      "summary": "Panteón Francés de San Joaquín — Cemetery in Mexico City."
+    },
+    {
+      "id": "state-of-mexico-jocotitl-n",
+      "name": "Jocotitlán",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 19.741688,
+      "lng": -99.760303,
+      "condition": "Volcano in State of Mexico, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jocotitlán_(volcano)",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "State of Mexico, Central Mexico",
+      "summary": "Jocotitlán — Volcano in State of Mexico, Mexico."
+    },
+    {
+      "id": "state-of-mexico-lake-texcocan",
+      "name": "Lake Texcoco",
+      "aliases": "Lake Texcocan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 19.5,
+      "lng": -98.99,
+      "location": "State of Mexico, Central Mexico",
+      "condition": "Former natural lake formation within the Valley of Mexico",
+      "summary": "Lake Texcoco — Former natural lake formation within the Valley of Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Texcoco",
+      "notability": 82
+    },
+    {
+      "id": "state-of-mexico-lake-zumpango",
+      "name": "Lake Zumpango",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 19.790278,
+      "lng": -99.130833,
+      "condition": "Lake in State of Mexico, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Zumpango",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "State of Mexico, Central Mexico",
+      "summary": "Lake Zumpango — Lake in State of Mexico, Mexico."
+    },
+    {
+      "id": "state-of-mexico-nevado-de-toluca",
+      "name": "Nevado de Toluca",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 19.108761,
+      "lng": -99.755608,
+      "location": "State of Mexico, Central Mexico",
+      "condition": "Stratovolcano located in central Mexico",
+      "summary": "Nevado de Toluca — Stratovolcano located in central Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nevado_de_Toluca",
+      "notability": 64
+    },
+    {
+      "id": "state-of-mexico-torres-de-sat-lite",
+      "name": "Torres de Satélite",
+      "built": 1958,
+      "yearDisplay": "1958",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 19.49925,
+      "lng": -99.236861,
+      "condition": "Group of sculptures located in the Ciudad Satélite district of Naucalpan in State of Mexico, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Torres_de_Satélite",
+      "notability": 42,
+      "themes": [],
+      "location": "State of Mexico, Central Mexico",
+      "summary": "Torres de Satélite — Group of sculptures located in the Ciudad Satélite district of Naucalpan in State of Mexico, Mexico."
+    },
+    {
+      "id": "state-of-mexico-estadio-neza-86",
+      "name": "Estadio Neza 86",
+      "built": 1981,
+      "yearDisplay": "1981",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 19.405833,
+      "lng": -98.986944,
+      "condition": "Football stadium in State of Mexico, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Neza_86",
+      "notability": 42,
+      "themes": [
+        "attraction"
+      ],
+      "location": "State of Mexico, Central Mexico",
+      "summary": "Estadio Neza 86 — Football stadium in State of Mexico, Mexico."
+    },
+    {
+      "id": "state-of-mexico-federal-social-readaptation-center-no-1",
+      "name": "Federal Social Readaptation Center No. 1",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 19.422306,
+      "lng": -99.750028,
+      "condition": "Maximum security federal prison in State of Mexico, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Federal_Social_Readaptation_Center_No._1",
+      "notability": 43,
+      "themes": [],
+      "location": "State of Mexico, Central Mexico",
+      "summary": "Federal Social Readaptation Center No. 1 — Maximum security federal prison in State of Mexico, Mexico."
+    },
+    {
+      "id": "state-of-mexico-mexico-city-arena",
+      "name": "Mexico City Arena",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 19.4975,
+      "lng": -99.175,
+      "condition": "Arena in Mexico City, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mexico_City_Arena",
+      "notability": 48,
+      "themes": [
+        "attraction"
+      ],
+      "location": "State of Mexico, Central Mexico",
+      "summary": "Mexico City Arena — Arena in Mexico City, Mexico."
+    },
+    {
+      "id": "state-of-mexico-chimalli-warrior",
+      "name": "Chimalli Warrior",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 19.41306,
+      "lng": -98.98389,
+      "condition": "Sculpture in Chimalhuacán, State of Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guerrero_Chimalli",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Guerrero Chimalli",
+      "location": "State of Mexico, Central Mexico",
+      "summary": "Chimalli Warrior — Sculpture in Chimalhuacán, State of Mexico."
+    }
+  ]
+}

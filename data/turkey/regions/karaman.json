@@ -1,0 +1,82 @@
+{
+  "slug": "karaman",
+  "name": "Karaman",
+  "nation": "Central Anatolia",
+  "tagline": "Central Anatolia · 3 Notable Landmarks",
+  "bbox": [
+    32.4562,
+    36.4316,
+    34.149,
+    37.647
+  ],
+  "camera": {
+    "center": [
+      33.3026,
+      37.0393
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "karaman-derbe",
+      "name": "Derbe",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.348569,
+      "lng": 33.361453,
+      "condition": "Ancient city in Karaman, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Derbe",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Karaman, Central Anatolia",
+      "summary": "Derbe — Ancient city in Karaman, Turkey."
+    },
+    {
+      "id": "karaman-ermenek-dam",
+      "name": "Ermenek Dam",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 36.56817,
+      "lng": 32.96784,
+      "condition": "Dam in Karaman, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ermenek_Dam",
+      "notability": 36,
+      "themes": [],
+      "location": "Karaman, Central Anatolia",
+      "summary": "Ermenek Dam — Dam in Karaman, Turkey."
+    },
+    {
+      "id": "karaman-karada-mountain",
+      "name": "Karadağ Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.3994,
+      "lng": 33.14711,
+      "condition": "Mountain in Karaman, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Karadağ",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Mount Karadağ",
+      "location": "Karaman, Central Anatolia",
+      "summary": "Karadağ Mountain — Mountain in Karaman, Turkey."
+    }
+  ]
+}

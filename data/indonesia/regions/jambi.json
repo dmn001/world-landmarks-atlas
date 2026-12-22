@@ -1,0 +1,83 @@
+{
+  "slug": "jambi",
+  "name": "Jambi",
+  "nation": "Sumatra",
+  "tagline": "Sumatra · 3 Notable Landmarks",
+  "bbox": [
+    101.1139,
+    -2.7824,
+    104.5316,
+    -0.7462
+  ],
+  "camera": {
+    "center": [
+      102.8227,
+      -1.7643
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "jambi-muaro-jambi-temple-compounds",
+      "name": "Muaro Jambi Temple Compounds",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": -1.476944,
+      "lng": 103.634167,
+      "condition": "Buddhist temple in Jambi, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Muaro_Jambi_Temple_Compounds",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Jambi, Sumatra",
+      "summary": "Muaro Jambi Temple Compounds — Buddhist temple in Jambi, Indonesia."
+    },
+    {
+      "id": "jambi-berbak-national-park",
+      "name": "Berbak National Park",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -1.383333,
+      "lng": 104.333333,
+      "location": "Jambi, Sumatra",
+      "condition": "National park in Jambi, Indonesia",
+      "summary": "Berbak National Park — National park in Jambi, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berbak_National_Park",
+      "notability": 47
+    },
+    {
+      "id": "jambi-bukit-duabelas-national-park",
+      "name": "Bukit Duabelas National Park",
+      "built": 2000,
+      "yearDisplay": "2000",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -1.85,
+      "lng": 102.65,
+      "condition": "National park in Jambi, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bukit_Duabelas_National_Park",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Jambi, Sumatra",
+      "summary": "Bukit Duabelas National Park — National park in Jambi, Indonesia."
+    }
+  ]
+}

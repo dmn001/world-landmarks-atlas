@@ -1,0 +1,650 @@
+{
+  "slug": "hebei",
+  "name": "Hebei",
+  "nation": "North China",
+  "tagline": "North China · 31 Notable Landmarks",
+  "bbox": [
+    113.4384,
+    36.0566,
+    119.8502,
+    42.6215
+  ],
+  "camera": {
+    "center": [
+      116.6443,
+      39.3391
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "hebei-zhaozhou-bridge",
+      "name": "Zhaozhou Bridge",
+      "built": 606,
+      "yearDisplay": "606",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 37.720167,
+      "lng": 114.76325,
+      "condition": "Open-spandrel arch bridge in Hebei Province, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anji_Bridge",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Anji Bridge",
+      "location": "Hebei, North China",
+      "summary": "Zhaozhou Bridge — Open-spandrel arch bridge in Hebei Province, China."
+    },
+    {
+      "id": "hebei-longxing-monastery",
+      "name": "Longxing Monastery",
+      "built": 1052,
+      "yearDisplay": "1052",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 38.144167,
+      "lng": 114.576389,
+      "condition": "Monastery in Hebei, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Longxing_Temple",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Longxing Temple",
+      "location": "Hebei, North China",
+      "summary": "Longxing Monastery — Monastery in Hebei, China."
+    },
+    {
+      "id": "hebei-beiyue-temple",
+      "name": "Beiyue Temple",
+      "built": 1270,
+      "yearDisplay": "1270",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 38.622,
+      "lng": 114.69115,
+      "condition": "Building in Hebei, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beiyue_Temple",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Beiyue Temple — Building in Hebei, China."
+    },
+    {
+      "id": "hebei-shanhai-pass",
+      "name": "Shanhai Pass",
+      "built": 1381,
+      "yearDisplay": "1381",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 40.00916,
+      "lng": 119.75357,
+      "location": "Hebei, North China",
+      "condition": "Pass in the Great Wall of China",
+      "summary": "Shanhai Pass — Pass in the Great Wall of China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shanhai_Pass",
+      "notability": 84
+    },
+    {
+      "id": "hebei-puning-temple",
+      "name": "Puning Temple",
+      "built": 1755,
+      "yearDisplay": "1755",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 41.014444,
+      "lng": 117.946111,
+      "condition": "Building in Chengde, Hebei, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Puning_Temple_(Hebei)",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Puning Temple — Building in Chengde, Hebei, China."
+    },
+    {
+      "id": "hebei-putuo-zongcheng-temple",
+      "name": "Putuo Zongcheng Temple",
+      "built": 1771,
+      "yearDisplay": "1771",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 41.0125,
+      "lng": 117.927778,
+      "condition": "Qing dynasty era Buddhist temple complex in Hebei, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Putuo_Zongcheng_Temple",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Putuo Zongcheng Temple — Qing dynasty era Buddhist temple complex in Hebei, China."
+    },
+    {
+      "id": "hebei-xumi-fushou-temple",
+      "name": "Xumi Fushou Temple",
+      "built": 1780,
+      "yearDisplay": "1780",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "renaissance",
+      "lat": 41.008889,
+      "lng": 117.935556,
+      "condition": "Building in Hebei, People's Republic of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xumi_Fushou_Temple",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Xumi Fushou Temple — Building in Hebei, People's Republic of China."
+    },
+    {
+      "id": "hebei-beifudi",
+      "name": "Beifudi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 39.28871,
+      "lng": 115.37882,
+      "condition": "Archaeological site in Hebei, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beifudi",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Beifudi — Archaeological site in Hebei, China."
+    },
+    {
+      "id": "hebei-chengde-mountain-resort",
+      "name": "Chengde Mountain Resort",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.9875,
+      "lng": 117.9375,
+      "location": "Hebei, North China",
+      "condition": "UNESCO culture heritage of Chengde, Hebei Province, China",
+      "summary": "Chengde Mountain Resort — UNESCO culture heritage of Chengde, Hebei Province, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chengde_Mountain_Resort",
+      "notability": 98
+    },
+    {
+      "id": "hebei-cizhou-ware",
+      "name": "Cizhou ware",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.4115,
+      "lng": 114.1606,
+      "condition": "Archaeological site in Hebei, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cizhou_ware",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Cizhou ware — Archaeological site in Hebei, China."
+    },
+    {
+      "id": "hebei-ding-ware",
+      "name": "Ding ware",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.80637,
+      "lng": 114.68649,
+      "condition": "Type of Chinese ceramics in Hebei, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ding_ware",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Ding ware — Type of Chinese ceramics in Hebei, China."
+    },
+    {
+      "id": "hebei-eastern-qing-tombs",
+      "name": "Eastern Qing tombs",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.193333,
+      "lng": 117.651111,
+      "condition": "Mausoleum in Hebei, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eastern_Qing_tombs",
+      "notability": 57,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Eastern Qing tombs — Mausoleum in Hebei, China."
+    },
+    {
+      "id": "hebei-guyaju-caves",
+      "name": "Guyaju Caves",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.462413,
+      "lng": 115.768498,
+      "condition": "Caves in Yanqing, Beijing, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guyaju_Caves",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Guyaju Caves — Caves in Yanqing, Beijing, China."
+    },
+    {
+      "id": "hebei-hua-pagoda-of-guanghui-temple",
+      "name": "Hua Pagoda of Guanghui Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 38.131806,
+      "lng": 114.565833,
+      "condition": "Pagoda in Hebei, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guanghui_Temple_Huatai_Pagoda",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Guanghui Temple Huatai Pagoda",
+      "location": "Hebei, North China",
+      "summary": "Hua Pagoda of Guanghui Temple — Pagoda in Hebei, China."
+    },
+    {
+      "id": "hebei-iron-lion-of-cangzhou",
+      "name": "Iron Lion of Cangzhou",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 38.206056,
+      "lng": 117.015889,
+      "condition": "Lion statue in Cangzhou, Hebei, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Iron_Lion_of_Cangzhou",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Iron Lion of Cangzhou — Lion statue in Cangzhou, Hebei, China."
+    },
+    {
+      "id": "hebei-jinshanling",
+      "name": "Jinshanling",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 40.678766,
+      "lng": 117.25084,
+      "condition": "Building in Luanping County, Hebei, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jinshanling",
+      "notability": 51,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Jinshanling — Building in Luanping County, Hebei, China."
+    },
+    {
+      "id": "hebei-liaodi-pagoda",
+      "name": "Liaodi Pagoda",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 38.510243,
+      "lng": 114.996646,
+      "condition": "Pagoda in Hebei, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Liaodi_Pagoda",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Liaodi Pagoda — Pagoda in Hebei, China."
+    },
+    {
+      "id": "hebei-lingxiao-pagoda",
+      "name": "Lingxiao Pagoda",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 38.142299,
+      "lng": 114.56957,
+      "condition": "Pagoda in Hebei, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lingxiao_Pagoda",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Lingxiao Pagoda — Pagoda in Hebei, China."
+    },
+    {
+      "id": "hebei-nanzhuangtou",
+      "name": "Nanzhuangtou",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.126648,
+      "lng": 115.662248,
+      "condition": "Archaeological site in Hebei, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nanzhuangtou",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Nanzhuangtou — Archaeological site in Hebei, China."
+    },
+    {
+      "id": "hebei-qinhuangdao-olympic-sports-center-stadium",
+      "name": "Qinhuangdao Olympic Sports Center Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 39.907222,
+      "lng": 119.547778,
+      "condition": "Stadium in Hebei, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qinhuangdao_Olympic_Sports_Center_Stadium",
+      "notability": 37,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Qinhuangdao Olympic Sports Center Stadium — Stadium in Hebei, China."
+    },
+    {
+      "id": "hebei-red-flag-canal",
+      "name": "Red Flag Canal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.35241,
+      "lng": 113.75953,
+      "condition": "Irrigation canal in Hebei, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Red_Flag_Canal",
+      "notability": 40,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Red Flag Canal — Irrigation canal in Hebei, China."
+    },
+    {
+      "id": "hebei-xiadu",
+      "name": "Xiadu",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.306166,
+      "lng": 115.563277,
+      "condition": "Archaeological site in China, capital of the state of Yan during the middle and later parts of the Warring States period",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xiadu",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Xiadu — Archaeological site in China, capital of the state of Yan during the middle and later parts of the Warring States period."
+    },
+    {
+      "id": "hebei-xiangtangshan-caves",
+      "name": "Xiangtangshan Caves",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.533539,
+      "lng": 114.154908,
+      "condition": "Archaeological site in Handan, Hebei, People's Republic of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xiangtangshan_Caves",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Xiangtangshan Caves — Archaeological site in Handan, Hebei, People's Republic of China."
+    },
+    {
+      "id": "hebei-xinglong-station",
+      "name": "Xinglong Station",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 40.394167,
+      "lng": 117.575,
+      "condition": "Observatory situated in the Yanshan Mountains, Hebei, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xinglong_Station_(NAOC)",
+      "notability": 39,
+      "themes": [],
+      "location": "Hebei, North China",
+      "summary": "Xinglong Station — Observatory situated in the Yanshan Mountains, Hebei, China."
+    },
+    {
+      "id": "hebei-xujiayao-houjiayao-site",
+      "name": "Xujiayao-Houjiayao Site",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.1007,
+      "lng": 113.97817,
+      "condition": "Archaeological site in Hebei, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xujiayao",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Xujiayao-Houjiayao Site — Archaeological site in Hebei, China."
+    },
+    {
+      "id": "hebei-xumi-pagoda",
+      "name": "Xumi Pagoda",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 38.1394,
+      "lng": 114.565,
+      "condition": "Building in Xumi Pagoda, Hebei, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xumi_Pagoda",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Xumi Pagoda — Building in Xumi Pagoda, Hebei, China."
+    },
+    {
+      "id": "hebei-ye",
+      "name": "Ye",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.2748,
+      "lng": 114.4002,
+      "condition": "Ancient Chinese city in what is now Linzhang County, Handan, Hebei Province and Anyang, Henan Province in China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ye_(Hebei)",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Ye — Ancient Chinese city in what is now Linzhang County, Handan, Hebei Province and Anyang, Henan Province in China."
+    },
+    {
+      "id": "hebei-baiyang-lake",
+      "name": "Baiyang Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.85,
+      "lng": 116.0,
+      "condition": "Lake in Hebei, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baiyang_Lake",
+      "notability": 38,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Baiyang Lake — Lake in Hebei, China."
+    },
+    {
+      "id": "hebei-mount-cangyan",
+      "name": "Mount Cangyan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.829428,
+      "lng": 114.136556,
+      "condition": "Mountain in Hebei province, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Cangyan",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Mount Cangyan — Mountain in Hebei province, China."
+    },
+    {
+      "id": "hebei-mount-ling",
+      "name": "Mount Ling",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.017086,
+      "lng": 115.453633,
+      "condition": "Mountain in Hebei, People's Republic of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Ling_(Beijing)",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Mount Ling — Mountain in Hebei, People's Republic of China."
+    },
+    {
+      "id": "hebei-mount-xiaowutai",
+      "name": "Mount Xiaowutai",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.8672,
+      "lng": 115.011,
+      "condition": "Mountain in Hubei, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Xiaowutai",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Hebei, North China",
+      "summary": "Mount Xiaowutai — Mountain in Hubei, China."
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "slug": "rio-grande-do-norte",
+  "name": "Rio Grande do Norte",
+  "nation": "Northeast Brazil",
+  "tagline": "Northeast Brazil · 7 Notable Landmarks",
+  "bbox": [
+    -38.6091,
+    -6.9778,
+    -29.3453,
+    0.8913
+  ],
+  "camera": {
+    "center": [
+      -36.7862,
+      -5.9039
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "rio-grande-do-norte-forte-dos-reis-magos",
+      "name": "Forte dos Reis Magos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": -5.756389,
+      "lng": -35.194722,
+      "condition": "Fort in Rio Grande do Norte, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Forte_dos_Reis_Magos",
+      "notability": 33,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Rio Grande do Norte, Northeast Brazil",
+      "summary": "Forte dos Reis Magos — Fort in Rio Grande do Norte, Brazil."
+    },
+    {
+      "id": "rio-grande-do-norte-rocas-atoll",
+      "name": "Rocas Atoll",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": -3.866389,
+      "lng": -33.801944,
+      "location": "Rio Grande do Norte, Northeast Brazil",
+      "condition": "UNESCO World Heritage Site · Atoll in the Atlantic belonging to Brazil",
+      "summary": "Rocas Atoll — UNESCO World Heritage Site · Atoll in the Atlantic belonging to Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rocas_Atoll",
+      "notability": 105
+    },
+    {
+      "id": "rio-grande-do-norte-cape-s-o-roque",
+      "name": "Cape São Roque",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -5.483333,
+      "lng": -35.266667,
+      "condition": "Headland in Rio Grande do Norte state in Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_São_Roque",
+      "notability": 35,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "location": "Rio Grande do Norte, Northeast Brazil",
+      "summary": "Cape São Roque — Headland in Rio Grande do Norte state in Brazil."
+    },
+    {
+      "id": "rio-grande-do-norte-pipa-beach",
+      "name": "Pipa Beach",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -6.22758,
+      "lng": -35.0476,
+      "condition": "Beach in Tibau do Sul municipality, Rio Grande do Norte, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pipa_Beach",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Rio Grande do Norte, Northeast Brazil",
+      "summary": "Pipa Beach — Beach in Tibau do Sul municipality, Rio Grande do Norte, Brazil."
+    },
+    {
+      "id": "rio-grande-do-norte-ponta-negra",
+      "name": "Ponta Negra",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -5.881111,
+      "lng": -35.171111,
+      "condition": "Beach in Natal, Rio Grande do Norte, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ponta_Negra",
+      "notability": 33,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Rio Grande do Norte, Northeast Brazil",
+      "summary": "Ponta Negra — Beach in Natal, Rio Grande do Norte, Brazil."
+    },
+    {
+      "id": "rio-grande-do-norte-fernando-de-noronha-marine-national-park",
+      "name": "Fernando de Noronha Marine National Park",
+      "built": 1988,
+      "yearDisplay": "1988",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -3.867,
+      "lng": -32.446,
+      "condition": "National park in the state of Pernambuco, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fernando_de_Noronha_Marine_National_Park",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Rio Grande do Norte, Northeast Brazil",
+      "summary": "Fernando de Noronha Marine National Park — National park in the state of Pernambuco, Brazil."
+    },
+    {
+      "id": "rio-grande-do-norte-arena-das-dunas",
+      "name": "Arena das Dunas",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -5.82681,
+      "lng": -35.21236,
+      "location": "Rio Grande do Norte, Northeast Brazil",
+      "condition": "Stadium in Rio Grande do Norte",
+      "summary": "Arena das Dunas — Stadium in Rio Grande do Norte.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_das_Dunas",
+      "notability": 71
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "batman",
+  "name": "Batman",
+  "nation": "Southeastern Anatolia",
+  "tagline": "Southeastern Anatolia · 2 Notable Landmarks",
+  "bbox": [
+    41.0355,
+    37.5185,
+    41.8169,
+    38.5544
+  ],
+  "camera": {
+    "center": [
+      41.4262,
+      38.0365
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "batman-arzen",
+      "name": "Arzen",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.97772,
+      "lng": 41.384264,
+      "condition": "Fortress town in Kurtalan, Siirt Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arzen",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Batman, Southeastern Anatolia",
+      "summary": "Arzen — Fortress town in Kurtalan, Siirt Province, Turkey."
+    },
+    {
+      "id": "batman-hallan-emi",
+      "name": "Hallan Çemi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.224167,
+      "lng": 41.241667,
+      "condition": "Archeological site in Batman, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hallan_Çemi",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Batman, Southeastern Anatolia",
+      "summary": "Hallan Çemi — Archeological site in Batman, Turkey."
+    }
+  ]
+}

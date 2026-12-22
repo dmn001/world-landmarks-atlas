@@ -1,0 +1,1053 @@
+{
+  "slug": "bavaria",
+  "name": "Bavaria",
+  "nation": "Southern Germany",
+  "tagline": "Southern Germany · 50 Notable Landmarks",
+  "bbox": [
+    8.9766,
+    47.2711,
+    13.8169,
+    50.5629
+  ],
+  "camera": {
+    "center": [
+      11.3968,
+      48.917
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "bavaria-bamberg-cathedral",
+      "name": "Bamberg Cathedral",
+      "built": 1004,
+      "yearDisplay": "1004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 49.890703,
+      "lng": 10.882533,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Roman Catholic cathedral in Bamberg, Bavaria, Germany",
+      "summary": "Bamberg Cathedral — Roman Catholic cathedral in Bamberg, Bavaria, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bamberg_Cathedral",
+      "notability": 71
+    },
+    {
+      "id": "bavaria-marienplatz",
+      "name": "Marienplatz",
+      "built": 1158,
+      "yearDisplay": "1158",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 48.137222,
+      "lng": 11.575278,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Square in Munich, Bavaria, Germany",
+      "summary": "Marienplatz — Square in Munich, Bavaria, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Marienplatz",
+      "notability": 75
+    },
+    {
+      "id": "bavaria-munich-residence",
+      "name": "Munich Residence",
+      "aliases": "Munich Residenz",
+      "built": 1385,
+      "yearDisplay": "1385",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 48.141049,
+      "lng": 11.578714,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Building in Munich, Upper Bavaria, Germany",
+      "summary": "Munich Residence — Building in Munich, Upper Bavaria, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Munich_Residenz",
+      "notability": 71
+    },
+    {
+      "id": "bavaria-frauenkirche",
+      "name": "Frauenkirche",
+      "aliases": "Frauenkirche, Munich",
+      "built": 1401,
+      "yearDisplay": "1401",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 48.138579,
+      "lng": 11.573616,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Church in Munich, Bavaria, Germany; cathedral of the archdiocese of Munich and Freising",
+      "summary": "Frauenkirche — Church in Munich, Bavaria, Germany; cathedral of the archdiocese of Munich and Freising.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Frauenkirche,_Munich",
+      "notability": 84
+    },
+    {
+      "id": "bavaria-regensburg-cathedral",
+      "name": "Regensburg Cathedral",
+      "built": 1520,
+      "yearDisplay": "1520",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 49.01946,
+      "lng": 12.098302,
+      "condition": "Cathedral in Bavaria, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Regensburg_Cathedral",
+      "notability": 65,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bavaria, Southern Germany",
+      "summary": "Regensburg Cathedral — Cathedral in Bavaria, Germany."
+    },
+    {
+      "id": "bavaria-st-michael-s-church-munich",
+      "name": "St. Michael's Church, Munich",
+      "built": 1583,
+      "yearDisplay": "1583",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 48.13884,
+      "lng": 11.57038,
+      "condition": "Church in Bavaria, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Michael's_Church,_Munich",
+      "notability": 59,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bavaria, Southern Germany",
+      "summary": "St. Michael's Church, Munich — Church in Bavaria, Germany."
+    },
+    {
+      "id": "bavaria-theatine-church",
+      "name": "Theatine Church",
+      "built": 1663,
+      "yearDisplay": "1663",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 48.141944,
+      "lng": 11.576389,
+      "condition": "Catholic church in Munich, Bavaria, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Theatine_Church,_Munich",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Theatine Church, Munich",
+      "location": "Bavaria, Southern Germany",
+      "summary": "Theatine Church — Catholic church in Munich, Bavaria, Germany."
+    },
+    {
+      "id": "bavaria-nymphenburg-palace",
+      "name": "Nymphenburg Palace",
+      "built": 1664,
+      "yearDisplay": "1664",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 48.158056,
+      "lng": 11.503611,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Baroque palace in Munich, Bavaria, southern Germany",
+      "summary": "Nymphenburg Palace — Baroque palace in Munich, Bavaria, southern Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nymphenburg_Palace",
+      "notability": 94
+    },
+    {
+      "id": "bavaria-w-rzburg-residence",
+      "name": "Würzburg Residence",
+      "built": 1719,
+      "yearDisplay": "1719",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 49.792798,
+      "lng": 9.938889,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Cultural heritage monument D-6-63-000-454 (0) in Würzburg, Bavaria",
+      "summary": "Würzburg Residence — Cultural heritage monument D-6-63-000-454 (0) in Würzburg, Bavaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Würzburg_Residence",
+      "notability": 84
+    },
+    {
+      "id": "bavaria-margravial-opera-house",
+      "name": "Margravial Opera House",
+      "built": 1744,
+      "yearDisplay": "1744",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 49.944345,
+      "lng": 11.578664,
+      "location": "Bavaria, Southern Germany",
+      "condition": "UNESCO World Heritage Site · Cultural heritage monument D-4-62-000-278 (0) in Bayreuth, Bavaria",
+      "summary": "Margravial Opera House — UNESCO World Heritage Site · Cultural heritage monument D-4-62-000-278 (0) in Bayreuth, Bavaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Margravial_Opera_House",
+      "notability": 87
+    },
+    {
+      "id": "bavaria-asam-church",
+      "name": "Asam Church",
+      "built": 1746,
+      "yearDisplay": "1746",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 48.135207,
+      "lng": 11.569514,
+      "condition": "Filial Roman Catholic church in Munich, Bavaria, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Asam_Church,_Munich",
+      "notability": 63,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Asam Church, Munich",
+      "location": "Bavaria, Southern Germany",
+      "summary": "Asam Church — Filial Roman Catholic church in Munich, Bavaria, Germany."
+    },
+    {
+      "id": "bavaria-wieskirche",
+      "name": "Wieskirche",
+      "built": 1754,
+      "yearDisplay": "1754",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 47.6806,
+      "lng": 10.900445,
+      "location": "Bavaria, Southern Germany",
+      "condition": "UNESCO World Heritage Site · Roman Catholic church in the municipality of Steingaden, Bavaria, Germany",
+      "summary": "Wieskirche — UNESCO World Heritage Site · Roman Catholic church in the municipality of Steingaden, Bavaria, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wieskirche",
+      "notability": 100
+    },
+    {
+      "id": "bavaria-englischer-garten",
+      "name": "Englischer Garten",
+      "built": 1789,
+      "yearDisplay": "1789",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 48.152778,
+      "lng": 11.591944,
+      "location": "Bavaria, Southern Germany",
+      "condition": "A large public park in the centre of Munich in Bavaria",
+      "summary": "Englischer Garten — A large public park in the centre of Munich in Bavaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Englischer_Garten",
+      "notability": 81
+    },
+    {
+      "id": "bavaria-glyptothek",
+      "name": "Glyptothek",
+      "built": 1830,
+      "yearDisplay": "1830",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 48.146556,
+      "lng": 11.565815,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Archaeological museum in Munich, Bavaria",
+      "summary": "Glyptothek — Archaeological museum in Munich, Bavaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glyptothek",
+      "notability": 76
+    },
+    {
+      "id": "bavaria-alte-pinakothek",
+      "name": "Alte Pinakothek",
+      "built": 1836,
+      "yearDisplay": "1836",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 48.148291,
+      "lng": 11.569985,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Art museum in Munich, Bavaria, Germany",
+      "summary": "Alte Pinakothek — Art museum in Munich, Bavaria, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alte_Pinakothek",
+      "notability": 85
+    },
+    {
+      "id": "bavaria-walhalla-memorial",
+      "name": "Walhalla memorial",
+      "built": 1842,
+      "yearDisplay": "1842",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 49.031486,
+      "lng": 12.224089,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Memorial in Donaustauf, Bavaria",
+      "summary": "Walhalla memorial — Memorial in Donaustauf, Bavaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Walhalla_(memorial)",
+      "notability": 77
+    },
+    {
+      "id": "bavaria-allianz-arena",
+      "name": "Allianz Arena",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 48.218775,
+      "lng": 11.624753,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Stadium in Munich, Bavaria, Germany",
+      "summary": "Allianz Arena — Stadium in Munich, Bavaria, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Allianz_Arena",
+      "notability": 125
+    },
+    {
+      "id": "bavaria-bavaria",
+      "name": "Bavaria",
+      "built": 1850,
+      "yearDisplay": "1850",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 48.130694,
+      "lng": 11.545795,
+      "condition": "Statue of Bavaria in Munich, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bavaria_statue",
+      "notability": 56,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Bavaria statue",
+      "location": "Bavaria, Southern Germany",
+      "summary": "Bavaria — Statue of Bavaria in Munich, Germany."
+    },
+    {
+      "id": "bavaria-bayreuth-festival-theatre",
+      "name": "Bayreuth Festival Theatre",
+      "aliases": "Bayreuth Festspielhaus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 49.96,
+      "lng": 11.579722,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Opera house and cultural heritage monument in Bayreuth, Bavaria",
+      "summary": "Bayreuth Festival Theatre — Opera house and cultural heritage monument in Bayreuth, Bavaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bayreuth_Festspielhaus",
+      "notability": 73
+    },
+    {
+      "id": "bavaria-marienberg-fortress",
+      "name": "Marienberg Fortress",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 49.789774,
+      "lng": 9.921106,
+      "condition": "Cultural heritage monument D-6-63-000-317 (0) in Würzburg, Bavaria, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Marienberg_Fortress",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bavaria, Southern Germany",
+      "summary": "Marienberg Fortress — Cultural heritage monument D-6-63-000-317 (0) in Würzburg, Bavaria, Germany."
+    },
+    {
+      "id": "bavaria-munich-olympic-stadium",
+      "name": "Munich Olympic Stadium",
+      "aliases": "Olympiastadion (Munich)",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 48.173056,
+      "lng": 11.546667,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Stadium located in Munich, Bavaria, Germany",
+      "summary": "Munich Olympic Stadium — Stadium located in Munich, Bavaria, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Olympiastadion_(Munich)",
+      "notability": 97
+    },
+    {
+      "id": "bavaria-nuremberg-castle",
+      "name": "Nuremberg Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 49.4579,
+      "lng": 11.0759,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Fortification in Bavaria",
+      "summary": "Nuremberg Castle — Fortification in Bavaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nuremberg_Castle",
+      "notability": 71
+    },
+    {
+      "id": "bavaria-rhine-main-danube-canal",
+      "name": "Rhine-Main-Danube Canal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 49.191667,
+      "lng": 11.250833,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Canal in Bavaria, Germany which connects the Main and the Danube rivers across the European Watershed",
+      "summary": "Rhine-Main-Danube Canal — Canal in Bavaria, Germany which connects the Main and the Danube rivers across the European Watershed.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rhine–Main–Danube_Canal",
+      "notability": 85
+    },
+    {
+      "id": "bavaria-schlei-heim-palace-complex",
+      "name": "Schleißheim palace complex",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 48.248611,
+      "lng": 11.568333,
+      "condition": "Comprises three palaces in a grand baroque park in the village of Oberschleißheim near Munich, Bavaria, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Schleissheim_Palace",
+      "notability": 69,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bavaria, Southern Germany",
+      "summary": "Schleißheim palace complex — Comprises three palaces in a grand baroque park in the village of Oberschleißheim near Munich, Bavaria, Germany."
+    },
+    {
+      "id": "bavaria-upper-germanic-rhaetian-limes",
+      "name": "Upper Germanic-Rhaetian Limes",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 49.796389,
+      "lng": 9.1575,
+      "location": "Bavaria, Southern Germany",
+      "condition": "UNESCO World Heritage Site · Portion of the Roman limes in Bavaria, Germany",
+      "summary": "Upper Germanic-Rhaetian Limes — UNESCO World Heritage Site · Portion of the Roman limes in Bavaria, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Upper_Germanic-Rhaetian_Limes",
+      "notability": 75
+    },
+    {
+      "id": "bavaria-neue-pinakothek",
+      "name": "Neue Pinakothek",
+      "built": 1853,
+      "yearDisplay": "1853",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 48.149887,
+      "lng": 11.571114,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Art museum in Munich, Bavaria, Germany",
+      "summary": "Neue Pinakothek — Art museum in Munich, Bavaria, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Neue_Pinakothek",
+      "notability": 74
+    },
+    {
+      "id": "bavaria-neuschwanstein-castle",
+      "name": "Neuschwanstein Castle",
+      "built": 1869,
+      "yearDisplay": "1869",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 47.557489,
+      "lng": 10.749442,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Castle in Bavaria, Germany, Europe",
+      "summary": "Neuschwanstein Castle — Castle in Bavaria, Germany, Europe.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Neuschwanstein_Castle",
+      "notability": 144
+    },
+    {
+      "id": "bavaria-linderhof-palace",
+      "name": "Linderhof Palace",
+      "built": 1870,
+      "yearDisplay": "1870",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 47.571619,
+      "lng": 10.960754,
+      "location": "Bavaria, Southern Germany",
+      "condition": "UNESCO World Heritage Site · Palace in Bavaria, Germany",
+      "summary": "Linderhof Palace — UNESCO World Heritage Site · Palace in Bavaria, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Linderhof_Palace",
+      "notability": 103
+    },
+    {
+      "id": "bavaria-king-s-house-on-schachen",
+      "name": "King's House on Schachen",
+      "built": 1871,
+      "yearDisplay": "1871",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 47.419697,
+      "lng": 11.112586,
+      "location": "Bavaria, Southern Germany",
+      "condition": "UNESCO World Heritage Site · Alpine chalet of Ludwig II of Bavaria, Germany",
+      "summary": "King's House on Schachen — UNESCO World Heritage Site · Alpine chalet of Ludwig II of Bavaria, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/King's_House_on_Schachen",
+      "notability": 77
+    },
+    {
+      "id": "bavaria-herrenchiemsee",
+      "name": "Herrenchiemsee",
+      "built": 1878,
+      "yearDisplay": "1878",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 47.860429,
+      "lng": 12.402199,
+      "location": "Bavaria, Southern Germany",
+      "condition": "UNESCO World Heritage Site · Complex of royal buildings on Herreninsel, an island in the Chiemsee, Bavaria's largest lake, 60 km south east of Munich",
+      "summary": "Herrenchiemsee — UNESCO World Heritage Site · Complex of royal buildings on Herreninsel, an island in the Chiemsee, Bavaria's largest lake, 60 km south east of Munich.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Herrenchiemsee",
+      "notability": 96
+    },
+    {
+      "id": "bavaria-deutsches-museum",
+      "name": "Deutsches Museum",
+      "built": 1903,
+      "yearDisplay": "1903",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 48.13,
+      "lng": 11.583333,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Museum of science and technology in Munich, Bavaria, Germany",
+      "summary": "Deutsches Museum — Museum of science and technology in Munich, Bavaria, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Deutsches_Museum",
+      "notability": 89
+    },
+    {
+      "id": "bavaria-new-town-hall",
+      "name": "New Town Hall",
+      "built": 1909,
+      "yearDisplay": "1909",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 48.137778,
+      "lng": 11.575833,
+      "condition": "A town hall at the northern part of Marienplatz in Munich, Bavaria, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Town_Hall_(Munich)",
+      "notability": 69,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bavaria, Southern Germany",
+      "summary": "New Town Hall — A town hall at the northern part of Marienplatz in Munich, Bavaria, Germany."
+    },
+    {
+      "id": "bavaria-landsberg-prison",
+      "name": "Landsberg Prison",
+      "built": 1910,
+      "yearDisplay": "1910",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 48.054167,
+      "lng": 10.866667,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Penal facility in the town of Landsberg am Lech in the southwest of the German state of Bavaria",
+      "summary": "Landsberg Prison — Penal facility in the town of Landsberg am Lech in the southwest of the German state of Bavaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Landsberg_Prison",
+      "notability": 73
+    },
+    {
+      "id": "bavaria-gr-nwalder-stadion",
+      "name": "Grünwalder Stadion",
+      "built": 1911,
+      "yearDisplay": "1911",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 48.110833,
+      "lng": 11.574444,
+      "condition": "Football stadium in Munich, Bavaria, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grünwalder_Stadion",
+      "notability": 59,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Bavaria, Southern Germany",
+      "summary": "Grünwalder Stadion — Football stadium in Munich, Bavaria, Germany."
+    },
+    {
+      "id": "bavaria-max-morlock-stadion",
+      "name": "Max-Morlock-Stadion",
+      "built": 1928,
+      "yearDisplay": "1928",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 49.426241,
+      "lng": 11.125617,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Multi-use stadium in Nürnberg, Bavaria, Germany",
+      "summary": "Max-Morlock-Stadion — Multi-use stadium in Nürnberg, Bavaria, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Max-Morlock-Stadion",
+      "notability": 80
+    },
+    {
+      "id": "bavaria-dachau-concentration-camp",
+      "name": "Dachau concentration camp",
+      "built": 1933,
+      "yearDisplay": "1933",
+      "ruinedYear": 1945,
+      "status": "ruined",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 48.2699,
+      "lng": 11.4683,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Nazi concentration camp in Bavaria (1933-1945), with the center in the town of Dachau and a large number of geograhically distributed subcamps",
+      "summary": "Dachau concentration camp — Nazi concentration camp in Bavaria (1933-1945), with the center in the town of Dachau and a large number of geograhically distributed subcamps.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dachau_concentration_camp",
+      "notability": 111
+    },
+    {
+      "id": "bavaria-nazi-party-rally-grounds",
+      "name": "Nazi party rally grounds",
+      "built": 1933,
+      "yearDisplay": "1933",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 49.426633,
+      "lng": 11.11753,
+      "condition": "Building complex in Bavaria, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nazi_Party_rally_grounds",
+      "notability": 66,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bavaria, Southern Germany",
+      "summary": "Nazi party rally grounds — Building complex in Bavaria, Germany."
+    },
+    {
+      "id": "bavaria-haus-der-kunst",
+      "name": "Haus der Kunst",
+      "built": 1937,
+      "yearDisplay": "1937",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 48.144115,
+      "lng": 11.585939,
+      "condition": "Art museum in Munich, Bavaria, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Haus_der_Kunst",
+      "notability": 57,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Bavaria, Southern Germany",
+      "summary": "Haus der Kunst — Art museum in Munich, Bavaria, Germany."
+    },
+    {
+      "id": "bavaria-ammersee",
+      "name": "Ammersee",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 48.0,
+      "lng": 11.116667,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Lake in Upper Bavaria, Germany",
+      "summary": "Ammersee — Lake in Upper Bavaria, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ammersee",
+      "notability": 72
+    },
+    {
+      "id": "bavaria-chiemsee",
+      "name": "Chiemsee",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 47.89,
+      "lng": 12.47,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Freshwater lake in Bavaria, Germany",
+      "summary": "Chiemsee — Freshwater lake in Bavaria, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chiemsee",
+      "notability": 92
+    },
+    {
+      "id": "bavaria-gro-er-arber",
+      "name": "Großer Arber",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.112472,
+      "lng": 13.13619,
+      "condition": "Highest mountain of the Bohemian Forest in Bavaria, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Großer_Arber",
+      "notability": 57,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bavaria, Southern Germany",
+      "summary": "Großer Arber — Highest mountain of the Bohemian Forest in Bavaria, Germany."
+    },
+    {
+      "id": "bavaria-k-nigssee",
+      "name": "Königssee",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 47.55,
+      "lng": 12.975,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Lake in Schönau am Königsee, Bavaria, Germany",
+      "summary": "Königssee — Lake in Schönau am Königsee, Bavaria, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Königssee",
+      "notability": 80
+    },
+    {
+      "id": "bavaria-lake-starnberg",
+      "name": "Lake Starnberg",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 47.903889,
+      "lng": 11.307222,
+      "location": "Bavaria, Southern Germany",
+      "condition": "Lake in Bavaria, Germany",
+      "summary": "Lake Starnberg — Lake in Bavaria, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Starnberg",
+      "notability": 86
+    },
+    {
+      "id": "bavaria-walchensee",
+      "name": "Walchensee",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 47.593889,
+      "lng": 11.346111,
+      "condition": "Lake in Kochel, Bavaria, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Walchensee",
+      "notability": 57,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bavaria, Southern Germany",
+      "summary": "Walchensee — Lake in Kochel, Bavaria, Germany."
+    },
+    {
+      "id": "bavaria-bavarian-forest-national-park",
+      "name": "Bavarian Forest National Park",
+      "built": 1970,
+      "yearDisplay": "1970",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 48.966667,
+      "lng": 13.383333,
+      "condition": "National park in Bavaria, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bavarian_Forest_National_Park",
+      "notability": 56,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bavaria, Southern Germany",
+      "summary": "Bavarian Forest National Park — National park in Bavaria, Germany."
+    },
+    {
+      "id": "bavaria-bmw-headquarters",
+      "name": "BMW Headquarters",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 48.176944,
+      "lng": 11.56,
+      "condition": "German landmark in Bavaria, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/BMW_Headquarters",
+      "notability": 65,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bavaria, Southern Germany",
+      "summary": "BMW Headquarters — German landmark in Bavaria, Germany."
+    },
+    {
+      "id": "bavaria-berchtesgaden-national-park",
+      "name": "Berchtesgaden National Park",
+      "built": 1978,
+      "yearDisplay": "1978",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 47.57,
+      "lng": 12.96,
+      "condition": "National park in Bavaria, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berchtesgaden_National_Park",
+      "notability": 69,
+      "themes": [
+        "nature"
+      ],
+      "location": "Bavaria, Southern Germany",
+      "summary": "Berchtesgaden National Park — National park in Bavaria, Germany."
+    },
+    {
+      "id": "bavaria-pinakothek-der-moderne",
+      "name": "Pinakothek der Moderne",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 48.147156,
+      "lng": 11.572302,
+      "condition": "Art museum in Munich, Bavaria, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pinakothek_der_Moderne",
+      "notability": 57,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Bavaria, Southern Germany",
+      "summary": "Pinakothek der Moderne — Art museum in Munich, Bavaria, Germany."
+    },
+    {
+      "id": "bavaria-bmw-welt",
+      "name": "BMW Welt",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 48.17694,
+      "lng": 11.55667,
+      "condition": "Show room in Munich, Bavaria, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/BMW_Welt",
+      "notability": 59,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Bavaria, Southern Germany",
+      "summary": "BMW Welt — Show room in Munich, Bavaria, Germany."
+    },
+    {
+      "id": "bavaria-wwk-arena",
+      "name": "WWK Arena",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 48.323321,
+      "lng": 10.885926,
+      "condition": "Football stadium in Bavaria, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Augsburg_Arena",
+      "notability": 65,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Augsburg Arena",
+      "location": "Bavaria, Southern Germany",
+      "summary": "WWK Arena — Football stadium in Bavaria, Germany."
+    }
+  ]
+}

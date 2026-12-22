@@ -1,0 +1,64 @@
+{
+  "slug": "kirklareli",
+  "name": "Kırklareli",
+  "nation": "Marmara",
+  "tagline": "Marmara · 2 Notable Landmarks",
+  "bbox": [
+    26.7802,
+    41.2646,
+    28.203,
+    42.0979
+  ],
+  "camera": {
+    "center": [
+      27.4916,
+      41.6813
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "kirklareli-sokollu-mehmed-pasha-mosque-l-leburgaz",
+      "name": "Sokollu Mehmed Pasha Mosque, Lüleburgaz",
+      "built": 1569,
+      "yearDisplay": "1569",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 41.4075,
+      "lng": 27.351389,
+      "condition": "Mosque in Kırklareli, northwestern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sokollu_Mehmed_Pasha_Mosque,_Lüleburgaz",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kırklareli, Marmara",
+      "summary": "Sokollu Mehmed Pasha Mosque, Lüleburgaz — Mosque in Kırklareli, northwestern Turkey."
+    },
+    {
+      "id": "kirklareli-mahya-da",
+      "name": "Mahya Dağı",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 41.783333,
+      "lng": 27.616667,
+      "condition": "Mountain in Kırklareli, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Mahya",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Mount Mahya",
+      "location": "Kırklareli, Marmara",
+      "summary": "Mahya Dağı — Mountain in Kırklareli, Turkey."
+    }
+  ]
+}

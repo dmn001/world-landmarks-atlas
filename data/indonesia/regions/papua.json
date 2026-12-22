@@ -1,0 +1,282 @@
+{
+  "slug": "papua",
+  "name": "Papua",
+  "nation": "Maluku and Papua",
+  "tagline": "Maluku and Papua · 13 Notable Landmarks",
+  "bbox": [
+    134.2338,
+    -9.1061,
+    140.9776,
+    -0.6276
+  ],
+  "camera": {
+    "center": [
+      137.6057,
+      -5.2883
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "papua-mandala-stadium",
+      "name": "Mandala Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -2.530556,
+      "lng": 140.723611,
+      "condition": "Stadium in Papua, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mandala_Stadium",
+      "notability": 30,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Papua, Maluku and Papua",
+      "summary": "Mandala Stadium — Stadium in Papua, Indonesia."
+    },
+    {
+      "id": "papua-boven-digoel",
+      "name": "Boven-Digoel",
+      "built": 1928,
+      "yearDisplay": "1928",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -6.096667,
+      "lng": 140.297778,
+      "condition": "Dutch prison camp in the Dutch East Indies, Papua, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Boven-Digoel_concentration_camp",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Boven-Digoel concentration camp",
+      "location": "Papua, Maluku and Papua",
+      "summary": "Boven-Digoel — Dutch prison camp in the Dutch East Indies, Papua, Indonesia."
+    },
+    {
+      "id": "papua-carstensz-glacier",
+      "name": "Carstensz Glacier",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -4.083144,
+      "lng": 137.179103,
+      "condition": "Glacier in Papua, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Carstensz_Glacier",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Papua, Maluku and Papua",
+      "summary": "Carstensz Glacier — Glacier in Papua, Indonesia."
+    },
+    {
+      "id": "papua-lake-sentani",
+      "name": "Lake Sentani",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -2.6122,
+      "lng": 140.5172,
+      "condition": "Lake in Papua, Western New Guinea, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Sentani",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Papua, Maluku and Papua",
+      "summary": "Lake Sentani — Lake in Papua, Western New Guinea, Indonesia."
+    },
+    {
+      "id": "papua-ngga-pulu",
+      "name": "Ngga Pulu",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -4.057222,
+      "lng": 137.183611,
+      "condition": "Mountain in Papua, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ngga_Pulu",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Papua, Maluku and Papua",
+      "summary": "Ngga Pulu — Mountain in Papua, Indonesia."
+    },
+    {
+      "id": "papua-puncak-jaya",
+      "name": "Puncak Jaya",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -4.083333,
+      "lng": 137.183333,
+      "location": "Papua, Maluku and Papua",
+      "condition": "Highest mountain in Oceania and the highest island peak in the world in Papua",
+      "summary": "Puncak Jaya — Highest mountain in Oceania and the highest island peak in the world in Papua.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Puncak_Jaya",
+      "notability": 118
+    },
+    {
+      "id": "papua-puncak-mandala",
+      "name": "Puncak Mandala",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -4.708611,
+      "lng": 140.289167,
+      "location": "Papua, Maluku and Papua",
+      "condition": "Mountain in Papua, Indonesia",
+      "summary": "Puncak Mandala — Mountain in Papua, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Puncak_Mandala",
+      "notability": 57
+    },
+    {
+      "id": "papua-puncak-trikora",
+      "name": "Puncak Trikora",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -4.35,
+      "lng": 138.65,
+      "location": "Papua, Maluku and Papua",
+      "condition": "Mountain in Papua",
+      "summary": "Puncak Trikora — Mountain in Papua.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Puncak_Trikora",
+      "notability": 49
+    },
+    {
+      "id": "papua-sumantri",
+      "name": "Sumantri",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -4.061944,
+      "lng": 137.185,
+      "location": "Papua, Maluku and Papua",
+      "condition": "Sharp mountain in the western Sudirman Range (New Guinea) in Papua",
+      "summary": "Sumantri — Sharp mountain in the western Sudirman Range (New Guinea) in Papua.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sumantri",
+      "notability": 47
+    },
+    {
+      "id": "papua-grasberg-mine",
+      "name": "Grasberg Mine",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": -4.052778,
+      "lng": 137.115833,
+      "location": "Papua, Maluku and Papua",
+      "condition": "Mine located in the province of Central Papua in Indonesia",
+      "summary": "Grasberg Mine — Mine located in the province of Central Papua in Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grasberg_mine",
+      "notability": 61
+    },
+    {
+      "id": "papua-wasur-national-park",
+      "name": "Wasur National Park",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -8.6,
+      "lng": 140.833,
+      "location": "Papua, Maluku and Papua",
+      "condition": "National park in Papua, Indonesia",
+      "summary": "Wasur National Park — National park in Papua, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wasur_National_Park",
+      "notability": 46
+    },
+    {
+      "id": "papua-lorentz-national-park",
+      "name": "Lorentz National Park",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -4.75,
+      "lng": 137.833333,
+      "location": "Papua, Maluku and Papua",
+      "condition": "UNESCO World Heritage Site · National park in the Indonesian province of Papua",
+      "summary": "Lorentz National Park — UNESCO World Heritage Site · National park in the Indonesian province of Papua.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lorentz_National_Park",
+      "notability": 117
+    },
+    {
+      "id": "papua-lukas-enembe-stadium",
+      "name": "Lukas Enembe Stadium",
+      "built": 2020,
+      "yearDisplay": "2020",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -2.579029,
+      "lng": 140.573534,
+      "condition": "Multi-purpose stadium in Jayapura Regency, Papua, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lukas_Enembe_Stadium",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Papua, Maluku and Papua",
+      "summary": "Lukas Enembe Stadium — Multi-purpose stadium in Jayapura Regency, Papua, Indonesia."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "sirnak",
+  "name": "Şırnak",
+  "nation": "Southeastern Anatolia",
+  "tagline": "Southeastern Anatolia · 1 Notable Landmarks",
+  "bbox": [
+    41.6818,
+    37.11,
+    43.4093,
+    37.7661
+  ],
+  "camera": {
+    "center": [
+      42.5456,
+      37.4381
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "sirnak-mount-judi",
+      "name": "Mount Judi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.377528,
+      "lng": 42.454314,
+      "condition": "Mountain in Şırnak, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Judi",
+      "notability": 62,
+      "themes": [
+        "nature"
+      ],
+      "location": "Şırnak, Southeastern Anatolia",
+      "summary": "Mount Judi — Mountain in Şırnak, Turkey."
+    }
+  ]
+}

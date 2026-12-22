@@ -1,0 +1,123 @@
+{
+  "slug": "ceara",
+  "name": "Ceará",
+  "nation": "Northeast Brazil",
+  "tagline": "Northeast Brazil · 5 Notable Landmarks",
+  "bbox": [
+    -41.4494,
+    -7.854,
+    -37.2364,
+    -2.7863
+  ],
+  "camera": {
+    "center": [
+      -39.3429,
+      -5.3201
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "ceara-est-dio-presidente-vargas",
+      "name": "Estádio Presidente Vargas",
+      "built": 1941,
+      "yearDisplay": "1941",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -3.745833,
+      "lng": -38.536667,
+      "condition": "Football stadium located in Fortaleza, Ceará, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estádio_Presidente_Vargas_(Ceará)",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Ceará, Northeast Brazil",
+      "summary": "Estádio Presidente Vargas — Football stadium located in Fortaleza, Ceará, Brazil."
+    },
+    {
+      "id": "ceara-canoa-quebrada",
+      "name": "Canoa Quebrada",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -4.528333,
+      "lng": -37.692778,
+      "condition": "Seaside resort in northeastern Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canoa_Quebrada",
+      "notability": 42,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Ceará, Northeast Brazil",
+      "summary": "Canoa Quebrada — Seaside resort in northeastern Brazil."
+    },
+    {
+      "id": "ceara-ubajara-national-park",
+      "name": "Ubajara National Park",
+      "built": 1959,
+      "yearDisplay": "1959",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -3.766282,
+      "lng": -40.89798,
+      "condition": "National park of Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ubajara_National_Park",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Ceará, Northeast Brazil",
+      "summary": "Ubajara National Park — National park of Brazil."
+    },
+    {
+      "id": "ceara-castel-o",
+      "name": "Castelão",
+      "built": 1973,
+      "yearDisplay": "1973",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -3.807267,
+      "lng": -38.522481,
+      "location": "Ceará, Northeast Brazil",
+      "condition": "Football stadium in Fortaleza, Ceará, Brazil",
+      "summary": "Castelão — Football stadium in Fortaleza, Ceará, Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castelão_(Fortaleza)",
+      "notability": 79
+    },
+    {
+      "id": "ceara-jericoacoara-national-park",
+      "name": "Jericoacoara National Park",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -2.816667,
+      "lng": -40.5,
+      "condition": "National park of Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jericoacoara_National_Park",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Ceará, Northeast Brazil",
+      "summary": "Jericoacoara National Park — National park of Brazil."
+    }
+  ]
+}

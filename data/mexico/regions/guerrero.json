@@ -1,0 +1,185 @@
+{
+  "slug": "guerrero",
+  "name": "Guerrero",
+  "nation": "Southern Mexico",
+  "tagline": "Southern Mexico · 8 Notable Landmarks",
+  "bbox": [
+    -102.1796,
+    16.3183,
+    -98.0017,
+    18.8706
+  ],
+  "camera": {
+    "center": [
+      -100.0906,
+      17.5945
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "guerrero-fort-san-diego",
+      "name": "Fort San Diego",
+      "built": 1616,
+      "yearDisplay": "1616",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 16.85,
+      "lng": -99.9024,
+      "condition": "Fort in Acapulco, Guerrero, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_of_San_Diego",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Fort of San Diego",
+      "location": "Guerrero, Southern Mexico",
+      "summary": "Fort San Diego — Fort in Acapulco, Guerrero, Mexico."
+    },
+    {
+      "id": "guerrero-juxtlahuaca",
+      "name": "Juxtlahuaca",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 17.43933,
+      "lng": -99.15958,
+      "condition": "Cave in Guerrero, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Juxtlahuaca",
+      "notability": 39,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "location": "Guerrero, Southern Mexico",
+      "summary": "Juxtlahuaca — Cave in Guerrero, Mexico."
+    },
+    {
+      "id": "guerrero-la-organera-xochipala",
+      "name": "La Organera-Xochipala",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 17.784444,
+      "lng": -99.633056,
+      "condition": "Archaeological site in the Mexican state of Guerrero in Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xochipala",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Guerrero, Southern Mexico",
+      "summary": "La Organera-Xochipala — Archaeological site in the Mexican state of Guerrero in Mexico."
+    },
+    {
+      "id": "guerrero-la-quebrada-mexico",
+      "name": "La Quebrada, Mexico",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 16.846111,
+      "lng": -99.915556,
+      "condition": "Diving tourist attraction in Guerrero, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Quebrada_(Acapulco)",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "La Quebrada (Acapulco)",
+      "location": "Guerrero, Southern Mexico",
+      "summary": "La Quebrada, Mexico — Diving tourist attraction in Guerrero, Mexico."
+    },
+    {
+      "id": "guerrero-santa-prisca-church",
+      "name": "Santa Prisca Church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 18.556301,
+      "lng": -99.604588,
+      "condition": "Basilica and Churrigueresque symbol in Taxco, Guerrero, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Santa_Prisca_de_Taxco",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Church of Santa Prisca de Taxco",
+      "location": "Guerrero, Southern Mexico",
+      "summary": "Santa Prisca Church — Basilica and Churrigueresque symbol in Taxco, Guerrero, Mexico."
+    },
+    {
+      "id": "guerrero-teopantecuanitlan",
+      "name": "Teopantecuanitlan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 17.905,
+      "lng": -99.109444,
+      "condition": "Pre-Columbian site in Guerrero, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teopantecuanitlan",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Guerrero, Southern Mexico",
+      "summary": "Teopantecuanitlan — Pre-Columbian site in Guerrero, Mexico."
+    },
+    {
+      "id": "guerrero-grutas-de-cacahuamilpa-national-park",
+      "name": "Grutas de Cacahuamilpa National Park",
+      "built": 1936,
+      "yearDisplay": "1936",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 18.669619,
+      "lng": -99.509911,
+      "condition": "Park in Mexico featuring cave systems and underground rivers",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grutas_de_Cacahuamilpa_National_Park",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Guerrero, Southern Mexico",
+      "summary": "Grutas de Cacahuamilpa National Park — Park in Mexico featuring cave systems and underground rivers."
+    },
+    {
+      "id": "guerrero-mezcala-bridge",
+      "name": "Mezcala Bridge",
+      "built": 1993,
+      "yearDisplay": "1993",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 17.936832,
+      "lng": -99.369256,
+      "condition": "Multi-span cable-stayed bridge, sustained by three consecutive harps of stays on three tall towers, completed 1993 high over the Balsas River on Highway 95D in the state of Guerrero, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mezcala_Bridge",
+      "notability": 32,
+      "themes": [],
+      "location": "Guerrero, Southern Mexico",
+      "summary": "Mezcala Bridge — Multi-span cable-stayed bridge, sustained by three consecutive harps of stays on three tall towers, completed 1993 high over the Balsas River on Highway 95D in the state of Guerrero, Mexico."
+    }
+  ]
+}

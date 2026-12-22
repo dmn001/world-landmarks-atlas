@@ -1,0 +1,222 @@
+{
+  "slug": "saarland",
+  "name": "Saarland",
+  "nation": "Western Germany",
+  "tagline": "Western Germany · 10 Notable Landmarks",
+  "bbox": [
+    6.3423,
+    49.105,
+    7.3906,
+    49.6295
+  ],
+  "camera": {
+    "center": [
+      6.8665,
+      49.3672
+    ],
+    "zoom": 9.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "saarland-ludwigskirche-q539324",
+      "name": "Ludwigskirche",
+      "built": 1775,
+      "yearDisplay": "1775",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 49.232778,
+      "lng": 6.986389,
+      "condition": "Church in Saarbrücken, Saarland, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ludwigskirche",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Saarland, Western Germany",
+      "summary": "Ludwigskirche — Church in Saarbrücken, Saarland, Germany."
+    },
+    {
+      "id": "saarland-the-philippi-collection",
+      "name": "The Philippi Collection",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 49.2864,
+      "lng": 7.22141,
+      "condition": "Private collection of religious headgear in Saarland, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Philippi_Collection",
+      "notability": 45,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Saarland, Western Germany",
+      "summary": "The Philippi Collection — Private collection of religious headgear in Saarland, Germany."
+    },
+    {
+      "id": "saarland-v-lklingen-ironworks",
+      "name": "Völklingen Ironworks",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 49.248872,
+      "lng": 6.8438,
+      "location": "Saarland, Western Germany",
+      "condition": "UNESCO World Heritage Site · Former ironworks in Völklingen, Saarland, Germany",
+      "summary": "Völklingen Ironworks — UNESCO World Heritage Site · Former ironworks in Völklingen, Saarland, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Völklingen_Ironworks",
+      "notability": 84
+    },
+    {
+      "id": "saarland-waldstadion-an-der-kaiserlinde",
+      "name": "Waldstadion an der Kaiserlinde",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 49.3186,
+      "lng": 7.12167,
+      "condition": "Football stadium in Saarland, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Waldstadion_an_der_Kaiserlinde",
+      "notability": 47,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Saarland, Western Germany",
+      "summary": "Waldstadion an der Kaiserlinde — Football stadium in Saarland, Germany."
+    },
+    {
+      "id": "saarland-schengen-castle",
+      "name": "Schengen Castle",
+      "built": 1900,
+      "yearDisplay": "1900",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 49.4701,
+      "lng": 6.3658,
+      "condition": "Castle in Schengen, Luxembourg, Saarland",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Schengen_Castle",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Saarland, Western Germany",
+      "summary": "Schengen Castle — Castle in Schengen, Luxembourg, Saarland."
+    },
+    {
+      "id": "saarland-theater-saarbr-cken",
+      "name": "Theater Saarbrücken",
+      "built": 1938,
+      "yearDisplay": "1938",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 49.230833,
+      "lng": 6.996111,
+      "condition": "State Theatre and Opera of Saarland in Saarbrücken, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Theater_Saarbrücken",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Saarland, Western Germany",
+      "summary": "Theater Saarbrücken — State Theatre and Opera of Saarland in Saarbrücken, Germany."
+    },
+    {
+      "id": "saarland-brennender-berg",
+      "name": "Brennender Berg",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.288889,
+      "lng": 7.053611,
+      "condition": "Mountain in Saarland, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brennender_Berg",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Saarland, Western Germany",
+      "summary": "Brennender Berg — Mountain in Saarland, Germany."
+    },
+    {
+      "id": "saarland-ludwigsparkstadion",
+      "name": "Ludwigsparkstadion",
+      "built": 1953,
+      "yearDisplay": "1953",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 49.2475,
+      "lng": 6.984167,
+      "condition": "Sports ground in Saarbrücken, Saarland, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ludwigsparkstadion",
+      "notability": 46,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Saarland, Western Germany",
+      "summary": "Ludwigsparkstadion — Sports ground in Saarbrücken, Saarland, Germany."
+    },
+    {
+      "id": "saarland-schloss-dagstuhl-leibniz-center-for-informatics",
+      "name": "Schloss Dagstuhl – Leibniz Center for Informatics",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 49.530278,
+      "lng": 6.899167,
+      "condition": "Computer science conference and research center in Saarland, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dagstuhl",
+      "notability": 31,
+      "themes": [],
+      "location": "Saarland, Western Germany",
+      "summary": "Schloss Dagstuhl – Leibniz Center for Informatics — Computer science conference and research center in Saarland, Germany."
+    },
+    {
+      "id": "saarland-roman-villa-borg",
+      "name": "Roman Villa Borg",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "modern",
+      "lat": 49.4964,
+      "lng": 6.45814,
+      "condition": "Archaeological museum in Saarland, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Villa_Borg",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Saarland, Western Germany",
+      "summary": "Roman Villa Borg — Archaeological museum in Saarland, Germany."
+    }
+  ]
+}

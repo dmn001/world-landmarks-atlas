@@ -1,0 +1,70 @@
+{
+  "title": "Iran",
+  "unit": "province",
+  "unitPlural": "Provinces",
+  "allSlug": "all-iran",
+  "allName": "All Iran",
+  "allCamera": {
+    "center": [
+      53.6642,
+      32.4353
+    ],
+    "zoom": 4.8,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "groups": [
+    "Northern Iran",
+    "Western Iran",
+    "Central Iran",
+    "Southern Iran",
+    "Eastern Iran"
+  ],
+  "groupCameras": {
+    "Northern Iran": {
+      "center": [
+        52.7717,
+        36.2753
+      ],
+      "zoom": 5.5,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Western Iran": {
+      "center": [
+        47.5239,
+        35.9375
+      ],
+      "zoom": 5.5,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Central Iran": {
+      "center": [
+        53.8385,
+        32.4973
+      ],
+      "zoom": 5.5,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Southern Iran": {
+      "center": [
+        53.4282,
+        29.2195
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Eastern Iran": {
+      "center": [
+        58.8589,
+        31.6685
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    }
+  }
+}

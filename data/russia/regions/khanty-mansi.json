@@ -1,0 +1,85 @@
+{
+  "slug": "khanty-mansi",
+  "name": "Khanty-Mansi",
+  "nation": "Ural",
+  "tagline": "Ural · 3 Notable Landmarks",
+  "bbox": [
+    59.2232,
+    58.5891,
+    85.9739,
+    65.7171
+  ],
+  "camera": {
+    "center": [
+      72.5986,
+      62.1531
+    ],
+    "zoom": 4.8,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "khanty-mansi-amnya-settlement",
+      "name": "Amnya settlement",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 63.690556,
+      "lng": 67.330556,
+      "condition": "Prehistoric fortified settlement in Western Siberia, Khanty-Mansi, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amnya_complex",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Amnya complex",
+      "location": "Khanty-Mansi, Ural",
+      "summary": "Amnya settlement — Prehistoric fortified settlement in Western Siberia, Khanty-Mansi, Russia."
+    },
+    {
+      "id": "khanty-mansi-mount-narodnaya",
+      "name": "Mount Narodnaya",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 65.033333,
+      "lng": 60.116667,
+      "location": "Khanty-Mansi, Ural",
+      "condition": "Mountain in Khanty-Mansi, Russia",
+      "summary": "Mount Narodnaya — Mountain in Khanty-Mansi, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Narodnaya",
+      "notability": 75
+    },
+    {
+      "id": "khanty-mansi-siberian-ridges",
+      "name": "Siberian ridges",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 63.0,
+      "lng": 75.0,
+      "condition": "Mountain range in Khanty-Mansi, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Siberian_Uvaly",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Siberian Uvaly",
+      "location": "Khanty-Mansi, Ural",
+      "summary": "Siberian ridges — Mountain range in Khanty-Mansi, Russia."
+    }
+  ]
+}

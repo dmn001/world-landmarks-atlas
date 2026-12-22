@@ -87,6 +87,8 @@ Each place also gets `themes`, the Historic / Attractions / Nature buttons it be
 
 `naming.py` decides the names and descriptions. Places keep their Wikidata label, except the few in `RENAMES`. When Wikipedia uses another name, it goes in `aliases`, which the app searches but does not show on the map. Descriptions mention the country, state or county once.
 
+The countries in the Regions menu, except the US and UK, are made from the world atlas. After exporting that, run `python scripts/build_country_atlas.py all` as well.
+
 If a famous place is missing, look up its `p31_qids` in the `entities` table: its type is probably not in `P31_CATEGORY_MAP`. Railway stations, rivers, islands and neighbourhoods are left out on purpose. Types that also cover institutions (a university is a "building complex") belong in `BROAD_TYPE_MATCHES` as well.
 
 When adding a type to `P31_CATEGORY_MAP`, check the QID's label on Wikidata. A wrong QID raises no error; it just drops every landmark of that type.

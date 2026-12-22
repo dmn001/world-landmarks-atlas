@@ -1,0 +1,283 @@
+{
+  "slug": "buryatia",
+  "name": "Buryatia",
+  "nation": "Russian Far East",
+  "tagline": "Russian Far East · 13 Notable Landmarks",
+  "bbox": [
+    98.6292,
+    49.9674,
+    116.9275,
+    57.2435
+  ],
+  "camera": {
+    "center": [
+      107.7783,
+      53.6054
+    ],
+    "zoom": 4.8,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "buryatia-odigitrievsky-cathedral",
+      "name": "Odigitrievsky Cathedral",
+      "built": 1785,
+      "yearDisplay": "1785",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 51.8225,
+      "lng": 107.584722,
+      "condition": "Church building in Ulan-Ude, Buryatia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Odigitrievsky_Cathedral",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Buryatia, Russian Far East",
+      "summary": "Odigitrievsky Cathedral — Church building in Ulan-Ude, Buryatia, Russia."
+    },
+    {
+      "id": "buryatia-severomuysky-tunnel",
+      "name": "Severomuysky Tunnel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 56.241,
+      "lng": 113.442,
+      "condition": "Railway tunnel in Buryatia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Severomuysky_Tunnel",
+      "notability": 47,
+      "themes": [],
+      "location": "Buryatia, Russian Far East",
+      "summary": "Severomuysky Tunnel — Railway tunnel in Buryatia, Russia."
+    },
+    {
+      "id": "buryatia-ulan-ude-railway-station",
+      "name": "Ulan-Ude railway station",
+      "built": 1900,
+      "yearDisplay": "1900",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 51.839425,
+      "lng": 107.581984,
+      "condition": "Railway station in Ulan-Ude, Buryatia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ulan-Ude_railway_station",
+      "notability": 32,
+      "themes": [],
+      "location": "Buryatia, Russian Far East",
+      "summary": "Ulan-Ude railway station — Railway station in Ulan-Ude, Buryatia, Russia."
+    },
+    {
+      "id": "buryatia-barguzin-nature-reserve",
+      "name": "Barguzin Nature Reserve",
+      "built": 1917,
+      "yearDisplay": "1917",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 54.2,
+      "lng": 109.45,
+      "condition": "Nature reserve in Buryatia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Barguzinsky_Nature_Reserve",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Barguzinsky Nature Reserve",
+      "location": "Buryatia, Russian Far East",
+      "summary": "Barguzin Nature Reserve — Nature reserve in Buryatia, Russia."
+    },
+    {
+      "id": "buryatia-ivolginsky-datsan",
+      "name": "Ivolginsky Datsan",
+      "built": 1945,
+      "yearDisplay": "1945",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 51.759101,
+      "lng": 107.203238,
+      "condition": "Building in Republic of Buryatia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ivolginsky_Datsan",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Buryatia, Russian Far East",
+      "summary": "Ivolginsky Datsan — Building in Republic of Buryatia, Russia."
+    },
+    {
+      "id": "buryatia-baunt",
+      "name": "Baunt",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 55.180278,
+      "lng": 113.003611,
+      "condition": "Lake in Buryatia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baunt",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Buryatia, Russian Far East",
+      "summary": "Baunt — Lake in Buryatia, Russia."
+    },
+    {
+      "id": "buryatia-gusinoye-lake",
+      "name": "Gusinoye Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.201667,
+      "lng": 106.392222,
+      "condition": "Lake in Republic of Buryatia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Gusinoye",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Gusinoye",
+      "location": "Buryatia, Russian Far East",
+      "summary": "Gusinoye Lake — Lake in Republic of Buryatia, Russia."
+    },
+    {
+      "id": "buryatia-monkh-saridag",
+      "name": "Monkh Saridag",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.718833,
+      "lng": 100.597055,
+      "condition": "Mountain in Buryatia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mönkh_Saridag",
+      "notability": 56,
+      "themes": [
+        "nature"
+      ],
+      "location": "Buryatia, Russian Far East",
+      "summary": "Monkh Saridag — Mountain in Buryatia, Russia."
+    },
+    {
+      "id": "buryatia-north-baikal-highlands",
+      "name": "North Baikal Highlands",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 56.408186,
+      "lng": 111.101983,
+      "condition": "Highlands in Siberia, Buryatia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/North_Baikal_Highlands",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Buryatia, Russian Far East",
+      "summary": "North Baikal Highlands — Highlands in Siberia, Buryatia, Russia."
+    },
+    {
+      "id": "buryatia-tunka-valley",
+      "name": "Tunka valley",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.5,
+      "lng": 102.5,
+      "condition": "Valley in Republic of Buryatia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tunkin_Depression",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Tunkin Depression",
+      "location": "Buryatia, Russian Far East",
+      "summary": "Tunka valley — Valley in Republic of Buryatia, Russia."
+    },
+    {
+      "id": "buryatia-baikal-nature-reserve",
+      "name": "Baikal Nature Reserve",
+      "built": 1969,
+      "yearDisplay": "1969",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.51,
+      "lng": 105.05,
+      "condition": "Protected area in Buryatia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baikal_Nature_Reserve",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Buryatia, Russian Far East",
+      "summary": "Baikal Nature Reserve — Protected area in Buryatia, Russia."
+    },
+    {
+      "id": "buryatia-zabaykalsky",
+      "name": "Zabaykalsky",
+      "built": 1986,
+      "yearDisplay": "1986",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 53.716667,
+      "lng": 109.216667,
+      "condition": "National park in the Republic of Buryatia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zabaykalsky_National_Park",
+      "notability": 44,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Zabaykalsky National Park",
+      "location": "Buryatia, Russian Far East",
+      "summary": "Zabaykalsky — National park in the Republic of Buryatia, Russia."
+    },
+    {
+      "id": "buryatia-tunkinsky-national-park",
+      "name": "Tunkinsky National Park",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.683333,
+      "lng": 102.133333,
+      "condition": "Mountainous national park Tunkinsky located southwest border if Mongolia in Buryatia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tunkinsky_National_Park",
+      "notability": 47,
+      "themes": [
+        "nature"
+      ],
+      "location": "Buryatia, Russian Far East",
+      "summary": "Tunkinsky National Park — Mountainous national park Tunkinsky located southwest border if Mongolia in Buryatia, Russia."
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "slug": "baja-california",
+  "name": "Baja California",
+  "nation": "Northern Mexico",
+  "tagline": "Northern Mexico · 7 Notable Landmarks",
+  "bbox": [
+    -118.3688,
+    27.9994,
+    -112.5414,
+    32.7128
+  ],
+  "camera": {
+    "center": [
+      -114.9444,
+      30.3561
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "baja-california-alamo-canal",
+      "name": "Alamo Canal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 32.642064,
+      "lng": -114.855938,
+      "condition": "Waterway that connected the Colorado and Alamo Rivers in Baja California, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alamo_Canal",
+      "notability": 31,
+      "themes": [],
+      "location": "Baja California, Northern Mexico",
+      "summary": "Alamo Canal — Waterway that connected the Colorado and Alamo Rivers in Baja California, Mexico."
+    },
+    {
+      "id": "baja-california-national-astronomical-observatory-of-san-pedro-m-rtir",
+      "name": "National Astronomical Observatory of San Pedro Mártir",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 31.0439,
+      "lng": -115.4637,
+      "condition": "Observatory in Baja California, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Astronomical_Observatory_(Mexico)",
+      "notability": 33,
+      "themes": [],
+      "aliases": "National Astronomical Observatory (Mexico)",
+      "location": "Baja California, Northern Mexico",
+      "summary": "National Astronomical Observatory of San Pedro Mártir — Observatory in Baja California, Mexico."
+    },
+    {
+      "id": "baja-california-cerro-prieto",
+      "name": "Cerro Prieto",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 32.418,
+      "lng": -115.308,
+      "condition": "Volcano in Baja California, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cerro_Prieto",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Baja California, Northern Mexico",
+      "summary": "Cerro Prieto — Volcano in Baja California, Mexico."
+    },
+    {
+      "id": "baja-california-picacho-del-diablo",
+      "name": "Picacho del Diablo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 30.990833,
+      "lng": -115.375,
+      "condition": "Mountain in Baja California, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Picacho_del_Diablo",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Baja California, Northern Mexico",
+      "summary": "Picacho del Diablo — Mountain in Baja California, Mexico."
+    },
+    {
+      "id": "baja-california-mobil-park",
+      "name": "Mobil Park",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 32.483212,
+      "lng": -116.91748,
+      "condition": "Baseball stadium in Tijuana, Baja California, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Toros_Mobil_Park",
+      "notability": 30,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Toros Mobil Park",
+      "location": "Baja California, Northern Mexico",
+      "summary": "Mobil Park — Baseball stadium in Tijuana, Baja California, Mexico."
+    },
+    {
+      "id": "baja-california-centro-cultural-tijuana",
+      "name": "Centro Cultural Tijuana",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 32.529167,
+      "lng": -117.021389,
+      "condition": "Cultural center in Tijuana, Baja California, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tijuana_Cultural_Center",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Tijuana Cultural Center",
+      "location": "Baja California, Northern Mexico",
+      "summary": "Centro Cultural Tijuana — Cultural center in Tijuana, Baja California, Mexico."
+    },
+    {
+      "id": "baja-california-caliente-stadium",
+      "name": "Caliente Stadium",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 32.506067,
+      "lng": -116.993092,
+      "condition": "Football (soccer) stadium at Tijuana, Baja California, Mexico, home venue for Club Tijuana",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Caliente",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Estadio Caliente",
+      "location": "Baja California, Northern Mexico",
+      "summary": "Caliente Stadium — Football (soccer) stadium at Tijuana, Baja California, Mexico, home venue for Club Tijuana."
+    }
+  ]
+}

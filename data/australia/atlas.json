@@ -1,0 +1,40 @@
+{
+  "title": "Australia",
+  "unit": "state",
+  "unitPlural": "States & Territories",
+  "allSlug": "all-australia",
+  "allName": "All Australia",
+  "allCamera": {
+    "center": [
+      133.4008,
+      -24.9264
+    ],
+    "zoom": 3.2,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "groups": [
+    "Eastern Australia",
+    "Central and West Australia"
+  ],
+  "groupCameras": {
+    "Eastern Australia": {
+      "center": [
+        148.5534,
+        -31.9953
+      ],
+      "zoom": 3.2,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Central and West Australia": {
+      "center": [
+        126.9597,
+        -24.5195
+      ],
+      "zoom": 4.0,
+      "pitch": 40,
+      "bearing": 0
+    }
+  }
+}

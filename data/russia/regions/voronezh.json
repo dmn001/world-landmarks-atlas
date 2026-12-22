@@ -1,0 +1,103 @@
+{
+  "slug": "voronezh",
+  "name": "Voronezh",
+  "nation": "Central Russia",
+  "tagline": "Central Russia · 4 Notable Landmarks",
+  "bbox": [
+    38.1392,
+    49.5415,
+    42.9054,
+    52.105
+  ],
+  "camera": {
+    "center": [
+      40.5223,
+      50.8233
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "voronezh-kostyonki-borshchyovo-archaeological-complex",
+      "name": "Kostyonki–Borshchyovo archaeological complex",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 51.385833,
+      "lng": 39.051667,
+      "condition": "Archaeological site in Voronezh, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kostyonki–Borshchyovo",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Voronezh, Central Russia",
+      "summary": "Kostyonki–Borshchyovo archaeological complex — Archaeological site in Voronezh, Russia."
+    },
+    {
+      "id": "voronezh-ramon-palace",
+      "name": "Ramon Palace",
+      "built": 1883,
+      "yearDisplay": "1883",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 51.908557,
+      "lng": 39.338973,
+      "condition": "Building in Russia, Ramon",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramon_Palace",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Voronezh, Central Russia",
+      "summary": "Ramon Palace — Building in Russia, Ramon."
+    },
+    {
+      "id": "voronezh-tsentralnyi-profsoyuz-stadion",
+      "name": "Tsentralnyi Profsoyuz Stadion",
+      "built": 1930,
+      "yearDisplay": "1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 51.672778,
+      "lng": 39.204167,
+      "condition": "Football stadium in Voronezh, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tsentralnyi_Profsoyuz_Stadion_(Voronezh)",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Voronezh, Central Russia",
+      "summary": "Tsentralnyi Profsoyuz Stadion — Football stadium in Voronezh, Russia."
+    },
+    {
+      "id": "voronezh-divnogorye",
+      "name": "Divnogorye",
+      "built": 1988,
+      "yearDisplay": "1988",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 50.968508,
+      "lng": 39.313159,
+      "condition": "Open-air museum in Voronezh Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Divnogorye",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Voronezh, Central Russia",
+      "summary": "Divnogorye — Open-air museum in Voronezh Oblast, Russia."
+    }
+  ]
+}

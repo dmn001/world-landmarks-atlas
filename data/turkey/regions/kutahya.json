@@ -1,0 +1,43 @@
+{
+  "slug": "kutahya",
+  "name": "Kütahya",
+  "nation": "Aegean",
+  "tagline": "Aegean · 1 Notable Landmarks",
+  "bbox": [
+    28.6578,
+    38.7069,
+    30.4418,
+    39.9235
+  ],
+  "camera": {
+    "center": [
+      29.5498,
+      39.3152
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "kutahya-aizanoi",
+      "name": "Aizanoi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.2043,
+      "lng": 29.6105,
+      "condition": "Ancient Greek city in western Anatolia in Kütahya, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aizanoi",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kütahya, Aegean",
+      "summary": "Aizanoi — Ancient Greek city in western Anatolia in Kütahya, Turkey."
+    }
+  ]
+}

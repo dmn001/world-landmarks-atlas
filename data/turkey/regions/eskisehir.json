@@ -1,0 +1,83 @@
+{
+  "slug": "eskisehir",
+  "name": "Eskişehir",
+  "nation": "Central Anatolia",
+  "tagline": "Central Anatolia · 3 Notable Landmarks",
+  "bbox": [
+    30.1361,
+    39.0863,
+    32.0427,
+    40.1678
+  ],
+  "camera": {
+    "center": [
+      31.0894,
+      39.627
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "eskisehir-karacahisar-castle",
+      "name": "Karacahisar Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 39.7328,
+      "lng": 30.4474,
+      "condition": "Castle in Eskişehir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karacahisar_Castle",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Eskişehir, Central Anatolia",
+      "summary": "Karacahisar Castle — Castle in Eskişehir, Turkey."
+    },
+    {
+      "id": "eskisehir-pessinus",
+      "name": "Pessinus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.3317,
+      "lng": 31.5809,
+      "condition": "Ancient city and archaeological site in Turkey at modern Ballıhisar",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pessinus",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Eskişehir, Central Anatolia",
+      "summary": "Pessinus — Ancient city and archaeological site in Turkey at modern Ballıhisar."
+    },
+    {
+      "id": "eskisehir-new-eski-ehir-stadium",
+      "name": "New Eskişehir Stadium",
+      "built": 2016,
+      "yearDisplay": "2016",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 39.7625,
+      "lng": 30.4677,
+      "condition": "Football stadium in Eskişehir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Eskişehir_Stadium",
+      "notability": 39,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Eskişehir, Central Anatolia",
+      "summary": "New Eskişehir Stadium — Football stadium in Eskişehir, Turkey."
+    }
+  ]
+}

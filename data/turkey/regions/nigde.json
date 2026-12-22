@@ -1,0 +1,205 @@
+{
+  "slug": "nigde",
+  "name": "Niğde",
+  "nation": "Central Anatolia",
+  "tagline": "Central Anatolia · 9 Notable Landmarks",
+  "bbox": [
+    34.1598,
+    37.352,
+    35.2589,
+    38.4042
+  ],
+  "camera": {
+    "center": [
+      34.7094,
+      37.8781
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "nigde-k-z-l-kilise",
+      "name": "Kızıl Kilise",
+      "built": 501,
+      "yearDisplay": "501",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 38.25983,
+      "lng": 34.428499,
+      "condition": "Ruined historic church in the Güzelyurt district of Aksaray Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kızıl_Kilise",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Niğde, Central Anatolia",
+      "summary": "Kızıl Kilise — Ruined historic church in the Güzelyurt district of Aksaray Province, Turkey."
+    },
+    {
+      "id": "nigde-al-eddin-ni-de-mosque",
+      "name": "Alâeddin Niğde Mosque",
+      "built": 1223,
+      "yearDisplay": "1223",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 37.966393,
+      "lng": 34.678709,
+      "condition": "Mosque in Niğde, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Niğde_Alaaddin_Mosque",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Niğde Alaaddin Mosque",
+      "location": "Niğde, Central Anatolia",
+      "summary": "Alâeddin Niğde Mosque — Mosque in Niğde, Turkey."
+    },
+    {
+      "id": "nigde-derinkuyu-underground-city",
+      "name": "Derinkuyu underground city",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 38.373403,
+      "lng": 34.735034,
+      "location": "Niğde, Central Anatolia",
+      "condition": "Ancient city in Niğde, Turkey",
+      "summary": "Derinkuyu underground city — Ancient city in Niğde, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city",
+      "notability": 85
+    },
+    {
+      "id": "nigde-faustinopolis",
+      "name": "Faustinopolis",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.658333,
+      "lng": 34.723611,
+      "condition": "Ancient Roman city in modern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Faustinopolis",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Niğde, Central Anatolia",
+      "summary": "Faustinopolis — Ancient Roman city in modern Turkey."
+    },
+    {
+      "id": "nigde-g-m-ler-monastery",
+      "name": "Gümüşler Monastery",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.998344,
+      "lng": 34.772018,
+      "condition": "Church building in Niğde Province, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gümüşler_Monastery",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Niğde, Central Anatolia",
+      "summary": "Gümüşler Monastery — Church building in Niğde Province, Turkey."
+    },
+    {
+      "id": "nigde-loulon",
+      "name": "Loulon",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 37.583056,
+      "lng": 34.698889,
+      "condition": "Fortress near the modern village of Hasangazi in Niğde, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Loulon",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Niğde, Central Anatolia",
+      "summary": "Loulon — Fortress near the modern village of Hasangazi in Niğde, Turkey."
+    },
+    {
+      "id": "nigde-tyana",
+      "name": "Tyana",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 37.848056,
+      "lng": 34.611111,
+      "condition": "Ancient city of Cappadocia in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tyana",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Niğde, Central Anatolia",
+      "summary": "Tyana — Ancient city of Cappadocia in modern-day Turkey."
+    },
+    {
+      "id": "nigde-demirkaz-k-peak",
+      "name": "Demirkazık Peak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 37.83566,
+      "lng": 35.15008,
+      "condition": "Mountain in Niğde, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Demirkazık_Peak",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Niğde, Central Anatolia",
+      "summary": "Demirkazık Peak — Mountain in Niğde, Turkey."
+    },
+    {
+      "id": "nigde-g-ll-da",
+      "name": "Göllü Dağ",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 38.254662,
+      "lng": 34.5446,
+      "condition": "Mountain in Niğde, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Göllü_Dağ",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Niğde, Central Anatolia",
+      "summary": "Göllü Dağ — Mountain in Niğde, Turkey."
+    }
+  ]
+}

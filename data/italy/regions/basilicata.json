@@ -1,0 +1,365 @@
+{
+  "slug": "basilicata",
+  "name": "Basilicata",
+  "nation": "Southern Italy",
+  "tagline": "Southern Italy · 17 Notable Landmarks",
+  "bbox": [
+    15.3443,
+    39.9008,
+    16.8633,
+    41.1368
+  ],
+  "camera": {
+    "center": [
+      16.1038,
+      40.5188
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "basilicata-heraclea-lucania",
+      "name": "Heraclea Lucania",
+      "built": -432,
+      "yearDisplay": "432 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 40.2195,
+      "lng": 16.6704,
+      "condition": "Ancient city of Magna Graecia in Basilicata, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Heraclea_(Lucania)",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Basilicata, Southern Italy",
+      "summary": "Heraclea Lucania — Ancient city of Magna Graecia in Basilicata, Italy."
+    },
+    {
+      "id": "basilicata-cathedral-of-san-gerardo",
+      "name": "Cathedral of San Gerardo",
+      "built": 1100,
+      "yearDisplay": "1100",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.6403,
+      "lng": 15.80633,
+      "condition": "Cathedral in Potenza, Basilicata, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Potenza_Cathedral",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Potenza Cathedral",
+      "location": "Basilicata, Southern Italy",
+      "summary": "Cathedral of San Gerardo — Cathedral in Potenza, Basilicata, Italy."
+    },
+    {
+      "id": "basilicata-matera-cathedral",
+      "name": "Matera Cathedral",
+      "built": 1230,
+      "yearDisplay": "1230",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.6668,
+      "lng": 16.6113,
+      "condition": "Church in Matera, Basilicata, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Matera_Cathedral",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Basilicata, Southern Italy",
+      "summary": "Matera Cathedral — Church in Matera, Basilicata, Italy."
+    },
+    {
+      "id": "basilicata-abbey-of-the-santissima-trinit",
+      "name": "Abbey of the Santissima Trinità",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.9695,
+      "lng": 15.8276,
+      "condition": "Religious complex in Venosa, Basilicata, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abbey_of_Santissima_Trinità,_Venosa",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Abbey of Santissima Trinità, Venosa",
+      "location": "Basilicata, Southern Italy",
+      "summary": "Abbey of the Santissima Trinità — Religious complex in Venosa, Basilicata, Italy."
+    },
+    {
+      "id": "basilicata-acerenza-cathedral",
+      "name": "Acerenza Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.79716,
+      "lng": 15.94184,
+      "condition": "Church in Acerenza (PZ), Basilicata, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Acerenza_Cathedral",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Basilicata, Southern Italy",
+      "summary": "Acerenza Cathedral — Church in Acerenza (PZ), Basilicata, Italy."
+    },
+    {
+      "id": "basilicata-castello-tramontano",
+      "name": "Castello Tramontano",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 40.663916,
+      "lng": 16.605953,
+      "condition": "Castle in Matera, Basilicata, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castello_Tramontano",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Basilicata, Southern Italy",
+      "summary": "Castello Tramontano — Castle in Matera, Basilicata, Italy."
+    },
+    {
+      "id": "basilicata-castle-of-melfi",
+      "name": "Castle of Melfi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 40.998355,
+      "lng": 15.652814,
+      "condition": "Castle in Melfi, Basilicata, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Melfi",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Basilicata, Southern Italy",
+      "summary": "Castle of Melfi — Castle in Melfi, Basilicata, Italy."
+    },
+    {
+      "id": "basilicata-chiesa-di-san-giovanni-battista",
+      "name": "Chiesa di San Giovanni Battista",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.66776,
+      "lng": 16.60793,
+      "condition": "Church in Matera, Basilicata, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Giovanni_Battista,_Matera",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "San Giovanni Battista, Matera",
+      "location": "Basilicata, Southern Italy",
+      "summary": "Chiesa di San Giovanni Battista — Church in Matera, Basilicata, Italy."
+    },
+    {
+      "id": "basilicata-grumentum",
+      "name": "Grumentum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.283889,
+      "lng": 15.906111,
+      "condition": "Ancient city and archaeological site in Basilicata, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grumentum",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Basilicata, Southern Italy",
+      "summary": "Grumentum — Ancient city and archaeological site in Basilicata, Italy."
+    },
+    {
+      "id": "basilicata-jewish-catacombs-of-venosa",
+      "name": "Jewish catacombs of Venosa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.978856,
+      "lng": 15.839815,
+      "condition": "Ancient burial place in Venosa, Basilicata, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jewish_catacombs_of_Venosa",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Basilicata, Southern Italy",
+      "summary": "Jewish catacombs of Venosa — Ancient burial place in Venosa, Basilicata, Italy."
+    },
+    {
+      "id": "basilicata-metapontum",
+      "name": "Metapontum",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.416078,
+      "lng": 16.816764,
+      "condition": "Greek colony of Magna Graecia in Basilicata, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Metapontum",
+      "notability": 64,
+      "themes": [
+        "historic"
+      ],
+      "location": "Basilicata, Southern Italy",
+      "summary": "Metapontum — Greek colony of Magna Graecia in Basilicata, Italy."
+    },
+    {
+      "id": "basilicata-sassi-di-matera",
+      "name": "Sassi di Matera",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.6667,
+      "lng": 16.6083,
+      "condition": "Human settlement in Matera, Province of Matera, Basilicata, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sassi_di_Matera",
+      "notability": 62,
+      "themes": [
+        "historic"
+      ],
+      "location": "Basilicata, Southern Italy",
+      "summary": "Sassi di Matera — Human settlement in Matera, Province of Matera, Basilicata, Italy."
+    },
+    {
+      "id": "basilicata-lucanian-dolomites",
+      "name": "Lucanian Dolomites",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.521389,
+      "lng": 16.060556,
+      "condition": "Mountain range in southern Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lucanian_Dolomites",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Basilicata, Southern Italy",
+      "summary": "Lucanian Dolomites — Mountain range in southern Italy."
+    },
+    {
+      "id": "basilicata-monte-vulture",
+      "name": "Monte Vulture",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.948333,
+      "lng": 15.635556,
+      "condition": "Mountain in Basilicata, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_Vulture",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Basilicata, Southern Italy",
+      "summary": "Monte Vulture — Mountain in Basilicata, Italy."
+    },
+    {
+      "id": "basilicata-bridge-over-the-basento-river",
+      "name": "Bridge over the Basento river",
+      "built": 1975,
+      "yearDisplay": "1975",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 40.6278,
+      "lng": 15.8058,
+      "condition": "Bridge in Potenza (Italy)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Musmeci_Bridge",
+      "notability": 34,
+      "themes": [],
+      "aliases": "Musmeci Bridge",
+      "location": "Basilicata, Southern Italy",
+      "summary": "Bridge over the Basento river — Bridge in Potenza (Italy)."
+    },
+    {
+      "id": "basilicata-pollino-national-park",
+      "name": "Pollino National Park",
+      "built": 1988,
+      "yearDisplay": "1988",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.9406,
+      "lng": 16.13584,
+      "condition": "National park in Basilicata, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pollino_National_Park",
+      "notability": 56,
+      "themes": [
+        "nature"
+      ],
+      "location": "Basilicata, Southern Italy",
+      "summary": "Pollino National Park — National park in Basilicata, Italy."
+    },
+    {
+      "id": "basilicata-appennino-lucano-val-d-agri-lagonegrese-national-park",
+      "name": "Appennino Lucano - Val d'Agri - Lagonegrese National Park",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.34,
+      "lng": 15.9,
+      "condition": "National park in Basilicata, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Appennino_Lucano_-_Val_d'Agri_-_Lagonegrese_National_Park",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Basilicata, Southern Italy",
+      "summary": "Appennino Lucano - Val d'Agri - Lagonegrese National Park — National park in Basilicata, Italy."
+    }
+  ]
+}

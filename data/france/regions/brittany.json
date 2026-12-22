@@ -1,0 +1,1033 @@
+{
+  "slug": "brittany",
+  "name": "Brittany",
+  "nation": "Western France",
+  "tagline": "Western France · 50 Notable Landmarks",
+  "bbox": [
+    -5.1328,
+    47.2966,
+    -1.0393,
+    48.8767
+  ],
+  "camera": {
+    "center": [
+      -2.9121,
+      48.1646
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "brittany-menhir-d-er-grah",
+      "name": "menhir d'Er Grah",
+      "built": -5000,
+      "yearDisplay": "5000 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 47.571306,
+      "lng": -2.950222,
+      "condition": "Large broken menhir in Locmariaquer, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Locmariaquer_megaliths",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Locmariaquer megaliths",
+      "location": "Brittany, Western France",
+      "summary": "menhir d'Er Grah — Large broken menhir in Locmariaquer, Brittany, France."
+    },
+    {
+      "id": "brittany-barnenez",
+      "name": "Barnenez",
+      "built": -4500,
+      "yearDisplay": "4500 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 48.6675,
+      "lng": -3.858611,
+      "condition": "Archaeological site in Plouezoc'h, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Barnenez",
+      "notability": 58,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Barnenez — Archaeological site in Plouezoc'h, Brittany, France."
+    },
+    {
+      "id": "brittany-josselin-castle",
+      "name": "Josselin Castle",
+      "built": 1008,
+      "yearDisplay": "1008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 47.952361,
+      "lng": -2.5475,
+      "condition": "Castle in Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Josselin_Castle",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Josselin Castle — Castle in Brittany, France."
+    },
+    {
+      "id": "brittany-ch-teau-de-combourg",
+      "name": "Château de Combourg",
+      "built": 1025,
+      "yearDisplay": "1025",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 48.407778,
+      "lng": -1.753889,
+      "condition": "Medieval castle in Combourg, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Combourg",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Château de Combourg — Medieval castle in Combourg, Brittany, France."
+    },
+    {
+      "id": "brittany-saint-malo-cathedral",
+      "name": "Saint-Malo Cathedral",
+      "built": 1108,
+      "yearDisplay": "1108",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 48.649444,
+      "lng": -2.025556,
+      "condition": "Cathedral located in Ille-et-Vilaine, in Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint-Malo_Cathedral",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Saint-Malo Cathedral — Cathedral located in Ille-et-Vilaine, in Brittany, France."
+    },
+    {
+      "id": "brittany-castle-of-foug-res",
+      "name": "Castle of Fougères",
+      "built": 1200,
+      "yearDisplay": "1200",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 48.3536,
+      "lng": -1.209444,
+      "condition": "French castle in Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Fougères",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Château de Fougères",
+      "location": "Brittany, Western France",
+      "summary": "Castle of Fougères — French castle in Brittany, France."
+    },
+    {
+      "id": "brittany-abbaye-de-beauport",
+      "name": "Abbaye de Beauport",
+      "built": 1202,
+      "yearDisplay": "1202",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 48.767778,
+      "lng": -3.019444,
+      "condition": "Abbey located in Côtes-d'Armor, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beauport_Abbey",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Beauport Abbey",
+      "location": "Brittany, Western France",
+      "summary": "Abbaye de Beauport — Abbey located in Côtes-d'Armor, Brittany, France."
+    },
+    {
+      "id": "brittany-dol-cathedral",
+      "name": "Dol Cathedral",
+      "built": 1203,
+      "yearDisplay": "1203",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 48.550833,
+      "lng": -1.755833,
+      "condition": "Cathedral located in Ille-et-Vilaine, in Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dol_Cathedral",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Dol Cathedral — Cathedral located in Ille-et-Vilaine, in Brittany, France."
+    },
+    {
+      "id": "brittany-saint-brieuc-cathedral",
+      "name": "Saint-Brieuc Cathedral",
+      "built": 1220,
+      "yearDisplay": "1220",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 48.514167,
+      "lng": -2.764167,
+      "condition": "Cathedral located in Côtes-d'Armor, in Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint-Brieuc_Cathedral",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Saint-Brieuc Cathedral — Cathedral located in Côtes-d'Armor, in Brittany, France."
+    },
+    {
+      "id": "brittany-quimper-cathedral",
+      "name": "Quimper Cathedral",
+      "built": 1239,
+      "yearDisplay": "1239",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 47.995556,
+      "lng": -4.102222,
+      "condition": "Cathedral located in Finistère, in Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Quimper_Cathedral",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Quimper Cathedral — Cathedral located in Finistère, in Brittany, France."
+    },
+    {
+      "id": "brittany-ch-teau-de-dinan",
+      "name": "Château de Dinan",
+      "built": 1384,
+      "yearDisplay": "1384",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 48.450278,
+      "lng": -2.044889,
+      "condition": "Castle in Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Dinan",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Château de Dinan — Castle in Brittany, France."
+    },
+    {
+      "id": "brittany-tr-guier-cathedral",
+      "name": "Tréguier Cathedral",
+      "built": 1400,
+      "yearDisplay": "1400",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 48.787778,
+      "lng": -3.230833,
+      "condition": "Cathedral located in Côtes-d'Armor, in Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tréguier_Cathedral",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Tréguier Cathedral — Cathedral located in Côtes-d'Armor, in Brittany, France."
+    },
+    {
+      "id": "brittany-saint-malo-castle",
+      "name": "Saint Malo Castle",
+      "built": 1424,
+      "yearDisplay": "1424",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 48.6514,
+      "lng": -2.0228,
+      "condition": "Castle in Saint-Malo, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Saint-Malo",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Château de Saint-Malo",
+      "location": "Brittany, Western France",
+      "summary": "Saint Malo Castle — Castle in Saint-Malo, Brittany, France."
+    },
+    {
+      "id": "brittany-vannes-cathedral",
+      "name": "Vannes Cathedral",
+      "built": 1450,
+      "yearDisplay": "1450",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 47.657778,
+      "lng": -2.756944,
+      "condition": "Cathedral located in Morbihan, in Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vannes_Cathedral",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Vannes Cathedral — Cathedral located in Morbihan, in Brittany, France."
+    },
+    {
+      "id": "brittany-fort-national",
+      "name": "Fort National",
+      "built": 1689,
+      "yearDisplay": "1689",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 48.654722,
+      "lng": -2.023333,
+      "condition": "Fort in Ille-et-Vilaine, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_National",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Fort National — Fort in Ille-et-Vilaine, Brittany, France."
+    },
+    {
+      "id": "brittany-rennes-cathedral",
+      "name": "Rennes Cathedral",
+      "built": 1845,
+      "yearDisplay": "1845",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 48.111675,
+      "lng": -1.683264,
+      "condition": "Roman Catholic cathedral in Rennes, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rennes_Cathedral",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Rennes Cathedral — Roman Catholic cathedral in Rennes, Brittany, France."
+    },
+    {
+      "id": "brittany-abbaye-saint-mathieu-de-fine-terre",
+      "name": "Abbaye Saint-Mathieu de Fine-Terre",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 48.33,
+      "lng": -4.771389,
+      "condition": "Abbey located in Finistère, in Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abbey_of_Saint-Mathieu_de_Fine-Terre",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Abbey of Saint-Mathieu de Fine-Terre",
+      "location": "Brittany, Western France",
+      "summary": "Abbaye Saint-Mathieu de Fine-Terre — Abbey located in Finistère, in Brittany, France."
+    },
+    {
+      "id": "brittany-carnac-stones",
+      "name": "Carnac stones",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 47.593333,
+      "lng": -3.079722,
+      "location": "Brittany, Western France",
+      "condition": "Stone rows in Carnac, Brittany, France",
+      "summary": "Carnac stones — Stone rows in Carnac, Brittany, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Carnac_stones",
+      "notability": 80
+    },
+    {
+      "id": "brittany-ch-teau-de-brest",
+      "name": "Château de Brest",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 48.381256,
+      "lng": -4.494708,
+      "condition": "Castle in Brest, Finistère, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Brest",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Château de Brest — Castle in Brest, Finistère, Brittany, France."
+    },
+    {
+      "id": "brittany-ch-teau-de-suscinio",
+      "name": "Château de Suscinio",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 47.512778,
+      "lng": -2.729444,
+      "condition": "Breton castle in Morbihan, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Suscinio",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Château de Suscinio — Breton castle in Morbihan, Brittany, France."
+    },
+    {
+      "id": "brittany-ch-teau-de-tr-cesson",
+      "name": "Château de Trécesson",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 47.975556,
+      "lng": -2.273889,
+      "condition": "Medieval cobblestone castle built on the water surface. Bretain, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Trécesson",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Château de Trécesson — Medieval cobblestone castle built on the water surface. Bretain, Brittany, France."
+    },
+    {
+      "id": "brittany-ch-teau-de-vitr",
+      "name": "Château de Vitré",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 48.124444,
+      "lng": -1.215278,
+      "condition": "Medieval castle in Vitré, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Vitré",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Château de Vitré — Medieval castle in Vitré, Brittany, France."
+    },
+    {
+      "id": "brittany-ch-teau-des-rochers-s-vign",
+      "name": "Château des Rochers-Sévigné",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 48.080556,
+      "lng": -1.168889,
+      "condition": "Château in Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_des_Rochers-Sévigné",
+      "notability": 36,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Château des Rochers-Sévigné — Château in Brittany, France."
+    },
+    {
+      "id": "brittany-fort-la-latte",
+      "name": "Fort la Latte",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 48.668333,
+      "lng": -2.284444,
+      "condition": "French fort on the northern coast of Britanny in Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort-la-Latte",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Fort la Latte — French fort on the northern coast of Britanny in Brittany, France."
+    },
+    {
+      "id": "brittany-gavrinis",
+      "name": "Gavrinis",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 47.573889,
+      "lng": -2.897778,
+      "condition": "Small island, situated in the Gulf of Morbihan in Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gavrinis",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Gavrinis — Small island, situated in the Gulf of Morbihan in Brittany, France."
+    },
+    {
+      "id": "brittany-la-roche-aux-f-es",
+      "name": "La Roche-aux-Fées",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 47.93639,
+      "lng": -1.40472,
+      "condition": "Gallery grave in Essé, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Roche-aux-Fées",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "La Roche-aux-Fées — Gallery grave in Essé, Brittany, France."
+    },
+    {
+      "id": "brittany-land-vennec-abbey",
+      "name": "Landévennec Abbey",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 48.290632,
+      "lng": -4.26656,
+      "condition": "Abbey located in Finistère, in Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Landévennec_Abbey",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Landévennec Abbey — Abbey located in Finistère, in Brittany, France."
+    },
+    {
+      "id": "brittany-menhir-de-champ-dolent",
+      "name": "Menhir de Champ-Dolent",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 48.53531,
+      "lng": -1.73936,
+      "condition": "Menhir in Dol-de-Bretagne, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Menhir_de_Champ-Dolent",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Menhir de Champ-Dolent — Menhir in Dol-de-Bretagne, France."
+    },
+    {
+      "id": "brittany-saint-michel-tumulus",
+      "name": "Saint-Michel tumulus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 47.588056,
+      "lng": -3.073611,
+      "condition": "Tumulus in Carnac, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint-Michel_tumulus",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Saint-Michel tumulus — Tumulus in Carnac, Brittany, France."
+    },
+    {
+      "id": "brittany-saint-pol-de-l-on-cathedral",
+      "name": "Saint-Pol-de-Léon Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 48.685,
+      "lng": -3.986389,
+      "condition": "Cathedral located in Finistère, in Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint-Pol-de-Léon_Cathedral",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Saint-Pol-de-Léon Cathedral — Cathedral located in Finistère, in Brittany, France."
+    },
+    {
+      "id": "brittany-solidor-tower",
+      "name": "Solidor Tower",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 48.633889,
+      "lng": -2.026111,
+      "condition": "Tower in Saint Malo, Britanny, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Solidor_Tower",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Solidor Tower — Tower in Saint Malo, Britanny, Brittany, France."
+    },
+    {
+      "id": "brittany-phare-du-creach",
+      "name": "Phare du Creach",
+      "built": 1863,
+      "yearDisplay": "1863",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 48.4592,
+      "lng": -5.12901,
+      "condition": "Lighthouse in Finistère, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Créac'h_Lighthouse",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Créac'h Lighthouse",
+      "location": "Brittany, Western France",
+      "summary": "Phare du Creach — Lighthouse in Finistère, Brittany, France."
+    },
+    {
+      "id": "brittany-ar-men",
+      "name": "Ar Men",
+      "built": 1867,
+      "yearDisplay": "1867",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 48.050278,
+      "lng": -4.997222,
+      "condition": "Lighthouse in Finistère, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ar_Men",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Ar Men — Lighthouse in Finistère, Brittany, France."
+    },
+    {
+      "id": "brittany-tevennec-lighthouse",
+      "name": "Tevennec lighthouse",
+      "built": 1875,
+      "yearDisplay": "1875",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 48.071389,
+      "lng": -4.795278,
+      "condition": "Offshore lighthouse in Finistère, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tévennec_Lighthouse",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Tevennec lighthouse — Offshore lighthouse in Finistère, Brittany, France."
+    },
+    {
+      "id": "brittany-vieille-light",
+      "name": "Vieille Light",
+      "built": 1882,
+      "yearDisplay": "1882",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 48.040556,
+      "lng": -4.756389,
+      "condition": "Lighthouse in Finistère, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Vieille",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "La Vieille",
+      "location": "Brittany, Western France",
+      "summary": "Vieille Light — Lighthouse in Finistère, Brittany, France."
+    },
+    {
+      "id": "brittany-ch-teau-de-keriolet",
+      "name": "Château de Keriolet",
+      "built": 1883,
+      "yearDisplay": "1883",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 47.8865,
+      "lng": -3.9081,
+      "condition": "Castle in Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Keriolet",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Château de Keriolet — Castle in Brittany, France."
+    },
+    {
+      "id": "brittany-penmarc-h-lighthouse",
+      "name": "Penmarc'h Lighthouse",
+      "built": 1897,
+      "yearDisplay": "1897",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 47.7982,
+      "lng": -4.37277,
+      "condition": "Lighthouse in Finistère, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Penmarc'h_Lighthouse",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Penmarc'h Lighthouse — Lighthouse in Finistère, Brittany, France."
+    },
+    {
+      "id": "brittany-le-vierge-lighthouse",
+      "name": "Île Vierge lighthouse",
+      "built": 1902,
+      "yearDisplay": "1902",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 48.638889,
+      "lng": -4.566944,
+      "condition": "Lighthouse in Finistère, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Île_Vierge_Lighthouse",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Île Vierge lighthouse — Lighthouse in Finistère, Brittany, France."
+    },
+    {
+      "id": "brittany-la-jument",
+      "name": "La Jument",
+      "built": 1911,
+      "yearDisplay": "1911",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 48.422232,
+      "lng": -5.133864,
+      "condition": "Lighthouse in Finistère, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Jument",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "La Jument — Lighthouse in Finistère, Brittany, France."
+    },
+    {
+      "id": "brittany-roazhon-park",
+      "name": "Roazhon Park",
+      "built": 1912,
+      "yearDisplay": "1912",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 48.10743,
+      "lng": -1.71282,
+      "condition": "Football stadium in Rennes, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roazhon_Park",
+      "notability": 66,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Roazhon Park — Football stadium in Rennes, Brittany, France."
+    },
+    {
+      "id": "brittany-stade-francis-le-bl",
+      "name": "Stade Francis-Le Blé",
+      "built": 1922,
+      "yearDisplay": "1922",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 48.40293,
+      "lng": -4.46148,
+      "condition": "Football stadium in Brest, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Francis-Le_Blé",
+      "notability": 48,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Stade Francis-Le Blé — Football stadium in Brest, Brittany, France."
+    },
+    {
+      "id": "brittany-nividic-lighthouse",
+      "name": "Nividic Lighthouse",
+      "built": 1936,
+      "yearDisplay": "1936",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 48.445556,
+      "lng": -5.150833,
+      "condition": "Lighthouse in Finistère, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nividic_Lighthouse",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Nividic Lighthouse — Lighthouse in Finistère, Brittany, France."
+    },
+    {
+      "id": "brittany-monts-d-arr-e",
+      "name": "Monts d'Arrée",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 48.4333,
+      "lng": -3.91667,
+      "condition": "Mountain in Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monts_d'Arrée",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Monts d'Arrée — Mountain in Brittany, France."
+    },
+    {
+      "id": "brittany-paimpont-forest",
+      "name": "Paimpont forest",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 48.016667,
+      "lng": -2.166667,
+      "condition": "Forest in the French commune of Paimpont, Brittany in France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paimpont_forest",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Paimpont forest — Forest in the French commune of Paimpont, Brittany in France."
+    },
+    {
+      "id": "brittany-pointe-saint-mathieu",
+      "name": "Pointe Saint-Mathieu",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 48.33,
+      "lng": -4.773333,
+      "condition": "Headland in Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pointe_Saint-Mathieu",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Pointe Saint-Mathieu — Headland in Brittany, France."
+    },
+    {
+      "id": "brittany-pointe-de-corsen",
+      "name": "Pointe de Corsen",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 48.414444,
+      "lng": -4.794444,
+      "condition": "Westernmost point of continental France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pointe_de_Corsen",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Pointe de Corsen — Westernmost point of continental France."
+    },
+    {
+      "id": "brittany-pointe-du-raz",
+      "name": "Pointe du Raz",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 48.040278,
+      "lng": -4.741111,
+      "condition": "Cape in Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pointe_du_Raz",
+      "notability": 48,
+      "themes": [
+        "nature"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Pointe du Raz — Cape in Brittany, France."
+    },
+    {
+      "id": "brittany-stade-du-moustoir",
+      "name": "Stade du Moustoir",
+      "built": 1959,
+      "yearDisplay": "1959",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 47.74869,
+      "lng": -3.36929,
+      "condition": "Football stadium in Lorient, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_du_Moustoir",
+      "notability": 54,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Stade du Moustoir — Football stadium in Lorient, Brittany, France."
+    },
+    {
+      "id": "brittany-stade-de-roudourou",
+      "name": "Stade de Roudourou",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 48.56516,
+      "lng": -3.16552,
+      "condition": "Stadium in Guingamp, Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_de_Roudourou",
+      "notability": 49,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Stade de Roudourou — Stadium in Guingamp, Brittany, France."
+    },
+    {
+      "id": "brittany-cap-fr-hel",
+      "name": "Cap Fréhel",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 48.683333,
+      "lng": -2.318056,
+      "condition": "Protected area in Brittany, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cap_Fréhel",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Brittany, Western France",
+      "summary": "Cap Fréhel — Protected area in Brittany, France."
+    }
+  ]
+}

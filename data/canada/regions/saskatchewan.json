@@ -1,0 +1,517 @@
+{
+  "slug": "saskatchewan",
+  "name": "Saskatchewan",
+  "nation": "Western Canada",
+  "tagline": "Western Canada · 25 Notable Landmarks",
+  "bbox": [
+    -110.0,
+    48.9926,
+    -101.3643,
+    60.0001
+  ],
+  "camera": {
+    "center": [
+      -105.6822,
+      54.4964
+    ],
+    "zoom": 4.8,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "saskatchewan-fort-carlton",
+      "name": "Fort Carlton",
+      "built": 1810,
+      "yearDisplay": "1810",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 52.872911,
+      "lng": -106.526604,
+      "condition": "Reconstructed fort in Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Carlton",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Saskatchewan, Western Canada",
+      "summary": "Fort Carlton — Reconstructed fort in Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-cigar-lake-mine",
+      "name": "Cigar Lake Mine",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 58.0686,
+      "lng": -104.541,
+      "condition": "Mine in Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cigar_Lake_mine",
+      "notability": 31,
+      "themes": [],
+      "location": "Saskatchewan, Western Canada",
+      "summary": "Cigar Lake Mine — Mine in Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-gardiner-dam",
+      "name": "Gardiner Dam",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 51.27,
+      "lng": -106.871,
+      "condition": "Dam in Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gardiner_Dam",
+      "notability": 38,
+      "themes": [],
+      "location": "Saskatchewan, Western Canada",
+      "summary": "Gardiner Dam — Dam in Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-hotel-saskatchewan",
+      "name": "Hotel Saskatchewan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 50.4467,
+      "lng": -104.611,
+      "condition": "Building in Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hotel_Saskatchewan",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Saskatchewan, Western Canada",
+      "summary": "Hotel Saskatchewan — Building in Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-royal-saskatchewan-museum",
+      "name": "Royal Saskatchewan Museum",
+      "built": 1906,
+      "yearDisplay": "1906",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 50.4399,
+      "lng": -104.617,
+      "condition": "Museum in Regina, Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Saskatchewan_Museum",
+      "notability": 30,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Saskatchewan, Western Canada",
+      "summary": "Royal Saskatchewan Museum — Museum in Regina, Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-saskatchewan-legislative-building",
+      "name": "Saskatchewan Legislative Building",
+      "built": 1912,
+      "yearDisplay": "1912",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 50.4324,
+      "lng": -104.615,
+      "condition": "Building in Regina, Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saskatchewan_Legislative_Building",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Saskatchewan, Western Canada",
+      "summary": "Saskatchewan Legislative Building — Building in Regina, Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-prince-albert-national-park",
+      "name": "Prince Albert National Park",
+      "built": 1927,
+      "yearDisplay": "1927",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 53.9633,
+      "lng": -106.37,
+      "condition": "National park in Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Prince_Albert_National_Park",
+      "notability": 49,
+      "themes": [
+        "nature"
+      ],
+      "location": "Saskatchewan, Western Canada",
+      "summary": "Prince Albert National Park — National park in Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-delta-bessborough",
+      "name": "Delta Bessborough",
+      "built": 1935,
+      "yearDisplay": "1935",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.1264,
+      "lng": -106.659,
+      "condition": "Hotel in Saskatoon, Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Delta_Bessborough",
+      "notability": 32,
+      "themes": [],
+      "location": "Saskatchewan, Western Canada",
+      "summary": "Delta Bessborough — Hotel in Saskatoon, Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-carswell-crater",
+      "name": "Carswell crater",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 58.4406,
+      "lng": -109.507,
+      "condition": "Canadian impact crater in Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Carswell_impact_structure",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Carswell impact structure",
+      "location": "Saskatchewan, Western Canada",
+      "summary": "Carswell crater — Canadian impact crater in Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-churchill-lake",
+      "name": "Churchill Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 55.9964,
+      "lng": -108.3215,
+      "condition": "Lake in Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Churchill_Lake",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Saskatchewan, Western Canada",
+      "summary": "Churchill Lake — Lake in Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-cree-lake",
+      "name": "Cree Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 57.483333,
+      "lng": -106.633333,
+      "condition": "Lake in Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cree_Lake",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Saskatchewan, Western Canada",
+      "summary": "Cree Lake — Lake in Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-lac-la-ronge",
+      "name": "Lac la Ronge",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 55.166667,
+      "lng": -104.75,
+      "condition": "Lake in Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lac_la_Ronge",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Saskatchewan, Western Canada",
+      "summary": "Lac la Ronge — Lake in Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-lake-athabasca",
+      "name": "Lake Athabasca",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 59.266667,
+      "lng": -109.45,
+      "location": "Saskatchewan, Western Canada",
+      "condition": "Large glacial lake in northern Alberta and Saskatchewan, Canada",
+      "summary": "Lake Athabasca — Large glacial lake in northern Alberta and Saskatchewan, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Athabasca",
+      "notability": 93
+    },
+    {
+      "id": "saskatchewan-lake-diefenbaker",
+      "name": "Lake Diefenbaker",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.0,
+      "lng": -107.366667,
+      "condition": "Reservoir in Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Diefenbaker",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Saskatchewan, Western Canada",
+      "summary": "Lake Diefenbaker — Reservoir in Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-last-mountain-lake",
+      "name": "Last Mountain Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.1667,
+      "lng": -105.25,
+      "condition": "Lake in Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Last_Mountain_Lake",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Saskatchewan, Western Canada",
+      "summary": "Last Mountain Lake — Lake in Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-little-manitou-lake",
+      "name": "Little Manitou Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.7333,
+      "lng": -105.5,
+      "condition": "Lake in Viscount No. 341, Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Little_Manitou_Lake",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Saskatchewan, Western Canada",
+      "summary": "Little Manitou Lake — Lake in Viscount No. 341, Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-peter-pond-lake",
+      "name": "Peter Pond Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 56.00918,
+      "lng": -108.86918,
+      "condition": "Lake in Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Peter_Pond_Lake",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Saskatchewan, Western Canada",
+      "summary": "Peter Pond Lake — Lake in Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-reindeer-lake",
+      "name": "Reindeer Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 57.25,
+      "lng": -102.250278,
+      "location": "Saskatchewan, Western Canada",
+      "condition": "Large glacial lake in northern Manitoba and Saskatchewan, Canada",
+      "summary": "Reindeer Lake — Large glacial lake in northern Manitoba and Saskatchewan, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Reindeer_Lake",
+      "notability": 63
+    },
+    {
+      "id": "saskatchewan-wollaston-lake",
+      "name": "Wollaston Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 58.250278,
+      "lng": -103.250556,
+      "condition": "Large glacial lake in Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wollaston_Lake",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "location": "Saskatchewan, Western Canada",
+      "summary": "Wollaston Lake — Large glacial lake in Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-brandt-centre",
+      "name": "Brandt Centre",
+      "built": 1977,
+      "yearDisplay": "1977",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 50.4503,
+      "lng": -104.637,
+      "condition": "Indoor arena in Regina, Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brandt_Centre",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Saskatchewan, Western Canada",
+      "summary": "Brandt Centre — Indoor arena in Regina, Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-grasslands-national-park",
+      "name": "Grasslands National Park",
+      "built": 1981,
+      "yearDisplay": "1981",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.15,
+      "lng": -107.51,
+      "condition": "Canadian national park located in Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grasslands_National_Park",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "location": "Saskatchewan, Western Canada",
+      "summary": "Grasslands National Park — Canadian national park located in Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-sasktel-centre",
+      "name": "SaskTel Centre",
+      "built": 1986,
+      "yearDisplay": "1986",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 52.188977,
+      "lng": -106.679398,
+      "condition": "Indoor arena located in Saskatoon, Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/SaskTel_Centre",
+      "notability": 41,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Saskatchewan, Western Canada",
+      "summary": "SaskTel Centre — Indoor arena located in Saskatoon, Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-wanuskewin-heritage-park",
+      "name": "Wanuskewin Heritage Park",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "modern",
+      "lat": 52.2236,
+      "lng": -106.595,
+      "condition": "Cultural and historical centre of First Nations near Saskatoon, Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wanuskewin_Heritage_Park",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Saskatchewan, Western Canada",
+      "summary": "Wanuskewin Heritage Park — Cultural and historical centre of First Nations near Saskatoon, Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-mcarthur-river-mine",
+      "name": "McArthur River Mine",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 57.762222,
+      "lng": -105.053889,
+      "condition": "Uranium mine in Sasketchewan, Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/McArthur_River_uranium_mine",
+      "notability": 35,
+      "themes": [],
+      "aliases": "McArthur River uranium mine",
+      "location": "Saskatchewan, Western Canada",
+      "summary": "McArthur River Mine — Uranium mine in Sasketchewan, Saskatchewan, Canada."
+    },
+    {
+      "id": "saskatchewan-mosaic-stadium",
+      "name": "Mosaic Stadium",
+      "built": 2017,
+      "yearDisplay": "2017",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 50.4505,
+      "lng": -104.633,
+      "condition": "Football stadium in Regina, Saskatchewan, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mosaic_Stadium",
+      "notability": 47,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Saskatchewan, Western Canada",
+      "summary": "Mosaic Stadium — Football stadium in Regina, Saskatchewan, Canada."
+    }
+  ]
+}

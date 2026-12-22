@@ -1,0 +1,1049 @@
+{
+  "slug": "castile-and-leon",
+  "name": "Castile and León",
+  "nation": "Central Spain",
+  "tagline": "Central Spain · 50 Notable Landmarks",
+  "bbox": [
+    -7.071,
+    40.0888,
+    -1.7855,
+    43.2385
+  ],
+  "camera": {
+    "center": [
+      -4.4283,
+      41.6637
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "castile-and-leon-numantia",
+      "name": "Numantia",
+      "built": -1702,
+      "yearDisplay": "1702 BC",
+      "ruinedYear": 400,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 41.809392,
+      "lng": -2.444447,
+      "location": "Castile and León, Central Spain",
+      "condition": "Ancient city and archaeological site in Castile and León",
+      "summary": "Numantia — Ancient city and archaeological site in Castile and León.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Numantia",
+      "notability": 81
+    },
+    {
+      "id": "castile-and-leon-aqueduct-of-segovia",
+      "name": "Aqueduct of Segovia",
+      "built": 200,
+      "yearDisplay": "200",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 40.947889,
+      "lng": -4.117806,
+      "location": "Castile and León, Central Spain",
+      "condition": "Aqueduct bridge in Segovia, Castile and León, Spain",
+      "summary": "Aqueduct of Segovia — Aqueduct bridge in Segovia, Castile and León, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aqueduct_of_Segovia",
+      "notability": 103
+    },
+    {
+      "id": "castile-and-leon-santa-maria-de-lara",
+      "name": "Santa Maria de Lara",
+      "built": 601,
+      "yearDisplay": "601",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "medieval",
+      "lat": 42.124583,
+      "lng": -3.473,
+      "condition": "Cultural property in Mambrillas de Lara, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hermitage_of_Santa_María_de_Lara",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Hermitage of Santa María de Lara",
+      "location": "Castile and León, Central Spain",
+      "summary": "Santa Maria de Lara — Cultural property in Mambrillas de Lara, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-church-of-st-john-the-baptist",
+      "name": "Church of St John the Baptist",
+      "built": 661,
+      "yearDisplay": "661",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 41.920833,
+      "lng": -4.472361,
+      "condition": "Medieval church located in Baños de Cerrato (Palencia province, Spain)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_San_Juan_Bautista,_Baños_de_Cerrato",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Church of San Juan Bautista, Baños de Cerrato",
+      "location": "Castile and León, Central Spain",
+      "summary": "Church of St John the Baptist — Medieval church located in Baños de Cerrato (Palencia province, Spain)."
+    },
+    {
+      "id": "castile-and-leon-castle-of-burgos",
+      "name": "Castle of Burgos",
+      "built": 900,
+      "yearDisplay": "900",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 42.3428,
+      "lng": -3.70722,
+      "condition": "Castle in Burgos, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Burgos",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Castle of Burgos — Castle in Burgos, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-abbey-of-santo-domingo-de-silos",
+      "name": "Abbey of Santo Domingo de Silos",
+      "built": 901,
+      "yearDisplay": "901",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "medieval",
+      "lat": 41.961868,
+      "lng": -3.4191,
+      "condition": "Benedictine monastery in Santo Domingo de Silos, Burgos Province, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abbey_of_Santo_Domingo_de_Silos",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Abbey of Santo Domingo de Silos — Benedictine monastery in Santo Domingo de Silos, Burgos Province, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-monastery-of-san-miguel-de-escalada",
+      "name": "Monastery of San Miguel de Escalada",
+      "built": 901,
+      "yearDisplay": "901",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.571111,
+      "lng": -5.302778,
+      "condition": "Abbey church in Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_San_Miguel_de_Escalada",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Monastery of San Miguel de Escalada — Abbey church in Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-basilica-of-san-isidoro",
+      "name": "Basilica of San Isidoro",
+      "built": 1000,
+      "yearDisplay": "1000",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.60075,
+      "lng": -5.570944,
+      "condition": "Church in León, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Isidoro,_León",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "San Isidoro, León",
+      "location": "Castile and León, Central Spain",
+      "summary": "Basilica of San Isidoro — Church in León, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-castle-of-la-mota",
+      "name": "Castle of La Mota",
+      "built": 1100,
+      "yearDisplay": "1100",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 41.3089,
+      "lng": -4.90833,
+      "condition": "Medieval fortress in Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Mota_Castle_(Medina_del_Campo)",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "La Mota Castle (Medina del Campo)",
+      "location": "Castile and León, Central Spain",
+      "summary": "Castle of La Mota — Medieval fortress in Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-burgo-de-osma-cathedral",
+      "name": "Burgo de Osma Cathedral",
+      "built": 1101,
+      "yearDisplay": "1101",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 41.585389,
+      "lng": -3.070564,
+      "condition": "Cathedral in Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Burgo_de_Osma_Cathedral",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Burgo de Osma Cathedral — Cathedral in Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-vila-cathedral",
+      "name": "Ávila Cathedral",
+      "built": 1172,
+      "yearDisplay": "1172",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.655833,
+      "lng": -4.697222,
+      "condition": "Cathedral in Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ávila_Cathedral",
+      "notability": 61,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Ávila Cathedral — Cathedral in Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-abbey-of-santa-mar-a-la-real-de-las-huelgas",
+      "name": "Abbey of Santa María la Real de Las Huelgas",
+      "built": 1181,
+      "yearDisplay": "1181",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "medieval",
+      "lat": 42.3361,
+      "lng": -3.7202,
+      "condition": "Monastery in Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abbey_of_Santa_María_la_Real_de_Las_Huelgas",
+      "notability": 57,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Abbey of Santa María la Real de Las Huelgas — Monastery in Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-cathedral-of-zamora",
+      "name": "Cathedral of Zamora",
+      "built": 1200,
+      "yearDisplay": "1200",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 41.498889,
+      "lng": -5.754444,
+      "condition": "Cultural property in Zamora, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zamora_Cathedral",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Zamora Cathedral",
+      "location": "Castile and León, Central Spain",
+      "summary": "Cathedral of Zamora — Cultural property in Zamora, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-royal-alc-zar-of-segovia",
+      "name": "Royal Alcázar of Segovia",
+      "built": 1200,
+      "yearDisplay": "1200",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 40.9525,
+      "lng": -4.1325,
+      "location": "Castile and León, Central Spain",
+      "condition": "Castle and museum of the Old City of Segovia (Spain), UNESCO World Heritage Site",
+      "summary": "Royal Alcázar of Segovia — Castle and museum of the Old City of Segovia (Spain), UNESCO World Heritage Site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alcázar_of_Segovia",
+      "notability": 100
+    },
+    {
+      "id": "castile-and-leon-le-n-cathedral",
+      "name": "León Cathedral",
+      "built": 1205,
+      "yearDisplay": "1205",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 42.599444,
+      "lng": -5.566667,
+      "location": "Castile and León, Central Spain",
+      "condition": "Cathedral in Leon, Castile and León, Spain",
+      "summary": "León Cathedral — Cathedral in Leon, Castile and León, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/León_Cathedral",
+      "notability": 76
+    },
+    {
+      "id": "castile-and-leon-burgos-cathedral",
+      "name": "Burgos Cathedral",
+      "built": 1221,
+      "yearDisplay": "1221",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 42.340806,
+      "lng": -3.704472,
+      "location": "Castile and León, Central Spain",
+      "condition": "Cathedral and World Heritage Site in Castile, Castile and León, Spain",
+      "summary": "Burgos Cathedral — Cathedral and World Heritage Site in Castile, Castile and León, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Burgos_Cathedral",
+      "notability": 113
+    },
+    {
+      "id": "castile-and-leon-convento-de-sant-esteban",
+      "name": "Convento de Sant Esteban",
+      "built": 1256,
+      "yearDisplay": "1256",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "medieval",
+      "lat": 40.960821,
+      "lng": -5.662551,
+      "condition": "Dominican monastery in Salamanca, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Convento_de_San_Esteban,_Salamanca",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Convento de San Esteban, Salamanca",
+      "location": "Castile and León, Central Spain",
+      "summary": "Convento de Sant Esteban — Dominican monastery in Salamanca, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-palencia-cathedral",
+      "name": "Palencia Cathedral",
+      "built": 1401,
+      "yearDisplay": "1401",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.011111,
+      "lng": -4.536944,
+      "condition": "Cultural property in Palencia, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palencia_Cathedral",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Palencia Cathedral — Cultural property in Palencia, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-miraflores-charterhouse",
+      "name": "Miraflores Charterhouse",
+      "built": 1441,
+      "yearDisplay": "1441",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "medieval",
+      "lat": 42.338056,
+      "lng": -3.656667,
+      "condition": "Carthusian monastery in Burgos, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Miraflores_Charterhouse",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Miraflores Charterhouse — Carthusian monastery in Burgos, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-castle-of-coca",
+      "name": "Castle of Coca",
+      "built": 1453,
+      "yearDisplay": "1453",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 41.215278,
+      "lng": -4.525556,
+      "condition": "Castle in Castile and Leon, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castillo_de_Coca",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Castillo de Coca",
+      "location": "Castile and León, Central Spain",
+      "summary": "Castle of Coca — Castle in Castile and Leon, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-astorga-cathedral",
+      "name": "Astorga Cathedral",
+      "built": 1471,
+      "yearDisplay": "1471",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 42.457778,
+      "lng": -6.056944,
+      "condition": "Cultural property in Astorga, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Astorga_Cathedral",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Astorga Cathedral — Cultural property in Astorga, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-salamanca-new-cathedral",
+      "name": "Salamanca New Cathedral",
+      "built": 1513,
+      "yearDisplay": "1513",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 40.96069,
+      "lng": -5.666,
+      "condition": "Cathedral of Salamanca, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Cathedral_of_Salamanca",
+      "notability": 63,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "New Cathedral of Salamanca",
+      "location": "Castile and León, Central Spain",
+      "summary": "Salamanca New Cathedral — Cathedral of Salamanca, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-segovia-cathedral",
+      "name": "Segovia Cathedral",
+      "built": 1525,
+      "yearDisplay": "1525",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 40.950181,
+      "lng": -4.125623,
+      "condition": "Cathedral in Segovia, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Segovia_Cathedral",
+      "notability": 69,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Segovia Cathedral — Cathedral in Segovia, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-cathedral-of-valladolid",
+      "name": "Cathedral of Valladolid",
+      "built": 1595,
+      "yearDisplay": "1595",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 41.652678,
+      "lng": -4.723415,
+      "condition": "Cultural property in Valladolid, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Valladolid_Cathedral",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Valladolid Cathedral",
+      "location": "Castile and León, Central Spain",
+      "summary": "Cathedral of Valladolid — Cultural property in Valladolid, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-royal-palace-of-la-granja-de-san-ildefonso",
+      "name": "Royal Palace of La Granja de San Ildefonso",
+      "built": 1721,
+      "yearDisplay": "1721",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 40.8975,
+      "lng": -4.004583,
+      "condition": "Former royal summer palace near Madrid, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palace_of_La_Granja_de_San_Ildefonso",
+      "notability": 66,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Royal Palace of La Granja de San Ildefonso — Former royal summer palace near Madrid, Spain."
+    },
+    {
+      "id": "castile-and-leon-royal-palace-of-riofr-o",
+      "name": "Royal Palace of Riofrío",
+      "built": 1751,
+      "yearDisplay": "1751",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 40.873611,
+      "lng": -4.150833,
+      "condition": "Historic site in Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palace_of_Riofrío",
+      "notability": 42,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Royal Palace of Riofrío — Historic site in Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-national-museum-of-sculpture",
+      "name": "National Museum of Sculpture",
+      "built": 1842,
+      "yearDisplay": "1842",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.6569,
+      "lng": -4.72361,
+      "condition": "Museum in Valladolid, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Museum_of_Sculpture,_Valladolid",
+      "notability": 45,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "National Museum of Sculpture, Valladolid",
+      "location": "Castile and León, Central Spain",
+      "summary": "National Museum of Sculpture — Museum in Valladolid, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-amaya",
+      "name": "Amaya",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 42.64225,
+      "lng": -4.1629,
+      "condition": "Human settlement in Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amaya_(Burgos)",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Amaya — Human settlement in Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-archaeological-site-of-atapuerca",
+      "name": "Archaeological site of Atapuerca",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 42.350092,
+      "lng": -3.519466,
+      "location": "Castile and León, Central Spain",
+      "condition": "UNESCO World Heritage Site · Archaeological and paleontological site in Castile and León, Spain",
+      "summary": "Archaeological site of Atapuerca — UNESCO World Heritage Site · Archaeological and paleontological site in Castile and León, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Archaeological_site_of_Atapuerca",
+      "notability": 86
+    },
+    {
+      "id": "castile-and-leon-bulls-of-guisando",
+      "name": "Bulls of Guisando",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.360694,
+      "lng": -4.441611,
+      "condition": "Set of celtiberian sculptures located on the hill of Guisando in Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bulls_of_Guisando",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Bulls of Guisando — Set of celtiberian sculptures located on the hill of Guisando in Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-canal-de-castilla",
+      "name": "Canal de Castilla",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 42.071907,
+      "lng": -4.588434,
+      "condition": "Canal in the north of Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canal_de_Castilla",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Canal de Castilla — Canal in the north of Spain."
+    },
+    {
+      "id": "castile-and-leon-casa-de-las-conchas",
+      "name": "Casa de las Conchas",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.962931,
+      "lng": -5.665814,
+      "condition": "Gothic and plateresque house in Salamanca, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Casa_de_las_Conchas",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Casa de las Conchas — Gothic and plateresque house in Salamanca, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-castle-of-gormaz",
+      "name": "Castle of Gormaz",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 41.4937,
+      "lng": -3.008,
+      "condition": "Castle in Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Gormaz",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Castle of Gormaz — Castle in Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-clunia",
+      "name": "Clunia",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.780556,
+      "lng": -3.370556,
+      "condition": "Ancient Roman settlement in Hispania, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Clunia",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Clunia — Ancient Roman settlement in Hispania, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-las-m-dulas",
+      "name": "Las Médulas",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 42.458699,
+      "lng": -6.759002,
+      "location": "Castile and León, Central Spain",
+      "condition": "UNESCO World Heritage Site · Cultural property in Borrenes y Carucedo, Castile and León, Spain",
+      "summary": "Las Médulas — UNESCO World Heritage Site · Cultural property in Borrenes y Carucedo, Castile and León, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Las_Médulas",
+      "notability": 99
+    },
+    {
+      "id": "castile-and-leon-pe-afiel-castle",
+      "name": "Peñafiel Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 41.596667,
+      "lng": -4.114306,
+      "condition": "Castle in Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Peñafiel_Castle",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Peñafiel Castle — Castle in Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-plaza-mayor",
+      "name": "Plaza Mayor",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 40.965,
+      "lng": -5.6641,
+      "condition": "Square in Salamanca, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Plaza_Mayor,_Salamanca",
+      "notability": 50,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Plaza Mayor, Salamanca",
+      "location": "Castile and León, Central Spain",
+      "summary": "Plaza Mayor — Square in Salamanca, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-san-pedro-de-la-nave",
+      "name": "San Pedro de la Nave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 41.583214,
+      "lng": -5.964128,
+      "condition": "Church building in Zamora Province, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Pedro_de_la_Nave",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "San Pedro de la Nave — Church building in Zamora Province, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-serra-dos-ancares",
+      "name": "Serra dos Ancares",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 42.843056,
+      "lng": -6.831667,
+      "condition": "Mountain in Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Serra_dos_Ancares",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Serra dos Ancares — Mountain in Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-siega-verde",
+      "name": "Siega Verde",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.6975,
+      "lng": -6.6611,
+      "condition": "Cultural property in Villar de Argañán, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Siega_Verde",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Siega Verde — Cultural property in Villar de Argañán, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-v-a-de-la-plata",
+      "name": "Vía de la Plata",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.088085,
+      "lng": -5.703584,
+      "condition": "Ancient commercial and pilgrimage path in Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vía_de_la_Plata",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Vía de la Plata — Ancient commercial and pilgrimage path in Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-walls-of-vila",
+      "name": "Walls of Ávila",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 40.657472,
+      "lng": -4.707294,
+      "condition": "Historic wall surrounding the city of Ávila, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Walls_of_Ávila",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Walls of Ávila — Historic wall surrounding the city of Ávila, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-palacio-episcopal-de-astorga",
+      "name": "Palacio Episcopal de Astorga",
+      "built": 1889,
+      "yearDisplay": "1889",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 42.4578,
+      "lng": -6.056,
+      "condition": "Episcopal palace in Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Episcopal_Palace,_Astorga",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Episcopal Palace, Astorga",
+      "location": "Castile and León, Central Spain",
+      "summary": "Palacio Episcopal de Astorga — Episcopal palace in Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-casa-de-los-botines",
+      "name": "Casa de los Botines",
+      "built": 1892,
+      "yearDisplay": "1892",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 42.598444,
+      "lng": -5.570722,
+      "condition": "Cultural property in León, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Casa_Botines",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Casa Botines",
+      "location": "Castile and León, Central Spain",
+      "summary": "Casa de los Botines — Cultural property in León, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-pico-almanzor",
+      "name": "Pico Almanzor",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.246667,
+      "lng": -5.297778,
+      "condition": "Mountain in Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pico_Almanzor",
+      "notability": 56,
+      "themes": [
+        "nature"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Pico Almanzor — Mountain in Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-sanabria-lake",
+      "name": "Sanabria Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.1225,
+      "lng": -6.719167,
+      "condition": "Lake in Zamora Province, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanabria_Lake",
+      "notability": 57,
+      "themes": [
+        "nature"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Sanabria Lake — Lake in Zamora Province, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-torre-cerredo",
+      "name": "Torre Cerredo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.198056,
+      "lng": -4.851111,
+      "condition": "Mountain in Picos de Europa National Park, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Torre_Cerredo",
+      "notability": 47,
+      "themes": [
+        "nature"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Torre Cerredo — Mountain in Picos de Europa National Park, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-estadio-el-helm-ntico",
+      "name": "Estadio El Helmántico",
+      "built": 1970,
+      "yearDisplay": "1970",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 40.995278,
+      "lng": -5.665,
+      "condition": "Football stadium in Villares de la Reina, Salamanca, Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Helmántico_Stadium",
+      "notability": 47,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Helmántico Stadium",
+      "location": "Castile and León, Central Spain",
+      "summary": "Estadio El Helmántico — Football stadium in Villares de la Reina, Salamanca, Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-estadio-nuevo-jos-zorrilla",
+      "name": "Estadio Nuevo José Zorrilla",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 41.644444,
+      "lng": -4.761111,
+      "condition": "Football stadium in Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/José_Zorrilla_Stadium",
+      "notability": 63,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "José Zorrilla Stadium",
+      "location": "Castile and León, Central Spain",
+      "summary": "Estadio Nuevo José Zorrilla — Football stadium in Castile and León, Spain."
+    },
+    {
+      "id": "castile-and-leon-nuevo-estadio-los-pajaritos",
+      "name": "Nuevo Estadio Los Pajaritos",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 41.754444,
+      "lng": -2.467778,
+      "condition": "Football stadium in Castile and León, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nuevo_Estadio_Los_Pajaritos",
+      "notability": 44,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Castile and León, Central Spain",
+      "summary": "Nuevo Estadio Los Pajaritos — Football stadium in Castile and León, Spain."
+    }
+  ]
+}

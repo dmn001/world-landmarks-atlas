@@ -1,0 +1,265 @@
+{
+  "slug": "arkhangelsk",
+  "name": "Arkhangelsk",
+  "nation": "Northwest Russia",
+  "tagline": "Northwest Russia · 12 Notable Landmarks",
+  "bbox": [
+    35.8574,
+    60.646,
+    69.0339,
+    81.8587
+  ],
+  "camera": {
+    "center": [
+      43.1624,
+      63.5891
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "arkhangelsk-kimzha",
+      "name": "Kimzha",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 65.570484,
+      "lng": 44.607141,
+      "condition": "Village in Mezensky District, Arkhangelsk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kimzha_(rural_locality)",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Arkhangelsk, Northwest Russia",
+      "summary": "Kimzha — Village in Mezensky District, Arkhangelsk Oblast, Russia."
+    },
+    {
+      "id": "arkhangelsk-cape-fligely",
+      "name": "Cape Fligely",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 81.843056,
+      "lng": 59.239444,
+      "condition": "Cape in Arkhangelsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Fligely",
+      "notability": 64,
+      "themes": [
+        "nature"
+      ],
+      "location": "Arkhangelsk, Northwest Russia",
+      "summary": "Cape Fligely — Cape in Arkhangelsk, Russia."
+    },
+    {
+      "id": "arkhangelsk-cape-flissingsky",
+      "name": "Cape Flissingsky",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 76.70291,
+      "lng": 69.08909,
+      "condition": "Cape in Arkhangelsk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Flissingsky",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Arkhangelsk, Northwest Russia",
+      "summary": "Cape Flissingsky — Cape in Arkhangelsk Oblast, Russia."
+    },
+    {
+      "id": "arkhangelsk-cape-zhelaniya",
+      "name": "Cape Zhelaniya",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 76.951667,
+      "lng": 68.545,
+      "condition": "Headland in the Russian Federation, Arkhangelsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Zhelaniya",
+      "notability": 47,
+      "themes": [
+        "nature"
+      ],
+      "location": "Arkhangelsk, Northwest Russia",
+      "summary": "Cape Zhelaniya — Headland in the Russian Federation, Arkhangelsk, Russia."
+    },
+    {
+      "id": "arkhangelsk-lacha",
+      "name": "Lacha",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 61.333333,
+      "lng": 38.8,
+      "condition": "Lake in Arkhangelsk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Lacha",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Lacha",
+      "location": "Arkhangelsk, Northwest Russia",
+      "summary": "Lacha — Lake in Arkhangelsk Oblast, Russia."
+    },
+    {
+      "id": "arkhangelsk-mount-kruzenshtern",
+      "name": "Mount Kruzenshtern",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 75.175771,
+      "lng": 57.825951,
+      "condition": "Mountain in Arkhangelsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Kruzenshtern",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Arkhangelsk, Northwest Russia",
+      "summary": "Mount Kruzenshtern — Mountain in Arkhangelsk, Russia."
+    },
+    {
+      "id": "arkhangelsk-severny-island-ice-cap",
+      "name": "Severny Island ice cap",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 75.5,
+      "lng": 60.0,
+      "condition": "Glacier in Arkhangelsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Severny_Island_ice_cap",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Arkhangelsk, Northwest Russia",
+      "summary": "Severny Island ice cap — Glacier in Arkhangelsk, Russia."
+    },
+    {
+      "id": "arkhangelsk-sukhoy-nos",
+      "name": "Sukhoy Nos",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 73.7,
+      "lng": 54.0,
+      "condition": "Cape on Severny, Novaya Zemlya, Arkhangelsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sukhoy_Nos",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Arkhangelsk, Northwest Russia",
+      "summary": "Sukhoy Nos — Cape on Severny, Novaya Zemlya, Arkhangelsk, Russia."
+    },
+    {
+      "id": "arkhangelsk-malye-korely",
+      "name": "Malye Korely",
+      "built": 1964,
+      "yearDisplay": "1964",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 64.454167,
+      "lng": 40.945833,
+      "condition": "Open-air museum close to Arkhangelsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Malye_Korely",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Arkhangelsk, Northwest Russia",
+      "summary": "Malye Korely — Open-air museum close to Arkhangelsk, Russia."
+    },
+    {
+      "id": "arkhangelsk-kenozero-national-park",
+      "name": "Kenozero National Park",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 62.05,
+      "lng": 38.1,
+      "condition": "National park of Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kenozero_National_Park",
+      "notability": 52,
+      "themes": [
+        "nature"
+      ],
+      "location": "Arkhangelsk, Northwest Russia",
+      "summary": "Kenozero National Park — National park of Russia."
+    },
+    {
+      "id": "arkhangelsk-russian-arctic-national-park",
+      "name": "Russian Arctic National Park",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 75.7,
+      "lng": 60.9,
+      "condition": "National park of Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Russian_Arctic_National_Park",
+      "notability": 59,
+      "themes": [
+        "nature"
+      ],
+      "location": "Arkhangelsk, Northwest Russia",
+      "summary": "Russian Arctic National Park — National park of Russia."
+    },
+    {
+      "id": "arkhangelsk-onezhskoye-pomorye-national-park",
+      "name": "Onezhskoye Pomorye National Park",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 64.783333,
+      "lng": 37.3,
+      "condition": "National park of Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Onezhskoye_Pomorye_National_Park",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Arkhangelsk, Northwest Russia",
+      "summary": "Onezhskoye Pomorye National Park — National park of Russia."
+    }
+  ]
+}

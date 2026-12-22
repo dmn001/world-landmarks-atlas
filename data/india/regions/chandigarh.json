@@ -1,0 +1,197 @@
+{
+  "slug": "chandigarh",
+  "name": "Chandigarh",
+  "nation": "North India",
+  "tagline": "North India · 9 Notable Landmarks",
+  "bbox": [
+    76.6937,
+    30.6723,
+    76.8273,
+    30.799
+  ],
+  "camera": {
+    "center": [
+      76.7605,
+      30.7356
+    ],
+    "zoom": 10.6,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "chandigarh-chandi-mandir",
+      "name": "Chandi Mandir",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 30.735278,
+      "lng": 76.791111,
+      "condition": "Hindu temple in Chandigarh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chandi_Mandir",
+      "notability": 35,
+      "themes": [],
+      "location": "Chandigarh, North India",
+      "summary": "Chandi Mandir — Hindu temple in Chandigarh, India."
+    },
+    {
+      "id": "chandigarh-elante-mall",
+      "name": "Elante Mall",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 30.706,
+      "lng": 76.801,
+      "condition": "Building in Chandigarh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nexus_Elante_Mall",
+      "notability": 33,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Nexus Elante Mall",
+      "location": "Chandigarh, North India",
+      "summary": "Elante Mall — Building in Chandigarh, India."
+    },
+    {
+      "id": "chandigarh-palace-of-assembly",
+      "name": "Palace of Assembly",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 30.761111,
+      "lng": 76.803056,
+      "condition": "Building in Chandigarh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Assembly",
+      "notability": 39,
+      "themes": [],
+      "location": "Chandigarh, North India",
+      "summary": "Palace of Assembly — Building in Chandigarh, India."
+    },
+    {
+      "id": "chandigarh-government-museum-and-art-gallery-chandigarh",
+      "name": "Government Museum and Art Gallery, Chandigarh",
+      "built": 1947,
+      "yearDisplay": "1947",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 30.748875,
+      "lng": 76.787425,
+      "condition": "Art museum, architecture museum, natural history museum in Chandigarh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Government_Museum_and_Art_Gallery,_Chandigarh",
+      "notability": 39,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Chandigarh, North India",
+      "summary": "Government Museum and Art Gallery, Chandigarh — Art museum, architecture museum, natural history museum in Chandigarh, India."
+    },
+    {
+      "id": "chandigarh-punjab-and-haryana-high-court",
+      "name": "Punjab and Haryana High Court",
+      "built": 1947,
+      "yearDisplay": "1947",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 30.7573,
+      "lng": 76.8066,
+      "condition": "High Court for the states of Punjab and Haryana in India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Punjab_and_Haryana_High_Court",
+      "notability": 53,
+      "themes": [],
+      "location": "Chandigarh, North India",
+      "summary": "Punjab and Haryana High Court — High Court for the states of Punjab and Haryana in India."
+    },
+    {
+      "id": "chandigarh-sukhna-lake",
+      "name": "Sukhna Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 30.740288,
+      "lng": 76.818942,
+      "condition": "Reservoir in Chandigarh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sukhna_Lake",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Chandigarh, North India",
+      "summary": "Sukhna Lake — Reservoir in Chandigarh, India."
+    },
+    {
+      "id": "chandigarh-chandigarh-capitol-complex",
+      "name": "Chandigarh Capitol Complex",
+      "built": 1953,
+      "yearDisplay": "1953",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 30.759167,
+      "lng": 76.804722,
+      "condition": "UNESCO World Heritage Site in Chandigarh capital region, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chandigarh_Capitol_Complex",
+      "notability": 59,
+      "themes": [
+        "historic"
+      ],
+      "location": "Chandigarh, North India",
+      "summary": "Chandigarh Capitol Complex — UNESCO World Heritage Site in Chandigarh capital region, India."
+    },
+    {
+      "id": "chandigarh-secretariat-building",
+      "name": "Secretariat Building",
+      "built": 1953,
+      "yearDisplay": "1953",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "modern",
+      "lat": 30.761111,
+      "lng": 76.800556,
+      "condition": "UNESCO World Heritage Site · Building in Chandigarh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Secretariat_Building,_Chandigarh",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Secretariat Building, Chandigarh",
+      "location": "Chandigarh, North India",
+      "summary": "Secretariat Building — UNESCO World Heritage Site · Building in Chandigarh, India."
+    },
+    {
+      "id": "chandigarh-open-hand-monument",
+      "name": "Open Hand Monument",
+      "built": 1964,
+      "yearDisplay": "1964",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 30.759,
+      "lng": 76.8074,
+      "condition": "Monument in Chandigarh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Open_Hand_Monument",
+      "notability": 49,
+      "themes": [],
+      "location": "Chandigarh, North India",
+      "summary": "Open Hand Monument — Monument in Chandigarh, India."
+    }
+  ]
+}

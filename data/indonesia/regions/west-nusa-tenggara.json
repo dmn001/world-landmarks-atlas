@@ -1,0 +1,182 @@
+{
+  "slug": "west-nusa-tenggara",
+  "name": "West Nusa Tenggara",
+  "nation": "Bali and Nusa Tenggara",
+  "tagline": "Bali and Nusa Tenggara · 8 Notable Landmarks",
+  "bbox": [
+    115.8286,
+    -9.1073,
+    119.2036,
+    -8.0833
+  ],
+  "camera": {
+    "center": [
+      117.966,
+      -8.5953
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "west-nusa-tenggara-batu-hijau-mine",
+      "name": "Batu Hijau mine",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -8.966667,
+      "lng": 116.866667,
+      "condition": "Mine in West Nusa Tenggara, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Batu_Hijau_mine",
+      "notability": 32,
+      "themes": [],
+      "location": "West Nusa Tenggara, Bali and Nusa Tenggara",
+      "summary": "Batu Hijau mine — Mine in West Nusa Tenggara, Indonesia."
+    },
+    {
+      "id": "west-nusa-tenggara-lake-segara-anak",
+      "name": "Lake Segara Anak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.4042,
+      "lng": 116.4004,
+      "condition": "Crater lake in West Nusa Tenggara, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Segara_Anak",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "West Nusa Tenggara, Bali and Nusa Tenggara",
+      "summary": "Lake Segara Anak — Crater lake in West Nusa Tenggara, Indonesia."
+    },
+    {
+      "id": "west-nusa-tenggara-rinjani",
+      "name": "Mount Rinjani",
+      "aliases": "Rinjani",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -8.416667,
+      "lng": 116.466667,
+      "location": "West Nusa Tenggara, Bali and Nusa Tenggara",
+      "condition": "Active volcano in Lombok, West Nusa Tenggara, Indonesia",
+      "summary": "Mount Rinjani — Active volcano in Lombok, West Nusa Tenggara, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Rinjani",
+      "notability": 82
+    },
+    {
+      "id": "west-nusa-tenggara-mount-tambora",
+      "name": "Mount Tambora",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -8.245278,
+      "lng": 117.992778,
+      "location": "West Nusa Tenggara, Bali and Nusa Tenggara",
+      "condition": "Stratovolcano on the island of Sumbawa in West Nusa Tenggara, Indonesia",
+      "summary": "Mount Tambora — Stratovolcano on the island of Sumbawa in West Nusa Tenggara, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Tambora",
+      "notability": 114
+    },
+    {
+      "id": "west-nusa-tenggara-pantai-senggigi",
+      "name": "Pantai Senggigi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.499722,
+      "lng": 116.0475,
+      "condition": "Place in Lesser Sunda Islands, West Nusa Tenggara, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Senggigi",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "West Nusa Tenggara, Bali and Nusa Tenggara",
+      "summary": "Pantai Senggigi — Place in Lesser Sunda Islands, West Nusa Tenggara, Indonesia."
+    },
+    {
+      "id": "west-nusa-tenggara-sangeang-api",
+      "name": "Sangeang Api",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.18,
+      "lng": 119.05,
+      "condition": "Volcano in Sangeang Island, West Nusa Tenggara, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sangeang_Api",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "West Nusa Tenggara, Bali and Nusa Tenggara",
+      "summary": "Sangeang Api — Volcano in Sangeang Island, West Nusa Tenggara, Indonesia."
+    },
+    {
+      "id": "west-nusa-tenggara-mount-rinjani-national-park",
+      "name": "Mount Rinjani National Park",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -8.408056,
+      "lng": 116.416111,
+      "condition": "National park in West Nusa Tenggara, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Rinjani_National_Park",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "West Nusa Tenggara, Bali and Nusa Tenggara",
+      "summary": "Mount Rinjani National Park — National park in West Nusa Tenggara, Indonesia."
+    },
+    {
+      "id": "west-nusa-tenggara-mandalika-international-street-circuit",
+      "name": "Mandalika International Street Circuit",
+      "built": 2019,
+      "yearDisplay": "2019",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -8.895423,
+      "lng": 116.304182,
+      "location": "West Nusa Tenggara, Bali and Nusa Tenggara",
+      "condition": "Motor racing circuit in West Nusa Tenggara, Indonesia",
+      "summary": "Mandalika International Street Circuit — Motor racing circuit in West Nusa Tenggara, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mandalika_International_Street_Circuit",
+      "notability": 51
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "slug": "perm-krai",
+  "name": "Perm Krai",
+  "nation": "Volga",
+  "tagline": "Volga · 11 Notable Landmarks",
+  "bbox": [
+    51.7742,
+    56.0996,
+    59.4724,
+    61.6822
+  ],
+  "camera": {
+    "center": [
+      55.6233,
+      58.8909
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "perm-krai-zvezda",
+      "name": "Zvezda",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 57.990694,
+      "lng": 56.244636,
+      "condition": "Football stadium in Perm, Perm Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zvezda_Stadium",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Zvezda Stadium",
+      "location": "Perm Krai, Volga",
+      "summary": "Zvezda — Football stadium in Perm, Perm Krai, Russia."
+    },
+    {
+      "id": "perm-krai-perm-opera-and-ballet-theatre",
+      "name": "Perm Opera and Ballet Theatre",
+      "built": 1870,
+      "yearDisplay": "1870",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 58.015975,
+      "lng": 56.246052,
+      "condition": "Perm Opera and Ballet Theatre in Perm Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Perm_Opera_and_Ballet_Theatre",
+      "notability": 40,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Perm Krai, Volga",
+      "summary": "Perm Opera and Ballet Theatre — Perm Opera and Ballet Theatre in Perm Krai, Russia."
+    },
+    {
+      "id": "perm-krai-perm-ii",
+      "name": "Perm II",
+      "built": 1890,
+      "yearDisplay": "1890",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 58.004722,
+      "lng": 56.182222,
+      "condition": "Main train station in Perm, Perm Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Perm_II_railway_station",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Perm II railway station",
+      "location": "Perm Krai, Volga",
+      "summary": "Perm II — Main train station in Perm, Perm Krai, Russia."
+    },
+    {
+      "id": "perm-krai-perm-mosque",
+      "name": "Perm Mosque",
+      "built": 1902,
+      "yearDisplay": "1902",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 58.014088,
+      "lng": 56.227608,
+      "condition": "Mosque in Perm Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Perm_Mosque",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Perm Krai, Volga",
+      "summary": "Perm Mosque — Mosque in Perm Krai, Russia."
+    },
+    {
+      "id": "perm-krai-pechora-ilych-nature-reserve",
+      "name": "Pechora-Ilych Nature Reserve",
+      "built": 1930,
+      "yearDisplay": "1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 61.48,
+      "lng": 56.79,
+      "condition": "Russian natural reserve in Perm Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pechora-Ilych_Nature_Reserve",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Perm Krai, Volga",
+      "summary": "Pechora-Ilych Nature Reserve — Russian natural reserve in Perm Krai, Russia."
+    },
+    {
+      "id": "perm-krai-kungur-ice-cave",
+      "name": "Kungur Ice Cave",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 57.440278,
+      "lng": 57.007222,
+      "condition": "Cave in Perm Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kungur_Ice_Cave",
+      "notability": 47,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Perm Krai, Volga",
+      "summary": "Kungur Ice Cave — Cave in Perm Krai, Russia."
+    },
+    {
+      "id": "perm-krai-orda-cave",
+      "name": "Orda Cave",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 57.182,
+      "lng": 56.888056,
+      "condition": "Cave in Perm Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Orda_Cave",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Perm Krai, Volga",
+      "summary": "Orda Cave — Cave in Perm Krai, Russia."
+    },
+    {
+      "id": "perm-krai-kama-reservoir",
+      "name": "Kama Reservoir",
+      "built": 1954,
+      "yearDisplay": "1954",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 58.133333,
+      "lng": 56.35,
+      "condition": "Reservoir in Perm Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kama_Reservoir",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Perm Krai, Volga",
+      "summary": "Kama Reservoir — Reservoir in Perm Krai, Russia."
+    },
+    {
+      "id": "perm-krai-votkinsk-reservoir",
+      "name": "Votkinsk Reservoir",
+      "built": 1962,
+      "yearDisplay": "1962",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 57.166667,
+      "lng": 55.0,
+      "condition": "Reservoir in Perm Krai and Udmurtia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Votkinsk_Reservoir",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Perm Krai, Volga",
+      "summary": "Votkinsk Reservoir — Reservoir in Perm Krai and Udmurtia, Russia."
+    },
+    {
+      "id": "perm-krai-khokhlovka",
+      "name": "Khokhlovka",
+      "built": 1969,
+      "yearDisplay": "1969",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 58.258291,
+      "lng": 56.261861,
+      "condition": "Open-air museum in Perm Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khokhlovka",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Perm Krai, Volga",
+      "summary": "Khokhlovka — Open-air museum in Perm Krai, Russia."
+    },
+    {
+      "id": "perm-krai-perm-36",
+      "name": "Perm-36",
+      "built": 1994,
+      "yearDisplay": "1994",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 58.2633,
+      "lng": 57.43033,
+      "condition": "Former forced labor colony in Kuchino, Perm Krai, Russian SFSR, Soviet Union, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Perm-36",
+      "notability": 47,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Perm Krai, Volga",
+      "summary": "Perm-36 — Former forced labor colony in Kuchino, Perm Krai, Russian SFSR, Soviet Union, Russia."
+    }
+  ]
+}

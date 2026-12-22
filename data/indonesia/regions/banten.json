@@ -1,0 +1,180 @@
+{
+  "slug": "banten",
+  "name": "Banten",
+  "nation": "Java",
+  "tagline": "Java · 8 Notable Landmarks",
+  "bbox": [
+    105.1177,
+    -7.0027,
+    106.7662,
+    -5.881
+  ],
+  "camera": {
+    "center": [
+      105.9915,
+      -6.4419
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "banten-great-mosque-of-banten",
+      "name": "Great Mosque of Banten",
+      "built": 1566,
+      "yearDisplay": "1566",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": -6.03621,
+      "lng": 106.15483,
+      "condition": "Mosque in Banten, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Mosque_of_Banten",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Banten, Java",
+      "summary": "Great Mosque of Banten — Mosque in Banten, Indonesia."
+    },
+    {
+      "id": "banten-sunda-strait-bridge",
+      "name": "Sunda Strait Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": -5.95583,
+      "lng": 105.855,
+      "condition": "Abandoned proposed road and rail bridge between Sumatra ans Java in Banten, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sunda_Strait_Bridge",
+      "notability": 37,
+      "themes": [],
+      "location": "Banten, Java",
+      "summary": "Sunda Strait Bridge — Abandoned proposed road and rail bridge between Sumatra ans Java in Banten, Indonesia."
+    },
+    {
+      "id": "banten-mountain-karang",
+      "name": "Mountain Karang",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -6.269167,
+      "lng": 106.05,
+      "condition": "Mountain in West Java, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gunung_Karang",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Gunung Karang",
+      "location": "Banten, Java",
+      "summary": "Mountain Karang — Mountain in West Java, Indonesia."
+    },
+    {
+      "id": "banten-situ-gintung",
+      "name": "Situ Gintung",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -6.3053,
+      "lng": 106.7622,
+      "condition": "Lake in Banten, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Situ_Gintung",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Banten, Java",
+      "summary": "Situ Gintung — Lake in Banten, Indonesia."
+    },
+    {
+      "id": "banten-ujung-kulon-national-park",
+      "name": "Ujung Kulon National Park",
+      "built": 1980,
+      "yearDisplay": "1980",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -6.75,
+      "lng": 105.333333,
+      "location": "Banten, Java",
+      "condition": "UNESCO World Heritage Site · National park in Java, Banten, Indonesia",
+      "summary": "Ujung Kulon National Park — UNESCO World Heritage Site · National park in Java, Banten, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ujung_Kulon_National_Park",
+      "notability": 112
+    },
+    {
+      "id": "banten-mount-halimun-salak-national-park",
+      "name": "Mount Halimun Salak National Park",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -6.8,
+      "lng": 106.483333,
+      "condition": "National park in Java, Banten, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Halimun_Salak_National_Park",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Banten, Java",
+      "summary": "Mount Halimun Salak National Park — National park in Java, Banten, Indonesia."
+    },
+    {
+      "id": "banten-indonesia-convention-exhibition",
+      "name": "Indonesia Convention Exhibition",
+      "built": 2015,
+      "yearDisplay": "2015",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -6.300258,
+      "lng": 106.636604,
+      "condition": "Convention and exhibition center in Banten, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Indonesia_Convention_Exhibition",
+      "notability": 34,
+      "themes": [],
+      "location": "Banten, Java",
+      "summary": "Indonesia Convention Exhibition — Convention and exhibition center in Banten, Indonesia."
+    },
+    {
+      "id": "banten-indomilk-arena",
+      "name": "Indomilk Arena",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -6.258583,
+      "lng": 106.60425,
+      "condition": "Multi-purpose stadium in Tangerang Regency, Banten, Indonesia, home of Persita Tangerang",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Indomilk_Arena",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Banten, Java",
+      "summary": "Indomilk Arena — Multi-purpose stadium in Tangerang Regency, Banten, Indonesia, home of Persita Tangerang."
+    }
+  ]
+}

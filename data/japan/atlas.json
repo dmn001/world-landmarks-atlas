@@ -1,0 +1,50 @@
+{
+  "title": "Japan",
+  "unit": "region",
+  "unitPlural": "Regions",
+  "allSlug": "all-japan",
+  "allName": "All Japan",
+  "allCamera": {
+    "center": [
+      136.44,
+      37.4963
+    ],
+    "zoom": 5.5,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "groups": [
+    "Northern Japan",
+    "Central Japan",
+    "Southern Japan"
+  ],
+  "groupCameras": {
+    "Northern Japan": {
+      "center": [
+        142.4903,
+        41.1563
+      ],
+      "zoom": 5.5,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Central Japan": {
+      "center": [
+        144.1212,
+        31.3786
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Southern Japan": {
+      "center": [
+        128.8447,
+        30.2998
+      ],
+      "zoom": 4.8,
+      "pitch": 40,
+      "bearing": 0
+    }
+  }
+}

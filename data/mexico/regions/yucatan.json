@@ -1,0 +1,389 @@
+{
+  "slug": "yucatan",
+  "name": "Yucatán",
+  "nation": "Southern Mexico",
+  "tagline": "Southern Mexico · 18 Notable Landmarks",
+  "bbox": [
+    -90.4421,
+    19.651,
+    -87.5251,
+    21.616
+  ],
+  "camera": {
+    "center": [
+      -88.9836,
+      20.6335
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "yucatan-chichen-itza",
+      "name": "Chichen Itza",
+      "built": 455,
+      "yearDisplay": "455",
+      "ruinedYear": 1178,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 20.683056,
+      "lng": -88.568611,
+      "location": "Yucatán, Southern Mexico",
+      "condition": "UNESCO World Heritage Site · Pre-Columbian Maya city in Yucatán, Mexico",
+      "summary": "Chichen Itza — UNESCO World Heritage Site · Pre-Columbian Maya city in Yucatán, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chichen_Itza",
+      "notability": 182
+    },
+    {
+      "id": "yucatan-m-rida-cathedral",
+      "name": "Mérida Cathedral",
+      "built": 1562,
+      "yearDisplay": "1562",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 20.967122,
+      "lng": -89.622589,
+      "condition": "Cathedral in Mérida, Yucatán, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_Mérida,_Yucatán",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Cathedral of Mérida, Yucatán",
+      "location": "Yucatán, Southern Mexico",
+      "summary": "Mérida Cathedral — Cathedral in Mérida, Yucatán, Mexico."
+    },
+    {
+      "id": "yucatan-ake",
+      "name": "Ake",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 20.947222,
+      "lng": -89.300278,
+      "condition": "Maya archaeological site in Yucatán, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ake",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Yucatán, Southern Mexico",
+      "summary": "Ake — Maya archaeological site in Yucatán, Mexico."
+    },
+    {
+      "id": "yucatan-chunchucmil",
+      "name": "Chunchucmil",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 20.638561,
+      "lng": -90.190219,
+      "condition": "Archaeological site in Yucatán, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chunchucmil",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Yucatán, Southern Mexico",
+      "summary": "Chunchucmil — Archaeological site in Yucatán, Mexico."
+    },
+    {
+      "id": "yucatan-dzibilchaltun",
+      "name": "Dzibilchaltun",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 21.091,
+      "lng": -89.5903,
+      "location": "Yucatán, Southern Mexico",
+      "condition": "Maya archaeological site in Yucatán",
+      "summary": "Dzibilchaltun — Maya archaeological site in Yucatán.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dzibilchaltun",
+      "notability": 50
+    },
+    {
+      "id": "yucatan-ek-balam",
+      "name": "Ek' Balam",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 20.891086,
+      "lng": -88.136264,
+      "condition": "Archaeological site in Yucatán, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ekʼ_Balam",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Ekʼ Balam",
+      "location": "Yucatán, Southern Mexico",
+      "summary": "Ek' Balam — Archaeological site in Yucatán, Mexico."
+    },
+    {
+      "id": "yucatan-el-caracol-chichen-itza",
+      "name": "El Caracol, Chichen Itza",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 20.6792,
+      "lng": -88.5707,
+      "condition": "Maya observatory in Chichen Itza, Yucatán, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Caracol,_Chichen_Itza",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Yucatán, Southern Mexico",
+      "summary": "El Caracol, Chichen Itza — Maya observatory in Chichen Itza, Yucatán, Mexico."
+    },
+    {
+      "id": "yucatan-ik-kil",
+      "name": "Ik Kil",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 20.661,
+      "lng": -88.5505,
+      "condition": "Cenote in Yucatan, Yucatán, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ik_Kil",
+      "notability": 42,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Yucatán, Southern Mexico",
+      "summary": "Ik Kil — Cenote in Yucatan, Yucatán, Mexico."
+    },
+    {
+      "id": "yucatan-kabah",
+      "name": "Kabah",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 20.248425,
+      "lng": -89.647297,
+      "location": "Yucatán, Southern Mexico",
+      "condition": "Archaeological site in Yucatan, Yucatán, Mexico",
+      "summary": "Kabah — Archaeological site in Yucatan, Yucatán, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kabah_(Maya_site)",
+      "notability": 50
+    },
+    {
+      "id": "yucatan-labna",
+      "name": "Labna",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 20.1725,
+      "lng": -89.579,
+      "condition": "Maya archeological site in the Puuc region, Yucatán in Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Labna",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Yucatán, Southern Mexico",
+      "summary": "Labna — Maya archeological site in the Puuc region, Yucatán in Mexico."
+    },
+    {
+      "id": "yucatan-mayapan",
+      "name": "Mayapan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 20.629444,
+      "lng": -89.460556,
+      "location": "Yucatán, Southern Mexico",
+      "condition": "Pre-Columbian Maya site in Yucatán, Mexico",
+      "summary": "Mayapan — Pre-Columbian Maya site in Yucatán, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mayapan",
+      "notability": 64
+    },
+    {
+      "id": "yucatan-oxkintok",
+      "name": "Oxkintok",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 20.560342,
+      "lng": -89.95385,
+      "condition": "Classical Maya archaeological site in Yucatán, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oxkintok",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Yucatán, Southern Mexico",
+      "summary": "Oxkintok — Classical Maya archaeological site in Yucatán, Mexico."
+    },
+    {
+      "id": "yucatan-pyramid-of-the-magician",
+      "name": "Pyramid of the Magician",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 20.36082,
+      "lng": -89.76964,
+      "condition": "Mayan pyramid in Yucatán, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyramid_of_the_Magician",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Yucatán, Southern Mexico",
+      "summary": "Pyramid of the Magician — Mayan pyramid in Yucatán, Mexico."
+    },
+    {
+      "id": "yucatan-sayil",
+      "name": "Sayil",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 20.177758,
+      "lng": -89.652178,
+      "condition": "Pre-Columbian Maya site in Yucatan, Yucatán, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sayil",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Yucatán, Southern Mexico",
+      "summary": "Sayil — Pre-Columbian Maya site in Yucatan, Yucatán, Mexico."
+    },
+    {
+      "id": "yucatan-temple-of-kukulcan",
+      "name": "Temple of Kukulcan",
+      "aliases": "El Castillo, Chichen Itza",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 20.682889,
+      "lng": -88.568611,
+      "location": "Yucatán, Southern Mexico",
+      "condition": "UNESCO World Heritage Site · Pyramid in Chichén Itzá, Yucatán",
+      "summary": "Temple of Kukulcan — UNESCO World Heritage Site · Pyramid in Chichén Itzá, Yucatán.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Castillo,_Chichen_Itza",
+      "notability": 106
+    },
+    {
+      "id": "yucatan-uxmal",
+      "name": "Uxmal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 20.359444,
+      "lng": -89.771389,
+      "location": "Yucatán, Southern Mexico",
+      "condition": "Pre-Columbian Maya city in Yucatán, Mexico",
+      "summary": "Uxmal — Pre-Columbian Maya city in Yucatán, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Uxmal",
+      "notability": 104
+    },
+    {
+      "id": "yucatan-chicxulub-crater",
+      "name": "Chicxulub crater",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 21.4,
+      "lng": -89.516667,
+      "location": "Yucatán, Southern Mexico",
+      "condition": "Prehistoric impact crater buried underneath the Yucatán Peninsula in Mexico",
+      "summary": "Chicxulub crater — Prehistoric impact crater buried underneath the Yucatán Peninsula in Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chicxulub_crater",
+      "notability": 107
+    },
+    {
+      "id": "yucatan-loltun-cave",
+      "name": "Loltun Cave",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 20.2528,
+      "lng": -89.4564,
+      "condition": "Cave in Yucatán, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Loltun_Cave",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Yucatán, Southern Mexico",
+      "summary": "Loltun Cave — Cave in Yucatán, Mexico."
+    }
+  ]
+}

@@ -1,0 +1,1043 @@
+{
+  "slug": "sardinia",
+  "name": "Sardinia",
+  "nation": "Italian Islands",
+  "tagline": "Italian Islands · 50 Notable Landmarks",
+  "bbox": [
+    8.1338,
+    38.8643,
+    9.8267,
+    41.2626
+  ],
+  "camera": {
+    "center": [
+      8.9803,
+      40.0635
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "sardinia-giants-of-mont-e-prama",
+      "name": "Giants of Mont'e Prama",
+      "built": -1000,
+      "yearDisplay": "1000 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 39.965778,
+      "lng": 8.448278,
+      "condition": "Archaeological site in the Italian municipality of Cabras (OR) where Nuragic age sculptures were found in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Giants_of_Mont'e_Prama",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Giants of Mont'e Prama — Archaeological site in the Italian municipality of Cabras (OR) where Nuragic age sculptures were found in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-cathedral-of-sassari",
+      "name": "Cathedral of Sassari",
+      "built": 1101,
+      "yearDisplay": "1101",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.7267,
+      "lng": 8.5581,
+      "condition": "Cathedral in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sassari_Cathedral",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Sassari Cathedral",
+      "location": "Sardinia, Italian Islands",
+      "summary": "Cathedral of Sassari — Cathedral in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-basilica-di-saccargia",
+      "name": "basilica di Saccargia",
+      "built": 1101,
+      "yearDisplay": "1101",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.67125,
+      "lng": 8.689111,
+      "condition": "Church building in Codrongianos, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_di_Saccargia",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "basilica di Saccargia — Church building in Codrongianos, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-torre-di-san-pancrazio",
+      "name": "Torre di San Pancrazio",
+      "built": 1305,
+      "yearDisplay": "1305",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "medieval",
+      "lat": 39.221363,
+      "lng": 9.116712,
+      "condition": "Tower in Cagliari, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Torre_di_San_Pancrazio",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Torre di San Pancrazio — Tower in Cagliari, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-torre-dell-elefante",
+      "name": "torre dell'Elefante",
+      "built": 1307,
+      "yearDisplay": "1307",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "medieval",
+      "lat": 39.217963,
+      "lng": 9.114942,
+      "condition": "Tower in Cagliari, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Torre_dell'Elefante",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "torre dell'Elefante — Tower in Cagliari, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-shrine-of-our-lady-of-bonaria",
+      "name": "Shrine of Our Lady of Bonaria",
+      "built": 1324,
+      "yearDisplay": "1324",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 39.20848,
+      "lng": 9.12522,
+      "condition": "Church building in Cagliari, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shrine_of_Our_Lady_of_Bonaria",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Shrine of Our Lady of Bonaria — Church building in Cagliari, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-alghero-cathedral",
+      "name": "Alghero Cathedral",
+      "built": 1530,
+      "yearDisplay": "1530",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 40.5592,
+      "lng": 8.312781,
+      "condition": "Church building in Alghero, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alghero_Cathedral",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Alghero Cathedral — Church building in Alghero, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-castelsardo-cathedral",
+      "name": "Castelsardo Cathedral",
+      "built": 1622,
+      "yearDisplay": "1622",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 40.916944,
+      "lng": 8.7125,
+      "condition": "Building in Castelsardo, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castelsardo_Cathedral",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Castelsardo Cathedral — Building in Castelsardo, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-ales-cathedral",
+      "name": "Ales Cathedral",
+      "built": 1634,
+      "yearDisplay": "1634",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 39.768611,
+      "lng": 8.816111,
+      "condition": "Church building in Ales, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ales_Cathedral_(Sardinia)",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Ales Cathedral — Church building in Ales, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-national-archaeological-museum-of-cagliari",
+      "name": "National Archaeological Museum of Cagliari",
+      "built": 1800,
+      "yearDisplay": "1800",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 39.222216,
+      "lng": 9.116718,
+      "condition": "National Archaeological Museum of Cagliari in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Archaeological_Museum,_Cagliari",
+      "notability": 34,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "National Archaeological Museum, Cagliari",
+      "location": "Sardinia, Italian Islands",
+      "summary": "National Archaeological Museum of Cagliari — National Archaeological Museum of Cagliari in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-basilica-of-san-saturnino",
+      "name": "Basilica of San Saturnino",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 39.213889,
+      "lng": 9.123333,
+      "condition": "Minor basilica in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_San_Saturnino",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Basilica of San Saturnino — Minor basilica in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-castle-of-san-michele",
+      "name": "Castle of San Michele",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 39.244764,
+      "lng": 9.109723,
+      "condition": "Castle in Cagliari, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_San_Michele",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Castle of San Michele — Castle in Cagliari, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-castle-of-serravalle",
+      "name": "Castle of Serravalle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 40.297535,
+      "lng": 8.504791,
+      "condition": "Building in Bosa, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Serravalle",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Castle of Serravalle — Building in Bosa, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-funtana-coberta",
+      "name": "Funtana Coberta",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.581094,
+      "lng": 9.35195,
+      "condition": "Water well in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Funtana_Coberta",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Funtana Coberta — Water well in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-giants-grave-of-coddu-vecchiu",
+      "name": "Giants' grave of Coddu Vecchiu",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 41.050139,
+      "lng": 9.355833,
+      "condition": "Archeological site in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Giants'_grave_of_Coddu_Vecchiu",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Giants' grave of Coddu Vecchiu — Archeological site in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-monte-sirai",
+      "name": "Monte Sirai",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.180119,
+      "lng": 8.486123,
+      "condition": "Archeological site in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_Sirai",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Monte Sirai — Archeological site in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-monte-d-accoddi",
+      "name": "Monte d'Accoddi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.790697,
+      "lng": 8.448927,
+      "condition": "Archaeological site in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_d'Accoddi",
+      "notability": 53,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Monte d'Accoddi — Archaeological site in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-necropolis-of-anghelu-ruju",
+      "name": "Necropolis of Anghelu Ruju",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.6325,
+      "lng": 8.326667,
+      "condition": "Building in Alghero, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Necropolis_of_Anghelu_Ruju",
+      "notability": 38,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Necropolis of Anghelu Ruju — Building in Alghero, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-necropolis-of-pranu-muttedu",
+      "name": "Necropolis of Pranu Muttedu",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.567636,
+      "lng": 9.267997,
+      "condition": "Archaeological site in Goni, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Necropolis_of_Pranu_Muttedu",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Necropolis of Pranu Muttedu — Archaeological site in Goni, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-nora",
+      "name": "Nora",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 38.985737,
+      "lng": 9.016026,
+      "condition": "Ancient city in today's Pula, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nora,_Italy",
+      "notability": 49,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Nora, Italy",
+      "location": "Sardinia, Italian Islands",
+      "summary": "Nora — Ancient city in today's Pula, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-nuraghe-losa",
+      "name": "Nuraghe Losa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 40.116255,
+      "lng": 8.7929,
+      "condition": "Nuragic archeological site in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nuraghe_Losa",
+      "notability": 35,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Nuraghe Losa — Nuragic archeological site in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-porto-flavia",
+      "name": "Porto Flavia",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 39.33618,
+      "lng": 8.40793,
+      "condition": "Museum in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Porto_Flavia",
+      "notability": 53,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Porto Flavia — Museum in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-roman-amphitheatre-of-cagliari",
+      "name": "Roman Amphitheatre of Cagliari",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.224,
+      "lng": 9.113222,
+      "condition": "Archaeological site of Cagliari, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Amphitheatre_of_Cagliari",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Roman Amphitheatre of Cagliari — Archaeological site of Cagliari, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-san-pietro-di-sorres",
+      "name": "San Pietro di Sorres",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.520288,
+      "lng": 8.748705,
+      "condition": "Church building in Borutta, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Pietro_di_Sorres",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "San Pietro di Sorres — Church building in Borutta, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-santa-giusta-cathedral",
+      "name": "Santa Giusta Cathedral",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 39.881667,
+      "lng": 8.607222,
+      "condition": "Cathedral in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Giusta_Cathedral",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Santa Giusta Cathedral — Cathedral in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-santu-antine",
+      "name": "Santu Antine",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.486543,
+      "lng": 8.769874,
+      "condition": "Nuraghe in Torralba, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nuraghe_Santu_Antine",
+      "notability": 43,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Nuraghe Santu Antine",
+      "location": "Sardinia, Italian Islands",
+      "summary": "Santu Antine — Nuraghe in Torralba, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-stadio-is-arenas",
+      "name": "Stadio Is Arenas",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 39.230833,
+      "lng": 9.181944,
+      "condition": "Stadium in Quartu Sant'Elena, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Is_Arenas",
+      "notability": 33,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Stadio Is Arenas — Stadium in Quartu Sant'Elena, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-su-nuraxi",
+      "name": "Su Nuraxi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 39.702857,
+      "lng": 8.999884,
+      "location": "Sardinia, Italian Islands",
+      "condition": "UNESCO World Heritage Site · Nuraghe in Barumini, Sardinia, Italy",
+      "summary": "Su Nuraxi — UNESCO World Heritage Site · Nuraghe in Barumini, Sardinia, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Su_Nuraxi_(Barumini)",
+      "notability": 91
+    },
+    {
+      "id": "sardinia-s-ena-e-thomes",
+      "name": "S’Ena ’e Thomes",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.37902,
+      "lng": 9.51533,
+      "condition": "Archaeological site in Dorgali, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Giants'_grave_of_S'Ena'e_Thomes",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Giants' grave of S'Ena'e Thomes",
+      "location": "Sardinia, Italian Islands",
+      "summary": "S’Ena ’e Thomes — Archaeological site in Dorgali, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-temple-of-antas",
+      "name": "Temple of Antas",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.394051,
+      "lng": 8.500237,
+      "condition": "Ancient Carthaginian-Roman temple in the commune of Fluminimaggiore, southern Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Antas",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Temple of Antas — Ancient Carthaginian-Roman temple in the commune of Fluminimaggiore, southern Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-tharros",
+      "name": "Tharros",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.873438,
+      "lng": 8.441019,
+      "condition": "Ancient city on the west coast of Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tharros",
+      "notability": 53,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Tharros — Ancient city on the west coast of Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-tiscali",
+      "name": "Tiscali",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.241618,
+      "lng": 9.491576,
+      "condition": "Archaeological site in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tiscali_(village)",
+      "notability": 39,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Tiscali — Archaeological site in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-domus-de-janas",
+      "name": "domus de janas",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.085,
+      "lng": 8.951,
+      "location": "Sardinia, Italian Islands",
+      "condition": "UNESCO World Heritage Site · Type of chamber tomb found in Sardinia, Italy",
+      "summary": "domus de janas — UNESCO World Heritage Site · Type of chamber tomb found in Sardinia, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Domus_de_Janas",
+      "notability": 81
+    },
+    {
+      "id": "sardinia-necropolis-of-sant-andrea-priu",
+      "name": "necropolis of Sant'Andrea Priu",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.421372,
+      "lng": 8.846917,
+      "condition": "Building in Bonorva, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Necropolis_of_Sant'Andrea_Priu",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "necropolis of Sant'Andrea Priu — Building in Bonorva, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-nuraghe-arrubiu",
+      "name": "nuraghe Arrubiu",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 39.662187,
+      "lng": 9.29762,
+      "condition": "Nuraghe in Orroli, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nuraghe_Arrubiu",
+      "notability": 39,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "nuraghe Arrubiu — Nuraghe in Orroli, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-nuraghe-genna-maria",
+      "name": "nuraghe Genna Maria",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.635439,
+      "lng": 8.853264,
+      "condition": "Nuraghe in Villanovaforru, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nuraghe_Genna_Maria",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "nuraghe Genna Maria — Nuraghe in Villanovaforru, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-nuraghe-palmavera",
+      "name": "nuraghe Palmavera",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.594953,
+      "lng": 8.242691,
+      "condition": "Archaeological site in Alghero, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nuraghe_Palmavera",
+      "notability": 35,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "nuraghe Palmavera — Archaeological site in Alghero, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-cagliari-cathedral",
+      "name": "Cagliari Cathedral",
+      "built": 1933,
+      "yearDisplay": "1933",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 39.21875,
+      "lng": 9.116972,
+      "condition": "Cathedral in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cagliari_Cathedral",
+      "notability": 37,
+      "themes": [],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Cagliari Cathedral — Cathedral in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-lake-omodeo",
+      "name": "Lake Omodeo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.1352,
+      "lng": 8.9129,
+      "condition": "Reservoir in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Omodeo",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Lake Omodeo — Reservoir in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-monte-arci",
+      "name": "Monte Arci",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.777778,
+      "lng": 8.745,
+      "condition": "Mountain in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_Arci",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Monte Arci — Mountain in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-montiferru",
+      "name": "Montiferru",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.2167,
+      "lng": 8.58333,
+      "condition": "Historical region of Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Montiferru",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Montiferru — Historical region of Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-mount-limbara",
+      "name": "Mount Limbara",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.849722,
+      "lng": 9.175278,
+      "condition": "Mountain in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Limbara",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Mount Limbara — Mountain in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-neptune-s-grotto",
+      "name": "Neptune's Grotto",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.564849,
+      "lng": 8.16014,
+      "condition": "Cave near Alghero, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Neptune's_Grotto",
+      "notability": 50,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Neptune's Grotto — Cave near Alghero, Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-punta-la-marmora",
+      "name": "Punta La Marmora",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.988056,
+      "lng": 9.324167,
+      "condition": "Mountain in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Punta_La_Marmora",
+      "notability": 50,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Punta La Marmora — Mountain in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-cala-goloritz",
+      "name": "cala Goloritzé",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.10793,
+      "lng": 9.68978,
+      "condition": "Beach in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cala_Goloritzé",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "cala Goloritzé — Beach in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-garibaldi-museum-in-caprera",
+      "name": "Garibaldi Museum in Caprera",
+      "built": 1978,
+      "yearDisplay": "1978",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 41.216135,
+      "lng": 9.46187,
+      "condition": "Italian museum in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Compendio_Garibaldino",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Compendio Garibaldino",
+      "location": "Sardinia, Italian Islands",
+      "summary": "Garibaldi Museum in Caprera — Italian museum in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-arcipelago-di-la-maddalena-national-park",
+      "name": "Arcipelago di La Maddalena National Park",
+      "built": 1994,
+      "yearDisplay": "1994",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 41.245805,
+      "lng": 9.41185,
+      "condition": "National park in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arcipelago_di_La_Maddalena_National_Park",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Arcipelago di La Maddalena National Park — National park in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-asinara-national-park",
+      "name": "Asinara National Park",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 41.058,
+      "lng": 8.276,
+      "condition": "National park in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Asinara_National_Park",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Asinara National Park — National park in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-gennargentu-national-park",
+      "name": "Gennargentu National Park",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.989722,
+      "lng": 9.324722,
+      "condition": "National park in Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gulf_of_Orosei_and_Gennargentu_National_Park",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Gulf of Orosei and Gennargentu National Park",
+      "location": "Sardinia, Italian Islands",
+      "summary": "Gennargentu National Park — National park in Sardinia, Italy."
+    },
+    {
+      "id": "sardinia-unipol-domus",
+      "name": "Unipol Domus",
+      "built": 2017,
+      "yearDisplay": "2017",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 39.199694,
+      "lng": 9.137417,
+      "condition": "Stadium in Cagliari, Sardinia, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Unipol_Domus",
+      "notability": 59,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Sardinia, Italian Islands",
+      "summary": "Unipol Domus — Stadium in Cagliari, Sardinia, Italy."
+    }
+  ]
+}

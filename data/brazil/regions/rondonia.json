@@ -1,0 +1,82 @@
+{
+  "slug": "rondonia",
+  "name": "Rondônia",
+  "nation": "North Brazil",
+  "tagline": "North Brazil · 3 Notable Landmarks",
+  "bbox": [
+    -66.8305,
+    -13.6628,
+    -59.8223,
+    -8.0005
+  ],
+  "camera": {
+    "center": [
+      -63.3264,
+      -10.8316
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "rondonia-fort-prince-of-beira",
+      "name": "Fort Prince of Beira",
+      "built": 1783,
+      "yearDisplay": "1783",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": -12.427222,
+      "lng": -64.423056,
+      "condition": "Fort in Rondônia, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Forte_Príncipe_da_Beira",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Forte Príncipe da Beira",
+      "location": "Rondônia, North Brazil",
+      "summary": "Fort Prince of Beira — Fort in Rondônia, Brazil."
+    },
+    {
+      "id": "rondonia-santo-ant-nio-hydroelectric-power-plant",
+      "name": "Santo Antônio Hydroelectric Power Plant",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": -8.801667,
+      "lng": -63.950833,
+      "condition": "Dam and hydroelectric power plant on the Madeira River, Porto Velho, Rondônia, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santo_Antônio_Dam",
+      "notability": 34,
+      "themes": [],
+      "aliases": "Santo Antônio Dam",
+      "location": "Rondônia, North Brazil",
+      "summary": "Santo Antônio Hydroelectric Power Plant — Dam and hydroelectric power plant on the Madeira River, Porto Velho, Rondônia, Brazil."
+    },
+    {
+      "id": "rondonia-jirau-hydroelectric-power-plant",
+      "name": "Jirau Hydroelectric Power Plant",
+      "built": 2016,
+      "yearDisplay": "2016",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": -9.266135,
+      "lng": -64.64846,
+      "condition": "Hydroelectric power plant in Rondônia, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jirau_Dam",
+      "notability": 35,
+      "themes": [],
+      "aliases": "Jirau Dam",
+      "location": "Rondônia, North Brazil",
+      "summary": "Jirau Hydroelectric Power Plant — Hydroelectric power plant in Rondônia, Brazil."
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "slug": "primorsky-krai",
+  "name": "Primorsky Krai",
+  "nation": "Russian Far East",
+  "tagline": "Russian Far East · 21 Notable Landmarks",
+  "bbox": [
+    130.3797,
+    42.2951,
+    139.0264,
+    48.445
+  ],
+  "camera": {
+    "center": [
+      134.7031,
+      45.37
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "primorsky-krai-chertovy-vorota-cave",
+      "name": "Chertovy Vorota Cave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 44.483333,
+      "lng": 135.383333,
+      "condition": "Cave and archaeological site in Primorsky Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chertovy_Vorota_Cave",
+      "notability": 41,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "location": "Primorsky Krai, Russian Far East",
+      "summary": "Chertovy Vorota Cave — Cave and archaeological site in Primorsky Krai, Russia."
+    },
+    {
+      "id": "primorsky-krai-korea-russia-friendship-bridge",
+      "name": "Korea–Russia Friendship Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 42.415278,
+      "lng": 130.641111,
+      "condition": "Railway bridge between Russia and North Korea",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Korea–Russia_Friendship_Bridge",
+      "notability": 50,
+      "themes": [],
+      "location": "Primorsky Krai, Russian Far East",
+      "summary": "Korea–Russia Friendship Bridge — Railway bridge between Russia and North Korea."
+    },
+    {
+      "id": "primorsky-krai-vladimir-k-arseniev-museum-of-far-east-history",
+      "name": "Vladimir K. Arseniev Museum of Far East History",
+      "built": 1884,
+      "yearDisplay": "1884",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.116365,
+      "lng": 131.882126,
+      "condition": "Museum in Vladivostok, Primorsky Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vladimir_K._Arseniev_Museum_of_Far_East_History",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Primorsky Krai, Russian Far East",
+      "summary": "Vladimir K. Arseniev Museum of Far East History — Museum in Vladivostok, Primorsky Krai, Russia."
+    },
+    {
+      "id": "primorsky-krai-vladivostok-fortress",
+      "name": "Vladivostok Fortress",
+      "built": 1889,
+      "yearDisplay": "1889",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.1224,
+      "lng": 131.8766,
+      "condition": "Vladivostok Fortress Museum in Primorsky Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vladivostok_Fortress",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Primorsky Krai, Russian Far East",
+      "summary": "Vladivostok Fortress — Vladivostok Fortress Museum in Primorsky Krai, Russia."
+    },
+    {
+      "id": "primorsky-krai-kedrovaya-pad-nature-reserve",
+      "name": "Kedrovaya Pad Nature Reserve",
+      "built": 1916,
+      "yearDisplay": "1916",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 43.05,
+      "lng": 131.3,
+      "condition": "Protected area in Primorsky Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kedrovaya_Pad_Nature_Reserve",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Primorsky Krai, Russian Far East",
+      "summary": "Kedrovaya Pad Nature Reserve — Protected area in Primorsky Krai, Russia."
+    },
+    {
+      "id": "primorsky-krai-most-holy-mother-of-god-catholic-church-vladivostok",
+      "name": "Most Holy Mother of God Catholic Church (Vladivostok)",
+      "built": 1921,
+      "yearDisplay": "1921",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 43.116389,
+      "lng": 131.911389,
+      "condition": "Roman Catholic church in Primorsky Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mother_of_God_Church,_Vladivostok",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Mother of God Church, Vladivostok",
+      "location": "Primorsky Krai, Russian Far East",
+      "summary": "Most Holy Mother of God Catholic Church (Vladivostok) — Roman Catholic church in Primorsky Krai, Russia."
+    },
+    {
+      "id": "primorsky-krai-ussurisky-nature-reserve",
+      "name": "Ussurisky Nature Reserve",
+      "built": 1934,
+      "yearDisplay": "1934",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "industrial",
+      "lat": 43.680272,
+      "lng": 132.545533,
+      "condition": "Russian nature reserve in Primorsky Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ussurisky_Nature_Reserve",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Primorsky Krai, Russian Far East",
+      "summary": "Ussurisky Nature Reserve — Russian nature reserve in Primorsky Krai, Russia."
+    },
+    {
+      "id": "primorsky-krai-soviet-submarine-s-56",
+      "name": "Soviet submarine S-56",
+      "built": 1942,
+      "yearDisplay": "1942",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 43.11342,
+      "lng": 131.891221,
+      "condition": "1939 S-class submarine in Primorsky Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Soviet_submarine_S-56",
+      "notability": 40,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Primorsky Krai, Russian Far East",
+      "summary": "Soviet submarine S-56 — 1939 S-class submarine in Primorsky Krai, Russia."
+    },
+    {
+      "id": "primorsky-krai-khanka",
+      "name": "Lake Khanka",
+      "aliases": "Khanka",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 45.016667,
+      "lng": 132.416667,
+      "location": "Primorsky Krai, Russian Far East",
+      "condition": "Freshwater lake located on the border between Primorsky Krai, Russia and Heilongjiang province, Northeast China",
+      "summary": "Lake Khanka — Freshwater lake located on the border between Primorsky Krai, Russia and Heilongjiang province, Northeast China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Khanka",
+      "notability": 92
+    },
+    {
+      "id": "primorsky-krai-lake-khasan",
+      "name": "Lake Khasan",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 42.450833,
+      "lng": 130.6075,
+      "condition": "Lake in Primorsky Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Khasan",
+      "notability": 52,
+      "themes": [
+        "nature"
+      ],
+      "location": "Primorsky Krai, Russian Far East",
+      "summary": "Lake Khasan — Lake in Primorsky Krai, Russia."
+    },
+    {
+      "id": "primorsky-krai-mount-kholodilnik",
+      "name": "Mount Kholodilnik",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.145278,
+      "lng": 131.94,
+      "condition": "Mountain in Primorsky Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Kholodilnik",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Primorsky Krai, Russian Far East",
+      "summary": "Mount Kholodilnik — Mountain in Primorsky Krai, Russia."
+    },
+    {
+      "id": "primorsky-krai-dynamo-stadium-q2526213",
+      "name": "Dynamo Stadium",
+      "built": 1957,
+      "yearDisplay": "1957",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.1192,
+      "lng": 131.8788,
+      "condition": "Multi-purpose stadium in Vladivostok, Primorsky Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dynamo_Stadium_(Vladivostok)",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Primorsky Krai, Russian Far East",
+      "summary": "Dynamo Stadium — Multi-purpose stadium in Vladivostok, Primorsky Krai, Russia."
+    },
+    {
+      "id": "primorsky-krai-khanka-nature-reserve",
+      "name": "Khanka Nature Reserve",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 44.57,
+      "lng": 132.2,
+      "condition": "Biosphere reserve in Primorsky Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khanka_Nature_Reserve",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Primorsky Krai, Russian Far East",
+      "summary": "Khanka Nature Reserve — Biosphere reserve in Primorsky Krai, Russia."
+    },
+    {
+      "id": "primorsky-krai-udegeyskaya-legenda-national-park",
+      "name": "Udegeyskaya Legenda National Park",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.816667,
+      "lng": 135.416667,
+      "condition": "National park in Primorsky Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Udegeyskaya_Legenda_National_Park",
+      "notability": 37,
+      "themes": [
+        "nature"
+      ],
+      "location": "Primorsky Krai, Russian Far East",
+      "summary": "Udegeyskaya Legenda National Park — National park in Primorsky Krai, Russia."
+    },
+    {
+      "id": "primorsky-krai-zov-tigra-national-park",
+      "name": "Zov Tigra National Park",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.583333,
+      "lng": 134.266667,
+      "condition": "National Park in Primorsky Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zov_Tigra_National_Park",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Primorsky Krai, Russian Far East",
+      "summary": "Zov Tigra National Park — National Park in Primorsky Krai, Russia."
+    },
+    {
+      "id": "primorsky-krai-land-of-the-leopard-national-park",
+      "name": "Land of the Leopard National Park",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.183333,
+      "lng": 131.483333,
+      "condition": "Park in the Russian Far East, Primorsky Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Land_of_the_Leopard_National_Park",
+      "notability": 46,
+      "themes": [
+        "nature"
+      ],
+      "location": "Primorsky Krai, Russian Far East",
+      "summary": "Land of the Leopard National Park — Park in the Russian Far East, Primorsky Krai, Russia."
+    },
+    {
+      "id": "primorsky-krai-russky-bridge",
+      "name": "Russky Bridge",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 43.063611,
+      "lng": 131.908056,
+      "location": "Primorsky Krai, Russian Far East",
+      "condition": "Cable-stayed bridge, Primorsky Krai, Russia",
+      "summary": "Russky Bridge — Cable-stayed bridge, Primorsky Krai, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Russky_Bridge",
+      "notability": 72
+    },
+    {
+      "id": "primorsky-krai-zolotoy-bridge",
+      "name": "Zolotoy Bridge",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 43.108611,
+      "lng": 131.896111,
+      "condition": "Cable-stayed bridge in Primorsky Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zolotoy_Bridge",
+      "notability": 40,
+      "themes": [],
+      "location": "Primorsky Krai, Russian Far East",
+      "summary": "Zolotoy Bridge — Cable-stayed bridge in Primorsky Krai, Russia."
+    },
+    {
+      "id": "primorsky-krai-fetisov-arena",
+      "name": "Fetisov Arena",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 43.236918,
+      "lng": 132.041011,
+      "condition": "Indoor arena in Vladivostok, Primorsky Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fetisov_Arena",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Primorsky Krai, Russian Far East",
+      "summary": "Fetisov Arena — Indoor arena in Vladivostok, Primorsky Krai, Russia."
+    },
+    {
+      "id": "primorsky-krai-bikin-national-park",
+      "name": "Bikin National Park",
+      "built": 2015,
+      "yearDisplay": "2015",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 46.633333,
+      "lng": 136.583333,
+      "condition": "Russian national park in Primorsky Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bikin_National_Park",
+      "notability": 52,
+      "themes": [
+        "nature"
+      ],
+      "location": "Primorsky Krai, Russian Far East",
+      "summary": "Bikin National Park — Russian national park in Primorsky Krai, Russia."
+    },
+    {
+      "id": "primorsky-krai-yakov-novichenko-bridge",
+      "name": "Yakov Novichenko Bridge",
+      "built": 2026,
+      "yearDisplay": "2026",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 42.412022,
+      "lng": 130.645833,
+      "condition": "Bridge in Khasan, Tumangang, Primorsky Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yakov_Novichenko_Bridge",
+      "notability": 42,
+      "themes": [],
+      "location": "Primorsky Krai, Russian Far East",
+      "summary": "Yakov Novichenko Bridge — Bridge in Khasan, Tumangang, Primorsky Krai, Russia."
+    }
+  ]
+}

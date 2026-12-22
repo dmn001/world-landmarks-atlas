@@ -1,0 +1,298 @@
+{
+  "slug": "khabarovsk-krai",
+  "name": "Khabarovsk Krai",
+  "nation": "Russian Far East",
+  "tagline": "Russian Far East · 14 Notable Landmarks",
+  "bbox": [
+    130.3917,
+    46.6259,
+    147.1588,
+    62.5744
+  ],
+  "camera": {
+    "center": [
+      138.7752,
+      54.6001
+    ],
+    "zoom": 4.8,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "khabarovsk-krai-khabarovsk-bridge",
+      "name": "Khabarovsk Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 48.536278,
+      "lng": 135.000972,
+      "condition": "Bridge across the Amur River in Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khabarovsk_Bridge",
+      "notability": 39,
+      "themes": [],
+      "location": "Khabarovsk Krai, Russian Far East",
+      "summary": "Khabarovsk Bridge — Bridge across the Amur River in Russia."
+    },
+    {
+      "id": "khabarovsk-krai-platinum-arena",
+      "name": "Platinum Arena",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 48.484292,
+      "lng": 135.086253,
+      "condition": "Sports arena in Khabarovsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Platinum_Arena",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Khabarovsk Krai, Russian Far East",
+      "summary": "Platinum Arena — Sports arena in Khabarovsk, Russia."
+    },
+    {
+      "id": "khabarovsk-krai-sakhalin-tunnel",
+      "name": "Sakhalin Tunnel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 52.213,
+      "lng": 141.5945,
+      "condition": "Planned, under construction, but unfinished railway tunnel in Khabarovsk Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sakhalin_Tunnel",
+      "notability": 47,
+      "themes": [],
+      "location": "Khabarovsk Krai, Russian Far East",
+      "summary": "Sakhalin Tunnel — Planned, under construction, but unfinished railway tunnel in Khabarovsk Krai, Russia."
+    },
+    {
+      "id": "khabarovsk-krai-anik-mountain",
+      "name": "Anik Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 47.25,
+      "lng": 137.016667,
+      "condition": "Mountain in Khabarovsk Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anik_Mountain",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Khabarovsk Krai, Russian Far East",
+      "summary": "Anik Mountain — Mountain in Khabarovsk Krai, Russia."
+    },
+    {
+      "id": "khabarovsk-krai-bolon",
+      "name": "Bolon",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.861447,
+      "lng": 136.465303,
+      "condition": "Large freshwater lake in Khabarovsk Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Bolon",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Bolon",
+      "location": "Khabarovsk Krai, Russian Far East",
+      "summary": "Bolon — Large freshwater lake in Khabarovsk Krai, Russia."
+    },
+    {
+      "id": "khabarovsk-krai-lake-kizi",
+      "name": "Lake Kizi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.616667,
+      "lng": 140.483333,
+      "condition": "Lake in Khabarovsk Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Kizi",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Khabarovsk Krai, Russian Far East",
+      "summary": "Lake Kizi — Lake in Khabarovsk Krai, Russia."
+    },
+    {
+      "id": "khabarovsk-krai-tordoki-yani",
+      "name": "Tordoki Yani",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 48.897222,
+      "lng": 138.052778,
+      "condition": "Mountain in Khabarovsk Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tordoki_Yani",
+      "notability": 30,
+      "themes": [
+        "nature"
+      ],
+      "location": "Khabarovsk Krai, Russian Far East",
+      "summary": "Tordoki Yani — Mountain in Khabarovsk Krai, Russia."
+    },
+    {
+      "id": "khabarovsk-krai-udyl",
+      "name": "Udyl",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 52.144722,
+      "lng": 139.889444,
+      "condition": "Lake in Khabarovsk Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Udyl",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Udyl",
+      "location": "Khabarovsk Krai, Russian Far East",
+      "summary": "Udyl — Lake in Khabarovsk Krai, Russia."
+    },
+    {
+      "id": "khabarovsk-krai-lenin-stadium",
+      "name": "Lenin Stadium",
+      "built": 1951,
+      "yearDisplay": "1951",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 48.478889,
+      "lng": 135.046389,
+      "condition": "Sports venue in Khabarovsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lenin_Stadium_(Khabarovsk)",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Khabarovsk Krai, Russian Far East",
+      "summary": "Lenin Stadium — Sports venue in Khabarovsk, Russia."
+    },
+    {
+      "id": "khabarovsk-krai-bolshekhekhtsirsky-nature-reserve",
+      "name": "Bolshekhekhtsirsky Nature Reserve",
+      "built": 1963,
+      "yearDisplay": "1963",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 48.204944,
+      "lng": 134.858911,
+      "condition": "Russian nature reserve in Khabarovsk Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bolshekhekhtsirsky_Nature_Reserve",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Khabarovsk Krai, Russian Far East",
+      "summary": "Bolshekhekhtsirsky Nature Reserve — Russian nature reserve in Khabarovsk Krai, Russia."
+    },
+    {
+      "id": "khabarovsk-krai-transfiguration-cathedral-q2942893",
+      "name": "Transfiguration Cathedral",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 48.466111,
+      "lng": 135.066944,
+      "condition": "Church in Khabarovsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Transfiguration_Cathedral,_Khabarovsk",
+      "notability": 36,
+      "themes": [],
+      "aliases": "Transfiguration Cathedral, Khabarovsk",
+      "location": "Khabarovsk Krai, Russian Far East",
+      "summary": "Transfiguration Cathedral — Church in Khabarovsk, Russia."
+    },
+    {
+      "id": "khabarovsk-krai-anyuysky-national-park",
+      "name": "Anyuysky National Park",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 49.440556,
+      "lng": 136.556944,
+      "condition": "National park in Khabarovsk Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anyuysky_National_Park",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Khabarovsk Krai, Russian Far East",
+      "summary": "Anyuysky National Park — National park in Khabarovsk Krai, Russia."
+    },
+    {
+      "id": "khabarovsk-krai-shantar-islands-national-park",
+      "name": "Shantar Islands National Park",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 55.0,
+      "lng": 137.5,
+      "condition": "National park in Shantar Islands in the Sea of Okhotsk, Khabarovsk Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shantar_Islands_National_Park",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Khabarovsk Krai, Russian Far East",
+      "summary": "Shantar Islands National Park — National park in Shantar Islands in the Sea of Okhotsk, Khabarovsk Krai, Russia."
+    },
+    {
+      "id": "khabarovsk-krai-monument-to-the-victory-over-japan",
+      "name": "Monument to the Victory over Japan",
+      "built": 2026,
+      "yearDisplay": "2026",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 48.4719,
+      "lng": 135.0555,
+      "condition": "Russian World War II monument in Khabarovsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monument_to_the_Victory_over_Japan",
+      "notability": 30,
+      "themes": [],
+      "location": "Khabarovsk Krai, Russian Far East",
+      "summary": "Monument to the Victory over Japan — Russian World War II monument in Khabarovsk, Russia."
+    }
+  ]
+}

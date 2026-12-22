@@ -1,0 +1,221 @@
+{
+  "slug": "goias",
+  "name": "Goiás",
+  "nation": "Central-West Brazil",
+  "tagline": "Central-West Brazil · 10 Notable Landmarks",
+  "bbox": [
+    -53.2448,
+    -19.4859,
+    -45.9125,
+    -12.3999
+  ],
+  "camera": {
+    "center": [
+      -49.5786,
+      -15.9429
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "goias-aut-dromo-internacional-ayrton-senna",
+      "name": "Autódromo Internacional Ayrton Senna",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -16.718389,
+      "lng": -49.194217,
+      "condition": "Architectural structure in Goiás, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Autódromo_Internacional_Ayrton_Senna_(Goiânia)",
+      "notability": 45,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Goiás, Central-West Brazil",
+      "summary": "Autódromo Internacional Ayrton Senna — Architectural structure in Goiás, Brazil."
+    },
+    {
+      "id": "goias-cerrado",
+      "name": "Cerrado",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": -14.005694,
+      "lng": -47.684611,
+      "location": "Goiás, Central-West Brazil",
+      "condition": "UNESCO World Heritage Site · Tropical savanna ecoregion of Brazil",
+      "summary": "Cerrado — UNESCO World Heritage Site · Tropical savanna ecoregion of Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cerrado",
+      "notability": 104
+    },
+    {
+      "id": "goias-est-dio-serra-dourada",
+      "name": "Estádio Serra Dourada",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -16.698889,
+      "lng": -49.233889,
+      "condition": "Football stadium in Goiás, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estádio_Serra_Dourada",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Goiás, Central-West Brazil",
+      "summary": "Estádio Serra Dourada — Football stadium in Goiás, Brazil."
+    },
+    {
+      "id": "goias-est-dio-ol-mpico-pedro-ludovico",
+      "name": "Estádio Olímpico Pedro Ludovico",
+      "built": 1940,
+      "yearDisplay": "1940",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -16.670833,
+      "lng": -49.2625,
+      "condition": "Football stadium in Goiânia, Goiás, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estádio_Olímpico_Pedro_Ludovico",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Goiás, Central-West Brazil",
+      "summary": "Estádio Olímpico Pedro Ludovico — Football stadium in Goiânia, Goiás, Brazil."
+    },
+    {
+      "id": "goias-basilica-of-the-eternal-father",
+      "name": "Basilica of the Eternal Father",
+      "built": 1957,
+      "yearDisplay": "1957",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": -16.660722,
+      "lng": -49.486684,
+      "condition": "Church in Trindade, Goiás, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_the_Eternal_Father,_Trindade",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Basilica of the Eternal Father, Trindade",
+      "location": "Goiás, Central-West Brazil",
+      "summary": "Basilica of the Eternal Father — Church in Trindade, Goiás, Brazil."
+    },
+    {
+      "id": "goias-chapada-dos-veadeiros-national-park",
+      "name": "Chapada dos Veadeiros National Park",
+      "built": 1961,
+      "yearDisplay": "1961",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -13.95,
+      "lng": -47.4,
+      "location": "Goiás, Central-West Brazil",
+      "condition": "National park of Brazil located in the Chapada dos Veadeiros, an ancient plateau with an estimated age of 1.8 billion years",
+      "summary": "Chapada dos Veadeiros National Park — National park of Brazil located in the Chapada dos Veadeiros, an ancient plateau with an estimated age of 1.8 billion years.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chapada_dos_Veadeiros_National_Park",
+      "notability": 74
+    },
+    {
+      "id": "goias-emas-national-park",
+      "name": "Emas National Park",
+      "built": 1961,
+      "yearDisplay": "1961",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -18.08333,
+      "lng": -52.91667,
+      "location": "Goiás, Central-West Brazil",
+      "condition": "UNESCO World Heritage Site in Goiás, Brazil",
+      "summary": "Emas National Park — UNESCO World Heritage Site in Goiás, Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Emas_National_Park",
+      "notability": 69
+    },
+    {
+      "id": "goias-est-dio-on-sio-brasileiro-alvarenga",
+      "name": "Estádio Onésio Brasileiro Alvarenga",
+      "built": 1980,
+      "yearDisplay": "1980",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -16.673558,
+      "lng": -49.237725,
+      "condition": "Football stadium in Goiânia, Goiás, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estádio_Onésio_Brasileiro_Alvarenga",
+      "notability": 34,
+      "themes": [],
+      "location": "Goiás, Central-West Brazil",
+      "summary": "Estádio Onésio Brasileiro Alvarenga — Football stadium in Goiânia, Goiás, Brazil."
+    },
+    {
+      "id": "goias-est-dio-da-serrinha",
+      "name": "Estádio da Serrinha",
+      "built": 1995,
+      "yearDisplay": "1995",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -16.711111,
+      "lng": -49.261389,
+      "condition": "Multi-use stadium in Goiânia, Goiás, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estádio_da_Serrinha",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Goiás, Central-West Brazil",
+      "summary": "Estádio da Serrinha — Multi-use stadium in Goiânia, Goiás, Brazil."
+    },
+    {
+      "id": "goias-est-dio-ant-nio-accioly",
+      "name": "Estádio Antônio Accioly",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -16.670208,
+      "lng": -49.284272,
+      "condition": "Stadium in Goiânia, Goiás, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estádio_Antônio_Accioly",
+      "notability": 31,
+      "themes": [],
+      "location": "Goiás, Central-West Brazil",
+      "summary": "Estádio Antônio Accioly — Stadium in Goiânia, Goiás, Brazil."
+    }
+  ]
+}

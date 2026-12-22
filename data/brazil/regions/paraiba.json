@@ -1,0 +1,63 @@
+{
+  "slug": "paraiba",
+  "name": "Paraíba",
+  "nation": "Northeast Brazil",
+  "tagline": "Northeast Brazil · 2 Notable Landmarks",
+  "bbox": [
+    -38.7444,
+    -8.2835,
+    -34.7936,
+    -6.0224
+  ],
+  "camera": {
+    "center": [
+      -36.769,
+      -7.153
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "paraiba-ing-stone",
+      "name": "Ingá Stone",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": -7.325056,
+      "lng": -35.585222,
+      "condition": "Archaeological site in Ingá, Paraíba, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ingá_Stone",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Paraíba, Northeast Brazil",
+      "summary": "Ingá Stone — Archaeological site in Ingá, Paraíba, Brazil."
+    },
+    {
+      "id": "paraiba-ponta-do-seixas",
+      "name": "Ponta do Seixas",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -7.155278,
+      "lng": -34.793139,
+      "location": "Paraíba, Northeast Brazil",
+      "condition": "Cape in Brazil, easternmost point of South America",
+      "summary": "Ponta do Seixas — Cape in Brazil, easternmost point of South America.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ponta_do_Seixas",
+      "notability": 47
+    }
+  ]
+}

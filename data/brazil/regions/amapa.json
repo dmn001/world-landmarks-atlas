@@ -1,0 +1,106 @@
+{
+  "slug": "amapa",
+  "name": "Amapá",
+  "nation": "North Brazil",
+  "tagline": "North Brazil · 4 Notable Landmarks",
+  "bbox": [
+    -54.7979,
+    -1.2192,
+    -49.873,
+    4.4411
+  ],
+  "camera": {
+    "center": [
+      -52.3354,
+      1.6109
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "amapa-parque-arqueol-gico-do-solst-cio",
+      "name": "Parque Arqueológico do Solstício",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 2.476667,
+      "lng": -51.010556,
+      "condition": "Archaeological park in Amapá, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Parque_Arqueológico_do_Solstício",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Amapá, North Brazil",
+      "summary": "Parque Arqueológico do Solstício — Archaeological park in Amapá, Brazil."
+    },
+    {
+      "id": "amapa-cabo-orange-national-park",
+      "name": "Cabo Orange National Park",
+      "built": 1980,
+      "yearDisplay": "1980",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 3.583333,
+      "lng": -51.133333,
+      "condition": "National park in Amapá, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Orange_National_Park",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Cape Orange National Park",
+      "location": "Amapá, North Brazil",
+      "summary": "Cabo Orange National Park — National park in Amapá, Brazil."
+    },
+    {
+      "id": "amapa-milton-de-souza-corr-a-stadium",
+      "name": "Milton de Souza Corrêa Stadium",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 0.000692,
+      "lng": -51.080825,
+      "condition": "Stadium in Macapá, Amapá, Brazil",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zerão",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Zerão",
+      "location": "Amapá, North Brazil",
+      "summary": "Milton de Souza Corrêa Stadium — Stadium in Macapá, Amapá, Brazil."
+    },
+    {
+      "id": "amapa-tumucumaque-national-park",
+      "name": "Tumucumaque National Park",
+      "aliases": "Tumucumaque Mountains National Park",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 1.883333,
+      "lng": -53.083333,
+      "location": "Amapá, North Brazil",
+      "condition": "National park of Brazil",
+      "summary": "Tumucumaque National Park — National park of Brazil.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tumucumaque_Mountains_National_Park",
+      "notability": 63
+    }
+  ]
+}

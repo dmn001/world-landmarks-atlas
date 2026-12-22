@@ -1,0 +1,505 @@
+{
+  "slug": "canakkale",
+  "name": "Çanakkale",
+  "nation": "Marmara",
+  "tagline": "Marmara · 24 Notable Landmarks",
+  "bbox": [
+    25.6633,
+    39.4592,
+    27.5766,
+    40.7258
+  ],
+  "camera": {
+    "center": [
+      26.8233,
+      39.9637
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "canakkale-troy",
+      "name": "Troy",
+      "built": -3000,
+      "yearDisplay": "3000 BC",
+      "ruinedYear": 500,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 39.9575,
+      "lng": 26.238889,
+      "location": "Çanakkale, Marmara",
+      "condition": "UNESCO World Heritage Site · Ancient Homeric-era city in northwest Asia Minor; it is known as the setting for the Greek myth of the Trojan war in Çanakkale",
+      "summary": "Troy — UNESCO World Heritage Site · Ancient Homeric-era city in northwest Asia Minor; it is known as the setting for the Greek myth of the Trojan war in Çanakkale.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Troy",
+      "notability": 198
+    },
+    {
+      "id": "canakkale-kilitbahir-castle",
+      "name": "Kilitbahir Castle",
+      "built": 1452,
+      "yearDisplay": "1452",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 40.147656,
+      "lng": 26.379565,
+      "condition": "Fortification in Dardanelles, Çanakkale, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kilitbahir_Castle",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Çanakkale, Marmara",
+      "summary": "Kilitbahir Castle — Fortification in Dardanelles, Çanakkale, Turkey."
+    },
+    {
+      "id": "canakkale-abydos",
+      "name": "Abydos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.195278,
+      "lng": 26.405,
+      "condition": "Ancient city of Mysia in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abydos_(Hellespont)",
+      "notability": 63,
+      "themes": [
+        "historic"
+      ],
+      "location": "Çanakkale, Marmara",
+      "summary": "Abydos — Ancient city of Mysia in modern-day Turkey."
+    },
+    {
+      "id": "canakkale-achilleion",
+      "name": "Achilleion",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.913333,
+      "lng": 26.155556,
+      "condition": "Ancient city of Troas in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Achilleion_(Troad)",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Çanakkale, Marmara",
+      "summary": "Achilleion — Ancient city of Troas in modern-day Turkey."
+    },
+    {
+      "id": "canakkale-aegospotami",
+      "name": "Aegospotami",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.364072,
+      "lng": 26.630833,
+      "condition": "River in Çanakkale, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aegospotami",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Çanakkale, Marmara",
+      "summary": "Aegospotami — River in Çanakkale, Turkey."
+    },
+    {
+      "id": "canakkale-alexandria-troas",
+      "name": "Alexandria Troas",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.751944,
+      "lng": 26.158611,
+      "condition": "Ancient city of Troas in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alexandria_Troas",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "location": "Çanakkale, Marmara",
+      "summary": "Alexandria Troas — Ancient city of Troas in modern-day Turkey."
+    },
+    {
+      "id": "canakkale-assos",
+      "name": "Assos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 39.490556,
+      "lng": 26.336667,
+      "location": "Çanakkale, Marmara",
+      "condition": "Ancient city of Troas in modern-day Turkey",
+      "summary": "Assos — Ancient city of Troas in modern-day Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Assos",
+      "notability": 64
+    },
+    {
+      "id": "canakkale-dardanos",
+      "name": "Dardanos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.075833,
+      "lng": 26.362778,
+      "condition": "City in Greek mythology in Çanakkale, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dardanus_(city)",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Dardanus (city)",
+      "location": "Çanakkale, Marmara",
+      "summary": "Dardanos — City in Greek mythology in Çanakkale, Turkey."
+    },
+    {
+      "id": "canakkale-elaeus",
+      "name": "Elaeus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.059722,
+      "lng": 26.230556,
+      "condition": "Ancient city of Thrace in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elaeus",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Çanakkale, Marmara",
+      "summary": "Elaeus — Ancient city of Thrace in modern-day Turkey."
+    },
+    {
+      "id": "canakkale-lampsacus",
+      "name": "Lampsacus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.343889,
+      "lng": 26.683611,
+      "condition": "Ancient city of Troas in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lampsacus",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "location": "Çanakkale, Marmara",
+      "summary": "Lampsacus — Ancient city of Troas in modern-day Turkey."
+    },
+    {
+      "id": "canakkale-lysimachia",
+      "name": "Lysimachia",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.58,
+      "lng": 26.88,
+      "condition": "Ancient city of Thrace in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lysimachia_(Thrace)",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Çanakkale, Marmara",
+      "summary": "Lysimachia — Ancient city of Thrace in modern-day Turkey."
+    },
+    {
+      "id": "canakkale-ottoman-minelayer-nusret",
+      "name": "Ottoman minelayer Nusret",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 40.148872,
+      "lng": 26.398718,
+      "condition": "1911 minelayer in Çanakkale, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ottoman_minelayer_Nusret",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Çanakkale, Marmara",
+      "summary": "Ottoman minelayer Nusret — 1911 minelayer in Çanakkale, Turkey."
+    },
+    {
+      "id": "canakkale-parium",
+      "name": "Parium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.4162,
+      "lng": 27.0703,
+      "condition": "Ancient city of Troas in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Parium",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Çanakkale, Marmara",
+      "summary": "Parium — Ancient city of Troas in modern-day Turkey."
+    },
+    {
+      "id": "canakkale-percote",
+      "name": "Percote",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.273913,
+      "lng": 26.588806,
+      "condition": "Ancient city of Troas in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Percote",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Çanakkale, Marmara",
+      "summary": "Percote — Ancient city of Troas in modern-day Turkey."
+    },
+    {
+      "id": "canakkale-scepsis",
+      "name": "Scepsis",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.802778,
+      "lng": 26.686111,
+      "condition": "Ancient city of Troas in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Scepsis",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Çanakkale, Marmara",
+      "summary": "Scepsis — Ancient city of Troas in modern-day Turkey."
+    },
+    {
+      "id": "canakkale-sestos",
+      "name": "Sestos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.216667,
+      "lng": 26.383333,
+      "condition": "Ancient city in Thrace, Çanakkale, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sestos",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Çanakkale, Marmara",
+      "summary": "Sestos — Ancient city in Thrace, Çanakkale, Turkey."
+    },
+    {
+      "id": "canakkale-sigeion",
+      "name": "Sigeion",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": -168,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.99,
+      "lng": 26.180556,
+      "condition": "Ancient city of Thrace, in modern-day Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sigeion",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Çanakkale, Marmara",
+      "summary": "Sigeion — Ancient city of Thrace, in modern-day Turkey."
+    },
+    {
+      "id": "canakkale-troy-vii",
+      "name": "Troy VII",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 39.956417,
+      "lng": 26.239,
+      "condition": "Archaeological layer of Troy that chronologically spans from c. 1300 to c. 950 BC in Çanakkale, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Late_Bronze_Age_Troy",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Late Bronze Age Troy",
+      "location": "Çanakkale, Marmara",
+      "summary": "Troy VII — Archaeological layer of Troy that chronologically spans from c. 1300 to c. 950 BC in Çanakkale, Turkey."
+    },
+    {
+      "id": "canakkale-anakkale-martyrs-memorial",
+      "name": "Çanakkale Martyrs' Memorial",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 40.050164,
+      "lng": 26.21928,
+      "condition": "World War I memorial in Çanakkale, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Çanakkale_Martyrs'_Memorial",
+      "notability": 44,
+      "themes": [],
+      "location": "Çanakkale, Marmara",
+      "summary": "Çanakkale Martyrs' Memorial — World War I memorial in Çanakkale, Turkey."
+    },
+    {
+      "id": "canakkale-a-baba",
+      "name": "Açı Baba",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.09639,
+      "lng": 26.22604,
+      "condition": "Landform in Turkey, defense in the Gallipoli campaign",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Achi_Baba",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Achi Baba",
+      "location": "Çanakkale, Marmara",
+      "summary": "Açı Baba — Landform in Turkey, defense in the Gallipoli campaign."
+    },
+    {
+      "id": "canakkale-cape-baba",
+      "name": "Cape Baba",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 39.479722,
+      "lng": 26.063333,
+      "condition": "Cape in Çanakkale, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Baba",
+      "notability": 51,
+      "themes": [
+        "nature"
+      ],
+      "location": "Çanakkale, Marmara",
+      "summary": "Cape Baba — Cape in Çanakkale, Turkey."
+    },
+    {
+      "id": "canakkale-cape-helles",
+      "name": "Cape Helles",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 40.043056,
+      "lng": 26.175278,
+      "condition": "Rocky headland in Çanakkale, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Helles",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Çanakkale, Marmara",
+      "summary": "Cape Helles — Rocky headland in Çanakkale, Turkey."
+    },
+    {
+      "id": "canakkale-troy-museum",
+      "name": "Troy Museum",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 39.955278,
+      "lng": 26.249167,
+      "condition": "Archaeological museum in northwestern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Troy_Museum",
+      "notability": 48,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Çanakkale, Marmara",
+      "summary": "Troy Museum — Archaeological museum in northwestern Turkey."
+    },
+    {
+      "id": "canakkale-1915-anakkale-bridge",
+      "name": "1915 Çanakkale Bridge",
+      "built": 2022,
+      "yearDisplay": "2022",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 40.339889,
+      "lng": 26.636694,
+      "location": "Çanakkale, Marmara",
+      "condition": "Road suspension bridge in Çanakkale, Turkey",
+      "summary": "1915 Çanakkale Bridge — Road suspension bridge in Çanakkale, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/1915_Çanakkale_Bridge",
+      "notability": 85
+    }
+  ]
+}

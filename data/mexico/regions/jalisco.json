@@ -1,0 +1,430 @@
+{
+  "slug": "jalisco",
+  "name": "Jalisco",
+  "nation": "Central Mexico",
+  "tagline": "Central Mexico · 20 Notable Landmarks",
+  "bbox": [
+    -105.6987,
+    18.9538,
+    -101.5205,
+    22.7716
+  ],
+  "camera": {
+    "center": [
+      -103.6096,
+      20.8627
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "jalisco-guadalajara-cathedral",
+      "name": "Guadalajara Cathedral",
+      "built": 1561,
+      "yearDisplay": "1561",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 20.67697,
+      "lng": -103.347,
+      "condition": "Cathedral of the Archdiocese of Guadalajara, Jalisco, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guadalajara_Cathedral",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Jalisco, Central Mexico",
+      "summary": "Guadalajara Cathedral — Cathedral of the Archdiocese of Guadalajara, Jalisco, Mexico."
+    },
+    {
+      "id": "jalisco-hospicio-caba-as",
+      "name": "Hospicio Cabañas",
+      "built": 1810,
+      "yearDisplay": "1810",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 20.676897,
+      "lng": -103.337333,
+      "location": "Jalisco, Central Mexico",
+      "condition": "World Heritage Site in Jalisco, Mexico",
+      "summary": "Hospicio Cabañas — World Heritage Site in Jalisco, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hospicio_Cabañas",
+      "notability": 84
+    },
+    {
+      "id": "jalisco-agave-landscape-and-ancient-industrial-facilities-of-tequila",
+      "name": "Agave Landscape and Ancient Industrial Facilities of Tequila",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 20.628286,
+      "lng": -103.769989,
+      "location": "Jalisco, Central Mexico",
+      "condition": "UNESCO World Heritage Site · Cultural landscape in Jalisco, Mexico",
+      "summary": "Agave Landscape and Ancient Industrial Facilities of Tequila — UNESCO World Heritage Site · Cultural landscape in Jalisco, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Agave_Landscape_and_Ancient_Industrial_Facilities_of_Tequila",
+      "notability": 64
+    },
+    {
+      "id": "jalisco-cathedral-basilica-of-our-lady-of-st-john-of-the-lakes",
+      "name": "Cathedral Basilica of Our Lady of St. John of the Lakes",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 21.245449,
+      "lng": -102.334021,
+      "condition": "Church in San Juan de los Lagos, Jalisco, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_San_Juan_de_los_Lagos",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Cathedral Basilica of San Juan de los Lagos",
+      "location": "Jalisco, Central Mexico",
+      "summary": "Cathedral Basilica of Our Lady of St. John of the Lakes — Church in San Juan de los Lagos, Jalisco, Mexico."
+    },
+    {
+      "id": "jalisco-cathedral-of-our-lady-of-guadalupe",
+      "name": "Cathedral of Our Lady of Guadalupe",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 20.6083,
+      "lng": -105.235,
+      "condition": "Church in Puerto Vallarta, Jalisco, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_of_Guadalupe_(Puerto_Vallarta)",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Church of Our Lady of Guadalupe (Puerto Vallarta)",
+      "location": "Jalisco, Central Mexico",
+      "summary": "Cathedral of Our Lady of Guadalupe — Church in Puerto Vallarta, Jalisco, Mexico."
+    },
+    {
+      "id": "jalisco-guachimontones",
+      "name": "Guachimontones",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 20.695149,
+      "lng": -103.835719,
+      "condition": "Mexican UNESCO World Heritage Site in Jalisco, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guachimontones",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Jalisco, Central Mexico",
+      "summary": "Guachimontones — Mexican UNESCO World Heritage Site in Jalisco, Mexico."
+    },
+    {
+      "id": "jalisco-huichol-route-to-huiricuta",
+      "name": "Huichol Route to Huiricuta",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 22.15,
+      "lng": -104.166667,
+      "location": "Jalisco, Central Mexico",
+      "condition": "World Heritage Site in Jalisco, Mexico",
+      "summary": "Huichol Route to Huiricuta — World Heritage Site in Jalisco, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Huichol_Route_to_Huiricuta",
+      "notability": 58
+    },
+    {
+      "id": "jalisco-izaguirre-extermination-camp",
+      "name": "Izaguirre extermination camp",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 20.656761,
+      "lng": -103.816292,
+      "condition": "Concentration camp in Jalisco, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jalisco_extermination_camp",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Jalisco extermination camp",
+      "location": "Jalisco, Central Mexico",
+      "summary": "Izaguirre extermination camp — Concentration camp in Jalisco, Mexico."
+    },
+    {
+      "id": "jalisco-san-juan-de-dios-market",
+      "name": "San Juan de Dios Market",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 20.675556,
+      "lng": -103.34,
+      "condition": "Mexican city market in Jalisco, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Juan_de_Dios_Market",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Jalisco, Central Mexico",
+      "summary": "San Juan de Dios Market — Mexican city market in Jalisco, Mexico."
+    },
+    {
+      "id": "jalisco-the-minerva",
+      "name": "The Minerva",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 20.674389,
+      "lng": -103.387389,
+      "condition": "Statue in Guadalajara, Jalisco, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Statue_of_Minerva,_Guadalajara",
+      "notability": 33,
+      "themes": [],
+      "aliases": "Statue of Minerva, Guadalajara",
+      "location": "Jalisco, Central Mexico",
+      "summary": "The Minerva — Statue in Guadalajara, Jalisco, Mexico."
+    },
+    {
+      "id": "jalisco-vidantaworld",
+      "name": "VidantaWorld",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 20.695,
+      "lng": -105.265,
+      "condition": "Resorts complex, entertainment parks and yachts in Jalisco, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/VidantaWorld",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Jalisco, Central Mexico",
+      "summary": "VidantaWorld — Resorts complex, entertainment parks and yachts in Jalisco, Mexico."
+    },
+    {
+      "id": "jalisco-basilica-of-our-lady-of-zapopan",
+      "name": "Basilica of Our Lady of Zapopan",
+      "built": 1866,
+      "yearDisplay": "1866",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 20.721278,
+      "lng": -103.392306,
+      "condition": "Church building in Zapopan, Mexico de 45 metros de altura",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Zapopan",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Jalisco, Central Mexico",
+      "summary": "Basilica of Our Lady of Zapopan — Church building in Zapopan, Mexico de 45 metros de altura."
+    },
+    {
+      "id": "jalisco-teatro-degollado",
+      "name": "Teatro Degollado",
+      "built": 1866,
+      "yearDisplay": "1866",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 20.677028,
+      "lng": -103.344444,
+      "condition": "Theater in Guadalajara, Jalisco, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teatro_Degollado",
+      "notability": 31,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Jalisco, Central Mexico",
+      "summary": "Teatro Degollado — Theater in Guadalajara, Jalisco, Mexico."
+    },
+    {
+      "id": "jalisco-lake-chapala",
+      "name": "Lake Chapala",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 20.333333,
+      "lng": -103.0,
+      "location": "Jalisco, Central Mexico",
+      "condition": "Lake in Jalisco in Mexico",
+      "summary": "Lake Chapala — Lake in Jalisco in Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Chapala",
+      "notability": 73
+    },
+    {
+      "id": "jalisco-tequila-volcano",
+      "name": "Tequila Volcano",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 20.787,
+      "lng": -103.847,
+      "condition": "Mountain in Jalisco, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tequila_Volcano",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Jalisco, Central Mexico",
+      "summary": "Tequila Volcano — Mountain in Jalisco, Mexico."
+    },
+    {
+      "id": "jalisco-colima",
+      "name": "Volcán de Colima",
+      "aliases": "Colima",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 19.511389,
+      "lng": -103.618056,
+      "location": "Jalisco, Central Mexico",
+      "condition": "Mountain in Jalisco",
+      "summary": "Volcán de Colima — Mountain in Jalisco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Volcán_de_Colima",
+      "notability": 77
+    },
+    {
+      "id": "jalisco-jalisco-stadium",
+      "name": "Jalisco Stadium",
+      "aliases": "Estadio Jalisco",
+      "built": 1960,
+      "yearDisplay": "1960",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 20.705,
+      "lng": -103.328139,
+      "location": "Jalisco, Central Mexico",
+      "condition": "Football (soccer) stadium located in Guadalajara, Jalisco, Mexico",
+      "summary": "Jalisco Stadium — Football (soccer) stadium located in Guadalajara, Jalisco, Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Jalisco",
+      "notability": 58
+    },
+    {
+      "id": "jalisco-estadio-tres-de-marzo",
+      "name": "Estadio Tres de Marzo",
+      "built": 1971,
+      "yearDisplay": "1971",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 20.693889,
+      "lng": -103.416111,
+      "condition": "Football stadium in Jalisco, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Coliseo_GNP_Seguros",
+      "notability": 42,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Coliseo GNP Seguros",
+      "location": "Jalisco, Central Mexico",
+      "summary": "Estadio Tres de Marzo — Football stadium in Jalisco, Mexico."
+    },
+    {
+      "id": "jalisco-arena-vfg",
+      "name": "Arena VFG",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 20.467222,
+      "lng": -103.263333,
+      "condition": "Indoor arena in Guadalajara, Jalisco, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_VFG",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Jalisco, Central Mexico",
+      "summary": "Arena VFG — Indoor arena in Guadalajara, Jalisco, Mexico."
+    },
+    {
+      "id": "jalisco-estadio-akron",
+      "name": "Estadio Akron",
+      "built": 2010,
+      "yearDisplay": "2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 20.681667,
+      "lng": -103.462778,
+      "location": "Jalisco, Central Mexico",
+      "condition": "Football (soccer) stadium in Guadalajara, Jalisco, Mexico, home venue for CD Guadalajara",
+      "summary": "Estadio Akron — Football (soccer) stadium in Guadalajara, Jalisco, Mexico, home venue for CD Guadalajara.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Akron",
+      "notability": 77
+    }
+  ]
+}

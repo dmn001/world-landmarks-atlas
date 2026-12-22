@@ -1,0 +1,141 @@
+{
+  "slug": "tripura",
+  "name": "Tripura",
+  "nation": "Northeast India",
+  "tagline": "Northeast India · 6 Notable Landmarks",
+  "bbox": [
+    91.1323,
+    22.9445,
+    92.332,
+    24.5422
+  ],
+  "camera": {
+    "center": [
+      91.7321,
+      23.7433
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "tripura-bhubaneswari-temple",
+      "name": "Bhubaneswari Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 23.541517,
+      "lng": 91.504318,
+      "condition": "Temple in Tripura, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhubaneswari_Temple",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tripura, Northeast India",
+      "summary": "Bhubaneswari Temple — Temple in Tripura, India."
+    },
+    {
+      "id": "tripura-neermahal",
+      "name": "Neermahal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 23.506665,
+      "lng": 91.315441,
+      "condition": "A royal palace built by king of Tripura in 1930 in India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Neermahal",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tripura, Northeast India",
+      "summary": "Neermahal — A royal palace built by king of Tripura in 1930 in India."
+    },
+    {
+      "id": "tripura-tripura-sundari-temple",
+      "name": "Tripura Sundari Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 23.508889,
+      "lng": 91.498056,
+      "condition": "Hindu temple in Udaipur, Tripura, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tripura_Sundari_Temple",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tripura, Northeast India",
+      "summary": "Tripura Sundari Temple — Hindu temple in Udaipur, Tripura, India."
+    },
+    {
+      "id": "tripura-unakoti",
+      "name": "Unakoti",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 24.3166,
+      "lng": 92.0666,
+      "condition": "Tourist spot of Tripura, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Unakoti",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tripura, Northeast India",
+      "summary": "Unakoti — Tourist spot of Tripura, India."
+    },
+    {
+      "id": "tripura-ujjayanta-palace",
+      "name": "Ujjayanta Palace",
+      "built": 1901,
+      "yearDisplay": "1901",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 23.837,
+      "lng": 91.282,
+      "condition": "State museum in Tripura, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ujjayanta_Palace",
+      "notability": 44,
+      "themes": [],
+      "location": "Tripura, Northeast India",
+      "summary": "Ujjayanta Palace — State museum in Tripura, India."
+    },
+    {
+      "id": "tripura-rudrasagar-lake",
+      "name": "Rudrasagar Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 23.504,
+      "lng": 91.315,
+      "condition": "Lake in Tripura, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rudrasagar_Lake",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Tripura, Northeast India",
+      "summary": "Rudrasagar Lake — Lake in Tripura, India."
+    }
+  ]
+}

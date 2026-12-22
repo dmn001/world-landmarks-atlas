@@ -1,0 +1,240 @@
+{
+  "slug": "novosibirsk",
+  "name": "Novosibirsk",
+  "nation": "Siberia",
+  "tagline": "Siberia · 11 Notable Landmarks",
+  "bbox": [
+    75.0869,
+    53.3274,
+    85.0794,
+    57.2503
+  ],
+  "camera": {
+    "center": [
+      80.0832,
+      55.2888
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "novosibirsk-bugrinsky-bridge",
+      "name": "Bugrinsky Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 54.975,
+      "lng": 82.9625,
+      "condition": "Bridge over the river Ob in Novosibirsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bugrinsky_Bridge",
+      "notability": 32,
+      "themes": [],
+      "location": "Novosibirsk, Siberia",
+      "summary": "Bugrinsky Bridge — Bridge over the river Ob in Novosibirsk, Russia."
+    },
+    {
+      "id": "novosibirsk-sibir-arena",
+      "name": "Sibir Arena",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 54.994528,
+      "lng": 82.922944,
+      "condition": "Indoor ice hockey arena in Novosibirsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sibir_Arena",
+      "notability": 37,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Novosibirsk, Siberia",
+      "summary": "Sibir Arena — Indoor ice hockey arena in Novosibirsk, Russia."
+    },
+    {
+      "id": "novosibirsk-spartak-stadium",
+      "name": "Spartak Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 55.038667,
+      "lng": 82.925056,
+      "condition": "Football stadium in Novosibirsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Spartak_Stadium_(Novosibirsk)",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Novosibirsk, Siberia",
+      "summary": "Spartak Stadium — Football stadium in Novosibirsk, Russia."
+    },
+    {
+      "id": "novosibirsk-novosibirsk-rail-bridge",
+      "name": "Novosibirsk Rail Bridge",
+      "built": 1897,
+      "yearDisplay": "1897",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 55.01,
+      "lng": 82.918056,
+      "condition": "Railway bridge in Novosibirsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Novosibirsk_Rail_Bridge",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Novosibirsk, Siberia",
+      "summary": "Novosibirsk Rail Bridge — Railway bridge in Novosibirsk, Russia."
+    },
+    {
+      "id": "novosibirsk-alexander-nevsky-cathedral-novosibirsk",
+      "name": "Alexander Nevsky Cathedral, Novosibirsk",
+      "built": 1899,
+      "yearDisplay": "1899",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 55.01953,
+      "lng": 82.92255,
+      "condition": "Eastern Orthodox cathedral in Novosibirsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alexander_Nevsky_Cathedral,_Novosibirsk",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Novosibirsk, Siberia",
+      "summary": "Alexander Nevsky Cathedral, Novosibirsk — Eastern Orthodox cathedral in Novosibirsk, Russia."
+    },
+    {
+      "id": "novosibirsk-novosibirsk-opera-and-ballet-theatre",
+      "name": "Novosibirsk Opera and Ballet Theatre",
+      "built": 1945,
+      "yearDisplay": "1945",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 55.030483,
+      "lng": 82.924461,
+      "condition": "Theatre in Novosibirsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Novosibirsk_Opera_and_Ballet_Theatre",
+      "notability": 47,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Novosibirsk, Siberia",
+      "summary": "Novosibirsk Opera and Ballet Theatre — Theatre in Novosibirsk, Russia."
+    },
+    {
+      "id": "novosibirsk-novosibirsk-zoo",
+      "name": "Novosibirsk Zoo",
+      "built": 1947,
+      "yearDisplay": "1947",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 55.0566,
+      "lng": 82.8879,
+      "condition": "Zoo in Novosibirsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Novosibirsk_Zoo",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Novosibirsk, Siberia",
+      "summary": "Novosibirsk Zoo — Zoo in Novosibirsk, Russia."
+    },
+    {
+      "id": "novosibirsk-lake-chany",
+      "name": "Lake Chany",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 54.833333,
+      "lng": 77.666667,
+      "condition": "Lake in Novosibirsk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Chany",
+      "notability": 55,
+      "themes": [
+        "nature"
+      ],
+      "location": "Novosibirsk, Siberia",
+      "summary": "Lake Chany — Lake in Novosibirsk Oblast, Russia."
+    },
+    {
+      "id": "novosibirsk-novosibirsk-reservoir",
+      "name": "Novosibirsk Reservoir",
+      "built": 1959,
+      "yearDisplay": "1959",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 54.75693,
+      "lng": 82.89279,
+      "condition": "Reservoir in Novosibirsk Oblast and Altai Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Novosibirsk_Reservoir",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Novosibirsk, Siberia",
+      "summary": "Novosibirsk Reservoir — Reservoir in Novosibirsk Oblast and Altai Krai, Russia."
+    },
+    {
+      "id": "novosibirsk-ice-sports-palace-sibir",
+      "name": "Ice Sports Palace Sibir",
+      "built": 1964,
+      "yearDisplay": "1964",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 55.0717,
+      "lng": 82.943225,
+      "condition": "Architectural structure in Novosibirsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ice_Sports_Palace_Sibir",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Novosibirsk, Siberia",
+      "summary": "Ice Sports Palace Sibir — Architectural structure in Novosibirsk, Russia."
+    },
+    {
+      "id": "novosibirsk-monument-to-the-laboratory-mouse",
+      "name": "Monument to the laboratory mouse",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 54.849028,
+      "lng": 83.106056,
+      "condition": "Sculpture in Novosibirsk, Siberia, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monument_to_the_laboratory_mouse",
+      "notability": 51,
+      "themes": [],
+      "location": "Novosibirsk, Siberia",
+      "summary": "Monument to the laboratory mouse — Sculpture in Novosibirsk, Siberia, Russia."
+    }
+  ]
+}

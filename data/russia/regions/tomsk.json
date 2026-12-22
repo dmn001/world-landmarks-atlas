@@ -1,0 +1,81 @@
+{
+  "slug": "tomsk",
+  "name": "Tomsk",
+  "nation": "Siberia",
+  "tagline": "Siberia · 3 Notable Landmarks",
+  "bbox": [
+    75.0691,
+    55.6806,
+    89.3906,
+    61.0472
+  ],
+  "camera": {
+    "center": [
+      82.2298,
+      58.3639
+    ],
+    "zoom": 5.5,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "tomsk-church-of-the-intercession-of-the-virgin-mary-tomsk",
+      "name": "Church of the Intercession of the Virgin Mary, Tomsk",
+      "built": 1833,
+      "yearDisplay": "1833",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 56.4897,
+      "lng": 84.9527,
+      "condition": "Church in Tomsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_the_Intercession_of_the_Virgin_Mary,_Tomsk",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tomsk, Siberia",
+      "summary": "Church of the Intercession of the Virgin Mary, Tomsk — Church in Tomsk, Russia."
+    },
+    {
+      "id": "tomsk-ob-yenisei-canal",
+      "name": "Ob–Yenisei Canal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 59.2,
+      "lng": 88.566667,
+      "condition": "Canal in Tomsk Oblast and Krasnoyarsk Krai, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ob–Yenisei_Canal",
+      "notability": 32,
+      "themes": [],
+      "location": "Tomsk, Siberia",
+      "summary": "Ob–Yenisei Canal — Canal in Tomsk Oblast and Krasnoyarsk Krai, Russia."
+    },
+    {
+      "id": "tomsk-trud-stadium",
+      "name": "Trud Stadium",
+      "built": 1929,
+      "yearDisplay": "1929",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 56.474167,
+      "lng": 84.956667,
+      "condition": "Stadium in Tomsk, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trud_Stadium_(Tomsk)",
+      "notability": 30,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Tomsk, Siberia",
+      "summary": "Trud Stadium — Stadium in Tomsk, Russia."
+    }
+  ]
+}

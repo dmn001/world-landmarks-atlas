@@ -1,0 +1,82 @@
+{
+  "slug": "jewish-autonomous-oblast",
+  "name": "Jewish Autonomous Oblast",
+  "nation": "Russian Far East",
+  "tagline": "Russian Far East · 3 Notable Landmarks",
+  "bbox": [
+    130.5297,
+    47.6615,
+    134.9866,
+    49.4855
+  ],
+  "camera": {
+    "center": [
+      132.7582,
+      48.5735
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "jewish-autonomous-oblast-birobidzhan-1-railway-station",
+      "name": "Birobidzhan-1 railway station",
+      "built": 1915,
+      "yearDisplay": "1915",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 48.792889,
+      "lng": 132.935,
+      "condition": "Railway station in Birobidzhan, Jewish Autonomous Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Birobidzhan_railway_station",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Birobidzhan railway station",
+      "location": "Jewish Autonomous Oblast, Russian Far East",
+      "summary": "Birobidzhan-1 railway station — Railway station in Birobidzhan, Jewish Autonomous Oblast, Russia."
+    },
+    {
+      "id": "jewish-autonomous-oblast-bastak-nature-reserve",
+      "name": "Bastak Nature Reserve",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 48.943725,
+      "lng": 133.120192,
+      "condition": "Nature reserve in Jewish Autonomous Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bastak_Nature_Reserve",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Jewish Autonomous Oblast, Russian Far East",
+      "summary": "Bastak Nature Reserve — Nature reserve in Jewish Autonomous Oblast, Russia."
+    },
+    {
+      "id": "jewish-autonomous-oblast-tongjiang-nizhneleninskoye-railway-bridge",
+      "name": "Tongjiang-Nizhneleninskoye railway bridge",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 47.96124,
+      "lng": 132.69824,
+      "condition": "International railway bridge across the Amur (Heilongjiang) River in Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tongjiang-Nizhneleninskoye_railway_bridge",
+      "notability": 33,
+      "themes": [],
+      "location": "Jewish Autonomous Oblast, Russian Far East",
+      "summary": "Tongjiang-Nizhneleninskoye railway bridge — International railway bridge across the Amur (Heilongjiang) River in Russia."
+    }
+  ]
+}

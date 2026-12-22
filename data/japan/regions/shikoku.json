@@ -1,0 +1,497 @@
+{
+  "slug": "shikoku",
+  "name": "Shikoku",
+  "nation": "Southern Japan",
+  "tagline": "Southern Japan · 24 Notable Landmarks",
+  "bbox": [
+    132.0105,
+    32.7043,
+    134.7512,
+    34.5544
+  ],
+  "camera": {
+    "center": [
+      133.3809,
+      33.5517
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "shikoku-kotohira-g",
+      "name": "Kotohira-gū",
+      "built": 100,
+      "yearDisplay": "100",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 34.184258,
+      "lng": 133.809614,
+      "condition": "Shinto shrines in Kagawa Prefecture, Shikoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kotohira-gū",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Kotohira-gū — Shinto shrines in Kagawa Prefecture, Shikoku, Japan."
+    },
+    {
+      "id": "shikoku-taisan-ji-temple-q3514066",
+      "name": "Taisan-ji Temple",
+      "built": 587,
+      "yearDisplay": "587",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 33.8851,
+      "lng": 132.715,
+      "condition": "Shingon temple in Matsuyama, Ehime Prefecture, Japan, which is Temple 52 on the Shikoku 88 temple pilgrimage",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taisan-ji_(Matsuyama)",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Taisan-ji (Matsuyama)",
+      "location": "Shikoku, Southern Japan",
+      "summary": "Taisan-ji Temple — Shingon temple in Matsuyama, Ehime Prefecture, Japan, which is Temple 52 on the Shikoku 88 temple pilgrimage."
+    },
+    {
+      "id": "shikoku-ishite-ji-temple",
+      "name": "Ishite-ji Temple",
+      "built": 729,
+      "yearDisplay": "729",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 33.847861,
+      "lng": 132.796472,
+      "condition": "Shingon temple in Matsuyama, Ehime Prefecture, Japan, which is Temple 51 on the Shikoku 88 temple pilgrimage",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ishite-ji",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Ishite-ji Temple — Shingon temple in Matsuyama, Ehime Prefecture, Japan, which is Temple 51 on the Shikoku 88 temple pilgrimage."
+    },
+    {
+      "id": "shikoku-motoyama-ji-temple",
+      "name": "Motoyama-ji Temple",
+      "built": 807,
+      "yearDisplay": "807",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 34.139667,
+      "lng": 133.694056,
+      "condition": "Shingon temple in Mitoyo, Kagawa Prefecture, Japan, which is Temple 70 on the Shikoku 88 temple pilgrimage",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Motoyama-ji",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Motoyama-ji Temple — Shingon temple in Mitoyo, Kagawa Prefecture, Japan, which is Temple 70 on the Shikoku 88 temple pilgrimage."
+    },
+    {
+      "id": "shikoku-zents-ji-temple",
+      "name": "Zentsū-ji Temple",
+      "built": 807,
+      "yearDisplay": "807",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 34.225111,
+      "lng": 133.774139,
+      "condition": "Shingon temple in Zentsūji, Kagawa Prefecture, Japan, which is Temple 75 on the Shikoku 88 temple pilgrimage",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zentsū-ji",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Zentsū-ji Temple — Shingon temple in Zentsūji, Kagawa Prefecture, Japan, which is Temple 75 on the Shikoku 88 temple pilgrimage."
+    },
+    {
+      "id": "shikoku-zu-castle",
+      "name": "Ōzu Castle",
+      "built": 1331,
+      "yearDisplay": "1331",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 33.5094,
+      "lng": 132.541,
+      "condition": "Building in Ozu, Ehime Prefecture, Shikoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ōzu_Castle",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Ōzu Castle — Building in Ozu, Ehime Prefecture, Shikoku, Japan."
+    },
+    {
+      "id": "shikoku-tokushima-castle",
+      "name": "Tokushima Castle",
+      "built": 1585,
+      "yearDisplay": "1585",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 34.075192,
+      "lng": 134.555275,
+      "condition": "Japanese castle in Tokushima, Tokushima prefecture in Shikoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tokushima_Castle",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Tokushima Castle — Japanese castle in Tokushima, Tokushima prefecture in Shikoku, Japan."
+    },
+    {
+      "id": "shikoku-takamatsu-castle",
+      "name": "Takamatsu Castle",
+      "built": 1590,
+      "yearDisplay": "1590",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 34.3504,
+      "lng": 134.052,
+      "condition": "Castle in Takamatsu, Kagawa prefecture, Shikoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Takamatsu_Castle_(Sanuki)",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Takamatsu Castle — Castle in Takamatsu, Kagawa prefecture, Shikoku, Japan."
+    },
+    {
+      "id": "shikoku-marugame-castle",
+      "name": "Marugame Castle",
+      "built": 1597,
+      "yearDisplay": "1597",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 34.286191,
+      "lng": 133.800194,
+      "condition": "Castle in Shikoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Marugame_Castle",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Marugame Castle — Castle in Shikoku, Japan."
+    },
+    {
+      "id": "shikoku-k-chi-castle",
+      "name": "Kōchi Castle",
+      "built": 1601,
+      "yearDisplay": "1601",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 33.561111,
+      "lng": 133.531389,
+      "condition": "Japanese castle in Kōchi city in Shikoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kōchi_Castle",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Kōchi Castle — Japanese castle in Kōchi city in Shikoku, Japan."
+    },
+    {
+      "id": "shikoku-uwajima-castle",
+      "name": "Uwajima Castle",
+      "built": 1601,
+      "yearDisplay": "1601",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 33.2195,
+      "lng": 132.565,
+      "condition": "Building in Uwajima, Ehime Prefecture, Shikoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Uwajima_Castle",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Uwajima Castle — Building in Uwajima, Ehime Prefecture, Shikoku, Japan."
+    },
+    {
+      "id": "shikoku-matsuyama-castle",
+      "name": "Matsuyama Castle",
+      "built": 1602,
+      "yearDisplay": "1602",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 33.845539,
+      "lng": 132.765722,
+      "condition": "Castle in Iyo province (now Matsuyama, Ehime prefecture), Shikoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Matsuyama_Castle_(Iyo)",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Matsuyama Castle — Castle in Iyo province (now Matsuyama, Ehime prefecture), Shikoku, Japan."
+    },
+    {
+      "id": "shikoku-konpira-grand-theatre",
+      "name": "Konpira Grand Theatre",
+      "built": 1835,
+      "yearDisplay": "1835",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 34.184633,
+      "lng": 133.818028,
+      "condition": "Building in Kotohira, Kagawa Prefecture, Shikoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Konpira_Grand_Theatre",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Konpira Grand Theatre — Building in Kotohira, Kagawa Prefecture, Shikoku, Japan."
+    },
+    {
+      "id": "shikoku-honsh-shikoku-bridge-project",
+      "name": "Honshū-Shikoku Bridge Project",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 33.749464,
+      "lng": 133.497619,
+      "condition": "System of bridges in Shikoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Honshū–Shikoku_Bridge_Project",
+      "notability": 33,
+      "themes": [],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Honshū-Shikoku Bridge Project — System of bridges in Shikoku, Japan."
+    },
+    {
+      "id": "shikoku-missing-post-office",
+      "name": "Missing Post Office",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 34.270472,
+      "lng": 133.631583,
+      "condition": "Art installation on Awashima Island, Kagawa Prefecture, Shikoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Missing_Post_Office",
+      "notability": 31,
+      "themes": [],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Missing Post Office — Art installation on Awashima Island, Kagawa Prefecture, Shikoku, Japan."
+    },
+    {
+      "id": "shikoku-oyamazumi-shrine",
+      "name": "Oyamazumi Shrine",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 34.247887,
+      "lng": 133.005712,
+      "condition": "Shinto shrine in Ōmishima Island, Imabari, Ehime prefecture, Shikoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ōyamazumi_Shrine",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Oyamazumi Shrine — Shinto shrine in Ōmishima Island, Imabari, Ehime prefecture, Shikoku, Japan."
+    },
+    {
+      "id": "shikoku-yashima-ji-temple",
+      "name": "Yashima-ji Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 34.357917,
+      "lng": 134.10125,
+      "condition": "Shingon temple in Takamatsu, Kagawa Prefecture, Japan, which is Temple 84 on the Shikoku 88 temple pilgrimage",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yashima-ji",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Yashima-ji Temple — Shingon temple in Takamatsu, Kagawa Prefecture, Japan, which is Temple 84 on the Shikoku 88 temple pilgrimage."
+    },
+    {
+      "id": "shikoku-naruto-bridge",
+      "name": "Ōnaruto Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 34.238333,
+      "lng": 134.650277,
+      "condition": "Suspension bridge in Shikoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ōnaruto_Bridge",
+      "notability": 42,
+      "themes": [],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Ōnaruto Bridge — Suspension bridge in Shikoku, Japan."
+    },
+    {
+      "id": "shikoku-mount-ishizuchi",
+      "name": "Mount Ishizuchi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 33.766667,
+      "lng": 133.116667,
+      "condition": "Mountain in Shikoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Ishizuchi",
+      "notability": 53,
+      "themes": [
+        "nature"
+      ],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Mount Ishizuchi — Mountain in Shikoku, Japan."
+    },
+    {
+      "id": "shikoku-mount-tsurugi-q3695995",
+      "name": "Mount Tsurugi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 33.853611,
+      "lng": 134.094167,
+      "condition": "Mountain in Tokushima Prefecture, Shikoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Tsurugi_(Tokushima)",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Mount Tsurugi — Mountain in Tokushima Prefecture, Shikoku, Japan."
+    },
+    {
+      "id": "shikoku-ashizuri-uwakai-national-park",
+      "name": "Ashizuri-Uwakai National Park",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 32.723889,
+      "lng": 133.02,
+      "condition": "National park of Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ashizuri-Uwakai_National_Park",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Ashizuri-Uwakai National Park — National park of Japan."
+    },
+    {
+      "id": "shikoku-tsuka-museum-of-art",
+      "name": "Ōtsuka Museum of Art",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 34.2324,
+      "lng": 134.638,
+      "condition": "Museum in Naruto, Tokushima Prefecture, Shikoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ōtsuka_Museum_of_Art",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Ōtsuka Museum of Art — Museum in Naruto, Tokushima Prefecture, Shikoku, Japan."
+    },
+    {
+      "id": "shikoku-kurushima-kaiky-bridge",
+      "name": "Kurushima-Kaikyō Bridge",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 34.1211,
+      "lng": 133.001,
+      "condition": "Bridge complex in Japan connecting the island of Ōshima to the main part of Shikoku",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kurushima_Kaikyō_Bridge",
+      "notability": 40,
+      "themes": [],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Kurushima-Kaikyō Bridge — Bridge complex in Japan connecting the island of Ōshima to the main part of Shikoku."
+    },
+    {
+      "id": "shikoku-teshima-art-museum",
+      "name": "Teshima Art Museum",
+      "built": 2010,
+      "yearDisplay": "2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 34.489845,
+      "lng": 134.090313,
+      "condition": "Museum in Shikoku, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teshima_Art_Museum",
+      "notability": 39,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Shikoku, Southern Japan",
+      "summary": "Teshima Art Museum — Museum in Shikoku, Japan."
+    }
+  ]
+}

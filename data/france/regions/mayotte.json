@@ -1,0 +1,44 @@
+{
+  "slug": "mayotte",
+  "name": "Mayotte",
+  "nation": "Overseas France",
+  "tagline": "Overseas France · 1 Notable Landmarks",
+  "bbox": [
+    45.0425,
+    -12.9892,
+    45.2909,
+    -12.6472
+  ],
+  "camera": {
+    "center": [
+      45.1337,
+      -12.8182
+    ],
+    "zoom": 10.6,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "mayotte-mosqu-e-de-tsingoni",
+      "name": "Mosquée de Tsingoni",
+      "built": 1538,
+      "yearDisplay": "1538",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": -12.7898,
+      "lng": 45.1065,
+      "condition": "Mosque in Mayotte, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tsingoni_Mosque",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Tsingoni Mosque",
+      "location": "Mayotte, Overseas France",
+      "summary": "Mosquée de Tsingoni — Mosque in Mayotte, France."
+    }
+  ]
+}

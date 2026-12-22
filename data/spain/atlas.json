@@ -1,0 +1,70 @@
+{
+  "title": "Spain",
+  "unit": "region",
+  "unitPlural": "Regions",
+  "allSlug": "all-spain",
+  "allName": "All Spain",
+  "allCamera": {
+    "center": [
+      -2.9643,
+      39.8953
+    ],
+    "zoom": 5.5,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "groups": [
+    "Northern Spain",
+    "Eastern Spain",
+    "Central Spain",
+    "Southern Spain",
+    "Spanish Islands"
+  ],
+  "groupCameras": {
+    "Northern Spain": {
+      "center": [
+        -5.0185,
+        42.7997
+      ],
+      "zoom": 5.5,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Eastern Spain": {
+      "center": [
+        0.4896,
+        40.1499
+      ],
+      "zoom": 6.2,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Central Spain": {
+      "center": [
+        -4.2304,
+        40.5888
+      ],
+      "zoom": 6.2,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Southern Spain": {
+      "center": [
+        -4.5857,
+        36.9981
+      ],
+      "zoom": 6.2,
+      "pitch": 40,
+      "bearing": 0
+    },
+    "Spanish Islands": {
+      "center": [
+        -6.9151,
+        33.8608
+      ],
+      "zoom": 4.0,
+      "pitch": 40,
+      "bearing": 0
+    }
+  }
+}

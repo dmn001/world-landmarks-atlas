@@ -1,0 +1,167 @@
+{
+  "slug": "yazd",
+  "name": "Yazd",
+  "nation": "Central Iran",
+  "tagline": "Central Iran · 7 Notable Landmarks",
+  "bbox": [
+    52.8241,
+    29.7932,
+    58.2244,
+    35.2013
+  ],
+  "camera": {
+    "center": [
+      55.5243,
+      32.4973
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "yazd-amir-chakhmaq-square",
+      "name": "Amir Chakhmaq Square",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 31.893673,
+      "lng": 54.369575,
+      "condition": "Square in Yazd, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amir_Chakhmaq_Complex",
+      "notability": 39,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Amir Chakhmaq Complex",
+      "location": "Yazd, Central Iran",
+      "summary": "Amir Chakhmaq Square — Square in Yazd, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "yazd-jameh-mosque-of-fahraj",
+      "name": "Jameh Mosque of Fahraj",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 31.764167,
+      "lng": 54.581528,
+      "condition": "Mosque in Yazd County, Iranian national heritage site in Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jameh_Mosque_of_Fahraj",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Yazd, Central Iran",
+      "summary": "Jameh Mosque of Fahraj — Mosque in Yazd County, Iranian national heritage site in Iran."
+    },
+    {
+      "id": "yazd-kurit-dam",
+      "name": "Kurit Dam",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 33.436528,
+      "lng": 57.241806,
+      "condition": "Dam in Tabas County, Iranian national heritage site in Yazd, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kurit_Dam",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Yazd, Central Iran",
+      "summary": "Kurit Dam — Dam in Tabas County, Iranian national heritage site in Yazd, Iran."
+    },
+    {
+      "id": "yazd-narin-castle-meybod",
+      "name": "Narin Castle (Meybod)",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 32.226111,
+      "lng": 54.014444,
+      "condition": "Castle in Meybod, Iranian national heritage site in Yazd, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Naryn_Castle,_Meybod",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Naryn Castle, Meybod",
+      "location": "Yazd, Central Iran",
+      "summary": "Narin Castle (Meybod) — Castle in Meybod, Iranian national heritage site in Yazd, Iran."
+    },
+    {
+      "id": "yazd-towers-of-silence-in-yazd",
+      "name": "Towers of Silence in Yazd",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 31.823913,
+      "lng": 54.356569,
+      "condition": "Historic site in Yazd, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yazd_Tower_of_Silence",
+      "notability": 42,
+      "themes": [],
+      "aliases": "Yazd Tower of Silence",
+      "location": "Yazd, Central Iran",
+      "summary": "Towers of Silence in Yazd — Historic site in Yazd, Iran."
+    },
+    {
+      "id": "yazd-chak-chak",
+      "name": "Chak Chak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 32.348094,
+      "lng": 54.408622,
+      "condition": "Village in Yazd, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chak_Chak,_Yazd",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Chak Chak, Yazd",
+      "location": "Yazd, Central Iran",
+      "summary": "Chak Chak — Village in Yazd, Iran."
+    },
+    {
+      "id": "yazd-mount-shir",
+      "name": "Mount Shir",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 31.603889,
+      "lng": 54.066111,
+      "condition": "Mountain in Taft County, Yazd, Iran",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shir_Kuh",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Shir Kuh",
+      "location": "Yazd, Central Iran",
+      "summary": "Mount Shir — Mountain in Taft County, Yazd, Iran."
+    }
+  ]
+}

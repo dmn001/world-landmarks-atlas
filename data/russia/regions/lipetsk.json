@@ -1,0 +1,43 @@
+{
+  "slug": "lipetsk",
+  "name": "Lipetsk",
+  "nation": "Central Russia",
+  "tagline": "Central Russia · 1 Notable Landmarks",
+  "bbox": [
+    37.7118,
+    51.879,
+    40.7028,
+    53.5924
+  ],
+  "camera": {
+    "center": [
+      39.2073,
+      52.7357
+    ],
+    "zoom": 8.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "lipetsk-shukhov-tower-in-polibino",
+      "name": "Shukhov tower in Polibino",
+      "built": 1895,
+      "yearDisplay": "1895",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 53.500189,
+      "lng": 38.982606,
+      "condition": "Hyperboloid tower in Lipetsk Oblast, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shukhov_Tower_in_Polibino",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Lipetsk, Central Russia",
+      "summary": "Shukhov tower in Polibino — Hyperboloid tower in Lipetsk Oblast, Russia."
+    }
+  ]
+}

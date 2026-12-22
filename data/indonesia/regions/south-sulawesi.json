@@ -1,0 +1,203 @@
+{
+  "slug": "south-sulawesi",
+  "name": "South Sulawesi",
+  "nation": "Sulawesi",
+  "tagline": "Sulawesi · 9 Notable Landmarks",
+  "bbox": [
+    119.3528,
+    -7.4169,
+    121.8371,
+    -1.8377
+  ],
+  "camera": {
+    "center": [
+      120.5746,
+      -3.7708
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "south-sulawesi-fort-rotterdam",
+      "name": "Fort Rotterdam",
+      "built": 1545,
+      "yearDisplay": "1545",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": -5.13439,
+      "lng": 119.40575,
+      "condition": "Dutch fort built in Makassar on the island of Sulawesi in Indonesia during the 1670s",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Rotterdam",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "South Sulawesi, Sulawesi",
+      "summary": "Fort Rotterdam — Dutch fort built in Makassar on the island of Sulawesi in Indonesia during the 1670s."
+    },
+    {
+      "id": "south-sulawesi-prehistoric-cave-sites-in-maros-pangkep",
+      "name": "Prehistoric Cave Sites in Maros-Pangkep",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": -4.912639,
+      "lng": 119.745833,
+      "condition": "Tentative World Heritage Site in South Sulawesi, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Caves_in_the_Maros-Pangkep_karst",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Caves in the Maros-Pangkep karst",
+      "location": "South Sulawesi, Sulawesi",
+      "summary": "Prehistoric Cave Sites in Maros-Pangkep — Tentative World Heritage Site in South Sulawesi, Indonesia."
+    },
+    {
+      "id": "south-sulawesi-buntu-rantemario",
+      "name": "Buntu Rantemario",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -3.385,
+      "lng": 120.024167,
+      "condition": "Mountain in South Sulawesi, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Latimojong",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Mount Latimojong",
+      "location": "South Sulawesi, Sulawesi",
+      "summary": "Buntu Rantemario — Mountain in South Sulawesi, Indonesia."
+    },
+    {
+      "id": "south-sulawesi-lake-matano",
+      "name": "Lake Matano",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -2.4714,
+      "lng": 121.3298,
+      "location": "South Sulawesi, Sulawesi",
+      "condition": "Lake in South Sulawesi, Indonesia",
+      "summary": "Lake Matano — Lake in South Sulawesi, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Matano",
+      "notability": 53
+    },
+    {
+      "id": "south-sulawesi-lake-tempe",
+      "name": "Lake Tempe",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -4.1178,
+      "lng": 119.9527,
+      "condition": "Lake in South Sulawesi, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Tempe",
+      "notability": 34,
+      "themes": [
+        "nature"
+      ],
+      "location": "South Sulawesi, Sulawesi",
+      "summary": "Lake Tempe — Lake in South Sulawesi, Indonesia."
+    },
+    {
+      "id": "south-sulawesi-lake-towuti",
+      "name": "Lake Towuti",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -2.76258,
+      "lng": 121.52232,
+      "condition": "Lake in South Sulawesi, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Towuti",
+      "notability": 38,
+      "themes": [
+        "nature"
+      ],
+      "location": "South Sulawesi, Sulawesi",
+      "summary": "Lake Towuti — Lake in South Sulawesi, Indonesia."
+    },
+    {
+      "id": "south-sulawesi-taka-bone-rate-national-park",
+      "name": "Taka Bone Rate National Park",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -6.683333,
+      "lng": 121.15,
+      "condition": "National park in South Sulawesi, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taka_Bonerate_National_Park",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "South Sulawesi, Sulawesi",
+      "summary": "Taka Bone Rate National Park — National park in South Sulawesi, Indonesia."
+    },
+    {
+      "id": "south-sulawesi-bantimurung-bulusaraung-national-park",
+      "name": "Bantimurung – Bulusaraung National Park",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -4.9,
+      "lng": 119.75,
+      "condition": "National park in South Sulawesi, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bantimurung–Bulusaraung_National_Park",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "South Sulawesi, Sulawesi",
+      "summary": "Bantimurung – Bulusaraung National Park — National park in South Sulawesi, Indonesia."
+    },
+    {
+      "id": "south-sulawesi-jesus-buntu-burake",
+      "name": "Jesus Buntu Burake",
+      "built": 2015,
+      "yearDisplay": "2015",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -3.095163,
+      "lng": 119.866368,
+      "condition": "Statue in South Sulawesi, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jesus_Buntu_Burake",
+      "notability": 30,
+      "themes": [],
+      "location": "South Sulawesi, Sulawesi",
+      "summary": "Jesus Buntu Burake — Statue in South Sulawesi, Indonesia."
+    }
+  ]
+}

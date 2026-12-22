@@ -1,0 +1,103 @@
+{
+  "slug": "central-kalimantan",
+  "name": "Central Kalimantan",
+  "nation": "Kalimantan",
+  "tagline": "Kalimantan · 4 Notable Landmarks",
+  "bbox": [
+    110.7542,
+    -3.572,
+    115.8166,
+    0.7401
+  ],
+  "camera": {
+    "center": [
+      113.2854,
+      -1.416
+    ],
+    "zoom": 6.2,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "central-kalimantan-borneo-lowland-rain-forests",
+      "name": "Borneo lowland rain forests",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -2.0,
+      "lng": 114.0,
+      "condition": "Ecoregion of Borneo in Central Kalimantan, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Borneo_lowland_rain_forests",
+      "notability": 45,
+      "themes": [
+        "nature"
+      ],
+      "location": "Central Kalimantan, Kalimantan",
+      "summary": "Borneo lowland rain forests — Ecoregion of Borneo in Central Kalimantan, Indonesia."
+    },
+    {
+      "id": "central-kalimantan-tanjung-puting",
+      "name": "Tanjung Puting",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -2.88,
+      "lng": 111.88,
+      "location": "Central Kalimantan, Kalimantan",
+      "condition": "National park in Central Kalimantan, Indonesia",
+      "summary": "Tanjung Puting — National park in Central Kalimantan, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tanjung_Puting",
+      "notability": 56
+    },
+    {
+      "id": "central-kalimantan-bukit-baka-bukit-raya-national-park",
+      "name": "Bukit Baka Bukit Raya National Park",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -0.783333,
+      "lng": 112.616667,
+      "condition": "National park in Kalimantan (Borneo), Central Kalimantan, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bukit_Baka_Bukit_Raya_National_Park",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Central Kalimantan, Kalimantan",
+      "summary": "Bukit Baka Bukit Raya National Park — National park in Kalimantan (Borneo), Central Kalimantan, Indonesia."
+    },
+    {
+      "id": "central-kalimantan-sabangau-national-park",
+      "name": "Sabangau National Park",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": -2.55,
+      "lng": 113.83,
+      "condition": "National park in Central Kalimantan, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sabangau_National_Park",
+      "notability": 43,
+      "themes": [
+        "nature"
+      ],
+      "location": "Central Kalimantan, Kalimantan",
+      "summary": "Sabangau National Park — National park in Central Kalimantan, Indonesia."
+    }
+  ]
+}

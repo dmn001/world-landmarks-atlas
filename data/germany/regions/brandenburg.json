@@ -1,0 +1,1040 @@
+{
+  "slug": "brandenburg",
+  "name": "Brandenburg",
+  "nation": "Eastern Germany",
+  "tagline": "Eastern Germany · 50 Notable Landmarks",
+  "bbox": [
+    11.2741,
+    51.348,
+    14.7614,
+    53.5438
+  ],
+  "camera": {
+    "center": [
+      13.0177,
+      52.4459
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "brandenburg-dom-st-peter-und-paul-in-brandenburg",
+      "name": "Dom St.Peter und Paul in Brandenburg",
+      "built": 1165,
+      "yearDisplay": "1165",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 52.4152,
+      "lng": 12.5674,
+      "condition": "Church building in Brandenburg state, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Peter_and_Paul_Cathedral,_Brandenburg",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "St. Peter and Paul Cathedral, Brandenburg",
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Dom St.Peter und Paul in Brandenburg — Church building in Brandenburg state, Germany."
+    },
+    {
+      "id": "brandenburg-city-palace",
+      "name": "City Palace",
+      "built": 1662,
+      "yearDisplay": "1662",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 52.394722,
+      "lng": 13.060556,
+      "condition": "Building in Potsdam, Germany, former residence of the Prussian kings, seat of the Brandenburg Landtag",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/City_Palace,_Potsdam",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "City Palace, Potsdam",
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "City Palace — Building in Potsdam, Germany, former residence of the Prussian kings, seat of the Brandenburg Landtag."
+    },
+    {
+      "id": "brandenburg-leibniz-institute-for-astrophysics-potsdam",
+      "name": "Leibniz Institute for Astrophysics Potsdam",
+      "built": 1700,
+      "yearDisplay": "1700",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "renaissance",
+      "lat": 52.405,
+      "lng": 13.1042,
+      "condition": "Research facility for astrophysics in Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Leibniz_Institute_for_Astrophysics_Potsdam",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Leibniz Institute for Astrophysics Potsdam — Research facility for astrophysics in Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-sanssouci",
+      "name": "Sanssouci",
+      "built": 1745,
+      "yearDisplay": "1745",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 52.403257,
+      "lng": 13.038626,
+      "location": "Brandenburg, Eastern Germany",
+      "condition": "Palace in Potsdam, Brandenburg, Germany",
+      "summary": "Sanssouci — Palace in Potsdam, Brandenburg, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanssouci",
+      "notability": 100
+    },
+    {
+      "id": "brandenburg-ruinenberg",
+      "name": "Ruinenberg",
+      "built": 1748,
+      "yearDisplay": "1748",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "renaissance",
+      "lat": 52.409722,
+      "lng": 13.038611,
+      "condition": "Hill between Potsdam-Bornstedt and Potsdamer Jägervorstadt in Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ruinenberg",
+      "notability": 42,
+      "themes": [
+        "nature"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Ruinenberg — Hill between Potsdam-Bornstedt and Potsdamer Jägervorstadt in Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-nauener-tor",
+      "name": "Nauener Tor",
+      "built": 1755,
+      "yearDisplay": "1755",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "renaissance",
+      "lat": 52.4035,
+      "lng": 13.0578,
+      "condition": "City gate in Potsdam, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nauener_Tor",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Nauener Tor — City gate in Potsdam, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-new-palace",
+      "name": "New Palace",
+      "built": 1760,
+      "yearDisplay": "1760",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 52.401301,
+      "lng": 13.01603,
+      "condition": "Palace in Sanssouci, Potsdam, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Palace,_Potsdam",
+      "notability": 62,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "New Palace, Potsdam",
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "New Palace — Palace in Sanssouci, Potsdam, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-sanssouci-picture-gallery",
+      "name": "Sanssouci Picture Gallery",
+      "built": 1764,
+      "yearDisplay": "1764",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 52.4038,
+      "lng": 13.041,
+      "condition": "Art museum in Sanssouci, Potsdam, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanssouci_Picture_Gallery",
+      "notability": 41,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Sanssouci Picture Gallery — Art museum in Sanssouci, Potsdam, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-antique-temple",
+      "name": "Antique Temple",
+      "built": 1768,
+      "yearDisplay": "1768",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 52.40222,
+      "lng": 13.01889,
+      "condition": "Mausoleum in Sanssouci, Potsdam, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Antique_Temple",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Antique Temple — Mausoleum in Sanssouci, Potsdam, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-marmorpalais",
+      "name": "Marmorpalais",
+      "built": 1787,
+      "yearDisplay": "1787",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 52.412672,
+      "lng": 13.06975,
+      "condition": "Château in Potsdam, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Marmorpalais",
+      "notability": 51,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Marmorpalais — Château in Potsdam, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-new-garden",
+      "name": "New Garden",
+      "built": 1787,
+      "yearDisplay": "1787",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 52.415556,
+      "lng": 13.069444,
+      "condition": "Park in Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Garden,_Potsdam",
+      "notability": 36,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "New Garden, Potsdam",
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "New Garden — Park in Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-charlottenhof-palace",
+      "name": "Charlottenhof Palace",
+      "built": 1825,
+      "yearDisplay": "1825",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 52.3955,
+      "lng": 13.0259,
+      "condition": "Palace in Sanssouci, Potsdam, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Charlottenhof_Palace",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Charlottenhof Palace — Palace in Sanssouci, Potsdam, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-alexandrowka",
+      "name": "Alexandrowka",
+      "built": 1826,
+      "yearDisplay": "1826",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.41056,
+      "lng": 13.05694,
+      "condition": "Russian architectural ensemble in Potsdam, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alexandrowka_(Potsdam)",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Alexandrowka — Russian architectural ensemble in Potsdam, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-alexander-nevsky-memorial-church",
+      "name": "Alexander Nevsky Memorial Church",
+      "built": 1829,
+      "yearDisplay": "1829",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 52.415183,
+      "lng": 13.057717,
+      "condition": "Church in Potsdam, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alexander_Nevsky_Memorial_Church",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Alexander Nevsky Memorial Church — Church in Potsdam, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-babelsberg-park",
+      "name": "Babelsberg Park",
+      "built": 1833,
+      "yearDisplay": "1833",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.405386,
+      "lng": 13.092721,
+      "condition": "UNESCO World Heritage Site · Park in the city of Potsdam, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Babelsberg_Park",
+      "notability": 57,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Babelsberg Park — UNESCO World Heritage Site · Park in the city of Potsdam, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-babelsberg-palace",
+      "name": "Babelsberg Palace",
+      "built": 1835,
+      "yearDisplay": "1835",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 52.4076,
+      "lng": 13.0933,
+      "location": "Brandenburg, Eastern Germany",
+      "condition": "UNESCO World Heritage Site · Palace in Potsdam, Brandenburg, Germany",
+      "summary": "Babelsberg Palace — UNESCO World Heritage Site · Palace in Potsdam, Brandenburg, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Babelsberg_Palace",
+      "notability": 71
+    },
+    {
+      "id": "brandenburg-church-of-the-redeemer",
+      "name": "Church of the Redeemer",
+      "built": 1844,
+      "yearDisplay": "1844",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 52.424639,
+      "lng": 13.096472,
+      "condition": "UNESCO World Heritage Site · Church in Potsdam, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_the_Redeemer,_Sacrow",
+      "notability": 59,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Church of the Redeemer, Sacrow",
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Church of the Redeemer — UNESCO World Heritage Site · Church in Potsdam, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-berga-concentration-camp",
+      "name": "Berga concentration camp",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 51.733333,
+      "lng": 13.383333,
+      "condition": "Subcamp of Buchenwald concentration camp in Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berga_concentration_camp",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Berga concentration camp — Subcamp of Buchenwald concentration camp in Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-brandenburg-gate-q695045",
+      "name": "Brandenburg Gate",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 52.3995,
+      "lng": 13.048,
+      "condition": "Triumphal arch in Potsdam, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brandenburg_Gate_(Potsdam)",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Brandenburg Gate — Triumphal arch in Potsdam, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-carinhall",
+      "name": "Carinhall",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 53.0086,
+      "lng": 13.6364,
+      "condition": "Hermann Göring's country residence in Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Carinhall",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Carinhall — Hermann Göring's country residence in Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-elbe-havel-canal",
+      "name": "Elbe–Havel Canal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 52.3925,
+      "lng": 12.381944,
+      "condition": "Canal in Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elbe–Havel_Canal",
+      "notability": 39,
+      "themes": [],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Elbe–Havel Canal — Canal in Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-finow-canal",
+      "name": "Finow Canal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 52.85,
+      "lng": 13.4,
+      "condition": "Canal in Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Finow_Canal",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Finow Canal — Canal in Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-oder-havel-canal",
+      "name": "Oder–Havel Canal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 52.866667,
+      "lng": 14.033333,
+      "condition": "Canal in Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oder–Havel_Canal",
+      "notability": 38,
+      "themes": [],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Oder–Havel Canal — Canal in Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-oranienburg-concentration-camp",
+      "name": "Oranienburg concentration camp",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.75,
+      "lng": 13.2333,
+      "condition": "German concentration camp in Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oranienburg_concentration_camp",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Oranienburg concentration camp — German concentration camp in Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-palaces-and-parks-of-potsdam-and-berlin",
+      "name": "Palaces and Parks of Potsdam and Berlin",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 52.4,
+      "lng": 13.033333,
+      "location": "Brandenburg, Eastern Germany",
+      "condition": "World Heritage site in Brandenburg, Germany",
+      "summary": "Palaces and Parks of Potsdam and Berlin — World Heritage site in Brandenburg, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palaces_and_Parks_of_Potsdam_and_Berlin",
+      "notability": 87
+    },
+    {
+      "id": "brandenburg-rheinsberg-palace",
+      "name": "Rheinsberg Palace",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 53.0986,
+      "lng": 12.8894,
+      "condition": "Palace in Rheinsberg, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rheinsberg_Palace",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Rheinsberg Palace — Palace in Rheinsberg, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-sachsenhausen-concentration-camp",
+      "name": "Sachsenhausen concentration camp",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 52.7662,
+      "lng": 13.2624,
+      "location": "Brandenburg, Eastern Germany",
+      "condition": "Nazi concentration camp in Oranienburg, Germany (1936-1945)",
+      "summary": "Sachsenhausen concentration camp — Nazi concentration camp in Oranienburg, Germany (1936-1945).",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sachsenhausen_concentration_camp",
+      "notability": 90
+    },
+    {
+      "id": "brandenburg-stalag-iii-a",
+      "name": "Stalag III-A",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.0912,
+      "lng": 13.1303,
+      "condition": "German World War II prisoner-of-war camp at Luckenwalde, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stalag_III-A",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Stalag III-A — German World War II prisoner-of-war camp at Luckenwalde, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-stalag-iv-b",
+      "name": "Stalag IV-B",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 51.4499,
+      "lng": 13.2819,
+      "condition": "German prisoner of war camp in Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stalag_IV-B",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Stalag IV-B — German prisoner of war camp in Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-temple-of-friendship",
+      "name": "Temple of Friendship",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 52.400556,
+      "lng": 13.018889,
+      "condition": "Temple in Sanssouci, Potsdam, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Friendship",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Temple of Friendship — Temple in Sanssouci, Potsdam, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-villa-carlshagen",
+      "name": "Villa Carlshagen",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.380984,
+      "lng": 13.020493,
+      "condition": "Building in Potsdam, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Villa_Carlshagen",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Villa Carlshagen — Building in Potsdam, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-youth-protection-camp-uckermark",
+      "name": "Youth Protection Camp Uckermark",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 53.187778,
+      "lng": 13.180556,
+      "condition": "Concentration camp in Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Uckermark_concentration_camp",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Uckermark concentration camp",
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Youth Protection Camp Uckermark — Concentration camp in Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-orangery-palace",
+      "name": "Orangery Palace",
+      "built": 1851,
+      "yearDisplay": "1851",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.405,
+      "lng": 13.0296,
+      "condition": "Palace in the Sanssouci Park of Potsdam, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Orangery_Palace",
+      "notability": 52,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Orangery Palace — Palace in the Sanssouci Park of Potsdam, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-church-of-peace",
+      "name": "Church of Peace",
+      "built": 1854,
+      "yearDisplay": "1854",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 52.400966,
+      "lng": 13.043411,
+      "condition": "Church in Potsdam, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Peace,_Potsdam",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Church of Peace, Potsdam",
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Church of Peace — Church in Potsdam, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-belvedere-on-the-pfingstberg",
+      "name": "Belvedere on the Pfingstberg",
+      "built": 1900,
+      "yearDisplay": "1900",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 52.4187,
+      "lng": 13.059,
+      "condition": "World Heritage Site in Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Belvedere_on_the_Pfingstberg",
+      "notability": 60,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Belvedere on the Pfingstberg — World Heritage Site in Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-glienicke-bridge",
+      "name": "Glienicke Bridge",
+      "built": 1907,
+      "yearDisplay": "1907",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 52.413333,
+      "lng": 13.090278,
+      "condition": "Bridge over the Havel river near Potsdam, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glienicke_Bridge",
+      "notability": 68,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Glienicke Bridge — Bridge over the Havel river near Potsdam, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-s-dwestkirchhof-stahnsdorf",
+      "name": "Südwestkirchhof Stahnsdorf",
+      "built": 1909,
+      "yearDisplay": "1909",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.3889,
+      "lng": 13.1806,
+      "condition": "German cemetery in Stahnsdorf, a city outside of Berlin in Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stahnsdorf_South-Western_Cemetery",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Stahnsdorf South-Western Cemetery",
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Südwestkirchhof Stahnsdorf — German cemetery in Stahnsdorf, a city outside of Berlin in Germany."
+    },
+    {
+      "id": "brandenburg-cecilienhof",
+      "name": "Cecilienhof",
+      "built": 1914,
+      "yearDisplay": "1914",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 52.419167,
+      "lng": 13.070833,
+      "condition": "Historic Prussian palace and museum in Potsdam, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cecilienhof",
+      "notability": 70,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Cecilienhof — Historic Prussian palace and museum in Potsdam, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-einstein-tower",
+      "name": "Einstein Tower",
+      "built": 1919,
+      "yearDisplay": "1919",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 52.378889,
+      "lng": 13.063611,
+      "condition": "Astrophysical observatory in Potsdam, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Einstein_Tower",
+      "notability": 65,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Einstein Tower — Astrophysical observatory in Potsdam, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-brandenburg-g-rden-prison",
+      "name": "Brandenburg-Görden Prison",
+      "built": 1927,
+      "yearDisplay": "1927",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.4219,
+      "lng": 12.4716,
+      "condition": "Prison in Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brandenburg-Görden_Prison",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Brandenburg-Görden Prison — Prison in Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-adgb-trade-union-school",
+      "name": "ADGB Trade Union School",
+      "built": 1930,
+      "yearDisplay": "1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.7065,
+      "lng": 13.544,
+      "condition": "Architectural structure in Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/ADGB_Trade_Union_School",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "ADGB Trade Union School — Architectural structure in Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-leag-energie-stadion",
+      "name": "LEAG Energie Stadion",
+      "built": 1930,
+      "yearDisplay": "1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 51.751389,
+      "lng": 14.345556,
+      "condition": "Football stadium in Cottbus, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadion_der_Freundschaft_(Cottbus)",
+      "notability": 45,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Stadion der Freundschaft (Cottbus)",
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "LEAG Energie Stadion — Football stadium in Cottbus, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-ravensbr-ck-concentration-camp",
+      "name": "Ravensbrück concentration camp",
+      "built": 1938,
+      "yearDisplay": "1938",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 53.189875,
+      "lng": 13.168809,
+      "location": "Brandenburg, Eastern Germany",
+      "condition": "Nazi women's concentration camp in Brandenburg, Germany (1938-1945)",
+      "summary": "Ravensbrück concentration camp — Nazi women's concentration camp in Brandenburg, Germany (1938-1945).",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ravensbrück_concentration_camp",
+      "notability": 91
+    },
+    {
+      "id": "brandenburg-villa-bogensee",
+      "name": "Villa Bogensee",
+      "built": 1939,
+      "yearDisplay": "1939",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.774167,
+      "lng": 13.526389,
+      "condition": "Building complex in Wandlitz, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Villa_Bogensee",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Villa Bogensee — Building complex in Wandlitz, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-bogensee",
+      "name": "Bogensee",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 52.773,
+      "lng": 13.5308,
+      "condition": "Lake in Wandlitz, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bogensee",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Bogensee — Lake in Wandlitz, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-senftenberger-see",
+      "name": "Senftenberger See",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 51.5,
+      "lng": 14.016667,
+      "condition": "Lake in Oberspreewald-Lausitz District, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Senftenberg",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Lake Senftenberg",
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Senftenberger See — Lake in Oberspreewald-Lausitz District, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-karl-liebknecht-stadion",
+      "name": "Karl-Liebknecht-Stadion",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 52.399083,
+      "lng": 13.094806,
+      "condition": "Association football stadium in Potsdam, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karl-Liebknecht-Stadion",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Karl-Liebknecht-Stadion — Association football stadium in Potsdam, Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-eurospeedway-lausitz",
+      "name": "EuroSpeedway Lausitz",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 51.5317,
+      "lng": 13.9289,
+      "condition": "German race track in Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lausitzring",
+      "notability": 55,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Lausitzring",
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "EuroSpeedway Lausitz — German race track in Brandenburg, Germany."
+    },
+    {
+      "id": "brandenburg-wikipedia-monument",
+      "name": "Wikipedia Monument",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 52.349306,
+      "lng": 14.560361,
+      "location": "Brandenburg, Eastern Germany",
+      "condition": "Sculpture in Poland, Brandenburg",
+      "summary": "Wikipedia Monument — Sculpture in Poland, Brandenburg.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wikipedia_Monument",
+      "notability": 87
+    },
+    {
+      "id": "brandenburg-museum-barberini",
+      "name": "Museum Barberini",
+      "built": 2016,
+      "yearDisplay": "2016",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 52.395169,
+      "lng": 13.062282,
+      "condition": "Art museum in Potsdam, Brandenburg, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_Barberini",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Brandenburg, Eastern Germany",
+      "summary": "Museum Barberini — Art museum in Potsdam, Brandenburg, Germany."
+    }
+  ]
+}

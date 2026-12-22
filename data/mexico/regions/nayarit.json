@@ -1,0 +1,43 @@
+{
+  "slug": "nayarit",
+  "name": "Nayarit",
+  "nation": "Central Mexico",
+  "tagline": "Central Mexico · 1 Notable Landmarks",
+  "bbox": [
+    -106.6889,
+    20.6852,
+    -103.9447,
+    23.0374
+  ],
+  "camera": {
+    "center": [
+      -104.8387,
+      21.8613
+    ],
+    "zoom": 7.0,
+    "pitch": 48,
+    "bearing": 0
+  },
+  "landmarks": [
+    {
+      "id": "nayarit-ceboruco",
+      "name": "Ceboruco",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 21.124923,
+      "lng": -104.508707,
+      "condition": "Volcano in central western Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ceboruco",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Nayarit, Central Mexico",
+      "summary": "Ceboruco — Volcano in central western Mexico."
+    }
+  ]
+}
