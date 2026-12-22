@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from app import app, load_all_landmarks
+from app import app, get_regions_dir, load_all_landmarks
 from pipeline.config import CATEGORY_PRIORITY, P31_CATEGORY_MAP
 from pipeline.curate import (
     curate_from_db,
@@ -380,6 +380,15 @@ class ServedExtrasTest(unittest.TestCase):
             self.assertTrue(overview["tagline"].startswith(f"{len(ids):,} Landmarks"), overview["tagline"])
         self.assertEqual(client.get("/api/atlas/world/extras/99_99").status_code, 404)
         self.assertEqual(client.get("/api/atlas/vegas/meta").get_json()["extraTiles"], [])
+
+    def test_every_landmark_era_has_a_filter(self) -> None:
+        for atlas in ("world", "us", "uk"):
+            files = list(get_regions_dir(atlas).glob("*.json"))
+            self.assertTrue(files, atlas)
+            for path in files:
+                doc = json.loads(path.read_text(encoding="utf-8"))
+                eras = {era["id"] for era in doc["eras"]}
+                self.assertLessEqual({place["era"] for place in doc["landmarks"]}, eras, path.name)
 
 
 if __name__ == "__main__":

@@ -713,7 +713,7 @@ html, body {
 .mouse-hint {
   position: absolute;
   left: 8px;
-  bottom: calc(var(--dock-h) + 8px);
+  bottom: calc(var(--dock-h) + 34px); /* above the map credits, which must stay readable */
   z-index: 480;
   padding: 5px 10px;
   border-radius: 8px;
@@ -751,6 +751,29 @@ html, body {
 .text-size .action-btn:last-child { border-radius: 0 8px 8px 0; }
 .text-size .action-btn:nth-child(2) { flex: 1; border-inline: 0; white-space: nowrap; }
 .text-size .action-btn:disabled { opacity: 0.45; cursor: default; }
+
+/* Shown when an atlas or region fails to load */
+.load-error {
+  position: absolute;
+  left: 50%;
+  top: 72px;
+  transform: translateX(-50%);
+  z-index: 575;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: max-content;
+  max-width: calc(100% - 16px);
+  padding: 8px 10px 8px 14px;
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+  background: var(--bg-card);
+  color: var(--text-main);
+  font-size: 0.82rem;
+  box-shadow: var(--shadow);
+}
+.load-error.hidden { display: none; }
+.load-error button { flex-shrink: 0; }
 
 /* Tour controls */
 .tour-bar {

@@ -33,7 +33,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=23" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=24" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -213,6 +213,11 @@
         3D Mode · Drag: Rotate &amp; Orbit · Right-drag, Shift+drag or Arrow keys: Pan · Scroll: Zoom
       </div>
 
+      <div id="loadError" class="load-error hidden" role="alert">
+        <span>Could not load the places. Check your connection.</span>
+        <button id="loadRetryBtn" class="action-btn" type="button">Try again</button>
+      </div>
+
       <!-- Tour controls, shown while a tour runs -->
       <div id="tourBar" class="tour-bar hidden" role="group" aria-label="Tour controls">
         <button id="tourPrevBtn" type="button" title="Previous place (Left arrow)" aria-label="Previous place">‹</button>
@@ -290,6 +295,6 @@
     </main>
   </div>
 
-  <script src="{{ url_for('static', filename='app.js') }}?v=29"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=30"></script>
 </body>
 </html>

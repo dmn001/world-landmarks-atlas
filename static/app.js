@@ -208,6 +208,33 @@
     } catch (_) {}
   }
 
+  async function fetchJson(url) {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.json();
+  }
+
+  // Search ignores case, accents, apostrophes and full stops: "st pauls" finds "St Paul's"
+  const PLAIN_LETTERS = { ß: "ss", æ: "ae", œ: "oe", ø: "o", đ: "d", ð: "d", þ: "th", ł: "l", ı: "i" };
+
+  function searchText(str) {
+    return String(str)
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\p{M}'’‘ʻʼ`.]/gu, "")
+      .replace(/[ßæœøđðþłı]/g, (c) => PLAIN_LETTERS[c]);
+  }
+
+  const itemSearchTexts = new WeakMap(); // place -> its searchable text
+
+  function itemSearchText(item) {
+    if (!itemSearchTexts.has(item)) {
+      const parts = [item.name, item.summary, item.location, item.condition, item.yearDisplay, item.regionName, item.groupName];
+      itemSearchTexts.set(item, searchText(parts.map((part) => part || "").join(" ")));
+    }
+    return itemSearchTexts.get(item);
+  }
+
   /* ---------------- TIMELINE MATH ---------------- */
 
   function posToYear(pos) {
@@ -592,7 +619,7 @@
   }
 
   function scheduleViewRefresh() {
-    if (!state.viewOnly || viewHeld) return;
+    if (!state.viewOnly || viewHeld || state.orbiting) return; // the list would jump about during an orbit
     clearTimeout(viewTimer);
     viewTimer = setTimeout(refreshView, 180);
   }
@@ -638,6 +665,7 @@
   }
 
   function getFilteredLandmarks(wholeRegionForMap = false) {
+    const query = searchText(state.search);
     const viewIds = state.viewOnly && !wholeRegionForMap ? state.viewIds : null;
     const matches = (item) => {
       if (viewIds && !viewIds.has(item.id)) return false;
@@ -659,23 +687,7 @@
         }
       }
 
-      if (state.search) {
-        const q = state.search.toLowerCase();
-        const hay = [
-          item.name,
-          item.summary,
-          item.location,
-          item.condition,
-          item.yearDisplay,
-          item.regionName || "",
-          item.groupName || "",
-        ]
-          .join(" ")
-          .toLowerCase();
-        if (!hay.includes(q)) return false;
-      }
-
-      return true;
+      return !query || itemSearchText(item).includes(query);
     };
     // While the map flies to a region there is no view yet, so list that region
     const flying = state.viewOnly && !state.viewIds && !wholeRegionForMap;
@@ -1338,6 +1350,13 @@
     });
     mlMap.on("moveend", (e) => {
       if (keyPanning) return; // one per frame; the last one comes when the glide ends
+      if (e.orbit) {
+        // Also one per frame: only load the places that turn into view, now and then
+        if (performance.now() - orbitRefreshedAt < 1000) return;
+        orbitRefreshedAt = performance.now();
+        refreshExtras();
+        return;
+      }
       savePrefs();
       // A resize also ends in moveend, but the user has not moved the map
       if (!mapResizing) viewHeld = Boolean(e.keepView);
@@ -1441,6 +1460,8 @@
 
     canvas.addEventListener("mousedown", (e) => {
       if (state.orbiting) setOrbiting(false);
+      // preventDefault below would leave the cursor in the search box, and the arrow keys with it
+      document.activeElement?.blur();
 
       if (!state.is3D) {
         if (e.button === 0 || e.button === 1 || e.button === 2) {
@@ -1550,6 +1571,11 @@
 
   let shiftHeld = false;
 
+  function zoomByKey(direction) {
+    pauseTour();
+    if (mlMap) mlMap.easeTo({ zoom: mlMap.getZoom() + direction });
+  }
+
   function setupKeyboard() {
     const typing = (el) => el.closest && el.closest('input:not([type="checkbox"]), select, textarea, [contenteditable="true"]');
     document.addEventListener("keydown", (e) => {
@@ -1573,9 +1599,9 @@
       }
       if (e.repeat && e.key !== "+" && e.key !== "=" && e.key !== "-") return;
       const actions = {
-        "+": () => mlMap && mlMap.zoomIn(),
-        "=": () => mlMap && mlMap.zoomIn(),
-        "-": () => mlMap && mlMap.zoomOut(),
+        "+": () => zoomByKey(1),
+        "=": () => zoomByKey(1),
+        "-": () => zoomByKey(-1),
         "/": () => {
           setSidebarOpen(true);
           searchInput.focus();
@@ -1610,7 +1636,10 @@
       : "2D Mode · Drag or Arrow keys: Pan · Scroll: Zoom";
   }
 
+  let orbitRefreshedAt = 0;
+
   function setOrbiting(shouldOrbit) {
+    const wasOrbiting = state.orbiting;
     state.orbiting = shouldOrbit;
     orbitBtn.classList.toggle("is-active", shouldOrbit);
     orbitBtn.textContent = shouldOrbit ? "⏸ Orbiting" : "⟳ Orbit";
@@ -1626,10 +1655,18 @@
       }
       const step = () => {
         if (!state.orbiting || !mlMap) return;
-        mlMap.setBearing((mlMap.getBearing() + 0.14) % 360);
+        // Turning cancels any other camera move, so let a tilt, zoom or flight finish first
+        if (!mlMap.isMoving()) mlMap.jumpTo({ bearing: (mlMap.getBearing() + 0.14) % 360 }, { orbit: true });
         state.orbitRaf = requestAnimationFrame(step);
       };
       state.orbitRaf = requestAnimationFrame(step);
+    } else if (wasOrbiting && mlMap) {
+      // Catch up on what the orbit skipped
+      viewHeld = false;
+      savePrefs();
+      scheduleViewRefresh();
+      refreshExtras();
+      schedulePhotoPins();
     }
   }
 
@@ -1652,6 +1689,7 @@
   const FOCUS_ZOOM = { world: 11, us: 11, uk: 11.5, vegas: 15.6 };
 
   function flyToLandmark(item, allTheWay = true) {
+    pauseTour();
     if (state.orbiting) setOrbiting(false);
     if (!mlMap) return;
     const siteZoom = state.atlas === "vegas" ? 16.2 : Math.max(mlMap.getZoom(), 12.8);
@@ -2342,6 +2380,7 @@
           eraSlider.value = state.sliderPos;
         }
         selectLandmark(item.id, false);
+        if (state.timeMachine) renderAll(); // the year has changed
       });
     });
   }
@@ -2658,7 +2697,7 @@
     }
     if (state.bordersByAtlas.has(atlas)) return;
     try {
-      const geo = await fetch(`/api/atlas/${encodeURIComponent(atlas)}/borders`).then((r) => r.json());
+      const geo = await fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/borders`);
       state.bordersByAtlas.set(atlas, geo);
       state.regionLabelsByAtlas.set(atlas, computeRegionLabelGeoJson(geo));
     } catch (e) {
@@ -2687,10 +2726,37 @@
     regionSelect.innerHTML = overviewHtml + groupsHtml;
   }
 
+  const loadErrorEl = document.getElementById("loadError");
+  let retryLoad = null;
+
+  // The app stays on what it showed before, and offers to try again
+  function showLoadError(error, retry) {
+    console.warn("Load error:", error);
+    retryLoad = retry;
+    loadErrorEl.classList.remove("hidden");
+  }
+
+  document.getElementById("loadRetryBtn").addEventListener("click", () => {
+    loadErrorEl.classList.add("hidden");
+    retryLoad?.();
+  });
+
   async function switchAtlas(atlas, startRegionSlug = null, isInitialLoad = false, opts = {}) {
     const seq = ++navSeq;
     if (state.playing) setPlaying(false);
     cancelHoverPreview();
+
+    let meta;
+    try {
+      [meta] = await Promise.all([
+        fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=10`),
+        ensureAtlasBordersLoaded(atlas),
+      ]);
+    } catch (e) {
+      if (seq === navSeq) showLoadError(e, () => switchAtlas(atlas, startRegionSlug, isInitialLoad, opts));
+      return;
+    }
+    if (seq !== navSeq) return;
 
     const atlasChanged = state.atlas !== atlas;
     state.atlas = atlas;
@@ -2702,12 +2768,6 @@
       state.search = "";
       searchInput.value = "";
     }
-
-    const [meta] = await Promise.all([
-      fetch(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=10`).then((r) => r.json()),
-      ensureAtlasBordersLoaded(atlas),
-    ]);
-    if (seq !== navSeq) return;
 
     state.meta = meta;
     state.timelineStops = meta.timelineStops || [];
@@ -2753,11 +2813,18 @@
     stopTour();
     const seq = ++navSeq;
     const isInitialLoad = Boolean(opts.isInitialLoad);
-    const data = await fetch(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=10`).then((r) =>
-      r.json()
-    );
+    let data;
+    try {
+      data = await fetchJson(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=10`);
+    } catch (e) {
+      if (seq !== navSeq) return;
+      if (state.region && state.atlas !== "vegas") regionSelect.value = state.region.slug;
+      showLoadError(e, () => loadRegion(slug, opts));
+      return;
+    }
     const whole = state.viewOnly ? await loadWholeAtlas() : null;
     if (seq !== navSeq) return;
+    loadErrorEl.classList.add("hidden");
     state.region = data;
     state.landmarks = (state.viewOnly && whole) || data.landmarks || [];
     state.extras = [];
@@ -3039,13 +3106,16 @@
   function ensureGlobalSearchIndex() {
     if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
     if (!globalSearchPromise) {
-      globalSearchPromise = fetch("/api/atlas/search-index?v=10")
-        .then((r) => r.json())
+      globalSearchPromise = fetchJson("/api/atlas/search-index?v=10")
         .then((rows) => {
-          globalSearchIndex = Array.isArray(rows) ? rows : [];
+          globalSearchIndex = rows.map((row) => ({ row, name: searchText(row[4]), region: searchText(row[2]) }));
           return globalSearchIndex;
         })
-        .catch(() => []);
+        .catch((e) => {
+          globalSearchPromise = null; // try again on the next key press
+          console.warn("Search index load error:", e);
+          return [];
+        });
     }
     return globalSearchPromise;
   }
@@ -3056,18 +3126,18 @@
 
   async function updateGlobalSearchDropdown() {
     if (!globalSearchResultsEl) return;
-    const q = (searchInput.value || "").trim().toLowerCase();
+    const typed = searchInput.value;
+    const q = searchText(typed.trim());
     if (q.length < 2) {
       hideGlobalSearch();
       return;
     }
     const rows = await ensureGlobalSearchIndex();
+    if (searchInput.value !== typed) return; // changed or cleared while the index loaded
     const matches = [];
     for (let i = 0; i < rows.length && matches.length < 8; i++) {
-      const r = rows[i];
-      if (r[4].toLowerCase().includes(q) || r[2].toLowerCase().includes(q)) {
-        matches.push(r);
-      }
+      const { row, name, region } = rows[i];
+      if (name.includes(q) || region.includes(q)) matches.push(row);
     }
     if (!matches.length) {
       hideGlobalSearch();
@@ -3103,7 +3173,13 @@
         state.filter = "all";
         state.placeGroup = "all";
         state.eraFilter = "all";
+        state.rankMode = "all";
+        if (state.playing) setPlaying(false);
+        state.timeMachine = false;
+        state.sliderPos = 1000;
+        state.year = posToYear(1000);
         renderAtlasFilterPillsAndLegend();
+        syncToolbarFromState();
         if (state.atlas !== targetAtlas) {
           await switchAtlas(targetAtlas, targetSlug, false);
         } else if (!state.region || state.region.slug !== targetSlug) {
@@ -3111,7 +3187,10 @@
         } else {
           renderAll();
         }
+        const arrived = () => state.atlas === targetAtlas && state.region?.slug === targetSlug;
+        if (!arrived()) return; // loading failed, or the user went elsewhere meanwhile
         if (lat !== undefined) await loadExtraTile(extraTileKey(lng, lat));
+        if (!arrived()) return;
         if (MOBILE_QUERY.matches) setSidebarOpen(false);
         selectLandmark(targetId, true);
       });
@@ -3358,6 +3437,10 @@
   // Touching the map pauses the tour where it is, so it can be looked at and then continued
   ["mousedown", "wheel", "touchstart"].forEach((evt) => {
     document.getElementById("map").addEventListener(evt, pauseTour, { passive: true });
+  });
+  // So do the camera buttons. Capture: pause before the button moves the map, or the tour carries on
+  [northBtn, rotateLeftBtn, rotateRightBtn, tiltUpBtn, tiltDownBtn, toggle3dBtn, orbitBtn, fitBtn].forEach((btn) => {
+    btn.addEventListener("click", pauseTour, { capture: true });
   });
 
   /* ---------------- BOTTOM DOCK TABS & SCROLLABLE THUMBNAILS ---------------- */
