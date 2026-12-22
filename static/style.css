@@ -708,6 +708,7 @@ html, body {
 .map-trail button, .map-trail [aria-current] { padding: 4px 7px; }
 .map-trail button:hover { color: var(--text-main); background: rgba(var(--tint), 0.09); }
 .map-trail [aria-current] { color: var(--accent); }
+.map-trail .map-trail-more { margin-left: 3px; background: var(--accent-soft); color: var(--accent); }
 
 /* 3D Camera HUD */
 .camera-hud {

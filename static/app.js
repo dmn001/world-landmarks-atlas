@@ -470,7 +470,9 @@
   function updateTrail() {
     const steps = state.atlas === "vegas" ? [] : [["world", "all-world", "World"]];
     if (state.atlas in SPLIT_COUNTRIES) steps.push([state.atlas, state.meta.allSlug, SPLIT_COUNTRIES[state.atlas]]);
-    if (steps.length && state.region.slug !== state.meta.allSlug) steps.push([state.atlas, state.region.slug, state.region.name.replace(/^All /, "")]);
+    const atlas = state.atlas === "world" && ownAtlas(state.region.slug);
+    const name = SPLIT_COUNTRIES[atlas] || state.region.name.replace(/^All /, "");
+    if (steps.length && state.region.slug !== state.meta.allSlug) steps.push([state.atlas, state.region.slug, name]);
     mapTrail.classList.toggle("hidden", steps.length < 2);
     mapTrail.innerHTML = steps
       .map(([atlas, slug, name], i) =>
@@ -479,6 +481,7 @@
           : `<button type="button" data-atlas="${atlas}" data-slug="${escapeHtml(slug)}">${escapeHtml(name)}</button>`
       )
       .join('<span aria-hidden="true">›</span>');
+    if (atlas) mapTrail.innerHTML += `<button type="button" class="map-trail-more" data-atlas="${atlas}" data-slug="all-${atlas}">Show regions</button>`;
   }
 
   function updateAtlasTabsUI() {
@@ -1363,21 +1366,6 @@
     });
   }
 
-  // Shows a country with its states or provinces, if it has them. With a position, goes straight to the one there.
-  async function openCountry(slug, lngLat = null) {
-    const opts = { focus: true, keepFilters: true };
-    const atlas = ownAtlas(slug);
-    if (!atlas) return goTo("world", slug, opts);
-    let part = null;
-    if (lngLat) {
-      const seq = navSeq;
-      await ensureAtlasBordersLoaded(atlas);
-      if (seq !== navSeq) return;
-      part = partAt(lngLat, state.bordersByAtlas.get(atlas)?.features || []);
-    }
-    return goTo(atlas, part?.properties.slug || `all-${atlas}`, opts);
-  }
-
   // Clicked outside every region of a country's own atlas: is it another country?
   async function findForeignCountry(lngLat) {
     const home = HOME_COUNTRY[state.atlas];
@@ -1482,7 +1470,7 @@
       schedulePhotoPins();
     });
 
-    // Each click on the map goes one level deeper: a country, then its state or province. The sea goes back up.
+    // Each click on the map goes one level deeper: a country, all its regions, then one region. The sea goes back up.
     let lastRegionClick = 0;
     mlMap.on("click", async (e) => {
       if (state.wasDragging) return;
@@ -1507,8 +1495,9 @@
         const hitRegion = hitName.length ? hitName : mlMap.queryRenderedFeatures(e.point, { layers: ["atlas-borders-fill"] });
         if (hitRegion.length) {
           const clickedSlug = hitRegion[0].properties.slug;
-          if (state.atlas === "world" && ownAtlas(clickedSlug)) {
-            openCountry(clickedSlug, state.region?.slug === clickedSlug ? e.lngLat.wrap() : null);
+          const atlas = state.atlas === "world" && state.region?.slug === clickedSlug && ownAtlas(clickedSlug);
+          if (atlas) {
+            goTo(atlas, `all-${atlas}`, { focus: true, keepFilters: true });
           } else if (clickedSlug && (!state.region || clickedSlug !== state.region.slug)) {
             loadRegion(clickedSlug, { focus: true });
           }
@@ -1517,7 +1506,7 @@
           const foreignSlug = await findForeignCountry(e.lngLat);
           if (seq !== navSeq) return;
           if (foreignSlug) {
-            openCountry(foreignSlug);
+            goTo("world", foreignSlug, { focus: true, keepFilters: true });
           } else if (state.meta && state.region && state.region.slug !== state.meta.allSlug) {
             // Clicking ocean restores all regions in current atlas without moving camera
             loadRegion(state.meta.allSlug, { keepCamera: true });
@@ -3008,11 +2997,7 @@
     });
   });
 
-  regionSelect.addEventListener("change", (e) => {
-    const atlas = state.atlas === "world" && ownAtlas(e.target.value);
-    if (atlas) goTo(atlas, `all-${atlas}`, { keepFilters: true });
-    else loadRegion(e.target.value);
-  });
+  regionSelect.addEventListener("change", (e) => loadRegion(e.target.value));
   const stepRegion = (delta) => {
     const opts = Array.from(regionSelect.options).map((o) => o.value);
     if (!opts.length) return;
