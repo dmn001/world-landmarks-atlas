@@ -472,6 +472,24 @@ class ServedExtrasTest(unittest.TestCase):
         rows = app.test_client().get("/api/atlas/search-index").get_json()
         self.assertEqual([r[0] for r in rows if r[4] == "Taj Mahal"], ["india"])
 
+    def test_quiz_capitals(self) -> None:
+        response = app.test_client().get("/static/capitals.json")
+        rows = json.loads(response.data)
+        response.close()
+        capitals = {row["country"]: row for row in rows}
+        self.assertEqual(len(capitals), len(rows), "one for each country")
+        expected = {
+            "france": "Paris", "canada": "Ottawa", "australia": "Canberra", "brazil": "Brasília",
+            "burundi": "Gitega", "tanzania": "Dodoma", "myanmar": "Naypyidaw", "c-te-d-ivoire": "Yamoussoukro",
+            "nigeria": "Abuja", "kazakhstan": "Astana", "cyprus": "Nicosia", "south-africa": "Pretoria",
+        }
+        self.assertEqual({slug: capitals[slug]["name"] for slug in expected}, expected)
+        borders = app.test_client().get("/api/atlas/world/borders").get_json()["features"]
+        shapes = {f["properties"]["slug"]: f["geometry"] for f in borders}
+        self.assertLessEqual(capitals.keys(), shapes.keys())
+        for slug in expected.keys() - {"cyprus"}:  # Nicosia lies on the dividing line
+            self.assertTrue(point_in_geom(capitals[slug]["lng"], capitals[slug]["lat"], shapes[slug]), slug)
+
 
 class NamingTest(unittest.TestCase):
     def test_names(self) -> None:

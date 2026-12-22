@@ -3,6 +3,7 @@
   const HOVER_DELAY_MS = 200;
   // Keep in sync with the phone media query in style.css
   const MOBILE_QUERY = window.matchMedia("(max-width: 900px), (max-height: 500px)");
+  const CAPITALS_URL = new URL("capitals.json?v=1", document.currentScript.src);
   const HOVER_QUERY = window.matchMedia("(hover: hover)");
   // Countries shown by state or province: their atlas and name. Keep in sync with src/index.ts
   const SPLIT_COUNTRIES = {
@@ -202,7 +203,7 @@
         mapStyle: state.mapStyle,
         theme: state.themeChoice,
         sidebarOpen: state.sidebarOpen,
-        is3D: state.is3D,
+        is3D: quizRunning() ? quiz.was3D : state.is3D,
         terrainOn: state.terrainOn,
         showLabels: state.showLabels,
         showPhotos: state.showPhotos,
@@ -420,6 +421,10 @@
     });
   });
 
+  // The quiz being set up or played: see QUIZ
+  let quiz = null;
+  const quizRunning = () => Boolean(quiz) && quiz.phase !== "setup";
+
   const namesSetting = () => (state.atlas === "world" ? "showRegionNames" : "showPartNames");
 
   function syncToolbarFromState() {
@@ -462,8 +467,7 @@
   });
 
   function goTo(atlas, slug, opts = {}) {
-    if (atlas === state.atlas) loadRegion(slug, opts);
-    else switchAtlas(atlas, slug, false, opts);
+    return atlas === state.atlas ? loadRegion(slug, opts) : switchAtlas(atlas, slug, false, opts);
   }
 
   // World › Canada › Ontario
@@ -1247,7 +1251,7 @@
         type: "symbol",
         source: "atlas-region-labels",
         layout: {
-          visibility: state[namesSetting()] && state.atlas !== "vegas" ? "visible" : "none",
+          visibility: state[namesSetting()] && state.atlas !== "vegas" && !quizRunning() ? "visible" : "none",
           "text-field": ["get", "name"],
           "text-font": ["Noto Sans Bold"],
           "text-transform": "uppercase",
@@ -1284,7 +1288,7 @@
     const isOverview = Boolean(state.region && state.region.isOverview);
     const groupFilter = state.region ? state.region.groupFilter : null;
     const activeSlug = state.region ? state.region.slug : "";
-    const vis = !isVegas && state.showBorders ? "visible" : "none";
+    const vis = !isVegas && (state.showBorders || quizRunning()) ? "visible" : "none";
     const pal = getBorderPalette();
 
     const activeExpr = isOverview
@@ -1332,7 +1336,7 @@
       mlMap.setLayoutProperty(
         "atlas-region-names",
         "visibility",
-        !isVegas && state[namesSetting()] ? "visible" : "none"
+        !isVegas && state[namesSetting()] && !quizRunning() ? "visible" : "none"
       );
       mlMap.setPaintProperty("atlas-region-names", "text-color", ["case", activeExpr, pal.labelActiveColor, pal.labelColor]);
       mlMap.setPaintProperty("atlas-region-names", "text-halo-color", pal.labelHalo);
@@ -1410,6 +1414,8 @@
     mlMap.on("style.load", () => {
       state.styleReady = true;
       ensureOverlaysOnMap();
+      quizHiddenLayers = []; // a new style starts with all its names
+      if (quizRunning()) applyQuizToMap();
       renderMapMarkers(getMapLandmarks());
       schedulePhotoPins();
       refreshExtras();
@@ -1474,6 +1480,7 @@
     let lastRegionClick = 0;
     mlMap.on("click", async (e) => {
       if (state.wasDragging) return;
+      if (quizRunning()) return answerQuestion(e.lngLat.wrap());
       const lmLayers = ["atlas-gpu-points", "atlas-gpu-labels"].filter((id) => mlMap.getLayer(id));
       // Names are drawn on top, and are the easy target where landmarks fill the map
       const hitName = mlMap.getLayer("atlas-region-names") ? mlMap.queryRenderedFeatures(e.point, { layers: ["atlas-region-names"] }) : [];
@@ -1717,7 +1724,7 @@
         n: () => northBtn.click(),
       };
       const action = actions[e.key.toLowerCase()];
-      if (!action) return;
+      if (!action || (quizRunning() && !"+=-".includes(e.key))) return;
       e.preventDefault();
       action();
     });
@@ -2010,6 +2017,7 @@
 
   function renderMapMarkers(visible) {
     if (!mlMap) return;
+    if (quizRunning()) visible = [];
     const useGpu = visible.length > 60;
     state.usingGpuPoints = useGpu;
 
@@ -2251,7 +2259,7 @@
   async function updatePhotoPins() {
     clearTimeout(photoTimer);
     const run = ++photoRun;
-    if (!state.showPhotos || MOBILE_QUERY.matches) {
+    if (!state.showPhotos || MOBILE_QUERY.matches || quizRunning()) {
       [...photoPins.keys()].forEach(removePhotoPin);
       hidePinsUnderPhotos();
       return;
@@ -3558,6 +3566,369 @@
     btn.addEventListener("click", pauseTour, { capture: true });
   });
 
+  /* ---------------- QUIZ ---------------- */
+
+  const QUIZ_QUESTIONS = 10;
+  const quizBtn = document.getElementById("quizBtn");
+  const quizPanel = document.getElementById("quizPanel");
+  const CONTINENTS = ["Africa", "Asia", "Europe", "North America", "Oceania", "South America"];
+  // Not asked: disputed areas, and regions an ocean away from the rest of their country
+  const QUIZ_SKIP = new Set(["siachen-glacier", "crimea-disputed", "guadeloupe", "martinique", "french-guiana", "reunion", "mayotte"]);
+  // The map shortens long names
+  const FULL_WORDS = {
+    "Barb.": "Barbuda", "Dem.": "Democratic", "Eq.": "Equatorial", "Fr.": "French", "Gren.": "the Grenadines",
+    "Herz.": "Herzegovina", "Is.": "Islands", "N.": "Northern", "Rep.": "Republic", "S.": "South", "Vin.": "Vincent", "W.": "Western",
+  };
+  const FULL_NAMES = { congo: "Republic of the Congo", "dem-rep-congo": "Democratic Republic of the Congo" };
+  const fullName = ({ slug, name }) =>
+    state.atlas === "world" ? FULL_NAMES[slug] || name.replace(/\b\w+\./g, (word) => FULL_WORDS[word] || word) : name;
+
+  let quizMarkers = [];
+  let quizHiddenLayers = [];
+  let capitalsPromise = null;
+
+  function loadCapitals() {
+    capitalsPromise ||= fetchJson(CAPITALS_URL).catch((e) => {
+      capitalsPromise = null; // try again next time
+      throw e;
+    });
+    return capitalsPromise;
+  }
+
+  const EARTH_KM = 6371;
+  const rad = (deg) => (deg * Math.PI) / 180;
+
+  function kmBetween([lng1, lat1], [lng2, lat2]) {
+    const a = Math.sin(rad(lat2 - lat1) / 2) ** 2 + Math.cos(rad(lat1)) * Math.cos(rad(lat2)) * Math.sin(rad(lng2 - lng1) / 2) ** 2;
+    return 2 * EARTH_KM * Math.asin(Math.min(1, Math.sqrt(a)));
+  }
+
+  const polygonsOf = ({ geometry: { type, coordinates } }) => (type === "Polygon" ? [coordinates] : coordinates);
+
+  function areaKm2(feature) {
+    const ringArea = (ring) => {
+      let sum = 0;
+      for (let i = 1; i < ring.length; i++) {
+        sum += rad(ring[i][0] - ring[i - 1][0]) * (2 + Math.sin(rad(ring[i][1])) + Math.sin(rad(ring[i - 1][1])));
+      }
+      return Math.abs(sum / 2) * EARTH_KM ** 2;
+    };
+    return polygonsOf(feature).reduce((sum, [outer, ...holes]) => sum + ringArea(outer) - holes.reduce((s, h) => s + ringArea(h), 0), 0);
+  }
+
+  // Point of the outline nearest to a position. Long straight borders are measured every half degree.
+  function nearestOnOutline(feature, from) {
+    let point = null;
+    let km = Infinity;
+    polygonsOf(feature).flat().forEach((ring) => {
+      for (let i = 1; i < ring.length; i++) {
+        const [ax, ay] = ring[i - 1];
+        const [bx, by] = ring[i];
+        const steps = Math.max(1, Math.ceil(Math.max(Math.abs(bx - ax), Math.abs(by - ay)) * 2));
+        for (let n = 1; n <= steps; n++) {
+          const at = [ax + ((bx - ax) * n) / steps, ay + ((by - ay) * n) / steps];
+          const away = kmBetween(from, at);
+          if (away < km) [point, km] = [at, away];
+        }
+      }
+    });
+    return { point, km };
+  }
+
+  function shuffled(items) {
+    const list = [...items];
+    for (let i = list.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [list[i], list[j]] = [list[j], list[i]];
+    }
+    return list;
+  }
+
+  // Everything that can be asked, and how many km off costs about two thirds of the points
+  function quizPool(kind, slug, borders, capitals) {
+    const areas = borders
+      .filter((f) => slug === state.meta.allSlug || slug === `group-${f.properties.nation.toLowerCase().replaceAll(" ", "-")}`)
+      .map((feature) => ({ feature, name: fullName(feature.properties), km2: areaKm2(feature) }));
+    // Leave out what is too small to click
+    const smallest = state.atlas === "world" ? 2000 : 0.00005 * areas.reduce((sum, a) => sum + a.km2, 0);
+    const clickable = areas.filter((a) => a.km2 >= smallest && !QUIZ_SKIP.has(a.feature.properties.slug));
+    const sizes = clickable.map((a) => a.km2).sort((a, b) => a - b);
+    const scaleKm = 1.5 * Math.sqrt(sizes[Math.floor(sizes.length / 2)]);
+    if (kind !== "capitals") return { items: clickable, scaleKm };
+    const items = capitals.flatMap((city) => {
+      const country = areas.find((a) => a.feature.properties.slug === city.country);
+      return country ? [{ ...country, name: city.name, country: country.name, city: [city.lng, city.lat] }] : [];
+    });
+    return { items, scaleKm };
+  }
+
+  function quizSetOptions() {
+    const places = (kind) =>
+      [["all-world", "the world"], ...CONTINENTS.map((name) => [`group-${name.toLowerCase().replace(" ", "-")}`, name])]
+        .map(([slug, name]) => `<option value="${kind}:world:${slug}">${kind === "capitals" ? "Capitals" : "Countries"} of ${name}</option>`)
+        .join("");
+    const regions = Object.entries(SPLIT_COUNTRIES).map(([atlas, name]) => `<option value="regions:${atlas}:all-${atlas}">Regions of ${atlas === "us" || atlas === "uk" ? "the " : ""}${name}</option>`);
+    return `<optgroup label="Countries">${places("countries")}</optgroup>
+      <optgroup label="Capitals">${places("capitals")}</optgroup>
+      <optgroup label="Regions of a country">${regions.join("")}</optgroup>`;
+  }
+
+  function openQuizSetup() {
+    const set = quiz?.set || (state.atlas in SPLIT_COUNTRIES ? `regions:${state.atlas}:all-${state.atlas}` : "countries:world:all-world");
+    stopQuiz();
+    setOptionsOpen(false);
+    quiz = { phase: "setup", set };
+    renderQuiz();
+  }
+
+  async function startQuiz(set) {
+    const [kind, atlas, slug] = set.split(":");
+    const run = { phase: "loading", set, was3D: quizRunning() ? quiz.was3D : state.is3D };
+    quiz = run;
+    if (state.orbiting) setOrbiting(false);
+    if (state.playing) setPlaying(false);
+    stopTour();
+    // Flat, with north up: a drag then moves the map, and nobody gets lost
+    state.is3D = false;
+    update3DButton();
+    state.sheetOpen = false;
+    appShell.classList.add("quiz-on");
+    applySidebar();
+    mlMap?.resize();
+    renderQuiz();
+    let capitals = null;
+    try {
+      [capitals] = await Promise.all([kind === "capitals" ? loadCapitals() : null, goTo(atlas, slug)]);
+    } catch (e) {
+      if (quiz === run) stopQuiz();
+      showLoadError(e, () => startQuiz(set));
+      return;
+    }
+    if (quiz !== run) return;
+    const borders = state.bordersByAtlas.get(atlas)?.features;
+    if (state.atlas !== atlas || state.region?.slug !== slug || !borders) {
+      stopQuiz();
+      showLoadError(new Error("Quiz map not loaded"), () => startQuiz(set));
+      return;
+    }
+    const { items, scaleKm } = quizPool(kind, slug, borders, capitals);
+    const bounds = quizBounds(items, slug);
+    const heightKm = 111 * (bounds[1][1] - bounds[0][1]);
+    Object.assign(run, { borders, bounds, scaleKm: Math.max(scaleKm, heightKm / 10), questions: shuffled(items).slice(0, QUIZ_QUESTIONS), at: -1, points: 0, exact: 0 });
+    applyQuizToMap();
+    nextQuestion();
+  }
+
+  function nextQuestion() {
+    quiz.at += 1;
+    quiz.result = null;
+    quiz.phase = quiz.at < quiz.questions.length ? "ask" : "done";
+    drawQuizAnswer();
+    showQuizArea();
+    renderQuiz();
+  }
+
+  // West, south, east and north of the main piece of land
+  function mainBox(feature) {
+    const boxes = outerRings(feature).map((ring) => {
+      const lngs = ring.map((pt) => pt[0]);
+      const lats = ring.map((pt) => pt[1]);
+      return [Math.min(...lngs), Math.min(...lats), Math.max(...lngs), Math.max(...lats)];
+    });
+    return boxes.reduce((a, b) => ((b[2] - b[0]) * (b[3] - b[1]) > (a[2] - a[0]) * (a[3] - a[1]) ? b : a));
+  }
+
+  // Frame around everything that can be asked, so that no answer lies out of view
+  function quizBounds(items, slug) {
+    if (slug === "all-world") return [[-168, -56], [180, 76]];
+    const boxes = items
+      .filter(({ feature, city }) => city || slug !== "group-europe" || feature.properties.slug !== "russia") // would shrink Europe
+      .map(({ feature, city }) => (city ? [...city, ...city] : mainBox(feature)));
+    // The Pacific islands lie on both sides of the date line
+    const frame = (shift) => {
+      const moved = boxes.map(([w, s, e, n]) => (shift && w < 0 ? [w + 360, s, e + 360, n] : [w, s, e, n]));
+      const edge = (pick, i) => pick(...moved.map((box) => box[i]));
+      return [[edge(Math.min, 0), Math.max(-56, edge(Math.min, 1))], [edge(Math.max, 2), Math.min(74, edge(Math.max, 3))]];
+    };
+    const [plain, shifted] = [frame(false), frame(true)];
+    return shifted[1][0] - shifted[0][0] < plain[1][0] - plain[0][0] ? shifted : plain;
+  }
+
+  function showQuizArea() {
+    const side = MOBILE_QUERY.matches ? 14 : 60;
+    mlMap.fitBounds(quiz.bounds, { padding: { top: 60, bottom: 160, left: side, right: side }, pitch: 0, bearing: 0, duration: 700 });
+  }
+
+  // The same place in the copy of the world on screen
+  const nearView = ([lng, lat]) => [lng - 360 * Math.round((lng - mlMap.getCenter().lng) / 360), lat];
+
+  function answerQuestion({ lng, lat }) {
+    if (quiz.phase !== "ask") return;
+    const from = [lng, lat];
+    const question = quiz.questions[quiz.at];
+    const { feature, city } = question;
+    let to = city;
+    let km = city ? kmBetween(from, city) : 0;
+    let exact = city ? km <= quiz.scaleKm * 0.1 : findFeatureAt({ features: [feature] }, { lng, lat }) !== undefined;
+    if (!city && !exact) ({ point: to, km } = nearestOnOutline(feature, from));
+    const points = exact ? 100 : Math.min(95, Math.round(100 * Math.exp(-km / quiz.scaleKm)));
+    const clicked = findFeatureAt({ features: quiz.borders }, { lng, lat });
+    quiz.result = { from, to, km, exact, points, clicked: clicked && clicked !== feature ? fullName(clicked.properties) : "" };
+    quiz.points += points;
+    if (exact) quiz.exact += 1;
+    quiz.phase = "answered";
+    drawQuizAnswer();
+    showWholeAnswer();
+    renderQuiz();
+  }
+
+  function labelPointOf(feature) {
+    const label = computeRegionLabelGeoJson({ features: [feature] }).features[0];
+    return label.geometry.coordinates;
+  }
+
+  // The answer can lie outside the view, after zooming in on the wrong place
+  function showWholeAnswer() {
+    const { feature, city } = quiz.questions[quiz.at];
+    const points = [quiz.result.from, city || labelPointOf(feature)].map(nearView);
+    const { clientWidth, clientHeight } = mlMap.getContainer();
+    const seen = points.every((pt) => {
+      const { x, y } = mlMap.project(pt);
+      return x > 40 && x < clientWidth - 40 && y > 70 && y < clientHeight - 170;
+    });
+    if (seen) return;
+    const bounds = points.reduce((box, pt) => box.extend(pt), new maplibregl.LngLatBounds(points[0], points[0]));
+    mlMap.fitBounds(bounds, { padding: { top: 80, bottom: 190, left: 60, right: 60 }, maxZoom: mlMap.getZoom(), pitch: 0, duration: 700 });
+  }
+
+  function addQuizMarker(className, at, text, anchor) {
+    const element = document.createElement("div");
+    element.className = className;
+    element.textContent = text;
+    quizMarkers.push(new maplibregl.Marker({ element, anchor }).setLngLat(at).addTo(mlMap));
+  }
+
+  // The right answer, the pin that was dropped, and a line between them
+  function drawQuizAnswer() {
+    quizMarkers.forEach((marker) => marker.remove());
+    quizMarkers = [];
+    const shapes = [];
+    if (quiz?.phase === "answered") {
+      const { feature, city, name } = quiz.questions[quiz.at];
+      const { from, to, exact } = quiz.result;
+      shapes.push({ type: "Feature", properties: {}, geometry: feature.geometry });
+      if (!exact) {
+        // The short way round, also across the Pacific
+        const lng = to[0] - 360 * Math.round((to[0] - from[0]) / 360);
+        shapes.push({ type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: [from, [lng, to[1]]] } });
+      }
+      if (city) addQuizMarker("quiz-city", city, "", "center");
+      // Above the area when it is too small to hold the name
+      const [west, south, east, north] = mainBox(feature);
+      const [a, b] = [mlMap.project([west, north]), mlMap.project([east, south])];
+      const fits = b.x - a.x > 25 + 8 * name.length && b.y - a.y > 45;
+      if (city) addQuizMarker("quiz-name", city, name, "top");
+      else if (fits) addQuizMarker("quiz-name", labelPointOf(feature), name, "center");
+      else addQuizMarker("quiz-name", [(west + east) / 2, north], name, "bottom");
+      addQuizMarker("quiz-pin", from, "📍", "bottom");
+    }
+    if (mlMap && state.styleReady) setSourceData("quiz-answer", { type: "FeatureCollection", features: shapes });
+  }
+
+  // Hides every name on the map, which would give the answers away, or brings them back
+  function applyQuizToMap() {
+    if (!mlMap || !state.styleReady) return;
+    if (quizRunning()) {
+      mlMap.getStyle().layers.forEach(({ id, type, layout }) => {
+        if (type !== "symbol" || id.startsWith("atlas-") || layout?.visibility === "none") return;
+        mlMap.setLayoutProperty(id, "visibility", "none");
+        quizHiddenLayers.push(id);
+      });
+      const { activeDash } = getBorderPalette();
+      if (!mlMap.getSource("quiz-answer")) {
+        mlMap.addSource("quiz-answer", { type: "geojson", data: NO_FEATURES });
+        const areas = ["==", ["geometry-type"], "Polygon"];
+        const line = ["==", ["geometry-type"], "LineString"];
+        mlMap.addLayer({ id: "quiz-area", type: "fill", source: "quiz-answer", filter: areas, paint: { "fill-color": "#22c55e", "fill-opacity": 0.38 } });
+        mlMap.addLayer({ id: "quiz-outline", type: "line", source: "quiz-answer", filter: areas, paint: { "line-color": "#22c55e", "line-width": 2 } });
+        mlMap.addLayer({ id: "quiz-line", type: "line", source: "quiz-answer", filter: line, paint: { "line-color": activeDash, "line-width": 2.5, "line-dasharray": [2, 1.5] } });
+      }
+    } else {
+      quizHiddenLayers.forEach((id) => mlMap.getLayer(id) && mlMap.setLayoutProperty(id, "visibility", "visible"));
+      quizHiddenLayers = [];
+    }
+    updateBordersAndOverlays();
+    drawQuizAnswer();
+  }
+
+  function stopQuiz() {
+    const running = quizRunning();
+    const was3D = quiz?.was3D;
+    quiz = null;
+    renderQuiz();
+    if (!running) return;
+    state.is3D = was3D;
+    update3DButton();
+    appShell.classList.remove("quiz-on");
+    applySidebar();
+    applyQuizToMap();
+    savePrefs();
+    if (!mlMap) return;
+    mlMap.resize();
+    if (was3D) mlMap.easeTo({ pitch: 50, duration: 600 });
+    if (state.region) renderAll();
+  }
+
+  function distanceText(km) {
+    return km < 1 ? "less than 1 km" : `${km < 10 ? km.toFixed(1) : Math.round(km).toLocaleString("en")} km`;
+  }
+
+  function resultText() {
+    const { city, name, country } = quiz.questions[quiz.at];
+    const { exact, km, clicked } = quiz.result;
+    if (city) return `${exact ? "Spot on!" : `${distanceText(km)} away.`} ${name === country ? "" : `${name} is the capital of ${country}.`}`;
+    return exact ? "Correct!" : `${distanceText(km)} away.${clicked ? ` You clicked ${clicked}.` : ""}`;
+  }
+
+  function renderQuiz() {
+    quizPanel.classList.toggle("hidden", !quiz);
+    quizBtn.classList.toggle("is-active", Boolean(quiz));
+    if (!quiz) return;
+    const { phase } = quiz;
+    const button = (action, text, main = true) => `<button type="button" class="action-btn${main ? " is-active" : ""}" data-quiz="${action}">${text}</button>`;
+    let html = "";
+    if (phase === "setup") {
+      html = `<strong>What do you want to be tested on?</strong>
+        <div class="quiz-row"><select id="quizSet" class="county-select" aria-label="Quiz subject">${quizSetOptions()}</select>${button("start", "Start")}</div>`;
+    } else if (phase === "loading") {
+      html = "<strong>Loading…</strong>";
+    } else if (phase === "done") {
+      const { points, exact, questions } = quiz;
+      html = `<strong class="quiz-question">${points} out of ${(questions.length * 100).toLocaleString("en")} points</strong>
+        <span>${exact} of ${questions.length} exactly right</span>
+        <div class="quiz-row">${button("start", "Play again")}${button("setup", "Change quiz", false)}</div>`;
+    } else {
+      const { at, questions, points, result } = quiz;
+      html = `<span class="quiz-progress">Question ${at + 1} of ${questions.length} · ${points} points</span>
+        <strong class="quiz-question">Where is ${escapeHtml(questions[at].name)}?</strong>`;
+      html += result
+        ? `<div class="quiz-row"><span><b class="quiz-points">+${result.points}</b> ${escapeHtml(resultText())}</span>${button("next", at + 1 < questions.length ? "Next" : "See score")}</div>`
+        : "<span>Click where you think it is. Drag to move the map.</span>";
+    }
+    quizPanel.innerHTML = `<div aria-live="polite">${html}</div><button type="button" class="quiz-close" data-quiz="stop" title="End the quiz (Esc)" aria-label="End the quiz">×</button>`;
+    if (phase === "setup") document.getElementById("quizSet").value = quiz.set;
+    quizPanel.querySelector(".action-btn")?.focus({ preventScroll: true }); // so that Enter goes on
+  }
+
+  quizBtn.addEventListener("click", () => (quiz ? stopQuiz() : openQuizSetup()));
+  quizPanel.addEventListener("click", (e) => {
+    const action = e.target.closest("[data-quiz]")?.dataset.quiz;
+    if (action === "start") startQuiz(document.getElementById("quizSet")?.value || quiz.set);
+    if (action === "setup") openQuizSetup();
+    if (action === "next") nextQuestion();
+    if (action === "stop") stopQuiz();
+  });
+
   /* ---------------- BOTTOM DOCK TABS & SCROLLABLE THUMBNAILS ---------------- */
   const dockPanelThumbnails = document.getElementById("dockPanelThumbnails");
   const dockPanelTimeline = document.getElementById("dockPanelTimeline");
@@ -3818,7 +4189,8 @@
     if (e.key !== "Escape") return;
     const optionsOpen = mapActionsEl.classList.contains("open");
     setOptionsOpen(false);
-    if (tourActive) stopTour();
+    if (quiz) stopQuiz();
+    else if (tourActive) stopTour();
     else if (!optionsOpen && state.selectedId && e.target !== searchInput) closeDetailBtn.click();
     if (MOBILE_QUERY.matches && state.sheetOpen) setSidebarOpen(false);
   });

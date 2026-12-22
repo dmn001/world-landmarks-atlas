@@ -710,6 +710,66 @@ html, body {
 .map-trail [aria-current] { color: var(--accent); }
 .map-trail .map-trail-more { margin-left: 3px; background: var(--accent-soft); color: var(--accent); }
 
+/* Quiz: only the map, its borders and the question */
+.quiz-btn { flex-shrink: 0; pointer-events: auto; }
+.quiz-panel {
+  position: absolute;
+  bottom: calc(var(--dock-h, 0px) + 34px); /* above the map credits */
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 565;
+  width: max-content;
+  min-width: 290px;
+  max-width: min(460px, calc(100% - 16px));
+  padding: 11px 42px 12px 15px;
+  border: 1px solid var(--border-strong);
+  border-radius: 14px;
+  background: var(--bg-card);
+  box-shadow: var(--shadow);
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+.quiz-panel.hidden { display: none; }
+.quiz-panel > div { display: flex; flex-direction: column; gap: 5px; }
+.quiz-panel strong { color: var(--text-main); }
+.quiz-panel .quiz-question { font-size: 1.12rem; }
+.quiz-progress { font-size: 0.75rem; }
+.quiz-points { color: var(--accent); }
+.quiz-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.quiz-row .action-btn { flex-shrink: 0; padding: 7px 13px; font-size: 0.8rem; }
+.quiz-close {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 1.15rem;
+  cursor: pointer;
+}
+.quiz-close:hover { background: var(--accent-soft); color: var(--accent); }
+.app-shell.quiz-on { grid-template-columns: minmax(0, 1fr); }
+.app-shell.quiz-on .map-stage { grid-column: 1; }
+.app-shell.quiz-on :is(.atlas-switcher, .sidebar, .sidebar-backdrop, .timeline-dock, .map-legend, .map-trail, .mouse-hint, .detail-card, .sidebar-toggle, .map-actions, .map-options-btn, .quiz-btn) { display: none; }
+.app-shell.quiz-on .map-canvas .maplibregl-canvas-container { cursor: crosshair; }
+.quiz-pin { font-size: 1.75rem; line-height: 1; pointer-events: none; }
+.quiz-city { width: 13px; height: 13px; border: 2.5px solid #ffffff; border-radius: 50%; background: #16a34a; box-shadow: 0 0 5px #000000; pointer-events: none; }
+.quiz-name {
+  padding: 3px 9px;
+  border-radius: 8px;
+  background: #15803d;
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.quiz-name.maplibregl-marker-anchor-top { margin-top: 10px; }
+.quiz-name.maplibregl-marker-anchor-bottom { margin-top: -5px; }
+
 /* 3D Camera HUD */
 .camera-hud {
   position: absolute;
@@ -1694,7 +1754,8 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   #photosBtn, .map-legend, .mouse-hint, .maplibregl-ctrl-top-left { display: none; }
   .camera-hud { top: 58px; left: calc(8px + env(safe-area-inset-left)); }
   .camera-hud > :not(.north-btn) { display: none; }
-  .map-trail { top: 58px; left: calc(58px + env(safe-area-inset-left)); max-width: calc(100% - 66px); }
+  .map-trail { top: 58px; left: calc(58px + env(safe-area-inset-left)); max-width: calc(100% - 126px); }
+  .map-top-bar .quiz-btn { position: absolute; top: 50px; right: 0; }
   .map-trail button, .map-trail [aria-current] { min-height: 32px; display: inline-flex; align-items: center; }
   .north-btn { width: 38px; }
   .maplibregl-ctrl-bottom-right { bottom: calc(var(--dock-h) + 6px); right: 0; }

@@ -22,6 +22,7 @@ An interactive, zero-API-key **3D map and chronological timeline** exploring his
 - **Current View Only** — Optionally list and rank everything on screen, whichever country it is in. The list follows the map as you move it.
 - **Historic / Attractions / Nature** — One tap narrows the map and list to a kind of place. A place can be in several groups: the Colosseum is both historic and an attraction.
 - **Guided Tour** — Visits the top 10 places in the list. Each stop shows the whole country first (the state in the US, the county in the UK), then flies in, and a progress bar shows when it moves on. Step back and forth, pause, and choose how long to stay.
+- **Quiz** — "Where is Andalusia?" Click the map and score by how close you were. Ten questions on countries, capitals, or the regions of one country, with every name hidden.
 - **Text Size** — Options has − and + buttons for the text in the list and the place details (80% to 160%).
 - **Keyboard** — Hold the arrow keys to glide over the map, or add Shift to turn and tilt. `+` / `-` zoom, `/` searches, `V` toggles Current view only, `L` the list, `N` faces north, and `Esc` closes the open place. During a tour, left and right change stop and Space pauses.
 - **More Places As You Zoom In** — Beyond the main landmarks, tens of thousands of lesser-known places load only for the area on screen. Crowded cities stay readable: a place appears once there is free space for it.
@@ -70,6 +71,7 @@ python -m unittest discover -s tests -v
 - **World borders:** [Natural Earth](https://www.naturalearthdata.com/) (`ne_10m_admin_0_countries_lakes`, Public Domain), written by `scripts/build_borders.py`
 - **US state borders:** [Natural Earth](https://www.naturalearthdata.com/) (`ne_10m_admin_1_states_provinces_lakes`, Public Domain), written by the same script
 - **Regions of 15 countries, such as China and Canada:** landmarks from the world atlas, with borders from the same Natural Earth file, written by `scripts/build_country_atlas.py`
+- **Capital cities in the quiz:** [Natural Earth](https://www.naturalearthdata.com/) (`ne_10m_populated_places_simple`, Public Domain) with a few corrections, written by `scripts/build_capitals.py`
 - **UK county borders:** Derived from OS OpenData & ONS Open Geography via `evansd/uk-ceremonial-counties` and `martinjc/UK-GeoJSON`, licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). *Contains OS data © Crown copyright and database right.*
 - **Landmarks metadata & summaries:** [Wikidata](https://www.wikidata.org/) (CC0) and [Wikipedia](https://www.wikipedia.org/) (CC BY-SA 4.0)
 - **Base map tiles & 3D terrain:** [MapLibre GL JS](https://maplibre.org/), OpenFreeMap / OpenStreetMap contributors, and AWS Terrain Tiles
