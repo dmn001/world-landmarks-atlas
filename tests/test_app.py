@@ -10,7 +10,7 @@ class TestWorldLandmarksAtlas(unittest.TestCase):
     def test_index_page(self):
         res = self.client.get("/")
         self.assertEqual(res.status_code, 200)
-        self.assertIn(b"3D World Landmarks Atlas", res.data)
+        self.assertIn(b"Picture Atlas", res.data)
 
     def test_atlas_meta(self):
         for atlas in ("world", "us", "uk", "vegas"):

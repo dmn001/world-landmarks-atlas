@@ -1,5 +1,5 @@
 """
-Build unified 3D World Landmarks Atlas datasets in ./data/:
+Build unified Picture Atlas datasets in ./data/:
   1. World (all sovereign countries across 6 continents, Natural Earth 10m + Wikidata/UNESCO)
   2. United States (50 states + DC, PublicaMundi GeoJSON + Wikidata US landmarks)
   3. United Kingdom (93 counties + landmarks from optional UK_DATA_SRC)

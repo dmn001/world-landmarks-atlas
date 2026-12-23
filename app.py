@@ -16,7 +16,7 @@ _CACHE = {}
 
 ATLAS_CONFIG = {
     "world": {
-        "title": "World Atlas",
+        "title": "Picture Atlas",
         "unit": "country",
         "unitPlural": "Countries",
         "groups": ["Europe", "Asia", "Africa", "North America", "South America", "Oceania"],
@@ -416,7 +416,7 @@ def api_atlas_region(atlas, slug):
             "group": cfg["title"],
             "isOverview": True,
             "groupFilter": None,
-            "tagline": f"{full_count:,} Landmarks across {cfg['title']}",
+            "tagline": f"{full_count:,} Landmarks across {'the World' if atlas == 'world' else cfg['title']}",
             "camera": cfg["allCamera"],
             "eras": cfg["eras"],
             "landmarks": items,

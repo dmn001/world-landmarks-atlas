@@ -610,7 +610,7 @@
     const cacheKey = `${atlas}/${key}`;
     if (!extraTiles.has(cacheKey)) {
       const regions = new Map(meta.grouped.flatMap((g) => g.items.map((r) => [r.slug, { name: r.name, group: g.group }])));
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=11`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=12`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -714,7 +714,7 @@
     const { atlas, meta } = state;
     if (atlas === "vegas" || !meta || meta.atlas !== atlas) return Promise.resolve(null);
     if (!wholeAtlases.has(atlas)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=11`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=12`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -2678,7 +2678,7 @@
       ? `#${item._viewRank} in this view`
       : item._unitRank
       ? state.region && state.region.isOverview
-        ? `#${item._viewRank} in ${state.region.name} · #${item._unitRank} in ${regName}`
+        ? `#${item._viewRank} in ${state.region.slug === "all-world" ? "the World" : state.region.name} · #${item._unitRank} in ${regName}`
         : `#${item._unitRank} in ${regName}`
       : null;
 
@@ -2947,7 +2947,7 @@
     let meta;
     try {
       [meta] = await Promise.all([
-        fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=11`),
+        fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=12`),
         ensureAtlasBordersLoaded(atlas),
       ]);
     } catch (e) {
@@ -2979,7 +2979,7 @@
     brandMark.textContent = icons[atlas] || "❖";
     regionTotalPill.textContent =
       atlas === "vegas" ? `${meta.totalLandmarks} Sites` : `${meta.regionCount} ${meta.unitPlural}`;
-    allAtlasBtn.textContent = atlas === "vegas" ? "Center Strip" : `All ${meta.title.replace("United States", "USA").replace("United Kingdom", "UK").replace("World Atlas", "World")}`;
+    allAtlasBtn.textContent = atlas === "vegas" ? "Center Strip" : `All ${meta.title.replace("United States", "USA").replace("United Kingdom", "UK").replace("Picture Atlas", "World")}`;
 
     const isVegas = atlas === "vegas";
     regionNamesBtn.classList.toggle("hidden", isVegas);
@@ -3016,7 +3016,7 @@
     const isInitialLoad = Boolean(opts.isInitialLoad);
     let data;
     try {
-      data = await fetchJson(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=11`);
+      data = await fetchJson(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=12`);
     } catch (e) {
       if (seq !== navSeq) return;
       if (state.region && state.atlas !== "vegas") regionSelect.value = state.region.slug;
@@ -3044,7 +3044,7 @@
     regionTitleEl.textContent = data.name;
     regionTaglineEl.textContent = regionTagline();
     allAtlasBtn.classList.toggle("is-active", Boolean(state.meta && data.slug === state.meta.allSlug && state.atlas !== "vegas"));
-    document.title = `${data.name} — 3D World Landmarks Atlas`;
+    document.title = data.slug === "all-world" ? "Picture Atlas | 3D World Landmarks Map" : `${data.name} | Picture Atlas`;
     updateAtlasTabsUI();
     updateTrail();
     updateSidebarToggle();
@@ -3318,7 +3318,7 @@
   function ensureGlobalSearchIndex() {
     if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
     if (!globalSearchPromise) {
-      globalSearchPromise = fetchJson("/api/atlas/search-index?v=12")
+      globalSearchPromise = fetchJson("/api/atlas/search-index?v=13")
         .then((rows) => {
           globalSearchIndex = rows.map((row) => ({
             row,

@@ -1,1 +1,1 @@
-"""Offline Wikidata landmark pipeline for 3D World Landmarks Atlas."""
+"""Offline Wikidata landmark pipeline for Picture Atlas."""
