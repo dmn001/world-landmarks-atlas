@@ -34,7 +34,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=33" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=36" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -170,6 +170,11 @@
               <button id="regionNamesBtn" class="action-btn switch" title="Show bold country/state/county names">Country Names</button>
               <button id="labelsBtn" class="action-btn switch is-active" title="Toggle landmark labels">Labels</button>
               <button id="photosBtn" class="action-btn switch is-active" title="Show photos of the most notable places in view">Photos</button>
+              <div class="photo-spots" role="radiogroup" aria-label="Where photos go" title="Auto: at the edge of the map when zoomed out, and on the map once they fit">
+                <button type="button" role="radio" data-photo-spots="auto">Auto</button>
+                <button type="button" role="radio" data-photo-spots="map">On map</button>
+                <button type="button" role="radio" data-photo-spots="edge">Edge</button>
+              </div>
               <button id="terrainBtn" class="action-btn switch is-active" title="Toggle 3D terrain elevation">Terrain</button>
             </div>
           </div>
@@ -309,7 +314,7 @@
   <script src="{{ url_for('static', filename='links.js') }}?v=3"></script>
   <script src="{{ url_for('static', filename='polar.js') }}?v=1"></script>
   <script src="{{ url_for('static', filename='photos.js') }}?v=1"></script>
-  <script src="{{ url_for('static', filename='photo-layout.js') }}?v=1"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=49"></script>
+  <script src="{{ url_for('static', filename='photo-layout.js') }}?v=5"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=53"></script>
 </body>
 </html>

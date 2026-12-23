@@ -114,6 +114,7 @@
     showLabels: saved.showLabels !== undefined ? Boolean(saved.showLabels) : true,
     showPhotos: saved.showPhotos !== false,
     hintSeen: Boolean(saved.hintSeen),
+    photoSpots: ["map", "edge"].includes(saved.photoSpots) ? saved.photoSpots : "auto", // where photos go
     hoverCards: Boolean(saved.hoverCards), // else a place opens on a click only
     showBorders: saved.showBorders !== undefined ? Boolean(saved.showBorders) : true,
     showRegionNames: Boolean(saved.showRegionNames), // of the countries in the world atlas
@@ -233,6 +234,7 @@
         showPhotos: state.showPhotos,
         hintSeen: state.hintSeen,
         hoverCards: state.hoverCards,
+        photoSpots: state.photoSpots,
         showBorders: state.showBorders,
         showRegionNames: state.showRegionNames,
         showPartNames: state.showPartNames,
@@ -524,6 +526,14 @@
 
   const namesSetting = () => (state.atlas === "world" ? "showRegionNames" : "showPartNames");
 
+  function syncPhotoSpots() {
+    document.querySelectorAll("[data-photo-spots]").forEach((btn) => {
+      const active = btn.dataset.photoSpots === state.photoSpots;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-checked", String(active));
+    });
+  }
+
   function syncViewOnly() {
     viewOnlyToggle.checked = state.viewOnly;
     viewOnlyBtn.classList.toggle("is-active", state.viewOnly);
@@ -536,6 +546,7 @@
     regionNamesBtn.classList.toggle("is-active", state[namesSetting()]);
     labelsBtn.classList.toggle("is-active", state.showLabels);
     photosBtn.classList.toggle("is-active", state.showPhotos);
+    syncPhotoSpots();
     hoverCardsBtn.classList.toggle("is-active", state.hoverCards);
     terrainBtn.classList.toggle("is-active", state.terrainOn);
     document.getElementById("map").classList.toggle("hide-labels", !state.showLabels);
@@ -1178,7 +1189,7 @@
   const isBehindGlobe = (at) => showsGlobe() && mlMap.transform.isLocationOccluded(maplibregl.LngLat.convert(at));
 
   function hidePinsBehindGlobe() {
-    [...mlMarkers.values(), ...[...photoPins.values()].map((pin) => pin.marker), ...(pickRing ? [pickRing.marker] : [])].forEach((marker) =>
+    [...mlMarkers.values(), ...[...photoPins.values()].filter((pin) => pin.marker).map((pin) => pin.marker), ...(pickRing ? [pickRing.marker] : [])].forEach((marker) =>
       marker.getElement().classList.toggle("behind-globe", isBehindGlobe(marker.getLngLat()))
     );
   }
@@ -1546,6 +1557,27 @@
       mlMap.moveLayer("atlas-region-names");
     }
 
+    // See keepNamesOffPhotos. Above the names that must keep clear, but below those of countries and regions,
+    // which always stay
+    if (!mlMap.getSource("photo-space")) mlMap.addSource("photo-space", { type: "geojson", data: NO_FEATURES });
+    if (!mlMap.getLayer("atlas-photo-space")) {
+      mlMap.addLayer(
+        {
+          id: "atlas-photo-space",
+          type: "symbol",
+          source: "photo-space",
+          layout: {
+            "icon-image": ["get", "image"],
+            "icon-offset": ["array", "number", 2, ["get", "offset"]],
+            "icon-allow-overlap": true,
+            "icon-padding": 1,
+          },
+        },
+        "atlas-region-names"
+      );
+    }
+    keepNamesOffPhotos();
+
     updateBordersAndOverlays();
   }
 
@@ -1759,6 +1791,7 @@
     mlMap.on("move", () => {
       updateNorthCompass(mlMap.getBearing());
       if (showsGlobe()) hidePinsBehindGlobe();
+      if (photosAtEdge) drawFrameLines();
       scheduleLabelLayout();
     });
     mlMap.on("resize", () => {
@@ -2232,6 +2265,7 @@
   }
 
   const mlMarkerMeta = new Map();
+  const LABEL_GAP = 12; // from a place to its name. Keep in sync with .atlas-pin-label in style.css
   let labelLayoutRaf = null;
 
   function scheduleLabelLayout() {
@@ -2316,23 +2350,27 @@
     });
 
     const placedBoxes = [...photoPins.values()].flatMap((pin) => {
+      if (pin.box) {
+        const { x, y } = mlMap.project(pin.at);
+        return [pin.box, { x1: x - 8, x2: x + 8, y1: y - 8, y2: y + 8 }];
+      }
       const { x, y } = mlMap.project(pin.marker.getLngLat());
       return [{ x1: -8, x2: 8, y1: -8, y2: 8 }, ...pin.layout.boxes].map((b) => ({ x1: b.x1 + x, x2: b.x2 + x, y1: b.y1 + y, y2: b.y2 + y }));
     });
-    const photoLines = [...photoPins.values()].map((pin) => {
+    const photoLines = [...photoPins.values()].filter((pin) => pin.marker).map((pin) => {
       const { x, y } = mlMap.project(pin.marker.getLngLat());
       return { x1: x, y1: y, x2: x + pin.layout.end.x, y2: y + pin.layout.end.y };
     });
     if (spread) {
-      const box = pinBox();
+      const box = PIN_BOX;
       entries.forEach(({ pt }) => placedBoxes.push({ x1: pt.x + box.x1, x2: pt.x + box.x2, y1: pt.y + box.y1, y2: pt.y + box.y2 }));
     }
 
     for (const entry of entries) {
       const { pt, w, h, meta, isSelected } = entry;
-      const baseX = pt.x + 16;
-      const baseY = pt.y - 30;
-      const leftOx = -(w + 32);
+      const baseX = pt.x + LABEL_GAP;
+      const baseY = pt.y - h / 2;
+      const leftOx = -(w + 2 * LABEL_GAP);
       const stepY = h + 4;
 
       const candidates = [
@@ -2508,7 +2546,7 @@
           mlMap.getSource("atlas-gpu").setData(collect((item) => ({ color: markerColor(item), extra: item.isExtra ? 1 : 0 })));
           mlMap.getSource("atlas-gpu-names").setData(
             collect((item) => ({
-              name: state.rankMode === "top3-unit" ? `#${item._unitRank} ${item.name}` : item.name,
+              name: item.name,
               from: zooms.get(item.id),
             }))
           );
@@ -2530,31 +2568,21 @@
     mlMarkerMeta.clear();
 
     const coords = computeDisplayCoords(visible);
-    const ranked = state.rankMode !== "all" || state.sortMode === "rank";
 
     visible.forEach((item) => {
-      const showNumbers = ranked && item._displayRank;
       const pos = coords.get(item.id);
       const isSelected = item.id === state.selectedId;
       const isDiamond = item.category === "ancient" || item.category === "natural" || item.isLandmark;
-      const rankNum = item._displayRank;
-      const isTopThree = showNumbers && rankNum <= 3;
       const shortName = item.name.replace(/\s*\(orig\.[^)]+\)/i, "");
 
       const el = document.createElement("div");
       el.className = `atlas-marker ${isSelected ? "selected" : ""}`;
       el.innerHTML = `
         <div class="atlas-marker-inner">
-          <div class="atlas-pin-label">${showNumbers ? `#${rankNum} ` : ""}${escapeHtml(
+          <div class="atlas-pin-label">${escapeHtml(
         shortName
       )}<span class="label-year">(${escapeHtml(item.yearDisplay)})</span></div>
-          <div class="atlas-pin ${showNumbers ? "ranked-pin" : isDiamond ? "diamond" : ""} ${
-        isTopThree ? "top-three" : ""
-      } ${isSelected ? "selected" : ""}" style="background:${markerColor(item)}">${
-        showNumbers ? rankNum : ""
-      }</div>
-          <div class="atlas-pin-stem"></div>
-          <div class="atlas-pin-anchor"></div>
+          <div class="atlas-pin ${isDiamond ? "diamond" : ""} ${isSelected ? "selected" : ""}" style="background:${markerColor(item)}"></div>
         </div>
       `;
       const labelEl = el.querySelector(".atlas-pin-label");
@@ -2565,7 +2593,7 @@
         selectLandmark(item.id, false);
       });
 
-      const marker = checkMountainsLater(new maplibregl.Marker({ element: el, anchor: "bottom", offset: [0, 3], occludedOpacity: 1 }))
+      const marker = checkMountainsLater(new maplibregl.Marker({ element: el, anchor: "center", occludedOpacity: 1 }))
         .setLngLat([pos.lng, pos.lat])
         .addTo(mlMap);
       mlMarkers.set(item.id, marker);
@@ -2583,7 +2611,8 @@
 
   // photo-layout.js decides where each photo goes
   const MAX_PHOTOS = 20;
-  const MAX_PHOTOS_SPREAD = 24;
+  const PIXELS_PER_PHOTO = 60000; // of the map: more photos on a larger screen, but not more crowded
+  const mostPhotos = ({ width, height }) => Math.round(Math.min(40, Math.max(20, (width * height) / PIXELS_PER_PHOTO)));
   const SPREAD_ZOOM = 8; // from here on photos may stand beside their places, with a line
   const PHOTO_CANDIDATES = 120; // the best places in view that are considered
   let photoZoom = null; // the zoom that the photos on the map were laid out for
@@ -2591,11 +2620,7 @@
   // Also with only a few places on the map, such as the top 20 of a country
   const photosSpread = () => mlMap.getZoom() >= SPREAD_ZOOM || !state.usingGpuPoints;
 
-  // Room that a normal pin takes around its place
-  function pinBox() {
-    const ranked = state.rankMode !== "all" || state.sortMode === "rank";
-    return ranked ? { x1: -13, x2: 13, y1: -42, y2: 5 } : { x1: -9, x2: 9, y1: -33, y2: 5 };
-  }
+  const PIN_BOX = { x1: -9, x2: 9, y1: -9, y2: 9 }; // room that a normal pin takes around its place
 
   const PHOTO_FETCHES_AT_ONCE = 4;
   const photoPins = new Map();
@@ -2633,7 +2658,9 @@
   });
 
   function removePhotoPin(id) {
-    photoPins.get(id).marker.remove();
+    const pin = photoPins.get(id);
+    if (pin.marker) pin.marker.remove();
+    else [pin.el, pin.group].forEach((el) => el.remove());
     photoPins.delete(id);
   }
 
@@ -2662,7 +2689,47 @@
         hiddenNames = now;
       }
     }
+    keepNamesOffPhotos();
     scheduleLabelLayout();
+  }
+
+  /* The names on the map, its own as well as those of places, keep clear of each other but know nothing of the photos,
+     which lie on top. So the map gets an invisible sign in the place of every photo, photo name and dot: a name that
+     would be partly covered moves aside or is left out. */
+  let sentPhotoSpace = null;
+
+  function photoSpaceImage(width, height) {
+    const w = Math.ceil(width / 8) * 8;
+    const h = Math.ceil(height / 8) * 8;
+    const id = `photo-space-${w}x${h}`;
+    if (!mlMap.hasImage(id)) mlMap.addImage(id, { width: w, height: h, data: new Uint8Array(w * h * 4) });
+    return id;
+  }
+
+  function keepNamesOffPhotos() {
+    const source = mlMap && state.styleReady && mlMap.getSource("photo-space");
+    if (!source) return;
+    const space = (at, { x1, x2, y1, y2 }) => ({
+      type: "Feature",
+      geometry: { type: "Point", coordinates: at.toArray() },
+      properties: { image: photoSpaceImage(x2 - x1, y2 - y1), offset: [(x1 + x2) / 2, (y1 + y2) / 2] },
+    });
+    const dot = { x1: -8, x2: 8, y1: -8, y2: 8 };
+    const features = [...photoPins.values()].flatMap(({ marker, layout, at, box }) => {
+      if (marker) return [...layout.boxes, dot].map((part) => space(marker.getLngLat().wrap(), part));
+      const own = space(maplibregl.LngLat.convert(at).wrap(), dot);
+      // Beside the globe there is no map under the photo
+      const middle = [(box.x1 + box.x2) / 2, (box.y1 + box.y2) / 2];
+      const under = mlMap.unproject(middle);
+      const back = mlMap.project(under);
+      if (Math.hypot(back.x - middle[0], back.y - middle[1]) > 3) return [own];
+      const [w, h] = [box.x2 - box.x1, box.y2 - box.y1];
+      return [own, space(under.wrap(), { x1: -w / 2, x2: w / 2, y1: -h / 2, y2: h / 2 })];
+    });
+    const key = JSON.stringify(features);
+    if (sentPhotoSpace?.key === key && sentPhotoSpace.source === source) return;
+    sentPhotoSpace = { key, source };
+    source.setData({ type: "FeatureCollection", features });
   }
 
   // The selected place, then the most notable, skipping any that find no room. A tour shows only its current stop, so that nothing covers the country around it.
@@ -2672,13 +2739,13 @@
       .map((sel) => document.querySelector(sel)?.getBoundingClientRect())
       .filter((r) => r && r.width)
       .map((r) => ({ x1: r.left - mapRect.left, x2: r.right - mapRect.left, y1: r.top - mapRect.top, y2: r.bottom - mapRect.top }));
+    const controls = [...taken];
     const bounds = mlMap.getBounds();
     const centerLng = mlMap.getCenter().lng;
     const visible = getMapLandmarks();
     const coords = computeDisplayCoords(visible);
     const places = [];
     const spread = photosSpread();
-    const sameZoom = photoZoom !== null && Math.abs(mlMap.getZoom() - photoZoom) < 0.01;
     const isSelected = (item) => item.id === state.selectedId;
     const candidates = tourActive ? visible.filter(isSelected) : visible;
     nextPhotos = [];
@@ -2687,7 +2754,7 @@
       if (places.length >= PHOTO_CANDIDATES) break;
       const known = knownPhoto(item);
       const noPhoto = known && !known.img;
-      if (noPhoto && !isSelected(item)) continue;
+      if (noPhoto && !isSelected(item) && !mlMarkers.has(item.id)) continue;
       const { lat, lng } = coords.get(item.id);
       const at = nearestCopy([lng, lat], centerLng);
       if (showsGlobe() ? isBehindGlobe(at) : !bounds.contains(at)) continue;
@@ -2696,7 +2763,9 @@
       const dot = { x1: x - 7, x2: x + 7, y1: y - 7, y2: y + 7 };
       if (taken.some((t) => boxesOverlap(dot, t))) continue;
       if (noPhoto) {
-        taken.push({ x1: x - 60, x2: x + 60, y1: y - 45, y2: y + 30 }); // the selected place and its name stay uncovered
+        // Its pin stays uncovered, and the name too if it is the selected place
+        const box = isSelected(item) ? { x1: -60, x2: 60, y1: -45, y2: 30 } : PIN_BOX;
+        taken.push({ x1: x + box.x1, x2: x + box.x2, y1: y + box.y1, y2: y + box.y2 });
         continue;
       }
       places.push({
@@ -2706,22 +2775,188 @@
         x,
         y,
         name: measurePhotoName(item.name, spread),
-        pin: spread && mlMarkers.has(item.id) ? pinBox() : null,
-        before: sameZoom ? photoPins.get(item.id)?.layout : null,
+        pin: spread && mlMarkers.has(item.id) ? PIN_BOX : null,
+        before: photoPins.get(item.id)?.layout,
         first: isSelected(item),
       });
     }
 
+    const max = spread ? mostPhotos(mapRect) : MAX_PHOTOS;
     const placed = PhotoLayout.arrange(places, {
       width: mapRect.width,
       height: mapRect.height,
       taken,
       spread,
-      max: spread ? MAX_PHOTOS_SPREAD : MAX_PHOTOS,
+      settle: photoZoom === null || Math.abs(mlMap.getZoom() - photoZoom) > 0.01,
+      max,
     });
     photoZoom = mlMap.getZoom();
+    photosAtEdge = wantsPhotosAtEdge(placed.size, Math.min(max, places.length), mapRect);
+    if (photosAtEdge) {
+      const framed = framePhotos(places, mapRect, controls);
+      nextPhotos = [];
+      return places.filter(({ id }) => framed.has(id)).map(({ id, item, at }) => ({ item, at, box: framed.get(id) }));
+    }
     nextPhotos = places.filter(({ id }) => !placed.has(id)).slice(0, PHOTOS_AHEAD).map(({ item }) => item);
     return places.filter(({ id }) => placed.has(id)).map(({ id, item, at }) => ({ item, at, layout: placed.get(id), narrow: spread }));
+  }
+
+  /* ---- Photos around the edge of the map: zoomed out, where few of them would fit on it ---- */
+
+  const MAX_FRAME_PHOTOS = 24;
+  const FRAME_BELOW = 0.7; // the share of photos that fit on the map below which they go to the edge...
+  const MAP_FROM = 0.85; // ...and from which they come back. Not the same, so that they do not go back and forth
+  let photosAtEdge = false;
+
+  function wantsPhotosAtEdge(fitting, wanted, { width, height }) {
+    if (state.photoSpots === "map" || tourActive || !wanted || width < 700 || height < 480) return false;
+    if (state.photoSpots === "edge") return true;
+    return wanted >= 8 && fitting / wanted < (photosAtEdge ? MAP_FROM : FRAME_BELOW);
+  }
+
+  function framePhotos(places, mapRect, controls) {
+    const boxOf = (sel) => {
+      const rect = document.querySelector(sel)?.getBoundingClientRect();
+      return rect?.width ? { x1: rect.left - mapRect.left, x2: rect.right - mapRect.left, y1: rect.top - mapRect.top, y2: rect.bottom - mapRect.top } : null;
+    };
+    const credits = boxOf(".maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib");
+    const dock = boxOf(".timeline-dock");
+    return PhotoLayout.frame(
+      places.map(({ id, x, y }) => ({ id, x, y, before: photoPins.get(id)?.box })),
+      {
+        area: {
+          x1: 8,
+          x2: mapRect.width - 8,
+          y1: (boxOf(".map-top-bar")?.y2 ?? 0) + 8,
+          y2: Math.min(credits?.y1 ?? mapRect.height, dock?.y1 ?? mapRect.height) - 6,
+        },
+        taken: [...controls, boxOf(".map-trail"), credits].filter(Boolean),
+        max: Math.min(MAX_FRAME_PHOTOS, mostPhotos(mapRect)),
+      }
+    );
+  }
+
+  const SVG = "http://www.w3.org/2000/svg";
+  let frameLines = null; // the drawing with the lines and dots
+
+  function frameDrawing() {
+    if (!frameLines) {
+      frameLines = document.createElementNS(SVG, "svg");
+      frameLines.setAttribute("class", "frame-lines");
+      frameLines.setAttribute("aria-hidden", "true");
+    }
+    const holder = mlMap.getCanvasContainer();
+    if (frameLines.parentElement !== holder) holder.appendChild(frameLines);
+    return frameLines;
+  }
+
+  // The lines follow the map while it moves, and the photos when they glide to another spot
+  function drawFrameLines() {
+    photoPins.forEach((pin) => {
+      if (!pin.box) return;
+      const { x, y } = mlMap.project(pin.at);
+      const line = PhotoLayout.frameLine({ x, y }, pin.now);
+      pin.lines.forEach((el) => Object.entries(line).forEach(([name, value]) => el.setAttribute(name, value.toFixed(1))));
+      pin.dot.setAttribute("transform", `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+      const hidden = isBehindGlobe(pin.at);
+      pin.group.classList.toggle("behind-globe", hidden);
+      pin.el.classList.toggle("far-side", hidden);
+    });
+  }
+
+  let glideFrame = null;
+  const GLIDE_MS = 420;
+
+  function glideFramePhotos() {
+    cancelAnimationFrame(glideFrame);
+    const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    photoPins.forEach((pin) => {
+      if (pin.box) pin.from = pin.now;
+    });
+    const started = performance.now();
+    const step = (time) => {
+      const done = calm ? 1 : Math.min(1, Math.max(0, (time - started) / GLIDE_MS));
+      const share = 1 - (1 - done) ** 3;
+      photoPins.forEach((pin) => {
+        if (!pin.box) return;
+        const place = {};
+        for (const side of ["x1", "x2", "y1", "y2"]) place[side] = pin.from[side] + (pin.box[side] - pin.from[side]) * share;
+        pin.now = place;
+        pin.el.style.transform = `translate(${place.x1.toFixed(1)}px, ${place.y1.toFixed(1)}px)`;
+      });
+      drawFrameLines();
+      if (done < 1) glideFrame = requestAnimationFrame(step);
+    };
+    step(started);
+  }
+
+  const boxOnMap = (el) => {
+    const map = mlMap.getContainer().getBoundingClientRect();
+    const rect = el.getBoundingClientRect();
+    return { x1: rect.left - map.left, x2: rect.right - map.left, y1: rect.top - map.top, y2: rect.bottom - map.top };
+  };
+
+  function showFramePhoto({ item, at, box }, src) {
+    let pin = photoPins.get(item.id);
+    if (pin?.box) {
+      Object.assign(pin, { at, box });
+      pin.el.classList.toggle("selected", item.id === state.selectedId);
+      pin.group.classList.toggle("selected", item.id === state.selectedId);
+      return;
+    }
+    let from = box;
+    if (pin) {
+      // It was on the map until now, so it leaves from there
+      const { x1, x2, y1, y2 } = boxOnMap(pin.el.querySelector(".photo-pin-card"));
+      const [x, y] = [(x1 + x2 - box.x2 + box.x1) / 2, (y1 + y2 - box.y2 + box.y1) / 2];
+      from = { x1: x, x2: x + box.x2 - box.x1, y1: y, y2: y + box.y2 - box.y1 };
+      removePhotoPin(item.id);
+    }
+    const drawing = frameDrawing();
+    const el = document.createElement("div");
+    el.className = `frame-photo ${from === box ? "arriving" : ""}`;
+    el.style.setProperty("--pin-color", markerColor(item));
+    el.title = `${item.name} (${item.yearDisplay})`;
+    el.innerHTML = `
+      <div class="frame-photo-card">
+        <img src="${escapeHtml(src)}" alt="" draggable="false" />
+        <span><b>${escapeHtml(item.name)}</b></span>
+      </div>`;
+    const group = document.createElementNS(SVG, "g");
+    group.style.setProperty("--pin-color", markerColor(item));
+    group.innerHTML = '<line class="edge" /><line /><g><circle class="reach" r="13" /><circle r="6" /></g>';
+    pin = { el, group, at, box, now: from, lines: [...group.querySelectorAll("line")], dot: group.querySelector("g") };
+    [el, group].forEach((part) => {
+      part.classList.toggle("selected", item.id === state.selectedId);
+      part.addEventListener("mouseenter", () => {
+        [el, group].forEach((both) => both.classList.add("lit"));
+        // On top of the other lines. Only once: moving it again while the mouse is on it would lose the click
+        if (drawing.lastChild !== group) drawing.appendChild(group);
+        previewLandmark(item.id);
+      });
+      part.addEventListener("mouseleave", () => {
+        [el, group].forEach((both) => both.classList.remove("lit"));
+        cancelHoverPreview();
+      });
+      part.addEventListener("click", (e) => {
+        e.stopPropagation();
+        selectLandmark(item.id, false);
+      });
+    });
+    watchPhotoError(el, item, src);
+    drawing.appendChild(group);
+    mlMap.getCanvasContainer().appendChild(el);
+    photoPins.set(item.id, pin);
+  }
+
+  // A photo that does not load gives up its spot, and its present address is looked up
+  function watchPhotoError(el, item, src) {
+    el.querySelector("img").addEventListener("error", () => {
+      if (photoPins.get(item.id)?.el !== el) return;
+      removePhotoPin(item.id);
+      hidePinsUnderPhotos();
+      if (dropStoredPhoto(item, src)) resolveWikipediaInfo(item).then(() => schedulePhotoPins());
+    });
   }
 
   // Puts the photo and the line where the layout says. Sizes come from there too
@@ -2736,15 +2971,29 @@
     el.classList.toggle("narrow", narrow);
   }
 
-  function showPhotoPin({ item, at, layout, narrow }, src) {
-    const badge = item._displayRank && (state.rankMode !== "all" || state.sortMode === "rank") ? `#${item._displayRank}` : "";
+  function showPhotoPin(chosen, src) {
+    if (chosen.box) {
+      showFramePhoto(chosen, src);
+      glideFramePhotos();
+      return;
+    }
+    const { item, at, layout, narrow } = chosen;
     const existing = photoPins.get(item.id);
-    if (existing) {
+    let cameFrom = null;
+    if (existing?.box) {
+      cameFrom = existing.now;
+      removePhotoPin(item.id);
+    } else if (existing) {
       existing.marker.setLngLat(at);
+      if (existing.layout.spot.up !== layout.spot.up || existing.layout.spot.sin !== layout.spot.sin) {
+        // To another side of its dot: fade in there. Else it slides, see style.css
+        existing.el.classList.remove("arriving");
+        void existing.el.offsetWidth;
+        existing.el.classList.add("arriving");
+      }
       existing.layout = layout;
       existing.el.classList.toggle("selected", item.id === state.selectedId);
       applyPhotoLayout(existing.el, layout, narrow);
-      existing.el.querySelector(".photo-pin-badge").textContent = badge;
       return;
     }
     const el = document.createElement("div");
@@ -2758,16 +3007,10 @@
       <div class="photo-pin-box">
         <div class="photo-pin-card">
           <img src="${escapeHtml(src)}" alt="" draggable="false" />
-          <span class="photo-pin-badge">${badge}</span>
         </div>
         <div class="photo-pin-name"><span>${escapeHtml(item.name)}</span></div>
       </div>`;
-    el.querySelector("img").addEventListener("error", () => {
-      if (!photoPins.has(item.id)) return;
-      removePhotoPin(item.id);
-      hidePinsUnderPhotos();
-      if (dropStoredPhoto(item, src)) resolveWikipediaInfo(item).then(() => schedulePhotoPins());
-    });
+    watchPhotoError(el, item, src);
     el.addEventListener("mouseenter", () => previewLandmark(item.id));
     el.addEventListener("mouseleave", cancelHoverPreview);
     el.addEventListener("click", (e) => {
@@ -2778,7 +3021,28 @@
       .setLngLat(at)
       .addTo(mlMap);
     photoPins.set(item.id, { marker, el, layout });
+    if (cameFrom) glideOntoMap(el, cameFrom);
   }
+
+  // From the edge of the map to its place
+  function glideOntoMap(el, from) {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const to = boxOnMap(el.querySelector(".photo-pin-card"));
+    const [x, y] = [(from.x1 + from.x2 - to.x1 - to.x2) / 2, (from.y1 + from.y2 - to.y1 - to.y2) / 2];
+    el.classList.add("gliding");
+    const timing = { duration: GLIDE_MS, easing: "cubic-bezier(0.2, 0.7, 0.3, 1)" };
+    el.querySelector(".photo-pin-box").animate([{ transform: `translateX(-50%) translate(${x}px, ${y}px)` }, { transform: "translateX(-50%)" }], timing);
+    el.querySelector(".photo-pin-line").animate([{ opacity: 0 }, { opacity: 0, offset: 0.7 }, { opacity: 1 }], timing);
+  }
+
+  document.querySelectorAll("[data-photo-spots]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.photoSpots = btn.dataset.photoSpots;
+      syncPhotoSpots();
+      savePrefs();
+      schedulePhotoPins(0);
+    });
+  });
 
   async function updatePhotoPins() {
     clearTimeout(photoTimer);
@@ -2934,7 +3198,7 @@
 
     const slice = visible.slice(0, state.listLimit);
     const hasMore = visible.length > slice.length;
-    const showRankBadge = state.rankMode !== "all" || state.sortMode === "rank";
+    const showRankBadge = state.sortMode === "rank"; // in any other order the numbers would say nothing
 
     landmarkListEl.innerHTML =
       slice
@@ -3209,7 +3473,7 @@
       <div class="detail-badges">
         <span class="status-tag ${tag.cls}">${tag.text}</span>
         <span class="detail-chip">${escapeHtml(item.yearDisplay)}</span>
-        ${rankLabel ? `<span class="detail-chip">★ ${escapeHtml(rankLabel)}</span>` : ""}
+        ${rankLabel ? `<span class="detail-chip" title="Ranked by how well known the place is">★ ${escapeHtml(rankLabel)}</span>` : ""}
         ${item.rooms ? `<span class="detail-chip">${item.rooms.toLocaleString()} rooms</span>` : ""}
       </div>
       <p class="detail-summary">${escapeHtml(item.summary)}</p>
@@ -3325,7 +3589,7 @@
   }
 
   function updateSelectionVisualsOnly() {
-    photoPins.forEach((pin, id) => pin.el.classList.toggle("selected", id === state.selectedId));
+    photoPins.forEach((pin, id) => [pin.el, pin.group].forEach((el) => el?.classList.toggle("selected", id === state.selectedId)));
     landmarkListEl.querySelectorAll(".landmark-item").forEach((el) => {
       el.classList.toggle("selected", el.dataset.id === state.selectedId);
     });
@@ -4699,8 +4963,7 @@
     }
 
     thumbStripEl.innerHTML = slice
-      .map((item, idx) => {
-        const num = idx + 1;
+      .map((item) => {
         const selectedCls = item.id === state.selectedId ? "selected" : "";
         const sub =
           spansRegions() && item.regionName
@@ -4708,7 +4971,7 @@
             : item.yearDisplay;
         return `
           <button type="button" class="thumb-card ${selectedCls}" data-id="${item.id}" role="listitem" title="${escapeHtml(item.name)}">
-            ${thumbImageHtml(item, num)}
+            ${thumbImageHtml(item, state.sortMode === "rank" ? item._displayRank : null)}
             <div class="thumb-body">
               <span class="thumb-title">${escapeHtml(item.name)}</span>
               <span class="thumb-meta">${escapeHtml(sub)}</span>

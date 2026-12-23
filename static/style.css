@@ -687,6 +687,10 @@ html, body {
   padding: 9px 10px;
   text-align: left;
 }
+.photo-spots { display: flex; gap: 2px; margin: 0 8px 6px; padding: 2px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg-inset); }
+.photo-spots button { flex: 1; padding: 5px 6px; border: none; border-radius: 6px; background: transparent; color: var(--text-muted); font-size: 0.68rem; font-weight: 600; white-space: nowrap; cursor: pointer; }
+.photo-spots button:hover { color: var(--text-main); }
+.photo-spots button.active { background: var(--accent-soft); color: var(--accent); }
 .menu-panel .text-size { margin-top: 4px; padding-top: 6px; border-top: 1px solid var(--border); }
 .menu-panel .text-size .action-btn { padding: 9px 12px; }
 /* A switch at the end of the row says on or off */
@@ -1276,47 +1280,29 @@ body.resizing-dock {
 .maplibregl-ctrl-attrib { background: var(--bg-float) !important; color: var(--text-muted) !important; border-radius: 6px !important; font-size: 0.64rem !important; }
 .maplibregl-ctrl-attrib a { color: var(--accent) !important; }
 
-.atlas-marker { cursor: pointer; opacity: 1 !important; }
+.atlas-marker { cursor: pointer; opacity: 1 !important; z-index: 12; } /* above the photos */
 .atlas-marker.selected { z-index: 20; }
 .atlas-marker:hover { z-index: 30; }
 .atlas-marker-inner { position: relative; display: flex; flex-direction: column; align-items: center; }
 
+/* The same dot as that of a photo */
 .atlas-pin {
   width: 14px; height: 14px;
+  box-sizing: border-box;
   border-radius: 50%;
-  border: 2.5px solid #0b1116;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.75);
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 1.5px rgba(9, 14, 20, 0.75), 0 1px 5px rgba(0, 0, 0, 0.5);
   transition: transform 0.14s ease, box-shadow 0.14s ease;
 }
 .atlas-pin.diamond { width: 13px; height: 13px; border-radius: 3px; transform: rotate(45deg); }
-.atlas-pin.ranked-pin {
-  width: 22px; height: 22px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  font-size: 0.68rem;
-  font-weight: 800;
-  color: #0b1116;
-  border: 2px solid #ffffff;
-  transform: none !important;
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.8);
-}
-.atlas-pin.ranked-pin.top-three {
-  background: linear-gradient(135deg, #fde047, #f59e0b) !important;
-  width: 24px; height: 24px;
-  font-size: 0.72rem;
-}
-
-.atlas-pin-stem { width: 2px; height: 15px; background: linear-gradient(to bottom, rgba(255, 255, 255, 0.85), rgba(var(--accent-rgb), 0.5)); pointer-events: none; }
-.atlas-pin-anchor { width: 6px; height: 6px; border-radius: 50%; background: #ffffff; border: 1.5px solid #0b1116; box-shadow: 0 0 6px rgba(0, 0, 0, 0.9); margin-top: -2px; pointer-events: none; }
 
 .atlas-marker:hover .atlas-pin, .atlas-pin.selected { transform: scale(1.4); border-color: #ffffff; box-shadow: 0 0 0 4px rgba(var(--accent-rgb), 0.45), 0 4px 14px rgba(0, 0, 0, 0.8); }
 .atlas-marker:hover .atlas-pin.diamond, .atlas-pin.diamond.selected { transform: rotate(45deg) scale(1.38); }
-.atlas-marker:hover .atlas-pin.ranked-pin, .atlas-pin.ranked-pin.selected { transform: scale(1.26) !important; }
 
 .atlas-pin-label {
   position: absolute;
-  top: -2px; left: 16px;
+  top: 50%; left: calc(50% + 12px);
+  translate: 0 -50%;
   white-space: nowrap;
   background: var(--label-bg);
   color: var(--label-text);
@@ -1370,6 +1356,7 @@ body.resizing-dock {
   align-items: center;
   width: max-content;
   transform: translateX(-50%);
+  transition: left 0.3s ease, top 0.3s ease;
 }
 .photo-pin-line {
   position: absolute;
@@ -1381,6 +1368,7 @@ body.resizing-dock {
   box-shadow: 0 0 0 1px rgba(9, 14, 20, 0.6);
   transform: rotate(var(--angle));
   transform-origin: 0 50%;
+  transition: width 0.3s ease, transform 0.3s ease;
   pointer-events: none;
 }
 .photo-pin-dot {
@@ -1407,7 +1395,7 @@ body.resizing-dock {
   background: #ffffff; /* some Wikipedia images are transparent logos */
   box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.3), 0 2px 8px rgba(0, 0, 0, 0.35);
   transform-origin: var(--from);
-  transition: transform 0.14s ease, box-shadow 0.14s ease;
+  transition: transform 0.14s ease, box-shadow 0.14s ease, width 0.3s ease, height 0.3s ease;
   animation: photo-pin-in 0.2s ease;
 }
 .photo-pin-card img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 6px; }
@@ -1433,21 +1421,60 @@ body.resizing-dock {
 }
 .photo-pin.narrow .photo-pin-name, .photo-pin-name.narrow { max-width: 136px; }
 .photo-pin-measure { position: absolute; visibility: hidden; pointer-events: none; }
-.photo-pin-badge {
-  position: absolute;
-  top: 3px;
-  left: 3px;
-  padding: 0 5px;
-  border-radius: 999px;
-  background: rgba(9, 14, 20, 0.86);
-  color: #edf3f8;
-  font-size: 0.6rem;
-  font-weight: 800;
-}
-.photo-pin-badge:empty { display: none; }
 .photo-pin:hover .photo-pin-card { transform: scale(1.35); }
 .photo-pin.small:hover .photo-pin-card { transform: scale(1.85); }
 .photo-pin.selected .photo-pin-card { box-shadow: 0 0 0 3px var(--accent), 0 4px 14px rgba(0, 0, 0, 0.5); }
+/* Photos around the edge of the map. TILE in photo-layout.js has their size */
+.frame-lines { position: absolute; left: 0; top: 0; width: 1px; height: 1px; overflow: visible; z-index: 9; pointer-events: none; }
+.frame-lines line { stroke: #ffffff; stroke-width: 1.4; opacity: 0.75; transition: opacity 0.14s ease; }
+.frame-lines line.edge { stroke: #090e14; stroke-width: 3.4; opacity: 0.35; }
+.frame-lines circle { fill: var(--pin-color); stroke: #ffffff; stroke-width: 2; pointer-events: auto; cursor: pointer; filter: drop-shadow(0 0 1.5px rgba(9, 14, 20, 0.9)); }
+.frame-lines .reach { fill: transparent; stroke: none; filter: none; }
+.frame-lines :is(.lit, .selected) line:not(.edge) { stroke: var(--accent); stroke-width: 2.6; opacity: 1; }
+.frame-lines :is(.lit, .selected) line.edge { stroke-width: 5; opacity: 0.6; }
+.frame-lines :is(.lit, .selected) circle:not(.reach) { r: 8px; }
+.frame-lines .behind-globe { visibility: hidden; }
+.frame-photo {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 11;
+  width: 112px;
+  height: 78px;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+.frame-photo:is(:hover, .lit) { z-index: 41; }
+.frame-photo.arriving { animation: photo-pin-in 0.3s ease; }
+.frame-photo.far-side { opacity: 0.45; }
+.frame-photo-card {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 7px;
+  background: #ffffff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.3), 0 2px 8px rgba(0, 0, 0, 0.35);
+  transition: box-shadow 0.14s ease, transform 0.14s ease;
+}
+.frame-photo-card img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.frame-photo-card span {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 14px 6px 4px;
+  background: linear-gradient(transparent, rgba(9, 14, 20, 0.88) 55%);
+  color: #ffffff;
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+}
+.photo-pin.gliding .photo-pin-card { animation: none; }
+.frame-photo-card b { display: -webkit-box; overflow: hidden; font-weight: 600; -webkit-box-orient: vertical; -webkit-line-clamp: 2; } /* the rest of a long name is in the title */
+.frame-photo:is(.lit, .selected) .frame-photo-card { box-shadow: 0 0 0 3px var(--accent), 0 4px 14px rgba(0, 0, 0, 0.5); }
+.frame-photo.lit .frame-photo-card { transform: scale(1.12); }
+
+/* A photo that moves to another side of its dot */
+.photo-pin.arriving :is(.photo-pin-box, .photo-pin-line) { transition: none; animation: photo-pin-in 0.3s ease; }
 @keyframes photo-pin-in { from { opacity: 0; } }
 
 /* Global cross-atlas search dropdown */
@@ -1739,7 +1766,6 @@ body.resizing-dock {
 :root[data-theme="light"] .maplibregl-ctrl-group .maplibregl-ctrl-icon { filter: none; }
 :root[data-theme="light"] .toggle-label input:checked + .toggle-track::after { background: #ffffff; }
 :root[data-theme="light"] .atlas-pin { border-color: #ffffff; box-shadow: 0 2px 7px rgba(20, 35, 50, 0.45); }
-:root[data-theme="light"] .atlas-pin-stem { background: rgba(20, 35, 50, 0.6); }
 
 button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible, .landmark-item:focus-visible {
   outline: 2px solid var(--accent);
@@ -1934,7 +1960,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .style-btn { min-height: 32px; }
   .map-style-switcher { padding: 3px; gap: 2px; flex-wrap: nowrap; }
   .sidebar-toggle { flex: 0 1 auto; }
-  #photosBtn, .app-shell.sidebar-collapsed:not(.quiz-on) .view-only-btn, .map-legend, .mouse-hint, .maplibregl-ctrl-top-left { display: none; }
+  #photosBtn, .photo-spots, .app-shell.sidebar-collapsed:not(.quiz-on) .view-only-btn, .map-legend, .mouse-hint, .maplibregl-ctrl-top-left { display: none; }
   .camera-hud { top: 58px; left: calc(8px + env(safe-area-inset-left)); }
   .camera-hud > :not(.north-btn) { display: none; }
   .map-trail { top: 58px; left: calc(58px + env(safe-area-inset-left)); max-width: calc(100% - 126px); }
@@ -2084,5 +2110,5 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .app-shell .sidebar, .sidebar-backdrop, .photo-pin-card, .pick-ring span::after { transition: none !important; animation: none !important; }
+  .app-shell .sidebar, .sidebar-backdrop, .photo-pin-card, .photo-pin-box, .photo-pin-line, .pick-ring span::after { transition: none !important; animation: none !important; }
 }

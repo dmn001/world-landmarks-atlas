@@ -6,14 +6,18 @@
   const SIZES = { large: { width: 116, height: 88 }, small: { width: 84, height: 63 } }; // of the photo itself
   const NAME_MARGIN = 2; // between photo and name
   const GAP = 5; // around photos
-  const DOT = 7; // half the width kept free around a dot
+  const DOT = 7; // half the width of a dot
+  const CLEAR = 13; // half the width kept free around the dots of other places, so that it is clear whose photo it is
   const STEM = 13; // from a dot to its photo when that is next to it
   const LARGE_PLACES = 6; // the best places have a large photo, or all if there are only a few
   const FEW_PLACES = 10;
+  const OFF_EDGE = 0.6; // the share of a photo that may be off the map before it looks for another spot
   const LINE_INSET = 12; // a line meets the side of a photo, not its very corner
 
   // Directions and distances to try, the nearest first and above before beside before below
-  const SPOTS = [STEM, 28, 48, 74, 104]
+  const DISTANCES = [STEM, 28, 48, 74, 104, 140, 180];
+  const USUAL_REACH = 104; // photos only go further out when there are few places, so that all of those can have one
+  const SPOTS = DISTANCES
     .flatMap((distance) =>
       Array.from({ length: 16 }, (_, i) => {
         const angle = (i / 16) * 2 * Math.PI;
@@ -81,82 +85,214 @@
     return { spot, size, x, top, end, boxes: [photo, label] };
   }
 
-  /* places: [{ id, x, y, name: { width, height }, pin, before, first }], the best first. pin is the box around the dot that the
-     normal pin needs if the place gets no photo, and before is the result of the last time: photos stay put if they can.
-     first is for the selected place, which goes before all that.
+  /* places: [{ id, x, y, name: { width, height }, pin, before, first }], the best first. pin is the box around the dot that
+     the normal pin needs if the place gets no photo. first is for the selected place, which goes before all others.
+     before is the result of the last time. Those photos stay on their side of the dot as long as they fit, so that nothing
+     jumps about. With settle (after a zoom) they may also slide along their line, closer to the dot, and grow.
      Returns a Map of id -> { x, top, size, end, boxes }, relative to the dot. */
-  function arrange(places, { width, height, taken = [], spread = false, max = 20 }) {
+  function arrange(places, { width, height, taken = [], spread = false, settle = false, max = 20 }) {
     const allLarge = !spread || places.length <= FEW_PLACES;
+    const reach = places.length <= max ? Infinity : USUAL_REACH;
+    const isLarge = (i) => allLarge || i < LARGE_PLACES;
     const without = new Set(); // places without a photo keep their pin, which then needs room too
+    const own = (place) => around(place.x, place.y, DOT);
     let placed;
     for (let round = 0; round < 4; round++) {
-      placed = new Map();
-      const boxes = [...taken];
-      const pins = [];
-      const lines = [];
+      placed = new Map(); // id -> shape, with its boxes and line on the screen
       const dots = [];
+      const pins = [];
       places.forEach((place, i) => {
-        if (spread && (place.pin || i < max)) dots.push({ id: place.id, ...around(place.x, place.y, DOT) });
+        if (spread && (place.pin || i < max)) dots.push({ id: place.id, isNew: !place.pin && !place.before, ...around(place.x, place.y, CLEAR) });
         if (place.pin && without.has(place.id)) pins.push(moved(place.pin, place.x, place.y));
       });
-      let missed = false;
 
-      const put = (place, i, kept) => {
-        if (placed.size >= max || placed.has(place.id) || without.has(place.id)) return;
-        const { x, y } = place;
-        const own = around(x, y, DOT);
-        if (boxes.some((box) => overlap(own, box))) return;
-        const line = (s) => ({ x1: x, y1: y, x2: x + s.end.x, y2: y + s.end.y });
+      // A photo that stays where it is need not make way for new places or normal pins, only for their dots, and may
+      // slide partly off the edge of the map
+      const fits = (place, s, stays) => {
+        const { id, x, y } = place;
+        const mine = s.boxes.map((box) => moved(box, x, y));
+        const [photo] = mine;
+        const outX = stays ? (photo.x2 - photo.x1) * OFF_EDGE : 0;
+        const outY = stays ? (photo.y2 - photo.y1) * OFF_EDGE : 0;
+        const edge = stays ? [photo] : mine;
+        if (edge.some((b) => b.x1 < -outX || b.y1 < -outY || b.x2 > width + outX || b.y2 > height + outY)) return null;
+        const line = { x1: x, y1: y, x2: x + s.end.x, y2: y + s.end.y };
+        if (taken.some((box) => mine.some((b) => overlap(b, box, GAP)) || lineHitsBox(line, box))) return null;
+        const dot = own(place);
+        for (const [otherId, other] of placed) {
+          if (otherId === id) continue;
+          if (other.mine.some((box) => overlap(dot, box) || lineHitsBox(line, box) || mine.some((b) => overlap(b, box, GAP)))) return null;
+          if (mine.some((b) => lineHitsBox(other.line, b) || overlap(b, other.dot)) || linesCross(line, other.line)) return null;
+        }
+        if (stays && pins.some((pin) => overlap(mine[1], pin))) return null; // a pin over a photo is fine, over a name not
+        if (!stays && pins.some((pin) => mine.some((b) => overlap(b, pin)) || (!overlap(dot, pin) && lineHitsBox(line, pin)))) return null;
+        for (const other of dots) {
+          if (other.id === id || (stays && other.isNew)) continue;
+          // Dots close together cannot all have free space around them
+          const near = Math.abs(other.x1 + CLEAR - x) < 2 * CLEAR && Math.abs(other.y1 + CLEAR - y) < 2 * CLEAR;
+          const inner = near || stays ? around(other.x1 + CLEAR, other.y1 + CLEAR, DOT) : other;
+          if (mine.some((b) => overlap(b, inner)) || (!near && !stays && lineHitsBox(line, inner))) return null;
+        }
+        return { ...s, mine, line, dot };
+      };
 
-        const fits = (s) => {
-          const mine = s.boxes.map((box) => moved(box, x, y));
-          if (mine.some((b) => b.x1 < 0 || b.y1 < 0 || b.x2 > width || b.y2 > height)) return false;
-          if (mine.some((b) => boxes.some((other) => overlap(b, other, GAP)))) return false;
-          if (mine.some((b) => pins.some((pin) => overlap(b, pin)))) return false;
-          if (mine.some((b) => dots.some((dot) => dot.id !== place.id && overlap(b, dot)))) return false;
-          if (mine.some((b) => lines.some((other) => lineHitsBox(other, b)))) return false;
-          const l = line(s);
-          if (boxes.some((box) => lineHitsBox(l, box)) || lines.some((other) => linesCross(l, other))) return false;
-          if (pins.some((pin) => !overlap(own, pin) && lineHitsBox(l, pin))) return false;
-          return !dots.some((dot) => dot.id !== place.id && !overlap(own, dot) && lineHitsBox(l, dot));
-        };
-
-        const large = allLarge || i < LARGE_PLACES;
-        const tries = function* () {
-          if (!spread) {
-            yield [ABOVE, "large"];
-            return;
-          }
-          if (kept) {
-            yield [place.before.spot, place.before.size];
-            return;
-          }
-          if (large) for (const spot of SPOTS) if (spot.distance < 80) yield [spot, "large"];
-          for (const spot of SPOTS) yield [spot, "small"];
-        };
-        for (const [spot, size] of tries()) {
-          const s = shape(spot, size, place.name);
-          if (!fits(s)) continue;
-          placed.set(place.id, s);
-          boxes.push(...s.boxes.map((box) => moved(box, x, y)));
-          lines.push(line(s));
-          dots.push({ id: place.id, ...own });
+      // The first of the spots that fits
+      const put = (place, tries, stays = false) => {
+        for (const [spot, size] of tries) {
+          const found = fits(place, shape(spot, size, place.name), stays);
+          if (!found) continue;
+          placed.set(place.id, found);
           return;
         }
       };
-      places.forEach((place, i) => place.first && put(place, i, false));
-      if (spread) places.forEach((place, i) => place.before && put(place, i, true));
-      places.forEach((place, i) => put(place, i, false));
 
-      places.forEach(({ id, pin }) => {
-        if (!pin || placed.has(id) || without.has(id)) return;
-        without.add(id);
-        missed = true;
+      const keep = (place) => {
+        if (!place.before || placed.size >= max || without.has(place.id)) return;
+        const { spot, size } = place.before;
+        // Exactly where it was, else elsewhere on the same line
+        const others = DISTANCES.filter((distance) => distance !== spot.distance && distance <= USUAL_REACH);
+        others.sort((a, b) => Math.abs(a - spot.distance) - Math.abs(b - spot.distance));
+        put(place, [spot, ...others.map((distance) => ({ ...spot, distance }))].map((tried) => [tried, size]), true);
+      };
+      const slideCloser = (place, i) => {
+        const now = placed.get(place.id);
+        if (!now || !place.before) return;
+        const closer = DISTANCES.filter((distance) => distance <= now.spot.distance).map((distance) => ({ ...now.spot, distance }));
+        const sizes = now.size === "small" && isLarge(i) ? ["large", "small"] : [now.size];
+        put(place, sizes.flatMap((size) => closer.map((spot) => [spot, size])));
+      };
+      const add = (place, i) => {
+        if (placed.size >= max || placed.has(place.id) || without.has(place.id)) return;
+        if (!spread) put(place, [[ABOVE, "large"]]);
+        else put(place, [...(isLarge(i) ? SPOTS.filter((spot) => spot.distance < 80).map((spot) => [spot, "large"]) : []), ...SPOTS.filter((spot) => spot.distance <= reach).map((spot) => [spot, "small"])]);
+      };
+
+      places.forEach((place, i) => {
+        if (!place.first) return;
+        keep(place);
+        add(place, i);
       });
-      if (!missed) break;
+      places.forEach((place) => !place.first && keep(place));
+      if (settle) places.forEach(slideCloser);
+      places.forEach(add);
+
+      const missed = places.filter(({ id, pin }) => pin && !placed.has(id) && !without.has(id));
+      if (!missed.length) break;
+      missed.forEach(({ id }) => without.add(id));
     }
-    return placed;
+    return new Map([...placed].map(([id, { mine, line, dot, ...result }]) => [id, result]));
   }
 
-  globalThis.PhotoLayout = { arrange, SIZES, overlap, lineHitsBox, linesCross };
+  /* The other layout: photos around the edge of the map, like a frame, each with a line to its place. For views in which
+     too few photos fit on the map. */
+  const TILE = { width: 112, height: 78 };
+  const TILE_GAP = 8;
+  const MOVING = 0.15; // what it takes for a photo to change places in the frame: about 22 degrees off its direction
+
+  // Free spots around the edge of the area, evenly spread along each side
+  function frameSlots({ x1, y1, x2, y2 }, taken) {
+    const slots = [];
+    const along = (from, to, size) => {
+      const count = Math.floor((to - from + TILE_GAP) / (size + TILE_GAP));
+      const step = count > 1 ? (to - from - size) / (count - 1) : 0;
+      return Array.from({ length: Math.max(0, count) }, (_, i) => Math.round(from + i * step));
+    };
+    const inner = [y1 + TILE.height + TILE_GAP, y2 - TILE.height - TILE_GAP];
+    for (const [x, y] of [
+      ...along(x1, x2, TILE.width).flatMap((x) => [[x, y1], [x, y2 - TILE.height]]),
+      ...along(...inner, TILE.height).flatMap((y) => [[x1, y], [x2 - TILE.width, y]]),
+    ]) {
+      const box = { x1: x, y1: y, x2: x + TILE.width, y2: y + TILE.height };
+      if (![...taken, ...slots].some((other) => overlap(box, other, 3))) slots.push(box);
+    }
+    return slots;
+  }
+
+  // Where the line from a place meets a photo in the frame
+  function frameLine({ x, y }, box) {
+    return { x1: x, y1: y, x2: clamp(x, box.x1 + LINE_INSET, box.x2 - LINE_INSET), y2: clamp(y, box.y1 + LINE_INSET, box.y2 - LINE_INSET) };
+  }
+
+  const middle = (values) => [...values].sort((a, b) => a - b)[Math.floor(values.length / 2)];
+  const turn = (a, b) => Math.abs(Math.atan2(Math.sin(a - b), Math.cos(a - b))); // between two directions
+
+  /* places: [{ id, x, y, before }], the best first; before is the box of the last time. Each photo goes to the side on which
+     its place lies, seen from the middle of all places: north at the top, east on the right. Going around the frame, photos
+     are in the same order as their places, so that the lines fan out. Returns a Map of id -> box on the screen. */
+  function frame(places, { area, taken = [], max = 24 }) {
+    let shown = places.slice(0, max);
+    const free = frameSlots(area, [...taken, ...shown.map(({ x, y }) => around(x, y, DOT + 3))]);
+    shown = shown.slice(0, free.length);
+    if (!shown.length) return new Map();
+    const center = { x: middle(shown.map(({ x }) => x)), y: middle(shown.map(({ y }) => y)) };
+    const direction = (x, y) => Math.atan2(y - center.y, x - center.x);
+    const slots = free
+      .map((box) => ({ box, angle: direction((box.x1 + box.x2) / 2, (box.y1 + box.y2) / 2) }))
+      .sort((a, b) => a.angle - b.angle);
+    const reach = middle(shown.map(({ x, y }) => Math.hypot(x - center.x, y - center.y))) || 1;
+    const around360 = shown
+      .map((place) => ({
+        place,
+        angle: direction(place.x, place.y),
+        // The direction of a place right in the middle says little
+        weight: 0.1 + Math.min(1, Math.hypot(place.x - center.x, place.y - center.y) / reach),
+      }))
+      .sort((a, b) => a.angle - b.angle);
+    const cost = ({ place, angle, weight }, slot) => {
+      const stays = place.before && Math.hypot(slot.box.x1 - place.before.x1, slot.box.y1 - place.before.y1) < TILE_GAP;
+      return weight * turn(angle, slot.angle) ** 2 + (place.before && !stays ? MOVING : 0);
+    };
+    const costs = around360.map((entry) => slots.map((slot) => cost(entry, slot)));
+
+    // The best way to hand out the spots in order, for every spot that the round can start from
+    const [n, m] = [shown.length, slots.length];
+    let best = { total: Infinity };
+    for (let start = 0; start < m; start++) {
+      let row = new Array(m + 1).fill(0); // row[k]: the least cost of the places so far within the first k spots
+      const picks = [];
+      for (let i = 0; i < n; i++) {
+        const next = [Infinity];
+        const pick = [false];
+        for (let k = 1; k <= m; k++) {
+          const here = row[k - 1] + costs[i][(start + k - 1) % m];
+          pick[k] = here < next[k - 1];
+          next[k] = pick[k] ? here : next[k - 1];
+        }
+        picks.push(pick);
+        row = next;
+      }
+      if (row[m] < best.total) best = { total: row[m], start, picks };
+    }
+    const spots = new Map();
+    for (let i = n - 1, k = m; i >= 0; i--, k--) {
+      while (!best.picks[i][k]) k--;
+      spots.set(around360[i].place, slots[(best.start + k - 1) % m].box);
+    }
+
+    // Lines end at the side of a photo, not at a point, so a few can still cross
+    const crossings = (a, b) => {
+      const others = [...spots].filter(([place]) => place !== a && place !== b).map(([place, slot]) => frameLine(place, slot));
+      const [lineA, lineB] = [frameLine(a, spots.get(a)), frameLine(b, spots.get(b))];
+      return linesCross(lineA, lineB) + others.reduce((sum, line) => sum + linesCross(line, lineA) + linesCross(line, lineB), 0);
+    };
+    const swap = (a, b) => {
+      const slot = spots.get(a);
+      spots.set(a, spots.get(b));
+      spots.set(b, slot);
+    };
+    const placed = [...spots.keys()];
+    for (let round = 0; round < 3; round++) {
+      placed.forEach((a, i) =>
+        placed.slice(0, i).forEach((b) => {
+          if (!linesCross(frameLine(a, spots.get(a)), frameLine(b, spots.get(b)))) return;
+          const before = crossings(a, b);
+          swap(a, b);
+          if (crossings(a, b) >= before) swap(a, b);
+        })
+      );
+    }
+    return new Map([...spots].map(([place, slot]) => [place.id, slot]));
+  }
+
+  globalThis.PhotoLayout = { frame, frameLine, arrange, SIZES, overlap, lineHitsBox, linesCross };
 })();
