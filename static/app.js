@@ -1356,7 +1356,8 @@
   const TERRAIN_OFF_ZOOM = 5.5;
 
   function applyTerrain() {
-    if (!mlMap || !state.styleReady) return; // style.load runs this again
+    // style.load runs this again, once it has added the heights
+    if (!mlMap || !state.styleReady || !mlMap.getSource("terrain-dem")) return;
     const on = Boolean(mlMap.getTerrain());
     const shows = state.is3D && mlMap.getZoom() >= (on ? TERRAIN_OFF_ZOOM : TERRAIN_ON_ZOOM);
     const wanted = state.terrainOn && state.atlas !== "vegas" && !roundMap && shows;
@@ -2276,7 +2277,8 @@
     const viewH = canvas ? canvas.clientHeight : window.innerHeight;
     const margin = 160;
     const pad = 3;
-    const maxRow = zoom < 6.5 ? 2 : 5;
+    const spread = photosSpread();
+    const maxRow = spread ? 1 : zoom < 6.5 ? 2 : 5; // close up a name stays beside its own pin
 
     const entries = [];
     mlMarkerMeta.forEach((meta, id) => {
@@ -2315,8 +2317,16 @@
 
     const placedBoxes = [...photoPins.values()].flatMap((pin) => {
       const { x, y } = mlMap.project(pin.marker.getLngLat());
-      return photoPinBoxes(x, y, pin.name);
+      return [{ x1: -8, x2: 8, y1: -8, y2: 8 }, ...pin.layout.boxes].map((b) => ({ x1: b.x1 + x, x2: b.x2 + x, y1: b.y1 + y, y2: b.y2 + y }));
     });
+    const photoLines = [...photoPins.values()].map((pin) => {
+      const { x, y } = mlMap.project(pin.marker.getLngLat());
+      return { x1: x, y1: y, x2: x + pin.layout.end.x, y2: y + pin.layout.end.y };
+    });
+    if (spread) {
+      const box = pinBox();
+      entries.forEach(({ pt }) => placedBoxes.push({ x1: pt.x + box.x1, x2: pt.x + box.x2, y1: pt.y + box.y1, y2: pt.y + box.y2 }));
+    }
 
     for (const entry of entries) {
       const { pt, w, h, meta, isSelected } = entry;
@@ -2359,7 +2369,7 @@
             break;
           }
         }
-        if (!collides) {
+        if (!collides && !photoLines.some((line) => PhotoLayout.lineHitsBox(line, box))) {
           best = [ox, oy];
           bestBox = box;
           placed = true;
@@ -2571,9 +2581,22 @@
 
   /* ---------------- PHOTO PINS (most notable places in view, desktop only) ---------------- */
 
-  // Photo size, and the room around the name (margin above, pointer below). Keep in sync with
-  // .photo-pin in style.css
-  const PHOTO_PIN = { width: 116, height: 88, nameMargin: 2, pointer: 6, gap: 6, max: 20 };
+  // photo-layout.js decides where each photo goes
+  const MAX_PHOTOS = 20;
+  const MAX_PHOTOS_SPREAD = 24;
+  const SPREAD_ZOOM = 8; // from here on photos may stand beside their places, with a line
+  const PHOTO_CANDIDATES = 120; // the best places in view that are considered
+  let photoZoom = null; // the zoom that the photos on the map were laid out for
+
+  // Also with only a few places on the map, such as the top 20 of a country
+  const photosSpread = () => mlMap.getZoom() >= SPREAD_ZOOM || !state.usingGpuPoints;
+
+  // Room that a normal pin takes around its place
+  function pinBox() {
+    const ranked = state.rankMode !== "all" || state.sortMode === "rank";
+    return ranked ? { x1: -13, x2: 13, y1: -42, y2: 5 } : { x1: -9, x2: 9, y1: -33, y2: 5 };
+  }
+
   const PHOTO_FETCHES_AT_ONCE = 4;
   const photoPins = new Map();
   let photoTimer = null;
@@ -2588,36 +2611,26 @@
   const nameSizes = new Map();
   let nameMeasureEl = null;
 
-  function measurePhotoName(name) {
-    if (!nameSizes.has(name)) {
+  function measurePhotoName(name, narrow) {
+    const key = `${narrow ? "narrow" : "wide"}|${name}`;
+    if (!nameSizes.has(key)) {
       if (!nameMeasureEl) {
         nameMeasureEl = document.createElement("div");
-        nameMeasureEl.className = "photo-pin-name photo-pin-measure";
         nameMeasureEl.setAttribute("aria-hidden", "true");
         nameMeasureEl.appendChild(document.createElement("span"));
         document.body.appendChild(nameMeasureEl);
       }
+      nameMeasureEl.className = `photo-pin-name photo-pin-measure ${narrow ? "narrow" : ""}`;
       nameMeasureEl.firstChild.textContent = name;
-      nameSizes.set(name, { width: nameMeasureEl.offsetWidth, height: nameMeasureEl.offsetHeight });
+      nameSizes.set(key, { width: Math.ceil(nameMeasureEl.firstChild.getBoundingClientRect().width), height: nameMeasureEl.offsetHeight });
     }
-    return nameSizes.get(name);
+    return nameSizes.get(key);
   }
 
   document.fonts.ready.then(() => {
     nameSizes.clear();
     schedulePhotoPins();
   });
-
-  // Screen boxes of a pin whose pointer tip is at x, y: the name (with pointer), then the photo
-  function photoPinBoxes(x, y, name) {
-    const size = measurePhotoName(name);
-    const nameTop = y - PHOTO_PIN.pointer - size.height;
-    const photoBottom = nameTop - PHOTO_PIN.nameMargin;
-    return [
-      { x1: x - size.width / 2, x2: x + size.width / 2, y1: nameTop, y2: y },
-      { x1: x - PHOTO_PIN.width / 2, x2: x + PHOTO_PIN.width / 2, y1: photoBottom - PHOTO_PIN.height, y2: photoBottom },
-    ];
-  }
 
   function removePhotoPin(id) {
     photoPins.get(id).marker.remove();
@@ -2652,8 +2665,7 @@
     scheduleLabelLayout();
   }
 
-  // The selected place, then the most notable, skipping any that would overlap a better one or the
-  // map controls. A tour shows only its current stop, so that nothing covers the country around it.
+  // The selected place, then the most notable, skipping any that find no room. A tour shows only its current stop, so that nothing covers the country around it.
   function choosePhotoPins() {
     const mapRect = mlMap.getContainer().getBoundingClientRect();
     const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".map-legend", ".camera-hud", ".maplibregl-ctrl-top-left", ".mouse-hint", ".tour-bar", ".dock-show", ".timeline-dock"]
@@ -2664,13 +2676,15 @@
     const centerLng = mlMap.getCenter().lng;
     const visible = getMapLandmarks();
     const coords = computeDisplayCoords(visible);
-    const chosen = [];
+    const places = [];
+    const spread = photosSpread();
+    const sameZoom = photoZoom !== null && Math.abs(mlMap.getZoom() - photoZoom) < 0.01;
     const isSelected = (item) => item.id === state.selectedId;
     const candidates = tourActive ? visible.filter(isSelected) : visible;
     nextPhotos = [];
 
     for (const item of candidates.sort((a, b) => isSelected(b) - isSelected(a) || a._viewRank - b._viewRank)) {
-      if (chosen.length >= PHOTO_PIN.max) break;
+      if (places.length >= PHOTO_CANDIDATES) break;
       const known = knownPhoto(item);
       const noPhoto = known && !known.img;
       if (noPhoto && !isSelected(item)) continue;
@@ -2679,32 +2693,57 @@
       if (showsGlobe() ? isBehindGlobe(at) : !bounds.contains(at)) continue;
       const { x, y } = mlMap.project(at);
       if (x < 0 || y < 0 || x > mapRect.width || y > mapRect.height) continue;
-      // Cheap test first: most places fail on the pointer tip alone, before any measuring
-      const tip = { x1: x - 8, x2: x + 8, y1: y - 16, y2: y };
-      if (taken.some((t) => boxesOverlap(tip, t))) continue;
-      const boxes = photoPinBoxes(x, y, item.name);
-      const g = PHOTO_PIN.gap;
-      const blocked = boxes.some(
-        (b) =>
-          b.x1 < 0 || b.y1 < 0 || b.x2 > mapRect.width || b.y2 > mapRect.height ||
-          taken.some((t) => boxesOverlap({ x1: b.x1 - g, x2: b.x2 + g, y1: b.y1 - g, y2: b.y2 + g }, t))
-      );
-      if (blocked) {
-        if (nextPhotos.length < PHOTOS_AHEAD) nextPhotos.push(item);
+      const dot = { x1: x - 7, x2: x + 7, y1: y - 7, y2: y + 7 };
+      if (taken.some((t) => boxesOverlap(dot, t))) continue;
+      if (noPhoto) {
+        taken.push({ x1: x - 60, x2: x + 60, y1: y - 45, y2: y + 30 }); // the selected place and its name stay uncovered
         continue;
       }
-      taken.push(...boxes); // also without a photo, the selected place and its name stay uncovered
-      if (noPhoto) continue;
-      chosen.push({ item, at });
+      places.push({
+        id: item.id,
+        item,
+        at,
+        x,
+        y,
+        name: measurePhotoName(item.name, spread),
+        pin: spread && mlMarkers.has(item.id) ? pinBox() : null,
+        before: sameZoom ? photoPins.get(item.id)?.layout : null,
+        first: isSelected(item),
+      });
     }
-    return chosen;
+
+    const placed = PhotoLayout.arrange(places, {
+      width: mapRect.width,
+      height: mapRect.height,
+      taken,
+      spread,
+      max: spread ? MAX_PHOTOS_SPREAD : MAX_PHOTOS,
+    });
+    photoZoom = mlMap.getZoom();
+    nextPhotos = places.filter(({ id }) => !placed.has(id)).slice(0, PHOTOS_AHEAD).map(({ item }) => item);
+    return places.filter(({ id }) => placed.has(id)).map(({ id, item, at }) => ({ item, at, layout: placed.get(id), narrow: spread }));
   }
 
-  function showPhotoPin({ item, at }, src) {
+  // Puts the photo and the line where the layout says. Sizes come from there too
+  function applyPhotoLayout(el, { size, x, top, end }, narrow) {
+    const { width, height } = PhotoLayout.SIZES[size];
+    const px = { "--w": width, "--h": height, "--x": x, "--top": top, "--line": Math.hypot(end.x, end.y) };
+    Object.entries(px).forEach(([name, value]) => el.style.setProperty(name, `${value}px`));
+    el.style.setProperty("--angle", `${Math.atan2(end.y, end.x)}rad`);
+    // A photo grows on hover, away from its dot
+    el.style.setProperty("--from", `${x > 20 ? "0%" : x < -20 ? "100%" : "50%"} ${top > 0 ? "0%" : "100%"}`);
+    el.classList.toggle("small", size === "small");
+    el.classList.toggle("narrow", narrow);
+  }
+
+  function showPhotoPin({ item, at, layout, narrow }, src) {
     const badge = item._displayRank && (state.rankMode !== "all" || state.sortMode === "rank") ? `#${item._displayRank}` : "";
     const existing = photoPins.get(item.id);
     if (existing) {
       existing.marker.setLngLat(at);
+      existing.layout = layout;
+      existing.el.classList.toggle("selected", item.id === state.selectedId);
+      applyPhotoLayout(existing.el, layout, narrow);
       existing.el.querySelector(".photo-pin-badge").textContent = badge;
       return;
     }
@@ -2712,12 +2751,17 @@
     el.className = `photo-pin ${item.id === state.selectedId ? "selected" : ""}`;
     el.style.setProperty("--pin-color", markerColor(item));
     el.title = `${item.name} (${item.yearDisplay})`;
+    applyPhotoLayout(el, layout, narrow);
     el.innerHTML = `
-      <div class="photo-pin-card">
-        <img src="${escapeHtml(src)}" alt="" draggable="false" />
-        <span class="photo-pin-badge">${badge}</span>
-      </div>
-      <div class="photo-pin-name"><span>${escapeHtml(item.name)}</span></div>`;
+      <div class="photo-pin-line"></div>
+      <div class="photo-pin-dot"></div>
+      <div class="photo-pin-box">
+        <div class="photo-pin-card">
+          <img src="${escapeHtml(src)}" alt="" draggable="false" />
+          <span class="photo-pin-badge">${badge}</span>
+        </div>
+        <div class="photo-pin-name"><span>${escapeHtml(item.name)}</span></div>
+      </div>`;
     el.querySelector("img").addEventListener("error", () => {
       if (!photoPins.has(item.id)) return;
       removePhotoPin(item.id);
@@ -2730,10 +2774,10 @@
       e.stopPropagation();
       selectLandmark(item.id, false);
     });
-    const marker = checkMountainsLater(new maplibregl.Marker({ element: el, anchor: "bottom", occludedOpacity: 1 }))
+    const marker = checkMountainsLater(new maplibregl.Marker({ element: el, anchor: "center", occludedOpacity: 1 }))
       .setLngLat(at)
       .addTo(mlMap);
-    photoPins.set(item.id, { marker, el, name: item.name });
+    photoPins.set(item.id, { marker, el, layout });
   }
 
   async function updatePhotoPins() {

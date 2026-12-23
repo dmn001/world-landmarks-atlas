@@ -28,7 +28,7 @@ An interactive, zero-API-key **3D map and chronological timeline** exploring his
 - **Text Size** — Settings has − and + buttons for the text in the list and the place details (80% to 160%).
 - **Keyboard** — Hold the arrow keys to glide over the map, or add Shift to turn and tilt. `+` / `-` zoom, `/` searches, `V` toggles Current view only, `L` the list, `B` the bar with thumbnails and timeline, `N` faces north, and `Esc` closes the open place. During a tour, left and right change stop and Space pauses.
 - **More Places As You Zoom In** — Beyond the main landmarks, tens of thousands of lesser-known places load only for the area on screen. Crowded cities stay readable: a place appears once there is free space for it.
-- **Photo Pins** — On desktop, the most notable places in view appear as photos on the map, with more revealed as you zoom in.
+- **Photo Pins** — On desktop, the most notable places in view appear as photos on the map, each with a dot on its exact spot. Zoomed in, or with only a few places shown, photos move to free space nearby and a line joins them to their dot.
 - **Phone-Friendly, Light & Dark** — Full-screen touch map with a slide-up places panel on phones, a collapsible sidebar on desktop, and a light/dark mode that follows the system setting until changed.
 
 ## Quick Start

@@ -1350,27 +1350,63 @@ body.resizing-dock {
 }
 .atlas-marker:hover .atlas-pin-label .label-year, .atlas-marker.selected .atlas-pin-label .label-year { display: inline; }
 
-/* Photo pins: photo, then its name on one line, then a pointer to the exact spot.
-   Sizes must match PHOTO_PIN in app.js; the name may be wider than the photo. */
+/* Photo pins: a dot on the exact spot, and a line from there to the photo with its name.
+   photo-layout.js decides where the photo goes and how large it is. */
 .atlas-marker.has-photo { visibility: hidden; pointer-events: none; }
 .photo-pin {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  width: 116px;
+  width: 0;
+  height: 0;
   cursor: pointer;
   opacity: 1 !important;
   z-index: 10;
 }
 .photo-pin:hover, .photo-pin.selected { z-index: 40; }
+.photo-pin-box {
+  position: absolute;
+  left: var(--x);
+  top: var(--top);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: max-content;
+  transform: translateX(-50%);
+}
+.photo-pin-line {
+  position: absolute;
+  left: 0;
+  top: -1px;
+  width: var(--line);
+  height: 2px;
+  background: #ffffff;
+  box-shadow: 0 0 0 1px rgba(9, 14, 20, 0.6);
+  transform: rotate(var(--angle));
+  transform-origin: 0 50%;
+  pointer-events: none;
+}
+.photo-pin-dot {
+  position: absolute;
+  left: -6px;
+  top: -6px;
+  width: 12px;
+  height: 12px;
+  box-sizing: border-box;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  background: var(--pin-color);
+  box-shadow: 0 0 0 1.5px rgba(9, 14, 20, 0.75), 0 1px 5px rgba(0, 0, 0, 0.5);
+  transition: transform 0.14s ease;
+}
+.photo-pin-dot::before { content: ""; position: absolute; inset: -8px; border-radius: 50%; } /* easier to hit */
+.photo-pin:hover .photo-pin-dot, .photo-pin.selected .photo-pin-dot { transform: scale(1.4); }
+.photo-pin:hover .photo-pin-line, .photo-pin.selected .photo-pin-line { background: var(--accent); }
 .photo-pin-card {
   position: relative;
-  width: 116px;
-  height: 88px;
+  width: var(--w);
+  height: var(--h);
   border-radius: 6px;
   background: #ffffff; /* some Wikipedia images are transparent logos */
   box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.3), 0 2px 8px rgba(0, 0, 0, 0.35);
-  transform-origin: 50% 100%;
+  transform-origin: var(--from);
   transition: transform 0.14s ease, box-shadow 0.14s ease;
   animation: photo-pin-in 0.2s ease;
 }
@@ -1395,12 +1431,7 @@ body.resizing-dock {
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
-.photo-pin::after {
-  content: "";
-  border: 6px solid transparent;
-  border-top-color: var(--pin-color);
-  border-bottom: 0;
-}
+.photo-pin.narrow .photo-pin-name, .photo-pin-name.narrow { max-width: 136px; }
 .photo-pin-measure { position: absolute; visibility: hidden; pointer-events: none; }
 .photo-pin-badge {
   position: absolute;
@@ -1415,6 +1446,7 @@ body.resizing-dock {
 }
 .photo-pin-badge:empty { display: none; }
 .photo-pin:hover .photo-pin-card { transform: scale(1.35); }
+.photo-pin.small:hover .photo-pin-card { transform: scale(1.85); }
 .photo-pin.selected .photo-pin-card { box-shadow: 0 0 0 3px var(--accent), 0 4px 14px rgba(0, 0, 0, 0.5); }
 @keyframes photo-pin-in { from { opacity: 0; } }
 
