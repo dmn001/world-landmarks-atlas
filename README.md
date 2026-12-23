@@ -2,11 +2,11 @@
 
 [![CI](https://github.com/dmn001/world-landmarks-atlas/actions/workflows/ci.yml/badge.svg)](https://github.com/dmn001/world-landmarks-atlas/actions/workflows/ci.yml)
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://world-landmarks-atlas.me-5b1.workers.dev)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://pictureatlas.pages.dev)
 
 An interactive, zero-API-key **3D map and chronological timeline** exploring historic and modern landmarks across **World**, **Europe**, **United States**, and **United Kingdom** — plus a featured street-level Time Machine deep dive of the **Las Vegas Strip**.
 
-**Live Demo:** https://world-landmarks-atlas.me-5b1.workers.dev
+**Live Demo:** https://pictureatlas.pages.dev
 
 ## Features
 
