@@ -658,6 +658,53 @@ html, body {
 .map-actions .action-btn:hover { background: rgba(var(--tint), 0.07); }
 .map-actions .action-btn.is-active { background: var(--accent-soft); }
 
+/* Layers and Settings */
+.action-group { display: flex; gap: 2px; }
+.action-menu { position: relative; display: flex; }
+.action-group + .action-menu { margin-left: 5px; padding-left: 5px; border-left: 1px solid var(--border); }
+.action-menu.open .menu-btn { background: rgba(var(--tint), 0.1); }
+.menu-panel {
+  display: none;
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  z-index: 600;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 210px;
+  padding: 6px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg-popup);
+  box-shadow: var(--shadow);
+}
+.action-menu.open .menu-panel { display: flex; }
+.menu-panel > .action-btn:not(.hidden) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 9px 10px;
+  text-align: left;
+}
+.menu-panel .text-size { margin-top: 4px; padding-top: 6px; border-top: 1px solid var(--border); }
+.menu-panel .text-size .action-btn { padding: 9px 12px; }
+/* A switch at the end of the row says on or off */
+.menu-panel > .action-btn.switch.is-active { background: transparent; color: var(--text-main); }
+.menu-panel > .action-btn.switch:hover { background: rgba(var(--tint), 0.07); }
+.action-btn.switch::after {
+  content: "";
+  flex-shrink: 0;
+  width: 30px;
+  height: 17px;
+  border-radius: 999px;
+  background: radial-gradient(circle at 8.5px 50%, #ffffff 5.5px, transparent 6px) rgba(var(--tint), 0.24);
+}
+.action-btn.switch.is-active::after {
+  background: radial-gradient(circle at 21.5px 50%, var(--switch-knob, #101820) 5.5px, transparent 6px) var(--accent);
+}
+:root[data-theme="light"] .action-btn.switch { --switch-knob: #ffffff; }
+
 .map-legend {
   position: absolute;
   top: 52px;
@@ -868,7 +915,7 @@ html, body {
 }
 
 /* The open Options menu lies over the place card, so its text size can be changed while reading */
-.map-top-bar:has(.map-actions.open) { z-index: 570; }
+.map-top-bar:has(.map-actions.open, .action-menu.open) { z-index: 570; }
 
 /* Text size of the list and the place card */
 .text-size { display: flex; }
@@ -900,6 +947,43 @@ html, body {
 }
 .load-error.hidden { display: none; }
 .load-error button { flex-shrink: 0; }
+
+/* At the left of the bottom bar; while that is hidden, a tab in the corner brings it back */
+.dock-hide, .dock-show {
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.dock-hide:hover, .dock-show:hover { color: var(--text-main); }
+.dock-hide {
+  grid-row: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 6px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(var(--tint), 0.05);
+}
+.dock-hide span { font-size: 1.05rem; line-height: 0.9; }
+.dock-show {
+  display: none;
+  position: absolute;
+  left: 8px;
+  bottom: env(safe-area-inset-bottom);
+  z-index: 490;
+  padding: 6px 14px 7px;
+  border: 1px solid var(--border);
+  border-bottom: none;
+  border-radius: 9px 9px 0 0;
+  background: var(--bg-panel);
+  color: var(--text-main);
+}
+.app-shell.dock-hidden .timeline-dock { display: none; }
+.app-shell.dock-hidden:not(.quiz-on) .dock-show { display: block; }
 
 /* Tour controls */
 .tour-bar {
@@ -1420,13 +1504,15 @@ body.resizing-dock {
 /* Bottom Dock Vertical Left Rail + Scrollable Numbered Thumbnail Strip */
 .dock-side-rail {
   flex: 0 0 auto;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 3px;
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-template-rows: auto auto;
+  align-content: space-between;
+  gap: 3px 6px;
   padding-right: 8px;
   border-right: 1px solid rgba(var(--tint), 0.08);
 }
+.dock-side-rail > :not(.dock-hide) { grid-column: 2; }
 .dock-tabs {
   display: flex;
   flex-direction: column;
@@ -1606,7 +1692,8 @@ body.resizing-dock {
 }
 
 /* Sidebar open = the list already shows every place, so the dock is timeline-only */
-.timeline-dock.timeline-only .dock-side-rail { display: none; }
+.timeline-dock.timeline-only :is(.dock-tabs, .thumb-controls) { display: none; }
+.timeline-dock.timeline-only .dock-side-rail { grid-template-columns: auto; padding-right: 0; border-right: none; }
 .timeline-dock.showing-timeline .dock-resize-handle { display: none; }
 
 /* Light mode: darker tag text for contrast, icons un-inverted */
@@ -1627,8 +1714,8 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   outline-offset: 1px;
 }
 
-/* Not enough room beside the style switcher: fold the actions into an Options menu */
-@container stage (max-width: 1240px) {
+/* Not enough room beside the style switcher: fold it all into one Options menu */
+@container stage (max-width: 1000px) {
   .map-options-btn { display: block; margin-left: auto; }
   .map-actions {
     display: none;
@@ -1636,8 +1723,9 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
     top: calc(100% + 8px);
     right: 0;
     width: min(300px, 100%);
-    grid-template-columns: 1fr 1fr;
-    gap: 6px;
+    max-height: calc(100vh - 130px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
     padding: 8px;
     background: var(--bg-popup);
     border: 1px solid var(--border);
@@ -1645,30 +1733,29 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
     box-shadow: var(--shadow);
     z-index: 600;
   }
-  .map-actions.open { display: grid; }
-  .map-actions .action-btn { box-shadow: none; padding: 9px 8px; }
-}
-
-/* The same, sooner: with the sidebar hidden, "Current view only" is in the bar too */
-@container stage (max-width: 1480px) {
-  :where(.sidebar-collapsed) .map-options-btn { display: block; margin-left: auto; }
-  :where(.sidebar-collapsed) .map-actions {
-    display: none;
-    position: absolute;
-    top: calc(100% + 8px);
-    right: 0;
-    width: min(300px, 100%);
-    grid-template-columns: 1fr 1fr;
-    gap: 6px;
-    padding: 8px;
-    background: var(--bg-popup);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    box-shadow: var(--shadow);
-    z-index: 600;
+  .map-actions.open { display: block; }
+  .action-group { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .action-group .action-btn { padding: 9px 8px; border-color: var(--border); }
+  .action-group .action-btn:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .action-menu, .action-group + .action-menu { display: block; margin: 0; padding: 0; border: none; }
+  .menu-btn { display: none; }
+  .menu-panel, .action-menu.open .menu-panel {
+    display: flex;
+    position: static;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
   }
-  :where(.sidebar-collapsed) .map-actions.open { display: grid; }
-  :where(.sidebar-collapsed) .map-actions .action-btn { box-shadow: none; padding: 9px 8px; }
+  .menu-panel::before {
+    content: attr(data-title);
+    padding: 12px 10px 3px;
+    color: var(--text-muted);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
 }
 
 /* Browsers without container queries (Safari 15 and older) always get the Options menu */
@@ -1680,8 +1767,9 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
     top: calc(100% + 8px);
     right: 0;
     width: min(300px, 100%);
-    grid-template-columns: 1fr 1fr;
-    gap: 6px;
+    max-height: calc(100vh - 130px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
     padding: 8px;
     background: var(--bg-popup);
     border: 1px solid var(--border);
@@ -1689,8 +1777,29 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
     box-shadow: var(--shadow);
     z-index: 600;
   }
-  .map-actions.open { display: grid; }
-  .map-actions .action-btn { box-shadow: none; padding: 9px 8px; }
+  .map-actions.open { display: block; }
+  .action-group { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .action-group .action-btn { padding: 9px 8px; border-color: var(--border); }
+  .action-group .action-btn:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .action-menu, .action-group + .action-menu { display: block; margin: 0; padding: 0; border: none; }
+  .menu-btn { display: none; }
+  .menu-panel, .action-menu.open .menu-panel {
+    display: flex;
+    position: static;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .menu-panel::before {
+    content: attr(data-title);
+    padding: 12px 10px 3px;
+    color: var(--text-muted);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
 }
 
 /* ---------- Phones & small tablets (keep in sync with MOBILE_QUERY in app.js) ---------- */
@@ -1793,7 +1902,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .style-btn { min-height: 32px; }
   .map-style-switcher { padding: 3px; gap: 2px; flex-wrap: nowrap; }
   .sidebar-toggle { flex: 0 1 auto; }
-  #photosBtn, .app-shell.sidebar-collapsed .view-only-btn, .map-legend, .mouse-hint, .maplibregl-ctrl-top-left { display: none; }
+  #photosBtn, .app-shell.sidebar-collapsed:not(.quiz-on) .view-only-btn, .map-legend, .mouse-hint, .maplibregl-ctrl-top-left { display: none; }
   .camera-hud { top: 58px; left: calc(8px + env(safe-area-inset-left)); }
   .camera-hud > :not(.north-btn) { display: none; }
   .map-trail { top: 58px; left: calc(58px + env(safe-area-inset-left)); max-width: calc(100% - 126px); }
@@ -1813,7 +1922,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
     padding: 6px calc(10px + env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) calc(10px + env(safe-area-inset-left));
   }
   .dock-resize-handle, .thumb-nav-row { display: none; }
-  .dock-side-rail { flex-direction: row; align-items: center; padding-right: 0; border-right: none; }
+  .dock-side-rail { display: flex; align-items: center; gap: 6px; padding-right: 0; border-right: none; }
   .dock-tabs { flex-direction: row; }
   .dock-tab { min-height: 32px; padding: 5px 14px; }
   .dock-panel { flex: none; }
@@ -1840,6 +1949,9 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
     padding: 14px;
     overscroll-behavior: contain;
   }
+  .app-shell.dock-hidden .detail-card { bottom: 48px; }
+  .dock-hide { flex-direction: row; gap: 4px; min-height: 36px; padding-inline: 10px; }
+  .dock-show { min-height: 38px; }
   /* The open card fills the space above the dock, so the tour controls go to the top */
   .tour-bar { top: 62px; bottom: auto; }
   .tour-bar button { width: 40px; height: 40px; }
@@ -1855,7 +1967,8 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .app-shell .atlas-switcher { padding-block: 3px; }
   .atlas-tab { min-height: 32px; }
   .timeline-dock { --thumb-img-h: 60px !important; --thumb-card-w: 142px !important; flex-direction: row; }
-  .dock-side-rail { flex-direction: column; align-items: stretch; }
+  .dock-side-rail { display: grid; }
+  .dock-hide { flex-direction: column; min-height: 0; padding-inline: 6px; }
   .dock-tabs { flex-direction: column; }
   .dock-tab { min-height: 28px; padding-block: 3px; }
   .dock-panel { flex: 1; }
@@ -1895,7 +2008,8 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
     gap: 10px;
     border-radius: 0;
   }
-  .dock-side-rail { flex-direction: column; align-items: stretch; padding-right: 10px; border-right: 1px solid rgba(var(--tint), 0.08); }
+  .dock-hide { flex-direction: column; min-height: 0; padding-inline: 8px; }
+  .dock-side-rail { display: grid; padding-right: 10px; border-right: 1px solid rgba(var(--tint), 0.08); }
   .dock-tabs { flex-direction: column; }
   .dock-tab { min-height: 36px; padding-inline: 12px; }
   .thumb-controls { justify-content: center; }
@@ -1909,7 +2023,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
 
 /* Touch screens in the desktop layout (iPad on its side): finger-sized, no mouse-only parts */
 @media (hover: none) and (pointer: coarse) {
-  .mouse-hint, .thumb-nav-row { display: none; }
+  .mouse-hint, .thumb-nav-row, #hoverCardsBtn { display: none; }
   .map-top-bar .action-btn, .style-btn { min-height: 38px; padding-inline: 12px; }
   .map-actions .action-btn { padding-inline: 9px; }
   .hud-btn { width: 38px; height: 36px; }

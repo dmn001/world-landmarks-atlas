@@ -94,6 +94,7 @@
     placeGroup: saved.filter === "natural" ? "nature" : ["historic", "attraction", "nature"].includes(saved.placeGroup) ? saved.placeGroup : "all",
     eraFilter: saved.eraFilter || "all",
     dockTab: saved.dockTab === "timeline" ? "timeline" : "thumbnails",
+    dockOpen: saved.dockOpen !== false,
     thumbHeight: typeof saved.thumbHeight === "number" ? Math.max(52, Math.min(240, saved.thumbHeight)) : 84,
     rankMode: VALID_RANK_MODES.includes(saved.rankMode) ? saved.rankMode : "all",
     sortMode: saved.sortMode === "rank" ? "rank" : "chrono",
@@ -113,6 +114,7 @@
     showLabels: saved.showLabels !== undefined ? Boolean(saved.showLabels) : true,
     showPhotos: saved.showPhotos !== false,
     hintSeen: Boolean(saved.hintSeen),
+    hoverCards: Boolean(saved.hoverCards), // else a place opens on a click only
     showBorders: saved.showBorders !== undefined ? Boolean(saved.showBorders) : true,
     showRegionNames: Boolean(saved.showRegionNames), // of the countries in the world atlas
     showPartNames: saved.showPartNames !== false, // of the states or provinces in a country
@@ -165,7 +167,6 @@
   const viewOnlyBtn = document.getElementById("viewOnlyBtn"); // on the map, while the sidebar is hidden
   const visibleCountEl = document.getElementById("visibleCount");
   const landmarkListEl = document.getElementById("landmarkList");
-  const allAtlasBtn = document.getElementById("allAtlasBtn");
   const regionNamesBtn = document.getElementById("regionNamesBtn");
   const bordersBtn = document.getElementById("bordersBtn");
   const labelsBtn = document.getElementById("labelsBtn");
@@ -201,6 +202,9 @@
   const baseStyleBtn = document.getElementById("baseStyleBtn");
   const themeBtn = document.getElementById("themeBtn");
   const bottomDockEl = document.getElementById("bottomDock");
+  const dockHideBtn = document.getElementById("dockHideBtn");
+  const dockShowBtn = document.getElementById("dockShowBtn");
+  const hoverCardsBtn = document.getElementById("hoverCardsBtn");
   const timelineTicksEl = document.getElementById("timelineTicks");
 
   // Settings that came with the link are not saved, until the visitor changes them
@@ -228,6 +232,7 @@
         showLabels: state.showLabels,
         showPhotos: state.showPhotos,
         hintSeen: state.hintSeen,
+        hoverCards: state.hoverCards,
         showBorders: state.showBorders,
         showRegionNames: state.showRegionNames,
         showPartNames: state.showPartNames,
@@ -241,6 +246,7 @@
         textSize: state.textSize,
         tourStay: state.tourStay,
         dockTab: state.dockTab,
+        dockOpen: state.dockOpen,
         thumbHeight: state.thumbHeight,
         timeMachine: state.timeMachine,
         sliderPos: state.sliderPos,
@@ -530,6 +536,7 @@
     regionNamesBtn.classList.toggle("is-active", state[namesSetting()]);
     labelsBtn.classList.toggle("is-active", state.showLabels);
     photosBtn.classList.toggle("is-active", state.showPhotos);
+    hoverCardsBtn.classList.toggle("is-active", state.hoverCards);
     terrainBtn.classList.toggle("is-active", state.terrainOn);
     document.getElementById("map").classList.toggle("hide-labels", !state.showLabels);
     timeMachineToggle.checked = state.timeMachine;
@@ -2022,6 +2029,7 @@
         },
         v: () => setViewOnly(!state.viewOnly),
         l: () => sidebarToggleBtn.click(),
+        b: () => setDockOpen(!state.dockOpen),
         n: () => northBtn.click(),
       };
       const action = actions[e.key.toLowerCase()];
@@ -2648,7 +2656,7 @@
   // map controls. A tour shows only its current stop, so that nothing covers the country around it.
   function choosePhotoPins() {
     const mapRect = mlMap.getContainer().getBoundingClientRect();
-    const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".map-legend", ".camera-hud", ".maplibregl-ctrl-top-left", ".mouse-hint", ".tour-bar", ".timeline-dock"]
+    const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".map-legend", ".camera-hud", ".maplibregl-ctrl-top-left", ".mouse-hint", ".tour-bar", ".dock-show", ".timeline-dock"]
       .map((sel) => document.querySelector(sel)?.getBoundingClientRect())
       .filter((r) => r && r.width)
       .map((r) => ({ x1: r.left - mapRect.left, x2: r.right - mapRect.left, y1: r.top - mapRect.top, y2: r.bottom - mapRect.top }));
@@ -3251,7 +3259,7 @@
 
   function previewLandmark(id) {
     // Touch taps also fire mouseenter; previewing then makes Safari swallow the first tap
-    if (tourActive || !HOVER_QUERY.matches || lastPointerType === "touch") {
+    if (!state.hoverCards || tourActive || !HOVER_QUERY.matches || lastPointerType === "touch") {
       cancelHoverPreview();
       return;
     }
@@ -3463,7 +3471,6 @@
     brandMark.textContent = icons[atlas] || "❖";
     regionTotalPill.textContent =
       atlas === "vegas" ? `${meta.totalLandmarks} Sites` : `${meta.regionCount} ${meta.unitPlural}`;
-    allAtlasBtn.textContent = atlas === "vegas" ? "Center Strip" : `All ${meta.title.replace("United States", "USA").replace("United Kingdom", "UK").replace("Picture Atlas", "World")}`;
 
     const isVegas = atlas === "vegas";
     regionNamesBtn.classList.toggle("hidden", isVegas);
@@ -3530,7 +3537,6 @@
     if (state.atlas !== "vegas") regionSelect.value = data.slug;
     regionTitleEl.textContent = data.name;
     regionTaglineEl.textContent = regionTagline();
-    allAtlasBtn.classList.toggle("is-active", Boolean(state.meta && data.slug === state.meta.allSlug && state.atlas !== "vegas"));
     document.title = data.slug === "all-world" ? "Picture Atlas | 3D World Landmarks Map" : `${data.name} | Picture Atlas`;
     const linkCamera = isInitialLoad && link?.camera;
     const savedCamera =
@@ -3694,14 +3700,6 @@
     renderAll();
   });
 
-  allAtlasBtn.addEventListener("click", () => {
-    if (state.atlas === "vegas") {
-      if (mlMap && state.region) mlMap.flyTo({ ...fitCamera(state.region.camera), pitch: state.is3D ? 58 : 0, bearing: 0, duration: 900 });
-    } else if (state.meta) {
-      loadRegion(state.meta.allSlug);
-    }
-  });
-
   regionNamesBtn.addEventListener("click", () => {
     const setting = namesSetting();
     state[setting] = !state[setting];
@@ -3726,6 +3724,13 @@
     photosBtn.classList.toggle("is-active", state.showPhotos);
     savePrefs();
     updatePhotoPins();
+  });
+
+  hoverCardsBtn.addEventListener("click", () => {
+    state.hoverCards = !state.hoverCards;
+    hoverCardsBtn.classList.toggle("is-active", state.hoverCards);
+    cancelHoverPreview();
+    savePrefs();
   });
 
   labelsBtn.addEventListener("click", () => {
@@ -4553,6 +4558,34 @@
   const thumbNextBtn = document.getElementById("thumbNextBtn");
   let thumbObserver = null;
 
+  // The bar with the thumbnails and the timeline can make way for the map
+  function applyDock() {
+    appShell.classList.toggle("dock-hidden", !state.dockOpen);
+    dockShowBtn.textContent = `▴ ${bottomDockEl.classList.contains("showing-timeline") ? "Timeline" : "Thumbnails"}`;
+  }
+
+  function setDockOpen(open) {
+    const untouched = spinsGlobe() && state.region && !movedCamera();
+    state.dockOpen = open;
+    applyDock();
+    savePrefs();
+    if (untouched) {
+      ownCamera = regionCamera(state.region); // the globe grows or shrinks to fit
+      mlMap.easeTo({ ...ownCamera, duration: 400 });
+    }
+    scheduleViewRefresh();
+    schedulePhotoPins();
+  }
+
+  dockHideBtn.addEventListener("click", () => {
+    setDockOpen(false);
+    dockShowBtn.focus({ preventScroll: true });
+  });
+  dockShowBtn.addEventListener("click", () => {
+    setDockOpen(true);
+    dockHideBtn.focus({ preventScroll: true });
+  });
+
   function applyDockTab() {
     // The open desktop sidebar already lists every place with its photo, so showing the
     // strip too would duplicate it. Collapse the sidebar (or use a phone) to get the strip.
@@ -4568,6 +4601,7 @@
       btn.classList.toggle("active", active);
       btn.setAttribute("aria-selected", String(active));
     });
+    applyDock();
     scheduleViewRefresh(); // the dock may now cover more or less of the map
   }
 
@@ -4759,7 +4793,20 @@
     if (MOBILE_QUERY.matches) (open ? document.getElementById("closeSidebarBtn") : sidebarToggleBtn).focus({ preventScroll: true });
   }
 
+  // Layers and Settings: at most one is open
+  function openMenu(menu) {
+    mapActionsEl.querySelectorAll(".action-menu").forEach((other) => {
+      other.classList.toggle("open", other === menu);
+      other.querySelector(".menu-btn").setAttribute("aria-expanded", String(other === menu));
+    });
+  }
+
+  mapActionsEl.querySelectorAll(".menu-btn").forEach((btn) => {
+    btn.addEventListener("click", () => openMenu(btn.parentElement.classList.contains("open") ? null : btn.parentElement));
+  });
+
   function setOptionsOpen(open) {
+    openMenu(null);
     mapActionsEl.classList.toggle("open", open);
     mapOptionsBtn.classList.toggle("is-active", open);
     mapOptionsBtn.setAttribute("aria-expanded", String(open));
@@ -4798,10 +4845,11 @@
   mapOptionsBtn.addEventListener("click", () => setOptionsOpen(!mapActionsEl.classList.contains("open")));
   document.addEventListener("pointerdown", (e) => {
     if (!e.target.closest("#mapActions, #mapOptionsBtn")) setOptionsOpen(false);
+    else if (!e.target.closest(".action-menu")) openMenu(null);
   });
   document.addEventListener("keydown", (e) => {
     if (e.key !== "Escape") return;
-    const optionsOpen = mapActionsEl.classList.contains("open");
+    const optionsOpen = mapActionsEl.classList.contains("open") || Boolean(mapActionsEl.querySelector(".action-menu.open"));
     setOptionsOpen(false);
     if (quiz) stopQuiz();
     else if (tourActive) stopTour();

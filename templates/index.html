@@ -34,7 +34,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=31" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=32" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -153,47 +153,37 @@
 
         <button id="mapOptionsBtn" class="action-btn map-options-btn" type="button" aria-controls="mapActions" aria-expanded="false">Options</button>
 
+        <!-- What you do is always in the bar; what the map shows and how the app behaves are in the two menus.
+             On narrow screens Options opens all of it at once -->
         <div id="mapActions" class="map-actions">
-          <button id="allAtlasBtn" class="action-btn" title="Show all regions in the current atlas">
-            All World
-          </button>
-          <button id="regionNamesBtn" class="action-btn" title="Show bold country/state/county names">
-            Country Names
-          </button>
-          <button id="bordersBtn" class="action-btn is-active" title="Toggle dashed borders">
-            Borders
-          </button>
-          <button id="labelsBtn" class="action-btn is-active" title="Toggle landmark labels">
-            Labels
-          </button>
-          <button id="photosBtn" class="action-btn is-active" title="Show photos of the most notable places in view">
-            Photos
-          </button>
-          <button id="terrainBtn" class="action-btn is-active" title="Toggle 3D terrain elevation">
-            Terrain
-          </button>
-          <button id="toggle3dBtn" class="action-btn is-active" title="Toggle 3D tilt vs 2D Google Maps pan">
-            3D View
-          </button>
-          <button id="tourBtn" class="action-btn" title="Guided tour of the top 10 places in the list: see where each one is, then fly in">
-            ▶ Tour
-          </button>
-          <button id="orbitBtn" class="action-btn" title="Slowly orbit camera around current view">
-            ⟳ Orbit
-          </button>
-          <button id="fitBtn" class="action-btn" title="Recenter current region">
-            Center
-          </button>
-          <button id="copyLinkBtn" class="action-btn" type="button" title="Copy a link that opens exactly this view">
-            Copy link
-          </button>
-          <button id="themeBtn" class="action-btn" type="button" title="Switch between light and dark mode">
-            Light mode
-          </button>
-          <div class="text-size" role="group" aria-label="Text size of the list and place details">
-            <button id="textSmallerBtn" class="action-btn" type="button" title="Smaller text in the list and place details" aria-label="Smaller text">−</button>
-            <button id="textSizeBtn" class="action-btn" type="button" title="Back to the normal text size">Text 100%</button>
-            <button id="textLargerBtn" class="action-btn" type="button" title="Larger text in the list and place details" aria-label="Larger text">+</button>
+          <div class="action-group">
+            <button id="toggle3dBtn" class="action-btn is-active" title="Toggle 3D tilt vs 2D Google Maps pan">3D View</button>
+            <button id="fitBtn" class="action-btn" title="Recenter current region">Center</button>
+            <button id="orbitBtn" class="action-btn" title="Slowly orbit camera around current view">⟳ Orbit</button>
+            <button id="tourBtn" class="action-btn" title="Guided tour of the top 10 places in the list: see where each one is, then fly in">▶ Tour</button>
+            <button id="copyLinkBtn" class="action-btn" type="button" title="Copy a link that opens exactly this view">Copy link</button>
+          </div>
+          <div class="action-menu">
+            <button class="action-btn menu-btn" type="button" aria-expanded="false" aria-controls="layersPanel" title="Choose what the map shows">Layers ▾</button>
+            <div id="layersPanel" class="menu-panel" data-title="Layers">
+              <button id="bordersBtn" class="action-btn switch is-active" title="Toggle dashed borders">Borders</button>
+              <button id="regionNamesBtn" class="action-btn switch" title="Show bold country/state/county names">Country Names</button>
+              <button id="labelsBtn" class="action-btn switch is-active" title="Toggle landmark labels">Labels</button>
+              <button id="photosBtn" class="action-btn switch is-active" title="Show photos of the most notable places in view">Photos</button>
+              <button id="terrainBtn" class="action-btn switch is-active" title="Toggle 3D terrain elevation">Terrain</button>
+            </div>
+          </div>
+          <div class="action-menu">
+            <button class="action-btn menu-btn" type="button" aria-expanded="false" aria-controls="settingsPanel" title="Appearance and behaviour">Settings ▾</button>
+            <div id="settingsPanel" class="menu-panel" data-title="Settings">
+              <button id="hoverCardsBtn" class="action-btn switch" title="Open the card of a place when the mouse rests on it. Off: click a place to open its card">Hover cards</button>
+              <button id="themeBtn" class="action-btn" type="button" title="Switch between light and dark mode">Light mode</button>
+              <div class="text-size" role="group" aria-label="Text size of the list and place details">
+                <button id="textSmallerBtn" class="action-btn" type="button" title="Smaller text in the list and place details" aria-label="Smaller text">−</button>
+                <button id="textSizeBtn" class="action-btn" type="button" title="Back to the normal text size">Text 100%</button>
+                <button id="textLargerBtn" class="action-btn" type="button" title="Larger text in the list and place details" aria-label="Larger text">+</button>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -258,11 +248,15 @@
       </section>
 
       <!-- Bottom Dock: Switchable Thumbnails Strip / Chronological Timeline -->
+      <!-- Brings the bottom bar back -->
+      <button id="dockShowBtn" class="dock-show" type="button" aria-controls="bottomDock" aria-expanded="false" title="Show the bottom bar. Shortcut: B"></button>
+
       <section id="bottomDock" class="timeline-dock" aria-label="Landmarks Strip and Timeline">
         <div id="dockResizeHandle" class="dock-resize-handle" title="Drag up or down to resize thumbnails (double-click to reset)">
           <span></span>
         </div>
         <div class="dock-side-rail">
+          <button id="dockHideBtn" class="dock-hide" type="button" aria-controls="bottomDock" aria-expanded="true" title="Hide this bar, for more map. Shortcut: B"><span aria-hidden="true">▾</span>Hide</button>
           <div class="dock-tabs" role="tablist" aria-label="Bottom panel view">
             <button class="dock-tab active" data-dock-tab="thumbnails" role="tab" aria-selected="true">Thumbnails</button>
             <button class="dock-tab" data-dock-tab="timeline" role="tab" aria-selected="false">Timeline</button>
@@ -315,6 +309,6 @@
   <script src="{{ url_for('static', filename='links.js') }}?v=3"></script>
   <script src="{{ url_for('static', filename='polar.js') }}?v=1"></script>
   <script src="{{ url_for('static', filename='photos.js') }}?v=1"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=46"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=47"></script>
 </body>
 </html>
