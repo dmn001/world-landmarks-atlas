@@ -4793,8 +4793,16 @@
     if (MOBILE_QUERY.matches) (open ? document.getElementById("closeSidebarBtn") : sidebarToggleBtn).focus({ preventScroll: true });
   }
 
-  // Layers and Settings: at most one is open
-  function openMenu(menu) {
+  // Layers and Settings: at most one is open. The mouse opens them by resting on them, and a click keeps one open.
+  // The delays: passing by does not open a menu, and a small detour on the way to a switch does not close it.
+  const MENU_OPEN_MS = 90;
+  const MENU_CLOSE_MS = 350;
+  let menuTimer = null;
+  let menuKept = false;
+
+  function openMenu(menu, kept = false) {
+    clearTimeout(menuTimer);
+    menuKept = Boolean(menu) && kept;
     mapActionsEl.querySelectorAll(".action-menu").forEach((other) => {
       other.classList.toggle("open", other === menu);
       other.querySelector(".menu-btn").setAttribute("aria-expanded", String(other === menu));
@@ -4802,7 +4810,22 @@
   }
 
   mapActionsEl.querySelectorAll(".menu-btn").forEach((btn) => {
-    btn.addEventListener("click", () => openMenu(btn.parentElement.classList.contains("open") ? null : btn.parentElement));
+    const menu = btn.parentElement;
+    btn.addEventListener("click", () => openMenu(menu.classList.contains("open") && menuKept ? null : menu, true));
+    const later = (action, ms) => {
+      clearTimeout(menuTimer);
+      menuTimer = setTimeout(action, ms);
+    };
+    menu.addEventListener("pointerenter", (e) => {
+      if (e.pointerType !== "mouse" || e.buttons) return; // a finger taps, and a drag of the map is not a visit
+      if (menu.classList.contains("open")) clearTimeout(menuTimer);
+      else later(() => openMenu(menu), MENU_OPEN_MS);
+    });
+    menu.addEventListener("pointerleave", (e) => {
+      if (e.pointerType !== "mouse") return;
+      if (menuKept) clearTimeout(menuTimer);
+      else later(() => openMenu(null), MENU_CLOSE_MS);
+    });
   });
 
   function setOptionsOpen(open) {
