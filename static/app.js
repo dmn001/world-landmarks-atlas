@@ -94,7 +94,7 @@
     placeGroup: saved.filter === "natural" ? "nature" : ["historic", "attraction", "nature"].includes(saved.placeGroup) ? saved.placeGroup : "all",
     eraFilter: saved.eraFilter || "all",
     dockTab: saved.dockTab === "timeline" ? "timeline" : "thumbnails",
-    dockOpen: saved.dockOpen !== false,
+    dockShown: saved.dockShown === true, // hidden until asked for: the photos are on the map
     thumbHeight: typeof saved.thumbHeight === "number" ? Math.max(52, Math.min(240, saved.thumbHeight)) : 84,
     rankMode: VALID_RANK_MODES.includes(saved.rankMode) ? saved.rankMode : "all",
     sortMode: saved.sortMode === "rank" ? "rank" : "chrono",
@@ -209,7 +209,8 @@
   const timelineTicksEl = document.getElementById("timelineTicks");
 
   // Settings that came with the link are not saved, until the visitor changes them
-  const linkSettings = new Set(link ? ["mapStyle", "filter", "placeGroup", "eraFilter", "rankMode", "sortMode", "viewOnly", "timeMachine", "sliderPos"] : []);
+  const linkSettings = new Set(link ? ["mapStyle", "filter", "placeGroup", "eraFilter", "rankMode", "sortMode", "viewOnly", "timeMachine", "sliderPos", "dockShown", "dockTab"] : []);
+  if (link?.timeMachine) Object.assign(state, { dockShown: true, dockTab: "timeline" });
   let linkShown = null; // their values once the link has loaded
 
   function keepOwnSettings(payload) {
@@ -248,7 +249,7 @@
         textSize: state.textSize,
         tourStay: state.tourStay,
         dockTab: state.dockTab,
-        dockOpen: state.dockOpen,
+        dockShown: state.dockShown,
         thumbHeight: state.thumbHeight,
         timeMachine: state.timeMachine,
         sliderPos: state.sliderPos,
@@ -721,16 +722,21 @@
     return !region.groupFilter || item.groupName === region.groupFilter;
   }
 
+  async function extraTilesInView() {
+    if (!mlMap || !state.styleReady || state.atlas === "vegas" || roundMap || mlMap.getZoom() < EXTRA_MIN_ZOOM) return [];
+    return Promise.all(extraTileKeysInView().map(loadExtraTile));
+  }
+
+  const extrasToShow = (tiles) =>
+    tiles.length ? thinOutExtras(tiles.flat().filter((item) => isInRegion(item) && matchesPlaceFilters(item))) : [];
+
   async function refreshExtras() {
     if (!mlMap || mlMap.isMoving()) return; // moveend starts the next run
     const run = ++extraRun;
     const region = state.region;
-    let extras = [];
-    if (state.atlas !== "vegas" && !roundMap && mlMap.getZoom() >= EXTRA_MIN_ZOOM) {
-      const tiles = await Promise.all(extraTileKeysInView().map(loadExtraTile));
-      if (run !== extraRun || region !== state.region) return;
-      extras = thinOutExtras(tiles.flat().filter((item) => isInRegion(item) && matchesPlaceFilters(item)));
-    }
+    const tiles = await extraTilesInView();
+    if (run !== extraRun || region !== state.region) return;
+    const extras = extrasToShow(tiles);
     const old = state.extras;
     if (old.length === extras.length && extras.every((item, i) => item === old[i])) return;
     state.extras = extras;
@@ -2063,7 +2069,7 @@
         },
         v: () => setViewOnly(!state.viewOnly),
         l: () => sidebarToggleBtn.click(),
-        b: () => setDockOpen(!state.dockOpen),
+        b: () => setDockOpen(!state.dockShown),
         n: () => northBtn.click(),
       };
       const action = actions[e.key.toLowerCase()];
@@ -2263,6 +2269,10 @@
     };
     return marker;
   }
+
+  // A place has another id in the world than in the regions of its own country, but the same article
+  const placeKey = (item) => item.wikipediaUrl || `${item.name}|${item.lat}|${item.lng}`;
+  const itemOf = new WeakMap(); // pin or photo on the map -> its place at present
 
   const mlMarkerMeta = new Map();
   const LABEL_GAP = 12; // from a place to its name. Keep in sync with .atlas-pin-label in style.css
@@ -2563,7 +2573,8 @@
       ["atlas-gpu", "atlas-gpu-names"].forEach((id) => mlMap.getSource(id).setData(NO_FEATURES));
     }
 
-    mlMarkers.forEach((m) => m.remove());
+    // Places that stay keep their pin: a new one would blink
+    const old = new Map([...mlMarkerMeta.values()].map((meta) => [placeKey(meta.item), meta]));
     mlMarkers.clear();
     mlMarkerMeta.clear();
 
@@ -2574,6 +2585,20 @@
       const isSelected = item.id === state.selectedId;
       const isDiamond = item.category === "ancient" || item.category === "natural" || item.isLandmark;
       const shortName = item.name.replace(/\s*\(orig\.[^)]+\)/i, "");
+      const look = [shortName, item.yearDisplay, markerColor(item), isDiamond].join("|");
+
+      const same = old.get(placeKey(item));
+      if (same?.look === look) {
+        old.delete(placeKey(item));
+        const el = same.marker.getElement();
+        itemOf.set(el, item);
+        [el, el.querySelector(".atlas-pin")].forEach((part) => part.classList.toggle("selected", isSelected));
+        const at = same.marker.getLngLat();
+        if (at.lng !== pos.lng || at.lat !== pos.lat) same.marker.setLngLat([pos.lng, pos.lat]);
+        mlMarkers.set(item.id, same.marker);
+        mlMarkerMeta.set(item.id, Object.assign(same, { item }));
+        return;
+      }
 
       const el = document.createElement("div");
       el.className = `atlas-marker ${isSelected ? "selected" : ""}`;
@@ -2586,11 +2611,12 @@
         </div>
       `;
       const labelEl = el.querySelector(".atlas-pin-label");
-      el.addEventListener("mouseenter", () => previewLandmark(item.id));
+      itemOf.set(el, item);
+      el.addEventListener("mouseenter", () => previewLandmark(itemOf.get(el).id));
       el.addEventListener("mouseleave", cancelHoverPreview);
       el.addEventListener("click", (e) => {
         e.stopPropagation();
-        selectLandmark(item.id, false);
+        selectLandmark(itemOf.get(el).id, false);
       });
 
       const marker = checkMountainsLater(new maplibregl.Marker({ element: el, anchor: "center", occludedOpacity: 1 }))
@@ -2598,9 +2624,10 @@
         .addTo(mlMap);
       mlMarkers.set(item.id, marker);
       if (labelEl) {
-        mlMarkerMeta.set(item.id, { marker, labelEl, item, w: 0, h: 0 });
+        mlMarkerMeta.set(item.id, { marker, labelEl, item, look, w: 0, h: 0 });
       }
     });
+    old.forEach((meta) => meta.marker.remove());
 
     hidePinsUnderPhotos();
     hidePinsBehindGlobe();
@@ -2668,8 +2695,18 @@
   function prunePhotoPins(visible) {
     if (!photoPins.size) return;
     const ids = new Set(visible.map((item) => item.id));
-    [...photoPins.keys()].forEach((id) => {
-      if (!ids.has(id)) removePhotoPin(id);
+    const gone = [...photoPins.keys()].filter((id) => !ids.has(id));
+    const byKey = gone.length ? new Map(visible.map((item) => [placeKey(item), item])) : null;
+    gone.forEach((id) => {
+      const pin = photoPins.get(id);
+      const item = byKey.get(placeKey(itemOf.get(pin.el)));
+      if (!item || photoPins.has(item.id)) {
+        removePhotoPin(id);
+        return;
+      }
+      photoPins.delete(id);
+      photoPins.set(item.id, pin);
+      [pin.el, pin.group].forEach((el) => el && itemOf.set(el, item));
     });
     hidePinsUnderPhotos();
   }
@@ -2927,12 +2964,13 @@
     group.innerHTML = '<line class="edge" /><line /><g><circle class="reach" r="13" /><circle r="6" /></g>';
     pin = { el, group, at, box, now: from, lines: [...group.querySelectorAll("line")], dot: group.querySelector("g") };
     [el, group].forEach((part) => {
+      itemOf.set(part, item);
       part.classList.toggle("selected", item.id === state.selectedId);
       part.addEventListener("mouseenter", () => {
         [el, group].forEach((both) => both.classList.add("lit"));
         // On top of the other lines. Only once: moving it again while the mouse is on it would lose the click
         if (drawing.lastChild !== group) drawing.appendChild(group);
-        previewLandmark(item.id);
+        previewLandmark(itemOf.get(part).id);
       });
       part.addEventListener("mouseleave", () => {
         [el, group].forEach((both) => both.classList.remove("lit"));
@@ -2940,18 +2978,19 @@
       });
       part.addEventListener("click", (e) => {
         e.stopPropagation();
-        selectLandmark(item.id, false);
+        selectLandmark(itemOf.get(part).id, false);
       });
     });
-    watchPhotoError(el, item, src);
+    watchPhotoError(el, src);
     drawing.appendChild(group);
     mlMap.getCanvasContainer().appendChild(el);
     photoPins.set(item.id, pin);
   }
 
   // A photo that does not load gives up its spot, and its present address is looked up
-  function watchPhotoError(el, item, src) {
+  function watchPhotoError(el, src) {
     el.querySelector("img").addEventListener("error", () => {
+      const item = itemOf.get(el);
       if (photoPins.get(item.id)?.el !== el) return;
       removePhotoPin(item.id);
       hidePinsUnderPhotos();
@@ -3010,12 +3049,13 @@
         </div>
         <div class="photo-pin-name"><span>${escapeHtml(item.name)}</span></div>
       </div>`;
-    watchPhotoError(el, item, src);
-    el.addEventListener("mouseenter", () => previewLandmark(item.id));
+    itemOf.set(el, item);
+    watchPhotoError(el, src);
+    el.addEventListener("mouseenter", () => previewLandmark(itemOf.get(el).id));
     el.addEventListener("mouseleave", cancelHoverPreview);
     el.addEventListener("click", (e) => {
       e.stopPropagation();
-      selectLandmark(item.id, false);
+      selectLandmark(itemOf.get(el).id, false);
     });
     const marker = checkMountainsLater(new maplibregl.Marker({ element: el, anchor: "center", occludedOpacity: 1 }))
       .setLngLat(at)
@@ -3826,6 +3866,7 @@
       return;
     }
     const whole = state.viewOnly ? await loadWholeAtlas() : null;
+    const tiles = isInitialLoad ? [] : await extraTilesInView();
     if (seq !== navSeq) return;
     loadErrorEl.classList.add("hidden");
     state.region = data;
@@ -3841,6 +3882,8 @@
       if ((!link && state.savedRegionSlug !== data.slug) || !state.landmarks.some((x) => x.id === state.selectedId)) state.selectedId = null;
       if (!state.eras.some((era) => era.id === state.eraFilter)) state.eraFilter = "all";
     }
+    // Lesser places that are on the map and belong to the new region too stay there
+    if (slug !== ROUND_SLUG) state.extras = extrasToShow(tiles);
 
     if (state.atlas !== "vegas") regionSelect.value = data.slug;
     regionTitleEl.textContent = data.name;
@@ -3959,6 +4002,7 @@
 
   timeMachineToggle.addEventListener("change", (e) => {
     state.timeMachine = e.target.checked;
+    if (state.timeMachine && !state.dockShown) setDockOpen(true); // the years are in the bar at the bottom
     if (!state.timeMachine && state.playing) setPlaying(false);
     savePrefs();
     renderAll();
@@ -4868,13 +4912,13 @@
 
   // The bar with the thumbnails and the timeline can make way for the map
   function applyDock() {
-    appShell.classList.toggle("dock-hidden", !state.dockOpen);
+    appShell.classList.toggle("dock-hidden", !state.dockShown);
     dockShowBtn.textContent = `▴ ${bottomDockEl.classList.contains("showing-timeline") ? "Timeline" : "Thumbnails"}`;
   }
 
   function setDockOpen(open) {
     const untouched = spinsGlobe() && state.region && !movedCamera();
-    state.dockOpen = open;
+    state.dockShown = open;
     applyDock();
     savePrefs();
     if (untouched) {
