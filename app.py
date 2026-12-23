@@ -19,7 +19,7 @@ ATLAS_CONFIG = {
         "title": "Picture Atlas",
         "unit": "country",
         "unitPlural": "Countries",
-        "groups": ["Europe", "Asia", "Africa", "North America", "South America", "Oceania"],
+        "groups": ["Europe", "Asia", "Africa", "North America", "South America", "Oceania", "Antarctica"],
         "allSlug": "all-world",
         "allName": "All World",
         "allCamera": {"center": [12.0, 26.0], "zoom": 1.85, "pitch": 25, "bearing": 0},
@@ -30,6 +30,7 @@ ATLAS_CONFIG = {
             "North America": {"center": [-96.0, 40.0], "zoom": 2.9, "pitch": 34, "bearing": 0},
             "South America": {"center": [-60.0, -18.0], "zoom": 2.9, "pitch": 34, "bearing": 0},
             "Oceania": {"center": [140.0, -24.0], "zoom": 3.4, "pitch": 36, "bearing": 0},
+            "Antarctica": {"center": [-125.0, -76.0], "zoom": 1.7, "pitch": 0, "bearing": 0},
         },
         "timelineStops": [
             {"pos": 0, "year": -3500, "label": "3500 BC"},
@@ -360,7 +361,8 @@ def api_atlas_meta(atlas):
         g_total = sum(r.get("count", 0) for r in g_items)
         if g_items:
             g_slug = f"group-{grp.lower().replace(' ', '-')}"
-            overviews.append({"slug": g_slug, "name": f"All {grp} ({g_total:,})", "count": g_total})
+            if len(g_items) > 1:  # Antarctica is a single region
+                overviews.append({"slug": g_slug, "name": f"All {grp} ({g_total:,})", "count": g_total})
             grouped.append({"group": grp, "count": len(g_items), "landmarks": g_total, "items": g_items})
 
     return jsonify({
@@ -369,7 +371,7 @@ def api_atlas_meta(atlas):
         "unit": cfg["unit"],
         "unitPlural": cfg["unitPlural"],
         "allSlug": cfg["allSlug"],
-        "regionCount": len(regions),
+        "regionCount": sum(r["slug"] != "antarctica" for r in regions),  # not a country
         "totalLandmarks": total_lm,
         "overviews": overviews,
         "grouped": grouped,

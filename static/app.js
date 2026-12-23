@@ -62,6 +62,8 @@
     encoding: "terrarium",
     tileSize: 256,
     maxzoom: 15,
+    // Antarctica stays flat: its heights are of the rock at some zooms and of the ice at others, kilometres apart
+    bounds: [-180, -60, 180, 85.06],
   };
 
   function loadSavedPrefs() {
@@ -173,6 +175,7 @@
   const mapLegendEl = document.getElementById("mapLegend");
   const northBtn = document.getElementById("northBtn");
   const northNeedle = document.getElementById("northNeedle");
+  const northLabelEl = northBtn.querySelector(".north-label");
   const rotateLeftBtn = document.getElementById("rotateLeftBtn");
   const rotateRightBtn = document.getElementById("rotateRightBtn");
   const tiltUpBtn = document.getElementById("tiltUpBtn");
@@ -241,6 +244,7 @@
         sliderPos: state.sliderPos,
         camera: mlMap
           ? {
+              round: roundMap,
               center: [mlMap.getCenter().lng, mlMap.getCenter().lat],
               zoom: Number(mlMap.getZoom().toFixed(3)),
               pitch: Number(mlMap.getPitch().toFixed(1)),
@@ -263,6 +267,7 @@
   function movedCamera() {
     const { lng, lat } = mlMap.getCenter().wrap();
     const now = { center: [lng, lat], zoom: mlMap.getZoom(), pitch: mlMap.getPitch(), bearing: mlMap.getBearing() };
+    if (hasRoundMap() && !roundMap) return now;
     const own = ownCamera;
     const twoPixels = 720 / (512 * 2 ** now.zoom);
     const same =
@@ -271,7 +276,8 @@
       Math.abs(own.zoom - now.zoom) < 0.02 &&
       Math.abs((state.is3D ? own.pitch : 0) - now.pitch) < 1 &&
       Math.abs(now.bearing) < 1;
-    return same ? null : now;
+    if (same) return null;
+    return roundMap ? { ...now, center: PolarMap.unproject(now.center) } : now;
   }
 
   function currentLink() {
@@ -282,6 +288,7 @@
       quizSet: quizRunning() ? quiz.set : null,
       regionSlug: atlas === "vegas" || region.slug === meta.allSlug ? null : region.slug,
       camera: movedCamera(),
+      flat: hasRoundMap() && !roundMap,
       selectedId: place ? selectedId : null,
       placeTile: place?.isExtra ? extraTileKey(place.lng, place.lat) : null,
       year: state.timeMachine ? state.year : null,
@@ -545,7 +552,8 @@
   });
   mapTrail.addEventListener("click", (e) => {
     const step = e.target.closest("button");
-    if (step) goTo(step.dataset.atlas, step.dataset.slug, { keepFilters: true });
+    if (step?.id === "roundMapBtn") showRoundMap();
+    else if (step) goTo(step.dataset.atlas, step.dataset.slug, { keepFilters: true });
   });
 
   function goTo(atlas, slug, opts = {}) {
@@ -568,6 +576,7 @@
       )
       .join('<span aria-hidden="true">›</span>');
     if (atlas) mapTrail.innerHTML += `<button type="button" class="map-trail-more" data-atlas="${atlas}" data-slug="all-${atlas}">Show regions</button>`;
+    if (hasRoundMap() && !roundMap) mapTrail.innerHTML += '<button type="button" id="roundMapBtn" class="map-trail-more">Round map</button>';
   }
 
   function updateAtlasTabsUI() {
@@ -610,7 +619,7 @@
     const cacheKey = `${atlas}/${key}`;
     if (!extraTiles.has(cacheKey)) {
       const regions = new Map(meta.grouped.flatMap((g) => g.items.map((r) => [r.slug, { name: r.name, group: g.group }])));
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=12`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=13`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -690,7 +699,7 @@
     const run = ++extraRun;
     const region = state.region;
     let extras = [];
-    if (state.atlas !== "vegas" && mlMap.getZoom() >= EXTRA_MIN_ZOOM) {
+    if (state.atlas !== "vegas" && !roundMap && mlMap.getZoom() >= EXTRA_MIN_ZOOM) {
       const tiles = await Promise.all(extraTileKeysInView().map(loadExtraTile));
       if (run !== extraRun || region !== state.region) return;
       extras = thinOutExtras(tiles.flat().filter((item) => isInRegion(item) && matchesPlaceFilters(item)));
@@ -714,7 +723,7 @@
     const { atlas, meta } = state;
     if (atlas === "vegas" || !meta || meta.atlas !== atlas) return Promise.resolve(null);
     if (!wholeAtlases.has(atlas)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=12`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=13`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -765,8 +774,8 @@
     const centerLng = mlMap.getCenter().lng;
     const ids = new Set();
     allPlaces().forEach((item) => {
-      // Use the copy of the world nearest the centre, so views across the date line work
-      const at = [item.lng + 360 * Math.round((centerLng - item.lng) / 360), item.lat];
+      if (roundMap && item.lat > PolarMap.EDGE) return;
+      const at = nearestCopy(onMap(item), centerLng);
       // Tilted views: the bounds test also drops places behind the camera, which project() gets wrong
       if (!bounds.contains(at)) return;
       const { x, y } = mlMap.project(at);
@@ -825,6 +834,7 @@
     const query = searchText(state.search);
     const viewIds = state.viewOnly && !wholeRegionForMap ? state.viewIds : null;
     const matches = (item) => {
+      if (roundMap && item.lat > PolarMap.EDGE) return false; // "Current view only" has the whole world
       if (viewIds && !viewIds.has(item.id)) return false;
       if (state.atlas === "vegas") {
         if (state.filter === "present" && item.status !== "open") return false;
@@ -905,14 +915,14 @@
       shadeShadow: "#04080c", shadeHighlight: "#2c4955", shadeAccent: "#192e36", shadeAmount: 0.6,
       roadMinor: "#1d2c38", roadMajor: "#3f5360",
       buildings: ["#1c2c3a", "#2f4761", "#5a5a75", "#7c6b64"],
-      place: "#94aec0", placeHalo: "#080f14",
+      place: "#94aec0", placeHalo: "#080f14", ice: "#24384a",
     },
     light: {
       background: "#f3f1ec", wood: "#d5e5cf", water: "#b5d3e6", waterway: "#9cc3db",
       shadeShadow: "#8a949c", shadeHighlight: "#ffffff", shadeAccent: "#b9c1c6", shadeAmount: 0.35,
       roadMinor: "#dcd8d0", roadMajor: "#c9b998",
       buildings: ["#e3dfd8", "#d3ccc2", "#c3bbb6", "#b5a99f"],
-      place: "#44566a", placeHalo: "#ffffff",
+      place: "#44566a", placeHalo: "#ffffff", ice: "#fbfaf7",
     },
   };
 
@@ -1053,7 +1063,124 @@
     };
   }
 
+  /* ---------------- ROUND MAP (Antarctica, see polar.js) ---------------- */
+
+  // While it is on, the map holds positions from PolarMap.project(). So every position of a place has to go
+  // through onMap() on its way to the map.
+  const ROUND_SLUG = "antarctica";
+  const ROUND_ZOOM = { min: 1, max: 8, place: 4.5, site: 6.5, tour: 5 };
+  let roundMap = false;
+
+  const hasRoundMap = () => state.atlas === "world" && state.region?.slug === ROUND_SLUG;
+
+  function onMap({ lng, lat }) {
+    return roundMap ? PolarMap.project([lng, lat]) : [lng, Math.max(-85, lat)]; // the flat map ends there
+  }
+
+  // The flat map repeats sideways. Use the copy nearest the centre, so views across the date line work
+  function nearestCopy([lng, lat], centerLng) {
+    return roundMap ? [lng, lat] : [lng + 360 * Math.round((centerLng - lng) / 360), lat];
+  }
+
+  function applyMapShape() {
+    appShell.classList.toggle("round-map", roundMap);
+    northLabelEl.textContent = roundMap ? "0°" : "N"; // every way out from the Pole is north
+    if (!mlMap) return;
+    mlMap.setRenderWorldCopies(!roundMap);
+    mlMap.setMinZoom(roundMap ? ROUND_ZOOM.min : null);
+    mlMap.setMaxZoom(roundMap ? ROUND_ZOOM.max : null);
+  }
+
+  // The same camera means another place on the other map, so the caller has to move it, and to draw the pins again
+  function setRoundMap(on) {
+    if (roundMap === on) return false;
+    if (state.orbiting) setOrbiting(false);
+    mlMap?.stop();
+    roundMap = on;
+    [...photoPins.keys()].forEach(removePhotoPin);
+    updatePickRing(null);
+    applyMapShape();
+    reloadMapStyle();
+    return true;
+  }
+
+  // The whole circle, in the part of the map that the bottom dock leaves free
+  function roundCamera() {
+    const { clientWidth: w, clientHeight: h } = document.getElementById("map");
+    const top = MOBILE_QUERY.matches ? 100 : 50;
+    const free = h - bottomDockEl.offsetHeight - top;
+    const across = 2 * PolarMap.metresFromPole(PolarMap.EDGE + 2); // with room for the names around it
+    const worldPx = (Math.max(200, Math.min(w - 16, free)) * 2 * PolarMap.HALF_WIDTH_M) / across;
+    const down = h / 2 - (top + free / 2); // pixels from the Pole to the centre of the map
+    return {
+      center: PolarMap.place(0, (-down * 2 * PolarMap.HALF_WIDTH_M) / worldPx),
+      zoom: Math.max(ROUND_ZOOM.min, Math.log2(worldPx / 512)),
+      pitch: 0,
+      bearing: 0,
+    };
+  }
+
+  // The circle starts flat, also for visitors who like 3D: until they tilt it, it behaves like the 2D view
+  const isTilted = () => state.is3D && !(roundMap && (!mlMap || mlMap.getPitch() <= 15));
+
+  const regionCamera = (region) => (hasRoundMap() ? roundCamera() : fitCamera(region.camera));
+
+  function showRoundMap() {
+    const changed = setRoundMap(true);
+    ownCamera = roundCamera();
+    // As in a tour: seen from straight above, which does not mean that the visitor chose 2D
+    if (changed) mlMap.jumpTo(ownCamera, { tour: true });
+    else mlMap.flyTo({ ...ownCamera, duration: 900 }, { tour: true });
+    if (!changed) return;
+    update3DButton();
+    updateTrail();
+    renderAll();
+  }
+
+  // The window or the bottom dock changed size: keep the whole circle in view, unless the visitor has moved it
+  function refitRoundMap() {
+    if (!roundMap || !mlMap || !ownCamera || mlMap.isMoving() || movedCamera()) return;
+    ownCamera = roundCamera();
+    mlMap.jumpTo(ownCamera, { tour: true });
+  }
+
+  function buildRoundStyle(theme) {
+    const c = BASE_PALETTES[theme];
+    const continent = state.bordersByAtlas.get("world")?.features.find((f) => f.properties.slug === ROUND_SLUG);
+    const lines = ["==", ["geometry-type"], "LineString"];
+    return {
+      version: 8,
+      name: `Atlas ${theme} round`,
+      glyphs: "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf",
+      sources: {
+        "round-sea": { type: "geojson", data: PolarMap.disc() },
+        "round-land": { type: "geojson", data: continent ? PolarMap.outline(continent) : NO_FEATURES, tolerance: 0.2 },
+        "round-grid": { type: "geojson", data: PolarMap.grid() },
+      },
+      layers: [
+        { id: "background", type: "background", paint: { "background-color": c.background } },
+        { id: "round-sea", type: "fill", source: "round-sea", paint: { "fill-color": c.water } },
+        { id: "round-land", type: "fill", source: "round-land", paint: { "fill-color": c.ice } },
+        { id: "round-grid", type: "line", source: "round-grid", filter: lines, paint: { "line-color": c.place, "line-width": 0.8, "line-opacity": 0.35 } },
+        { id: "round-edge", type: "line", source: "round-sea", paint: { "line-color": c.place, "line-width": 1.5, "line-opacity": 0.6 } },
+        { id: "round-coast", type: "line", source: "round-land", layout: { "line-join": "round" }, paint: { "line-color": getBorderPalette().activeDash, "line-width": ["interpolate", ["linear"], ["zoom"], 2, 1.1, 7, 2] } },
+        {
+          id: "round-names",
+          type: "symbol",
+          source: "round-grid",
+          filter: ["==", ["geometry-type"], "Point"],
+          layout: { "text-field": ["get", "name"], "text-font": ["Noto Sans Bold"], "text-size": 11 },
+          paint: { "text-color": c.place, "text-halo-color": c.placeHalo, "text-halo-width": 1.4 },
+        },
+      ],
+    };
+  }
+
+  // The round map has a style of its own, which follows the theme like the plain basemap
+  const shownStyle = () => (roundMap ? "dark" : state.mapStyle);
+
   function getStyleConfig(style) {
+    if (roundMap) return buildRoundStyle(state.theme);
     if (style === "road") return "https://tiles.openfreemap.org/styles/liberty";
     if (style === "satellite") return buildSatelliteStyle();
     return buildBaseStyle(state.theme);
@@ -1061,7 +1188,7 @@
 
   // "dark" is the stored key of the plain basemap, which follows the app theme
   function isLightBasemap() {
-    return state.mapStyle === "road" || (state.mapStyle === "dark" && state.theme === "light");
+    return shownStyle() === "road" || (shownStyle() === "dark" && state.theme === "light");
   }
 
   function getBorderPalette() {
@@ -1077,7 +1204,7 @@
         labelHalo: "#ffffff",
       };
     }
-    if (state.mapStyle === "satellite") {
+    if (shownStyle() === "satellite") {
       return {
         activeDash: "#fde047",
         activeCasing: "#090e14",
@@ -1151,7 +1278,7 @@
   // message: the map stays frozen or blank. So wait for the move to end.
   function applyTerrain() {
     if (!mlMap || !state.styleReady) return; // style.load runs this again
-    const wanted = state.terrainOn && state.atlas !== "vegas";
+    const wanted = state.terrainOn && state.atlas !== "vegas" && !roundMap;
     if (wanted && !mlMap.getTerrain() && mlMap.isMoving()) {
       mlMap.once("moveend", applyTerrain);
       return;
@@ -1172,8 +1299,8 @@
   const NO_FEATURES = { type: "FeatureCollection", features: [] };
 
   function sendBordersToMap() {
-    setSourceData("atlas-borders", state.bordersByAtlas.get(state.atlas) || NO_FEATURES);
-    setSourceData("atlas-region-labels", state.regionLabelsByAtlas.get(state.atlas) || NO_FEATURES);
+    setSourceData("atlas-borders", (!roundMap && state.bordersByAtlas.get(state.atlas)) || NO_FEATURES);
+    setSourceData("atlas-region-labels", (!roundMap && state.regionLabelsByAtlas.get(state.atlas)) || NO_FEATURES);
   }
 
   function ensureOverlaysOnMap() {
@@ -1181,7 +1308,7 @@
     if (!mlMap.getSource("terrain-dem")) {
       mlMap.addSource("terrain-dem", TERRAIN_SOURCE);
     }
-    if (state.mapStyle === "road" && !mlMap.getLayer("hillshade-topo")) {
+    if (shownStyle() === "road" && !mlMap.getLayer("hillshade-topo")) {
       const firstSym = mlMap.getStyle().layers.find((l) => l.type === "symbol");
       mlMap.addLayer(
         {
@@ -1295,7 +1422,7 @@
         },
       });
     }
-    const lightLabels = state.mapStyle === "dark" && state.theme === "light";
+    const lightLabels = shownStyle() === "dark" && state.theme === "light";
     if (!mlMap.getLayer("atlas-gpu-labels")) {
       mlMap.addLayer({
         id: "atlas-gpu-labels",
@@ -1400,6 +1527,7 @@
       mlMap.setPaintProperty("atlas-borders-others", "line-color", pal.otherLine);
       mlMap.setPaintProperty("atlas-borders-others", "line-opacity", pal.otherOpacity);
     }
+    if (mlMap.getLayer("round-coast")) mlMap.setLayoutProperty("round-coast", "visibility", vis);
     if (mlMap.getLayer("atlas-border-casing")) {
       mlMap.setLayoutProperty("atlas-border-casing", "visibility", vis);
       mlMap.setFilter("atlas-border-casing", activeExpr);
@@ -1462,9 +1590,15 @@
     return hit && hit.properties.slug !== home ? hit.properties.slug : null;
   }
 
-  function initMap(camera, moveCamera = true) {
+  function initMap(camera, moveCamera = true, otherMap = false) {
     if (mlMap) {
-      if (moveCamera) {
+      if (otherMap || (roundMap && moveCamera)) {
+        const pitch = state.is3D ? camera.pitch ?? 44 : 0;
+        const options = { center: camera.center, zoom: camera.zoom, pitch, bearing: 0 };
+        if (otherMap) mlMap.jumpTo(options, { tour: roundMap }); // no way to fly from one to the other
+        else mlMap.flyTo({ ...options, duration: 850 }, { tour: true });
+        update3DButton();
+      } else if (moveCamera) {
         mlMap.flyTo({
           center: camera.center,
           zoom: camera.zoom,
@@ -1489,7 +1623,10 @@
       dragRotate: false,
       boxZoom: false,
       keyboard: false, // see setupKeyboard
+      renderWorldCopies: !roundMap,
     });
+    applyMapShape();
+    update3DButton();
 
     mlMap.addControl(new maplibregl.NavigationControl({ visualizePitch: false, showZoom: true, showCompass: false }), "top-left");
 
@@ -1521,6 +1658,7 @@
     });
 
     mlMap.on("pitchend", (e) => {
+      if (roundMap) update3DButton();
       if (e.tour) return; // a tour looks straight down on the country, but stays in 3D
       state.is3D = mlMap.getPitch() > 15;
       update3DButton();
@@ -1554,7 +1692,10 @@
     });
     mlMap.on("resize", () => {
       mapResizing = true;
-      setTimeout(() => { mapResizing = false; }, 0);
+      setTimeout(() => {
+        mapResizing = false;
+        refitRoundMap();
+      }, 0);
       scheduleLabelLayout();
       schedulePhotoPins();
     });
@@ -1577,6 +1718,7 @@
           return;
         }
       }
+      if (roundMap) return; // one region, and its sea is no way out
       if (state.atlas !== "vegas" && mlMap.getLayer("atlas-borders-fill")) {
         // The second half of a double-click must not go a level further
         const sinceLast = Date.now() - lastRegionClick;
@@ -1659,7 +1801,7 @@
       // preventDefault below would leave the cursor in the search box, and the arrow keys with it
       document.activeElement?.blur();
 
-      if (!state.is3D) {
+      if (!isTilted()) {
         if (e.button === 0 || e.button === 1 || e.button === 2) {
           dragMode = "pan";
           mapEl.classList.add("mode-panning");
@@ -1821,13 +1963,14 @@
   function updateNorthCompass(bearing) {
     northNeedle.style.transform = `rotate(${-bearing}deg)`;
     const deg = ((Math.round(bearing) % 360) + 360) % 360;
-    northBtn.title = `Compass (${deg}°) — click to face North`;
+    northBtn.title = `Compass (${deg}°) — ${roundMap ? "click to turn Greenwich (0°) to the top" : "click to face North"}`;
   }
 
   function update3DButton() {
-    toggle3dBtn.textContent = state.is3D ? "3D View" : "2D View";
-    toggle3dBtn.classList.toggle("is-active", state.is3D);
-    mouseHintEl.textContent = state.is3D
+    const tilted = isTilted();
+    toggle3dBtn.textContent = tilted ? "3D View" : "2D View";
+    toggle3dBtn.classList.toggle("is-active", tilted);
+    mouseHintEl.textContent = tilted
       ? "3D Mode · Drag: Rotate & Orbit · Right-drag, Shift+drag or Arrow keys: Pan · Scroll: Zoom"
       : "2D Mode · Drag or Arrow keys: Pan · Scroll: Zoom";
   }
@@ -1888,12 +2031,20 @@
     pauseTour();
     if (state.orbiting) setOrbiting(false);
     if (!mlMap) return;
-    const siteZoom = state.atlas === "vegas" ? 16.2 : Math.max(mlMap.getZoom(), 12.8);
-    const targetZoom = allTheWay ? siteZoom : Math.max(mlMap.getZoom(), FOCUS_ZOOM[state.atlas] ?? 11);
+    // Up close the normal map shows more, but it does not reach the Pole
+    if (roundMap && allTheWay && item.lat > -85) {
+      setRoundMap(false);
+      mlMap.jumpTo({ center: onMap(item), zoom: 10, pitch: state.is3D ? 50 : 0, bearing: 0 });
+      updateTrail();
+      renderAll();
+    }
+    const siteZoom = roundMap ? ROUND_ZOOM.site : state.atlas === "vegas" ? 16.2 : Math.max(mlMap.getZoom(), 12.8);
+    const focusZoom = roundMap ? ROUND_ZOOM.place : FOCUS_ZOOM[state.atlas] ?? 11;
+    const targetZoom = allTheWay ? siteZoom : Math.max(mlMap.getZoom(), focusZoom);
     flyKeepingView(item, {
-      center: [item.lng, item.lat],
+      center: onMap(item),
       zoom: targetZoom,
-      pitch: !state.is3D ? 0 : mlMap.getPitch() > 15 ? mlMap.getPitch() : 50, // a paused tour may be flat
+      pitch: roundMap ? mlMap.getPitch() : !state.is3D ? 0 : mlMap.getPitch() > 15 ? mlMap.getPitch() : 50, // a paused tour may be flat
       bearing: state.is3D ? mlMap.getBearing() : 0,
       offset: mobileFlyOffset(),
       duration: allTheWay ? 900 : 1400,
@@ -1918,7 +2069,7 @@
     element.innerHTML = "<span></span>"; // MapLibre positions the outer element, the inner one is animated
     pickRing = {
       id: item.id,
-      marker: new maplibregl.Marker({ element, anchor: "center" }).setLngLat([item.lng, item.lat]).addTo(mlMap),
+      marker: new maplibregl.Marker({ element, anchor: "center" }).setLngLat(onMap(item)).addTo(mlMap),
     };
   }
 
@@ -1927,7 +2078,9 @@
   function computeDisplayCoords(items) {
     // Only spread exact-duplicate parcels (Vegas Strip predecessors/successors)
     const buckets = new Map();
-    items.forEach((h) => {
+    items.forEach(({ id, status, ...place }) => {
+      const [lng, lat] = onMap(place);
+      const h = { id, status, lng, lat };
       const k = `${h.lat.toFixed(5)},${h.lng.toFixed(5)}`;
       if (!buckets.has(k)) buckets.set(k, []);
       buckets.get(k).push(h);
@@ -1981,7 +2134,7 @@
 
     const zoom = mlMap.getZoom();
     // At far-out continental/world zoom levels, show pins only (hover/selected label still shows)
-    const hideForZoom = zoom < 4.5 && mlMarkerMeta.size > 10;
+    const hideForZoom = !roundMap && zoom < 4.5 && mlMarkerMeta.size > 10;
     if (mapEl) mapEl.classList.toggle("zoom-hide-labels", hideForZoom);
     if (hideForZoom) {
       mlMarkerMeta.forEach((meta) => {
@@ -2113,7 +2266,7 @@
           type: "FeatureCollection",
           features: visible.map((item) => ({
             type: "Feature",
-            geometry: { type: "Point", coordinates: [item.lng, item.lat] },
+            geometry: { type: "Point", coordinates: onMap(item) },
             properties: {
               id: item.id,
               name: state.rankMode === "top3-unit" ? `#${item._unitRank} ${item.name}` : item.name,
@@ -2144,7 +2297,7 @@
 
     visible.forEach((item) => {
       const showNumbers = ranked && item._displayRank;
-      const pos = coords.get(item.id) || { lat: item.lat, lng: item.lng };
+      const pos = coords.get(item.id);
       const isSelected = item.id === state.selectedId;
       const isDiamond = item.category === "ancient" || item.category === "natural" || item.isLandmark;
       const rankNum = item._displayRank;
@@ -2284,7 +2437,7 @@
       const noPhoto = known && !known.img;
       if (noPhoto && !isSelected(item)) continue;
       const { lat, lng } = coords.get(item.id);
-      const at = [lng + 360 * Math.round((centerLng - lng) / 360), lat];
+      const at = nearestCopy([lng, lat], centerLng);
       if (!bounds.contains(at)) continue;
       const { x, y } = mlMap.project(at);
       if (x < 0 || y < 0 || x > mapRect.width || y > mapRect.height) continue;
@@ -2837,7 +2990,7 @@
     scheduleLabelLayout();
     renderDetailCard();
     schedulePhotoPins();
-    if (item && shouldFly) flyToLandmark(item);
+    if (item && shouldFly) flyToLandmark(item, !roundMap); // the round map first shows where it is
   }
 
   function renderAll() {
@@ -2895,7 +3048,7 @@
     }
     if (state.bordersByAtlas.has(atlas)) return;
     try {
-      const geo = await fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/borders?v=3`);
+      const geo = await fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/borders?v=4`);
       state.bordersByAtlas.set(atlas, geo);
       state.regionLabelsByAtlas.set(atlas, computeRegionLabelGeoJson(geo));
     } catch (e) {
@@ -2947,7 +3100,7 @@
     let meta;
     try {
       [meta] = await Promise.all([
-        fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=12`),
+        fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=13`),
         ensureAtlasBordersLoaded(atlas),
       ]);
     } catch (e) {
@@ -3016,7 +3169,7 @@
     const isInitialLoad = Boolean(opts.isInitialLoad);
     let data;
     try {
-      data = await fetchJson(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=12`);
+      data = await fetchJson(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=13`);
     } catch (e) {
       if (seq !== navSeq) return;
       if (state.region && state.atlas !== "vegas") regionSelect.value = state.region.slug;
@@ -3045,17 +3198,19 @@
     regionTaglineEl.textContent = regionTagline();
     allAtlasBtn.classList.toggle("is-active", Boolean(state.meta && data.slug === state.meta.allSlug && state.atlas !== "vegas"));
     document.title = data.slug === "all-world" ? "Picture Atlas | 3D World Landmarks Map" : `${data.name} | Picture Atlas`;
+    const linkCamera = isInitialLoad && link?.camera;
+    const savedCamera =
+      isInitialLoad && state.savedAtlas === state.atlas && state.savedRegionSlug === data.slug && !linkCamera && state.savedCamera;
+    const flatCloseUp = linkCamera ? link.flat : savedCamera && !savedCamera.round;
+    const otherMap = setRoundMap(hasRoundMap() && !flatCloseUp);
     updateAtlasTabsUI();
     updateTrail();
     updateSidebarToggle();
 
-    ownCamera = { pitch: 44, ...fitCamera(data.camera) };
-    const cam =
-      isInitialLoad && link?.camera
-        ? link.camera
-        : isInitialLoad && state.savedCamera && state.savedAtlas === state.atlas && state.savedRegionSlug === data.slug
-        ? state.savedCamera
-        : { ...fitCamera(data.camera), bearing: 0 };
+    ownCamera = { pitch: 44, ...regionCamera(data) };
+    const cam = linkCamera
+      ? { ...linkCamera, center: roundMap ? PolarMap.project(linkCamera.center) : linkCamera.center }
+      : savedCamera || { ...regionCamera(data), bearing: 0 };
     // Picking a region on the map focuses it, unless already zoomed in to street level there
     const keepCamera = Boolean(opts.keepCamera || (opts.focus && mlMap && mlMap.getZoom() > cam.zoom + 1.5));
 
@@ -3063,7 +3218,7 @@
       applyTerrain();
       updateBordersAndOverlays();
     }
-    initMap(cam, !keepCamera);
+    initMap(cam, !keepCamera, otherMap);
     refreshExtras(); // does nothing while the camera flies; moveend follows
     viewHeld = false;
     // While the camera flies to the new region, list all of it; moveend then narrows it to the view
@@ -3255,7 +3410,7 @@
   });
 
   toggle3dBtn.addEventListener("click", () => {
-    state.is3D = !state.is3D;
+    state.is3D = !isTilted();
     if (!state.is3D && state.orbiting) setOrbiting(false);
     update3DButton();
     savePrefs();
@@ -3268,6 +3423,7 @@
   fitBtn.addEventListener("click", () => {
     if (state.orbiting) setOrbiting(false);
     if (!mlMap || !state.region) return;
+    if (hasRoundMap()) return showRoundMap();
     const cam = fitCamera(state.region.camera);
     mlMap.flyTo({
       center: cam.center,
@@ -3318,7 +3474,7 @@
   function ensureGlobalSearchIndex() {
     if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
     if (!globalSearchPromise) {
-      globalSearchPromise = fetchJson("/api/atlas/search-index?v=13")
+      globalSearchPromise = fetchJson("/api/atlas/search-index?v=14")
         .then((rows) => {
           globalSearchIndex = rows.map((row) => ({
             row,
@@ -3533,6 +3689,7 @@
   // Camera showing the surroundings of a place. Of a country, only the piece of land it stands on is
   // measured: a frame around all of France would have to reach South America.
   async function overviewCamera(item) {
+    if (roundMap) return { ...roundCamera(), maxZoom: ROUND_ZOOM.max };
     if (state.atlas === "vegas") {
       return { ...fitCamera({ ...state.region.camera, zoom: 13 }), maxZoom: 14 }; // the whole Strip
     }
@@ -3577,21 +3734,21 @@
     renderTourBar();
     selectLandmark(item.id, false, true);
 
-    const base = TOUR_ZOOM[state.atlas] ?? 10;
+    const base = roundMap ? ROUND_ZOOM.tour : TOUR_ZOOM[state.atlas] ?? 10;
     const overview = await overviewCamera(item).catch(() => null);
     if (!current()) return;
     const closeUp = overview ? Math.max(base, Math.min(13, overview.zoom + 2)) : base;
     if (overview) {
       const zoom = Math.max(1.6, Math.min(overview.zoom, closeUp - 2, overview.maxZoom));
       // When the frame was widened, or is a lone islet, centre it on the place
-      const center = zoom < overview.zoom - 0.5 ? [item.lng, item.lat] : overview.center;
+      const center = zoom < overview.zoom - 0.5 ? onMap(item) : overview.center;
       await flyOnTour(item, { center, zoom, pitch: 0, bearing: 0, duration: TOUR_OUT_MS, curve: 1.2 });
       if (!current()) return;
       await waitForTour(TOUR_HOLD_MS);
       if (!current()) return;
     }
     await flyOnTour(item, {
-      center: [item.lng, item.lat],
+      center: onMap(item),
       zoom: closeUp,
       pitch: state.is3D ? 50 : 0,
       offset: mobileFlyOffset(),
@@ -3633,6 +3790,7 @@
     if (!visible.length || !mlMap) return;
     if (state.orbiting) setOrbiting(false);
     if (state.playing) setPlaying(false);
+    if (hasRoundMap() && !roundMap) showRoundMap();
     setOptionsOpen(false);
     tourStops = [...visible]
       .sort((a, b) => (b.notability || 0) - (a.notability || 0))
@@ -3668,8 +3826,8 @@
   const quizBtn = document.getElementById("quizBtn");
   const quizPanel = document.getElementById("quizPanel");
   const CONTINENTS = ["Africa", "Asia", "Europe", "North America", "Oceania", "South America"];
-  // Not asked: disputed areas, and regions an ocean away from the rest of their country
-  const QUIZ_SKIP = new Set(["siachen-glacier", "crimea-disputed", "guadeloupe", "martinique", "french-guiana", "reunion", "mayotte"]);
+  // Not asked: Antarctica, disputed areas, and regions an ocean away from the rest of their country
+  const QUIZ_SKIP = new Set(["antarctica", "siachen-glacier", "crimea-disputed", "guadeloupe", "martinique", "french-guiana", "reunion", "mayotte"]);
   // The map shortens long names
   const FULL_WORDS = {
     "Barb.": "Barbuda", "Dem.": "Democratic", "Eq.": "Equatorial", "Fr.": "French", "Gren.": "the Grenadines",
@@ -4287,7 +4445,7 @@
     themeBtn.textContent = theme === "light" ? "Dark mode" : "Light mode";
     baseStyleBtn.textContent = theme === "light" ? "Light" : "Dark";
     // Only the plain basemap follows the theme; Topo and Satellite look the same in both
-    if (changed && state.mapStyle === "dark") reloadMapStyle();
+    if (changed && shownStyle() === "dark") reloadMapStyle();
   }
 
   sidebarToggleBtn.addEventListener("click", () => setSidebarOpen(!isSidebarShown()));
@@ -4325,6 +4483,7 @@
 
   new ResizeObserver(() => {
     bottomDockEl.parentElement.style.setProperty("--dock-h", `${bottomDockEl.offsetHeight}px`);
+    refitRoundMap();
   }).observe(bottomDockEl);
 
   setupKeyboard();

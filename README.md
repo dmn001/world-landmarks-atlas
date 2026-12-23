@@ -11,7 +11,7 @@ An interactive, zero-API-key **3D map and chronological timeline** exploring his
 ## Features
 
 - **Global & Regional Atlases**
-  - **World** — Sovereign countries across 6 continents (Europe, Asia, Africa, North America, South America, Oceania)
+  - **World** — Countries on every continent, plus Antarctica with its research stations and explorers' huts, on a round map with the South Pole in the middle
   - **Europe** — Direct one-click continental focus across European countries
   - **United States** — All 50 US states + District of Columbia
   - **United Kingdom** — All 93 counties across England, Scotland, Wales, and Northern Ireland
@@ -72,6 +72,7 @@ python -m unittest discover -s tests -v
 - **World borders:** [Natural Earth](https://www.naturalearthdata.com/) (`ne_10m_admin_0_countries_lakes`, Public Domain), written by `scripts/build_borders.py`
 - **US state borders:** [Natural Earth](https://www.naturalearthdata.com/) (`ne_10m_admin_1_states_provinces_lakes`, Public Domain), written by the same script
 - **Regions of 15 countries, such as China and Canada:** landmarks from the world atlas, with borders from the same Natural Earth file, written by `scripts/build_country_atlas.py`
+- **Antarctica:** a chosen list of places from the same Wikidata store, written by `scripts/build_antarctica.py`
 - **Capital cities in the quiz:** [Natural Earth](https://www.naturalearthdata.com/) (`ne_10m_populated_places_simple`, Public Domain) with a few corrections, written by `scripts/build_capitals.py`
 - **UK county borders:** Derived from OS OpenData & ONS Open Geography via `evansd/uk-ceremonial-counties` and `martinjc/UK-GeoJSON`, licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). *Contains OS data © Crown copyright and database right.*
 - **Landmarks metadata & summaries:** [Wikidata](https://www.wikidata.org/) (CC0) and [Wikipedia](https://www.wikipedia.org/) (CC BY-SA 4.0)

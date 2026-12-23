@@ -406,7 +406,7 @@ class ServedExtrasTest(unittest.TestCase):
 
     def test_country_and_state_borders_are_detailed(self) -> None:
         shapes = {}
-        for atlas, count in (("world", 233), ("us", 51)):
+        for atlas, count in (("world", 234), ("us", 51)):
             borders = app.test_client().get(f"/api/atlas/{atlas}/borders").get_json()["features"]
             self.assertEqual(len(borders), count)
             for name, point in (("Michigan", (-87, 43.5)), ("Superior", (-88, 47.8)), ("Victoria", (33, -1))):
@@ -419,6 +419,20 @@ class ServedExtrasTest(unittest.TestCase):
         for slug, geometry in shapes.items():
             for polygon in geometry["coordinates"]:
                 self.assertTrue(all(len(ring) >= 4 and ring[0] == ring[-1] for ring in polygon), slug)
+
+    def test_antarctica(self) -> None:
+        client = app.test_client()
+        meta = client.get("/api/atlas/world/meta").get_json()
+        self.assertEqual(meta["regionCount"], 232, "Antarctica is not a country")
+        self.assertEqual([g["count"] for g in meta["grouped"] if g["group"] == "Antarctica"], [1])
+        self.assertNotIn("group-antarctica", [o["slug"] for o in meta["overviews"]], "the same as the region")
+        places = {p["name"]: p for p in client.get("/api/atlas/world/region/antarctica").get_json()["landmarks"]}
+        self.assertLessEqual({"South Pole", "Mount Erebus", "McMurdo Station", "Scott's Hut", "Don Juan Pond"}, set(places))
+        self.assertTrue(all(-90 <= p["lat"] < -60 for p in places.values()))
+        self.assertEqual(places["South Pole"]["lat"], -90, "the round map reaches it")
+        elsewhere = [p["name"] for p in load_all_landmarks("world") if p["lat"] < -60 and p["regionSlug"] != "antarctica"]
+        self.assertEqual(elsewhere, [], "filed under a country")
+        self.assertEqual([key for key in meta["extraTiles"] if int(key.split("_")[1]) * 5 - 90 < -60], [])
 
     def test_china_is_split_into_provinces(self) -> None:
         client = app.test_client()

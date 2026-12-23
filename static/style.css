@@ -710,6 +710,9 @@ html, body {
 .map-trail [aria-current] { color: var(--accent); }
 .map-trail .map-trail-more { margin-left: 3px; background: var(--accent-soft); color: var(--accent); }
 
+/* Round map of Antarctica: a drawn map, so without the photo map, relief and country names */
+.round-map :is(.map-style-switcher, #terrainBtn, #regionNamesBtn) { display: none; }
+
 /* Quiz: only the map, its borders and the question */
 .quiz-btn { flex-shrink: 0; pointer-events: auto; }
 .quiz-panel {

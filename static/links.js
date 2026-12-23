@@ -6,6 +6,7 @@
 
      path   atlas, then the region if it is not the whole atlas; or quiz/spain, quiz/countries/europe
      at     latitude, longitude, zoom, and if not 0 the tilt and rotation. Left out: the region's own view
+     flat   1 on Antarctica's page when it shows the flat map instead of the round one
      place  id of the open place; tile is where to find it if it is one of the lesser places
      map    topo or satellite
      kind, type, era, top, sort, view, year, q   the group, category, era, highlight, order, "current view
@@ -39,6 +40,7 @@
     const params = [];
     const add = (name, value) => params.push(`${name}=${value}`);
     if (view.camera) add("at", cameraText(view.camera));
+    if (view.camera && view.flat) add("flat", 1);
     if (view.selectedId) add("place", encode(view.selectedId));
     if (view.selectedId && view.placeTile) add("tile", view.placeTile);
     if (MAP_NAMES[view.mapStyle]) add("map", MAP_NAMES[view.mapStyle]);
@@ -53,7 +55,7 @@
 
   function parseCamera(text) {
     const [lat, lng, zoom, pitch = 0, bearing = 0] = (text || "").split(",").map((part) => (part.trim() ? Number(part) : NaN));
-    if (![lat, lng, zoom, pitch, bearing].every(Number.isFinite) || Math.abs(lat) > 85 || Math.abs(lng) > 360) return null;
+    if (![lat, lng, zoom, pitch, bearing].every(Number.isFinite) || Math.abs(lat) > 90 || Math.abs(lng) > 360) return null;
     return { center: [lng, lat], zoom: Math.min(22, Math.max(0, zoom)), pitch: Math.min(75, Math.max(0, pitch)), bearing };
   }
 
@@ -79,6 +81,7 @@
       regionSlug,
       quizSet,
       camera,
+      flat: params.get("flat") === "1",
       selectedId: params.get("place") || null,
       placeTile: params.get("tile") || null,
       year,
