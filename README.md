@@ -17,6 +17,7 @@ An interactive, zero-API-key **3D map and chronological timeline** exploring his
   - **United Kingdom** — All 93 counties across England, Scotland, Wales, and Northern Ireland
 - **★ Featured Deep Dive: Las Vegas Strip (1941–2028)** — Street-level Time Machine showcase demonstrating how the same 3D engine zooms from continents down to individual resort parcels, complete with predecessor/successor lineage.
 - **Interactive 3D Terrain & Buildings** — Powered by **MapLibre GL JS** with **Dark**, **Topo**, and **Satellite** styles, 3D elevation terrain, 3D camera orbit/tilt/compass HUD, smart non-overlapping map labels, and zero API keys required.
+- **Globe** — Zoomed out in 3D, the world is a globe you can spin. It turns into the normal map as you zoom in, and the 2D view stays flat.
 - **Era-Weighted Timeline & Time Machine** — Scrub or animate through history from 3500 BC to the present day to see which landmarks were standing in any era.
 - **Notability Ranking & Tour Mode** — Filter by category, search by name/region/era, or highlight the Top 3 per region / Top 10 / Top 20 / Top 50 / Top 100 landmarks.
 - **Current View Only** — Optionally list and rank everything on screen, whichever country it is in. The list follows the map as you move it.

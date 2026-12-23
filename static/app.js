@@ -776,8 +776,9 @@
     allPlaces().forEach((item) => {
       if (roundMap && item.lat > PolarMap.EDGE) return;
       const at = nearestCopy(onMap(item), centerLng);
+      if (isBehindGlobe(at)) return;
       // Tilted views: the bounds test also drops places behind the camera, which project() gets wrong
-      if (!bounds.contains(at)) return;
+      if (!showsGlobe() && !bounds.contains(at)) return;
       const { x, y } = mlMap.project(at);
       if (x >= 0 && y >= 0 && x <= mapRect.width && y <= bottom) ids.add(item.id);
     });
@@ -1123,7 +1124,65 @@
   // The circle starts flat, also for visitors who like 3D: until they tilt it, it behaves like the 2D view
   const isTilted = () => state.is3D && !(roundMap && (!mlMap || mlMap.getPitch() <= 15));
 
-  const regionCamera = (region) => (hasRoundMap() ? roundCamera() : fitCamera(region.camera));
+  /* ---------------- GLOBE (3D view, zoomed out) ---------------- */
+
+  const FLAT_PROJECTION = { type: "mercator" };
+  const GLOBE_PROJECTION = { type: "globe" }; // MapLibre turns it into the flat map by itself between zoom 10 and 12
+  const GLOBE_MIN_ZOOM = 0.5; // beyond this it would shrink to a dot
+  const GLOBE_SPIN_ZOOM = 5; // further out, dragging spins the globe instead of tilting the view
+
+  // A thin glow around the globe. Up close, where the map is flat, the sky keeps the plain colour it always had
+  function globeSky() {
+    const plain = getComputedStyle(document.documentElement).getPropertyValue("--map-bg").trim();
+    return {
+      "sky-color": plain, "horizon-color": plain, "fog-color": plain, "fog-ground-blend": 1,
+      "atmosphere-blend": ["interpolate", ["linear"], ["zoom"], 0, 1, 4, 1, 7, 0],
+    };
+  }
+
+  const showsGlobe = () => state.is3D && !roundMap && !quizRunning(); // a quiz is always flat
+  const spinsGlobe = () => showsGlobe() && Boolean(mlMap) && mlMap.getZoom() < GLOBE_SPIN_ZOOM;
+
+  // Runs after every change of the 3D setting and of the style, which starts out flat
+  function applyGlobe() {
+    const on = showsGlobe();
+    appShell.classList.toggle("globe-map", on);
+    if (!mlMap || !state.styleReady) return;
+    if ((mlMap.getProjection()?.type === "globe") !== on) {
+      mlMap.setProjection(on ? GLOBE_PROJECTION : FLAT_PROJECTION);
+      mlMap.setSky(on ? globeSky() : undefined);
+      mlMap.setMinZoom(on ? GLOBE_MIN_ZOOM : null); // the flat map stops by itself when it fills the window
+    }
+    applyTerrain();
+    hidePinsBehindGlobe();
+  }
+
+  // The far side of the globe has positions on the screen too
+  const isBehindGlobe = (at) => showsGlobe() && mlMap.transform.isLocationOccluded(maplibregl.LngLat.convert(at));
+
+  function hidePinsBehindGlobe() {
+    [...mlMarkers.values(), ...[...photoPins.values()].map((pin) => pin.marker), ...(pickRing ? [pickRing.marker] : [])].forEach((marker) =>
+      marker.getElement().classList.toggle("behind-globe", isBehindGlobe(marker.getLngLat()))
+    );
+  }
+
+  // The tilt decides between 2D and 3D, except on the globe, which is also 3D seen from straight above
+  function readTilt() {
+    if (!spinsGlobe()) state.is3D = mlMap.getPitch() > 15;
+    update3DButton();
+  }
+
+  // The whole globe, clear of the buttons above and the dock below
+  function globeCamera({ center }) {
+    const { clientWidth: w, clientHeight: h } = document.getElementById("map");
+    const radius = Math.max(120, Math.min(w / 2 - 8, h / 2 - bottomDockEl.offsetHeight - 12, h / 2 - 56));
+    // Zoom is the scale at the centre of the view, and the flat map draws everything larger away from the equator
+    const zoom = Math.log2((2 * Math.PI * radius * Math.cos((center[1] * Math.PI) / 180)) / 512);
+    return { center, zoom, pitch: 0, bearing: 0 };
+  }
+
+  const regionCamera = (region) =>
+    hasRoundMap() ? roundCamera() : showsGlobe() && region.slug === "all-world" ? globeCamera(region.camera) : fitCamera(region.camera);
 
   function showRoundMap() {
     const changed = setRoundMap(true);
@@ -1274,16 +1333,17 @@
     return { type: "FeatureCollection", features };
   }
 
-  // Turning terrain on while the map moves makes MapLibre 4.7 fail on every later frame, without any
-  // message: the map stays frozen or blank. So wait for the move to end.
+  // Terrain takes a third of the time of every frame. Further out mountains are too low to see, and straight
+  // down they have no height, so it is only on when it shows. The gap between the zooms stops it flickering.
+  const TERRAIN_ON_ZOOM = 6;
+  const TERRAIN_OFF_ZOOM = 5.5;
+
   function applyTerrain() {
     if (!mlMap || !state.styleReady) return; // style.load runs this again
-    const wanted = state.terrainOn && state.atlas !== "vegas" && !roundMap;
-    if (wanted && !mlMap.getTerrain() && mlMap.isMoving()) {
-      mlMap.once("moveend", applyTerrain);
-      return;
-    }
-    mlMap.setTerrain(wanted ? { source: "terrain-dem", exaggeration: 1.35 } : null);
+    const on = Boolean(mlMap.getTerrain());
+    const shows = state.is3D && mlMap.getZoom() >= (on ? TERRAIN_OFF_ZOOM : TERRAIN_ON_ZOOM);
+    const wanted = state.terrainOn && state.atlas !== "vegas" && !roundMap && shows;
+    if (wanted !== on) mlMap.setTerrain(wanted ? { source: "terrain-dem", exaggeration: 1.35 } : null);
   }
 
   // Sending the borders to the map again takes a while, so skip it when nothing changed
@@ -1299,7 +1359,9 @@
   const NO_FEATURES = { type: "FeatureCollection", features: [] };
 
   function sendBordersToMap() {
-    setSourceData("atlas-borders", (!roundMap && state.bordersByAtlas.get(state.atlas)) || NO_FEATURES);
+    // As an address, so that the map's own worker reads the file; handing over ten megabytes freezes the page
+    const borders = !roundMap && state.atlas !== "vegas" && state.bordersByAtlas.has(state.atlas);
+    setSourceData("atlas-borders", borders ? new URL(bordersUrl(state.atlas), location.href).href : NO_FEATURES);
     setSourceData("atlas-region-labels", (!roundMap && state.regionLabelsByAtlas.get(state.atlas)) || NO_FEATURES);
   }
 
@@ -1398,28 +1460,16 @@
     if (!mlMap.getSource("atlas-gpu")) {
       mlMap.addSource("atlas-gpu", { type: "geojson", data: emptyFc });
     }
+    // The names wait for their font, so they have their own source: that way the points show at once
+    if (!mlMap.getSource("atlas-gpu-names")) {
+      mlMap.addSource("atlas-gpu-names", { type: "geojson", data: emptyFc });
+    }
     if (!mlMap.getLayer("atlas-gpu-points")) {
       mlMap.addLayer({
         id: "atlas-gpu-points",
         type: "circle",
         source: "atlas-gpu",
-        paint: {
-          "circle-radius": [
-            "interpolate",
-            ["linear"],
-            ["zoom"],
-            2,
-            ["case", ["==", ["get", "selected"], 1], 7.5, [">=", ["get", "notability"], 40], 5.0, 3.2],
-            6,
-            ["case", ["==", ["get", "selected"], 1], 9, [">=", ["get", "notability"], 30], 6.4, 4.4],
-            12,
-            ["case", ["==", ["get", "selected"], 1], 11, ["==", ["get", "extra"], 1], 5, 7.2],
-          ],
-          "circle-color": ["get", "color"],
-          "circle-stroke-color": ["case", ["==", ["get", "selected"], 1], "#ffffff", "#0b1116"],
-          "circle-stroke-width": ["case", ["==", ["get", "selected"], 1], 2.8, 1.4],
-          "circle-opacity": 0.95,
-        },
+        paint: { "circle-color": ["get", "color"], "circle-opacity": 0.95, ...selectionLook().points },
       });
     }
     const lightLabels = shownStyle() === "dark" && state.theme === "light";
@@ -1427,7 +1477,8 @@
       mlMap.addLayer({
         id: "atlas-gpu-labels",
         type: "symbol",
-        source: "atlas-gpu",
+        source: "atlas-gpu-names",
+        filter: nameFilter([...photoPins.keys()].sort()),
         layout: {
           visibility: state.showLabels ? "visible" : "none",
           "text-field": ["get", "name"],
@@ -1438,15 +1489,10 @@
           "text-justify": "auto",
           "text-optional": true,
           "text-padding": 4,
-          "symbol-sort-key": [
-            "case",
-            ["==", ["get", "selected"], 1],
-            -1000,
-            ["-", 0, ["coalesce", ["get", "notability"], 1]],
-          ],
+          "symbol-sort-key": selectionLook().nameOrder,
         },
         paint: {
-          "text-color": ["case", ["==", ["get", "selected"], 1], lightLabels ? "#9f1239" : "#f5c451", lightLabels ? "#14212d" : "#eef4f8"],
+          "text-color": selectionLook().nameColor,
           "text-halo-color": lightLabels ? "#ffffff" : "#091015",
           "text-halo-width": 1.6,
         },
@@ -1610,6 +1656,8 @@
       return;
     }
 
+    // One worker is the default, and then places, borders and base map wait for each other
+    maplibregl.setWorkerCount(Math.max(1, Math.min(4, Math.floor((navigator.hardwareConcurrency || 2) / 2))));
     mlMap = new maplibregl.Map({
       container: "map",
       style: getStyleConfig(state.mapStyle),
@@ -1632,6 +1680,7 @@
 
     mlMap.on("style.load", () => {
       state.styleReady = true;
+      applyGlobe();
       ensureOverlaysOnMap();
       quizHiddenLayers = []; // a new style starts with all its names
       if (quizRunning()) applyQuizToMap();
@@ -1660,11 +1709,13 @@
     mlMap.on("pitchend", (e) => {
       if (roundMap) update3DButton();
       if (e.tour) return; // a tour looks straight down on the country, but stays in 3D
-      state.is3D = mlMap.getPitch() > 15;
-      update3DButton();
+      readTilt();
       savePrefs();
     });
-    mlMap.on("zoomend", () => quizRunning() && drawQuizAnswer()); // names fit inside more or fewer areas
+    mlMap.on("zoomend", () => {
+      if (quizRunning()) drawQuizAnswer(); // names fit inside more or fewer areas
+      if (showsGlobe()) update3DButton(); // dragging does something else further out
+    });
     mlMap.on("moveend", (e) => {
       if (keyPanning) return; // one per frame; the last one comes when the glide ends
       if (e.orbit) {
@@ -1686,8 +1737,10 @@
       updateNorthCompass(mlMap.getBearing());
       scheduleLabelLayout();
     });
+    mlMap.on("zoom", applyTerrain);
     mlMap.on("move", () => {
       updateNorthCompass(mlMap.getBearing());
+      if (showsGlobe()) hidePinsBehindGlobe();
       scheduleLabelLayout();
     });
     mlMap.on("resize", () => {
@@ -1707,12 +1760,12 @@
       if (quizRunning()) return answerQuestion(e.lngLat.wrap());
       const lmLayers = ["atlas-gpu-points", "atlas-gpu-labels"].filter((id) => mlMap.getLayer(id));
       // Names are drawn on top, and are the easy target where landmarks fill the map
-      const hitName = mlMap.getLayer("atlas-region-names") ? mlMap.queryRenderedFeatures(e.point, { layers: ["atlas-region-names"] }) : [];
+      const hitName = mlMap.getLayer("atlas-region-names") ? await featuresAt(e.point, ["atlas-region-names"]) : [];
       if (state.usingGpuPoints && lmLayers.length && !hitName.length) {
         // Fingers are less precise than a cursor, so search a small box around the tap
         const r = lastPointerType === "touch" ? 11 : 0;
         const area = [[e.point.x - r, e.point.y - r], [e.point.x + r, e.point.y + r]];
-        const hitLm = mlMap.queryRenderedFeatures(r ? area : e.point, { layers: lmLayers });
+        const hitLm = await featuresAt(r ? area : e.point, lmLayers);
         if (hitLm.length && hitLm[0].properties && hitLm[0].properties.id) {
           selectLandmark(hitLm[0].properties.id, false);
           return;
@@ -1724,7 +1777,7 @@
         const sinceLast = Date.now() - lastRegionClick;
         lastRegionClick = Date.now();
         if (sinceLast < 400) return;
-        const hitRegion = hitName.length ? hitName : mlMap.queryRenderedFeatures(e.point, { layers: ["atlas-borders-fill"] });
+        const hitRegion = hitName.length ? hitName : await featuresAt(e.point, ["atlas-borders-fill"]);
         if (hitRegion.length) {
           const clickedSlug = hitRegion[0].properties.slug;
           const atlas = state.atlas === "world" && state.region?.slug === clickedSlug && ownAtlas(clickedSlug);
@@ -1773,6 +1826,18 @@
     updateNorthCompass(mlMap.getBearing());
   }
 
+  // Just after the pins were sent to the map again, MapLibre 5 can fail to say what is at a spot. A moment later it can
+  async function featuresAt(where, layers) {
+    for (let tries = 0; tries < 8; tries++) {
+      try {
+        return mlMap.queryRenderedFeatures(where, { layers });
+      } catch (_) {
+        await new Promise((resolve) => setTimeout(resolve, 60));
+      }
+    }
+    return [];
+  }
+
   function setupCustomMouseControls(map) {
     const canvas = map.getCanvas();
     // One-finger pan for touch; the mouse keeps its own orbit/pan handling below.
@@ -1801,7 +1866,10 @@
       // preventDefault below would leave the cursor in the search box, and the arrow keys with it
       document.activeElement?.blur();
 
-      if (!isTilted()) {
+      if (spinsGlobe() && (e.button === 1 || e.button === 2 || e.shiftKey)) {
+        dragMode = "orbit";
+        mapEl.classList.add("mode-orbiting");
+      } else if (!isTilted() || spinsGlobe()) {
         if (e.button === 0 || e.button === 1 || e.button === 2) {
           dragMode = "pan";
           mapEl.classList.add("mode-panning");
@@ -1849,8 +1917,7 @@
       dragMode = null;
       mapEl.classList.remove("mode-orbiting", "mode-panning");
       if (wasOrbit && mlMap) {
-        state.is3D = mlMap.getPitch() > 15;
-        update3DButton();
+        readTilt();
         savePrefs();
       }
     };
@@ -1900,8 +1967,7 @@
       if (!done) {
         requestAnimationFrame(frame);
       } else if (turning) {
-        state.is3D = mlMap.getPitch() > 15;
-        update3DButton();
+        readTilt();
       }
     };
     requestAnimationFrame(frame);
@@ -1970,7 +2036,10 @@
     const tilted = isTilted();
     toggle3dBtn.textContent = tilted ? "3D View" : "2D View";
     toggle3dBtn.classList.toggle("is-active", tilted);
-    mouseHintEl.textContent = tilted
+    applyGlobe();
+    mouseHintEl.textContent = spinsGlobe()
+      ? "Globe · Drag or Arrow keys: Spin · Right-drag or Shift+drag: Tilt · Scroll: Zoom"
+      : tilted
       ? "3D Mode · Drag: Rotate & Orbit · Right-drag, Shift+drag or Arrow keys: Pan · Scroll: Zoom"
       : "2D Mode · Drag or Arrow keys: Pan · Scroll: Zoom";
   }
@@ -1987,15 +2056,20 @@
       state.orbitRaf = null;
     }
     if (shouldOrbit && mlMap) {
-      if (mlMap.getPitch() < 30) {
-        state.is3D = true;
+      const wasFlat = !state.is3D;
+      state.is3D = true;
+      if (wasFlat) update3DButton();
+      if (mlMap.getPitch() < 30 && !spinsGlobe()) {
         update3DButton();
         mlMap.easeTo({ pitch: 55, duration: 500 });
       }
       const step = () => {
         if (!state.orbiting || !mlMap) return;
         // Turning cancels any other camera move, so let a tilt, zoom or flight finish first
-        if (!mlMap.isMoving()) mlMap.jumpTo({ bearing: (mlMap.getBearing() + 0.14) % 360 }, { orbit: true });
+        if (!mlMap.isMoving()) {
+          const { lng, lat } = mlMap.getCenter();
+          mlMap.jumpTo(spinsGlobe() ? { center: [lng + 0.14, lat] } : { bearing: (mlMap.getBearing() + 0.14) % 360 }, { orbit: true });
+        }
         state.orbitRaf = requestAnimationFrame(step);
       };
       state.orbitRaf = requestAnimationFrame(step);
@@ -2103,6 +2177,41 @@
     return out;
   }
 
+  // With terrain on, MapLibre reads the picture back from the graphics card for every marker, to fade those behind
+  // a mountain. That holds up each frame, so do it once the map is still. This is an internal function of MapLibre:
+  // check it again with a newer version. Without it, the markers work as usual.
+  const MOUNTAIN_CHECK_MS = 150;
+  const mountainChecks = new Map();
+  let mountainTimer = null;
+  let mountainAskedAt = 0;
+
+  function runMountainChecks() {
+    mountainTimer = null;
+    const wait = MOUNTAIN_CHECK_MS - (performance.now() - mountainAskedAt);
+    if (wait > 5) {
+      mountainTimer = setTimeout(runMountainChecks, wait);
+      return;
+    }
+    const checks = [...mountainChecks.values()];
+    mountainChecks.clear();
+    checks.forEach((check) => check());
+  }
+
+  function checkMountainsLater(marker) {
+    const check = marker._updateOpacity;
+    if (typeof check !== "function") return marker;
+    marker._updateOpacity = (force) => {
+      if (!mlMap.getTerrain()) {
+        check.call(marker, force);
+        return;
+      }
+      mountainAskedAt = performance.now();
+      mountainChecks.set(marker, () => marker._map && check.call(marker, true));
+      mountainTimer ??= setTimeout(runMountainChecks, MOUNTAIN_CHECK_MS);
+    };
+    return marker;
+  }
+
   const mlMarkerMeta = new Map();
   let labelLayoutRaf = null;
 
@@ -2154,6 +2263,7 @@
     const entries = [];
     mlMarkerMeta.forEach((meta, id) => {
       if (photoPins.has(id)) return; // its photo pin carries the name
+      if (isBehindGlobe(meta.marker.getLngLat())) return;
       const pt = mlMap.project(meta.marker.getLngLat());
       if (pt.x < -margin || pt.x > viewW + margin || pt.y < -margin || pt.y > viewH + margin) {
         return;
@@ -2251,6 +2361,97 @@
     }
   }
 
+  // The zoom from which the name of each place can show. A small square of the map has room for a few names, so
+  // the map need not consider the thousands of others: it works out every name again in each frame.
+  const NAMES_PER_SQUARE = 5;
+  const SQUARES_ACROSS = 32; // at zoom 0, so 16 to 32 pixels each
+  const ALL_NAMES_ZOOM = 14;
+
+  function nameZooms(items) {
+    const counts = Array.from({ length: ALL_NAMES_ZOOM }, () => new Map());
+    const zooms = new Map();
+    for (const item of [...items].sort((a, b) => (b.notability || 1) - (a.notability || 1))) {
+      const [lng, lat] = onMap(item);
+      const { x, y } = maplibregl.MercatorCoordinate.fromLngLat([lng, Math.max(-85, Math.min(85, lat))]);
+      let from = ALL_NAMES_ZOOM;
+      for (let zoom = ALL_NAMES_ZOOM - 1; zoom >= 0; zoom--) {
+        const across = SQUARES_ACROSS * 2 ** zoom;
+        const square = Math.floor(x * across) * across + Math.floor(y * across);
+        const count = counts[zoom].get(square) || 0;
+        if (count >= NAMES_PER_SQUARE) break; // further out the square is larger, so just as full
+        counts[zoom].set(square, count + 1);
+        from = zoom;
+      }
+      zooms.set(item.id, from);
+    }
+    return zooms;
+  }
+
+  const isSelectedPin = () => ["==", ["get", "id"], state.selectedId || ""];
+  const nameFilter = (hiddenIds) => [
+    "all",
+    ["any", isSelectedPin(), ["<=", ["get", "from"], ["zoom"]]],
+    ["!", ["in", ["get", "id"], ["literal", hiddenIds]]],
+  ];
+
+  // The selected place has a larger point, and its name goes first. As part of the style, so that selecting a
+  // place does not send all of them to the map again
+  function selectionLook() {
+    const selected = isSelectedPin();
+    const light = shownStyle() === "dark" && state.theme === "light";
+    return {
+      points: {
+        "circle-radius": [
+          "interpolate",
+          ["linear"],
+          ["zoom"],
+          2,
+          ["case", selected, 7.5, [">=", ["get", "notability"], 40], 5.0, 3.2],
+          6,
+          ["case", selected, 9, [">=", ["get", "notability"], 30], 6.4, 4.4],
+          12,
+          ["case", selected, 11, ["==", ["get", "extra"], 1], 5, 7.2],
+        ],
+        "circle-stroke-color": ["case", selected, "#ffffff", "#0b1116"],
+        "circle-stroke-width": ["case", selected, 2.8, 1.4],
+      },
+      nameOrder: ["case", selected, -1000, ["-", 0, ["coalesce", ["get", "notability"], 1]]],
+      nameColor: ["case", selected, light ? "#9f1239" : "#f5c451", light ? "#14212d" : "#eef4f8"],
+    };
+  }
+
+  let shownSelection = null;
+
+  function showSelectionOnPins() {
+    if (!mlMap || !state.styleReady || !mlMap.getLayer("atlas-gpu-labels")) return;
+    const now = { id: state.selectedId, source: mlMap.getSource("atlas-gpu") };
+    if (shownSelection?.id === now.id && shownSelection.source === now.source) return;
+    shownSelection = now;
+    const look = selectionLook();
+    Object.entries(look.points).forEach(([name, value]) => mlMap.setPaintProperty("atlas-gpu-points", name, value));
+    mlMap.setLayoutProperty("atlas-gpu-labels", "symbol-sort-key", look.nameOrder);
+    mlMap.setPaintProperty("atlas-gpu-labels", "text-color", look.nameColor);
+    hiddenNames = null; // the filter also lets the selected name through
+    hidePinsUnderPhotos();
+  }
+
+  let sentPins = null;
+
+  // Sending thousands of places to the map takes a while, so skip it when nothing about them changed
+  function samePinsAsSent(visible) {
+    const now = {
+      visible,
+      source: mlMap.getSource("atlas-gpu"),
+      key: [state.atlas, state.rankMode, state.theme, Boolean(roundMap)].join("|"),
+    };
+    const old = sentPins;
+    sentPins = now;
+    return Boolean(
+      old && old.source === now.source && old.key === now.key && old.visible.length === visible.length &&
+        old.visible.every((item, i) => item.id === visible[i].id && item._unitRank === visible[i]._unitRank)
+    );
+  }
+
   function renderMapMarkers(visible) {
     if (!mlMap) return;
     if (quizRunning()) visible = [];
@@ -2262,21 +2463,29 @@
       mlMarkers.clear();
       mlMarkerMeta.clear();
       if (state.styleReady && mlMap.getSource("atlas-gpu")) {
-        mlMap.getSource("atlas-gpu").setData({
-          type: "FeatureCollection",
-          features: visible.map((item) => ({
-            type: "Feature",
-            geometry: { type: "Point", coordinates: onMap(item) },
-            properties: {
-              id: item.id,
+        if (!samePinsAsSent(visible)) {
+          const zooms = nameZooms(visible);
+          const collect = (properties) => ({
+            type: "FeatureCollection",
+            features: visible.map((item) => ({
+              type: "Feature",
+              geometry: { type: "Point", coordinates: onMap(item) },
+              properties: {
+                id: item.id,
+                notability: item.notability || 1,
+                ...properties(item),
+              },
+            })),
+          });
+          mlMap.getSource("atlas-gpu").setData(collect((item) => ({ color: markerColor(item), extra: item.isExtra ? 1 : 0 })));
+          mlMap.getSource("atlas-gpu-names").setData(
+            collect((item) => ({
               name: state.rankMode === "top3-unit" ? `#${item._unitRank} ${item.name}` : item.name,
-              color: markerColor(item),
-              notability: item.notability || 1,
-              selected: item.id === state.selectedId ? 1 : 0,
-              extra: item.isExtra ? 1 : 0,
-            },
-          })),
-        });
+              from: zooms.get(item.id),
+            }))
+          );
+        }
+        showSelectionOnPins();
         if (mlMap.getLayer("atlas-gpu-labels")) {
           mlMap.setLayoutProperty("atlas-gpu-labels", "visibility", state.showLabels ? "visible" : "none");
         }
@@ -2284,8 +2493,8 @@
       return;
     }
 
-    if (state.styleReady && mlMap.getSource("atlas-gpu")) {
-      mlMap.getSource("atlas-gpu").setData({ type: "FeatureCollection", features: [] });
+    if (state.styleReady && mlMap.getSource("atlas-gpu") && !samePinsAsSent([])) {
+      ["atlas-gpu", "atlas-gpu-names"].forEach((id) => mlMap.getSource(id).setData(NO_FEATURES));
     }
 
     mlMarkers.forEach((m) => m.remove());
@@ -2328,7 +2537,7 @@
         selectLandmark(item.id, false);
       });
 
-      const marker = new maplibregl.Marker({ element: el, anchor: "bottom", offset: [0, 3], occludedOpacity: 1 })
+      const marker = checkMountainsLater(new maplibregl.Marker({ element: el, anchor: "bottom", offset: [0, 3], occludedOpacity: 1 }))
         .setLngLat([pos.lng, pos.lat])
         .addTo(mlMap);
       mlMarkers.set(item.id, marker);
@@ -2338,6 +2547,7 @@
     });
 
     hidePinsUnderPhotos();
+    hidePinsBehindGlobe();
     scheduleLabelLayout();
   }
 
@@ -2407,10 +2617,19 @@
   }
 
   // A photo pin replaces the normal pin and name label of the same place
+  let photosComing = []; // places whose photo is on its way
+  let hiddenNames = null;
+
   function hidePinsUnderPhotos() {
     mlMarkers.forEach((marker, id) => marker.getElement().classList.toggle("has-photo", photoPins.has(id)));
     if (mlMap && state.styleReady && mlMap.getLayer("atlas-gpu-labels")) {
-      mlMap.setFilter("atlas-gpu-labels", ["!", ["in", ["get", "id"], ["literal", [...photoPins.keys()]]]]);
+      // Each change makes the map lay out all its names again, so do it once for all photos, not as each one comes in
+      const ids = [...new Set([...photoPins.keys(), ...photosComing])].sort();
+      const now = { key: ids.join("|"), source: mlMap.getSource("atlas-gpu-names") };
+      if (hiddenNames?.key !== now.key || hiddenNames.source !== now.source) {
+        mlMap.setFilter("atlas-gpu-labels", nameFilter(ids));
+        hiddenNames = now;
+      }
     }
     scheduleLabelLayout();
   }
@@ -2430,6 +2649,7 @@
     const chosen = [];
     const isSelected = (item) => item.id === state.selectedId;
     const candidates = tourActive ? visible.filter(isSelected) : visible;
+    nextPhotos = [];
 
     for (const item of candidates.sort((a, b) => isSelected(b) - isSelected(a) || a._viewRank - b._viewRank)) {
       if (chosen.length >= PHOTO_PIN.max) break;
@@ -2438,7 +2658,7 @@
       if (noPhoto && !isSelected(item)) continue;
       const { lat, lng } = coords.get(item.id);
       const at = nearestCopy([lng, lat], centerLng);
-      if (!bounds.contains(at)) continue;
+      if (showsGlobe() ? isBehindGlobe(at) : !bounds.contains(at)) continue;
       const { x, y } = mlMap.project(at);
       if (x < 0 || y < 0 || x > mapRect.width || y > mapRect.height) continue;
       // Cheap test first: most places fail on the pointer tip alone, before any measuring
@@ -2451,7 +2671,10 @@
           b.x1 < 0 || b.y1 < 0 || b.x2 > mapRect.width || b.y2 > mapRect.height ||
           taken.some((t) => boxesOverlap({ x1: b.x1 - g, x2: b.x2 + g, y1: b.y1 - g, y2: b.y2 + g }, t))
       );
-      if (blocked) continue;
+      if (blocked) {
+        if (nextPhotos.length < PHOTOS_AHEAD) nextPhotos.push(item);
+        continue;
+      }
       taken.push(...boxes); // also without a photo, the selected place and its name stay uncovered
       if (noPhoto) continue;
       chosen.push({ item, at });
@@ -2488,7 +2711,9 @@
       e.stopPropagation();
       selectLandmark(item.id, false);
     });
-    const marker = new maplibregl.Marker({ element: el, anchor: "bottom", occludedOpacity: 1 }).setLngLat(at).addTo(mlMap);
+    const marker = checkMountainsLater(new maplibregl.Marker({ element: el, anchor: "bottom", occludedOpacity: 1 }))
+      .setLngLat(at)
+      .addTo(mlMap);
     photoPins.set(item.id, { marker, el, name: item.name });
   }
 
@@ -2496,6 +2721,7 @@
     clearTimeout(photoTimer);
     const run = ++photoRun;
     if (!state.showPhotos || MOBILE_QUERY.matches || quizRunning()) {
+      photosComing = [];
       [...photoPins.keys()].forEach(removePhotoPin);
       hidePinsUnderPhotos();
       return;
@@ -2516,8 +2742,12 @@
         if (known) showPhotoPin(c, known.img);
         else queue.push(c);
       });
+      photosComing = queue.map((c) => c.item.id);
       hidePinsUnderPhotos();
-      if (!queue.length) return;
+      if (!queue.length) {
+        loadPhotosAhead(run);
+        return;
+      }
 
       let someMissing = false;
       let refused = false;
@@ -2535,11 +2765,31 @@
       };
       await Promise.all(Array.from({ length: PHOTO_FETCHES_AT_ONCE }, worker));
       if (run !== photoRun) return;
+      photosComing = [];
       if (refused) {
+        hidePinsUnderPhotos();
         schedulePhotoPins(30000);
         return;
       }
-      if (!someMissing) return;
+      if (!someMissing) {
+        loadPhotosAhead(run);
+        return;
+      }
+    }
+    hidePinsUnderPhotos();
+  }
+
+  // The next best places in view had no room. They come up on zooming in, so have a few of their photos ready
+  const PHOTOS_AHEAD = 10;
+  let nextPhotos = [];
+
+  async function loadPhotosAhead(run) {
+    if (navigator.connection?.saveData) return;
+    for (const item of nextPhotos) {
+      if (wikiImageCache.has(item.id)) continue;
+      const res = await resolveWikipediaInfo(item);
+      if (run !== photoRun || res.retry) return;
+      if (res.img) new Image().src = res.img;
     }
   }
 
@@ -2967,7 +3217,7 @@
       el.classList.toggle("selected", el.dataset.id === state.selectedId);
     });
     if (state.usingGpuPoints) {
-      renderMapMarkers(getMapLandmarks());
+      showSelectionOnPins();
     } else {
       mlMarkers.forEach((marker, id) => {
         const el = marker.getElement();
@@ -3040,6 +3290,9 @@
 
   /* ---------------- ATLAS & REGION LOADING ---------------- */
 
+  const bordersOnTheWay = new Map();
+  const bordersUrl = (atlas) => `/api/atlas/${encodeURIComponent(atlas)}/borders?v=4`;
+
   async function ensureAtlasBordersLoaded(atlas) {
     if (atlas === "vegas") {
       state.bordersByAtlas.set("vegas", { type: "FeatureCollection", features: [] });
@@ -3047,14 +3300,23 @@
       return;
     }
     if (state.bordersByAtlas.has(atlas)) return;
-    try {
-      const geo = await fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/borders?v=4`);
-      state.bordersByAtlas.set(atlas, geo);
-      state.regionLabelsByAtlas.set(atlas, computeRegionLabelGeoJson(geo));
-    } catch (e) {
-      console.warn("Borders load error:", e);
+    if (!bordersOnTheWay.has(atlas)) {
+      const load = async () => {
+        try {
+          const geo = await fetchJson(bordersUrl(atlas));
+          state.bordersByAtlas.set(atlas, geo);
+          state.regionLabelsByAtlas.set(atlas, computeRegionLabelGeoJson(geo));
+        } catch (e) {
+          console.warn("Borders load error:", e);
+        }
+        bordersOnTheWay.delete(atlas);
+      };
+      bordersOnTheWay.set(atlas, load());
     }
+    await bordersOnTheWay.get(atlas);
   }
+
+  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=13`;
 
   function populateRegionSelect(meta) {
     if (state.atlas === "vegas") {
@@ -3098,11 +3360,18 @@
     cancelHoverPreview();
 
     let meta;
+    let firstRegion = null;
     try {
-      [meta] = await Promise.all([
-        fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=13`),
-        ensureAtlasBordersLoaded(atlas),
-      ]);
+      const borders = ensureAtlasBordersLoaded(atlas);
+      if (isInitialLoad) {
+        // Ask for the places straight away, and do not wait for the borders: they are drawn when they come in
+        const slug = (state.savedAtlas === atlas && state.savedRegionSlug) || startRegionSlug || (atlas === "vegas" ? "strip" : `all-${atlas}`);
+        firstRegion = { slug, data: fetchJson(regionUrl(atlas, slug)).catch(() => null) };
+        borders.then(() => {
+          if (state.atlas === atlas && state.region) updateBordersAndOverlays();
+        });
+      }
+      [meta] = await Promise.all([fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=13`), isInitialLoad ? null : borders]);
     } catch (e) {
       if (seq !== navSeq) return;
       if (state.region && state.atlas !== "vegas") regionSelect.value = state.region.slug;
@@ -3160,7 +3429,8 @@
         ? state.savedRegionSlug
         : meta.allSlug;
 
-    await loadRegion(targetSlug, { ...opts, isInitialLoad });
+    const fetched = firstRegion?.slug === targetSlug ? firstRegion.data : null;
+    await loadRegion(targetSlug, { ...opts, isInitialLoad, fetched });
   }
 
   async function loadRegion(slug, opts = {}) {
@@ -3169,7 +3439,8 @@
     const isInitialLoad = Boolean(opts.isInitialLoad);
     let data;
     try {
-      data = await fetchJson(`/api/atlas/${encodeURIComponent(state.atlas)}/region/${encodeURIComponent(slug)}?v=13`);
+      data = (await opts.fetched) || (await fetchJson(regionUrl(state.atlas, slug)));
+      if (slug === ROUND_SLUG) await ensureAtlasBordersLoaded(state.atlas); // the round map is drawn from them
     } catch (e) {
       if (seq !== navSeq) return;
       if (state.region && state.atlas !== "vegas") regionSelect.value = state.region.slug;
@@ -3278,6 +3549,8 @@
   function reloadMapStyle() {
     if (!mlMap) return;
     state.styleReady = false;
+    // MapLibre 5 fails to draw the old terrain while the new style loads. style.load turns it on again
+    if (mlMap.getTerrain()) mlMap.setTerrain(null);
     // diff: false, because a patched style never fires style.load and would lose our overlays
     mlMap.setStyle(getStyleConfig(state.mapStyle), { diff: false });
   }
@@ -3410,12 +3683,16 @@
   });
 
   toggle3dBtn.addEventListener("click", () => {
+    const wholeRegion = mlMap && state.region && !movedCamera();
     state.is3D = !isTilted();
     if (!state.is3D && state.orbiting) setOrbiting(false);
     update3DButton();
     savePrefs();
-    if (mlMap) {
-      mlMap.easeTo({ pitch: state.is3D ? 50 : 0, bearing: state.is3D ? mlMap.getBearing() : 0, duration: 550 });
+    if (wholeRegion && state.region.slug === "all-world") {
+      ownCamera = { ...regionCamera(state.region), pitch: 0 };
+      mlMap.easeTo({ ...ownCamera, bearing: 0, duration: 550 });
+    } else if (mlMap) {
+      mlMap.easeTo({ pitch: state.is3D && !spinsGlobe() ? 50 : 0, bearing: state.is3D ? mlMap.getBearing() : 0, duration: 550 });
     }
   });
 
@@ -3424,11 +3701,11 @@
     if (state.orbiting) setOrbiting(false);
     if (!mlMap || !state.region) return;
     if (hasRoundMap()) return showRoundMap();
-    const cam = fitCamera(state.region.camera);
+    const cam = regionCamera(state.region);
     mlMap.flyTo({
       center: cam.center,
       zoom: cam.zoom,
-      pitch: state.is3D ? mlMap.getPitch() : 0,
+      pitch: state.is3D ? (state.region.slug === "all-world" ? 0 : mlMap.getPitch()) : 0,
       bearing: state.is3D ? mlMap.getBearing() : 0,
       duration: 900,
     });
@@ -3450,14 +3727,14 @@
     if (!mlMap) return;
     const next = Math.min(75, mlMap.getPitch() + 14);
     mlMap.easeTo({ pitch: next, duration: 320 });
-    state.is3D = next > 15;
+    if (!spinsGlobe()) state.is3D = next > 15;
     update3DButton();
   });
   tiltDownBtn.addEventListener("click", () => {
     if (!mlMap) return;
     const next = Math.max(0, mlMap.getPitch() - 14);
     mlMap.easeTo({ pitch: next, duration: 320 });
-    state.is3D = next > 15;
+    if (!spinsGlobe()) state.is3D = next > 15;
     update3DButton();
   });
 
@@ -3628,7 +3905,7 @@
     renderTourBar();
     schedulePhotoPins(); // the other photos come back
     mlMap.stop();
-    if (state.is3D && mlMap.getPitch() <= 15) mlMap.easeTo({ pitch: 50, duration: 600 });
+    if (state.is3D && mlMap.getPitch() <= 15 && !spinsGlobe()) mlMap.easeTo({ pitch: 50, duration: 600 });
   }
 
   function pauseTour() {
@@ -3952,7 +4229,7 @@
     renderQuiz();
     let capitals = null;
     try {
-      [capitals] = await Promise.all([kind === "capitals" ? loadCapitals() : null, goTo(atlas, slug)]);
+      [capitals] = await Promise.all([kind === "capitals" ? loadCapitals() : null, goTo(atlas, slug), ensureAtlasBordersLoaded(atlas)]);
     } catch (e) {
       if (quiz === run) stopQuiz();
       showLoadError(e, () => startQuiz(set));
@@ -4137,7 +4414,10 @@
     savePrefs();
     if (!mlMap) return;
     mlMap.resize();
-    if (was3D) mlMap.easeTo({ pitch: 50, duration: 600 });
+    if (spinsGlobe() && state.region) {
+      ownCamera = regionCamera(state.region);
+      mlMap.easeTo({ ...ownCamera, bearing: 0, duration: 600 });
+    } else if (was3D) mlMap.easeTo({ pitch: 50, duration: 600 });
     if (state.region) renderAll();
   }
 

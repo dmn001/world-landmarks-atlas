@@ -31,6 +31,7 @@
   --photo-a: #121e2a;
   --photo-b: #1a2c3d;
   --map-bg: #0d161e;
+  --space-bg: radial-gradient(circle at 50% 45%, #16283a, #04070b 70%);
   --text-body: #dbe6ef;
   --spotlight: #f3cf86;
   --link-blue: #7dd3fc;
@@ -67,6 +68,7 @@
   --photo-a: #dbe4ec;
   --photo-b: #c9d6e1;
   --map-bg: #dfe8ee;
+  --space-bg: radial-gradient(circle at 50% 45%, #ffffff, #c9d6e0 75%);
   --text-body: #2b3d4d;
   --spotlight: #8a5a00;
   --link-blue: #0369a1;
@@ -709,6 +711,10 @@ html, body {
 .map-trail button:hover { color: var(--text-main); background: rgba(var(--tint), 0.09); }
 .map-trail [aria-current] { color: var(--accent); }
 .map-trail .map-trail-more { margin-left: 3px; background: var(--accent-soft); color: var(--accent); }
+
+/* The globe hangs in space, and pins on its far side are out of sight */
+.globe-map .map-canvas { background: var(--space-bg); }
+.behind-globe { visibility: hidden; pointer-events: none; }
 
 /* Round map of Antarctica: a drawn map, so without the photo map, relief and country names */
 .round-map :is(.map-style-switcher, #terrainBtn, #regionNamesBtn) { display: none; }

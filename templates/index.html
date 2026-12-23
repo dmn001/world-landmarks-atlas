@@ -22,18 +22,19 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
     rel="stylesheet"
   />
 
   <link
-    href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css"
+    href="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.css"
     rel="stylesheet"
   />
-  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=29" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=30" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -310,6 +311,6 @@
 
   <script src="{{ url_for('static', filename='links.js') }}?v=3"></script>
   <script src="{{ url_for('static', filename='polar.js') }}?v=1"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=42"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=44"></script>
 </body>
 </html>
