@@ -4,6 +4,7 @@ import os
 import re
 from collections import Counter
 from pathlib import Path
+from urllib.parse import unquote
 from flask import Flask, jsonify, render_template, send_file
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -214,6 +215,21 @@ def load_extra_tiles(atlas):
     return _CACHE[key]
 
 
+def load_photos():
+    """Photo address by article title, collected by scripts/build_photos.py"""
+    if "photos" not in _CACHE:
+        path = DATA_DIR / "photos.json"
+        _CACHE["photos"] = json.loads(path.read_text(encoding="utf-8"))["photos"] if path.exists() else {}
+    return _CACHE["photos"]
+
+
+def photo_of(url):
+    """Stored photo address of an article, "" if it has no photo, or None if that is not known"""
+    if not url or "/wiki/" not in url or "Special:Search" in url:
+        return None
+    return load_photos().get(unquote(url.split("/wiki/")[1]).replace("_", " "))
+
+
 def count_extras_by_region(atlas):
     fields, tiles = load_extra_tiles(atlas)
     return Counter(dict(zip(fields, row))["regionSlug"] for rows in tiles.values() for row in rows)
@@ -397,7 +413,18 @@ def api_atlas_extras(atlas, key):
     fields, tiles = load_extra_tiles(atlas)
     if key not in tiles:
         return jsonify({"error": "Area not found"}), 404
-    return jsonify({"fields": fields, "places": tiles[key]})
+    link = fields.index("wikipediaUrl")
+    return jsonify({"fields": fields, "places": tiles[key], "photos": [photo_of(row[link]) for row in tiles[key]]})
+
+
+@app.route("/api/atlas/<atlas>/photos/<slug>")
+def api_atlas_photos(atlas, slug):
+    """Photo addresses of the places in a region, apart from the places so that these load first"""
+    response = api_atlas_region(atlas, slug)
+    if isinstance(response, tuple):
+        return response
+    photos = {lm["id"]: photo_of(lm.get("wikipediaUrl")) for lm in response.get_json()["landmarks"]}
+    return jsonify({place: photo for place, photo in photos.items() if photo is not None})
 
 
 @app.route("/api/atlas/<atlas>/region/<slug>")

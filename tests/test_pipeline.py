@@ -25,6 +25,7 @@ from pipeline.join_pageviews import join_pageviews
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
+from build_photos import expand, photos_by_title, shorten, title_of  # noqa: E402
 from country_regions import COUNTRIES  # noqa: E402
 
 
@@ -533,6 +534,40 @@ class NamingTest(unittest.TestCase):
         self.assertEqual(tidy_condition("Park in Ohio, USA, USA, USA"), "Park in Ohio, USA")
         self.assertEqual(tidy_condition("Street in Luxembourg, Luxembourg"), "Street in Luxembourg, Luxembourg")
         self.assertEqual(summary("Fort", "Fort in the U.S."), "Fort — Fort in the U.S.")
+
+    def test_photo_addresses(self) -> None:
+        # The same examples are in test/photos.test.ts
+        server, end = "https://thumb.wikimedia.org/wikipedia", "?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        for short, url in (
+            ("fb/Monumento_1950.jpg", f"{server}/commons/thumb/f/fb/Monumento_1950.jpg/330px-Monumento_1950.jpg{end}"),
+            ("en/0a/Logo.svg", f"{server}/en/thumb/0/0a/Logo.svg/330px-Logo.svg.png{end}"),
+            ("https://example.org/a.jpg", "https://example.org/a.jpg"),
+        ):
+            self.assertEqual(shorten(url), short)
+            self.assertEqual(expand(short), url)
+        small = f"{server}/commons/6/65/Small.jpg{end}"
+        self.assertEqual(shorten(small), small, "a small picture has no thumbnail address")
+        self.assertEqual(shorten(None), "")
+
+    def test_photos_follow_redirects(self) -> None:
+        answer = {
+            "normalized": [{"from": "ur", "to": "Ur"}],
+            "redirects": [{"from": "Old name", "to": "New name"}],
+            "pages": [{"title": "Ur"}, {"title": "New name", "thumbnail": {"source": "https://example.org/b.jpg"}}],
+        }
+        self.assertEqual(photos_by_title(["ur", "Old name", "Unanswered"], answer), {"ur": "", "Old name": "https://example.org/b.jpg"})
+        self.assertEqual(title_of("https://en.wikipedia.org/wiki/Caf%C3%A9_X"), "Café X")
+        self.assertIsNone(title_of("https://en.wikipedia.org/wiki/Special:Search?search=x"))
+
+    def test_photos_are_served_with_the_places(self) -> None:
+        client = app.test_client()
+        ids = {lm["id"] for lm in client.get("/api/atlas/world/region/italy").get_json()["landmarks"]}
+        photos = client.get("/api/atlas/world/photos/italy").get_json()
+        self.assertTrue(photos)
+        self.assertLessEqual(set(photos), ids)
+        self.assertEqual(client.get("/api/atlas/world/photos/atlantis").status_code, 404)
+        tile = client.get("/api/atlas/world/extras/38_26").get_json()
+        self.assertEqual(len(tile["photos"]), len(tile["places"]))
 
 
 if __name__ == "__main__":

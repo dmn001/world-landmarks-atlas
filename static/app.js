@@ -142,7 +142,8 @@
   let lastPointerType = "mouse";
   let hoverTimer = null;
   let pendingHoverId = null;
-  const wikiImageCache = new Map();
+  const wikiImageCache = new Map(); // place id -> what Wikipedia answered
+  const storedPhotos = new Map(); // place id -> photo address that came with the places, or null if it has none
   const wikiInFlight = new Map();
   let listObserver = null;
 
@@ -619,13 +620,13 @@
     const cacheKey = `${atlas}/${key}`;
     if (!extraTiles.has(cacheKey)) {
       const regions = new Map(meta.grouped.flatMap((g) => g.items.map((r) => [r.slug, { name: r.name, group: g.group }])));
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=13`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=14`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
         })
-        .then(({ fields, places }) =>
-          places.map((row) => {
+        .then(({ fields, places, photos = [] }) =>
+          places.map((row, at) => {
             const item = Object.fromEntries(fields.map((f, i) => [f, row[i]]));
             const region = regions.get(item.regionSlug) || { name: "", group: "" };
             item.isExtra = true;
@@ -634,6 +635,7 @@
             item.location = [region.name, region.group].filter(Boolean).join(", ");
             item.summary = `${item.name} — ${item.condition}${item.condition.endsWith(".") ? "" : "."}`;
             loadedExtras.set(`${atlas}/${item.id}`, item);
+            storePhoto(item.id, photos[at]);
             return item;
           })
         )
@@ -722,6 +724,7 @@
   function loadWholeAtlas() {
     const { atlas, meta } = state;
     if (atlas === "vegas" || !meta || meta.atlas !== atlas) return Promise.resolve(null);
+    loadStoredPhotos(atlas, meta.allSlug);
     if (!wholeAtlases.has(atlas)) {
       const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=13`)
         .then((r) => {
@@ -2653,7 +2656,7 @@
 
     for (const item of candidates.sort((a, b) => isSelected(b) - isSelected(a) || a._viewRank - b._viewRank)) {
       if (chosen.length >= PHOTO_PIN.max) break;
-      const known = wikiImageCache.get(item.id);
+      const known = knownPhoto(item);
       const noPhoto = known && !known.img;
       if (noPhoto && !isSelected(item)) continue;
       const { lat, lng } = coords.get(item.id);
@@ -2704,6 +2707,7 @@
       if (!photoPins.has(item.id)) return;
       removePhotoPin(item.id);
       hidePinsUnderPhotos();
+      if (dropStoredPhoto(item, src)) resolveWikipediaInfo(item).then(() => schedulePhotoPins());
     });
     el.addEventListener("mouseenter", () => previewLandmark(item.id));
     el.addEventListener("mouseleave", cancelHoverPreview);
@@ -2728,6 +2732,8 @@
     }
     if (!mlMap || !state.styleReady || state.playing) return;
     if (mlMap.isMoving()) return; // moveend schedules the next run
+    await photoFile;
+    if (run !== photoRun || mlMap.isMoving()) return;
 
     // Places without a photo give up their spot, so choose again until the set is settled
     for (let round = 0; round < 4; round++) {
@@ -2738,7 +2744,7 @@
       });
       const queue = [];
       chosen.forEach((c) => {
-        const known = wikiImageCache.get(c.item.id);
+        const known = knownPhoto(c.item);
         if (known) showPhotoPin(c, known.img);
         else queue.push(c);
       });
@@ -2786,16 +2792,16 @@
   async function loadPhotosAhead(run) {
     if (navigator.connection?.saveData) return;
     for (const item of nextPhotos) {
-      if (wikiImageCache.has(item.id)) continue;
-      const res = await resolveWikipediaInfo(item);
+      const res = knownPhoto(item) || (await resolveWikipediaInfo(item));
       if (run !== photoRun || res.retry) return;
       if (res.img) new Image().src = res.img;
     }
   }
 
+  const seenThumbs = new Map(); // place id -> photo that has loaded, so that it shows at once when the list is drawn again
+
   function thumbImageHtml(item, badge, extraClass = "") {
-    const cached = wikiImageCache.get(item.id);
-    const src = cached && cached.img;
+    const src = seenThumbs.get(item.id);
     return `
       <div class="thumb-img-wrap ${extraClass} ${src ? "loaded" : ""}">
         <img class="thumb-img" alt="" loading="lazy" ${src ? `src="${escapeHtml(src)}"` : ""} />
@@ -2808,12 +2814,18 @@
     const wrap = cardEl.querySelector(".thumb-img-wrap");
     const img = cardEl.querySelector(".thumb-img");
     if (!wrap || !img || wrap.classList.contains("loaded")) return;
-    resolveWikipediaInfo(item).then((res) => {
-      if (res && res.img && cardEl.isConnected) {
-        img.onload = () => wrap.classList.add("loaded");
-        img.src = res.img;
-      }
-    });
+    const show = ({ img: src }) => {
+      if (!src || !cardEl.isConnected) return;
+      img.onload = () => {
+        wrap.classList.add("loaded");
+        seenThumbs.set(item.id, src);
+      };
+      img.onerror = () => {
+        if (dropStoredPhoto(item, src)) resolveWikipediaInfo(item).then(show);
+      };
+      img.src = src;
+    };
+    photoFile.then(() => knownPhoto(item) || resolveWikipediaInfo(item)).then(show);
   }
 
   // Fetch photos only for cards that scroll into view. Returns the new observer.
@@ -2904,7 +2916,7 @@
         }
       });
     });
-    listObserver = observeThumbs(listObserver, landmarkListEl, ".landmark-item", slice, "240px 0px");
+    listObserver = observeThumbs(listObserver, landmarkListEl, ".landmark-item", slice, "800px 0px");
 
     const loadMoreBtn = document.getElementById("loadMoreBtn");
     if (loadMoreBtn) {
@@ -2997,6 +3009,42 @@
         ? `${era.name} · ${era.summary}`
         : `${regionTagline()} · Drag slider or enable Time Machine`;
     }
+  }
+
+  /* The addresses of the photos come with the places, in files of their own so that the places show first. Wikipedia
+     is only asked when an address is missing or no longer works, and for the text in the card of a place. */
+  const PHOTO_FILE_WAIT_MS = 4000;
+  const photoFiles = new Map(); // "atlas/region" -> Promise
+  let photoFile = Promise.resolve(); // the one for the places on show
+
+  function storePhoto(id, short) {
+    if (typeof short === "string") storedPhotos.set(id, PhotoAddress.expand(short));
+  }
+
+  function loadStoredPhotos(atlas, slug) {
+    const key = `${atlas}/${slug}`;
+    if (!photoFiles.has(key)) {
+      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=1`, { priority: "low" })
+        .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`HTTP ${res.status}`))))
+        .then((photos) => Object.entries(photos).forEach(([id, short]) => storePhoto(id, short)))
+        .catch((e) => {
+          photoFiles.delete(key); // try again next time
+          console.warn("Photo addresses load error:", e);
+        });
+      photoFiles.set(key, file);
+    }
+    photoFile = Promise.race([photoFiles.get(key), new Promise((resolve) => setTimeout(resolve, PHOTO_FILE_WAIT_MS))]);
+  }
+
+  // The latest answer of Wikipedia, else what is stored, else undefined
+  function knownPhoto(item) {
+    return wikiImageCache.get(item.id) || (storedPhotos.has(item.id) ? { img: storedPhotos.get(item.id) } : undefined);
+  }
+
+  // A stored address that does not work: true the first time, and then Wikipedia is asked for the present one
+  function dropStoredPhoto(item, src) {
+    if (storedPhotos.get(item.id) !== src || wikiImageCache.get(item.id)?.img === src) return false;
+    return storedPhotos.delete(item.id);
   }
 
   function resolveWikipediaInfo(item) {
@@ -3157,6 +3205,12 @@
     detailCard.classList.remove("hidden");
 
     const reqId = item.id;
+    const stored = knownPhoto(item)?.img;
+    if (stored) {
+      const img = document.getElementById("detailPhoto");
+      img.onload = () => document.getElementById("detailPhotoWrap")?.classList.add("loaded");
+      img.src = stored;
+    }
     resolveWikipediaInfo(item).then((res) => {
       if (state.selectedId !== reqId) return;
       const wrap = document.getElementById("detailPhotoWrap");
@@ -3171,8 +3225,8 @@
       if (res.img) {
         img.onload = () => wrap.classList.add("loaded");
         img.onerror = () => wrap.classList.add("hidden");
-        img.src = res.img;
-      } else {
+        if (img.src !== res.img || (img.complete && !img.naturalWidth)) img.src = res.img;
+      } else if (!(res.retry && stored)) {
         wrap.classList.add("hidden");
       }
     });
@@ -3367,6 +3421,7 @@
         // Ask for the places straight away, and do not wait for the borders: they are drawn when they come in
         const slug = (state.savedAtlas === atlas && state.savedRegionSlug) || startRegionSlug || (atlas === "vegas" ? "strip" : `all-${atlas}`);
         firstRegion = { slug, data: fetchJson(regionUrl(atlas, slug)).catch(() => null) };
+        loadStoredPhotos(atlas, slug);
         borders.then(() => {
           if (state.atlas === atlas && state.region) updateBordersAndOverlays();
         });
@@ -3437,6 +3492,7 @@
     stopTour();
     const seq = ++navSeq;
     const isInitialLoad = Boolean(opts.isInitialLoad);
+    loadStoredPhotos(state.atlas, slug);
     let data;
     try {
       data = (await opts.fetched) || (await fetchJson(regionUrl(state.atlas, slug)));
