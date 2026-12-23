@@ -34,7 +34,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=30" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=31" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -147,6 +147,9 @@
           <button class="style-btn" data-style="road">Topo</button>
           <button class="style-btn" data-style="satellite">Satellite</button>
         </div>
+
+        <!-- The same setting as in the sidebar, for when that is hidden -->
+        <button id="viewOnlyBtn" class="action-btn view-only-btn" type="button" aria-pressed="false" title="Show and rank only the places on screen, in any country. Updates when you move the map. Shortcut: V">Current view only</button>
 
         <button id="mapOptionsBtn" class="action-btn map-options-btn" type="button" aria-controls="mapActions" aria-expanded="false">Options</button>
 
@@ -312,6 +315,6 @@
   <script src="{{ url_for('static', filename='links.js') }}?v=3"></script>
   <script src="{{ url_for('static', filename='polar.js') }}?v=1"></script>
   <script src="{{ url_for('static', filename='photos.js') }}?v=1"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=45"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=46"></script>
 </body>
 </html>

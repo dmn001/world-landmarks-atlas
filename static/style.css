@@ -635,6 +635,8 @@ html, body {
 
 .sidebar-toggle { display: inline-flex; align-items: center; gap: 6px; pointer-events: auto; min-width: 0; }
 .sidebar-toggle-label { overflow: hidden; text-overflow: ellipsis; max-width: 150px; }
+.view-only-btn { display: none; flex-shrink: 0; pointer-events: auto; }
+.app-shell.sidebar-collapsed:not(.quiz-on) .view-only-btn { display: block; }
 .map-options-btn { display: none; pointer-events: auto; }
 .map-actions {
   justify-content: flex-end;
@@ -1647,6 +1649,28 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .map-actions .action-btn { box-shadow: none; padding: 9px 8px; }
 }
 
+/* The same, sooner: with the sidebar hidden, "Current view only" is in the bar too */
+@container stage (max-width: 1480px) {
+  :where(.sidebar-collapsed) .map-options-btn { display: block; margin-left: auto; }
+  :where(.sidebar-collapsed) .map-actions {
+    display: none;
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    width: min(300px, 100%);
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    padding: 8px;
+    background: var(--bg-popup);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    z-index: 600;
+  }
+  :where(.sidebar-collapsed) .map-actions.open { display: grid; }
+  :where(.sidebar-collapsed) .map-actions .action-btn { box-shadow: none; padding: 9px 8px; }
+}
+
 /* Browsers without container queries (Safari 15 and older) always get the Options menu */
 @supports not (container-type: inline-size) {
   .map-options-btn { display: block; margin-left: auto; }
@@ -1769,7 +1793,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .style-btn { min-height: 32px; }
   .map-style-switcher { padding: 3px; gap: 2px; flex-wrap: nowrap; }
   .sidebar-toggle { flex: 0 1 auto; }
-  #photosBtn, .map-legend, .mouse-hint, .maplibregl-ctrl-top-left { display: none; }
+  #photosBtn, .app-shell.sidebar-collapsed .view-only-btn, .map-legend, .mouse-hint, .maplibregl-ctrl-top-left { display: none; }
   .camera-hud { top: 58px; left: calc(8px + env(safe-area-inset-left)); }
   .camera-hud > :not(.north-btn) { display: none; }
   .map-trail { top: 58px; left: calc(58px + env(safe-area-inset-left)); max-width: calc(100% - 126px); }

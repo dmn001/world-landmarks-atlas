@@ -162,6 +162,7 @@
   const top3UnitBtn = document.getElementById("top3UnitBtn");
   const timeMachineToggle = document.getElementById("timeMachineToggle");
   const viewOnlyToggle = document.getElementById("viewOnlyToggle");
+  const viewOnlyBtn = document.getElementById("viewOnlyBtn"); // on the map, while the sidebar is hidden
   const visibleCountEl = document.getElementById("visibleCount");
   const landmarkListEl = document.getElementById("landmarkList");
   const allAtlasBtn = document.getElementById("allAtlasBtn");
@@ -517,6 +518,12 @@
 
   const namesSetting = () => (state.atlas === "world" ? "showRegionNames" : "showPartNames");
 
+  function syncViewOnly() {
+    viewOnlyToggle.checked = state.viewOnly;
+    viewOnlyBtn.classList.toggle("is-active", state.viewOnly);
+    viewOnlyBtn.setAttribute("aria-pressed", String(state.viewOnly));
+  }
+
   function syncToolbarFromState() {
     document.querySelectorAll(".style-btn").forEach((b) => b.classList.toggle("active", b.dataset.style === state.mapStyle));
     bordersBtn.classList.toggle("is-active", state.showBorders);
@@ -526,7 +533,7 @@
     terrainBtn.classList.toggle("is-active", state.terrainOn);
     document.getElementById("map").classList.toggle("hide-labels", !state.showLabels);
     timeMachineToggle.checked = state.timeMachine;
-    viewOnlyToggle.checked = state.viewOnly;
+    syncViewOnly();
     eraSlider.value = state.sliderPos;
     document.querySelectorAll(".rank-pill").forEach((btn) => {
       const active = btn.dataset.rank === state.rankMode;
@@ -3646,7 +3653,7 @@
   async function setViewOnly(on) {
     viewHeld = false;
     state.viewOnly = on;
-    viewOnlyToggle.checked = on;
+    syncViewOnly();
     const region = state.region;
     if (on) {
       const whole = await loadWholeAtlas();
@@ -3665,6 +3672,7 @@
   }
 
   viewOnlyToggle.addEventListener("change", (e) => setViewOnly(e.target.checked));
+  viewOnlyBtn.addEventListener("click", () => setViewOnly(!state.viewOnly));
 
   eraSlider.addEventListener("input", (e) => {
     state.sliderPos = Number(e.target.value);
