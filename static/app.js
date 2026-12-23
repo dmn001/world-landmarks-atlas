@@ -73,7 +73,9 @@
     }
   }
 
-  const saved = loadSavedPrefs();
+  // A link shows what its sender saw; how the app looks (theme, text size, panels) stays the visitor's own
+  const link = AtlasLinks.parse(location.hash);
+  const saved = { ...loadSavedPrefs(), ...link };
   const VALID_ATLASES = ["world", ...Object.keys(SPLIT_COUNTRIES), "vegas"];
   const VALID_RANK_MODES = ["all", "top3-unit", "top10", "top20", "top50", "top100"];
 
@@ -86,7 +88,7 @@
     timelineStops: [],
     // "natural" was a category pill before the Nature button replaced it
     filter: saved.filter && saved.filter !== "natural" ? saved.filter : "all",
-    placeGroup: saved.filter === "natural" ? "nature" : saved.placeGroup || "all",
+    placeGroup: saved.filter === "natural" ? "nature" : ["historic", "attraction", "nature"].includes(saved.placeGroup) ? saved.placeGroup : "all",
     eraFilter: saved.eraFilter || "all",
     dockTab: saved.dockTab === "timeline" ? "timeline" : "thumbnails",
     thumbHeight: typeof saved.thumbHeight === "number" ? Math.max(52, Math.min(240, saved.thumbHeight)) : 84,
@@ -97,7 +99,7 @@
     tourStay: [3, 6, 10, 20].includes(saved.tourStay) ? saved.tourStay : 6, // seconds at each tour stop
     extras: [], // lesser places loaded for the area on screen
     viewIds: null, // ids on screen while viewOnly is on; null means no restriction
-    search: "",
+    search: link?.search || "",
     timeMachine: Boolean(saved.timeMachine),
     sliderPos: typeof saved.sliderPos === "number" ? saved.sliderPos : 1000,
     year: 2026,
@@ -236,7 +238,72 @@
       };
       localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
     } catch (_) {}
+    updateAddress();
   }
+
+  /* ---------------- LINKS: the address says what is on screen (see links.js) ---------------- */
+
+  let addressTimer = null;
+  let ownCamera = null; // the region's own view on this screen
+
+  // Left out of the link while it shows the whole region, so that it fits the visitor's screen too
+  function movedCamera() {
+    const { lng, lat } = mlMap.getCenter().wrap();
+    const now = { center: [lng, lat], zoom: mlMap.getZoom(), pitch: mlMap.getPitch(), bearing: mlMap.getBearing() };
+    const own = ownCamera;
+    const twoPixels = 720 / (512 * 2 ** now.zoom);
+    const same =
+      Math.abs(own.center[0] - lng) < twoPixels &&
+      Math.abs(own.center[1] - lat) < twoPixels &&
+      Math.abs(own.zoom - now.zoom) < 0.02 &&
+      Math.abs(own.pitch - now.pitch) < 1 &&
+      Math.abs(now.bearing) < 1;
+    return same ? null : now;
+  }
+
+  function currentLink() {
+    const { atlas, region, meta, selectedId } = state;
+    const place = selectedId && findPlace(selectedId);
+    return AtlasLinks.build({
+      ...state,
+      quizSet: quizRunning() ? quiz.set : null,
+      regionSlug: atlas === "vegas" || region.slug === meta.allSlug ? null : region.slug,
+      camera: movedCamera(),
+      selectedId: place ? selectedId : null,
+      placeTile: place?.isExtra ? extraTileKey(place.lng, place.lat) : null,
+      year: state.timeMachine ? state.year : null,
+    });
+  }
+
+  // Not at every step: browsers only allow so many changes of the address
+  function updateAddress() {
+    addressTimer ||= setTimeout(() => {
+      addressTimer = null;
+      if (!mlMap || !state.region || state.meta?.atlas !== state.atlas) return;
+      try {
+        history.replaceState(history.state, "", currentLink());
+      } catch (e) {
+        console.warn("Address not updated:", e);
+      }
+    }, 400);
+  }
+
+  // Another link opened in this tab, which on its own would not load anything
+  window.addEventListener("hashchange", () => location.reload());
+
+  const copyLinkBtn = document.getElementById("copyLinkBtn");
+  copyLinkBtn.addEventListener("click", async () => {
+    if (!mlMap || !state.region) return;
+    const url = new URL(currentLink(), location.href).href;
+    try {
+      await navigator.clipboard.writeText(url);
+    } catch (_) {
+      window.prompt("Copy this link:", url); // the browser does not let us copy
+      return;
+    }
+    copyLinkBtn.textContent = "Link copied ✓";
+    setTimeout(() => { copyLinkBtn.textContent = "Copy link"; }, 2000);
+  });
 
   async function fetchJson(url) {
     const res = await fetch(url);
@@ -1401,8 +1468,8 @@
       style: getStyleConfig(state.mapStyle),
       center: camera.center,
       zoom: camera.zoom,
-      pitch: state.is3D ? (typeof camera.pitch === "number" ? camera.pitch : 44) : 0,
-      bearing: state.is3D && typeof camera.bearing === "number" ? camera.bearing : 0,
+      pitch: camera === link?.camera ? camera.pitch : state.is3D ? (typeof camera.pitch === "number" ? camera.pitch : 44) : 0,
+      bearing: (state.is3D || camera === link?.camera) && typeof camera.bearing === "number" ? camera.bearing : 0,
       maxPitch: 75,
       antialias: true,
       dragPan: false, // mouse drags use setupCustomMouseControls; touch turns this on below
@@ -2761,6 +2828,7 @@
   }
 
   function renderAll() {
+    updateAddress();
     const visible = getFilteredLandmarks();
     renderLandmarkList(visible);
     renderThumbStrip(visible);
@@ -2890,7 +2958,8 @@
 
     state.meta = meta;
     state.timelineStops = meta.timelineStops || [];
-    state.year = posToYear(state.sliderPos);
+    if (isInitialLoad && link && link.year !== null) state.sliderPos = Math.round(yearToPos(link.year));
+    state.year = isInitialLoad && link && link.year !== null ? link.year : posToYear(state.sliderPos);
 
     // Update Atlas-specific UI labels
     const icons = { world: "✦", us: "★", uk: "♜", vegas: "♦" };
@@ -2953,8 +3022,9 @@
     if (!isInitialLoad) {
       state.selectedId = null;
       state.eraFilter = "all";
-    } else if (state.savedRegionSlug !== data.slug || !state.landmarks.some((x) => x.id === state.selectedId)) {
-      state.selectedId = null;
+    } else {
+      if ((!link && state.savedRegionSlug !== data.slug) || !state.landmarks.some((x) => x.id === state.selectedId)) state.selectedId = null;
+      if (!state.eras.some((era) => era.id === state.eraFilter)) state.eraFilter = "all";
     }
 
     if (state.atlas !== "vegas") regionSelect.value = data.slug;
@@ -2966,8 +3036,11 @@
     updateTrail();
     updateSidebarToggle();
 
+    ownCamera = { pitch: 44, ...fitCamera(data.camera) };
     const cam =
-      isInitialLoad && state.savedCamera && state.savedAtlas === state.atlas && state.savedRegionSlug === data.slug
+      isInitialLoad && link?.camera
+        ? link.camera
+        : isInitialLoad && state.savedCamera && state.savedAtlas === state.atlas && state.savedRegionSlug === data.slug
         ? state.savedCamera
         : { ...fitCamera(data.camera), bearing: 0 };
     // Picking a region on the map focuses it, unless already zoomed in to street level there
@@ -2984,6 +3057,12 @@
     state.viewIds = state.viewOnly && !mlMap.isMoving() ? findIdsInView() : null;
     savePrefs();
     renderAll();
+
+    // A link to one of the lesser places, which only load for the area on screen
+    if (isInitialLoad && link?.selectedId && link.placeTile && !state.selectedId) {
+      await loadExtraTile(link.placeTile);
+      if (seq === navSeq && !state.selectedId && findPlace(link.selectedId)) selectLandmark(link.selectedId);
+    }
   }
 
   function escapeHtml(str) {
@@ -4241,5 +4320,9 @@
   applyThumbSize(state.thumbHeight);
 
   /* ---------------- BOOTSTRAP ---------------- */
-  switchAtlas(state.atlas, null, true);
+  searchInput.value = state.search;
+  const firstLoad = switchAtlas(state.atlas, null, true);
+  if (link?.quizSet && quizSetOptions().includes(`value="${link.quizSet}"`)) {
+    firstLoad.then(() => state.region && !quiz && startQuiz(link.quizSet));
+  }
 })();

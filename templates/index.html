@@ -180,6 +180,9 @@
           <button id="fitBtn" class="action-btn" title="Recenter current region">
             Center
           </button>
+          <button id="copyLinkBtn" class="action-btn" type="button" title="Copy a link that opens exactly this view">
+            Copy link
+          </button>
           <button id="themeBtn" class="action-btn" type="button" title="Switch between light and dark mode">
             Light mode
           </button>
@@ -305,6 +308,7 @@
     </main>
   </div>
 
-  <script src="{{ url_for('static', filename='app.js') }}?v=38"></script>
+  <script src="{{ url_for('static', filename='links.js') }}?v=1"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=39"></script>
 </body>
 </html>
