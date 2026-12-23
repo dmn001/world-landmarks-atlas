@@ -73,9 +73,10 @@
     }
   }
 
-  // A link shows what its sender saw; how the app looks (theme, text size, panels) stays the visitor's own
+  // A link decides what is on screen for this visit. The visitor's own settings stay as they are: see keepOwnSettings
   const link = AtlasLinks.parse(location.hash);
-  const saved = { ...loadSavedPrefs(), ...link };
+  const ownPrefs = loadSavedPrefs();
+  const saved = { ...ownPrefs, ...link };
   const VALID_ATLASES = ["world", ...Object.keys(SPLIT_COUNTRIES), "vegas"];
   const VALID_RANK_MODES = ["all", "top3-unit", "top10", "top20", "top50", "top100"];
 
@@ -197,6 +198,17 @@
   const bottomDockEl = document.getElementById("bottomDock");
   const timelineTicksEl = document.getElementById("timelineTicks");
 
+  // Settings that came with the link are not saved, until the visitor changes them
+  const linkSettings = new Set(link ? ["mapStyle", "filter", "placeGroup", "eraFilter", "rankMode", "sortMode", "viewOnly", "timeMachine", "sliderPos"] : []);
+  let linkShown = null; // their values once the link has loaded
+
+  function keepOwnSettings(payload) {
+    linkSettings.forEach((key) => {
+      if (linkShown && payload[key] !== linkShown[key]) linkSettings.delete(key);
+      else payload[key] = ownPrefs[key];
+    });
+  }
+
   function savePrefs() {
     try {
       const payload = {
@@ -236,6 +248,7 @@
             }
           : state.savedCamera,
       };
+      keepOwnSettings(payload);
       localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
     } catch (_) {}
     updateAddress();
@@ -256,7 +269,7 @@
       Math.abs(own.center[0] - lng) < twoPixels &&
       Math.abs(own.center[1] - lat) < twoPixels &&
       Math.abs(own.zoom - now.zoom) < 0.02 &&
-      Math.abs(own.pitch - now.pitch) < 1 &&
+      Math.abs((state.is3D ? own.pitch : 0) - now.pitch) < 1 &&
       Math.abs(now.bearing) < 1;
     return same ? null : now;
   }
@@ -1468,8 +1481,8 @@
       style: getStyleConfig(state.mapStyle),
       center: camera.center,
       zoom: camera.zoom,
-      pitch: camera === link?.camera ? camera.pitch : state.is3D ? (typeof camera.pitch === "number" ? camera.pitch : 44) : 0,
-      bearing: (state.is3D || camera === link?.camera) && typeof camera.bearing === "number" ? camera.bearing : 0,
+      pitch: state.is3D ? (typeof camera.pitch === "number" ? camera.pitch : 44) : 0,
+      bearing: state.is3D && typeof camera.bearing === "number" ? camera.bearing : 0,
       maxPitch: 75,
       antialias: true,
       dragPan: false, // mouse drags use setupCustomMouseControls; touch turns this on below
@@ -3055,6 +3068,7 @@
     viewHeld = false;
     // While the camera flies to the new region, list all of it; moveend then narrows it to the view
     state.viewIds = state.viewOnly && !mlMap.isMoving() ? findIdsInView() : null;
+    if (isInitialLoad && link) linkShown = { ...state };
     savePrefs();
     renderAll();
 

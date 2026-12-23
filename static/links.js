@@ -1,6 +1,8 @@
 /* The part of the address after #, which says what is on screen: #spain/andalusia?at=37.4,-5.9,7&map=topo
    People share and bookmark these links, so old ones must keep working: add to the format, but do not
    rename or reuse anything in it. Anything at its default is left out.
+   A link never changes the visitor's settings: without map, sort or view their own apply, and whoever
+   keeps the map in 2D sees it flat.
 
      path   atlas, then the region if it is not the whole atlas; or quiz/spain, quiz/countries/europe
      at     latitude, longitude, zoom, and if not 0 the tilt and rotation. Left out: the region's own view
@@ -55,7 +57,8 @@
     return { center: [lng, lat], zoom: Math.min(22, Math.max(0, zoom)), pitch: Math.min(75, Math.max(0, pitch)), bearing };
   }
 
-  // Everything the address decides, with the defaults for what it leaves out; null if it is not one of our links
+  // Everything the address decides; null if it is not one of our links. Filters it leaves out are off.
+  // The map style, order and "current view only" are only there if the address has them.
   function parse(hash) {
     const [path, query = ""] = hash.replace(/^#/, "").replace(/%3F/i, "?").split(/\?(.*)/s);
     if (!/^[a-z0-9-]+(\/[a-z0-9-]+){0,2}$/.test(path)) return null;
@@ -76,11 +79,8 @@
       regionSlug,
       quizSet,
       camera,
-      is3D: camera ? camera.pitch > 15 : true,
       selectedId: params.get("place") || null,
       placeTile: params.get("tile") || null,
-      mapStyle: Object.keys(MAP_NAMES).find((style) => MAP_NAMES[style] === params.get("map")) || "dark",
-      viewOnly: params.get("view") === "1",
       year,
       timeMachine: year !== null,
       sliderPos: 1000, // set from the year once the atlas is known
@@ -89,6 +89,10 @@
     Object.entries(FILTERS).forEach(([key, [name, normal]]) => {
       view[key] = params.get(name) || normal;
     });
+    if (!params.has("sort")) delete view.sortMode;
+    if (params.get("view") === "1") view.viewOnly = true;
+    const mapStyle = Object.keys(MAP_NAMES).find((style) => MAP_NAMES[style] === params.get("map"));
+    if (mapStyle) view.mapStyle = mapStyle;
     return view;
   }
 
