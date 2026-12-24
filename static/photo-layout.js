@@ -187,7 +187,11 @@
      too few photos fit on the map. */
   const TILE = { width: 112, height: 78 };
   const TILE_GAP = 8;
-  const MOVING = 0.15; // what it takes for a photo to change places in the frame: about 22 degrees off its direction
+  const LONGEST_LINE = 0.45; // as a share of the diagonal of the map: just enough for places in the middle
+  const LONG_LINE = 1; // how much the length of a line counts against its direction
+  const START_AFRESH = 0.5; // the share of photos that must keep a place in the frame
+  const WRONG_WAY = 2; // no photo gets a new spot further off its direction than this: about 80 degrees
+  const HOLD = 1.15; // a photo that has a spot may have a line this much longer
 
   // Free spots around the edge of the area, evenly spread along each side. A card that lies over the right side, from x = card,
   // takes the spots there: a column beside it replaces them, and all other spots stay as they are
@@ -217,33 +221,86 @@
   const middle = (values) => [...values].sort((a, b) => a - b)[Math.floor(values.length / 2)];
   const turn = (a, b) => Math.abs(Math.atan2(Math.sin(a - b), Math.cos(a - b))); // between two directions
 
-  /* places: [{ id, x, y, before }], the best first; before is the box of the last time. Each photo goes to the side on which
-     its place lies, seen from the middle of all places: north at the top, east on the right. Going around the frame, photos
-     are in the same order as their places, so that the lines fan out. Returns a Map of id -> box on the screen. */
+  /* places: [{ id, x, y, before }], the best first; before is the box of the last time. In order of importance:
+     1. a photo stays in its spot, and only its line follows the map;
+     2. no line is very long: a place without a spot within reach gets no photo;
+     3. lines do not cross, and do not run under other photos;
+     4. a photo goes to the side on which its place lies, seen from the middle of all places: north at the top, east on the right.
+     Returns a Map of id -> box on the screen. */
   function frame(places, { area, taken = [], card, max = 24 }) {
-    let shown = places.slice(0, max);
-    const free = frameSlots(area, [...taken, ...shown.map(({ x, y }) => around(x, y, DOT + 3))], card);
-    shown = shown.slice(0, free.length);
+    const near = places.slice(0, Math.round(max * 1.5));
+    // The best places always, then those that have a photo already
+    const comesFirst = (place) => Boolean(place.before) || near.indexOf(place) < max / 3;
+    const shown = [...near.filter(comesFirst), ...near.filter((place) => !comesFirst(place))].slice(0, max);
     if (!shown.length) return new Map();
+    const slots = frameSlots(area, [...taken, ...shown.map(({ x, y }) => around(x, y, DOT + 3))], card);
     const center = { x: middle(shown.map(({ x }) => x)), y: middle(shown.map(({ y }) => y)) };
+    const reach = middle(shown.map(({ x, y }) => Math.hypot(x - center.x, y - center.y))) || 1;
+    const size = Math.hypot(area.x2 - area.x1, area.y2 - area.y1);
     const direction = (x, y) => Math.atan2(y - center.y, x - center.x);
+    const length = (place, box) => {
+      const { x1, y1, x2, y2 } = frameLine(place, box);
+      return Math.hypot(x2 - x1, y2 - y1) / size;
+    };
+    const wrongWay = (place, box) => {
+      const off = turn(direction(place.x, place.y), direction((box.x1 + box.x2) / 2, (box.y1 + box.y2) / 2));
+      // The direction of a place right in the middle says little
+      return (0.1 + Math.min(1, Math.hypot(place.x - center.x, place.y - center.y) / reach)) * off ** 2;
+    };
+    const cost = (place, box) => wrongWay(place, box) + LONG_LINE * length(place, box) ** 2;
+    const clash = (a, boxA, b, boxB) => {
+      const [lineA, lineB] = [frameLine(a, boxA), frameLine(b, boxB)];
+      const covers = (box, { x, y }) => overlap(box, around(x, y, DOT + 3));
+      return linesCross(lineA, lineB) || lineHitsBox(lineA, boxB) || lineHitsBox(lineB, boxA) || covers(boxA, b) || covers(boxB, a);
+    };
+
+    // Takes out the lines that are too long, and then the photo with the most clashes until there are none
+    const weed = (spots, longest) => {
+      spots.forEach((box, place) => length(place, box) > longest && spots.delete(place));
+      for (;;) {
+        const list = [...spots];
+        const clashes = list.map(([a, boxA]) => list.filter(([b, boxB]) => a !== b && clash(a, boxA, b, boxB)).length);
+        const most = Math.max(0, ...clashes);
+        if (!most) return spots;
+        spots.delete(list[clashes.lastIndexOf(most)][0]);
+      }
+    };
+    // Gives the other places the best spot that is still free, if there is one that fits. Lesser places may fill what is left
+    const fill = (spots) => {
+      for (const place of new Set([...shown, ...places])) {
+        if (spots.size >= max) break;
+        if (spots.has(place)) continue;
+        const used = new Set(spots.values());
+        const best = slots
+          .filter((box) => !used.has(box) && length(place, box) <= LONGEST_LINE && wrongWay(place, box) < WRONG_WAY && !overlap(box, around(place.x, place.y, DOT + 3)))
+          .map((box) => ({ box, cost: cost(place, box) }))
+          .sort((a, b) => a.cost - b.cost)
+          .find(({ box }) => ![...spots].some(([other, otherBox]) => clash(place, box, other, otherBox)));
+        if (best) spots.set(place, best.box);
+      }
+      return spots;
+    };
+
+    const fresh = fill(weed(spreadAround(shown.slice(0, slots.length), slots, cost, direction), LONGEST_LINE));
+    const held = new Map();
+    for (const place of shown) {
+      const box = place.before && slots.find((slot) => Math.hypot(slot.x1 - place.before.x1, slot.y1 - place.before.y1) < TILE_GAP);
+      if (box) held.set(place, box);
+    }
+    if (held.size) fill(weed(held, LONGEST_LINE * HOLD));
+    // Starts afresh only when holding on would cost many photos
+    const spots = held.size >= fresh.size * START_AFRESH ? held : fresh;
+    return new Map([...spots].map(([place, box]) => [place.id, box]));
+  }
+
+  // Hands out the spots all at once. Going around the frame, photos are in the same order as their places, so that the lines fan out
+  function spreadAround(shown, free, cost, direction) {
+    if (!shown.length) return new Map();
     const slots = free
       .map((box) => ({ box, angle: direction((box.x1 + box.x2) / 2, (box.y1 + box.y2) / 2) }))
       .sort((a, b) => a.angle - b.angle);
-    const reach = middle(shown.map(({ x, y }) => Math.hypot(x - center.x, y - center.y))) || 1;
-    const around360 = shown
-      .map((place) => ({
-        place,
-        angle: direction(place.x, place.y),
-        // The direction of a place right in the middle says little
-        weight: 0.1 + Math.min(1, Math.hypot(place.x - center.x, place.y - center.y) / reach),
-      }))
-      .sort((a, b) => a.angle - b.angle);
-    const cost = ({ place, angle, weight }, slot) => {
-      const stays = place.before && Math.hypot(slot.box.x1 - place.before.x1, slot.box.y1 - place.before.y1) < TILE_GAP;
-      return weight * turn(angle, slot.angle) ** 2 + (place.before && !stays ? MOVING : 0);
-    };
-    const costs = around360.map((entry) => slots.map((slot) => cost(entry, slot)));
+    const around360 = shown.map((place) => ({ place, angle: direction(place.x, place.y) })).sort((a, b) => a.angle - b.angle);
+    const costs = around360.map(({ place }) => slots.map(({ box }) => cost(place, box)));
 
     // The best way to hand out the spots in order, for every spot that the round can start from
     const [n, m] = [shown.length, slots.length];
@@ -292,7 +349,7 @@
         })
       );
     }
-    return new Map([...spots].map(([place, slot]) => [place.id, slot]));
+    return spots;
   }
 
   globalThis.PhotoLayout = { frame, frameLine, arrange, SIZES, overlap, lineHitsBox, linesCross };

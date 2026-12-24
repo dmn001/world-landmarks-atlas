@@ -1825,7 +1825,7 @@
         const area = [[e.point.x - r, e.point.y - r], [e.point.x + r, e.point.y + r]];
         const hitLm = await featuresAt(r ? area : e.point, lmLayers);
         if (hitLm.length && hitLm[0].properties && hitLm[0].properties.id) {
-          selectLandmark(hitLm[0].properties.id, false);
+          pickOnMap(hitLm[0].properties.id);
           return;
         }
       }
@@ -2617,7 +2617,7 @@
       el.addEventListener("mouseleave", cancelHoverPreview);
       el.addEventListener("click", (e) => {
         e.stopPropagation();
-        selectLandmark(itemOf.get(el).id, false);
+        pickOnMap(itemOf.get(el).id);
       });
 
       const marker = checkMountainsLater(new maplibregl.Marker({ element: el, anchor: "center", occludedOpacity: 1 }))
@@ -2909,6 +2909,9 @@
       const { x, y } = mlMap.project(pin.at);
       const line = PhotoLayout.frameLine({ x, y }, pin.now);
       pin.lines.forEach((el) => Object.entries(line).forEach(([name, value]) => el.setAttribute(name, value.toFixed(1))));
+      // The longer a line, the fainter: full up to 150 pixels, a third of that from 700
+      const length = Math.hypot(line.x2 - line.x1, line.y2 - line.y1);
+      pin.group.style.setProperty("--near", Math.min(1, Math.max(0.33, 1 - ((length - 150) / 550) * 0.67)).toFixed(2));
       pin.dot.setAttribute("transform", `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
       const hidden = isBehindGlobe(pin.at);
       pin.group.classList.toggle("behind-globe", hidden);
@@ -2994,7 +2997,7 @@
       });
       part.addEventListener("click", (e) => {
         e.stopPropagation();
-        selectLandmark(itemOf.get(part).id, false);
+        pickOnMap(itemOf.get(part).id);
       });
     });
     watchPhotoError(el, src);
@@ -3071,7 +3074,7 @@
     el.addEventListener("mouseleave", cancelHoverPreview);
     el.addEventListener("click", (e) => {
       e.stopPropagation();
-      selectLandmark(itemOf.get(el).id, false);
+      pickOnMap(itemOf.get(el).id);
     });
     const marker = checkMountainsLater(new maplibregl.Marker({ element: el, anchor: "center", occludedOpacity: 1 }))
       .setLngLat(at)
@@ -3751,6 +3754,24 @@
     renderDetailCard();
     schedulePhotoPins();
     if (item && shouldFly) flyToLandmark(item, !roundMap); // the round map first shows where it is
+  }
+
+  // A click on a place on the map. The map stays still when the place is well in view, and else brings it to the middle of the free part
+  const NEAR_EDGE = 0.12; // as a share of the map
+
+  function pickOnMap(id) {
+    selectLandmark(id);
+    const item = findPlace(id);
+    if (!item || !mlMap || roundMap || MOBILE_QUERY.matches || state.orbiting || mlMap.isMoving()) return;
+    const map = mlMap.getContainer().getBoundingClientRect();
+    const card = detailCard.getBoundingClientRect();
+    const right = card.width ? card.left - map.left : map.width;
+    const { x, y } = mlMap.project(nearestCopy(onMap(item), mlMap.getCenter().lng));
+    const [marginX, marginY] = [map.width * NEAR_EDGE, map.height * NEAR_EDGE];
+    if (x > marginX && x < right - marginX / 2 && y > marginY && y < map.height - marginY) return;
+    const listed = Boolean(state.viewIds?.has(id));
+    if (listed) clearTimeout(viewTimer);
+    mlMap.easeTo({ center: nearestCopy(onMap(item), mlMap.getCenter().lng), offset: [(right - map.width) / 2, 0], duration: 700 }, { keepView: listed });
   }
 
   function renderAll() {

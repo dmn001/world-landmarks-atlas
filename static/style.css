@@ -1443,8 +1443,9 @@ body.resizing-dock {
 .photo-pin.selected .photo-pin-card { box-shadow: 0 0 0 3px var(--accent), 0 4px 14px rgba(0, 0, 0, 0.5); }
 /* Photos around the edge of the map. TILE in photo-layout.js has their size */
 .frame-lines { position: absolute; left: 0; top: 0; width: 1px; height: 1px; overflow: visible; z-index: 9; pointer-events: none; }
-.frame-lines line { stroke: #ffffff; stroke-width: 1.4; opacity: 0.75; transition: opacity 0.14s ease; }
-.frame-lines line.edge { stroke: #090e14; stroke-width: 3.4; opacity: 0.35; }
+.frame-lines line { stroke: #ffffff; stroke-width: 1.2; opacity: calc(0.6 * var(--near, 1)); transition: opacity 0.14s ease; } /* the longer, the fainter, until the mouse is on the photo or the dot */
+.frame-lines line.edge { stroke: #090e14; stroke-width: 2.6; opacity: calc(0.28 * var(--near, 1)); }
+.frame-lines:has(.lit) > g:not(.lit, .selected) line { opacity: 0.1; }
 .frame-lines circle { fill: var(--pin-color); stroke: #ffffff; stroke-width: 2; pointer-events: auto; cursor: pointer; filter: drop-shadow(0 0 1.5px rgba(9, 14, 20, 0.9)); }
 .frame-lines .reach { fill: transparent; stroke: none; filter: none; }
 .frame-lines :is(.lit, .selected) line:not(.edge) { stroke: var(--accent); stroke-width: 2.6; opacity: 1; }
