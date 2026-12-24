@@ -4,7 +4,7 @@
   // Keep in sync with the phone media query in style.css
   const MOBILE_QUERY = window.matchMedia("(max-width: 900px), (max-height: 500px)");
   const CAPITALS_URL = new URL("capitals.json?v=2", document.currentScript.src);
-  const DAYS_URL = new URL("days.json?v=1", document.currentScript.src);
+  const DAYS_URL = new URL("days.json?v=2", document.currentScript.src);
   const HOVER_QUERY = window.matchMedia("(hover: hover)");
   // Countries shown by state or province: their atlas and name. Keep in sync with src/index.ts
   const SPLIT_COUNTRIES = {
@@ -116,7 +116,7 @@
     showPhotos: saved.showPhotos !== false,
     hintSeen: Boolean(saved.hintSeen),
     photoSpots: ["map", "edge"].includes(saved.photoSpots) ? saved.photoSpots : "auto", // where photos go
-    surpriseDay: saved.surpriseDay || null, // the last day on which the place of the day was shown
+    todaySeen: saved.todaySeen || null, // the last day on which today's landmark was visited or closed
     hoverCards: Boolean(saved.hoverCards), // else a place opens on a click only
     showBorders: saved.showBorders !== undefined ? Boolean(saved.showBorders) : true,
     showRegionNames: Boolean(saved.showRegionNames), // of the countries in the world atlas
@@ -239,7 +239,7 @@
         showPhotos: state.showPhotos,
         hintSeen: state.hintSeen,
         hoverCards: state.hoverCards,
-        surpriseDay: state.surpriseDay,
+        todaySeen: state.todaySeen,
         photoSpots: state.photoSpots,
         showBorders: state.showBorders,
         showRegionNames: state.showRegionNames,
@@ -2077,6 +2077,7 @@
         l: () => sidebarToggleBtn.click(),
         b: () => setDockOpen(!state.dockShown),
         n: () => northBtn.click(),
+        t: goToday,
         r: surpriseMe, // random. Not S, which many people press to move
       };
       const action = actions[e.key.toLowerCase()];
@@ -2792,7 +2793,7 @@
   // With onlySwitch it returns nothing, and changes nothing, unless the photos have to go to the edge or come back from it.
   function choosePhotoPins(onlySwitch = false) {
     const mapRect = mlMap.getContainer().getBoundingClientRect();
-    const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".map-legend", ".camera-hud", ".maplibregl-ctrl-top-left", ".mouse-hint", ".tour-bar", ".dock-show", ".timeline-dock"]
+    const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".map-legend", ".camera-hud", ".maplibregl-ctrl-top-left", ".mouse-hint", ".tour-bar", ".dock-show", ".timeline-dock", ".today-card"]
       .map((sel) => document.querySelector(sel)?.getBoundingClientRect())
       .filter((r) => r && r.width)
       .map((r) => ({ x1: r.left - mapRect.left, x2: r.right - mapRect.left, y1: r.top - mapRect.top, y2: r.bottom - mapRect.top }));
@@ -3433,7 +3434,7 @@
     if (typeof short === "string") storedPhotos.set(id, PhotoAddress.expand(short));
   }
 
-  function loadStoredPhotos(atlas, slug) {
+  function fetchStoredPhotos(atlas, slug) {
     const key = `${atlas}/${slug}`;
     if (!photoFiles.has(key)) {
       const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=1`, { priority: "low" })
@@ -3445,7 +3446,11 @@
         });
       photoFiles.set(key, file);
     }
-    photoFile = Promise.race([photoFiles.get(key), new Promise((resolve) => setTimeout(resolve, PHOTO_FILE_WAIT_MS))]);
+    return photoFiles.get(key);
+  }
+
+  function loadStoredPhotos(atlas, slug) {
+    photoFile = Promise.race([fetchStoredPhotos(atlas, slug), new Promise((resolve) => setTimeout(resolve, PHOTO_FILE_WAIT_MS))]);
   }
 
   // The latest answer of Wikipedia, else what is stored, else undefined
@@ -3604,7 +3609,7 @@
       <div id="detailPhotoWrap" class="detail-photo-wrap">
         <img id="detailPhoto" class="detail-photo" alt="${escapeHtml(item.name)}" />
       </div>
-      ${surprise?.id === item.id ? `<div class="detail-day"><b>Place of the day · ${escapeHtml(surprise.date)}</b>${escapeHtml(surprise.text)}</div>` : ""}
+      ${today?.id === item.id ? `<div class="detail-day"><b>Today's landmark · ${escapeHtml(today.dateText)}</b>${escapeHtml(today.text || "")}</div>` : ""}
       <div class="detail-era">${escapeHtml(era ? era.name : item.era)}</div>
       <h2 class="detail-title">${escapeHtml(item.name)}${
         canSpeak
@@ -3959,15 +3964,83 @@
     showFavorites();
   });
 
+  /* ---------------- TODAY'S LANDMARK ---------------- */
+
+  // days.json has a place for each day of the year, with what happened there on that date. A card shows it until it
+  // has been visited or closed. The button in the bar always leads to it.
+  const todayBtn = document.getElementById("todayBtn");
+  const todayCard = document.getElementById("todayCard");
+  let today = null; // { date, dateText, tile, id, name, region, text }
+
+  async function loadToday() {
+    const now = new Date();
+    const date = now.toLocaleDateString("sv"); // 2026-12-24
+    if (today?.date === date) return;
+    const days = await fetchJson(DAYS_URL).catch((e) => console.warn("Today's landmark not loaded:", e));
+    const entry = days?.find(({ day }) => day === date.slice(5));
+    if (!entry) return;
+    const month = now.toLocaleDateString("en-GB", { month: "short" }).slice(0, 3);
+    const dateText = now.toLocaleDateString("en-GB", { day: "numeric", month: "long" });
+    today = { ...entry, date, dateText, tile: `<i>${month}</i>${now.getDate()}` };
+    showToday();
+    if (state.selectedId === entry.id) renderDetailCard(); // opened before its date was known
+    await fetchStoredPhotos("world", entry.region);
+    showToday();
+  }
+
+  function showToday() {
+    const shown = state.todaySeen !== today.date;
+    todayBtn.classList.remove("hidden");
+    todayBtn.querySelector(".today-tile").innerHTML = today.tile;
+    todayBtn.title = `Today's landmark, ${today.dateText}: ${today.name}. Shortcut: T`;
+    todayBtn.setAttribute("aria-label", todayBtn.title);
+    const changed = todayCard.classList.contains("hidden") === shown;
+    todayCard.classList.toggle("hidden", !shown);
+    if (shown) {
+      const photo = storedPhotos.get(today.id);
+      todayCard.innerHTML = `
+        <button type="button" class="today-open">
+          <span class="today-photo">${photo ? `<img src="${escapeHtml(photo)}" alt="" />` : ""}<span class="today-tile" aria-hidden="true">${today.tile}</span></span>
+          <span class="today-text"><small>Today's landmark</small><strong>${escapeHtml(today.name)}</strong>${escapeHtml(today.text || `The landmark for ${today.dateText}.`)}</span>
+        </button>
+        <button type="button" class="close-btn" title="Close. It stays in the bar at the top" aria-label="Close today's landmark">×</button>`;
+    }
+    if (changed && mlMap) schedulePhotoPins(); // the photos on the map make room for the card
+  }
+
+  function markTodaySeen() {
+    if (state.todaySeen === today.date) return;
+    state.todaySeen = today.date;
+    savePrefs();
+    showToday();
+  }
+
+  async function goToday() {
+    await loadToday(); // the date may have changed since
+    if (!today) return;
+    const { id } = today;
+    const slug = id.startsWith("antarctica-") ? "antarctica" : "all-world"; // the first has its own map
+    if (await flyToOneOf(slug, () => findPlace(id))) markTodaySeen();
+  }
+
+  todayBtn.addEventListener("click", goToday);
+  todayCard.addEventListener("error", (e) => e.target.remove(), { capture: true }); // a photo that is gone
+  todayCard.addEventListener("click", (e) => {
+    if (e.target.closest(".close-btn")) markTodaySeen();
+    else goToday();
+  });
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) loadToday();
+  });
+
   /* ---------------- SURPRISE ME ---------------- */
 
-  // The first press of the day shows its place from days.json, which has one for each day of the year with what
-  // happened there then. After that: any place that is worth a visit and not one that everybody knows.
+  // Any place that is worth a visit and not one that everybody knows
+
   const surpriseBtn = document.getElementById("surpriseBtn");
   const LITTLE_KNOWN = [35, 110]; // notability
   const NO_SURPRISE = /stadi|arena|airport|\bmall\b|shopping|hotel|office|headquarters|embassy|cemetery|prison|camp\b|massacre|genocide|holocaust|memorial|hospital|\bbank\b|railway|bus station|power (plant|station)|skyscraper|sports|residence of|proposed|planned|under construction/i;
   const surprised = new Set(); // ids shown on this visit
-  let surprise = null; // the place of the day, once shown: { id, date, text }
 
   function randomPlace() {
     const [least, most] = LITTLE_KNOWN;
@@ -3976,6 +4049,7 @@
         item.notability >= least &&
         item.notability < most &&
         !surprised.has(item.id) &&
+        item.id !== today?.id &&
         /\.jpe?g/i.test(storedPhotos.get(item.id) || "") && // not a logo, map or drawing
         !NO_SURPRISE.test(`${item.name} ${item.condition}`)
     );
@@ -3988,34 +4062,28 @@
     return places[Math.floor(Math.random() * places.length)];
   }
 
-  async function surpriseMe() {
-    if (surpriseBtn.disabled || !mlMap) return;
-    surpriseBtn.disabled = true;
+  // To one place in the world, wherever the map is now. choose gets it once the places are there
+  async function flyToOneOf(slug, choose) {
+    if (surpriseBtn.disabled || !mlMap) return null;
+    surpriseBtn.disabled = todayBtn.disabled = true;
     try {
-      const now = new Date();
-      const today = now.toLocaleDateString("sv"); // 2026-12-24
-      const day =
-        state.surpriseDay !== today &&
-        (await fetchJson(DAYS_URL).catch((e) => console.warn("Place of the day not loaded:", e)))?.find((entry) => entry.day === today.slice(5));
       if (state.orbiting) setOrbiting(false);
       closeFavorites();
       setOptionsOpen(false);
-      const south = day && day.id.startsWith("antarctica-"); // on its own map
-      if (!(await goToPlace("world", south ? "antarctica" : "all-world", {}, { keepCamera: !south }))) return;
-      const known = day && findPlace(day.id);
-      if (!known) await photoFile;
-      const item = known || randomPlace();
-      if (!item) return;
-      surprised.add(item.id);
-      if (known) {
-        state.surpriseDay = today;
-        surprise = { id: item.id, date: now.toLocaleDateString("en-GB", { day: "numeric", month: "long" }), text: day.text || "" };
-      }
+      if (!(await goToPlace("world", slug, {}, { keepCamera: slug === "all-world" }))) return null;
+      const item = await choose();
+      if (!item) return null;
       selectLandmark(item.id);
       if (!roundMap) flyFar(item);
+      return item;
     } finally {
-      surpriseBtn.disabled = false;
+      surpriseBtn.disabled = todayBtn.disabled = false;
     }
+  }
+
+  async function surpriseMe() {
+    const item = await flyToOneOf("all-world", () => photoFile.then(randomPlace));
+    if (item) surprised.add(item.id);
   }
 
   // Over the globe to a place that can be anywhere
@@ -5788,6 +5856,7 @@
   showFavorites();
   searchInput.value = state.search;
   const firstLoad = switchAtlas(state.atlas, null, true);
+  loadToday();
   if (link?.quizSet && quizSetOptions().includes(`value="${link.quizSet}"`)) {
     firstLoad.then(() => state.region && !quiz && startQuiz(link.quizSet));
   }

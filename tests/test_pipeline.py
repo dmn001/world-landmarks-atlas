@@ -494,8 +494,8 @@ class ServedExtrasTest(unittest.TestCase):
         response.close()
         leap_year = [(date(2024, 1, 1) + timedelta(days)).strftime("%m-%d") for days in range(366)]
         self.assertEqual([row["day"] for row in rows], leap_year)
-        places = {x["id"] for x in app.test_client().get("/api/atlas/world/region/all-world").get_json()["landmarks"]}
-        self.assertEqual([row for row in rows if row["id"] not in places], [])
+        places = {x["id"]: (x["name"], x["regionSlug"]) for x in app.test_client().get("/api/atlas/world/region/all-world").get_json()["landmarks"]}
+        self.assertEqual([row for row in rows if places.get(row["id"]) != (row["name"], row["region"])], [])
         self.assertTrue(all(row.get("text", ".").endswith(".") for row in rows))
 
     def test_quiz_capitals(self) -> None:
