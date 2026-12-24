@@ -2868,6 +2868,7 @@
           y2: Math.min(credits?.y1 ?? mapRect.height, dock?.y1 ?? mapRect.height) - 6,
         },
         taken: [...controls, boxOf(".map-trail"), credits].filter(Boolean),
+        card: boxOf(".detail-card")?.x1, // its height differs from place to place, so the photos leave all of that side free
         max: Math.min(MAX_FRAME_PHOTOS, mostPhotos(mapRect)),
       }
     );
@@ -2970,8 +2971,9 @@
         [el, group].forEach((both) => both.classList.add("lit"));
         // On top of the other lines. Only once: moving it again while the mouse is on it would lose the click
         if (drawing.lastChild !== group) drawing.appendChild(group);
-        previewLandmark(itemOf.get(part).id);
       });
+      // Not on mouseenter: that also happens when a photo glides under a mouse that rests
+      part.addEventListener("mousemove", () => previewLandmark(itemOf.get(part).id));
       part.addEventListener("mouseleave", () => {
         [el, group].forEach((both) => both.classList.remove("lit"));
         cancelHoverPreview();
@@ -3473,6 +3475,8 @@
     const visible = getFilteredLandmarks();
     const item = visible.find((x) => x.id === state.selectedId) || findPlace(state.selectedId);
     updatePickRing(item);
+    // The photos around the edge make room for the card, and take it back when the card closes
+    if (photosAtEdge && detailCard.classList.contains("hidden") === Boolean(item)) schedulePhotoPins(0);
     if (!item) {
       detailCard.classList.add("hidden");
       return;

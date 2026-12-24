@@ -189,8 +189,9 @@
   const TILE_GAP = 8;
   const MOVING = 0.15; // what it takes for a photo to change places in the frame: about 22 degrees off its direction
 
-  // Free spots around the edge of the area, evenly spread along each side
-  function frameSlots({ x1, y1, x2, y2 }, taken) {
+  // Free spots around the edge of the area, evenly spread along each side. A card that lies over the right side, from x = card,
+  // takes the spots there: a column beside it replaces them, and all other spots stay as they are
+  function frameSlots({ x1, y1, x2, y2 }, taken, card = Infinity) {
     const slots = [];
     const along = (from, to, size) => {
       const count = Math.floor((to - from + TILE_GAP) / (size + TILE_GAP));
@@ -200,10 +201,10 @@
     const inner = [y1 + TILE.height + TILE_GAP, y2 - TILE.height - TILE_GAP];
     for (const [x, y] of [
       ...along(x1, x2, TILE.width).flatMap((x) => [[x, y1], [x, y2 - TILE.height]]),
-      ...along(...inner, TILE.height).flatMap((y) => [[x1, y], [x2 - TILE.width, y]]),
+      ...along(...inner, TILE.height).flatMap((y) => [[x1, y], [Math.min(x2, card - TILE_GAP) - TILE.width, y]]),
     ]) {
       const box = { x1: x, y1: y, x2: x + TILE.width, y2: y + TILE.height };
-      if (![...taken, ...slots].some((other) => overlap(box, other, 3))) slots.push(box);
+      if (box.x2 < card && ![...taken, ...slots].some((other) => overlap(box, other, 3))) slots.push(box);
     }
     return slots;
   }
@@ -219,9 +220,9 @@
   /* places: [{ id, x, y, before }], the best first; before is the box of the last time. Each photo goes to the side on which
      its place lies, seen from the middle of all places: north at the top, east on the right. Going around the frame, photos
      are in the same order as their places, so that the lines fan out. Returns a Map of id -> box on the screen. */
-  function frame(places, { area, taken = [], max = 24 }) {
+  function frame(places, { area, taken = [], card, max = 24 }) {
     let shown = places.slice(0, max);
-    const free = frameSlots(area, [...taken, ...shown.map(({ x, y }) => around(x, y, DOT + 3))]);
+    const free = frameSlots(area, [...taken, ...shown.map(({ x, y }) => around(x, y, DOT + 3))], card);
     shown = shown.slice(0, free.length);
     if (!shown.length) return new Map();
     const center = { x: middle(shown.map(({ x }) => x)), y: middle(shown.map(({ y }) => y)) };
