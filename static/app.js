@@ -1787,13 +1787,14 @@
       scheduleViewRefresh();
       refreshExtras();
       layoutMarkerLabels();
-      schedulePhotoPins();
+      schedulePhotoPins(30);
     });
     mlMap.on("rotate", () => {
       updateNorthCompass(mlMap.getBearing());
       scheduleLabelLayout();
     });
     mlMap.on("zoom", applyTerrain);
+    mlMap.on("zoom", switchPhotosWhileZooming);
     mlMap.on("move", () => {
       updateNorthCompass(mlMap.getBearing());
       if (showsGlobe()) hidePinsBehindGlobe();
@@ -2693,6 +2694,7 @@
 
   // Filters and region changes must not leave photos of places that are no longer shown
   function prunePhotoPins(visible) {
+    photoOrder = null;
     if (!photoPins.size) return;
     const ids = new Set(visible.map((item) => item.id));
     const gone = [...photoPins.keys()].filter((id) => !ids.has(id));
@@ -2769,8 +2771,20 @@
     source.setData({ type: "FeatureCollection", features });
   }
 
+  // The places on the map, the selected one first and then the most notable. Kept for the checks during a zoom, as it takes a while for the whole world
+  let photoOrder = null;
+
+  function orderForPhotos() {
+    const visible = getMapLandmarks();
+    const isSelected = (item) => item.id === state.selectedId;
+    const items = tourActive ? visible.filter(isSelected) : [...visible];
+    items.sort((a, b) => isSelected(b) - isSelected(a) || a._viewRank - b._viewRank);
+    return { selected: state.selectedId, items, coords: computeDisplayCoords(visible) };
+  }
+
   // The selected place, then the most notable, skipping any that find no room. A tour shows only its current stop, so that nothing covers the country around it.
-  function choosePhotoPins() {
+  // With onlySwitch it returns nothing, and changes nothing, unless the photos have to go to the edge or come back from it.
+  function choosePhotoPins(onlySwitch = false) {
     const mapRect = mlMap.getContainer().getBoundingClientRect();
     const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".map-legend", ".camera-hud", ".maplibregl-ctrl-top-left", ".mouse-hint", ".tour-bar", ".dock-show", ".timeline-dock"]
       .map((sel) => document.querySelector(sel)?.getBoundingClientRect())
@@ -2779,15 +2793,13 @@
     const controls = [...taken];
     const bounds = mlMap.getBounds();
     const centerLng = mlMap.getCenter().lng;
-    const visible = getMapLandmarks();
-    const coords = computeDisplayCoords(visible);
+    if (!onlySwitch || photoOrder?.selected !== state.selectedId) photoOrder = orderForPhotos();
+    const { coords } = photoOrder;
     const places = [];
     const spread = photosSpread();
     const isSelected = (item) => item.id === state.selectedId;
-    const candidates = tourActive ? visible.filter(isSelected) : visible;
-    nextPhotos = [];
 
-    for (const item of candidates.sort((a, b) => isSelected(b) - isSelected(a) || a._viewRank - b._viewRank)) {
+    for (const item of photoOrder.items) {
       if (places.length >= PHOTO_CANDIDATES) break;
       const known = knownPhoto(item);
       const noPhoto = known && !known.img;
@@ -2827,8 +2839,10 @@
       settle: photoZoom === null || Math.abs(mlMap.getZoom() - photoZoom) > 0.01,
       max,
     });
+    const atEdge = wantsPhotosAtEdge(placed.size, Math.min(max, places.length), mapRect);
+    if (onlySwitch && atEdge === photosAtEdge) return null;
     photoZoom = mlMap.getZoom();
-    photosAtEdge = wantsPhotosAtEdge(placed.size, Math.min(max, places.length), mapRect);
+    photosAtEdge = atEdge;
     if (photosAtEdge) {
       const framed = framePhotos(places, mapRect, controls);
       nextPhotos = [];
@@ -2903,7 +2917,7 @@
   }
 
   let glideFrame = null;
-  const GLIDE_MS = 420;
+  const GLIDE_MS = 280;
 
   function glideFramePhotos() {
     cancelAnimationFrame(glideFrame);
@@ -3085,6 +3099,30 @@
       schedulePhotoPins(0);
     });
   });
+
+  // The photos go to the edge, or come back, as soon as the zoom calls for it, not when the map has come to rest.
+  // All else waits for moveend, so that photos do not change places all the time
+  const SWITCH_CHECK_MS = 100;
+  let switchCheckedAt = 0;
+  let switchCheckedZoom = 0;
+
+  function switchPhotosWhileZooming() {
+    if (!photoPins.size || !state.showPhotos || !state.styleReady || state.playing || tourActive || MOBILE_QUERY.matches || quizRunning()) return;
+    if (performance.now() - switchCheckedAt < SWITCH_CHECK_MS || mlMap.getZoom() === switchCheckedZoom) return;
+    const zoomedIn = mlMap.getZoom() > switchCheckedZoom;
+    switchCheckedZoom = mlMap.getZoom();
+    // Zooming in only brings them back, zooming out only sends them to the edge
+    const chosen = zoomedIn === photosAtEdge ? choosePhotoPins(true) : null;
+    switchCheckedAt = performance.now();
+    if (!chosen) return;
+    photoRun++; // the photos still on their way were for the other layout; moveend asks for them again
+    const known = chosen.filter(({ item }) => knownPhoto(item)?.img);
+    const ids = new Set(known.map(({ item }) => item.id));
+    [...photoPins.keys()].filter((id) => !ids.has(id)).forEach(removePhotoPin);
+    known.forEach((c) => showPhotoPin(c, knownPhoto(c.item).img));
+    photosComing = [];
+    hidePinsUnderPhotos();
+  }
 
   async function updatePhotoPins() {
     clearTimeout(photoTimer);
@@ -3471,10 +3509,55 @@
     return empty;
   }
 
+  /* Reads the name and description of the open card aloud, with the speech that is built into the browser. */
+  const canSpeak = "speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
+  let speaking = null; // { id, parts } of the place being read
+
+  function stopSpeaking() {
+    if (!speaking) return;
+    speaking = null;
+    speechSynthesis.cancel();
+    syncSpeakButton();
+  }
+
+  function syncSpeakButton() {
+    const btn = document.getElementById("speakBtn");
+    if (!btn) return;
+    const on = speaking?.id === state.selectedId;
+    btn.classList.toggle("is-active", on);
+    btn.title = on ? "Stop reading" : "Read aloud";
+    btn.setAttribute("aria-label", btn.title);
+  }
+
+  function speakCard(item) {
+    if (speaking) {
+      stopSpeaking();
+      return;
+    }
+    const summary = detailContent.querySelector(".detail-summary").textContent.trim();
+    const text = (summary.startsWith(item.name) ? summary : `${item.name}. ${summary}`).replace(/\s+[—–·]\s+/g, ", ");
+    const lang = navigator.languages?.find((l) => /^en\b/i.test(l)) || "en-US";
+    // Sentence by sentence, as Chrome breaks off in a long text, but not after "St." or "U.S.". The parts are kept, else it may forget to say that they have ended
+    const parts = text.split(/(?<=[\p{L}\d]{3}[.!?])\s+(?=[\p{Lu}\d"“])/u).map((part) => Object.assign(new SpeechSynthesisUtterance(part), { lang }));
+    const now = { id: item.id, parts };
+    const finish = () => {
+      if (speaking === now) stopSpeaking();
+    };
+    parts.at(-1).onend = finish;
+    parts.forEach((part) => (part.onerror = finish));
+    speechSynthesis.cancel(); // what another page left behind
+    speaking = now;
+    parts.forEach((part) => speechSynthesis.speak(part));
+    syncSpeakButton();
+  }
+
+  if (canSpeak) window.addEventListener("pagehide", stopSpeaking);
+
   function renderDetailCard() {
     const visible = getFilteredLandmarks();
     const item = visible.find((x) => x.id === state.selectedId) || findPlace(state.selectedId);
     updatePickRing(item);
+    if (speaking && speaking.id !== item?.id) stopSpeaking();
     // The photos around the edge make room for the card, and take it back when the card closes
     if (photosAtEdge && detailCard.classList.contains("hidden") === Boolean(item)) schedulePhotoPins(0);
     if (!item) {
@@ -3513,7 +3596,11 @@
         <img id="detailPhoto" class="detail-photo" alt="${escapeHtml(item.name)}" />
       </div>
       <div class="detail-era">${escapeHtml(era ? era.name : item.era)}</div>
-      <h2 class="detail-title">${escapeHtml(item.name)}</h2>
+      <h2 class="detail-title">${escapeHtml(item.name)}${
+        canSpeak
+          ? `<button id="speakBtn" class="speak-btn"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" /><path d="M15 9.5a4 4 0 0 1 0 5M17.8 7a8 8 0 0 1 0 10" /></svg></button>`
+          : ""
+      }</h2>
       <div class="detail-badges">
         <span class="status-tag ${tag.cls}">${tag.text}</span>
         <span class="detail-chip">${escapeHtml(item.yearDisplay)}</span>
@@ -3563,6 +3650,8 @@
       </div>
     `;
 
+    document.getElementById("speakBtn")?.addEventListener("click", () => speakCard(item));
+    syncSpeakButton();
     document.getElementById("zoomSiteBtn")?.addEventListener("click", () => flyToLandmark(item));
     document.getElementById("jumpRegionBtn")?.addEventListener("click", () => loadRegion(item.regionSlug));
     detailContent.querySelectorAll("[data-jump-item]").forEach((btn) => {
@@ -4649,6 +4738,7 @@
     update3DButton();
     state.sheetOpen = false;
     appShell.classList.add("quiz-on");
+    stopSpeaking();
     applySidebar();
     mlMap?.resize();
     renderQuiz();
