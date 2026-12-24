@@ -3,6 +3,7 @@ import json
 import sys
 import tempfile
 import unittest
+from datetime import date, timedelta
 from pathlib import Path
 
 from app import ATLAS_CONFIG, SPLIT_ATLASES, app, get_regions_dir, load_all_landmarks
@@ -486,6 +487,16 @@ class ServedExtrasTest(unittest.TestCase):
     def test_search_lists_copied_places_once(self) -> None:
         rows = app.test_client().get("/api/atlas/search-index").get_json()
         self.assertEqual([r[0] for r in rows if r[4] == "Taj Mahal"], ["india"])
+
+    def test_places_of_the_day(self) -> None:
+        response = app.test_client().get("/static/days.json")
+        rows = json.loads(response.data)
+        response.close()
+        leap_year = [(date(2024, 1, 1) + timedelta(days)).strftime("%m-%d") for days in range(366)]
+        self.assertEqual([row["day"] for row in rows], leap_year)
+        places = {x["id"] for x in app.test_client().get("/api/atlas/world/region/all-world").get_json()["landmarks"]}
+        self.assertEqual([row for row in rows if row["id"] not in places], [])
+        self.assertTrue(all(row.get("text", ".").endswith(".") for row in rows))
 
     def test_quiz_capitals(self) -> None:
         response = app.test_client().get("/static/capitals.json")

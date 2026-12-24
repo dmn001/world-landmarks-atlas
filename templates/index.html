@@ -34,7 +34,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=39" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=40" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -192,6 +192,10 @@
           </div>
         </div>
 
+        <button id="surpriseBtn" class="action-btn surprise-btn" type="button" aria-label="Surprise me" title="Fly to the place of the day, and after that to a random one. Shortcut: R">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4" /><path d="M8.5 8.5h.01M15.5 8.5h.01M12 12h.01M8.5 15.5h.01M15.5 15.5h.01" stroke-width="3" stroke-linecap="round" /></svg>
+          <span>Surprise me</span>
+        </button>
         <button id="quizBtn" class="action-btn quiz-btn" type="button" title="Test yourself: find countries, capitals or regions on the map">Quiz</button>
         <button id="favoritesBtn" class="action-btn favorites-btn" type="button" aria-controls="favoritesPanel" aria-expanded="false" aria-label="Favorites" title="Your favorite places">
           <svg class="heart" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 20.5 4.4 13a4.9 4.9 0 0 1 0-7 5 5 0 0 1 7 0l.6.6.6-.6a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 7z" /></svg>
@@ -322,6 +326,6 @@
   <script src="{{ url_for('static', filename='photos.js') }}?v=1"></script>
   <script src="{{ url_for('static', filename='photo-layout.js') }}?v=7"></script>
   <script src="{{ url_for('static', filename='favorites.js') }}?v=1"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=58"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=59"></script>
 </body>
 </html>

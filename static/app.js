@@ -4,6 +4,7 @@
   // Keep in sync with the phone media query in style.css
   const MOBILE_QUERY = window.matchMedia("(max-width: 900px), (max-height: 500px)");
   const CAPITALS_URL = new URL("capitals.json?v=2", document.currentScript.src);
+  const DAYS_URL = new URL("days.json?v=1", document.currentScript.src);
   const HOVER_QUERY = window.matchMedia("(hover: hover)");
   // Countries shown by state or province: their atlas and name. Keep in sync with src/index.ts
   const SPLIT_COUNTRIES = {
@@ -115,6 +116,7 @@
     showPhotos: saved.showPhotos !== false,
     hintSeen: Boolean(saved.hintSeen),
     photoSpots: ["map", "edge"].includes(saved.photoSpots) ? saved.photoSpots : "auto", // where photos go
+    surpriseDay: saved.surpriseDay || null, // the last day on which the place of the day was shown
     hoverCards: Boolean(saved.hoverCards), // else a place opens on a click only
     showBorders: saved.showBorders !== undefined ? Boolean(saved.showBorders) : true,
     showRegionNames: Boolean(saved.showRegionNames), // of the countries in the world atlas
@@ -237,6 +239,7 @@
         showPhotos: state.showPhotos,
         hintSeen: state.hintSeen,
         hoverCards: state.hoverCards,
+        surpriseDay: state.surpriseDay,
         photoSpots: state.photoSpots,
         showBorders: state.showBorders,
         showRegionNames: state.showRegionNames,
@@ -2074,6 +2077,7 @@
         l: () => sidebarToggleBtn.click(),
         b: () => setDockOpen(!state.dockShown),
         n: () => northBtn.click(),
+        r: surpriseMe, // random. Not S, which many people press to move
       };
       const action = actions[e.key.toLowerCase()];
       if (!action || (quizRunning() && !"+=-".includes(e.key))) return;
@@ -3600,6 +3604,7 @@
       <div id="detailPhotoWrap" class="detail-photo-wrap">
         <img id="detailPhoto" class="detail-photo" alt="${escapeHtml(item.name)}" />
       </div>
+      ${surprise?.id === item.id ? `<div class="detail-day"><b>Place of the day · ${escapeHtml(surprise.date)}</b>${escapeHtml(surprise.text)}</div>` : ""}
       <div class="detail-era">${escapeHtml(era ? era.name : item.era)}</div>
       <h2 class="detail-title">${escapeHtml(item.name)}${
         canSpeak
@@ -3953,6 +3958,81 @@
     readFavorites();
     showFavorites();
   });
+
+  /* ---------------- SURPRISE ME ---------------- */
+
+  // The first press of the day shows its place from days.json, which has one for each day of the year with what
+  // happened there then. After that: any place that is worth a visit and not one that everybody knows.
+  const surpriseBtn = document.getElementById("surpriseBtn");
+  const LITTLE_KNOWN = [35, 110]; // notability
+  const NO_SURPRISE = /stadi|arena|airport|\bmall\b|shopping|hotel|office|headquarters|embassy|cemetery|prison|camp\b|massacre|genocide|holocaust|memorial|hospital|\bbank\b|railway|bus station|power (plant|station)|skyscraper|sports|residence of|proposed|planned|under construction/i;
+  const surprised = new Set(); // ids shown on this visit
+  let surprise = null; // the place of the day, once shown: { id, date, text }
+
+  function randomPlace() {
+    const [least, most] = LITTLE_KNOWN;
+    const fits = state.landmarks.filter(
+      (item) =>
+        item.notability >= least &&
+        item.notability < most &&
+        !surprised.has(item.id) &&
+        /\.jpe?g/i.test(storedPhotos.get(item.id) || "") && // not a logo, map or drawing
+        !NO_SURPRISE.test(`${item.name} ${item.condition}`)
+    );
+    // Large countries have many more places, so theirs come up more often, but not by as much
+    const byCountry = new Map();
+    fits.forEach((item) => byCountry.set(item.regionSlug, [...(byCountry.get(item.regionSlug) || []), item]));
+    const countries = [...byCountry.values()];
+    let at = Math.random() * countries.reduce((sum, places) => sum + Math.sqrt(places.length), 0);
+    const places = countries.find((list) => (at -= Math.sqrt(list.length)) <= 0) || countries.at(-1) || [];
+    return places[Math.floor(Math.random() * places.length)];
+  }
+
+  async function surpriseMe() {
+    if (surpriseBtn.disabled || !mlMap) return;
+    surpriseBtn.disabled = true;
+    try {
+      const now = new Date();
+      const today = now.toLocaleDateString("sv"); // 2026-12-24
+      const day =
+        state.surpriseDay !== today &&
+        (await fetchJson(DAYS_URL).catch((e) => console.warn("Place of the day not loaded:", e)))?.find((entry) => entry.day === today.slice(5));
+      if (state.orbiting) setOrbiting(false);
+      closeFavorites();
+      setOptionsOpen(false);
+      const south = day && day.id.startsWith("antarctica-"); // on its own map
+      if (!(await goToPlace("world", south ? "antarctica" : "all-world", {}, { keepCamera: !south }))) return;
+      const known = day && findPlace(day.id);
+      if (!known) await photoFile;
+      const item = known || randomPlace();
+      if (!item) return;
+      surprised.add(item.id);
+      if (known) {
+        state.surpriseDay = today;
+        surprise = { id: item.id, date: now.toLocaleDateString("en-GB", { day: "numeric", month: "long" }), text: day.text || "" };
+      }
+      selectLandmark(item.id);
+      if (!roundMap) flyFar(item);
+    } finally {
+      surpriseBtn.disabled = false;
+    }
+  }
+
+  // Over the globe to a place that can be anywhere
+  function flyFar(item) {
+    const map = mlMap.getContainer().getBoundingClientRect();
+    const card = detailCard.getBoundingClientRect();
+    flyKeepingView(item, {
+      center: onMap(item),
+      zoom: item.category === "natural" ? 10.5 : 13,
+      pitch: state.is3D ? 50 : 0,
+      bearing: 0,
+      offset: MOBILE_QUERY.matches || !card.width ? mobileFlyOffset() : [(card.left - map.right) / 2, 0],
+      duration: 4500,
+    });
+  }
+
+  surpriseBtn.addEventListener("click", surpriseMe);
 
   /* ---------------- HOVER (200ms DWELL) & SELECTION ---------------- */
 
@@ -4621,7 +4701,7 @@
   }
 
   // Loads the region of a place, and the lesser places around it. False if that failed or the user went elsewhere meanwhile
-  async function goToPlace(targetAtlas, targetSlug, { lat, lng }) {
+  async function goToPlace(targetAtlas, targetSlug, { lat, lng }, opts = {}) {
     hideGlobalSearch();
     stopTour();
     searchInput.value = "";
@@ -4638,9 +4718,9 @@
     renderAtlasFilterPillsAndLegend();
     syncToolbarFromState();
     if (state.atlas !== targetAtlas) {
-      await switchAtlas(targetAtlas, targetSlug, false);
+      await switchAtlas(targetAtlas, targetSlug, false, opts);
     } else if (!state.region || state.region.slug !== targetSlug) {
-      await loadRegion(targetSlug);
+      await loadRegion(targetSlug, opts);
     } else {
       renderAll();
     }

@@ -848,8 +848,12 @@ html, body {
 /* Favorite places */
 .heart { display: block; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
 .is-favorite .heart { fill: #ef4461; stroke: #ef4461; }
-.favorites-btn { display: inline-flex; align-items: center; justify-content: center; gap: 5px; flex-shrink: 0; min-height: 30px; pointer-events: auto; }
+.favorites-btn, .surprise-btn { display: inline-flex; align-items: center; justify-content: center; gap: 5px; flex-shrink: 0; min-height: 30px; pointer-events: auto; }
 .favorites-btn span:empty { display: none; }
+.surprise-btn:disabled { opacity: 0.6; cursor: progress; }
+@container stage (max-width: 1180px) {
+  .surprise-btn span { display: none; }
+}
 .favorites-panel {
   position: absolute;
   top: 52px;
@@ -884,7 +888,7 @@ html, body {
 .favorites-foot p { padding: 0 0 9px; font-size: 0.72rem; }
 .favorites-foot div { display: flex; flex-wrap: wrap; gap: 6px; }
 .favorites-foot .action-btn { flex: 1; padding: 8px 9px; box-shadow: none; }
-.app-shell.quiz-on :is(.favorites-btn, .favorites-panel) { display: none; }
+.app-shell.quiz-on :is(.favorites-btn, .favorites-panel, .surprise-btn) { display: none; }
 
 /* 3D Camera HUD */
 .camera-hud {
@@ -1142,6 +1146,8 @@ html, body {
 }
 .close-btn:hover { background: rgba(var(--tint), 0.16); }
 
+.detail-day { margin: 0 0 11px; padding: 9px 11px; border: 1px solid var(--border-strong); border-radius: 10px; background: var(--accent-soft); font-size: calc(0.84rem * var(--text-scale)); line-height: 1.4; color: var(--text-main); }
+.detail-day b { display: block; margin-bottom: 2px; color: var(--accent); font-size: calc(0.7rem * var(--text-scale)); letter-spacing: 0.05em; text-transform: uppercase; }
 .detail-era { font-size: calc(0.7rem * var(--text-scale)); text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); font-weight: 600; }
 .detail-title { margin: 5px 28px 6px 0; font-family: "Playfair Display", Georgia, serif; font-size: calc(1.24rem * var(--text-scale)); line-height: 1.25; }
 .speak-btn, .heart-btn {
@@ -1840,7 +1846,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
 }
 
 /* Just enough room for one row */
-@container stage (max-width: 1060px) {
+@container stage (max-width: 1120px) {
   .map-top-bar :is(.action-btn, .style-btn) { padding-inline: 6px; }
   .map-top-bar { gap: 6px; }
 }
@@ -2039,6 +2045,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .map-trail { top: 58px; left: calc(58px + env(safe-area-inset-left)); max-width: calc(100% - 126px); }
   .map-top-bar .quiz-btn { position: absolute; top: 50px; right: 0; }
   .map-top-bar .favorites-btn { position: absolute; top: 96px; right: 0; min-width: 40px; }
+  .map-top-bar .surprise-btn { position: absolute; top: 142px; right: 0; min-width: 40px; }
   .favorites-panel {
     top: 8px;
     left: calc(8px + env(safe-area-inset-left));
