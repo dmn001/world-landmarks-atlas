@@ -1152,6 +1152,28 @@ html, body {
 .detail-photo-wrap.hidden { display: none; }
 .detail-photo { width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0; transition: opacity 0.25s ease; }
 .detail-photo-wrap.loaded .detail-photo { opacity: 1; }
+.detail-photo-credit {
+  position: absolute;
+  right: 8px;
+  bottom: 6px;
+  max-width: calc(100% - 16px);
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: rgba(8, 15, 22, 0.72);
+  backdrop-filter: blur(4px);
+  color: rgba(240, 246, 252, 0.92);
+  font-size: 10.5px;
+  line-height: 1.35;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+.detail-photo-wrap.loaded .detail-photo-credit:not(.hidden) { opacity: 1; }
+.detail-photo-credit.hidden { display: none; }
+.detail-photo-credit a { color: inherit; text-decoration: none; }
+.detail-photo-credit a:hover { text-decoration: underline; }
 @keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
 
 .close-btn {

@@ -487,6 +487,9 @@ class ServedExtrasTest(unittest.TestCase):
     def test_search_lists_copied_places_once(self) -> None:
         rows = app.test_client().get("/api/atlas/search-index").get_json()
         self.assertEqual([r[0] for r in rows if r[4] == "Taj Mahal"], ["india"])
+        self.assertEqual([r[0] for r in rows if r[4] == "Statue of Liberty"], ["us"])
+        self.assertEqual([r[0] for r in rows if r[4] == "Stonehenge"], ["uk"])
+        self.assertEqual([r[0] for r in rows if r[4] == "Tower of London"], ["uk"])
 
     def test_places_of_the_day(self) -> None:
         response = app.test_client().get("/static/days.json")

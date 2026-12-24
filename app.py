@@ -306,8 +306,12 @@ def api_atlas_search_index():
     if key in _CACHE:
         return jsonify(_CACHE[key])
     rows = []
-    # Places copied from the world atlas are found once, in their country
-    copied = {(lm["name"], lm["lat"], lm["lng"]) for atlas in SPLIT_ATLASES for lm in load_all_landmarks(atlas)}
+    # Places in a country's own atlas are found once, there, not again under World
+    copied = {
+        (lm["name"], lm["lat"], lm["lng"])
+        for atlas in ("us", "uk", *SPLIT_ATLASES)
+        for lm in load_all_landmarks(atlas)
+    }
     for atlas in ATLAS_CONFIG:
         if atlas == "vegas":
             continue

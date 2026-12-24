@@ -80,7 +80,7 @@ python -m unittest discover -s tests -v
 - **Antarctica:** a chosen list of places from the same Wikidata store, written by `scripts/build_antarctica.py`
 - **Capital cities in the quiz:** [Natural Earth](https://www.naturalearthdata.com/) (`ne_10m_populated_places_simple`, Public Domain) with a few corrections, written by `scripts/build_capitals.py`
 - **Today's landmarks:** chosen by hand for `static/days.json`, from dates in Wikidata that the Wikipedia article of the place confirms
-- **Photos:** loaded from Wikimedia's image servers. Their addresses are in `data/photos.json`, collected from Wikipedia by `scripts/build_photos.py`; run it with `--refresh` now and then to pick up changed photos. If an address no longer works, the app asks Wikipedia for the present one
+- **Photos:** loaded from Wikimedia's image servers. Their addresses are in `data/photos.json`, collected from Wikipedia by `scripts/build_photos.py`; run it with `--refresh` now and then to pick up changed photos. If an address no longer works, the app asks Wikipedia for the present one. Photographer and license credits appear on each open place card, linked to the Wikimedia file page
 - **UK county borders:** Derived from OS OpenData & ONS Open Geography via `evansd/uk-ceremonial-counties` and `martinjc/UK-GeoJSON`, licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). *Contains OS data © Crown copyright and database right.*
 - **Landmarks metadata & summaries:** [Wikidata](https://www.wikidata.org/) (CC0) and [Wikipedia](https://www.wikipedia.org/) (CC BY-SA 4.0)
 - **Base map tiles & 3D terrain:** [MapLibre GL JS](https://maplibre.org/), OpenFreeMap / OpenStreetMap contributors, and AWS Terrain Tiles

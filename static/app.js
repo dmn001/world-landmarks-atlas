@@ -739,7 +739,9 @@
     if (!mlMap || mlMap.isMoving()) return; // moveend starts the next run
     const run = ++extraRun;
     const region = state.region;
-    const tiles = await extraTilesInView();
+    const wantTiles = Boolean(state.styleReady && state.atlas !== "vegas" && !roundMap && mlMap.getZoom() >= EXTRA_MIN_ZOOM);
+    if (!wantTiles && !state.extras.length) return;
+    const tiles = wantTiles ? await extraTilesInView() : [];
     if (run !== extraRun || region !== state.region) return;
     const extras = extrasToShow(tiles);
     const old = state.extras;
@@ -750,7 +752,7 @@
     const onMap = getMapLandmarks();
     prunePhotoPins(onMap);
     renderMapMarkers(onMap);
-    schedulePhotoPins();
+    schedulePhotoPins(30);
   }
 
   /* "Current view only" lists whatever is on screen, so it works on the whole atlas: the chosen region
@@ -1798,6 +1800,10 @@
       updateNorthCompass(mlMap.getBearing());
       scheduleLabelLayout();
     });
+    mlMap.on("zoomstart", () => {
+      switchCheckedZoom = mlMap.getZoom();
+      switchCheckedAt = 0;
+    });
     mlMap.on("zoom", applyTerrain);
     mlMap.on("zoom", switchPhotosWhileZooming);
     mlMap.on("move", () => {
@@ -2520,6 +2526,7 @@
   }
 
   let sentPins = null;
+  let cachedMainPins = null;
 
   // Sending thousands of places to the map takes a while, so skip it when nothing about them changed
   function samePinsAsSent(visible) {
@@ -2536,6 +2543,49 @@
     );
   }
 
+  // Main landmarks rarely change while panning or zooming; cache their name zooms and GeoJSON features
+  // so adding or clearing nearby extra places does not recompute 15,000+ world landmarks.
+  function gpuFeaturesFor(visible) {
+    const key = [state.atlas, state.rankMode, state.theme, Boolean(roundMap)].join("|");
+    const main = [];
+    const extras = [];
+    for (const item of visible) (item.isExtra ? extras : main).push(item);
+    const toPoint = (item) => ({
+      type: "Feature",
+      geometry: { type: "Point", coordinates: onMap(item) },
+      properties: { id: item.id, notability: item.notability || 1, color: markerColor(item), extra: item.isExtra ? 1 : 0 },
+    });
+    const toName = (item, from) => ({
+      type: "Feature",
+      geometry: { type: "Point", coordinates: onMap(item) },
+      properties: { id: item.id, notability: item.notability || 1, name: item.name, from },
+    });
+    const sameMain =
+      cachedMainPins &&
+      cachedMainPins.key === key &&
+      cachedMainPins.main.length === main.length &&
+      cachedMainPins.main.every((item, i) => item.id === main[i].id && item._unitRank === main[i]._unitRank);
+    if (!sameMain) {
+      const zooms = nameZooms(main);
+      cachedMainPins = {
+        key,
+        main,
+        points: main.map(toPoint),
+        names: main.map((item) => toName(item, zooms.get(item.id))),
+      };
+    }
+    if (!extras.length) {
+      return {
+        points: { type: "FeatureCollection", features: cachedMainPins.points },
+        names: { type: "FeatureCollection", features: cachedMainPins.names },
+      };
+    }
+    return {
+      points: { type: "FeatureCollection", features: cachedMainPins.points.concat(extras.map(toPoint)) },
+      names: { type: "FeatureCollection", features: cachedMainPins.names.concat(extras.map((item) => toName(item, EXTRA_MIN_ZOOM))) },
+    };
+  }
+
   function renderMapMarkers(visible) {
     if (!mlMap) return;
     if (quizRunning()) visible = [];
@@ -2548,26 +2598,9 @@
       mlMarkerMeta.clear();
       if (state.styleReady && mlMap.getSource("atlas-gpu")) {
         if (!samePinsAsSent(visible)) {
-          const zooms = nameZooms(visible);
-          const collect = (properties) => ({
-            type: "FeatureCollection",
-            features: visible.map((item) => ({
-              type: "Feature",
-              geometry: { type: "Point", coordinates: onMap(item) },
-              properties: {
-                id: item.id,
-                notability: item.notability || 1,
-                ...properties(item),
-              },
-            })),
-          });
-          mlMap.getSource("atlas-gpu").setData(collect((item) => ({ color: markerColor(item), extra: item.isExtra ? 1 : 0 })));
-          mlMap.getSource("atlas-gpu-names").setData(
-            collect((item) => ({
-              name: item.name,
-              from: zooms.get(item.id),
-            }))
-          );
+          const { points, names } = gpuFeaturesFor(visible);
+          mlMap.getSource("atlas-gpu").setData(points);
+          mlMap.getSource("atlas-gpu-names").setData(names);
         }
         showSelectionOnPins();
         if (mlMap.getLayer("atlas-gpu-labels")) {
@@ -2786,7 +2819,7 @@
     const isSelected = (item) => item.id === state.selectedId;
     const items = tourActive ? visible.filter(isSelected) : [...visible];
     items.sort((a, b) => isSelected(b) - isSelected(a) || a._viewRank - b._viewRank);
-    return { selected: state.selectedId, items, coords: computeDisplayCoords(visible) };
+    return { selected: state.selectedId, tour: tourActive, items, coords: computeDisplayCoords(visible) };
   }
 
   // The selected place, then the most notable, skipping any that find no room. A tour shows only its current stop, so that nothing covers the country around it.
@@ -2800,7 +2833,7 @@
     const controls = [...taken];
     const bounds = mlMap.getBounds();
     const centerLng = mlMap.getCenter().lng;
-    if (!onlySwitch || photoOrder?.selected !== state.selectedId) photoOrder = orderForPhotos();
+    if (!photoOrder || photoOrder.selected !== state.selectedId || photoOrder.tour !== tourActive) photoOrder = orderForPhotos();
     const { coords } = photoOrder;
     const places = [];
     const spread = photosSpread();
@@ -3112,7 +3145,7 @@
 
   // The photos go to the edge, or come back, as soon as the zoom calls for it, not when the map has come to rest.
   // All else waits for moveend, so that photos do not change places all the time
-  const SWITCH_CHECK_MS = 100;
+  const SWITCH_CHECK_MS = 50;
   let switchCheckedAt = 0;
   let switchCheckedZoom = 0;
 
@@ -3464,6 +3497,46 @@
     return storedPhotos.delete(item.id);
   }
 
+  const photoCreditCache = new Map(); // api url -> { author, license, url } | null
+  const photoCreditInFlight = new Map();
+
+  function resolvePhotoCredit(src) {
+    const apiUrl = PhotoAddress.creditApiUrl(src);
+    if (!apiUrl) return Promise.resolve(null);
+    if (photoCreditCache.has(apiUrl)) return Promise.resolve(photoCreditCache.get(apiUrl));
+    if (!photoCreditInFlight.has(apiUrl)) {
+      const promise = fetch(apiUrl)
+        .then((res) => (res.ok ? res.json() : null))
+        .then((doc) => {
+          if (!doc) return null;
+          const credit = PhotoAddress.parseCredit(doc);
+          photoCreditCache.set(apiUrl, credit);
+          return credit;
+        })
+        .catch(() => null)
+        .finally(() => photoCreditInFlight.delete(apiUrl));
+      photoCreditInFlight.set(apiUrl, promise);
+    }
+    return photoCreditInFlight.get(apiUrl);
+  }
+
+  function showDetailPhotoCredit(reqId, src) {
+    resolvePhotoCredit(src).then((credit) => {
+      if (!credit || state.selectedId !== reqId) return;
+      const img = document.getElementById("detailPhoto");
+      const creditEl = document.getElementById("detailPhotoCredit");
+      if (!img || !creditEl || img.getAttribute("src") !== src) return;
+      const parts = [credit.author, credit.license].filter(Boolean);
+      if (!parts.length) return;
+      const text = `Photo: ${parts.join(" · ")}`;
+      const tip = credit.url ? `${text} (open file page)` : text;
+      creditEl.innerHTML = credit.url
+        ? `<a href="${escapeHtml(credit.url)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(tip)}">${escapeHtml(text)}</a>`
+        : `<span title="${escapeHtml(tip)}">${escapeHtml(text)}</span>`;
+      creditEl.classList.remove("hidden");
+    });
+  }
+
   function resolveWikipediaInfo(item) {
     if (wikiImageCache.has(item.id)) return Promise.resolve(wikiImageCache.get(item.id));
     if (!wikiInFlight.has(item.id)) {
@@ -3608,6 +3681,7 @@
     detailContent.innerHTML = `
       <div id="detailPhotoWrap" class="detail-photo-wrap">
         <img id="detailPhoto" class="detail-photo" alt="${escapeHtml(item.name)}" />
+        <div id="detailPhotoCredit" class="detail-photo-credit hidden"></div>
       </div>
       ${today?.id === item.id ? `<div class="detail-day"><b>Today's landmark · ${escapeHtml(today.dateText)}</b>${escapeHtml(today.text || "")}</div>` : ""}
       <div class="detail-era">${escapeHtml(era ? era.name : item.era)}</div>
@@ -3683,6 +3757,7 @@
       const img = document.getElementById("detailPhoto");
       img.onload = () => document.getElementById("detailPhotoWrap")?.classList.add("loaded");
       img.src = stored;
+      showDetailPhotoCredit(reqId, stored);
     }
     resolveWikipediaInfo(item).then((res) => {
       if (state.selectedId !== reqId) return;
@@ -3698,7 +3773,11 @@
       if (res.img) {
         img.onload = () => wrap.classList.add("loaded");
         img.onerror = () => wrap.classList.add("hidden");
-        if (img.src !== res.img || (img.complete && !img.naturalWidth)) img.src = res.img;
+        if (img.src !== res.img || (img.complete && !img.naturalWidth)) {
+          document.getElementById("detailPhotoCredit")?.classList.add("hidden");
+          img.src = res.img;
+          showDetailPhotoCredit(reqId, res.img);
+        }
       } else if (!(res.retry && stored)) {
         wrap.classList.add("hidden");
       }
@@ -4697,7 +4776,7 @@
   function ensureGlobalSearchIndex() {
     if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
     if (!globalSearchPromise) {
-      globalSearchPromise = fetchJson("/api/atlas/search-index?v=14")
+      globalSearchPromise = fetchJson("/api/atlas/search-index?v=15")
         .then((rows) => {
           globalSearchIndex = rows.map((row) => ({
             row,
