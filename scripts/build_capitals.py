@@ -44,7 +44,33 @@ SPELLING = {
     "Tarawa": "South Tarawa",
     "Washington,  D.C.": "Washington, D.C.",
 }
+# How well known each capital is, from the most to the least. The quiz starts with the first ones
+LEVELS = [
+    """Paris; London; Berlin; Rome; Madrid; Washington, D.C.; Moscow; Tokyo; Beijing; Athens; Cairo; Dublin; Vienna;
+    Amsterdam; Lisbon; Brussels; Stockholm; Copenhagen; Oslo; Warsaw""",
+    """Helsinki; Prague; Budapest; Reykjavík; Kyiv; Bern; Ottawa; Canberra; Mexico City; Buenos Aires; Brasília; Havana;
+    Lima; Santiago; New Delhi; Bangkok; Singapore; Seoul; Jakarta; Ankara; Tehran; Baghdad; Nairobi; Wellington; Pretoria;
+    Hanoi; Manila; Bogotá; Kabul; Riyadh; Vatican City; Monaco; Luxembourg; Pyongyang; Kuala Lumpur; Bucharest; Belgrade;
+    Kathmandu""",
+    """Sofia; Zagreb; Bratislava; Ljubljana; Sarajevo; Tallinn; Riga; Vilnius; Minsk; Tirana; Valletta; Nicosia; Caracas;
+    Quito; Montevideo; Panama City; Kingston; Damascus; Beirut; Amman; Doha; Abu Dhabi; Kuwait City; Islamabad; Dhaka; Taipei;
+    Ulaanbaatar; Phnom Penh; Rabat; Tunis; Algiers; Tripoli; Addis Ababa; Dakar; Accra; Khartoum; Mogadishu; Kinshasa;
+    Harare; Tbilisi; Yerevan; Baku""",
+    """Skopje; Podgorica; Pristina; Chișinău; Andorra la Vella; San Marino; Vaduz; Muscat; Sanaa; Manama; Astana; Tashkent;
+    Bishkek; Dushanbe; Ashgabat; Thimphu; Vientiane; Naypyidaw; Sri Jayawardenepura Kotte; San José; Guatemala City;
+    San Salvador; Managua; Tegucigalpa; Santo Domingo; Port-au-Prince; Nassau; Bridgetown; Port of Spain; Asunción; Sucre;
+    Georgetown; Abuja; Kampala; Kigali; Lusaka; Luanda; Maputo; Windhoek; Gaborone; Antananarivo; Bamako; Monrovia;
+    Freetown; Dodoma; Suva; Port Moresby""",
+    """Belmopan; Paramaribo; St. George's; St. John's; Basseterre; Castries; Roseau; Kingstown; Bandar Seri Begawan; Dili;
+    Lilongwe; Gitega; Juba; Asmara; Djibouti; Yaoundé; Libreville; Brazzaville; Bangui; N'Djamena; Niamey; Ouagadougou;
+    Yamoussoukro; Lomé; Porto-Novo; Conakry; Bissau; Banjul; Nouakchott; Praia; São Tomé; Ciudad de la Paz; Maseru; Mbabane;
+    Moroni; Honiara; Port Vila; Apia; Nuku'alofa; South Tarawa; Funafuti; Majuro; Palikir; Ngerulmud; Yaren""",
+]
 COASTAL_DEGREES = 0.5  # small islands are drawn coarsely, so their capital can lie just off the shore
+
+
+def levels() -> dict[str, int]:
+    return {" ".join(name.split()): level for level, names in enumerate(LEVELS, 1) for name in names.split(";")}
 
 
 def main() -> None:
@@ -72,12 +98,14 @@ def main() -> None:
             capitals.setdefault(slug, []).append(about["name"])
 
     rows = []
+    level = levels()
     for slug in sorted((capitals.keys() | CORRECTIONS.keys()) - DISPUTED):
         name, *position = CORRECTIONS.get(slug) or capitals[slug]
         if slug not in CORRECTIONS and len(capitals[slug]) > 1:
             print(f"{slug}: took {name} from {capitals[slug]}")
         lng, lat = position if slug in CORRECTIONS and position else cities[slug][name]
         rows.append({"country": slug, "name": SPELLING.get(name, name), "lng": round(lng, 3), "lat": round(lat, 3)})
+        rows[-1]["level"] = level[rows[-1]["name"]]
     lines = ",\n".join(json.dumps(row, ensure_ascii=False) for row in rows)
     OUT_FILE.write_text(f"[\n{lines}\n]\n", encoding="utf-8")
     print(f"Wrote {len(rows)} capitals to {OUT_FILE}")

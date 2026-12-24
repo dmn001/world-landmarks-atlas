@@ -502,6 +502,10 @@ class ServedExtrasTest(unittest.TestCase):
         borders = app.test_client().get("/api/atlas/world/borders").get_json()["features"]
         shapes = {f["properties"]["slug"]: f["geometry"] for f in borders}
         self.assertLessEqual(capitals.keys(), shapes.keys())
+        level = {row["name"]: row["level"] for row in rows}
+        self.assertEqual(set(level.values()), {1, 2, 3, 4, 5})
+        self.assertEqual({level[name] for name in ("Paris", "Berlin", "London")}, {1})
+        self.assertEqual({level[name] for name in ("Funafuti", "Moroni")}, {5})
         for slug in expected.keys() - {"cyprus"}:  # Nicosia lies on the dividing line
             self.assertTrue(point_in_geom(capitals[slug]["lng"], capitals[slug]["lat"], shapes[slug]), slug)
 

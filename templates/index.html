@@ -34,7 +34,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=38" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=39" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -193,12 +193,18 @@
         </div>
 
         <button id="quizBtn" class="action-btn quiz-btn" type="button" title="Test yourself: find countries, capitals or regions on the map">Quiz</button>
+        <button id="favoritesBtn" class="action-btn favorites-btn" type="button" aria-controls="favoritesPanel" aria-expanded="false" aria-label="Favorites" title="Your favorite places">
+          <svg class="heart" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 20.5 4.4 13a4.9 4.9 0 0 1 0-7 5 5 0 0 1 7 0l.6.6.6-.6a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 7z" /></svg>
+          <span id="favoritesCount"></span>
+        </button>
       </div>
 
       <!-- World › Canada › Ontario -->
       <nav id="mapTrail" class="map-trail hidden" aria-label="Where you are"></nav>
 
       <section id="quizPanel" class="quiz-panel hidden" aria-label="Quiz"></section>
+
+      <section id="favoritesPanel" class="favorites-panel hidden" aria-label="Favorite places"></section>
 
       <!-- Dynamic Legend -->
       <div id="mapLegend" class="map-legend" aria-label="Map legend"></div>
@@ -315,6 +321,7 @@
   <script src="{{ url_for('static', filename='polar.js') }}?v=1"></script>
   <script src="{{ url_for('static', filename='photos.js') }}?v=1"></script>
   <script src="{{ url_for('static', filename='photo-layout.js') }}?v=7"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=57"></script>
+  <script src="{{ url_for('static', filename='favorites.js') }}?v=1"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=58"></script>
 </body>
 </html>

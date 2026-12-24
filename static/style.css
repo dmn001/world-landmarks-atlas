@@ -796,6 +796,10 @@ html, body {
 .quiz-panel strong { color: var(--text-main); }
 .quiz-panel .quiz-question { font-size: 1.12rem; }
 .quiz-progress { font-size: 0.75rem; }
+.quiz-last { display: flex; flex-direction: column; gap: 2px; margin-bottom: 6px; padding-bottom: 9px; border-bottom: 1px solid var(--border); }
+.quiz-place { display: flex; align-items: center; gap: 12px; }
+.quiz-place > div { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.quiz-place img { flex: none; width: 84px; height: 60px; border-radius: 8px; object-fit: cover; background: var(--photo-b); }
 .quiz-keep { display: flex; align-items: center; gap: 6px; width: max-content; margin-top: 7px; font-size: 0.75rem; cursor: pointer; }
 .quiz-keep input { margin: 0; accent-color: var(--accent); }
 .quiz-points { color: var(--accent); }
@@ -840,6 +844,47 @@ html, body {
 .quiz-pin.is-past { font-size: 1.15rem; }
 .quiz-city.is-past { width: 10px; height: 10px; }
 .quiz-name.is-past { padding: 1px 6px; font-size: 0.68rem; background: rgba(21, 128, 61, 0.8); }
+
+/* Favorite places */
+.heart { display: block; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
+.is-favorite .heart { fill: #ef4461; stroke: #ef4461; }
+.favorites-btn { display: inline-flex; align-items: center; justify-content: center; gap: 5px; flex-shrink: 0; min-height: 30px; pointer-events: auto; }
+.favorites-btn span:empty { display: none; }
+.favorites-panel {
+  position: absolute;
+  top: 52px;
+  right: 8px;
+  z-index: 568; /* above the card of a place */
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+  max-width: calc(100% - 16px);
+  max-height: calc(100% - var(--dock-h, 0px) - 64px);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  background: var(--bg-popup);
+  box-shadow: var(--shadow);
+  font-size: 0.8rem;
+}
+.favorites-panel.hidden { display: none; }
+.favorites-panel h2 { margin: 0; padding: 15px 48px 11px 15px; font-family: "Playfair Display", Georgia, serif; font-size: 1.12rem; }
+.favorites-panel p { margin: 0; padding: 0 15px 12px; color: var(--text-muted); line-height: 1.45; }
+.favorites-panel .favorites-message { color: var(--accent); }
+.favorites-list { flex: 0 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 0 7px; }
+.favorite { display: flex; align-items: center; border-radius: 10px; }
+.favorite:hover { background: var(--bg-hover); }
+.favorite.removed .favorite-open { opacity: 0.45; }
+.favorite-open { display: flex; flex: 1; align-items: center; gap: 10px; min-width: 0; padding: 6px 8px; border: none; border-radius: 10px; background: none; color: var(--text-main); font: inherit; text-align: left; cursor: pointer; }
+.favorite-photo { flex: none; width: 58px; height: 44px; overflow: hidden; border-radius: 7px; background: var(--photo-b); }
+.favorite-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.favorite-open > span:last-child { min-width: 0; }
+.favorite-open b, .favorite-open small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.favorite-open small { margin-top: 2px; color: var(--text-muted); font-size: 0.72rem; }
+.favorites-foot { flex-shrink: 0; margin-top: 7px; padding: 11px 15px 13px; border-top: 1px solid var(--border); }
+.favorites-foot p { padding: 0 0 9px; font-size: 0.72rem; }
+.favorites-foot div { display: flex; flex-wrap: wrap; gap: 6px; }
+.favorites-foot .action-btn { flex: 1; padding: 8px 9px; box-shadow: none; }
+.app-shell.quiz-on :is(.favorites-btn, .favorites-panel) { display: none; }
 
 /* 3D Camera HUD */
 .camera-hud {
@@ -1099,7 +1144,7 @@ html, body {
 
 .detail-era { font-size: calc(0.7rem * var(--text-scale)); text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); font-weight: 600; }
 .detail-title { margin: 5px 28px 6px 0; font-family: "Playfair Display", Georgia, serif; font-size: calc(1.24rem * var(--text-scale)); line-height: 1.25; }
-.speak-btn {
+.speak-btn, .heart-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1114,7 +1159,11 @@ html, body {
   vertical-align: middle;
   cursor: pointer;
 }
-.speak-btn:hover { background: rgba(var(--tint), 0.1); color: var(--text-main); }
+.heart-btn { margin-left: 2px; }
+.favorite .heart-btn { flex: none; width: 34px; height: 34px; margin: 0 4px 0 0; }
+.heart-btn.is-favorite .heart { animation: heart-pop 0.25s ease-out; }
+@keyframes heart-pop { 50% { transform: scale(1.25); } }
+.speak-btn:hover, .heart-btn:hover { background: rgba(var(--tint), 0.1); color: var(--text-main); }
 .speak-btn.is-active { border-color: var(--border-strong); background: var(--accent-soft); color: var(--accent); }
 .detail-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 11px; }
 .detail-chip { font-size: calc(0.71rem * var(--text-scale)); padding: 3px 8px; border-radius: 6px; background: rgba(var(--tint), 0.07); color: var(--text-main); }
@@ -1790,6 +1839,12 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   outline-offset: 1px;
 }
 
+/* Just enough room for one row */
+@container stage (max-width: 1060px) {
+  .map-top-bar :is(.action-btn, .style-btn) { padding-inline: 6px; }
+  .map-top-bar { gap: 6px; }
+}
+
 /* Not enough room beside the style switcher: fold it all into one Options menu */
 @container stage (max-width: 1000px) {
   .map-options-btn { display: block; margin-left: auto; }
@@ -1983,6 +2038,18 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .camera-hud > :not(.north-btn) { display: none; }
   .map-trail { top: 58px; left: calc(58px + env(safe-area-inset-left)); max-width: calc(100% - 126px); }
   .map-top-bar .quiz-btn { position: absolute; top: 50px; right: 0; }
+  .map-top-bar .favorites-btn { position: absolute; top: 96px; right: 0; min-width: 40px; }
+  .favorites-panel {
+    top: 8px;
+    left: calc(8px + env(safe-area-inset-left));
+    right: calc(8px + env(safe-area-inset-right));
+    z-index: 700;
+    width: auto;
+    max-width: none;
+    max-height: calc(100% - 16px);
+  }
+  .favorites-foot .action-btn, .heart-btn { min-height: 38px; }
+  .heart-btn, .favorite .heart-btn { width: 38px; }
   .map-trail button, .map-trail [aria-current] { min-height: 32px; display: inline-flex; align-items: center; }
   .north-btn { width: 38px; }
   .maplibregl-ctrl-bottom-right { bottom: calc(var(--dock-h) + 6px); right: 0; }
@@ -2128,5 +2195,5 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .app-shell .sidebar, .sidebar-backdrop, .photo-pin-card, .photo-pin-box, .photo-pin-line, .pick-ring span::after { transition: none !important; animation: none !important; }
+  .app-shell .sidebar, .sidebar-backdrop, .photo-pin-card, .photo-pin-box, .photo-pin-line, .pick-ring span::after, .heart-btn .heart { transition: none !important; animation: none !important; }
 }
