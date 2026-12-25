@@ -28,15 +28,46 @@
     }
   }
 
+  const hostOf = ({ project }) => (project === "commons" ? "commons.wikimedia.org" : `${project}.wikipedia.org`);
+  const apiUrl = (host, files) =>
+    `https://${host}/w/api.php?action=query&format=json&formatversion=2&origin=*` +
+    `&titles=${encodeURIComponent(files.map((file) => `File:${file}`).join("|"))}&prop=imageinfo&iiprop=extmetadata|url` +
+    `&iiextmetadatafilter=Artist|LicenseShortName`;
+
   function creditApiUrl(url) {
     const found = fileOf(url);
-    if (!found) return null;
-    const host = found.project === "commons" ? "commons.wikimedia.org" : `${found.project}.wikipedia.org`;
-    return (
-      `https://${host}/w/api.php?action=query&format=json&formatversion=2&origin=*` +
-      `&titles=${encodeURIComponent(`File:${found.file}`)}&prop=imageinfo&iiprop=extmetadata|url` +
-      `&iiextmetadatafilter=Artist|LicenseShortName|AttributionRequired`
-    );
+    return found && apiUrl(hostOf(found), [found.file]);
+  }
+
+  // For many photos at once: each request asks for up to 25. The answer names them as titleOf does
+  const FILES_PER_REQUEST = 25;
+  const titleOf = (url) => fileOf(url)?.file.replace(/_/g, " ") ?? null;
+
+  function creditRequests(urls) {
+    const byHost = new Map();
+    urls.map(fileOf).filter(Boolean).forEach((found) => {
+      const host = hostOf(found);
+      byHost.set(host, (byHost.get(host) || new Set()).add(found.file));
+    });
+    return [...byHost].flatMap(([host, names]) => {
+      const files = [...names];
+      return Array.from({ length: Math.ceil(files.length / FILES_PER_REQUEST) }, (_, i) =>
+        apiUrl(host, files.slice(i * FILES_PER_REQUEST, (i + 1) * FILES_PER_REQUEST))
+      );
+    });
+  }
+
+  // title -> credit
+  function parseCredits(doc) {
+    return new Map((doc?.query?.pages || []).map((page) => [String(page.title).replace(/^File:/, ""), creditOf(page)]));
+  }
+
+  // "Photo" or "Image": the type and name of the file tell a logo, map or drawing apart
+  const NOT_PHOTO = /\blogos?\b|wordmark|\bmaps?\b|\bkarte\b|\bmapa\b|locator|\bflag of\b|coat of arms|\bemblem|\bseal of\b|diagram|floor ?plan|\bplan of\b|painting|drawing|engraving|lithograph|illustration/i;
+
+  function labelOf(url) {
+    const title = titleOf(url) || "";
+    return /\.(svg|gif)$/i.test(title) || NOT_PHOTO.test(title.replace(/[-.]+/g, " ")) ? "Image" : "Photo";
   }
 
   function cleanText(html) {
@@ -53,8 +84,10 @@
       .trim();
   }
 
-  function parseCredit(doc) {
-    const info = doc?.query?.pages?.[0]?.imageinfo?.[0];
+  const parseCredit = (doc) => creditOf(doc?.query?.pages?.[0]);
+
+  function creditOf(page) {
+    const info = page?.imageinfo?.[0];
     if (!info) return null;
     const meta = info.extmetadata || {};
     let author = cleanText(meta.Artist?.value).replace(/^(?:Author|Photographer)\s*:\s*/i, "");
@@ -65,5 +98,5 @@
     return { author, license, url };
   }
 
-  globalThis.PhotoAddress = { expand, fileOf, creditApiUrl, parseCredit };
+  globalThis.PhotoAddress = { expand, fileOf, titleOf, labelOf, creditApiUrl, creditRequests, parseCredit, parseCredits };
 })();

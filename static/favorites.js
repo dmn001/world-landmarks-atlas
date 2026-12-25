@@ -84,7 +84,7 @@
   const count = (places) => `${places.length.toLocaleString("en")} place${places.length === 1 ? "" : "s"}`;
   const dateText = (date) => date.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
   const SOURCES = "Descriptions from Wikipedia (CC BY-SA 4.0) and Wikidata.";
-  const PHOTO_SOURCES = "Photos from Wikimedia Commons and Wikipedia: the article of a place leads to the photographer and licence.";
+  const PHOTO_SOURCES = "Photos from Wikimedia Commons and Wikipedia. Where no credit is shown, the article of the place leads to the photographer and licence.";
   const TITLE = "My favorite places";
 
   function toText(places, urlOf, date) {
@@ -126,11 +126,18 @@
     return ends.at(-1) > 80 ? text.slice(0, ends.at(-1)) : `${text.slice(0, length).replace(/\s+\S*$/, "")}…`;
   }
 
-  // A page of its own, to print or to save as PDF
-  function toPage(places, urlOf, date) {
+  // A page of its own, to print or to save as PDF. creditOf gives { label, author, license, url } of a photo, if known
+  function toPage(places, urlOf, date, creditOf = () => null) {
+    const creditText = (place) => {
+      const credit = creditOf(place);
+      const text = credit && [credit.author, credit.license].filter(Boolean).join(" · ");
+      if (!text) return "";
+      const line = `${escape(credit.label || "Photo")}: ${escape(text)}`;
+      return `<figcaption>${credit.url ? `<a href="${escape(credit.url)}">${line}</a>` : line}</figcaption>`;
+    };
     const card = (place) => `
       <article>
-        ${place.photo ? `<img src="${escape(place.photo)}" alt="" />` : ""}
+        ${place.photo ? `<figure><img src="${escape(place.photo)}" alt="" />${creditText(place)}</figure>` : ""}
         <div>
           <h3><a href="${escape(urlOf(place))}">${escape(place.name)}</a></h3>
           <p class="facts">${[place.year, place.region].filter(Boolean).map(escape).join(" · ")}</p>
@@ -160,8 +167,10 @@
   .facts { color: #5a6876; font-size: 11px; }
   article { display: flex; gap: 14px; margin-bottom: 14px; break-inside: avoid; }
   article > div { min-width: 0; }
-  img { flex: none; width: 144px; height: 100px; border-radius: 6px; object-fit: cover; background: #e6ebf0; }
-  img.failed { display: none; }
+  figure { flex: none; width: 144px; margin: 0; }
+  figure:has(.failed) { display: none; }
+  figcaption { margin-top: 3px; color: #5a6876; font-size: 9px; line-height: 1.3; overflow-wrap: anywhere; }
+  img { display: block; width: 144px; height: 100px; border-radius: 6px; object-fit: cover; background: #e6ebf0; }
   footer { margin-top: 22px; padding-top: 8px; border-top: 1px solid #d5dce3; color: #5a6876; font-size: 10.5px; }
   button { padding: 9px 14px; border: 1px solid #b98a2f; border-radius: 8px; background: #fff8e8; color: #7a5410; font: 600 13px Inter, system-ui, sans-serif; cursor: pointer; }
   @page { margin: 14mm; }

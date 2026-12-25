@@ -878,7 +878,7 @@ html, body {
 .today-photo .today-tile i { height: 13px; color: #ffffff; font-size: 0.56rem; line-height: 13px; letter-spacing: 0.06em; }
 .today-text { min-width: 0; align-self: center; font-size: 0.79rem; line-height: 1.4; color: var(--text-body); }
 .today-text small { display: block; padding-right: 24px; color: var(--accent); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
-.today-text strong { display: block; margin: 2px 0 3px; font-family: "Playfair Display", Georgia, serif; font-size: 1.08rem; line-height: 1.25; color: var(--text-main); }
+.today-text strong { display: block; margin: 2px 0 3px; padding-right: 36px; /* room for the close button */ font-family: "Playfair Display", Georgia, serif; font-size: 1.08rem; line-height: 1.25; color: var(--text-main); }
 .favorites-panel {
   position: absolute;
   top: 52px;
@@ -2103,6 +2103,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
     max-width: 420px;
   }
   .app-shell.dock-hidden .today-card { bottom: 48px; }
+  .today-text :is(small, strong) { padding-right: 38px; }
   .favorites-panel {
     top: 8px;
     left: calc(8px + env(safe-area-inset-left));

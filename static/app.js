@@ -3520,6 +3520,19 @@
     return photoCreditInFlight.get(apiUrl);
   }
 
+  // Credits of many photos: photo address -> { author, license, url }. Without those that do not come in time
+  async function resolvePhotoCredits(srcs, ms) {
+    const found = new Map();
+    const answers = PhotoAddress.creditRequests(srcs).map((url) =>
+      fetch(url)
+        .then((res) => (res.ok ? res.json() : null))
+        .then((doc) => PhotoAddress.parseCredits(doc).forEach((credit, title) => found.set(title, credit)))
+        .catch((e) => console.warn("Photo credits not loaded:", e))
+    );
+    await Promise.race([Promise.all(answers), new Promise((resolve) => setTimeout(resolve, ms))]);
+    return new Map(srcs.map((src) => [src, found.get(PhotoAddress.titleOf(src))]).filter(([, credit]) => credit));
+  }
+
   function showDetailPhotoCredit(reqId, src) {
     resolvePhotoCredit(src).then((credit) => {
       if (!credit || state.selectedId !== reqId) return;
@@ -3528,7 +3541,7 @@
       if (!img || !creditEl || img.getAttribute("src") !== src) return;
       const parts = [credit.author, credit.license].filter(Boolean);
       if (!parts.length) return;
-      const text = `Photo: ${parts.join(" · ")}`;
+      const text = `${PhotoAddress.labelOf(src)}: ${parts.join(" · ")}`;
       const tip = credit.url ? `${text} (open file page)` : text;
       creditEl.innerHTML = credit.url
         ? `<a href="${escapeHtml(credit.url)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(tip)}">${escapeHtml(text)}</a>`
@@ -3975,7 +3988,12 @@
       showFavorites();
       return;
     }
-    page.document.write(Favorites.toPage(favorites, favoriteUrl, new Date()));
+    page.document.body.textContent = "Preparing your page…";
+    const credits = await resolvePhotoCredits(favorites.map(({ photo }) => photo).filter(Boolean), 6000);
+    if (page.closed) return;
+    const creditOf = ({ photo }) => credits.has(photo) && { ...credits.get(photo), label: PhotoAddress.labelOf(photo) };
+    page.document.open();
+    page.document.write(Favorites.toPage(favorites, favoriteUrl, new Date(), creditOf));
     page.document.close();
     const photos = [...page.document.images].map(
       (img) =>
