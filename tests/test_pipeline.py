@@ -1,5 +1,6 @@
 import bz2
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -570,6 +571,29 @@ class ServedExtrasTest(unittest.TestCase):
             self.assertTrue(about["note"].endswith("."))
             places = client.get(f"/api/atlas/world/region/{about['home']}").get_json()["landmarks"]
             self.assertTrue([p for p in places if point_in_geom(p["lng"], p["lat"], area["geometry"])], about["name"])
+
+    def test_every_country_has_a_card(self) -> None:
+        client = app.test_client()
+        cards = client.get("/static/countries.json").get_json()
+        slugs = {r["slug"] for g in client.get("/api/atlas/world/meta").get_json()["grouped"] for r in g["items"]}
+        self.assertEqual(slugs - cards.keys(), set(), "run scripts/build_countries.py")
+        for slug, card in cards.items():
+            self.assertTrue(card["name"] and card["article"], slug)
+            self.assertNotRegex(card["name"], r"^Q\d+$|\(", slug)
+            if anthem := card.get("anthem"):
+                self.assertTrue(anthem["url"].startswith("https://upload.wikimedia.org/") and "?" not in anthem["url"], slug)
+                self.assertRegex(anthem["licence"], r"(?i)public domain|cc0|cc by", slug)
+        members = [cards[slug] for slug in UN_MEMBERS]
+        self.assertEqual([c["name"] for c in members if not all(c.get(key) for key in ("flag", "capital", "people", "area", "languages", "money"))], [])
+        self.assertGreater(sum("anthem" in c for c in members), 180)
+        self.assertEqual(max(members, key=lambda c: c["people"][0])["name"], "India")
+
+    def test_las_vegas_has_stored_photos(self) -> None:
+        client = app.test_client()
+        photos = client.get("/api/atlas/vegas/photos/strip").get_json()
+        self.assertEqual(len(photos), 48)
+        self.assertEqual([place for place, photo in photos.items() if not photo], ["hard-rock-guitar"])
+        self.assertEqual([p for p in photos.values() if p and not re.match(r"^(en/)?[0-9a-f]{2}/[^/]+$", p)], [])
 
     def test_small_countries_have_true_outlines(self) -> None:
         client = app.test_client()

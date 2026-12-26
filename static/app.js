@@ -4,6 +4,7 @@
   // Keep in sync with the phone media query in style.css
   const MOBILE_QUERY = window.matchMedia("(max-width: 900px), (max-height: 500px)");
   const CAPITALS_URL = new URL("capitals.json?v=3", document.currentScript.src);
+  const COUNTRIES_URL = new URL("countries.json?v=1", document.currentScript.src);
   const DISPUTED_URL = new URL("disputed.json?v=1", document.currentScript.src);
   const DAYS_URL = new URL("days.json?v=4", document.currentScript.src);
   const HOVER_QUERY = window.matchMedia("(hover: hover)");
@@ -126,6 +127,7 @@
     photoSpots: ["map", "edge"].includes(saved.photoSpots) ? saved.photoSpots : "auto", // where photos go
     todaySeen: saved.todaySeen || null, // the last day on which today's landmark was visited or closed
     hoverCards: Boolean(saved.hoverCards), // else a place opens on a click only
+    countryCards: saved.countryCards !== false, // the card of a country opens when it is chosen
     showBorders: saved.showBorders !== undefined ? Boolean(saved.showBorders) : true,
     showRegionNames: Boolean(saved.showRegionNames), // of the countries in the world atlas
     showPartNames: saved.showPartNames !== false, // of the states or provinces in a country
@@ -249,6 +251,7 @@
         showPhotos: state.showPhotos,
         hintSeen: state.hintSeen,
         hoverCards: state.hoverCards,
+        countryCards: state.countryCards,
         todaySeen: state.todaySeen,
         photoSpots: state.photoSpots,
         showBorders: state.showBorders,
@@ -564,6 +567,7 @@
     labelsBtn.classList.toggle("is-active", state.showLabels);
     photosBtn.classList.toggle("is-active", state.showPhotos);
     syncPhotoSpots();
+    document.getElementById("countryCardsBtn").classList.toggle("is-active", state.countryCards);
     hoverCardsBtn.classList.toggle("is-active", state.hoverCards);
     terrainBtn.classList.toggle("is-active", state.terrainOn);
     document.getElementById("map").classList.toggle("hide-labels", !state.showLabels);
@@ -596,6 +600,10 @@
   mapTrail.addEventListener("click", (e) => {
     const step = e.target.closest("button");
     if (step?.id === "roundMapBtn") showRoundMap();
+    else if (step?.id === "aboutCountryBtn") {
+      if (state.selectedId) closeDetailBtn.click();
+      openCountryCard(countryCard ? null : chosenCountry());
+    }
     else if (step) goTo(step.dataset.atlas, step.dataset.slug, { keepFilters: true });
   });
 
@@ -619,6 +627,7 @@
       )
       .join('<span aria-hidden="true">›</span>');
     if (atlas) mapTrail.innerHTML += `<button type="button" class="map-trail-more" data-atlas="${atlas}" data-slug="all-${atlas}">Show regions</button>`;
+    if (chosenCountry()) mapTrail.innerHTML += '<button type="button" id="aboutCountryBtn" class="map-trail-more">About</button>';
     if (hasRoundMap() && !roundMap) mapTrail.innerHTML += '<button type="button" id="roundMapBtn" class="map-trail-more">Round map</button>';
   }
 
@@ -775,7 +784,7 @@
     if (atlas === "vegas" || !meta || meta.atlas !== atlas) return Promise.resolve(null);
     loadStoredPhotos(atlas, meta.allSlug);
     if (!wholeAtlases.has(atlas)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=20`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=21`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -3599,7 +3608,7 @@
   function fetchStoredPhotos(atlas, slug) {
     const key = `${atlas}/${slug}`;
     if (!photoFiles.has(key)) {
-      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=8`, { priority: "low" })
+      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=9`, { priority: "low" })
         .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`HTTP ${res.status}`))))
         .then((photos) => Object.entries(photos).forEach(([id, short]) => storePhoto(id, short)))
         .catch((e) => {
@@ -3796,11 +3805,18 @@
     updatePickRing(item);
     if (speaking && speaking.id !== item?.id) stopSpeaking();
     // The photos around the edge make room for the card, and take it back when the card closes
-    if (photosAtEdge && detailCard.classList.contains("hidden") === Boolean(item)) schedulePhotoPins(0);
+    if (item) countryCard = null;
+    if (photosAtEdge && detailCard.classList.contains("hidden") === Boolean(item || countryCard)) schedulePhotoPins(0);
     if (!item) {
-      detailCard.classList.add("hidden");
+      if (countryCard) renderCountryCard();
+      else {
+        stopAnthem();
+        detailCard.classList.add("hidden");
+      }
       return;
     }
+    stopAnthem();
+    delete detailContent.dataset.country;
 
     const era = state.eras.find((e) => e.id === item.era);
     const tag = tagInfo(item);
@@ -3949,6 +3965,144 @@
       }
     });
   }
+
+  /* ---------------- CARD OF A COUNTRY ---------------- */
+
+  // static/countries.json has the facts, see scripts/build_countries.py. The introduction comes from Wikipedia, as for places
+  let countryCard = null; // the country whose card is open
+  let countriesFile = null;
+  let anthem = null; // the recording that is playing
+
+  // The country on screen, also when it is shown by region
+  function chosenCountry() {
+    const { atlas, region, meta } = state;
+    if (!region || atlas === "vegas") return null;
+    if (atlas === "world") return region.isOverview ? null : region.slug;
+    return region.slug === meta.allSlug ? HOME_COUNTRY[atlas] : null;
+  }
+
+  function openCountryCard(slug) {
+    if (state.selectedId && slug) return;
+    countryCard = slug;
+    renderDetailCard();
+  }
+
+  const countWords = (n) =>
+    n >= 1e9 ? `${(n / 1e9).toFixed(2)} billion` : n >= 1e6 ? `${(n / 1e6).toFixed(n >= 1e7 ? 0 : 1)} million` : n.toLocaleString("en");
+
+  // The first sentences, up to some length
+  function shortIntro(text) {
+    const cut = text.length > 330 ? text.slice(0, 330).lastIndexOf(". ") : -1;
+    return cut > 80 ? text.slice(0, cut + 1) : text;
+  }
+
+  async function renderCountryCard() {
+    const slug = countryCard;
+    if (detailContent.dataset.country === slug && !detailCard.classList.contains("hidden")) return;
+    countriesFile ||= fetchJson(COUNTRIES_URL).catch((e) => {
+      console.warn("Countries not loaded:", e);
+      countriesFile = null;
+      return null;
+    });
+    const country = (await countriesFile)?.[slug];
+    if (countryCard !== slug || state.selectedId) return;
+    if (!country) {
+      detailCard.classList.add("hidden");
+      return;
+    }
+    stopAnthem();
+    detailContent.dataset.country = slug;
+    const split = ownAtlas(slug);
+    const areas = (disputedAreas?.features || []).map((area) => area.properties).filter((area) => area.home === slug || area.also.includes(slug));
+    const wikiUrl = `https://en.wikipedia.org/wiki/${encodeURIComponent(country.article.replace(/ /g, "_"))}`;
+    const facts = [
+      ["Capital", country.capital],
+      ["People", country.people && `${countWords(country.people[0])} <small>(${country.people[1]})</small>`, true],
+      ["Size", country.area && `${country.area.toLocaleString("en")} km²`],
+      ["Languages", country.languages && country.languages.join(", ") + (country.moreLanguages ? ` and ${country.moreLanguages} more` : "")],
+      ["Money", country.money?.join(", ")],
+    ].filter(([, value]) => value);
+    const sound = country.anthem;
+    detailContent.innerHTML = `
+      ${country.flag ? `<div class="country-flag"><img src="${escapeHtml(PhotoAddress.expand(country.flag))}" alt="Flag of ${escapeHtml(country.name)}" /></div>` : ""}
+      <h2 class="detail-title">${escapeHtml(country.name)}</h2>
+      ${country.belongs ? `<p class="country-belongs">${escapeHtml(country.belongs)}</p>` : ""}
+      ${country.status ? `<div class="detail-disputed"><b>Status</b>${escapeHtml(country.status)}</div>` : ""}
+      ${areas.map((area) => `<div class="detail-disputed"><b>Disputed territory · ${escapeHtml(area.name)}</b>${escapeHtml(area.note)}</div>`).join("")}
+      <p id="countryIntro" class="detail-summary"></p>
+      <div class="country-actions">
+        ${sound ? `<button id="anthemBtn" class="county-jump-btn" type="button" title="${escapeHtml(`${sound.name}, ${formatSeconds(sound.seconds)}`)}">▶ Anthem</button>` : ""}
+        <button id="countryHistoryBtn" class="county-jump-btn" type="button">History</button>
+        <button id="countryQuizBtn" class="county-jump-btn" type="button">Quiz</button>
+        ${split && state.atlas === "world" ? '<button id="countryRegionsBtn" class="county-jump-btn" type="button">Show regions</button>' : ""}
+      </div>
+      <p id="anthemNote" class="country-anthem hidden" role="status"></p>
+      <dl class="country-facts">${facts.map(([name, value, isHtml]) => `<dt>${name}</dt><dd>${isHtml ? value : escapeHtml(value)}</dd>`).join("")}</dl>
+      <div id="countryBest" class="country-best"></div>
+      <div class="detail-links">
+        <a class="ext-link-btn wiki-btn" href="${escapeHtml(wikiUrl)}" target="_blank" rel="noopener noreferrer">Wikipedia ↗</a>
+        <a class="ext-link-btn google-btn" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(country.name)}" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+      </div>`;
+    detailCard.classList.remove("hidden");
+    detailCard.scrollTop = 0;
+    document.getElementById("anthemBtn")?.addEventListener("click", () => toggleAnthem(sound));
+    document.getElementById("countryHistoryBtn").addEventListener("click", () => startHistory());
+    document.getElementById("countryQuizBtn").addEventListener("click", () => startQuiz(split ? `regions:${split}:all-${split}` : "view"));
+    document.getElementById("countryRegionsBtn")?.addEventListener("click", () => goTo(split, `all-${split}`, { keepFilters: true }));
+
+    resolveWikipediaInfo({ id: `country-${slug}`, name: country.name, wikipediaUrl: wikiUrl }).then(({ extract }) => {
+      const intro = document.getElementById("countryIntro");
+      if (extract && intro && countryCard === slug) intro.textContent = shortIntro(extract);
+    });
+    await photoFile;
+    if (countryCard !== slug || state.selectedId) return;
+    const best = [...(state.region.landmarks || [])]
+      .filter((item) => knownPhoto(item)?.img && !disputedAreaOf(item)?.properties.also.includes(slug))
+      .sort((a, b) => b.notability - a.notability)
+      .slice(0, 6);
+    const holder = document.getElementById("countryBest");
+    holder.innerHTML = best
+      .map((item) => `<button type="button" data-id="${escapeHtml(item.id)}" title="${escapeHtml(item.name)}"><img src="${escapeHtml(knownPhoto(item).img)}" alt="" loading="lazy" /><span>${escapeHtml(item.name)}</span></button>`)
+      .join("");
+    holder.querySelectorAll("button").forEach((button) => {
+      button.querySelector("img").addEventListener("error", () => button.remove());
+      button.addEventListener("click", () => selectLandmark(button.dataset.id, true));
+    });
+  }
+
+  const formatSeconds = (seconds) => `${Math.floor(seconds / 60)}:${String(Math.round(seconds) % 60).padStart(2, "0")}`;
+
+  // Only ever plays after a click
+  function toggleAnthem(sound) {
+    if (anthem) return stopAnthem();
+    stopSpeaking();
+    const audio = new Audio(sound.url);
+    anthem = audio;
+    const button = document.getElementById("anthemBtn");
+    const note = document.getElementById("anthemNote");
+    button.textContent = "■ Stop";
+    note.classList.remove("hidden");
+    note.innerHTML = `♪ ${escapeHtml(sound.name)} · <a href="${escapeHtml(sound.page)}" target="_blank" rel="noopener noreferrer">${escapeHtml([sound.maker, sound.licence].filter(Boolean).join(", "))}</a>`;
+    const failed = () => {
+      if (anthem !== audio) return;
+      stopAnthem();
+      note.textContent = "The recording could not be played.";
+      note.classList.remove("hidden");
+    };
+    audio.addEventListener("ended", () => anthem === audio && stopAnthem());
+    audio.addEventListener("error", failed);
+    audio.play().catch(failed);
+  }
+
+  function stopAnthem() {
+    if (!anthem) return;
+    anthem.pause();
+    anthem = null;
+    const button = document.getElementById("anthemBtn");
+    if (button) button.textContent = "▶ Anthem";
+    document.getElementById("anthemNote")?.classList.add("hidden");
+  }
+  window.addEventListener("pagehide", stopAnthem);
 
   /* ---------------- FAVORITES (see favorites.js) ---------------- */
 
@@ -4526,7 +4680,7 @@
     await bordersOnTheWay.get(key);
   }
 
-  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=20`;
+  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=21`;
 
   const areaText = (km2) => `${km2 < 10 ? km2 : Math.round(km2).toLocaleString("en")} km²`;
 
@@ -4720,6 +4874,8 @@
     // While the camera flies to the new region, list all of it; moveend then narrows it to the view
     state.viewIds = state.viewOnly && !mlMap.isMoving() ? findIdsInView() : null;
     if (isInitialLoad && link) linkShown = { ...state };
+    // On a phone it would cover the map, and is one tap away
+    if (!isInitialLoad) countryCard = state.countryCards && !replay && !MOBILE_QUERY.matches ? chosenCountry() : null;
     savePrefs();
     renderAll();
     if (replay) startHistory(replay);
@@ -4863,6 +5019,7 @@
   closeDetailBtn.addEventListener("click", () => {
     cancelHoverPreview();
     state.selectedId = null;
+    countryCard = null;
     savePrefs();
     renderAll();
     if (historyRun) closeHistoryCard();
@@ -4898,6 +5055,13 @@
     state.hoverCards = !state.hoverCards;
     hoverCardsBtn.classList.toggle("is-active", state.hoverCards);
     cancelHoverPreview();
+    savePrefs();
+  });
+
+  document.getElementById("countryCardsBtn").addEventListener("click", (e) => {
+    state.countryCards = !state.countryCards;
+    e.currentTarget.classList.toggle("is-active", state.countryCards);
+    openCountryCard(state.countryCards ? chosenCountry() : null); // shows at once what the switch does
     savePrefs();
   });
 
@@ -5182,7 +5346,7 @@
     };
     // Few places say little about the size of a country, and some islands far away should not make the rest tiny
     const fits = spots.length < 4 ? [] : [0, 0.04].map(fit);
-    const best = world ? fits[0] : fits.find(({ zoom }) => zoom > own.zoom - 1.2);
+    const best = world || state.atlas === "vegas" ? fits[0] : fits.find(({ zoom }) => zoom > own.zoom - 1.2);
     if (!best) return { center: own.center, zoom: own.zoom - 0.6, padding };
     const { x, y, zoom } = best;
     const { lng, lat } = new maplibregl.MercatorCoordinate((x[0] + x[1]) / 2, (y[0] + y[1]) / 2).toLngLat();
@@ -5319,7 +5483,7 @@
     stopSpeaking();
     closeFavorites();
     setOptionsOpen(false);
-    if (state.selectedId) closeDetailBtn.click();
+    if (state.selectedId || countryCard) closeDetailBtn.click();
     const from = places.length ? Math.max(0, places[0].pos / 1000 - HISTORY_LEAD) : 0; // no empty centuries first
     const show = { places, from, at: replay?.at || from, ms: HISTORY_MS, clock: 0, last: null, paused: Boolean(replay?.paused), lit: -1, counted: 0, face: -1, frame: 0, marker: null, faces: [], camera: null };
     historyRun = show;
@@ -6009,6 +6173,8 @@
       return;
     }
     const [kind, atlas, slug] = set === "view" ? ["view", state.atlas, state.region.slug] : set === "favorites" ? ["favorites", "world", "all-world"] : set.split(":");
+    countryCard = null;
+    renderDetailCard();
     const run = { places, phase: "loading", set, was3D: quizRunning() ? quiz.was3D : state.is3D };
     quiz = run;
     if (state.orbiting) setOrbiting(false);
@@ -6607,7 +6773,7 @@
     else if (favoritesShown) closeFavorites();
     else if (quiz) stopQuiz();
     else if (tourActive) stopTour();
-    else if (!optionsOpen && state.selectedId && e.target !== searchInput) closeDetailBtn.click();
+    else if (!optionsOpen && (state.selectedId || countryCard) && e.target !== searchInput) closeDetailBtn.click();
     if (MOBILE_QUERY.matches && state.sheetOpen) setSidebarOpen(false);
   });
   themeBtn.addEventListener("click", () => {

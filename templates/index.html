@@ -48,7 +48,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=54" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=55" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -199,6 +199,7 @@
             <button class="action-btn menu-btn" type="button" aria-expanded="false" aria-controls="settingsPanel" title="Appearance and behaviour">Settings ▾</button>
             <div id="settingsPanel" class="menu-panel" data-title="Settings">
               <button id="hoverCardsBtn" class="action-btn switch" title="Open the card of a place when the mouse rests on it. Off: click a place to open its card">Hover cards</button>
+              <button id="countryCardsBtn" class="action-btn switch" type="button" title="Open the card of a country when you choose it: flag, facts, best-known landmarks and anthem">Country cards</button>
               <button id="themeBtn" class="action-btn" type="button" title="Switch between light and dark mode">Light mode</button>
               <div class="text-size" role="group" aria-label="Text size of the list and place details">
                 <button id="textSmallerBtn" class="action-btn" type="button" title="Smaller text in the list and place details" aria-label="Smaller text">−</button>
@@ -369,6 +370,6 @@
   <script src="{{ url_for('static', filename='photos.js') }}?v=3"></script>
   <script src="{{ url_for('static', filename='photo-layout.js') }}?v=10"></script>
   <script src="{{ url_for('static', filename='favorites.js') }}?v=2"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=78"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=79"></script>
 </body>
 </html>

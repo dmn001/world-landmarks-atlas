@@ -99,6 +99,7 @@ After exporting the world atlas, run these scripts:
 - `python scripts/apply_country_fixes.py`. Moves places that rough borders put under a neighbouring country, listed in `data/country-fixes.json`, as Fisht Olympic Stadium under Georgia. Run it after building the atlases of countries.
 - `python scripts/build_disputed_areas.py`. Draws Crimea, the Golan Heights and the line through Jerusalem as the United Nations and most countries see them, from `data/disputed-areas.geojson`; Natural Earth draws who controls the land. Run it after `apply_country_fixes.py`, then `python scripts/build_borders.py --only-light`.
 - `python scripts/build_sizes.py`. Adds the size of each country and region to the index files, which the scripts above write without it.
+- `python scripts/build_countries.py --borders ne_10m_admin_0_countries_lakes.geojson`. Collects the facts for the cards of countries. Only needed for new countries, or once a year for the population.
 - `python scripts/build_photos.py`. New places have no stored photo address yet; until then the app asks Wikipedia for each one.
 
 If a famous place is missing, look up its `p31_qids` in the `entities` table: its type is probably not in `P31_CATEGORY_MAP`. Railway stations, rivers, islands and neighbourhoods are left out on purpose. Types that also cover institutions (a university is a "building complex") belong in `BROAD_TYPE_MATCHES` as well.

@@ -81,6 +81,8 @@ def all_titles():
     for path in [*DATA_DIR.glob("*/regions/*.json"), *DATA_DIR.glob("uk/counties/*.json")]:
         for place in json.loads(path.read_text(encoding="utf-8"))["landmarks"]:
             add(place)
+    for place in json.loads((DATA_DIR / "vegas" / "hotels.json").read_text(encoding="utf-8"))["hotels"]:
+        add(place)
     main = set(known)
     for path in DATA_DIR.glob("*/extras.json"):
         doc = json.loads(path.read_text(encoding="utf-8"))

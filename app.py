@@ -275,6 +275,7 @@ def load_vegas_region():
             "replaces": h.get("replaces"),
             "replacedBy": h.get("replacedBy"),
             "summary": h["summary"],
+            "wikipediaUrl": h.get("wikipediaUrl"),
             "regionSlug": "strip",
             "regionName": "Las Vegas Strip",
             "groupName": "Nevada, USA",
