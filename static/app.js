@@ -606,12 +606,13 @@
 
   regionsMenu.insertAdjacentHTML(
     "beforeend",
-    Object.entries(SPLIT_COUNTRIES).map(([atlas, name]) => `<option value="${atlas}">${name}</option>`).join("")
+    `<optgroup label="Close-up"><option value="vegas">★ Las Vegas Strip</option></optgroup>
+     <optgroup label="Countries by region">${Object.entries(SPLIT_COUNTRIES).map(([atlas, name]) => `<option value="${atlas}">${name}</option>`).join("")}</optgroup>`
   );
   regionsMenu.addEventListener("change", () => {
     const atlas = regionsMenu.value;
     regionsMenu.value = ""; // so that the same country can be picked again
-    goTo(atlas, `all-${atlas}`);
+    goTo(atlas, atlas === "vegas" ? "strip" : `all-${atlas}`);
   });
   mapTrail.addEventListener("click", (e) => {
     const step = e.target.closest("button");
@@ -663,7 +664,7 @@
   function updateAtlasTabsUI() {
     const slug = state.region ? state.region.slug : "";
     // The USA and UK have their own tabs
-    regionsMenu.classList.toggle("active", state.atlas in SPLIT_COUNTRIES && !document.querySelector(`button.atlas-tab[data-atlas="${state.atlas}"]`));
+    regionsMenu.classList.toggle("active", state.atlas !== "world" && !document.querySelector(`button.atlas-tab[data-atlas="${state.atlas}"]`));
     document.querySelectorAll("button.atlas-tab").forEach((btn) => {
       const isEuropeTab = btn.dataset.start === "group-europe";
       let active = false;

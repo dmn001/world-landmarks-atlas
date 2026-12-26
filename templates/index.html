@@ -48,7 +48,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=60" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=61" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -58,11 +58,9 @@
       <button class="atlas-tab" data-atlas="world" data-start="group-europe" role="tab">Europe</button>
       <button class="atlas-tab" data-atlas="us" data-start="all-us" role="tab">USA</button>
       <button class="atlas-tab" data-atlas="uk" data-start="all-uk" role="tab">UK</button>
-      <select id="regionsMenu" class="atlas-tab atlas-tab-menu" aria-label="Show the regions of a country" title="Show the states, provinces or regions of a country">
+      <select id="regionsMenu" class="atlas-tab atlas-tab-menu" aria-label="Las Vegas, and countries by region" title="The Las Vegas Strip up close, and countries by state, province or region">
         <option value="" selected disabled hidden>Regions ▾</option>
       </select>
-      <span class="atlas-divider" aria-hidden="true"></span>
-      <button class="atlas-tab atlas-tab-spotlight" data-atlas="vegas" data-start="strip" role="tab" title="Featured Street-Level Deep Dive: Las Vegas Strip (1941–2028)">★ Vegas</button>
     </nav>
 
     <!-- Left Sidebar -->
@@ -380,6 +378,6 @@
   <script src="{{ url_for('static', filename='photos.js') }}?v=3"></script>
   <script src="{{ url_for('static', filename='photo-layout.js') }}?v=10"></script>
   <script src="{{ url_for('static', filename='favorites.js') }}?v=2"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=85"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=86"></script>
 </body>
 </html>

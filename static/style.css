@@ -33,7 +33,6 @@
   --map-bg: #0d161e;
   --space-bg: radial-gradient(circle at 50% 45%, #16283a, #04070b 70%);
   --text-body: #dbe6ef;
-  --spotlight: #f3cf86;
   --link-blue: #7dd3fc;
   --dot-ring: #0b1116;
   --label-bg: rgba(10, 16, 23, 0.88);
@@ -70,7 +69,6 @@
   --map-bg: #dfe8ee;
   --space-bg: radial-gradient(circle at 50% 45%, #ffffff, #c9d6e0 75%);
   --text-body: #2b3d4d;
-  --spotlight: #8a5a00;
   --link-blue: #0369a1;
   --dot-ring: #ffffff;
   --label-bg: rgba(255, 255, 255, 0.93);
@@ -163,7 +161,7 @@ html, body {
 
 .atlas-switcher {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr)) auto 1px auto;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.3fr);
   align-items: center;
   gap: 4px;
   padding: 8px 10px;
@@ -172,12 +170,6 @@ html, body {
   border-right: 1px solid var(--border);
   grid-column: 1;
   grid-row: 1;
-}
-
-.atlas-divider {
-  width: 1px;
-  height: 18px;
-  background: rgba(var(--tint), 0.16);
 }
 
 .atlas-tab {
@@ -200,14 +192,7 @@ html, body {
   text-align-last: center;
   outline-offset: 1px;
 }
-.atlas-tab-menu option { background: var(--bg-solid); color: var(--text-main); text-align: left; }
-
-.atlas-tab-spotlight {
-  padding: 6px 9px;
-  border-color: rgba(var(--accent-rgb), 0.25);
-  background: rgba(var(--accent-rgb), 0.07);
-  color: var(--spotlight);
-}
+.atlas-tab-menu :is(option, optgroup) { background: var(--bg-solid); color: var(--text-main); text-align: left; }
 
 .atlas-tab:hover {
   color: var(--text-main);
@@ -2151,7 +2136,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .app-shell .atlas-switcher,
   .app-shell.sidebar-collapsed .atlas-switcher {
     display: grid;
-    grid-template-columns: repeat(5, auto) 1px auto;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.3fr);
     justify-content: stretch;
     border-right: none;
     padding: calc(6px + env(safe-area-inset-top)) calc(8px + env(safe-area-inset-right)) 6px calc(8px + env(safe-area-inset-left));
@@ -2378,7 +2363,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
 @media (min-width: 600px) and (max-width: 900px) and (min-height: 501px) {
   .app-shell .atlas-switcher,
   .app-shell.sidebar-collapsed .atlas-switcher {
-    grid-template-columns: repeat(5, minmax(0, 112px)) 1px minmax(0, 112px);
+    grid-template-columns: repeat(5, minmax(0, 112px));
     justify-content: center;
     gap: 6px;
     position: fixed;
