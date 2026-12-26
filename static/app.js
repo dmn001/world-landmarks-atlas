@@ -658,7 +658,7 @@
     const cacheKey = `${atlas}/${key}`;
     if (!extraTiles.has(cacheKey)) {
       const regions = new Map(meta.grouped.flatMap((g) => g.items.map((r) => [r.slug, { name: r.name, group: g.group }])));
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=15`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=16`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -771,7 +771,7 @@
     if (atlas === "vegas" || !meta || meta.atlas !== atlas) return Promise.resolve(null);
     loadStoredPhotos(atlas, meta.allSlug);
     if (!wholeAtlases.has(atlas)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=13`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=14`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -3526,7 +3526,7 @@
   function fetchStoredPhotos(atlas, slug) {
     const key = `${atlas}/${slug}`;
     if (!photoFiles.has(key)) {
-      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=2`, { priority: "low" })
+      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=3`, { priority: "low" })
         .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`HTTP ${res.status}`))))
         .then((photos) => Object.entries(photos).forEach(([id, short]) => storePhoto(id, short)))
         .catch((e) => {
@@ -3542,15 +3542,16 @@
     photoFile = Promise.race([fetchStoredPhotos(atlas, slug), new Promise((resolve) => setTimeout(resolve, PHOTO_FILE_WAIT_MS))]);
   }
 
-  // The latest answer of Wikipedia, else what is stored, else undefined
+  // What is stored, else the answer of Wikipedia, else undefined. Stored ones go first, as some are chosen by hand
+  // where Wikipedia shows a logo or a flag
   function knownPhoto(item) {
-    const live = wikiImageCache.get(item.id);
-    return !live?.img && storedPhotos.has(item.id) ? { img: storedPhotos.get(item.id) } : live;
+    const stored = storedPhotos.get(item.id);
+    return stored ? { img: stored } : wikiImageCache.get(item.id) || (storedPhotos.has(item.id) ? { img: null } : undefined);
   }
 
   // A stored address that does not work: true the first time, and then Wikipedia is asked for the present one
   function dropStoredPhoto(item, src) {
-    if (storedPhotos.get(item.id) !== src || wikiImageCache.get(item.id)?.img === src) return false;
+    if (!src || storedPhotos.get(item.id) !== src) return false;
     return storedPhotos.delete(item.id);
   }
 
@@ -3737,6 +3738,8 @@
         state.atlas === "vegas" ? `${item.name.replace(/\s*\([^)]+\)/g, "")} Las Vegas` : item.name
       )}`;
     const googleUrl = `https://www.google.com/search?q=${encodeURIComponent(`${item.name} ${regName}`)}`;
+    // By name, as a position alone would open without its hours and reviews
+    const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([item.name.replace(/\s*\([^)]+\)/g, ""), state.atlas === "vegas" ? "Las Vegas" : regName].filter(Boolean).join(", "))}`;
     const showRegionJump = Boolean(state.atlas !== "vegas" && spansRegions() && item.regionSlug);
     const rankLabel = item._viewRank && state.viewOnly
       ? `#${item._viewRank} in this view`
@@ -3809,8 +3812,11 @@
         <a id="wikiLinkBtn" class="ext-link-btn wiki-btn" href="${escapeHtml(wikiUrl)}" target="_blank" rel="noopener noreferrer">
           Wikipedia ↗
         </a>
-        <a class="ext-link-btn google-btn" href="${escapeHtml(googleUrl)}" target="_blank" rel="noopener noreferrer">
-          Google Search ↗
+        <a class="ext-link-btn google-btn" href="${escapeHtml(googleUrl)}" target="_blank" rel="noopener noreferrer" title="Search Google for this place">
+          Google ↗
+        </a>
+        <a class="ext-link-btn google-btn" href="${escapeHtml(mapsUrl)}" target="_blank" rel="noopener noreferrer" title="Opening hours, reviews, what is nearby and the way there">
+          Google Maps ↗
         </a>
       </div>
     `;
@@ -3836,9 +3842,9 @@
       showDetailPhotoCredit(reqId, stored);
     }
     resolveWikipediaInfo(item).then(async (res) => {
-      if (!res.img) await photoFile; // then a stored one may still be on its way
+      await photoFile; // a stored one goes first, and may still be on its way
       if (state.selectedId !== reqId) return;
-      const photo = res.img || knownPhoto(item)?.img;
+      const photo = knownPhoto(item)?.img;
       const wrap = document.getElementById("detailPhotoWrap");
       const img = document.getElementById("detailPhoto");
       const wikiBtn = document.getElementById("wikiLinkBtn");
@@ -3850,7 +3856,13 @@
       }
       if (photo) {
         img.onload = () => wrap.classList.add("loaded");
-        img.onerror = () => wrap.classList.add("hidden");
+        img.onerror = () => {
+          const other = dropStoredPhoto(item, photo) && res.img !== photo && res.img;
+          if (!other) return wrap.classList.add("hidden");
+          img.onerror = () => wrap.classList.add("hidden");
+          img.src = other;
+          showDetailPhotoCredit(reqId, other);
+        };
         if (img.src !== photo || (img.complete && !img.naturalWidth)) {
           document.getElementById("detailPhotoCredit")?.classList.add("hidden");
           img.src = photo;
@@ -4438,7 +4450,7 @@
     await bordersOnTheWay.get(key);
   }
 
-  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=13`;
+  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=14`;
 
   function populateRegionSelect(meta) {
     if (state.atlas === "vegas") {

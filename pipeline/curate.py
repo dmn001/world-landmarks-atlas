@@ -22,6 +22,7 @@ from .config import (
     ATTRACTION_QIDS,
     BROAD_TYPE_MATCHES,
     CATEGORY_PRIORITY,
+    COORDINATE_FIXES,
     COUNTRY_FALLBACK,
     DEDUP_PROTECTED_SCORE,
     DEDUP_PROTECTED_SITELINKS,
@@ -280,6 +281,7 @@ def curate_from_db(
             views,
         ) = row
 
+        lat, lng = COORDINATE_FIXES.get(qid, (lat, lng))
         country_qid = country_qid or COUNTRY_FALLBACK.get(qid, "")
         if not country_qid:
             continue

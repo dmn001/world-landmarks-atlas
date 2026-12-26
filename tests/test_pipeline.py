@@ -241,6 +241,16 @@ class TestOfflinePipeline(unittest.TestCase):
         self.assertEqual([lm.name for lm in curate_from_db(db)["Q145"]], ["Alton Towers"])
         self.assertEqual(fill_coordinates(db, fetch=fetch), (0, 0))  # nothing left to look up
 
+    def test_wrong_wikidata_coordinates_are_corrected(self):
+        dump = self.root / "library.json"
+        library = make_wd_item("Q219555", "New York Public Library", "New York Public Library", 60, 40.712775, -74.005973, "Q30", ["Q194195"])
+        dump.write_text(json.dumps(library) + "\n", encoding="utf-8")
+        db = self.root / "library.sqlite"
+        self.assertEqual(ingest_dump(dump, db), 1)
+        self.assertEqual([(lm.lat, lm.lng) for lm in curate_from_db(db)["Q30"]], [(40.753056, -73.981944)])
+        stored = [lm for lm in load_all_landmarks("us") if lm["name"] == "New York Public Library"]
+        self.assertEqual([(lm["lat"], lm["lng"]) for lm in stored], [(40.753056, -73.981944)])
+
     def test_wikipedia_coordinates_follow_redirects_and_ignore_other_planets(self):
         data = {"query": {
             "redirects": [{"from": "Old Name", "to": "New Name"}],

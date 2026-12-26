@@ -567,6 +567,11 @@ HERITAGE_BOOSTS = {
 
 DEFAULT_HERITAGE_BOOST = 4.0  # Any other P1435 heritage designation
 
+# Places that Wikidata puts in the wrong spot, with their location on English Wikipedia (lat, lng).
+COORDINATE_FIXES = {
+    "Q219555": (40.753056, -73.981944),  # New York Public Library: had the general point of New York City
+}
+
 # Default spatial deduplication radius in meters (~150m collapses castle + castle museum).
 DEFAULT_DEDUP_METERS = 150.0
 

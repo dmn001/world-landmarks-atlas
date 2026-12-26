@@ -1279,8 +1279,8 @@ html, body {
 .county-jump-btn:hover { background: rgba(var(--accent-rgb), 0.28); }
 
 .detail-links {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+  display: flex;
+  flex-wrap: wrap; /* with large text */
   gap: 8px;
   margin-top: 13px;
   padding-top: 11px;
@@ -1291,7 +1291,8 @@ html, body {
   align-items: center;
   justify-content: center;
   gap: 6px;
-  padding: 8px 10px;
+  flex: 1 1 auto;
+  padding: 8px 9px;
   border-radius: 9px;
   font-size: calc(0.78rem * var(--text-scale));
   font-weight: 600;
