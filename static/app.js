@@ -128,6 +128,7 @@
     todaySeen: saved.todaySeen || null, // the last day on which today's landmark was visited or closed
     hoverCards: Boolean(saved.hoverCards), // else a place opens on a click only
     countryCards: saved.countryCards !== false, // the card of a country opens when it is chosen
+    countryFlags: Boolean(saved.countryFlags), // on the map of the world, at the names of countries
     showBorders: saved.showBorders !== undefined ? Boolean(saved.showBorders) : true,
     showRegionNames: Boolean(saved.showRegionNames), // of the countries in the world atlas
     showPartNames: saved.showPartNames !== false, // of the states or provinces in a country
@@ -252,6 +253,7 @@
         hintSeen: state.hintSeen,
         hoverCards: state.hoverCards,
         countryCards: state.countryCards,
+        countryFlags: state.countryFlags,
         todaySeen: state.todaySeen,
         photoSpots: state.photoSpots,
         showBorders: state.showBorders,
@@ -568,6 +570,7 @@
     photosBtn.classList.toggle("is-active", state.showPhotos);
     syncPhotoSpots();
     document.getElementById("countryCardsBtn").classList.toggle("is-active", state.countryCards);
+    document.getElementById("countryFlagsBtn").classList.toggle("is-active", state.countryFlags);
     hoverCardsBtn.classList.toggle("is-active", state.hoverCards);
     terrainBtn.classList.toggle("is-active", state.terrainOn);
     document.getElementById("map").classList.toggle("hide-labels", !state.showLabels);
@@ -1348,6 +1351,60 @@
     };
   }
 
+  // Flags at the names of countries. The map asks for the ones it is about to draw: each gets an empty picture
+  // at once, all of one size, and the flag is drawn into it when it has arrived
+  const FLAG_IMAGE = "flag:";
+  const FLAG_SIZE = { width: 96, height: 66 };
+  const FLAGS_AT_ONCE = 6;
+  const flagPictures = new Map(); // slug -> ImageData, kept for when the style of the map changes
+  const flagQueue = new Set();
+  let flagsLoading = 0;
+
+  function addFlag({ id }) {
+    if (!id.startsWith(FLAG_IMAGE) || mlMap.hasImage(id)) return;
+    const slug = id.slice(FLAG_IMAGE.length);
+    const ready = flagPictures.get(slug);
+    mlMap.addImage(id, ready || new ImageData(FLAG_SIZE.width, FLAG_SIZE.height), { pixelRatio: 3 });
+    if (ready) return;
+    flagQueue.add(slug);
+    while (flagsLoading < FLAGS_AT_ONCE && flagQueue.size) loadNextFlags();
+  }
+
+  async function loadNextFlags() {
+    flagsLoading++;
+    for (const slug of flagQueue) {
+      flagQueue.delete(slug);
+      try {
+        const flag = (await loadCountries())?.[slug]?.flag;
+        if (!flag) continue;
+        const img = new Image();
+        img.crossOrigin = "anonymous";
+        img.src = PhotoAddress.expand(flag).replace("/330px-", "/120px-");
+        await img.decode();
+        flagPictures.set(slug, drawFlag(img));
+        if (mlMap.hasImage(FLAG_IMAGE + slug)) mlMap.updateImage(FLAG_IMAGE + slug, flagPictures.get(slug));
+      } catch (e) {
+        console.warn("Flag not loaded:", slug, e);
+      }
+    }
+    flagsLoading--;
+  }
+
+  function drawFlag(img) {
+    const { width, height } = FLAG_SIZE;
+    const ctx = Object.assign(document.createElement("canvas"), FLAG_SIZE).getContext("2d");
+    const scale = Math.min((width - 4) / img.naturalWidth, (height - 8) / img.naturalHeight);
+    const w = Math.round(img.naturalWidth * scale), h = Math.round(img.naturalHeight * scale);
+    const x = Math.round((width - w) / 2), y = height - 6 - h; // just above the name
+    ctx.drawImage(img, x, y, w, h);
+    if (w > h) {
+      ctx.strokeStyle = "rgba(9, 16, 21, 0.55)"; // so that white flags stand out on a light map
+      ctx.lineWidth = 2;
+      ctx.strokeRect(x, y, w, h);
+    }
+    return ctx.getImageData(0, 0, width, height);
+  }
+
   function computeRegionLabelGeoJson(bordersFc) {
     const ringArea = (ring) => {
       let a = 0;
@@ -1569,7 +1626,7 @@
         type: "symbol",
         source: "atlas-region-labels",
         layout: {
-          visibility: state[namesSetting()] && state.atlas !== "vegas" && !quizRunning() ? "visible" : "none",
+          visibility: "none", // updateBordersAndOverlays decides
           "text-field": ["get", "name"],
           "text-font": ["Noto Sans Bold"],
           "text-transform": "uppercase",
@@ -1578,6 +1635,10 @@
           "text-size": ["interpolate", ["linear"], ["zoom"], 2, 10, 5, 13, 8, 17, 11, 22],
           "text-padding": 5,
           "symbol-sort-key": ["-", 0, ["get", "area"]],
+          "icon-size": ["interpolate", ["linear"], ["zoom"], 2, 0.7, 5, 1, 8, 1.3],
+          "icon-anchor": "bottom",
+          "icon-optional": true,
+          "icon-padding": 0,
         },
         paint: {
           "text-color": pal.labelColor,
@@ -1674,11 +1735,15 @@
       mlMap.setPaintProperty("atlas-border-dashed", "line-opacity", !isOverview ? 1.0 : inShow ? 0.4 : 0.9);
     }
     if (mlMap.getLayer("atlas-region-names")) {
-      mlMap.setLayoutProperty(
-        "atlas-region-names",
-        "visibility",
-        !isVegas && (state[namesSetting()] || inShow) && !quizRunning() ? "visible" : "none"
-      );
+      const names = Boolean(state[namesSetting()] || inShow);
+      const flags = state.countryFlags && state.atlas === "world" && !inShow;
+      const look = {
+        visibility: !isVegas && (names || flags) && !quizRunning() ? "visible" : "none",
+        "text-field": names ? ["get", "name"] : "",
+        "text-anchor": flags ? "top" : "center",
+        "icon-image": flags ? ["concat", FLAG_IMAGE, ["get", "slug"]] : "",
+      };
+      Object.entries(look).forEach(([key, value]) => mlMap.setLayoutProperty("atlas-region-names", key, value));
       mlMap.setPaintProperty("atlas-region-names", "text-color", inShow && isOverview ? pal.labelColor : ["case", activeExpr, pal.labelActiveColor, pal.labelColor]);
       mlMap.setPaintProperty("atlas-region-names", "text-opacity", !inShow ? 0.94 : isOverview ? 0.65 : ["case", activeExpr, 1, 0.6]);
       mlMap.setPaintProperty("atlas-region-names", "text-halo-color", pal.labelHalo);
@@ -1823,6 +1888,7 @@
 
     mlMap.addControl(new maplibregl.NavigationControl({ visualizePitch: false, showZoom: true, showCompass: false }), "top-left");
 
+    mlMap.on("styleimagemissing", addFlag);
     mlMap.on("style.load", () => {
       state.styleReady = true;
       applyGlobe();
@@ -3996,15 +4062,19 @@
     return cut > 80 ? text.slice(0, cut + 1) : text;
   }
 
-  async function renderCountryCard() {
-    const slug = countryCard;
-    if (detailContent.dataset.country === slug && !detailCard.classList.contains("hidden")) return;
+  function loadCountries() {
     countriesFile ||= fetchJson(COUNTRIES_URL).catch((e) => {
       console.warn("Countries not loaded:", e);
       countriesFile = null;
       return null;
     });
-    const country = (await countriesFile)?.[slug];
+    return countriesFile;
+  }
+
+  async function renderCountryCard() {
+    const slug = countryCard;
+    if (detailContent.dataset.country === slug && !detailCard.classList.contains("hidden")) return;
+    const country = (await loadCountries())?.[slug];
     if (countryCard !== slug || state.selectedId) return;
     if (!country) {
       detailCard.classList.add("hidden");
@@ -5058,6 +5128,14 @@
     savePrefs();
   });
 
+  document.getElementById("countryFlagsBtn").addEventListener("click", () => {
+    state.countryFlags = !state.countryFlags;
+    // They belong to the names, so these come with them. The names can be switched off again on their own
+    if (state.countryFlags) state.showRegionNames = state.showBorders = true;
+    syncToolbarFromState();
+    updateBordersAndOverlays();
+    savePrefs();
+  });
   document.getElementById("countryCardsBtn").addEventListener("click", (e) => {
     state.countryCards = !state.countryCards;
     e.currentTarget.classList.toggle("is-active", state.countryCards);
