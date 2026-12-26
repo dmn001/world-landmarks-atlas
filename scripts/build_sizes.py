@@ -18,7 +18,7 @@ from build_borders import DATA_DIR
 EARTH_RADIUS_KM = 6371.0072  # of a sphere with the same surface as the Earth
 # From Wikidata (P2046), December 2026, for those under 3,000 square kilometres. Macao is without its waters
 OFFICIAL: dict[str, float] = {
-    "vatican": 0.44, "monaco": 2.08, "nauru": 21.2, "st-barth-lemy": 25, "tuvalu": 25.6, "macao": 33,
+    "vatican": 0.44, "monaco": 2.08, "gibraltar": 6.8, "nauru": 21.2, "st-barth-lemy": 25, "tuvalu": 25.6, "macao": 33,
     "sint-maarten": 34, "norfolk-island": 34.6, "pitcairn-is": 46.5, "bermuda": 53, "st-martin": 56,
     "san-marino": 61.2, "guernsey": 63.4, "anguilla": 97.6, "montserrat": 102, "jersey": 118,
     "wallis-and-futuna-is": 142, "british-virgin-is": 153, "liechtenstein": 160, "marshall-is": 181,

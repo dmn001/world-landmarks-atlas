@@ -91,6 +91,7 @@ After exporting the world atlas, run these scripts:
 
 - `python scripts/build_antarctica.py --db ./landmarks.sqlite`. Antarctica is not a country, so the export leaves its places out.
 - `python scripts/build_ocean_countries.py --db ./landmarks.sqlite`. Only needed if the Maldives, Mauritius or Seychelles are missing. Run `python scripts/build_borders.py --only-light` after it.
+- `python scripts/build_gibraltar.py`. Takes the places in Gibraltar out of Spain, whose outline is the nearest one if Gibraltar has none. Run `python scripts/build_borders.py --only-light` after it.
 - `python scripts/build_country_atlas.py all`. The countries in the Regions menu, except the US and UK, are made from the world atlas.
 - `python scripts/apply_location_fixes.py`. Moves places that Wikidata has in the wrong spot, listed in `data/location-fixes.json`. The export already uses that list, so this is only needed after adding to it.
 - `python scripts/build_sizes.py`. Adds the size of each country and region to the index files, which the scripts above write without it.

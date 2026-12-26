@@ -38,6 +38,15 @@ def write(path: Path, doc: dict) -> None:
     path.write_text(json.dumps(doc, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
 
 
+def write_borders(properties: dict, outline: dict) -> None:
+    """Add an outline to the borders of the world, or replace it"""
+    path = WORLD / "borders.geojson"
+    borders = read(path)
+    borders["features"] = [f for f in borders["features"] if f["properties"]["slug"] != properties["slug"]]
+    borders["features"].append({"type": "Feature", "properties": properties, "geometry": outline})
+    path.write_text(json.dumps(borders, separators=(",", ":")), encoding="utf-8")
+
+
 def main() -> None:
     from shapely.geometry import Point, shape
 

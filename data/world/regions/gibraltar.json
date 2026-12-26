@@ -1,0 +1,470 @@
+{
+  "slug": "gibraltar",
+  "name": "Gibraltar",
+  "nation": "Europe",
+  "tagline": "Europe · 20 Notable Landmarks",
+  "description": "Explore 20 landmarks in Gibraltar in 3D.",
+  "bbox": [
+    -5.3584,
+    36.1105,
+    -5.3388,
+    36.1411
+  ],
+  "camera": {
+    "center": [
+      -5.3486,
+      36.1258
+    ],
+    "zoom": 13.0,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "gibraltar-rock-of-gibraltar",
+      "name": "Rock of Gibraltar",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 36.125833,
+      "lng": -5.343056,
+      "location": "Gibraltar, Europe",
+      "condition": "Monolithic limestone promontory located in the British overseas territory of Gibraltar",
+      "summary": "Rock of Gibraltar — Monolithic limestone promontory located in the British overseas territory of Gibraltar.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rock_of_Gibraltar",
+      "notability": 87
+    },
+    {
+      "id": "gibraltar-gorham-s-cave",
+      "name": "Gorham's Cave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.120771,
+      "lng": -5.342395,
+      "condition": "Natural sea cave in the British Overseas Territory of Gibraltar; one of the last known habitations of the Neanderthals in Europe",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gorham's_Cave",
+      "notability": 67,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "location": "Gibraltar, Europe",
+      "summary": "Gorham's Cave — Natural sea cave in the British Overseas Territory of Gibraltar; one of the last known habitations of the Neanderthals in Europe."
+    },
+    {
+      "id": "gibraltar-victoria-stadium",
+      "name": "Victoria Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 36.149356,
+      "lng": -5.350342,
+      "condition": "Football stadium in Gibraltar",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Victoria_Stadium,_Gibraltar",
+      "notability": 64,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Victoria Stadium, Gibraltar",
+      "location": "Gibraltar, Europe",
+      "summary": "Victoria Stadium — Football stadium in Gibraltar."
+    },
+    {
+      "id": "gibraltar-ibrahim-al-ibrahim-mosque",
+      "name": "Ibrahim-al-Ibrahim Mosque",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 36.111944,
+      "lng": -5.345556,
+      "condition": "Mosque in Gibraltar",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ibrahim-al-Ibrahim_Mosque",
+      "notability": 59,
+      "themes": [],
+      "location": "Gibraltar, Europe",
+      "summary": "Ibrahim-al-Ibrahim Mosque — Mosque in Gibraltar."
+    },
+    {
+      "id": "gibraltar-moorish-castle",
+      "name": "Moorish Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 36.14389,
+      "lng": -5.35,
+      "condition": "Medieval fortification in Gibraltar",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Moorish_Castle",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gibraltar, Europe",
+      "summary": "Moorish Castle — Medieval fortification in Gibraltar."
+    },
+    {
+      "id": "gibraltar-europa-point",
+      "name": "Europa Point",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.10961,
+      "lng": -5.34626,
+      "condition": "Southernmost point of Gibraltar",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Europa_Point",
+      "notability": 53,
+      "themes": [
+        "nature"
+      ],
+      "location": "Gibraltar, Europe",
+      "summary": "Europa Point — Southernmost point of Gibraltar."
+    },
+    {
+      "id": "gibraltar-st-michael-s-cave",
+      "name": "St. Michael's Cave",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.125889,
+      "lng": -5.346458,
+      "condition": "Cave in the British Overseas Territory of Gibraltar",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Michael's_Cave",
+      "notability": 49,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Gibraltar, Europe",
+      "summary": "St. Michael's Cave — Cave in the British Overseas Territory of Gibraltar."
+    },
+    {
+      "id": "gibraltar-europa-sports-park",
+      "name": "Europa Sports Park",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 36.110694,
+      "lng": -5.34675,
+      "condition": "Sports venue in Gibraltar",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Europa_Sports_Park",
+      "notability": 47,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Gibraltar, Europe",
+      "summary": "Europa Sports Park — Sports venue in Gibraltar."
+    },
+    {
+      "id": "gibraltar-cathedral-of-st-mary-the-crowned",
+      "name": "Cathedral of St. Mary the Crowned",
+      "built": 1462,
+      "yearDisplay": "1462",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 36.139672,
+      "lng": -5.35366,
+      "condition": "Roman Catholic cathedral in Gibraltar",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_St._Mary_the_Crowned",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gibraltar, Europe",
+      "summary": "Cathedral of St. Mary the Crowned — Roman Catholic cathedral in Gibraltar."
+    },
+    {
+      "id": "gibraltar-cathedral-of-the-holy-trinity",
+      "name": "Cathedral of the Holy Trinity",
+      "built": 1825,
+      "yearDisplay": "1825",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.138235,
+      "lng": -5.35406,
+      "condition": "Cathedral for the Church of England Diocese of Gibraltar in Europe",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_the_Holy_Trinity,_Gibraltar",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Cathedral of the Holy Trinity, Gibraltar",
+      "location": "Gibraltar, Europe",
+      "summary": "Cathedral of the Holy Trinity — Cathedral for the Church of England Diocese of Gibraltar in Europe."
+    },
+    {
+      "id": "gibraltar-the-convent",
+      "name": "The Convent",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.137115,
+      "lng": -5.353526,
+      "condition": "Official residence in Gibraltar",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Convent,_Gibraltar",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "The Convent, Gibraltar",
+      "location": "Gibraltar, Europe",
+      "summary": "The Convent — Official residence in Gibraltar."
+    },
+    {
+      "id": "gibraltar-great-synagogue-gibraltar",
+      "name": "Great Synagogue (Gibraltar)",
+      "built": 1724,
+      "yearDisplay": "1724",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 36.141828,
+      "lng": -5.352511,
+      "condition": "Synagogue in Gibraltar",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Synagogue_(Gibraltar)",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gibraltar, Europe",
+      "summary": "Great Synagogue (Gibraltar) — Synagogue in Gibraltar."
+    },
+    {
+      "id": "gibraltar-europa-point-lighthouse",
+      "name": "Europa Point Lighthouse",
+      "built": 1838,
+      "yearDisplay": "1838",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 36.109634,
+      "lng": -5.344798,
+      "condition": "Lighthouse in Gibraltar",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Europa_Point_Lighthouse",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gibraltar, Europe",
+      "summary": "Europa Point Lighthouse — Lighthouse in Gibraltar."
+    },
+    {
+      "id": "gibraltar-trafalgar-cemetery",
+      "name": "Trafalgar Cemetery",
+      "built": 1798,
+      "yearDisplay": "1798",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 36.134714,
+      "lng": -5.352194,
+      "condition": "Cemetery in Gibraltar",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trafalgar_Cemetery",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gibraltar, Europe",
+      "summary": "Trafalgar Cemetery — Cemetery in Gibraltar."
+    },
+    {
+      "id": "gibraltar-gibraltar-botanic-gardens",
+      "name": "Gibraltar Botanic Gardens",
+      "built": 1816,
+      "yearDisplay": "1816",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 36.1313,
+      "lng": -5.3511,
+      "condition": "Botanical garden in Gibraltar",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gibraltar_Botanic_Gardens",
+      "notability": 34,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Gibraltar, Europe",
+      "summary": "Gibraltar Botanic Gardens — Botanical garden in Gibraltar."
+    },
+    {
+      "id": "gibraltar-gibraltar-city-hall",
+      "name": "Gibraltar City Hall",
+      "built": 1819,
+      "yearDisplay": "1819",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 36.140853,
+      "lng": -5.354454,
+      "condition": "City hall in Gibraltar",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gibraltar_City_Hall",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Gibraltar, Europe",
+      "summary": "Gibraltar City Hall — City hall in Gibraltar."
+    },
+    {
+      "id": "gibraltar-gibraltar-museum",
+      "name": "Gibraltar Museum",
+      "built": 1930,
+      "yearDisplay": "1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 36.138972,
+      "lng": -5.354361,
+      "condition": "National museum in Gibraltar",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gibraltar_National_Museum",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Gibraltar National Museum",
+      "location": "Gibraltar, Europe",
+      "summary": "Gibraltar Museum — National museum in Gibraltar."
+    },
+    {
+      "id": "gibraltar-vanguard-cave",
+      "name": "Vanguard Cave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.1204,
+      "lng": -5.34207,
+      "condition": "Cave in Gibraltar",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vanguard_Cave",
+      "notability": 33,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "location": "Gibraltar, Europe",
+      "summary": "Vanguard Cave — Cave in Gibraltar."
+    },
+    {
+      "id": "gibraltar-winston-churchill-avenue",
+      "name": "Winston Churchill Avenue",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 36.151226,
+      "lng": -5.348641,
+      "condition": "Road in Gibraltar",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Winston_Churchill_Avenue,_Gibraltar",
+      "notability": 33,
+      "themes": [],
+      "aliases": "Winston Churchill Avenue, Gibraltar",
+      "location": "Gibraltar, Europe",
+      "summary": "Winston Churchill Avenue — Road in Gibraltar."
+    },
+    {
+      "id": "gibraltar-gibraltar-nature-reserve",
+      "name": "Gibraltar Nature Reserve",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 36.145278,
+      "lng": -5.343056,
+      "condition": "Protected area in Gibraltar",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gibraltar_Nature_Reserve",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Gibraltar, Europe",
+      "summary": "Gibraltar Nature Reserve — Protected area in Gibraltar."
+    }
+  ]
+}

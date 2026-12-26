@@ -441,7 +441,7 @@ class ServedExtrasTest(unittest.TestCase):
 
     def test_country_and_state_borders_are_detailed(self) -> None:
         shapes = {}
-        for atlas, count in (("world", 237), ("us", 51)):
+        for atlas, count in (("world", 238), ("us", 51)):
             borders = app.test_client().get(f"/api/atlas/{atlas}/borders").get_json()["features"]
             self.assertEqual(len(borders), count)
             for name, point in (("Michigan", (-87, 43.5)), ("Superior", (-88, 47.8)), ("Victoria", (33, -1))):
@@ -458,7 +458,7 @@ class ServedExtrasTest(unittest.TestCase):
     def test_antarctica(self) -> None:
         client = app.test_client()
         meta = client.get("/api/atlas/world/meta").get_json()
-        self.assertEqual(meta["regionCount"], 235, "Antarctica is not a country")
+        self.assertEqual(meta["regionCount"], 236, "Antarctica is not a country")
         self.assertEqual([g["count"] for g in meta["grouped"] if g["group"] == "Antarctica"], [1])
         self.assertNotIn("group-antarctica", [o["slug"] for o in meta["overviews"]], "the same as the region")
         places = {p["name"]: p for p in client.get("/api/atlas/world/region/antarctica").get_json()["landmarks"]}
@@ -492,13 +492,24 @@ class ServedExtrasTest(unittest.TestCase):
         self.assertEqual(right.keys() - seen, set())
         self.assertEqual([fix["article"] for fix in fixes.values() if fix["at"] == fix["was"]], [])
 
+    def test_gibraltar_is_not_in_spain(self) -> None:
+        client = app.test_client()
+        places = client.get("/api/atlas/world/region/gibraltar").get_json()["landmarks"]
+        self.assertEqual(len(places), 20)
+        self.assertEqual([p["name"] for p in places if "Gibraltar" not in p["condition"] or "Spain" in p["summary"]], [])
+        for atlas in ("world", "spain"):
+            ours = [p["name"] for p in load_all_landmarks(atlas) if "gibraltar" in p["id"] and p["regionSlug"] != "gibraltar"]
+            fields, tiles = load_extra_tiles(atlas)
+            rows = [dict(zip(fields, row)) for tile in tiles.values() for row in tile]
+            self.assertEqual(ours + [r["name"] for r in rows if "in Gibraltar" in r["condition"]], [])
+
     def test_every_region_has_a_size(self) -> None:
         client = app.test_client()
         for atlas in ATLAS_CONFIG.keys() - {"vegas"}:
             regions = [r for g in client.get(f"/api/atlas/{atlas}/meta").get_json()["grouped"] for r in g["items"]]
             self.assertEqual([r["name"] for r in regions if not r.get("area")], [], "run scripts/build_sizes.py")
         area = {r["slug"]: r["area"] for g in client.get("/api/atlas/world/meta").get_json()["grouped"] for r in g["items"]}
-        self.assertEqual(sorted(area, key=area.get)[:3], ["vatican", "monaco", "nauru"])
+        self.assertEqual(sorted(area, key=area.get)[:3], ["vatican", "monaco", "gibraltar"])
         self.assertEqual(max(area, key=area.get), "russia")
         self.assertTrue(330_000 < area["germany"] < 370_000)
 
