@@ -537,6 +537,16 @@ class ServedExtrasTest(unittest.TestCase):
             self.assertEqual(outside, [], f"{slug}: run scripts/build_small_outlines.py")
             self.assertEqual([p["name"] for p in places if point_in_geom(p["lng"], p["lat"], shapes[country])], [], f"{slug} is also in {country}")
         self.assertTrue(point_in_geom(7.4018, 43.7448, shapes["france"]), "La Turbie, above Monaco")
+        better = json.loads(Path("data/small-outlines.geojson").read_text(encoding="utf-8"))["features"]
+        points = lambda geometry: str(geometry["coordinates"]).count("[")  # noqa: E731
+        self.assertEqual(len(better), 40)
+        rough = [f["properties"]["slug"] for f in better if abs(points(shapes[f["properties"]["slug"]]) - points(f["geometry"])) > 3]
+        self.assertEqual(rough, [], "run scripts/build_small_outlines.py")
+        for lng, lat, slug, what in (
+            (1.7335, 42.5425, "andorra", "Pas de la Casa"), (103.9915, 1.3644, "singapore", "Changi Airport"),
+            (6.0, 49.505, "luxembourg", "Esch-sur-Alzette"), (14.5189, 35.8997, "malta", "Fort St Elmo"),
+        ):
+            self.assertTrue(point_in_geom(lng, lat, shapes[slug]), what)
 
     def test_every_region_has_a_size(self) -> None:
         client = app.test_client()
