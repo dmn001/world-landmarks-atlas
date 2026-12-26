@@ -126,27 +126,6 @@
       "notability": 129
     },
     {
-      "id": "lazio-laoco-n-and-his-sons",
-      "name": "Laocoön and His Sons",
-      "built": -150,
-      "yearDisplay": "150 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 41.892053,
-      "lng": 12.500311,
-      "location": "Lazio, Central Italy",
-      "condition": "Sculpture in the Museo Pio-Clementino, Lazio",
-      "summary": "Laocoön and His Sons — Sculpture in the Museo Pio-Clementino, Lazio.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Laocoön_and_His_Sons",
-      "notability": 88
-    },
-    {
       "id": "lazio-mausoleum-of-augustus",
       "name": "Mausoleum of Augustus",
       "built": -28,
@@ -187,6 +166,27 @@
       "summary": "Pyramid of Cestius — Ancient pyramid in Rome, Italy, near the Porta San Paolo and the Protestant Cemetery.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyramid_of_Cestius",
       "notability": 79
+    },
+    {
+      "id": "lazio-ara-pacis",
+      "name": "Ara Pacis",
+      "built": -9,
+      "yearDisplay": "9 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 41.906389,
+      "lng": 12.475556,
+      "condition": "Ancient Roman monument in Rome, Lazio",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ara_Pacis",
+      "notability": 78,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Lazio, Central Italy",
+      "summary": "Ara Pacis — Ancient Roman monument in Rome, Lazio."
     },
     {
       "id": "lazio-domus-aurea",
@@ -379,6 +379,49 @@
       "notability": 94
     },
     {
+      "id": "lazio-basilica-of-maxentius",
+      "name": "Basilica of Maxentius",
+      "built": 312,
+      "yearDisplay": "312",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 41.891944,
+      "lng": 12.488333,
+      "condition": "Ancient building in the Roman Forum, Rome, Lazio",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Maxentius",
+      "notability": 76,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Lazio, Central Italy",
+      "summary": "Basilica of Maxentius — Ancient building in the Roman Forum, Rome, Lazio."
+    },
+    {
+      "id": "lazio-basilica-of-the-holy-cross-in-jerusalem",
+      "name": "Basilica of the Holy Cross in Jerusalem",
+      "built": 325,
+      "yearDisplay": "325",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 41.887778,
+      "lng": 12.516389,
+      "condition": "Church in Rome, Lazio",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Croce_in_Gerusalemme",
+      "notability": 77,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Santa Croce in Gerusalemme",
+      "location": "Lazio, Central Italy",
+      "summary": "Basilica of the Holy Cross in Jerusalem — Church in Rome, Lazio."
+    },
+    {
       "id": "lazio-basilica-of-saint-paul-outside-the-walls",
       "name": "Basilica of Saint Paul outside the Walls",
       "built": 386,
@@ -442,6 +485,28 @@
       "notability": 84
     },
     {
+      "id": "lazio-basilica-of-saint-sabina",
+      "name": "Basilica of Saint Sabina",
+      "built": 401,
+      "yearDisplay": "401",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 41.884444,
+      "lng": 12.479722,
+      "condition": "Historical church on the Aventine Hill in Rome, Lazio",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Sabina",
+      "notability": 77,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Santa Sabina",
+      "location": "Lazio, Central Italy",
+      "summary": "Basilica of Saint Sabina — Historical church on the Aventine Hill in Rome, Lazio."
+    },
+    {
       "id": "lazio-monte-cassino",
       "name": "Monte Cassino",
       "built": 530,
@@ -460,6 +525,48 @@
       "summary": "Monte Cassino — Rocky hill with monastery, southeast of Rome, Lazio, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_Cassino",
       "notability": 84
+    },
+    {
+      "id": "lazio-santa-maria-in-trastevere",
+      "name": "Santa Maria in Trastevere",
+      "built": 1101,
+      "yearDisplay": "1101",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 41.889444,
+      "lng": 12.469722,
+      "condition": "Church in Lazio",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Maria_in_Trastevere",
+      "notability": 77,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Lazio, Central Italy",
+      "summary": "Santa Maria in Trastevere — Church in Lazio."
+    },
+    {
+      "id": "lazio-santa-maria-in-aracoeli",
+      "name": "Santa Maria in Aracoeli",
+      "built": 1300,
+      "yearDisplay": "1300",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 41.893889,
+      "lng": 12.483333,
+      "condition": "Church in Rome, on the Capitol Hill, Lazio",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Maria_in_Ara_Coeli",
+      "notability": 77,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Lazio, Central Italy",
+      "summary": "Santa Maria in Aracoeli — Church in Rome, on the Capitol Hill, Lazio."
     },
     {
       "id": "lazio-santa-maria-sopra-minerva",
@@ -483,27 +590,6 @@
       "notability": 79
     },
     {
-      "id": "lazio-vatican-library",
-      "name": "Vatican Library",
-      "built": 1450,
-      "yearDisplay": "1450",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 41.904722,
-      "lng": 12.454444,
-      "location": "Lazio, Central Italy",
-      "condition": "Library of the Holy See in Lazio",
-      "summary": "Vatican Library — Library of the Holy See in Lazio.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vatican_Library",
-      "notability": 110
-    },
-    {
       "id": "lazio-capitoline-museums",
       "name": "Capitoline Museums",
       "built": 1471,
@@ -523,90 +609,6 @@
       "summary": "Capitoline Museums — Municipal museum of the city of Rome, Lazio, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Capitoline_Museums",
       "notability": 90
-    },
-    {
-      "id": "lazio-sistine-chapel",
-      "name": "Sistine Chapel",
-      "built": 1473,
-      "yearDisplay": "1473",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 41.903056,
-      "lng": 12.454444,
-      "location": "Lazio, Central Italy",
-      "condition": "Chapel in the Apostolic Palace, Vatican City, Lazio",
-      "summary": "Sistine Chapel — Chapel in the Apostolic Palace, Vatican City, Lazio.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sistine_Chapel",
-      "notability": 135
-    },
-    {
-      "id": "lazio-piet",
-      "name": "Pietà",
-      "built": 1499,
-      "yearDisplay": "1499",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 41.902222,
-      "lng": 12.453333,
-      "location": "Lazio, Central Italy",
-      "condition": "Sculpture by Michelangelo in Lazio",
-      "summary": "Pietà — Sculpture by Michelangelo in Lazio.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pietà_(Michelangelo)",
-      "notability": 103
-    },
-    {
-      "id": "lazio-st-peter-s-basilica",
-      "name": "St. Peter's Basilica",
-      "built": 1506,
-      "yearDisplay": "1506",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 41.902222,
-      "lng": 12.453417,
-      "location": "Lazio, Central Italy",
-      "condition": "Church in Vatican City, Lazio",
-      "summary": "St. Peter's Basilica — Church in Vatican City, Lazio.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Peter's_Basilica",
-      "notability": 184
-    },
-    {
-      "id": "lazio-vatican-museums",
-      "name": "Vatican Museums",
-      "built": 1506,
-      "yearDisplay": "1506",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 41.906389,
-      "lng": 12.454444,
-      "location": "Lazio, Central Italy",
-      "condition": "Museums of the Vatican City in Lazio",
-      "summary": "Vatican Museums — Museums of the Vatican City in Lazio.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vatican_Museums",
-      "notability": 103
     },
     {
       "id": "lazio-church-of-the-ges",
@@ -651,25 +653,48 @@
       "notability": 99
     },
     {
-      "id": "lazio-apostolic-palace",
-      "name": "Apostolic Palace",
-      "built": 1589,
-      "yearDisplay": "1589",
+      "id": "lazio-santa-maria-della-vittoria",
+      "name": "Santa Maria della Vittoria",
+      "built": 1620,
+      "yearDisplay": "1620",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
+      "era": "renaissance",
+      "lat": 41.904656,
+      "lng": 12.494336,
+      "condition": "Church in Rome, Lazio",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Maria_della_Vittoria,_Rome",
+      "notability": 78,
       "themes": [
         "historic",
         "attraction"
       ],
-      "era": "renaissance",
-      "lat": 41.903611,
-      "lng": 12.456389,
+      "aliases": "Santa Maria della Vittoria, Rome",
       "location": "Lazio, Central Italy",
-      "condition": "Official residence of the Pope in Vatican City, Lazio",
-      "summary": "Apostolic Palace — Official residence of the Pope in Vatican City, Lazio.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Apostolic_Palace",
-      "notability": 102
+      "summary": "Santa Maria della Vittoria — Church in Rome, Lazio."
+    },
+    {
+      "id": "lazio-saint-charles-at-the-four-fountains",
+      "name": "Saint Charles at the Four Fountains",
+      "built": 1638,
+      "yearDisplay": "1638",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 41.90181,
+      "lng": 12.49074,
+      "condition": "Church in Rome, Lazio",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Carlo_alle_Quattro_Fontane",
+      "notability": 77,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "San Carlo alle Quattro Fontane",
+      "location": "Lazio, Central Italy",
+      "summary": "Saint Charles at the Four Fountains — Church in Rome, Lazio."
     },
     {
       "id": "lazio-four-rivers-fountain",
@@ -863,27 +888,6 @@
       "notability": 85
     },
     {
-      "id": "lazio-saint-peter-s-square",
-      "name": "Saint Peter's Square",
-      "aliases": "St. Peter's Square",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 41.902183,
-      "lng": 12.457239,
-      "location": "Lazio, Central Italy",
-      "condition": "Piazza in Vatican City, Lazio",
-      "summary": "Saint Peter's Square — Piazza in Vatican City, Lazio.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Peter's_Square",
-      "notability": 103
-    },
-    {
       "id": "lazio-villa-d-este",
       "name": "Villa d'Este",
       "built": 1850,
@@ -903,6 +907,27 @@
       "summary": "Villa d'Este — UNESCO World Heritage Site · Villa in Tivoli, near Rome, Lazio, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Villa_d'Este",
       "notability": 107
+    },
+    {
+      "id": "lazio-ponte-sant-angelo",
+      "name": "Ponte Sant'Angelo",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 41.901803,
+      "lng": 12.46645,
+      "condition": "Bridge in Rome, Lazio",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ponte_Sant'Angelo",
+      "notability": 78,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Lazio, Central Italy",
+      "summary": "Ponte Sant'Angelo — Bridge in Rome, Lazio."
     },
     {
       "id": "lazio-galleria-borghese",
@@ -944,27 +969,6 @@
       "summary": "Stadio Olimpico — Sports venue in Rome, Lazio, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Olimpico",
       "notability": 114
-    },
-    {
-      "id": "lazio-vatican-city",
-      "name": "Vatican City",
-      "built": 1929,
-      "yearDisplay": "1929",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 41.904,
-      "lng": 12.453,
-      "location": "Lazio, Central Italy",
-      "condition": "UNESCO World Heritage Site · Holy See's independent state, an enclave within Rome, Lazio, Italy",
-      "summary": "Vatican City — UNESCO World Heritage Site · Holy See's independent state, an enclave within Rome, Lazio, Italy.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vatican_City",
-      "notability": 420
     },
     {
       "id": "lazio-aventine-hill",

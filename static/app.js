@@ -4,7 +4,7 @@
   // Keep in sync with the phone media query in style.css
   const MOBILE_QUERY = window.matchMedia("(max-width: 900px), (max-height: 500px)");
   const CAPITALS_URL = new URL("capitals.json?v=3", document.currentScript.src);
-  const DAYS_URL = new URL("days.json?v=2", document.currentScript.src);
+  const DAYS_URL = new URL("days.json?v=3", document.currentScript.src);
   const HOVER_QUERY = window.matchMedia("(hover: hover)");
   // Countries shown by state or province: their atlas and name. Keep in sync with src/index.ts
   const SPLIT_COUNTRIES = {
@@ -661,7 +661,7 @@
     const cacheKey = `${atlas}/${key}`;
     if (!extraTiles.has(cacheKey)) {
       const regions = new Map(meta.grouped.flatMap((g) => g.items.map((r) => [r.slug, { name: r.name, group: g.group }])));
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=18`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=19`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -774,7 +774,7 @@
     if (atlas === "vegas" || !meta || meta.atlas !== atlas) return Promise.resolve(null);
     loadStoredPhotos(atlas, meta.allSlug);
     if (!wholeAtlases.has(atlas)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=17`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=18`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -3538,7 +3538,7 @@
   function fetchStoredPhotos(atlas, slug) {
     const key = `${atlas}/${slug}`;
     if (!photoFiles.has(key)) {
-      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=5`, { priority: "low" })
+      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=6`, { priority: "low" })
         .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`HTTP ${res.status}`))))
         .then((photos) => Object.entries(photos).forEach(([id, short]) => storePhoto(id, short)))
         .catch((e) => {
@@ -4462,7 +4462,7 @@
     await bordersOnTheWay.get(key);
   }
 
-  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=17`;
+  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=18`;
 
   const areaText = (km2) => `${km2 < 10 ? km2 : Math.round(km2).toLocaleString("en")} km²`;
 
@@ -4527,7 +4527,7 @@
           if (state.atlas === atlas && state.region) updateBordersAndOverlays();
         });
       }
-      [meta] = await Promise.all([fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=15`), isInitialLoad ? null : borders]);
+      [meta] = await Promise.all([fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=16`), isInitialLoad ? null : borders]);
     } catch (e) {
       if (seq !== navSeq) return;
       if (state.region && state.atlas !== "vegas") regionSelect.value = state.region.slug;
@@ -4921,7 +4921,7 @@
   function ensureGlobalSearchIndex() {
     if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
     if (!globalSearchPromise) {
-      globalSearchPromise = fetchJson("/api/atlas/search-index?v=17")
+      globalSearchPromise = fetchJson("/api/atlas/search-index?v=18")
         .then((rows) => {
           globalSearchIndex = rows.map((row) => ({
             row,
@@ -5121,33 +5121,45 @@
 
   const canShowInHistory = ({ item }) => /\.jpe?g/i.test(storedPhotos.get(item.id) || "") && !GRIM.test(`${item.name} ${item.condition}`);
 
-  // The photos that will be around the map at the end. All get their spot now, so that none has to move, and each
-  // appears when its year comes. They are the best-known places of every stretch of the timeline
+  // The photos that will be around the map at the end, in the order of time, like the hours of a clock. All get their
+  // spot now, so that none has to move, and each appears when its year comes. They are the best-known places of every
+  // stretch of the timeline
   function frameHistory(show) {
     const map = mlMap.getContainer().getBoundingClientRect();
     const boxOf = (el) => {
       const rect = el?.getBoundingClientRect();
       return rect?.width ? { x1: rect.left - map.left, x2: rect.right - map.left, y1: rect.top - map.top, y2: rect.bottom - map.top } : null;
     };
-    const taken = [historyShow.querySelector(".history-foot"), document.querySelector(".maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib")].map(boxOf).filter(Boolean);
-    const stretches = Array.from({ length: HISTORY_PHOTOS }, () => []);
+    const area = { x1: 12, x2: map.width - 12, y1: 12, y2: map.height - 12 };
+    const panel = boxOf(historyShow.querySelector(".history-foot"));
+    const taken = [panel, boxOf(document.querySelector(".maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib"))].filter(Boolean);
+    const most = PhotoLayout.clock({ area, taken, max: HISTORY_PHOTOS }).length;
+    const { width, height } = PhotoLayout.tileFor(area.x2 - area.x1);
+    const stretches = Array.from({ length: most }, () => []);
     const centerLng = mlMap.getCenter().lng;
     show.places.filter(canShowInHistory).forEach(({ item, pos }) => {
       const at = nearestCopy(onMap(item), centerLng);
       const { x, y } = mlMap.project(at);
-      const dot = { x1: x - 8, x2: x + 8, y1: y - 8, y2: y + 8 };
-      if (dot.x1 < 0 || dot.y1 < 0 || dot.x2 > map.width || dot.y2 > map.height || taken.some((box) => boxesOverlap(dot, box))) return;
-      stretches[Math.min(HISTORY_PHOTOS - 1, Math.floor((pos / 1000) * HISTORY_PHOTOS))].push({ id: item.id, item, pos, at, x, y });
+      // Not a place that is itself under the photos or the panel
+      if (x < area.x1 + width + 10 || x > area.x2 - width - 10 || y < area.y1 + height + 10 || y > area.y2 - height - 10) return;
+      if (boxesOverlap({ x1: x - 8, x2: x + 8, y1: y - 8, y2: y + 8 }, panel)) return;
+      stretches[Math.min(most - 1, Math.floor((pos / 1000) * most))].push({ id: item.id, item, pos, at });
     });
     stretches.forEach((list) => list.sort((a, b) => b.item.notability - a.item.notability));
     const pictures = new Set(); // a city and its palace can have the same one
-    const places = [0, 1, 2, 3].flatMap((i) => stretches.map((list) => list[i]).filter(Boolean)).filter(({ id }) => {
-      const picture = storedPhotos.get(id);
-      return !pictures.has(picture) && pictures.add(picture);
-    });
-    const boxes = PhotoLayout.frame(places, { area: { x1: 12, x2: map.width - 12, y1: 12, y2: map.height - 12 }, taken, max: HISTORY_PHOTOS });
+    const places = [];
+    for (let round = 0; places.length < most && stretches.some((list) => list.length > round); round++) {
+      for (const place of stretches.map((list) => list[round])) {
+        const picture = place && storedPhotos.get(place.id);
+        if (!place || places.length === most || pictures.has(picture)) continue;
+        pictures.add(picture);
+        places.push(place);
+      }
+    }
+    places.sort((a, b) => a.pos - b.pos);
+    const spots = PhotoLayout.clock({ area, taken, max: places.length });
     clearHistoryPhotos();
-    show.faces = places.filter(({ id }) => boxes.has(id)).sort((a, b) => a.pos - b.pos).map((place) => makeHistoryPhoto(place, boxes.get(place.id)));
+    show.faces = places.map((place, i) => makeHistoryPhoto(place, spots[i]));
     show.face = -1;
     drawHistoryLines();
   }
@@ -5168,7 +5180,7 @@
       stopHistory();
       pickOnMap(item.id);
     });
-    [["mouseenter", true], ["mouseleave", false]].forEach(([type, on]) => el.addEventListener(type, () => group.classList.toggle("lit", on || el.classList.contains("latest"))));
+    [["mouseenter", true], ["mouseleave", false], ["focus", true], ["blur", false]].forEach(([type, on]) => el.addEventListener(type, () => group.classList.toggle("lit", on || el.classList.contains("latest"))));
     historyLines.appendChild(group);
     historyLines.after(el); // under the panel
     return { ...place, box, el, group, lines: [...group.querySelectorAll("line")], dot: group.querySelector("g") };

@@ -357,5 +357,51 @@
     return spots;
   }
 
-  globalThis.PhotoLayout = { frame, frameLine, tileFor, arrange, SIZES, overlap, lineHitsBox, linesCross };
+  /* Spots all around the edge in the order of a clock, from the middle of the top to the right, for photos in the order
+     of time. At most max, with even gaps along each side. What is in taken, like a panel, splits a side in two. */
+  function clock({ area, taken = [], max = 24 }) {
+    const { x1, y1, x2, y2 } = area;
+    const TILE = tileFor(x2 - x1);
+    // The free stretches of a side between two points, without what is taken there
+    const free = (from, to, size, boxAt, axis) => {
+      const blocks = taken.filter((box) => overlap(box, boxAt)).map((box) => [box[`${axis}1`] - TILE_GAP, box[`${axis}2`] + TILE_GAP]);
+      const parts = [];
+      let start = from;
+      for (const [a, b] of [...blocks.sort((p, q) => p[0] - q[0]), [to, Infinity]]) {
+        const count = Math.floor((Math.min(a, to) - start + TILE_GAP) / (size + TILE_GAP));
+        if (count > 0) parts.push({ from: start, to: Math.min(a, to), size, count });
+        start = Math.max(start, b);
+      }
+      return parts;
+    };
+    const [top, bottom] = [y1, y2 - TILE.height];
+    const [left, right] = [x1, x2 - TILE.width];
+    const [upper, lower] = [y1 + TILE.height + TILE_GAP, y2 - TILE.height - TILE_GAP];
+    const sides = [
+      ...free(x1, x2, TILE.width, { x1, x2, y1, y2: y1 + TILE.height }, "x").map((part) => ({ ...part, at: (x) => [x, top] })),
+      ...free(upper, lower, TILE.height, { x1: right, x2, y1: upper, y2: lower }, "y").map((part) => ({ ...part, at: (y) => [right, y] })),
+      ...free(x1, x2, TILE.width, { x1, x2, y1: bottom, y2 }, "x").map((part) => ({ ...part, at: (x) => [x, bottom] })),
+      ...free(upper, lower, TILE.height, { x1, x2: x1 + TILE.width, y1: upper, y2: lower }, "y").map((part) => ({ ...part, at: (y) => [left, y] })),
+    ];
+    // Takes photos away where they are closest together
+    const gap = ({ from, to, size, count }) => (count > 1 ? (to - from - size * count) / (count - 1) : (to - from) / 2);
+    for (let extra = sides.reduce((sum, { count }) => sum + count, 0) - max; extra > 0; extra--) {
+      sides.filter(({ count }) => count).sort((a, b) => gap(a) - gap(b))[0].count -= 1;
+    }
+    const slots = sides.flatMap(({ from, to, size, count, at }) =>
+      Array.from({ length: count }, (_, i) => {
+        const [x, y] = at(Math.round(count > 1 ? from + (i * (to - from - size)) / (count - 1) : (from + to - size) / 2));
+        return { x1: x, y1: y, x2: x + TILE.width, y2: y + TILE.height };
+      })
+    );
+    // How far around the edge a spot is, from the middle of the top
+    const [w, h] = [right - left, bottom - top];
+    const way = ({ x1: x, y1: y }) => {
+      const corner = y === top ? x - left : x === right ? w + y - top : y === bottom ? w + h + right - x : 2 * w + h + bottom - y;
+      return (corner - w / 2 + 2 * (w + h)) % (2 * (w + h));
+    };
+    return slots.sort((a, b) => way(a) - way(b));
+  }
+
+  globalThis.PhotoLayout = { frame, clock, frameLine, tileFor, arrange, SIZES, overlap, lineHitsBox, linesCross };
 })();

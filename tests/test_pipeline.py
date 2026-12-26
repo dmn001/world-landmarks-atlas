@@ -507,6 +507,26 @@ class ServedExtrasTest(unittest.TestCase):
             rows = [dict(zip(fields, row)) for tile in tiles.values() for row in tile]
             self.assertEqual(ours + [r["name"] for r in rows if "in Gibraltar" in r["condition"]], [])
 
+    def test_monaco_and_vatican_city_have_their_own_places(self) -> None:
+        client = app.test_client()
+        for slug, country, count, best in (
+            ("monaco", "france", 24, ["Circuit de Monaco", "Monte Carlo Casino", "Prince's Palace of Monaco"]),
+            ("vatican", "italy", 29, ["St. Peter's Basilica", "Sistine Chapel", "Vatican Museums", "Laocoön and His Sons"]),
+        ):
+            region = client.get(f"/api/atlas/world/region/{slug}").get_json()
+            west, south, east, north = json.loads(Path(f"data/world/regions/{slug}.json").read_text(encoding="utf-8"))["bbox"]
+            places = region["landmarks"]
+            self.assertEqual(len(places), count)
+            self.assertEqual([p["name"] for p in places if not (west < p["lng"] < east and south < p["lat"] < north)], [])
+            self.assertEqual(set(best) - {p["name"] for p in places}, set())
+            self.assertEqual([p["name"] for p in places if p["summary"].endswith(("Italy.", "France."))], [])
+            moved = {p["wikipediaUrl"] for p in places}
+            for atlas in ("world", country):
+                fields, tiles = load_extra_tiles(atlas)
+                rows = [dict(zip(fields, row)) for tile in tiles.values() for row in tile]
+                others = [p for p in load_all_landmarks(atlas) if p["regionSlug"] != slug] + rows
+                self.assertEqual([p["name"] for p in others if p["wikipediaUrl"] in moved], [], f"also in {atlas}")
+
     def test_every_region_has_a_size(self) -> None:
         client = app.test_client()
         for atlas in ATLAS_CONFIG.keys() - {"vegas"}:

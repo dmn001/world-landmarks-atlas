@@ -2,7 +2,7 @@
   "slug": "italy",
   "name": "Italy",
   "nation": "Europe",
-  "tagline": "Europe · 221 Notable Landmarks",
+  "tagline": "Europe · 208 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in Italy (Europe) in 3D.",
   "bbox": [
     6.6348,
@@ -274,27 +274,6 @@
       "notability": 81
     },
     {
-      "id": "italy-apollo-belvedere",
-      "name": "Apollo Belvedere",
-      "built": -350,
-      "yearDisplay": "350 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 41.906389,
-      "lng": 12.454444,
-      "location": "Italy, Europe",
-      "condition": "Roman statue copy after a Greek bronze original attributed to Leochares",
-      "summary": "Apollo Belvedere — Roman statue copy after a Greek bronze original attributed to Leochares in Italy.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Apollo_Belvedere",
-      "notability": 73
-    },
-    {
       "id": "italy-servian-wall",
       "name": "Servian Wall",
       "built": -350,
@@ -337,27 +316,6 @@
       "notability": 129
     },
     {
-      "id": "italy-laoco-n-and-his-sons",
-      "name": "Laocoön and His Sons",
-      "built": -150,
-      "yearDisplay": "150 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 41.892053,
-      "lng": 12.500311,
-      "location": "Italy, Europe",
-      "condition": "Sculpture in the Museo Pio-Clementino",
-      "summary": "Laocoön and His Sons — Sculpture in the Museo Pio-Clementino, Italy.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Laocoön_and_His_Sons",
-      "notability": 88
-    },
-    {
       "id": "italy-theatre-of-pompey",
       "name": "Theatre of Pompey",
       "built": -55,
@@ -398,27 +356,6 @@
       "summary": "Mausoleum of Augustus — Building in Campo Marzio, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Augustus",
       "notability": 79
-    },
-    {
-      "id": "italy-augustus-of-prima-porta",
-      "name": "Augustus of Prima Porta",
-      "built": -20,
-      "yearDisplay": "20 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 41.90646,
-      "lng": 12.45435,
-      "location": "Italy, Europe",
-      "condition": "Ancient Roman sculpture of the emperor Augustus",
-      "summary": "Augustus of Prima Porta — Ancient Roman sculpture of the emperor Augustus in Italy.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Augustus_of_Prima_Porta",
-      "notability": 70
     },
     {
       "id": "italy-pyramid-of-cestius",
@@ -1691,27 +1628,6 @@
       "notability": 73
     },
     {
-      "id": "italy-vatican-library",
-      "name": "Vatican Library",
-      "built": 1450,
-      "yearDisplay": "1450",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 41.904722,
-      "lng": 12.454444,
-      "location": "Italy, Europe",
-      "condition": "Library of the Holy See",
-      "summary": "Vatican Library — Library of the Holy See in Italy.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vatican_Library",
-      "notability": 110
-    },
-    {
       "id": "italy-palazzo-pitti",
       "name": "Palazzo Pitti",
       "built": 1458,
@@ -1752,48 +1668,6 @@
       "summary": "Capitoline Museums — Municipal museum of the city of Rome, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Capitoline_Museums",
       "notability": 90
-    },
-    {
-      "id": "italy-sistine-chapel",
-      "name": "Sistine Chapel",
-      "built": 1473,
-      "yearDisplay": "1473",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 41.903056,
-      "lng": 12.454444,
-      "location": "Italy, Europe",
-      "condition": "Chapel in the Apostolic Palace, Vatican City",
-      "summary": "Sistine Chapel — Chapel in the Apostolic Palace, Vatican City, Italy.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sistine_Chapel",
-      "notability": 135
-    },
-    {
-      "id": "italy-piet",
-      "name": "Pietà",
-      "built": 1499,
-      "yearDisplay": "1499",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 41.902222,
-      "lng": 12.453333,
-      "location": "Italy, Europe",
-      "condition": "Sculpture by Michelangelo",
-      "summary": "Pietà — Sculpture by Michelangelo in Italy.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pietà_(Michelangelo)",
-      "notability": 103
     },
     {
       "id": "italy-david",
@@ -1857,48 +1731,6 @@
       "summary": "Trinità dei Monti — Church in Rome, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Trinità_dei_Monti",
       "notability": 72
-    },
-    {
-      "id": "italy-st-peter-s-basilica",
-      "name": "St. Peter's Basilica",
-      "built": 1506,
-      "yearDisplay": "1506",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 41.902222,
-      "lng": 12.453417,
-      "location": "Italy, Europe",
-      "condition": "Church in Vatican City",
-      "summary": "St. Peter's Basilica — Church in Vatican City, Italy.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Peter's_Basilica",
-      "notability": 184
-    },
-    {
-      "id": "italy-vatican-museums",
-      "name": "Vatican Museums",
-      "built": 1506,
-      "yearDisplay": "1506",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 41.906389,
-      "lng": 12.454444,
-      "location": "Italy, Europe",
-      "condition": "Museums of the Vatican City",
-      "summary": "Vatican Museums — Museums of the Vatican City in Italy.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vatican_Museums",
-      "notability": 103
     },
     {
       "id": "italy-villa-farnesina",
@@ -2110,27 +1942,6 @@
       "summary": "Rialto Bridge — One of four bridges spanning the Grand Canal in Venice, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rialto_Bridge",
       "notability": 88
-    },
-    {
-      "id": "italy-apostolic-palace",
-      "name": "Apostolic Palace",
-      "built": 1589,
-      "yearDisplay": "1589",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 41.903611,
-      "lng": 12.456389,
-      "location": "Italy, Europe",
-      "condition": "Official residence of the Pope in Vatican City",
-      "summary": "Apostolic Palace — Official residence of the Pope in Vatican City, Italy.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Apostolic_Palace",
-      "notability": 102
     },
     {
       "id": "italy-villa-borghese-gardens",
@@ -3457,27 +3268,6 @@
       "notability": 87
     },
     {
-      "id": "italy-saint-peter-s-square",
-      "name": "Saint Peter's Square",
-      "aliases": "St. Peter's Square",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 41.902183,
-      "lng": 12.457239,
-      "location": "Italy, Europe",
-      "condition": "Piazza in Vatican City",
-      "summary": "Saint Peter's Square — Piazza in Vatican City, Italy.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Peter's_Square",
-      "notability": 103
-    },
-    {
       "id": "italy-santa-maria-degli-angeli-e-dei-martiri",
       "name": "Santa Maria degli Angeli e dei Martiri",
       "built": 1850,
@@ -4064,27 +3854,6 @@
       "notability": 114
     },
     {
-      "id": "italy-vatican-city",
-      "name": "Vatican City",
-      "built": 1929,
-      "yearDisplay": "1929",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 41.904,
-      "lng": 12.453,
-      "location": "Italy, Europe",
-      "condition": "UNESCO World Heritage Site · Holy See's independent state, an enclave within Rome, Italy",
-      "summary": "Vatican City — UNESCO World Heritage Site · Holy See's independent state, an enclave within Rome, Italy.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vatican_City",
-      "notability": 420
-    },
-    {
       "id": "italy-stadio-artemio-franchi",
       "name": "Stadio Artemio Franchi",
       "built": 1930,
@@ -4505,26 +4274,6 @@
       "notability": 84
     },
     {
-      "id": "italy-vatican-hill",
-      "name": "Vatican Hill",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 41.903611,
-      "lng": 12.450278,
-      "location": "Italy, Europe",
-      "condition": "Hill in Rome that is the location of St. Peter's Basilica",
-      "summary": "Vatican Hill — Hill in Rome that is the location of St. Peter's Basilica in Italy.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vatican_Hill",
-      "notability": 72
-    },
-    {
       "id": "italy-viminal-hill",
       "name": "Viminal Hill",
       "built": 1950,
@@ -4643,26 +4392,6 @@
       "summary": "Stadio San Nicola — Football stadium in Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_San_Nicola",
       "notability": 74
-    },
-    {
-      "id": "italy-domus-sanctae-marthae",
-      "name": "Domus Sanctae Marthae",
-      "built": 1996,
-      "yearDisplay": "1996",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 41.900556,
-      "lng": 12.453333,
-      "location": "Italy, Europe",
-      "condition": "Pope accomudations In Vatican",
-      "summary": "Domus Sanctae Marthae — Pope accomudations In Vatican in Italy.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Domus_Sanctae_Marthae",
-      "notability": 73
     },
     {
       "id": "italy-juventus-stadium",

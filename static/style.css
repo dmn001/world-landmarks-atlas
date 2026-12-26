@@ -898,7 +898,7 @@ html, body {
 #historyLines { z-index: 0; }
 #historyLines g:not(.shown):not(.shown *) { opacity: 0; }
 #historyLines > g { transition: opacity 0.35s ease; }
-#historyLines:has(.lit) > g:not(.lit) line { opacity: calc(0.4 * var(--near, 1)); } /* there is always a newest one */
+#historyLines > g:not(.lit) line { opacity: 0; } /* only that of the newest photo, and of the one under the mouse */
 #historyLines circle { pointer-events: none; }
 .history-place { position: absolute; top: 26px; right: 26px; width: 290px; overflow: hidden; border: 1px solid var(--border-strong); border-radius: var(--radius); background: var(--bg-card); box-shadow: var(--shadow); opacity: 0; transform: translateY(8px); transition: opacity 0.3s ease, transform 0.3s ease; }
 .history-place.shown { opacity: 1; transform: none; }
