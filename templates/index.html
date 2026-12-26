@@ -48,7 +48,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=50" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=51" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -177,7 +177,7 @@
             <button id="fitBtn" class="action-btn" title="Recenter current region">Center</button>
             <button id="orbitBtn" class="action-btn" title="Slowly orbit camera around current view">⟳ Orbit</button>
             <button id="tourBtn" class="action-btn" title="Guided tour of the top 10 places in the list: see where each one is, then fly in">▶ Tour</button>
-            <button id="historyBtn" class="action-btn" type="button" title="Watch the places here appear through time, in half a minute">History</button>
+            <button id="historyBtn" class="action-btn" type="button" title="Watch the places here appear through time, in under a minute">History</button>
             <button id="copyLinkBtn" class="action-btn" type="button" title="Copy a link that opens exactly this view">Copy link</button>
           </div>
           <div class="action-menu">
@@ -234,8 +234,9 @@
       <!-- Play history: covers the map with only a year, and the best-known place of the moment -->
       <section id="historyShow" class="history-show hidden" aria-label="Play history">
         <svg id="historyLines" class="frame-lines" aria-hidden="true"></svg>
-        <div id="historyPlace" class="history-place" aria-hidden="true"></div>
+        <button id="historyPlace" class="history-place" type="button"></button>
         <div class="history-foot">
+          <span id="historyWhere" class="history-where" role="status"></span>
           <strong id="historyYear" class="history-year"></strong>
           <span id="historyEra" class="history-era"></span>
           <div id="historyTrack" class="history-chart" role="slider" tabindex="0" aria-label="Year" aria-valuemin="0" aria-valuemax="100" title="Drag to go through time"><svg id="historyChart" preserveAspectRatio="none" aria-hidden="true"></svg><svg id="historyBar" preserveAspectRatio="none" aria-hidden="true"></svg><span id="historyHead" class="history-head"></span></div>
@@ -243,6 +244,7 @@
           <span id="historyCount" class="history-count"></span>
           <div class="history-buttons">
             <button id="historyPauseBtn" class="action-btn" type="button">Pause</button>
+            <button id="historyWorldBtn" class="action-btn hidden" type="button" title="The history of the whole world">Whole world</button>
             <button id="historyCloseBtn" class="action-btn" type="button" title="Back to the map (Esc)">Close</button>
           </div>
         </div>
@@ -367,6 +369,6 @@
   <script src="{{ url_for('static', filename='photos.js') }}?v=3"></script>
   <script src="{{ url_for('static', filename='photo-layout.js') }}?v=10"></script>
   <script src="{{ url_for('static', filename='favorites.js') }}?v=2"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=71"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=72"></script>
 </body>
 </html>

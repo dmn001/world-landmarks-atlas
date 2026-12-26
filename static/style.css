@@ -850,7 +850,9 @@ html, body {
 /* Play history: only the map, a year and one place */
 .app-shell.history-on { grid-template-columns: minmax(0, 1fr); }
 .app-shell.history-on .map-stage { grid-column: 1; }
-.app-shell.history-on :is(.atlas-switcher, .sidebar, .sidebar-backdrop, .timeline-dock, .dock-show, .map-top-bar, .map-legend, .map-trail, .mouse-hint, .detail-card, .today-card, .favorites-panel, .camera-hud, .maplibregl-ctrl-top-left, .photo-pin, .frame-photo, .frame-lines:not(#historyLines), .atlas-marker, .pick-ring) { display: none; }
+.app-shell.history-on :is(.atlas-switcher, .sidebar, .sidebar-backdrop, .timeline-dock, .dock-show, .map-top-bar, .map-legend, .map-trail, .mouse-hint, .today-card, .favorites-panel, .camera-hud, .maplibregl-ctrl-top-left, .photo-pin, .frame-photo, .frame-lines:not(#historyLines), .atlas-marker, .pick-ring) { display: none; }
+.app-shell.history-on .detail-card { z-index: 570; }
+.app-shell.history-on #zoomSiteBtn { display: none; }
 .history-show { position: absolute; inset: 0; z-index: 560; pointer-events: none; }
 .history-show.hidden { display: none; }
 .history-foot {
@@ -870,8 +872,9 @@ html, body {
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
 }
+.history-where { font-family: "Playfair Display", Georgia, serif; font-size: 1.35rem; line-height: 1.2; color: var(--accent); }
 .history-year { font-family: "Playfair Display", Georgia, serif; font-size: clamp(2.6rem, 6vw, 4.2rem); font-variant-numeric: lining-nums tabular-nums; line-height: 1.05; color: var(--text-main); }
-.history-era { min-height: 1.4em; margin-top: 2px; font-size: 0.95rem; font-weight: 600; color: var(--accent); }
+.history-era { min-height: 1.4em; margin-top: 2px; font-size: 0.95rem; font-weight: 600; color: var(--text-muted); }
 .history-scale span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
 .history-scale span:first-child { transform: none; }
 .history-scale span:last-child { transform: translateX(-100%); }
@@ -893,17 +896,18 @@ html, body {
 .history-photo.shown.far-side { opacity: 0.45; }
 .history-photo:is(:hover, :focus-visible) { z-index: 2; }
 .history-photo:is(:hover, :focus-visible) .frame-photo-card { transform: scale(1.12); }
-.history-photo.latest .frame-photo-card { box-shadow: 0 0 0 3px var(--accent), 0 4px 14px rgba(0, 0, 0, 0.5); }
+.history-photo.open .frame-photo-card { box-shadow: 0 0 0 4px var(--accent), 0 4px 18px rgba(0, 0, 0, 0.6); }
+.history-show:not(:has(.history-photo.open)) .history-photo.latest .frame-photo-card { box-shadow: 0 0 0 3px var(--accent), 0 4px 14px rgba(0, 0, 0, 0.5); }
 .history-photo i { position: absolute; top: 5px; left: 5px; padding: 2px 6px; border-radius: 5px; background: rgba(9, 14, 20, 0.78); color: #ffffff; font-size: 0.7rem; font-style: normal; font-weight: 600; line-height: 1.25; }
 #historyLines { z-index: 0; }
 #historyLines g:not(.shown):not(.shown *) { opacity: 0; }
 #historyLines > g { transition: opacity 0.35s ease; }
 #historyLines > g:not(.lit) line { opacity: 0; } /* only that of the newest photo, and of the one under the mouse */
 #historyLines circle { pointer-events: none; }
-.history-place { position: absolute; top: 26px; right: 26px; width: 290px; overflow: hidden; border: 1px solid var(--border-strong); border-radius: var(--radius); background: var(--bg-card); box-shadow: var(--shadow); opacity: 0; transform: translateY(8px); transition: opacity 0.3s ease, transform 0.3s ease; }
-.history-place.shown { opacity: 1; transform: none; }
+.history-place { padding: 0; color: inherit; font: inherit; text-align: left; cursor: pointer; visibility: hidden; position: absolute; top: 26px; right: 26px; width: 290px; overflow: hidden; border: 1px solid var(--border-strong); border-radius: var(--radius); background: var(--bg-card); box-shadow: var(--shadow); opacity: 0; transform: translateY(8px); transition: opacity 0.3s ease, transform 0.3s ease; }
+.history-place.shown { opacity: 1; visibility: visible; transform: none; pointer-events: auto; }
 .history-place img { display: block; width: 100%; height: 172px; object-fit: cover; background: var(--photo-b); }
-.history-place div { padding: 11px 15px 13px; }
+.history-place span { display: block; padding: 11px 15px 13px; }
 .history-place b { display: block; font-family: "Playfair Display", Georgia, serif; font-size: 1.16rem; line-height: 1.25; }
 .history-place small { font-size: 0.8rem; color: var(--text-muted); }
 .history-ring { width: 16px; height: 16px; border: 2.5px solid #ffffff; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 1px #0008; pointer-events: none; }
@@ -1201,6 +1205,11 @@ html, body {
   z-index: 550;
 }
 .detail-card.hidden { display: none; }
+/* In Play history the card goes inside the ring of photos, on the side where its place is not */
+@media (min-width: 700px) and (min-height: 620px) {
+  .app-shell.history-on:has(.history-photo) .detail-card { top: var(--ring-h); right: var(--ring-w); max-height: calc(100% - 2 * var(--ring-h)); }
+  .app-shell.history-on:has(.history-photo) .detail-card.on-left { right: auto; left: var(--ring-w); }
+}
 
 .detail-photo-wrap {
   position: relative;

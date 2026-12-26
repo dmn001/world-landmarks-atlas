@@ -1617,7 +1617,8 @@
     const isOverview = Boolean(state.region && state.region.isOverview);
     const groupFilter = state.region ? state.region.groupFilter : null;
     const activeSlug = state.region ? state.region.slug : "";
-    const vis = !isVegas && (state.showBorders || quizRunning()) ? "visible" : "none";
+    const inShow = Boolean(historyRun); // Play history always has borders and names, faint ones around the chosen region
+    const vis = !isVegas && (state.showBorders || quizRunning() || inShow) ? "visible" : "none";
     const pal = getBorderPalette();
 
     const activeExpr = isOverview
@@ -1637,7 +1638,7 @@
       mlMap.setPaintProperty("atlas-borders-fill", "fill-opacity", [
         "case",
         activeExpr,
-        state.showBorders ? (isOverview ? 0.02 : 0.06) : 0.001,
+        inShow && !isOverview ? 0.16 : state.showBorders ? (isOverview ? 0.02 : 0.06) : 0.001,
         state.showBorders ? 0.008 : 0.001,
       ]);
     }
@@ -1653,22 +1654,23 @@
       mlMap.setFilter("atlas-border-casing", activeExpr);
       mlMap.setPaintProperty("atlas-border-casing", "line-color", pal.activeCasing);
       mlMap.setPaintProperty("atlas-border-casing", "line-width", isOverview ? 3.5 : 5.6);
-      mlMap.setPaintProperty("atlas-border-casing", "line-opacity", isOverview ? 0.55 : 0.8);
+      mlMap.setPaintProperty("atlas-border-casing", "line-opacity", !isOverview ? 0.8 : inShow ? 0.15 : 0.55);
     }
     if (mlMap.getLayer("atlas-border-dashed")) {
       mlMap.setLayoutProperty("atlas-border-dashed", "visibility", vis);
       mlMap.setFilter("atlas-border-dashed", activeExpr);
-      mlMap.setPaintProperty("atlas-border-dashed", "line-color", pal.activeDash);
-      mlMap.setPaintProperty("atlas-border-dashed", "line-width", isOverview ? 2.0 : 3.3);
-      mlMap.setPaintProperty("atlas-border-dashed", "line-opacity", isOverview ? 0.9 : 1.0);
+      mlMap.setPaintProperty("atlas-border-dashed", "line-color", inShow && activeSlug === "all-world" ? pal.otherLine : pal.activeDash); // gold is for the dots
+      mlMap.setPaintProperty("atlas-border-dashed", "line-width", !isOverview ? 3.3 : inShow ? 1.1 : 2.0);
+      mlMap.setPaintProperty("atlas-border-dashed", "line-opacity", !isOverview ? 1.0 : inShow ? 0.4 : 0.9);
     }
     if (mlMap.getLayer("atlas-region-names")) {
       mlMap.setLayoutProperty(
         "atlas-region-names",
         "visibility",
-        !isVegas && state[namesSetting()] && !quizRunning() ? "visible" : "none"
+        !isVegas && (state[namesSetting()] || inShow) && !quizRunning() ? "visible" : "none"
       );
-      mlMap.setPaintProperty("atlas-region-names", "text-color", ["case", activeExpr, pal.labelActiveColor, pal.labelColor]);
+      mlMap.setPaintProperty("atlas-region-names", "text-color", inShow && isOverview ? pal.labelColor : ["case", activeExpr, pal.labelActiveColor, pal.labelColor]);
+      mlMap.setPaintProperty("atlas-region-names", "text-opacity", !inShow ? 0.94 : isOverview ? 0.65 : ["case", activeExpr, 1, 0.6]);
       mlMap.setPaintProperty("atlas-region-names", "text-halo-color", pal.labelHalo);
     }
     if (historyRun) hideLayersForHistory();
@@ -4799,6 +4801,7 @@
     state.selectedId = null;
     savePrefs();
     renderAll();
+    if (historyRun) closeHistoryCard();
   });
 
   regionNamesBtn.addEventListener("click", () => {
@@ -5040,10 +5043,11 @@
 
   // The places of the region appear in the order in which they were built. Only those with a known year: natural
   // places and the ones that are just "historic" have a stand-in year.
-  const HISTORY_MS = 34000;
+  const HISTORY_MS = 34000; // at least
+  const HISTORY_PHOTO_MS = 1150; // for each photo around the map, so that a wide screen with more of them takes longer
   const HISTORY_STEPS = 48; // groups of places that light up together, each a layer: changing one number of a layer is cheap
   const HISTORY_FACES = 18; // best-known places that are shown with their photo
-  const HISTORY_HIDDEN = ["atlas-gpu-points", "atlas-gpu-labels", "atlas-region-names", "atlas-borders-others", "atlas-border-casing", "atlas-border-dashed", "vegas-strip-core"];
+  const HISTORY_HIDDEN = ["atlas-gpu-points", "atlas-gpu-labels", "vegas-strip-core"];
   const HISTORY_NEAR_KM = 7200;
   const GRIM = /camp\b|massacre|genocide|holocaust|prison|execution|extermination/i;
   const historyShow = document.getElementById("historyShow");
@@ -5053,7 +5057,7 @@
   let historyRun = null; // the running show
 
   const historyLines = document.getElementById("historyLines");
-  const HISTORY_PHOTOS = 24; // at most, around the edge of the map
+  const HISTORY_PHOTOS = 48; // at most, around the edge of the map: as many as fit, some 25 on a laptop
 
   const historyLayer = (i) => `history-${i}`;
 
@@ -5135,6 +5139,8 @@
     const taken = [panel, boxOf(document.querySelector(".maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib"))].filter(Boolean);
     const most = PhotoLayout.clock({ area, taken, max: HISTORY_PHOTOS }).length;
     const { width, height } = PhotoLayout.tileFor(area.x2 - area.x1);
+    appShell.style.setProperty("--ring-w", `${width + 24}px`); // the card stays inside the photos
+    appShell.style.setProperty("--ring-h", `${height + 24}px`);
     const stretches = Array.from({ length: most }, () => []);
     const centerLng = mlMap.getCenter().lng;
     show.places.filter(canShowInHistory).forEach(({ item, pos }) => {
@@ -5161,6 +5167,8 @@
     clearHistoryPhotos();
     show.faces = places.map((place, i) => makeHistoryPhoto(place, spots[i]));
     show.face = -1;
+    markHistoryCard();
+    show.ms = Math.max(HISTORY_MS, places.length * HISTORY_PHOTO_MS);
     drawHistoryLines();
   }
 
@@ -5176,14 +5184,44 @@
     group.style.setProperty("--pin-color", markerColor(item));
     group.innerHTML = '<line class="edge" /><line /><g><circle r="6" /></g>';
     el.querySelector("img").addEventListener("error", () => [el, group].forEach((part) => part.remove()));
-    el.addEventListener("click", () => {
-      stopHistory();
-      pickOnMap(item.id);
-    });
-    [["mouseenter", true], ["mouseleave", false], ["focus", true], ["blur", false]].forEach(([type, on]) => el.addEventListener(type, () => group.classList.toggle("lit", on || el.classList.contains("latest"))));
+    el.addEventListener("click", () => openHistoryCard(item));
+    [["mouseenter", true], ["mouseleave", false], ["focus", true], ["blur", false]].forEach(([type, on]) =>
+      el.addEventListener(type, () => group.classList.toggle("lit", on || hasHistoryLine(el)))
+    );
     historyLines.appendChild(group);
     historyLines.after(el); // under the panel
     return { ...place, box, el, group, lines: [...group.querySelectorAll("line")], dot: group.querySelector("g") };
+  }
+
+  /* The card of a place, over the show. The show waits, and goes on when the card closes */
+
+  function openHistoryCard(item) {
+    const show = historyRun;
+    if (!state.selectedId) show.resume = !show.paused;
+    pauseHistory(true);
+    // On the side where the place is not
+    const { x } = mlMap.project(nearestCopy(onMap(item), mlMap.getCenter().lng));
+    detailCard.classList.toggle("on-left", show.framed && x > mlMap.getContainer().clientWidth / 2);
+    selectLandmark(item.id);
+    detailCard.scrollTop = 0;
+    markHistoryCard();
+  }
+
+  function closeHistoryCard() {
+    markHistoryCard();
+    if (historyRun.resume && historyRun.at < 1) pauseHistory(false);
+    historyRun.resume = false;
+  }
+
+  // One photo has a line without pointing at it: that of the open card, or else the newest
+  const hasHistoryLine = (el) => el.matches(state.selectedId ? ".open" : ".latest");
+
+  function markHistoryCard() {
+    historyRun.faces.forEach(({ item, el, group }) => {
+      if (!el) return;
+      el.classList.toggle("open", item.id === state.selectedId);
+      group.classList.toggle("lit", hasHistoryLine(el) || el.matches(":hover"));
+    });
   }
 
   function drawHistoryLines() {
@@ -5216,11 +5254,14 @@
     closeFavorites();
     setOptionsOpen(false);
     if (state.selectedId) closeDetailBtn.click();
-    const show = { places, at: replay?.at || 0, last: null, paused: Boolean(replay?.paused), lit: -1, counted: 0, face: -1, frame: 0, marker: null, faces: [], camera: null };
+    const show = { places, at: replay?.at || 0, ms: HISTORY_MS, last: null, paused: Boolean(replay?.paused), lit: -1, counted: 0, face: -1, frame: 0, marker: null, faces: [], camera: null };
     historyRun = show;
     appShell.classList.add("history-on");
     historyShow.classList.remove("hidden");
     drawHistoryChart(places);
+    const whole = state.region.slug === "all-world";
+    document.getElementById("historyWhere").textContent = whole ? "The whole world" : state.region.name;
+    document.getElementById("historyWorldBtn").classList.toggle("hidden", whole);
     pauseHistory(show.paused);
     mlMap.resize();
     if (!state.styleReady) {
@@ -5241,7 +5282,7 @@
     else mlMap.jumpTo(view, { tour: true });
     show.radius = view.zoom < 3 ? 2.3 : 3.6;
 
-    hideLayersForHistory();
+    updateBordersAndOverlays(); // hides what the show does without
     mlMap.addSource("history", {
       type: "geojson",
       data: {
@@ -5298,7 +5339,7 @@
     if (!show) return;
     if (!show.paused && !show.dragged) {
       const passed = show.last === null ? 0 : Math.min(100, now - show.last); // a hidden tab does not skip ahead
-      show.at = Math.min(1, show.at + passed / HISTORY_MS);
+      show.at = Math.min(1, show.at + passed / show.ms);
       drawHistory(show.at);
       if (show.at === 1) pauseHistory(true);
     }
@@ -5337,8 +5378,7 @@
     while (show.counted && at < 1 && show.places[show.counted - 1].pos > pos) show.counted -= 1;
     while (show.counted < show.places.length && (at === 1 || show.places[show.counted].pos <= pos)) show.counted += 1;
     const count = show.places.length ? `${show.counted.toLocaleString("en")} of ${show.places.length.toLocaleString("en")}` : "no";
-    const where = state.region.slug === "all-world" ? "" : `${state.region.name} · `;
-    document.getElementById("historyCount").textContent = `${where}${count} places with a known year`;
+    document.getElementById("historyCount").textContent = `${count} places with a known year`;
 
     let face = show.face;
     while (face + 1 < show.faces.length && show.faces[face + 1].pos <= pos) face += 1;
@@ -5349,9 +5389,10 @@
         show.faces.forEach(({ el, group }, i) =>
           [el, group].forEach((part) => {
             part.classList.toggle("shown", i <= face);
-            part.classList.toggle(part === el ? "latest" : "lit", i === face);
+            if (part === el) part.classList.toggle("latest", i === face);
           })
         );
+        markHistoryCard();
       } else if (face >= 0) showHistoryFace(show.faces[face].item);
       else {
         historyPlace.classList.remove("shown");
@@ -5369,7 +5410,7 @@
     show.marker = new maplibregl.Marker({ element }).setLngLat(onMap(item)).addTo(mlMap);
     setTimeout(() => {
       if (historyRun !== show || show.faces[show.face]?.item !== item) return;
-      historyPlace.innerHTML = `<img src="${escapeHtml(storedPhotos.get(item.id))}" alt="" /><div><b>${escapeHtml(item.name)}</b><small>${escapeHtml([item.yearDisplay, item.regionName].filter(Boolean).join(" · "))}</small></div>`;
+      historyPlace.innerHTML = `<img src="${escapeHtml(storedPhotos.get(item.id))}" alt="" /><span><b>${escapeHtml(item.name)}</b><small>${escapeHtml([item.yearDisplay, item.regionName].filter(Boolean).join(" · "))}</small></span>`;
       historyPlace.classList.add("shown");
     }, 180);
   }
@@ -5384,6 +5425,9 @@
     if (historyRun.at === 1) {
       stopHistory();
       startHistory();
+    } else if (state.selectedId) {
+      historyRun.resume = true;
+      closeDetailBtn.click();
     } else pauseHistory(!historyRun.paused);
   }
 
@@ -5399,7 +5443,7 @@
       for (let i = 0; i < HISTORY_STEPS; i++) if (mlMap.getLayer(historyLayer(i))) mlMap.removeLayer(historyLayer(i));
       if (mlMap.getSource("history")) mlMap.removeSource("history");
     }
-    const paused = show.paused && show.at < 1;
+    const paused = show.paused && !show.resume && show.at < 1;
     return { paused, at: paused ? show.at : 0 };
   }
 
@@ -5453,6 +5497,11 @@
   const historyBtn = document.getElementById("historyBtn");
   historyBtn.addEventListener("click", () => startHistory());
   historyPauseBtn.addEventListener("click", toggleHistory);
+  document.getElementById("historyWorldBtn").addEventListener("click", () => goTo("world", "all-world"));
+  historyPlace.addEventListener("click", () => {
+    const item = historyRun?.faces[historyRun.face]?.item;
+    if (item) openHistoryCard(item);
+  });
   document.getElementById("historyCloseBtn").addEventListener("click", () => {
     stopHistory();
     historyBtn.focus({ preventScroll: true });
@@ -6463,7 +6512,8 @@
     if (e.key !== "Escape") return;
     const optionsOpen = mapActionsEl.classList.contains("open") || Boolean(mapActionsEl.querySelector(".action-menu.open"));
     setOptionsOpen(false);
-    if (historyRun) stopHistory();
+    if (historyRun && !state.selectedId) stopHistory();
+    else if (historyRun) closeDetailBtn.click();
     else if (favoritesShown) closeFavorites();
     else if (quiz) stopQuiz();
     else if (tourActive) stopTour();
