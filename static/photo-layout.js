@@ -357,5 +357,5 @@
     return spots;
   }
 
-  globalThis.PhotoLayout = { frame, frameLine, arrange, SIZES, overlap, lineHitsBox, linesCross };
+  globalThis.PhotoLayout = { frame, frameLine, tileFor, arrange, SIZES, overlap, lineHitsBox, linesCross };
 })();

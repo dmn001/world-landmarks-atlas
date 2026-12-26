@@ -117,7 +117,7 @@
     year: 2026,
     selectedId: saved.selectedId || null,
     mapStyle: ["dark", "road", "satellite"].includes(saved.mapStyle) ? saved.mapStyle : "dark",
-    is3D: saved.is3D !== undefined ? Boolean(saved.is3D) : true,
+    is3D: saved.is3D !== undefined ? Boolean(saved.is3D) : link?.camera?.pitch > 15, // 2D until asked for, or sent a link to a tilted view
     terrainOn: saved.terrainOn !== undefined ? Boolean(saved.terrainOn) : true,
     showLabels: saved.showLabels !== undefined ? Boolean(saved.showLabels) : true,
     showPhotos: saved.showPhotos !== false,
@@ -1217,9 +1217,9 @@
     );
   }
 
-  // The tilt decides between 2D and 3D, except on the globe, which is also 3D seen from straight above
+  // The tilt decides between 2D and 3D, except on the globe, which is also 3D seen from straight above, and in Play history, which always looks straight down
   function readTilt() {
-    if (!spinsGlobe()) state.is3D = mlMap.getPitch() > 15;
+    if (!spinsGlobe() && !historyRun) state.is3D = mlMap.getPitch() > 15;
     update3DButton();
   }
 
@@ -1671,6 +1671,7 @@
       mlMap.setPaintProperty("atlas-region-names", "text-color", ["case", activeExpr, pal.labelActiveColor, pal.labelColor]);
       mlMap.setPaintProperty("atlas-region-names", "text-halo-color", pal.labelHalo);
     }
+    if (historyRun) hideLayersForHistory();
   }
 
   /* ---------------- MAP INIT & 3D/2D CONTROLS ---------------- */
@@ -1823,6 +1824,7 @@
       updateNorthCompass(mlMap.getBearing());
       if (showsGlobe()) hidePinsBehindGlobe();
       if (photosAtEdge) drawFrameLines();
+      if (historyRun?.framed) drawHistoryLines();
       scheduleLabelLayout();
     });
     mlMap.on("resize", () => {
@@ -1830,6 +1832,9 @@
       setTimeout(() => {
         mapResizing = false;
         refitRoundMap();
+        if (!historyRun?.framed || !historyRun.frame) return;
+        frameHistory(historyRun);
+        drawHistory(historyRun.at);
       }, 0);
       scheduleLabelLayout();
       schedulePhotoPins();
@@ -2660,7 +2665,7 @@
         }
         showSelectionOnPins();
         if (mlMap.getLayer("atlas-gpu-labels")) {
-          mlMap.setLayoutProperty("atlas-gpu-labels", "visibility", state.showLabels ? "visible" : "none");
+          mlMap.setLayoutProperty("atlas-gpu-labels", "visibility", state.showLabels && !historyRun ? "visible" : "none");
         }
       }
       return;
@@ -2999,16 +3004,20 @@
   }
 
   // The lines follow the map while it moves, and the photos when they glide to another spot
+  function drawFrameLine({ at, group, lines, dot }, box) {
+    const { x, y } = mlMap.project(at);
+    const line = PhotoLayout.frameLine({ x, y }, box);
+    lines.forEach((el) => Object.entries(line).forEach(([name, value]) => el.setAttribute(name, value.toFixed(1))));
+    // The longer a line, the fainter: full up to 150 pixels, a third of that from 700
+    const length = Math.hypot(line.x2 - line.x1, line.y2 - line.y1);
+    group.style.setProperty("--near", Math.min(1, Math.max(0.33, 1 - ((length - 150) / 550) * 0.67)).toFixed(2));
+    dot.setAttribute("transform", `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+  }
+
   function drawFrameLines() {
     photoPins.forEach((pin) => {
       if (!pin.box) return;
-      const { x, y } = mlMap.project(pin.at);
-      const line = PhotoLayout.frameLine({ x, y }, pin.now);
-      pin.lines.forEach((el) => Object.entries(line).forEach(([name, value]) => el.setAttribute(name, value.toFixed(1))));
-      // The longer a line, the fainter: full up to 150 pixels, a third of that from 700
-      const length = Math.hypot(line.x2 - line.x1, line.y2 - line.y1);
-      pin.group.style.setProperty("--near", Math.min(1, Math.max(0.33, 1 - ((length - 150) / 550) * 0.67)).toFixed(2));
-      pin.dot.setAttribute("transform", `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+      drawFrameLine(pin, pin.now);
       const hidden = isBehindGlobe(pin.at);
       pin.group.classList.toggle("behind-globe", hidden);
       pin.el.classList.toggle("far-side", hidden);
@@ -4598,6 +4607,7 @@
     const tiles = isInitialLoad ? [] : await extraTilesInView();
     if (seq !== navSeq) return;
     loadErrorEl.classList.add("hidden");
+    const replay = historyRun && clearHistory(); // Play history goes on with the places of the new region
     state.region = data;
     state.landmarks = (state.viewOnly && whole) || data.landmarks || [];
     state.extras = [];
@@ -4632,7 +4642,7 @@
       ? { ...linkCamera, center: roundMap ? PolarMap.project(linkCamera.center) : linkCamera.center }
       : savedCamera || { ...regionCamera(data), bearing: 0 };
     // Picking a region on the map focuses it, unless already zoomed in to street level there
-    const keepCamera = Boolean(opts.keepCamera || (opts.focus && mlMap && mlMap.getZoom() > cam.zoom + 1.5));
+    const keepCamera = Boolean(replay || opts.keepCamera || (opts.focus && mlMap && mlMap.getZoom() > cam.zoom + 1.5));
 
     if (mlMap && state.styleReady) {
       applyTerrain();
@@ -4646,6 +4656,7 @@
     if (isInitialLoad && link) linkShown = { ...state };
     savePrefs();
     renderAll();
+    if (replay) startHistory(replay);
 
     // A link to one of the lesser places, which only load for the area on screen
     if (isInitialLoad && link?.selectedId && link.placeTile && !state.selectedId) {
@@ -5041,8 +5052,10 @@
   const historyTrack = document.getElementById("historyTrack");
   let historyRun = null; // the running show
 
+  const historyLines = document.getElementById("historyLines");
+  const HISTORY_PHOTOS = 24; // at most, around the edge of the map
+
   const historyLayer = (i) => `history-${i}`;
-  const historyRadius = () => (mlMap.getZoom() < 3 ? 2.3 : 3.6);
 
   // Where the globe is turned to: over all the time from the first to the last year
   const historyCenter = (at) => [70 - 160 * at, 26 + 8 * Math.sin(Math.PI * at)];
@@ -5078,8 +5091,110 @@
       .join("");
   }
 
-  async function startHistory() {
-    if (!mlMap || !state.styleReady || historyRun) return;
+  // Room around the edge for the photos, and all places in what is left
+  function historyFrameCamera(places, foot) {
+    const { width, height } = PhotoLayout.tileFor(mlMap.getContainer().clientWidth);
+    const padding = { top: height + 34, right: width + 34, bottom: foot + 14, left: width + 34 };
+    const free = { x: mlMap.getContainer().clientWidth - padding.left - padding.right, y: mlMap.getContainer().clientHeight - padding.top - padding.bottom };
+    const own = regionCamera(state.region);
+    const world = state.region.slug === "all-world";
+    const spots = places
+      .filter(({ item }) => !world || (item.lat > -48 && item.lat < 68)) // the far north and south would make the rest small
+      .map(({ item }) => maplibregl.MercatorCoordinate.fromLngLat(nearestCopy(onMap(item), own.center[0])));
+    const fit = (cut) => {
+      const range = (axis) => {
+        const values = spots.map((spot) => spot[axis]).sort((a, b) => a - b);
+        const left = Math.ceil(values.length * cut);
+        return [values[left], values.at(-1 - left)];
+      };
+      const [x, y] = [range("x"), range("y")];
+      return { x, y, zoom: Math.log2(Math.min(free.x / (x[1] - x[0]), free.y / (y[1] - y[0])) / 512) };
+    };
+    // Few places say little about the size of a country, and some islands far away should not make the rest tiny
+    const fits = spots.length < 4 ? [] : [0, 0.04].map(fit);
+    const best = world ? fits[0] : fits.find(({ zoom }) => zoom > own.zoom - 1.2);
+    if (!best) return { center: own.center, zoom: own.zoom - 0.6, padding };
+    const { x, y, zoom } = best;
+    const { lng, lat } = new maplibregl.MercatorCoordinate((x[0] + x[1]) / 2, (y[0] + y[1]) / 2).toLngLat();
+    return { center: [lng, lat], zoom: Math.min(zoom, own.zoom + 1.2), padding };
+  }
+
+  const canShowInHistory = ({ item }) => /\.jpe?g/i.test(storedPhotos.get(item.id) || "") && !GRIM.test(`${item.name} ${item.condition}`);
+
+  // The photos that will be around the map at the end. All get their spot now, so that none has to move, and each
+  // appears when its year comes. They are the best-known places of every stretch of the timeline
+  function frameHistory(show) {
+    const map = mlMap.getContainer().getBoundingClientRect();
+    const boxOf = (el) => {
+      const rect = el?.getBoundingClientRect();
+      return rect?.width ? { x1: rect.left - map.left, x2: rect.right - map.left, y1: rect.top - map.top, y2: rect.bottom - map.top } : null;
+    };
+    const taken = [historyShow.querySelector(".history-foot"), document.querySelector(".maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib")].map(boxOf).filter(Boolean);
+    const stretches = Array.from({ length: HISTORY_PHOTOS }, () => []);
+    const centerLng = mlMap.getCenter().lng;
+    show.places.filter(canShowInHistory).forEach(({ item, pos }) => {
+      const at = nearestCopy(onMap(item), centerLng);
+      const { x, y } = mlMap.project(at);
+      const dot = { x1: x - 8, x2: x + 8, y1: y - 8, y2: y + 8 };
+      if (dot.x1 < 0 || dot.y1 < 0 || dot.x2 > map.width || dot.y2 > map.height || taken.some((box) => boxesOverlap(dot, box))) return;
+      stretches[Math.min(HISTORY_PHOTOS - 1, Math.floor((pos / 1000) * HISTORY_PHOTOS))].push({ id: item.id, item, pos, at, x, y });
+    });
+    stretches.forEach((list) => list.sort((a, b) => b.item.notability - a.item.notability));
+    const pictures = new Set(); // a city and its palace can have the same one
+    const places = [0, 1, 2, 3].flatMap((i) => stretches.map((list) => list[i]).filter(Boolean)).filter(({ id }) => {
+      const picture = storedPhotos.get(id);
+      return !pictures.has(picture) && pictures.add(picture);
+    });
+    const boxes = PhotoLayout.frame(places, { area: { x1: 12, x2: map.width - 12, y1: 12, y2: map.height - 12 }, taken, max: HISTORY_PHOTOS });
+    clearHistoryPhotos();
+    show.faces = places.filter(({ id }) => boxes.has(id)).sort((a, b) => a.pos - b.pos).map((place) => makeHistoryPhoto(place, boxes.get(place.id)));
+    show.face = -1;
+    drawHistoryLines();
+  }
+
+  function makeHistoryPhoto(place, box) {
+    const { item } = place;
+    const el = document.createElement("button");
+    el.type = "button";
+    el.className = "history-photo";
+    el.title = `${item.name} (${item.yearDisplay})`;
+    Object.assign(el.style, { left: `${box.x1}px`, top: `${box.y1}px`, width: `${box.x2 - box.x1}px`, height: `${box.y2 - box.y1}px` });
+    el.innerHTML = `<div class="frame-photo-card"><img src="${escapeHtml(storedPhotos.get(item.id))}" alt="" draggable="false" /><i>${escapeHtml(item.yearDisplay)}</i><span><b>${escapeHtml(item.name)}</b></span></div>`;
+    const group = document.createElementNS(SVG, "g");
+    group.style.setProperty("--pin-color", markerColor(item));
+    group.innerHTML = '<line class="edge" /><line /><g><circle r="6" /></g>';
+    el.querySelector("img").addEventListener("error", () => [el, group].forEach((part) => part.remove()));
+    el.addEventListener("click", () => {
+      stopHistory();
+      pickOnMap(item.id);
+    });
+    [["mouseenter", true], ["mouseleave", false]].forEach(([type, on]) => el.addEventListener(type, () => group.classList.toggle("lit", on || el.classList.contains("latest"))));
+    historyLines.appendChild(group);
+    historyLines.after(el); // under the panel
+    return { ...place, box, el, group, lines: [...group.querySelectorAll("line")], dot: group.querySelector("g") };
+  }
+
+  function drawHistoryLines() {
+    const { clientWidth, clientHeight } = mlMap.getContainer();
+    historyRun.faces.forEach((face) => {
+      drawFrameLine(face, face.box);
+      const { x, y } = mlMap.project(face.at);
+      const away = x < 0 || y < 0 || x > clientWidth || y > clientHeight || isBehindGlobe(face.at);
+      face.group.classList.toggle("behind-globe", away);
+      face.el.classList.toggle("far-side", away);
+    });
+  }
+
+  function clearHistoryPhotos() {
+    historyLines.replaceChildren();
+    historyShow.querySelectorAll(".history-photo").forEach((el) => el.remove());
+  }
+
+  const hideLayersForHistory = () => HISTORY_HIDDEN.forEach((id) => mlMap.getLayer(id) && mlMap.setLayoutProperty(id, "visibility", "none"));
+
+  // "replay": another region was picked during the show. It then starts again there, or, if it was paused, stays at that year
+  async function startHistory(replay = null) {
+    if (!mlMap || historyRun || !(state.styleReady || replay)) return;
     const places = historyPlaces();
     if (quiz) stopQuiz();
     if (state.orbiting) setOrbiting(false);
@@ -5089,21 +5204,32 @@
     closeFavorites();
     setOptionsOpen(false);
     if (state.selectedId) closeDetailBtn.click();
-    const show = { places, at: 0, last: null, paused: false, lit: -1, counted: 0, face: -1, frame: 0, marker: null, faces: [], camera: null };
+    const show = { places, at: replay?.at || 0, last: null, paused: Boolean(replay?.paused), lit: -1, counted: 0, face: -1, frame: 0, marker: null, faces: [], camera: null };
     historyRun = show;
     appShell.classList.add("history-on");
     historyShow.classList.remove("hidden");
     drawHistoryChart(places);
+    pauseHistory(show.paused);
     mlMap.resize();
+    if (!state.styleReady) {
+      await new Promise((done) => mlMap.once("style.load", done)); // Antarctica has a map of its own
+      if (historyRun !== show) return;
+    }
 
     const world = state.region.slug === "all-world";
     // In 3D the globe turns from the ancient Near East by way of Europe to the Americas
     show.turns = world && state.is3D && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const cam = regionCamera(state.region);
     const foot = historyShow.querySelector(".history-foot").offsetHeight + 34;
-    mlMap.jumpTo({ center: show.turns ? historyCenter(0) : cam.center, zoom: cam.zoom - (world ? 0.25 : 0.35), pitch: 0, bearing: 0, padding: { top: 0, right: 0, left: 0, bottom: foot } });
+    // One card in the corner while the globe turns, as places come and go there, and on small screens
+    show.framed = !show.turns && mlMap.getContainer().clientWidth >= 700 && mlMap.getContainer().clientHeight >= 620;
+    const view = show.framed && !roundMap ? { ...historyFrameCamera(places, foot), pitch: 0, bearing: 0 } : { center: show.turns ? historyCenter(show.at) : cam.center, zoom: cam.zoom - (world ? 0.25 : 0.35), pitch: 0, bearing: 0, padding: { top: 0, right: 0, left: 0, bottom: foot } };
+    // "tour": looking straight down does not switch 3D off
+    if (replay && !show.turns && !roundMap) mlMap.flyTo({ ...view, duration: 900 }, { tour: true });
+    else mlMap.jumpTo(view, { tour: true });
+    show.radius = view.zoom < 3 ? 2.3 : 3.6;
 
-    HISTORY_HIDDEN.forEach((id) => mlMap.getLayer(id) && mlMap.setLayoutProperty(id, "visibility", "none"));
+    hideLayersForHistory();
     mlMap.addSource("history", {
       type: "geojson",
       data: {
@@ -5133,21 +5259,25 @@
       });
     }
 
-    // One face for each stretch of the timeline: its best-known place that has a photo
+    drawHistory(show.at);
     await photoFile;
     if (historyRun !== show) return;
-    for (let i = 0; i < HISTORY_FACES; i++) {
+    if (replay && mlMap.isMoving()) await new Promise((done) => mlMap.once("moveend", done));
+    if (historyRun !== show) return;
+    if (show.framed) frameHistory(show);
+    // Else one face for each stretch of the timeline: its best-known place that has a photo
+    for (let i = 0; i < HISTORY_FACES && !show.framed; i++) {
       const from = (i / HISTORY_FACES) * 1000;
       const best = places
-        .filter(({ item, pos }) => pos >= from && pos < from + 1000 / HISTORY_FACES && !GRIM.test(`${item.name} ${item.condition}`))
-        .filter(({ item }) => /\.jpe?g/i.test(storedPhotos.get(item.id) || ""))
+        .filter(({ pos }) => pos >= from && pos < from + 1000 / HISTORY_FACES)
+        .filter(canShowInHistory)
         .filter(({ item, pos }) => !show.turns || kmBetween([item.lng, item.lat], historyCenter(pos / 1000)) < HISTORY_NEAR_KM) // on the side in view
         .reduce((a, b) => (!a || b.item.notability > a.item.notability ? b : a), null);
       if (!best) continue;
       new Image().src = storedPhotos.get(best.item.id); // so that it is there in time
       show.faces.push(best);
     }
-    drawHistory(0);
+    drawHistory(show.at);
     show.frame = requestAnimationFrame(playHistory);
   }
 
@@ -5182,7 +5312,7 @@
       show.lit += 1;
       const id = historyLayer(show.lit);
       mlMap.setPaintProperty(id, "circle-opacity", 0.95);
-      mlMap.setPaintProperty(id, "circle-radius", historyRadius());
+      mlMap.setPaintProperty(id, "circle-radius", show.radius);
       mlMap.setPaintProperty(id, "circle-blur", 0);
     }
     while (show.lit > step) { // dragged back in time
@@ -5194,14 +5324,23 @@
     }
     while (show.counted && at < 1 && show.places[show.counted - 1].pos > pos) show.counted -= 1;
     while (show.counted < show.places.length && (at === 1 || show.places[show.counted].pos <= pos)) show.counted += 1;
-    document.getElementById("historyCount").textContent = `${show.counted.toLocaleString("en")} of ${show.places.length.toLocaleString("en")} places with a known year`;
+    const count = show.places.length ? `${show.counted.toLocaleString("en")} of ${show.places.length.toLocaleString("en")}` : "no";
+    const where = state.region.slug === "all-world" ? "" : `${state.region.name} · `;
+    document.getElementById("historyCount").textContent = `${where}${count} places with a known year`;
 
     let face = show.face;
     while (face + 1 < show.faces.length && show.faces[face + 1].pos <= pos) face += 1;
     while (face >= 0 && show.faces[face].pos > pos) face -= 1;
     if (face !== show.face) {
       show.face = face;
-      if (face >= 0) showHistoryFace(show.faces[face].item);
+      if (show.framed) {
+        show.faces.forEach(({ el, group }, i) =>
+          [el, group].forEach((part) => {
+            part.classList.toggle("shown", i <= face);
+            part.classList.toggle(part === el ? "latest" : "lit", i === face);
+          })
+        );
+      } else if (face >= 0) showHistoryFace(show.faces[face].item);
       else {
         historyPlace.classList.remove("shown");
         show.marker?.remove();
@@ -5236,19 +5375,29 @@
     } else pauseHistory(!historyRun.paused);
   }
 
-  function stopHistory() {
+  // Takes the show off the map, and tells how to go on with it in another region
+  function clearHistory() {
     const show = historyRun;
-    if (!show) return;
     historyRun = null;
     cancelAnimationFrame(show.frame);
     show.marker?.remove();
+    clearHistoryPhotos();
     historyPlace.classList.remove("shown");
+    if (state.styleReady) {
+      for (let i = 0; i < HISTORY_STEPS; i++) if (mlMap.getLayer(historyLayer(i))) mlMap.removeLayer(historyLayer(i));
+      if (mlMap.getSource("history")) mlMap.removeSource("history");
+    }
+    const paused = show.paused && show.at < 1;
+    return { paused, at: paused ? show.at : 0 };
+  }
+
+  function stopHistory() {
+    if (!historyRun) return;
+    clearHistory();
     historyShow.classList.add("hidden");
     historyPauseBtn.textContent = "Pause";
     appShell.classList.remove("history-on");
     if (state.styleReady) {
-      for (let i = 0; i < HISTORY_STEPS; i++) if (mlMap.getLayer(historyLayer(i))) mlMap.removeLayer(historyLayer(i));
-      if (mlMap.getSource("history")) mlMap.removeSource("history");
       if (mlMap.getLayer("atlas-gpu-points")) mlMap.setLayoutProperty("atlas-gpu-points", "visibility", "visible");
       updateBordersAndOverlays();
     }
@@ -5262,6 +5411,7 @@
   /* Drag along the bars, or use the arrow keys, to go back and forth in time */
 
   function seekHistory(at) {
+    if (!historyRun.frame) return; // still getting ready
     historyRun.at = Math.max(0, Math.min(1, at));
     drawHistory(historyRun.at);
     if (historyRun.paused || historyRun.at === 1) pauseHistory(true); // its button depends on where we are
@@ -5289,7 +5439,7 @@
   });
 
   const historyBtn = document.getElementById("historyBtn");
-  historyBtn.addEventListener("click", startHistory);
+  historyBtn.addEventListener("click", () => startHistory());
   historyPauseBtn.addEventListener("click", toggleHistory);
   document.getElementById("historyCloseBtn").addEventListener("click", () => {
     stopHistory();

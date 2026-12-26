@@ -48,7 +48,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=48" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=49" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -173,7 +173,7 @@
              On narrow screens Options opens all of it at once -->
         <div id="mapActions" class="map-actions">
           <div class="action-group">
-            <button id="toggle3dBtn" class="action-btn is-active" title="Toggle 3D tilt vs 2D Google Maps pan">3D View</button>
+            <button id="toggle3dBtn" class="action-btn" title="Toggle 3D tilt vs 2D Google Maps pan">2D View</button>
             <button id="fitBtn" class="action-btn" title="Recenter current region">Center</button>
             <button id="orbitBtn" class="action-btn" title="Slowly orbit camera around current view">⟳ Orbit</button>
             <button id="tourBtn" class="action-btn" title="Guided tour of the top 10 places in the list: see where each one is, then fly in">▶ Tour</button>
@@ -233,6 +233,7 @@
 
       <!-- Play history: covers the map with only a year, and the best-known place of the moment -->
       <section id="historyShow" class="history-show hidden" aria-label="Play history">
+        <svg id="historyLines" class="frame-lines" aria-hidden="true"></svg>
         <div id="historyPlace" class="history-place" aria-hidden="true"></div>
         <div class="history-foot">
           <strong id="historyYear" class="history-year"></strong>
@@ -364,8 +365,8 @@
   <script src="{{ url_for('static', filename='links.js') }}?v=4"></script>
   <script src="{{ url_for('static', filename='polar.js') }}?v=1"></script>
   <script src="{{ url_for('static', filename='photos.js') }}?v=3"></script>
-  <script src="{{ url_for('static', filename='photo-layout.js') }}?v=8"></script>
+  <script src="{{ url_for('static', filename='photo-layout.js') }}?v=9"></script>
   <script src="{{ url_for('static', filename='favorites.js') }}?v=2"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=69"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=70"></script>
 </body>
 </html>
