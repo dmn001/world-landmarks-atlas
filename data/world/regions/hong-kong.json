@@ -316,28 +316,6 @@
       "notability": 43
     },
     {
-      "id": "hong-kong-minsk",
-      "name": "Minsk",
-      "aliases": "Soviet aircraft carrier Minsk",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 31.803958,
-      "lng": 120.990392,
-      "location": "Hong Kong, Asia",
-      "condition": "1978 Kiev-class aircraft carrier",
-      "summary": "Minsk — 1978 Kiev-class aircraft carrier in Hong Kong.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Soviet_aircraft_carrier_Minsk",
-      "notability": 53
-    },
-    {
       "id": "hong-kong-mission-road-ground",
       "name": "Mission Road Ground",
       "built": 1850,
@@ -436,24 +414,6 @@
       "summary": "Peak Tram — 1.4 kilometer funicular railway in Hong Kong, serving 6 stations (with the 4 intermediate stations availlible only upon request) from Garden Road to The Peak (Victoria Peak).",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Peak_Tram",
       "notability": 46
-    },
-    {
-      "id": "hong-kong-shenzhen-zhongshan-link",
-      "name": "Shenzhen-Zhongshan Link",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 22.56673,
-      "lng": 113.75492,
-      "location": "Hong Kong, Asia",
-      "condition": "Bridge in People's Republic of China",
-      "summary": "Shenzhen-Zhongshan Link — Bridge in People's Republic of China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shenzhen–Zhongshan_Link",
-      "notability": 44
     },
     {
       "id": "hong-kong-siu-sai-wan-sports-ground",
@@ -1303,6 +1263,28 @@
       "notability": 41
     },
     {
+      "aliases": "Flagstaff House, Hong Kong",
+      "id": "hong-kong-flagstaff-house",
+      "name": "Flagstaff House",
+      "built": 1984,
+      "yearDisplay": "1984",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 22.2785,
+      "lng": 114.1625,
+      "condition": "Museum in Hong Kong",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Flagstaff_House,_Hong_Kong",
+      "notability": 44,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Hong Kong, Asia",
+      "summary": "Flagstaff House — Museum in Hong Kong."
+    },
+    {
       "id": "hong-kong-hsbc-building",
       "name": "HSBC Building",
       "built": 1985,
@@ -1319,6 +1301,26 @@
       "summary": "HSBC Building — Office building in Hong Kong.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/HSBC_Building_(Hong_Kong)",
       "notability": 53
+    },
+    {
+      "id": "hong-kong-hong-kong-cultural-centre",
+      "name": "Hong Kong Cultural Centre",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 22.293949,
+      "lng": 114.170387,
+      "condition": "Cultural and performing arts centre in Tsim Sha Tsui, Hong Kong",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hong_Kong_Cultural_Centre",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Hong Kong, Asia",
+      "summary": "Hong Kong Cultural Centre — Cultural and performing arts centre in Tsim Sha Tsui, Hong Kong."
     },
     {
       "id": "hong-kong-bank-of-china-tower",
@@ -1528,6 +1530,24 @@
       "summary": "Ting Kau Bridge — Cable-stayed bridge in Hong Kong.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ting_Kau_Bridge",
       "notability": 38
+    },
+    {
+      "id": "hong-kong-cheung-kong-center",
+      "name": "Cheung Kong Center",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 22.279444,
+      "lng": 114.160278,
+      "condition": "Skyscraper in Central, Hong Kong",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cheung_Kong_Center",
+      "notability": 50,
+      "themes": [],
+      "location": "Hong Kong, Asia",
+      "summary": "Cheung Kong Center — Skyscraper in Central, Hong Kong."
     },
     {
       "id": "hong-kong-hong-kong-heritage-museum",
@@ -1883,27 +1903,6 @@
       "summary": "International Commerce Centre — Skyscraper in West Kowloon, Hong Kong.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/International_Commerce_Centre",
       "notability": 84
-    },
-    {
-      "id": "hong-kong-bao-an-sports-center",
-      "name": "Bao'an Sports Center",
-      "aliases": "Bao'an Stadium",
-      "built": 2011,
-      "yearDisplay": "2011",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 22.560988,
-      "lng": 113.876292,
-      "location": "Hong Kong, Asia",
-      "condition": "Multi-purpose sports center located in Shenzhen, China",
-      "summary": "Bao'an Sports Center — Multi-purpose sports center located in Shenzhen, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bao'an_Stadium",
-      "notability": 38
     },
     {
       "id": "hong-kong-jockey-club-innovation-tower",

@@ -2,7 +2,7 @@
   "slug": "dem-rep-congo",
   "name": "Dem. Rep. Congo",
   "nation": "Africa",
-  "tagline": "Africa · 100 Notable Landmarks",
+  "tagline": "Africa · 102 Notable Landmarks",
   "description": "Explore 5 iconic landmarks in Dem. Rep. Congo (Africa) in 3D.",
   "bbox": [
     12.2137,
@@ -711,6 +711,27 @@
       "notability": 22
     },
     {
+      "aliases": "Palais de la Nation (Kinshasa)",
+      "id": "dem-rep-congo-palace-of-the-nation",
+      "name": "Palace of the Nation",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": -4.30248,
+      "lng": 15.2801,
+      "location": "Dem. Rep. Congo, Africa",
+      "condition": "Building in Democratic Republic of the Congo",
+      "summary": "Palace of the Nation — Building in Democratic Republic of the Congo.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palais_de_la_Nation_(Kinshasa)",
+      "notability": 39
+    },
+    {
       "id": "dem-rep-congo-eala-botanical-garden",
       "name": "Eala Botanical Garden",
       "built": 1900,
@@ -749,6 +770,24 @@
       "summary": "Virunga National Park — UNESCO World Heritage Site · National park in the Democratic Republic of the Congo.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Virunga_National_Park",
       "notability": 139
+    },
+    {
+      "id": "dem-rep-congo-kipushi-mine",
+      "name": "Kipushi Mine",
+      "built": 1925,
+      "yearDisplay": "1925",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "industrial",
+      "lat": -11.769444,
+      "lng": 27.235556,
+      "location": "Dem. Rep. Congo, Africa",
+      "condition": "Mine in Democratic Republic of the Congo",
+      "summary": "Kipushi Mine — Mine in Democratic Republic of the Congo.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kipushi_Mine",
+      "notability": 28
     },
     {
       "id": "dem-rep-congo-national-museum-of-lubumbashi",
@@ -1431,26 +1470,6 @@
       "notability": 46
     },
     {
-      "id": "dem-rep-congo-mount-mumpu",
-      "name": "Mount Mumpu",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "nature"
-      ],
-      "era": "modern",
-      "lat": -13.345118,
-      "lng": 29.611334,
-      "location": "Dem. Rep. Congo, Africa",
-      "condition": "Mountain in Zambia",
-      "summary": "Mount Mumpu — Mountain in Zambia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Mumpu",
-      "notability": 19
-    },
-    {
       "id": "dem-rep-congo-mount-nyiragongo",
       "name": "Mount Nyiragongo",
       "built": 1950,
@@ -1790,6 +1809,24 @@
       "summary": "Tour de l'Échangeur de Limete — Concrete tower in Kinshasa, DR Congo.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Limete_Tower",
       "notability": 28
+    },
+    {
+      "id": "dem-rep-congo-national-library-of-the-democratic-republic-of-congo",
+      "name": "National Library of the Democratic Republic of Congo",
+      "built": 1974,
+      "yearDisplay": "1974",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": -4.304128,
+      "lng": 15.282657,
+      "location": "Dem. Rep. Congo, Africa",
+      "condition": "National library in Kinshasa, Democratic Republic of the Congo",
+      "summary": "National Library of the Democratic Republic of Congo — National library in Kinshasa, Democratic Republic of the Congo.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Library_of_the_Democratic_Republic_of_Congo",
+      "notability": 29
     },
     {
       "id": "dem-rep-congo-matadi-bridge",

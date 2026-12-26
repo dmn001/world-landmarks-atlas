@@ -96,6 +96,7 @@ After exporting the world atlas, run these scripts:
 - `python scripts/build_country_atlas.py all`. The countries in the Regions menu, except the US and UK, are made from the world atlas.
 - `python scripts/build_small_outlines.py`. Draws 40 small countries and territories, from Vatican City to Luxembourg, from `data/small-outlines.geojson`, as Natural Earth has only a few dozen points for many of them, and fits their neighbours. Run `python scripts/build_borders.py --only-light` after it.
 - `python scripts/apply_location_fixes.py`. Moves places that Wikidata has in the wrong spot, listed in `data/location-fixes.json`. The export already uses that list, so this is only needed after adding to it.
+- `python scripts/apply_country_fixes.py`. Moves places that rough borders put under a neighbouring country, listed in `data/country-fixes.json`, as Fisht Olympic Stadium under Georgia. Run it after building the atlases of countries.
 - `python scripts/build_sizes.py`. Adds the size of each country and region to the index files, which the scripts above write without it.
 - `python scripts/build_photos.py`. New places have no stored photo address yet; until then the app asks Wikipedia for each one.
 

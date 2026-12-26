@@ -2,7 +2,7 @@
   "slug": "turkey",
   "name": "Turkey",
   "nation": "Asia",
-  "tagline": "Asia · 100 Notable Landmarks",
+  "tagline": "Asia · 101 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in Turkey (Asia) in 3D.",
   "bbox": [
     25.6689,
@@ -1585,6 +1585,26 @@
       "summary": "İstiklal Avenue — Avenue in Beyoğlu, Istanbul, Turkey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/İstiklal_Avenue",
       "notability": 70
+    },
+    {
+      "id": "turkey-assos",
+      "name": "Assos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 39.490556,
+      "lng": 26.336667,
+      "location": "Turkey, Asia",
+      "condition": "Ancient city of Troas in modern-day Turkey",
+      "summary": "Assos — Ancient city of Troas in modern-day Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Assos",
+      "notability": 64
     },
     {
       "id": "turkey-ortak-y-mosque",

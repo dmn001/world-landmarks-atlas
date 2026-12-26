@@ -2,7 +2,7 @@
   "slug": "russia",
   "name": "Russia",
   "nation": "Europe",
-  "tagline": "Europe · 120 Notable Landmarks",
+  "tagline": "Europe · 122 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in Russia (Europe) in 3D.",
   "bbox": [
     -180,
@@ -2390,6 +2390,26 @@
       "notability": 93
     },
     {
+      "id": "russia-fisht-olympic-stadium",
+      "name": "Fisht Olympic Stadium",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 43.401769,
+      "lng": 39.955858,
+      "location": "Russia, Europe",
+      "condition": "Football stadium in Sochi, Russia",
+      "summary": "Fisht Olympic Stadium — Football stadium in Sochi, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fisht_Olympic_Stadium",
+      "notability": 92
+    },
+    {
       "id": "russia-russky-bridge",
       "name": "Russky Bridge",
       "built": 2012,
@@ -2448,6 +2468,26 @@
       "summary": "Mercury City Tower — Skyscraper in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mercury_City_Tower",
       "notability": 74
+    },
+    {
+      "id": "russia-sirius-autodrom",
+      "name": "Sirius Autodrom",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 43.40833,
+      "lng": 39.96556,
+      "location": "Russia, Europe",
+      "condition": "Formula One racing circuit in Sirius, Russia",
+      "summary": "Sirius Autodrom — Formula One racing circuit in Sirius, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sirius_Autodrom",
+      "notability": 72
     },
     {
       "id": "russia-crimean-bridge",

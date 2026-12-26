@@ -983,26 +983,6 @@
       "notability": 44
     },
     {
-      "id": "romania-tabula-traiana",
-      "name": "Tabula Traiana",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 44.656961,
-      "lng": 22.310057,
-      "location": "Romania, Europe",
-      "condition": "Roman memorial plaque",
-      "summary": "Tabula Traiana — Roman memorial plaque in Romania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tabula_Traiana",
-      "notability": 46
-    },
-    {
       "id": "romania-tropaeum-traiani",
       "name": "Tropaeum Traiani",
       "built": 1850,
@@ -1394,6 +1374,26 @@
       "summary": "Stadionul Arcul de Triumf — Stadium in Bucharest, Romania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Arcul_de_Triumf_Stadium_(2021)",
       "notability": 41
+    },
+    {
+      "id": "romania-coronation-cathedral-alba-iulia",
+      "name": "Coronation Cathedral, Alba Iulia",
+      "built": 1922,
+      "yearDisplay": "1922",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 46.06842,
+      "lng": 23.56954,
+      "condition": "Heritage site in Alba County, Romania",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Coronation_Cathedral,_Alba_Iulia",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Romania, Europe",
+      "summary": "Coronation Cathedral, Alba Iulia — Heritage site in Alba County, Romania."
     },
     {
       "id": "romania-dormition-of-the-theotokos-cathedral-cluj-napoca",

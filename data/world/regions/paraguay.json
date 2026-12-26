@@ -2,7 +2,7 @@
   "slug": "paraguay",
   "name": "Paraguay",
   "nation": "South America",
-  "tagline": "South America · 68 Notable Landmarks",
+  "tagline": "South America · 67 Notable Landmarks",
   "description": "Explore 2 iconic landmarks in Paraguay (South America) in 3D.",
   "bbox": [
     -62.651,
@@ -519,27 +519,6 @@
       "summary": "St. Claire Cathedral, Villarrica — Church in Villarrica, Paraguay.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Spirit_Cathedral,_Villarrica",
       "notability": 15
-    },
-    {
-      "id": "paraguay-st-joseph-s-cathedral-posadas",
-      "name": "St. Joseph's Cathedral, Posadas",
-      "aliases": "Posadas Cathedral",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": -27.3657,
-      "lng": -55.894,
-      "location": "Paraguay, South America",
-      "condition": "Church in Posadas, Argentina",
-      "summary": "St. Joseph's Cathedral, Posadas — Church in Posadas, Argentina.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Posadas_Cathedral",
-      "notability": 20
     },
     {
       "id": "paraguay-st-lawrence-cathedral-san-lorenzo",
@@ -1062,6 +1041,27 @@
       "notability": 96
     },
     {
+      "aliases": "Antonio Aranda Stadium",
+      "id": "paraguay-estadio-antonio-oddone-sarubbi",
+      "name": "Estadio Antonio Oddone Sarubbi",
+      "built": 1973,
+      "yearDisplay": "1973",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -25.526944,
+      "lng": -54.611944,
+      "condition": "Football stadium in Paraguay",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Antonio_Aranda_Stadium",
+      "notability": 33,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Paraguay, South America",
+      "summary": "Estadio Antonio Oddone Sarubbi — Football stadium in Paraguay."
+    },
+    {
       "id": "paraguay-cerro-cora-national-park",
       "name": "Cerro Cora National Park",
       "built": 1976,
@@ -1236,24 +1236,6 @@
       "summary": "Wilson Tower — Residential in Asuncion, Paraguay.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wilson_Tower",
       "notability": 20
-    },
-    {
-      "id": "paraguay-buddhist-temple-of-foz-do-igua-u",
-      "name": "Buddhist Temple of Foz do Iguaçu",
-      "built": 1996,
-      "yearDisplay": "1996",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": -25.4744,
-      "lng": -54.5992,
-      "location": "Paraguay, South America",
-      "condition": "Building in Brazil",
-      "summary": "Buddhist Temple of Foz do Iguaçu — Building in Brazil.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Buddhist_Temple_of_Foz_do_Iguaçu",
-      "notability": 22
     },
     {
       "id": "paraguay-estadio-feliciano-c-ceres",

@@ -2,7 +2,7 @@
   "slug": "ghana",
   "name": "Ghana",
   "nation": "Africa",
-  "tagline": "Africa · 100 Notable Landmarks",
+  "tagline": "Africa · 102 Notable Landmarks",
   "description": "Explore 4 iconic landmarks in Ghana (Africa) in 3D.",
   "bbox": [
     -3.2358,
@@ -1455,6 +1455,27 @@
       "notability": 34
     },
     {
+      "aliases": "Mount Aduadu",
+      "id": "ghana-aduadu",
+      "name": "Aduadu",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 7.018889,
+      "lng": 0.571111,
+      "location": "Ghana, Africa",
+      "condition": "Mountain in Ghana",
+      "summary": "Aduadu — Mountain in Ghana.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Aduadu",
+      "notability": 24
+    },
+    {
       "id": "ghana-holy-spirit-cathedral-accra",
       "name": "Holy Spirit Cathedral (Accra)",
       "built": 1951,
@@ -1728,6 +1749,26 @@
       "summary": "Weija Dam — Water treatment dam at Weija in the Greater Accra Region of Ghana.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Weija_Dam",
       "notability": 26
+    },
+    {
+      "id": "ghana-bia-national-park",
+      "name": "Bia National Park",
+      "built": 1974,
+      "yearDisplay": "1974",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 6.083333,
+      "lng": -3.1,
+      "location": "Ghana, Africa",
+      "condition": "National park in the Bia District, Western Region of Ghana",
+      "summary": "Bia National Park — National park in the Bia District, Western Region of Ghana.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bia_National_Park",
+      "notability": 35
     },
     {
       "id": "ghana-nini-suhien-national-park",

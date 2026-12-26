@@ -289,47 +289,6 @@
       "notability": 51
     },
     {
-      "id": "denmark-gl-cksburg-castle",
-      "name": "Glücksburg Castle",
-      "built": 1583,
-      "yearDisplay": "1583",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 54.831667,
-      "lng": 9.543611,
-      "location": "Denmark, Europe",
-      "condition": "Château",
-      "summary": "Glücksburg Castle — Château in Denmark.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glücksburg_Castle",
-      "notability": 66
-    },
-    {
-      "id": "denmark-stj-rneborg",
-      "name": "Stjärneborg",
-      "built": 1584,
-      "yearDisplay": "1584",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 55.90688,
-      "lng": 12.69704,
-      "location": "Denmark, Europe",
-      "condition": "Tycho Brahe's underground observatory on the island of Ven",
-      "summary": "Stjärneborg — Tycho Brahe's underground observatory on the island of Ven in Denmark.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stjärneborg",
-      "notability": 44
-    },
-    {
       "id": "denmark-kronborg",
       "name": "Kronborg",
       "built": 1585,
@@ -497,6 +456,26 @@
       "summary": "Kastellet — Star fort in Copenhagen, Denmark.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kastellet,_Copenhagen",
       "notability": 58
+    },
+    {
+      "id": "denmark-charlottenborg-palace",
+      "name": "Charlottenborg Palace",
+      "built": 1677,
+      "yearDisplay": "1677",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 55.680278,
+      "lng": 12.5875,
+      "condition": "Château in Denmark",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Charlottenborg_Palace",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Denmark, Europe",
+      "summary": "Charlottenborg Palace — Château in Denmark."
     },
     {
       "id": "denmark-church-of-our-saviour",
@@ -701,6 +680,27 @@
       "summary": "Assistens Cemetery — Cemetery in Copenhagen, Denmark.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Assistens_Cemetery_(Copenhagen)",
       "notability": 52
+    },
+    {
+      "aliases": "Yellow Palace, Copenhagen",
+      "id": "denmark-yellow-palace",
+      "name": "Yellow Palace",
+      "built": 1764,
+      "yearDisplay": "1764",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 55.68301,
+      "lng": 12.59272,
+      "condition": "Building in Copenhagen Municipality, Denmark",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yellow_Palace,_Copenhagen",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Denmark, Europe",
+      "summary": "Yellow Palace — Building in Copenhagen Municipality, Denmark."
     },
     {
       "id": "denmark-christiansfeld",
@@ -1064,6 +1064,26 @@
       "notability": 47
     },
     {
+      "id": "denmark-kongens-nytorv",
+      "name": "Kongens Nytorv",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 55.680278,
+      "lng": 12.585833,
+      "condition": "Public square in Copenhagen, Denmark",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kongens_Nytorv",
+      "notability": 47,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Denmark, Europe",
+      "summary": "Kongens Nytorv — Public square in Copenhagen, Denmark."
+    },
+    {
       "id": "denmark-copenhagen-zoo",
       "name": "Copenhagen Zoo",
       "built": 1859,
@@ -1083,26 +1103,6 @@
       "summary": "Copenhagen Zoo — Zoological garden in Copenhagen, Denmark, founded in 1859.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Copenhagen_Zoo",
       "notability": 52
-    },
-    {
-      "id": "denmark-sofiero-palace",
-      "name": "Sofiero Palace",
-      "built": 1876,
-      "yearDisplay": "1876",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 56.083889,
-      "lng": 12.659722,
-      "location": "Denmark, Europe",
-      "condition": "Château",
-      "summary": "Sofiero Palace — Château in Denmark.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sofiero_Palace",
-      "notability": 42
     },
     {
       "id": "denmark-viborg-cathedral",

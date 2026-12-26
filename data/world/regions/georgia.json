@@ -632,6 +632,27 @@
       "notability": 44
     },
     {
+      "aliases": "Juma Mosque, Tbilisi",
+      "id": "georgia-juma-mosque",
+      "name": "Juma Mosque",
+      "built": 1723,
+      "yearDisplay": "1723",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 41.6872,
+      "lng": 44.8102,
+      "condition": "Mosque in Tbilisi, Georgia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Juma_Mosque,_Tbilisi",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Georgia, Asia",
+      "summary": "Juma Mosque — Mosque in Tbilisi, Georgia."
+    },
+    {
       "id": "georgia-ali-and-nino",
       "name": "Ali and Nino",
       "built": 1850,
@@ -1168,6 +1189,26 @@
       "notability": 39
     },
     {
+      "id": "georgia-kashveti-church",
+      "name": "Kashveti Church",
+      "built": 1910,
+      "yearDisplay": "1910",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 41.697954,
+      "lng": 44.799324,
+      "condition": "Church building in Tbilisi, Georgia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kashveti_Church",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Georgia, Asia",
+      "summary": "Kashveti Church — Church building in Tbilisi, Georgia."
+    },
+    {
       "id": "georgia-batumi-botanical-garden",
       "name": "Batumi Botanical Garden",
       "built": 1912,
@@ -1186,6 +1227,26 @@
       "summary": "Batumi Botanical Garden — Botanical garden in Batumi, Georgia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Batumi_Botanical_Garden",
       "notability": 44
+    },
+    {
+      "id": "georgia-art-museum-of-georgia",
+      "name": "Art Museum of Georgia",
+      "built": 1920,
+      "yearDisplay": "1920",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.697022,
+      "lng": 44.800722,
+      "condition": "Museum in Tbilisi, Georgia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Art_Museum_of_Georgia",
+      "notability": 45,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Georgia, Asia",
+      "summary": "Art Museum of Georgia — Museum in Tbilisi, Georgia."
     },
     {
       "id": "georgia-rustaveli-theatre",
@@ -1632,6 +1693,26 @@
       "notability": 64
     },
     {
+      "id": "georgia-shota-rustaveli-peak",
+      "name": "Shota Rustaveli Peak",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 43.007778,
+      "lng": 43.071667,
+      "condition": "Mountain on the border of Georgia and Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shota_Rustaveli_Peak",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Georgia, Asia",
+      "summary": "Shota Rustaveli Peak — Mountain on the border of Georgia and Russia."
+    },
+    {
       "id": "georgia-mikheil-meskhi-stadium",
       "name": "Mikheil Meskhi Stadium",
       "built": 1952,
@@ -1945,26 +2026,6 @@
       "notability": 45
     },
     {
-      "id": "georgia-fisht-olympic-stadium",
-      "name": "Fisht Olympic Stadium",
-      "built": 2009,
-      "yearDisplay": "2009",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 43.401769,
-      "lng": 39.955858,
-      "location": "Georgia, Asia",
-      "condition": "Football stadium in Sochi, Russia",
-      "summary": "Fisht Olympic Stadium — Football stadium in Sochi, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fisht_Olympic_Stadium",
-      "notability": 92
-    },
-    {
       "id": "georgia-okatse-canyon-natural-monument",
       "name": "Okatse Canyon Natural Monument",
       "built": 2011,
@@ -1983,66 +2044,6 @@
       "summary": "Okatse Canyon Natural Monument — Natural monument and protected area in Khoni Municipality, Imereti, Georgia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Okatse_Canyon_Natural_Monument",
       "notability": 39
-    },
-    {
-      "id": "georgia-bolshoy-ice-dome",
-      "name": "Bolshoy Ice Dome",
-      "built": 2013,
-      "yearDisplay": "2013",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 43.404478,
-      "lng": 39.949933,
-      "location": "Georgia, Asia",
-      "condition": "Multi-purpose arena in Sochi, Russia",
-      "summary": "Bolshoy Ice Dome — Multi-purpose arena in Sochi, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bolshoy_Ice_Dome",
-      "notability": 54
-    },
-    {
-      "id": "georgia-shayba-arena",
-      "name": "Shayba Arena",
-      "built": 2013,
-      "yearDisplay": "2013",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 43.402342,
-      "lng": 39.951953,
-      "location": "Georgia, Asia",
-      "condition": "Multi-purpose arena in Adler, Sochi, Russia",
-      "summary": "Shayba Arena — Multi-purpose arena in Adler, Sochi, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shayba_Arena",
-      "notability": 47
-    },
-    {
-      "id": "georgia-sirius-autodrom",
-      "name": "Sirius Autodrom",
-      "built": 2014,
-      "yearDisplay": "2014",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 43.40833,
-      "lng": 39.96556,
-      "location": "Georgia, Asia",
-      "condition": "Formula One racing circuit in Sirius, Russia",
-      "summary": "Sirius Autodrom — Formula One racing circuit in Sirius, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sirius_Autodrom",
-      "notability": 72
     },
     {
       "id": "georgia-batumi-stadium",

@@ -2,7 +2,7 @@
   "slug": "slovakia",
   "name": "Slovakia",
   "nation": "Europe",
-  "tagline": "Europe · 100 Notable Landmarks",
+  "tagline": "Europe · 102 Notable Landmarks",
   "description": "Explore 10 iconic landmarks in Slovakia (Europe) in 3D.",
   "bbox": [
     16.8654,
@@ -1070,6 +1070,26 @@
       "notability": 35
     },
     {
+      "id": "slovakia-dev-n-castle",
+      "name": "Devín Castle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 48.173889,
+      "lng": 16.978056,
+      "location": "Slovakia, Europe",
+      "condition": "Castle ruins in Bratislava, suburb Devín, Slovakia",
+      "summary": "Devín Castle — Castle ruins in Bratislava, suburb Devín, Slovakia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Devín_Castle",
+      "notability": 68
+    },
+    {
       "id": "slovakia-leopoldov-prison",
       "name": "Leopoldov Prison",
       "built": 1855,
@@ -1977,6 +1997,28 @@
       "summary": "Apollo Bridge — Bridge over Danube in Bratislava, Slovakia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Apollo_Bridge",
       "notability": 39
+    },
+    {
+      "aliases": "Domica Cave",
+      "id": "slovakia-domica",
+      "name": "Domica",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 48.478611,
+      "lng": 20.472778,
+      "location": "Slovakia, Europe",
+      "condition": "Cave in Slovakia",
+      "summary": "Domica — Cave in Slovakia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Domica_Cave",
+      "notability": 43
     },
     {
       "id": "slovakia-tiposbet-arena",

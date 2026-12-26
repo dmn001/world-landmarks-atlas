@@ -2,7 +2,7 @@
   "slug": "liechtenstein",
   "name": "Liechtenstein",
   "nation": "Europe",
-  "tagline": "Europe · 25 Notable Landmarks",
+  "tagline": "Europe · 28 Notable Landmarks",
   "description": "Explore 1 iconic landmarks in Liechtenstein (Europe) in 3D.",
   "bbox": [
     9.4877,
@@ -205,6 +205,46 @@
       "summary": "Vaduz Castle — Palace and official residence of the Prince of Liechtenstein.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vaduz_Castle",
       "notability": 87
+    },
+    {
+      "id": "liechtenstein-obere-burg",
+      "name": "Obere Burg",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 47.2329,
+      "lng": 9.5542,
+      "condition": "Castle in Liechtenstein",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Obere_Burg",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liechtenstein, Europe",
+      "summary": "Obere Burg — Castle in Liechtenstein."
+    },
+    {
+      "id": "liechtenstein-untere-burg",
+      "name": "Untere Burg",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 47.2332,
+      "lng": 9.5424,
+      "condition": "Castle ruin located in the municipality of Schellenberg, Liechtenstein",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Untere_Burg",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liechtenstein, Europe",
+      "summary": "Untere Burg — Castle ruin located in the municipality of Schellenberg, Liechtenstein."
     },
     {
       "id": "liechtenstein-vaduz-cathedral",
@@ -465,6 +505,26 @@
       "summary": "Würznerhorn — Mountain in the Rätikon at the border Liechtenstein / Grissons.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Würznerhorn",
       "notability": 17
+    },
+    {
+      "id": "liechtenstein-gampriner-seele",
+      "name": "Gampriner Seele",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 47.225,
+      "lng": 9.509167,
+      "condition": "Lake in Gamprin, Liechtenstein",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gampriner_Seele",
+      "notability": 39,
+      "themes": [
+        "nature"
+      ],
+      "location": "Liechtenstein, Europe",
+      "summary": "Gampriner Seele — Lake in Gamprin, Liechtenstein."
     },
     {
       "id": "liechtenstein-liechtenstein-state-library",

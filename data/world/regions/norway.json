@@ -514,6 +514,26 @@
       "notability": 57
     },
     {
+      "id": "norway-gj-a",
+      "name": "Gjøa",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 59.903733,
+      "lng": 10.698978,
+      "condition": "1872 sloop in Norway",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gjøa",
+      "notability": 53,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Norway, Europe",
+      "summary": "Gjøa — 1872 sloop in Norway."
+    },
+    {
       "id": "norway-st-olav-s-cathedral",
       "name": "St. Olav's Cathedral",
       "aliases": "St. Olav's Cathedral, Oslo",
@@ -1240,27 +1260,6 @@
       "notability": 50
     },
     {
-      "id": "norway-ritni-ohkka",
-      "name": "Ritničohkka",
-      "aliases": "Ridnitšohkka",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 69.28638,
-      "lng": 21.35733,
-      "location": "Norway, Europe",
-      "condition": "Mountain in Enontekiö municipality, Finland",
-      "summary": "Ritničohkka — Mountain in Enontekiö municipality, Finland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ridnitšohkka",
-      "notability": 45
-    },
-    {
       "id": "norway-r-ssvatnet",
       "name": "Røssvatnet",
       "aliases": "Røsvatnet",
@@ -1280,26 +1279,6 @@
       "summary": "Røssvatnet — Lake in Hattfjelldal and Hemnes, Nordland, Norway.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Røsvatnet",
       "notability": 45
-    },
-    {
-      "id": "norway-saana",
-      "name": "Saana",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 69.04377,
-      "lng": 20.85521,
-      "location": "Norway, Europe",
-      "condition": "Mountain in Enontekiö municipality, Finland",
-      "summary": "Saana — Mountain in Enontekiö municipality, Finland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saana",
-      "notability": 49
     },
     {
       "id": "norway-sognefjord",
@@ -2014,6 +1993,26 @@
       "summary": "Oslo Opera House — Opera house in Oslo, Norway.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Oslo_Opera_House",
       "notability": 80
+    },
+    {
+      "id": "norway-ytre-hvaler-national-park",
+      "name": "Ytre Hvaler National Park",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 59.016667,
+      "lng": 10.8,
+      "condition": "National park in Norway",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ytre_Hvaler_National_Park",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Norway, Europe",
+      "summary": "Ytre Hvaler National Park — National park in Norway."
     },
     {
       "id": "norway-halden-prison",

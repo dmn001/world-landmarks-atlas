@@ -2,7 +2,7 @@
   "slug": "finland",
   "name": "Finland",
   "nation": "Europe",
-  "tagline": "Europe · 100 Notable Landmarks",
+  "tagline": "Europe · 102 Notable Landmarks",
   "description": "Explore 8 iconic landmarks in Finland (Europe) in 3D.",
   "bbox": [
     20.6222,
@@ -1370,6 +1370,47 @@
       "summary": "Vesijärvi — Lake in Päijänne Tavastia region, Finland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vesijärvi",
       "notability": 40
+    },
+    {
+      "aliases": "Ridnitšohkka",
+      "id": "finland-ritni-ohkka",
+      "name": "Ritničohkka",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 69.28638,
+      "lng": 21.35733,
+      "location": "Finland, Europe",
+      "condition": "Mountain in Enontekiö municipality, Finland",
+      "summary": "Ritničohkka — Mountain in Enontekiö municipality, Finland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ridnitšohkka",
+      "notability": 45
+    },
+    {
+      "id": "finland-saana",
+      "name": "Saana",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 69.04377,
+      "lng": 20.85521,
+      "location": "Finland, Europe",
+      "condition": "Mountain in Enontekiö municipality, Finland",
+      "summary": "Saana — Mountain in Enontekiö municipality, Finland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saana",
+      "notability": 49
     },
     {
       "id": "finland-lemmenjoki-national-park",

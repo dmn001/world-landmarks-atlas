@@ -1479,6 +1479,26 @@
       "notability": 32
     },
     {
+      "id": "jordan-philadelphia",
+      "name": "Philadelphia",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 31.9525,
+      "lng": 35.94,
+      "condition": "Ancient city located in present-day Jordan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Philadelphia_(Amman)",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Jordan, Asia",
+      "summary": "Philadelphia — Ancient city located in present-day Jordan."
+    },
+    {
       "id": "jordan-raghadan-palace",
       "name": "Raghadan Palace",
       "built": 1926,
@@ -1794,26 +1814,6 @@
       "summary": "Amman International Stadium — Stadium in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Amman_International_Stadium",
       "notability": 58
-    },
-    {
-      "id": "jordan-yotvata-hai-bar-nature-reserve",
-      "name": "Yotvata Hai-Bar Nature Reserve",
-      "built": 1970,
-      "yearDisplay": "1970",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 29.8714,
-      "lng": 35.0503,
-      "location": "Jordan, Asia",
-      "condition": "Protected area",
-      "summary": "Yotvata Hai-Bar Nature Reserve — Protected area in Jordan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yotvata_Hai-Bar_Nature_Reserve",
-      "notability": 34
     },
     {
       "id": "jordan-king-talal-dam",

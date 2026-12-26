@@ -2,7 +2,7 @@
   "slug": "aosta-valley",
   "name": "Aosta Valley",
   "nation": "Northwest Italy",
-  "tagline": "Northwest Italy · 34 Notable Landmarks",
+  "tagline": "Northwest Italy · 38 Notable Landmarks",
   "bbox": [
     6.782,
     45.4663,
@@ -571,26 +571,6 @@
       "summary": "Grivola — Mountain in the Graian Alps in Aosta Valley, Italy."
     },
     {
-      "id": "aosta-valley-l-ev-que",
-      "name": "L'Evêque",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "era": "modern",
-      "lat": 45.964444,
-      "lng": 7.502778,
-      "condition": "Mountain in Switzerland, Aosta Valley",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/L'Evêque",
-      "notability": 31,
-      "themes": [
-        "nature"
-      ],
-      "location": "Aosta Valley, Northwest Italy",
-      "summary": "L'Evêque — Mountain in Switzerland, Aosta Valley."
-    },
-    {
       "id": "aosta-valley-lac-bleu",
       "name": "Lac Bleu",
       "built": 1950,
@@ -712,6 +692,107 @@
       ],
       "location": "Aosta Valley, Northwest Italy",
       "summary": "Pointe Helbronner — Mountain in France and Italy."
+    },
+    {
+      "id": "aosta-valley-aiguille-blanche-de-peuterey",
+      "name": "Aiguille Blanche de Peuterey",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.824444,
+      "lng": 6.882778,
+      "condition": "Mountain in the Mont Blanc massif in the Alps, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aiguille_Blanche_de_Peuterey",
+      "notability": 40,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Aiguille Blanche de Peuterey — Mountain in the Mont Blanc massif in the Alps, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-grand-pilier-d-angle",
+      "name": "Grand Pilier d'Angle",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.82808,
+      "lng": 6.88019,
+      "condition": "Mountain in the Mont Blanc massif in the Alps, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Pilier_d'Angle",
+      "notability": 35,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Grand Pilier d'Angle — Mountain in the Mont Blanc massif in the Alps, Aosta Valley, Italy."
+    },
+    {
+      "aliases": "Pic Luigi Amedeo",
+      "id": "aosta-valley-picco-luigi-amedeo",
+      "name": "Picco Luigi Amedeo",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.816667,
+      "lng": 6.866667,
+      "condition": "Mountain in the Mont Blanc massif in Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pic_Luigi_Amedeo",
+      "notability": 33,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Picco Luigi Amedeo — Mountain in the Mont Blanc massif in Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-miage-glacier",
+      "name": "Miage Glacier",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.804167,
+      "lng": 6.840556,
+      "condition": "Glacier in the Mont Blanc massif, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Miage_Glacier",
+      "notability": 32,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Miage Glacier — Glacier in the Mont Blanc massif, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-mont-brouillard",
+      "name": "Mont Brouillard",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 45.8175,
+      "lng": 6.865,
+      "condition": "Mountain in the Mont Blanc massif in the Alps, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mont_Brouillard",
+      "notability": 31,
+      "themes": [
+        "nature"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Mont Brouillard — Mountain in the Mont Blanc massif in the Alps, Aosta Valley, Italy."
     }
   ]
 }

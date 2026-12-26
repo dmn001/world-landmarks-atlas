@@ -147,26 +147,6 @@
       "notability": 100
     },
     {
-      "id": "israel-cathedral-of-the-holy-cross-tyre",
-      "name": "Cathedral of the Holy Cross, Tyre",
-      "built": 1127,
-      "yearDisplay": "1127",
-      "ruinedYear": 1291,
-      "status": "ruined",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 33.270361,
-      "lng": 35.195139,
-      "location": "Israel, Asia",
-      "condition": "UNESCO World Heritage Site · Ruins of the Crusader Cathedral in Tyre, Lebanon",
-      "summary": "Cathedral of the Holy Cross, Tyre — UNESCO World Heritage Site · Ruins of the Crusader Cathedral in Tyre, Lebanon.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_the_Holy_Cross,_Tyre",
-      "notability": 56
-    },
-    {
       "id": "israel-belvoir-fortress",
       "name": "Belvoir Fortress",
       "aliases": "Belvoir Castle (Israel)",
@@ -1892,6 +1872,26 @@
       "summary": "Yarkon Park — Public urban park in Tel Aviv, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Yarkon_Park",
       "notability": 49
+    },
+    {
+      "id": "israel-coral-world-underwater-observatory",
+      "name": "Coral World Underwater Observatory",
+      "built": 1974,
+      "yearDisplay": "1974",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 29.504,
+      "lng": 34.918,
+      "condition": "Aquarium, park and conservation centre in Israel",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Coral_World_Underwater_Observatory",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Israel, Asia",
+      "summary": "Coral World Underwater Observatory — Aquarium, park and conservation centre in Israel."
     },
     {
       "id": "israel-museum-of-the-jewish-people-at-beit-hatfutsot",

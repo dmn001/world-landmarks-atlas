@@ -921,26 +921,6 @@
       "notability": 65
     },
     {
-      "id": "greece-assos",
-      "name": "Assos",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 39.490556,
-      "lng": 26.336667,
-      "location": "Greece, Europe",
-      "condition": "Ancient city of Troas in modern-day Turkey",
-      "summary": "Assos — Ancient city of Troas in modern-day Turkey in Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Assos",
-      "notability": 64
-    },
-    {
       "id": "greece-calydon",
       "name": "Calydon",
       "built": 1850,
@@ -1602,6 +1582,26 @@
       "summary": "tunnel of Eupalinos — Ancient tunnel in the isle of Samos in Greece.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tunnel_of_Eupalinos",
       "notability": 62
+    },
+    {
+      "id": "greece-nimos",
+      "name": "Nimos",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 36.6527,
+      "lng": 27.8465,
+      "condition": "Islet of the Dodecanese, Greece",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nimos",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Greece, Europe",
+      "summary": "Nimos — Islet of the Dodecanese, Greece."
     },
     {
       "id": "greece-metropolitan-cathedral-of-athens",

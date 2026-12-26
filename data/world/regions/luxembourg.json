@@ -2,7 +2,7 @@
   "slug": "luxembourg",
   "name": "Luxembourg",
   "nation": "Europe",
-  "tagline": "Europe · 100 Notable Landmarks",
+  "tagline": "Europe · 101 Notable Landmarks",
   "description": "Explore 2 iconic landmarks in Luxembourg (Europe) in 3D.",
   "bbox": [
     5.725,
@@ -583,26 +583,6 @@
       "condition": "Cemetery in Luxembourg City",
       "summary": "Cimetière Notre-Dame — Cemetery in Luxembourg City.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Notre-Dame_Cemetery_(Luxembourg)",
-      "notability": 24
-    },
-    {
-      "id": "luxembourg-clairefontaine-abbey",
-      "name": "Clairefontaine Abbey",
-      "built": 1794,
-      "yearDisplay": "1794",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 49.665833,
-      "lng": 5.865972,
-      "location": "Luxembourg, Europe",
-      "condition": "Abbey in Belgium",
-      "summary": "Clairefontaine Abbey — Abbey in Belgium.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Clairefontaine_Abbey",
       "notability": 24
     },
     {
@@ -1461,6 +1441,24 @@
       "notability": 28
     },
     {
+      "id": "luxembourg-dudelange-radio-tower",
+      "name": "Dudelange Radio Tower",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 49.463333,
+      "lng": 6.095833,
+      "condition": "Steel lattice television tower in Dudelange, Luxembourg",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dudelange_Radio_Tower",
+      "notability": 30,
+      "themes": [],
+      "location": "Luxembourg, Europe",
+      "summary": "Dudelange Radio Tower — Steel lattice television tower in Dudelange, Luxembourg."
+    },
+    {
       "id": "luxembourg-urspelt-castle",
       "name": "Urspelt Castle",
       "built": 1860,
@@ -1697,6 +1695,26 @@
       "summary": "Upper Sûre Lake — Reservoir in Luxembourg.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Upper_Sûre_Lake",
       "notability": 35
+    },
+    {
+      "id": "luxembourg-kneiff",
+      "name": "Kneiff",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 50.157317,
+      "lng": 6.036944,
+      "location": "Luxembourg, Europe",
+      "condition": "Hill in the commune of Troisvierges, Luxembourg",
+      "summary": "Kneiff — Hill in the commune of Troisvierges, Luxembourg.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kneiff",
+      "notability": 57
     },
     {
       "id": "luxembourg-synagogues-in-luxembourg-city",

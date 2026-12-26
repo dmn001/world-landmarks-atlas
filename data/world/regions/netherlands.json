@@ -2,7 +2,7 @@
   "slug": "netherlands",
   "name": "Netherlands",
   "nation": "Europe",
-  "tagline": "Europe · 100 Notable Landmarks",
+  "tagline": "Europe · 101 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in Netherlands (Europe) in 3D.",
   "bbox": [
     -68.3692,
@@ -1603,6 +1603,26 @@
       "summary": "Zwin — North Sea inlet at the border of Belgium and the Netherlands.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zwin",
       "notability": 48
+    },
+    {
+      "id": "netherlands-the-quill",
+      "name": "The Quill",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 17.477778,
+      "lng": -62.959722,
+      "location": "Netherlands, Europe",
+      "condition": "Stratovolcano on Sint Eustatius, the Caribbean Netherlands",
+      "summary": "The Quill — Stratovolcano on Sint Eustatius, the Caribbean Netherlands.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Quill_(volcano)",
+      "notability": 46
     },
     {
       "id": "netherlands-efteling",

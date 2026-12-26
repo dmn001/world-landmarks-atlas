@@ -1233,26 +1233,6 @@
       "notability": 46
     },
     {
-      "id": "czechia-skull-chapel-in-czermna",
-      "name": "Skull Chapel in Czermna",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 50.45153,
-      "lng": 16.24193,
-      "location": "Czechia, Europe",
-      "condition": "Ossuary chapel in Kudowa, Poland",
-      "summary": "Skull Chapel in Czermna — Ossuary chapel in Kudowa, Poland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Skull_Chapel",
-      "notability": 50
-    },
-    {
       "id": "czechia-terez-n",
       "name": "Terezín",
       "built": 1850,
@@ -1314,6 +1294,27 @@
       "summary": "cathedral of St. Peter and Paul — Cathedral in Brno, Czech Republic.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_St._Peter_and_Paul,_Brno",
       "notability": 61
+    },
+    {
+      "aliases": "St. George's Basilica, Prague",
+      "id": "czechia-st-george-s-basilica",
+      "name": "St. George's Basilica",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 50.09111,
+      "lng": 14.40222,
+      "condition": "Church in Prague, Czech Republic",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._George's_Basilica,_Prague",
+      "notability": 63,
+      "themes": [
+        "historic"
+      ],
+      "location": "Czechia, Europe",
+      "summary": "St. George's Basilica — Church in Prague, Czech Republic."
     },
     {
       "id": "czechia-spanish-synagogue",

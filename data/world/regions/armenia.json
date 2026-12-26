@@ -1063,26 +1063,6 @@
       "notability": 43
     },
     {
-      "id": "armenia-shirakavan",
-      "name": "Shirakavan",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 40.715707,
-      "lng": 43.721908,
-      "location": "Armenia, Asia",
-      "condition": "Medieval Armenian town, now in Turkey",
-      "summary": "Shirakavan — Medieval Armenian town, now in Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shirakavan_(ancient_city)",
-      "notability": 42
-    },
-    {
       "id": "armenia-smbataberd",
       "name": "Smbataberd",
       "built": 1850,
@@ -1205,6 +1185,26 @@
       "summary": "Zvartnots — Town in Armavir, Armenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zvartnots,_Armenia",
       "notability": 42
+    },
+    {
+      "id": "armenia-yervandashat",
+      "name": "Yervandashat",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 40.1147,
+      "lng": 43.6708,
+      "condition": "Historical capital of Armenia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yervandashat_(ancient_city)",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Armenia, Asia",
+      "summary": "Yervandashat — Historical capital of Armenia."
     },
     {
       "id": "armenia-church-of-the-holy-saviour",

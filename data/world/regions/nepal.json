@@ -514,26 +514,6 @@
       "notability": 88
     },
     {
-      "id": "nepal-piprahwa",
-      "name": "Piprahwa",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 27.443,
-      "lng": 83.12615,
-      "location": "Nepal, Asia",
-      "condition": "Village and ancient Buddhist site in Siddharthnagar district, Uttar Pradesh, India",
-      "summary": "Piprahwa — Village and ancient Buddhist site in Siddharthnagar district, Uttar Pradesh, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Piprahwa",
-      "notability": 50
-    },
-    {
       "id": "nepal-ramagrama-stupa",
       "name": "Ramagrama stupa",
       "built": 1850,
@@ -653,6 +633,28 @@
       "summary": "Valmiki Ashram — Hindu temple in Nepal.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Valmiki_Ashram",
       "notability": 37
+    },
+    {
+      "aliases": "Kathmandu Durbar Square",
+      "id": "nepal-basantapur-durbar-square",
+      "name": "Basantapur Durbar Square",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 27.704075,
+      "lng": 85.307083,
+      "condition": "Square in Kathmandu, Nepal",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kathmandu_Durbar_Square",
+      "notability": 62,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Nepal, Asia",
+      "summary": "Basantapur Durbar Square — Square in Kathmandu, Nepal."
     },
     {
       "id": "nepal-rasuwa-fort",
@@ -1719,24 +1721,24 @@
       "notability": 41
     },
     {
-      "id": "nepal-yangra",
-      "name": "Yangra",
+      "id": "nepal-kala-patthar",
+      "name": "Kala Patthar",
       "built": 1950,
       "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "era": "modern",
+      "lat": 27.995833,
+      "lng": 86.828417,
+      "condition": "Landmark located on the south ridge of Pumori in the Nepalese Himalayas, Nepal",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kala_Patthar",
+      "notability": 68,
       "themes": [
         "nature"
       ],
-      "era": "modern",
-      "lat": 28.391667,
-      "lng": 85.127222,
       "location": "Nepal, Asia",
-      "condition": "Mountain in People's Republic of China",
-      "summary": "Yangra — Mountain in People's Republic of China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yangra",
-      "notability": 44
+      "summary": "Kala Patthar — Landmark located on the south ridge of Pumori in the Nepalese Himalayas, Nepal."
     },
     {
       "id": "nepal-dasarath-rangasala-stadium",

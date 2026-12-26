@@ -435,26 +435,6 @@
       "notability": 35
     },
     {
-      "id": "taiwan-xiamen-egret-stadium",
-      "name": "Xiamen Egret Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 24.5667,
-      "lng": 118.195,
-      "location": "Taiwan, Asia",
-      "condition": "Stadium in Xiamen, Fujian province, China",
-      "summary": "Xiamen Egret Stadium — Stadium in Xiamen, Fujian province, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xiamen_Egret_Stadium",
-      "notability": 33
-    },
-    {
       "id": "taiwan-holy-rosary-cathedral",
       "name": "Holy Rosary Cathedral",
       "aliases": "Holy Rosary Cathedral, Kaohsiung",
@@ -575,6 +555,26 @@
       "summary": "Taipei Botanical Garden — Botanical garden in Taipei, Taiwan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Taipei_Botanical_Garden",
       "notability": 34
+    },
+    {
+      "id": "taiwan-228-peace-memorial-park",
+      "name": "228 Peace Memorial Park",
+      "built": 1900,
+      "yearDisplay": "1900",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 25.042222,
+      "lng": 121.515,
+      "condition": "Park in Taipei, Taiwan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/228_Peace_Memorial_Park",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Taiwan, Asia",
+      "summary": "228 Peace Memorial Park — Park in Taipei, Taiwan."
     },
     {
       "id": "taiwan-taipei-guest-house",

@@ -144,27 +144,6 @@
       "notability": 30
     },
     {
-      "id": "eritrea-badi",
-      "name": "Badi",
-      "aliases": "Badi, Sudan",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 18.155556,
-      "lng": 38.434722,
-      "location": "Eritrea, Africa",
-      "condition": "Medieval city on the west coast of the Red Sea in Sudan",
-      "summary": "Badi — Medieval city on the west coast of the Red Sea in Sudan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Badi,_Sudan",
-      "notability": 22
-    },
-    {
       "id": "eritrea-cinema-impero",
       "name": "Cinema Impero",
       "built": 1850,
@@ -363,6 +342,24 @@
       "notability": 21
     },
     {
+      "id": "eritrea-asmara-synagogue",
+      "name": "Asmara Synagogue",
+      "built": 1906,
+      "yearDisplay": "1906",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 15.337309,
+      "lng": 38.940728,
+      "condition": "Synagogue in Eritrea",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Asmara_Synagogue",
+      "notability": 35,
+      "themes": [],
+      "location": "Eritrea, Africa",
+      "summary": "Asmara Synagogue — Synagogue in Eritrea."
+    },
+    {
       "id": "eritrea-church-of-our-lady-of-the-rosary",
       "name": "Church of Our Lady of the Rosary",
       "aliases": "Church of Our Lady of the Rosary, Asmara",
@@ -382,6 +379,24 @@
       "summary": "Church of Our Lady of the Rosary — Church in Asmara, Eritrea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_of_the_Rosary,_Asmara",
       "notability": 46
+    },
+    {
+      "id": "eritrea-governor-s-palace-asmara",
+      "name": "Governor's Palace, Asmara",
+      "built": 1930,
+      "yearDisplay": "1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 15.336111,
+      "lng": 38.941389,
+      "condition": "Building in Africa, Eritrea",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Governor's_Palace,_Asmara",
+      "notability": 32,
+      "themes": [],
+      "location": "Eritrea, Africa",
+      "summary": "Governor's Palace, Asmara — Building in Africa, Eritrea."
     },
     {
       "id": "eritrea-enda-mariam-coptic-cathedral",
@@ -747,26 +762,6 @@
       "summary": "Semenawi Bahri National Park — National park in Eritrea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Semenawi_Bahri_National_Park",
       "notability": 31
-    },
-    {
-      "id": "eritrea-sork-ale",
-      "name": "Sork Ale",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 13.18,
-      "lng": 41.725,
-      "location": "Eritrea, Africa",
-      "condition": "Mountain in Ethiopia",
-      "summary": "Sork Ale — Mountain in Ethiopia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sork_Ale",
-      "notability": 25
     },
     {
       "id": "eritrea-kidane-mehret-cathedral-asmara",

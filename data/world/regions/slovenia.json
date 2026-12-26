@@ -2,7 +2,7 @@
   "slug": "slovenia",
   "name": "Slovenia",
   "nation": "Europe",
-  "tagline": "Europe · 100 Notable Landmarks",
+  "tagline": "Europe · 101 Notable Landmarks",
   "description": "Explore 7 iconic landmarks in Slovenia (Europe) in 3D.",
   "bbox": [
     13.3782,
@@ -1022,6 +1022,48 @@
       "notability": 35
     },
     {
+      "aliases": "St. George's Parish Church (Piran)",
+      "id": "slovenia-st-george-piran-parish-church",
+      "name": "St. George, Piran parish church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 45.529582,
+      "lng": 13.568455,
+      "condition": "Catholic parish church of Piran, Slovenia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._George's_Parish_Church_(Piran)",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Slovenia, Europe",
+      "summary": "St. George, Piran parish church — Catholic parish church of Piran, Slovenia."
+    },
+    {
+      "id": "slovenia-tartini-square",
+      "name": "Tartini Square",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 45.528519,
+      "lng": 13.568286,
+      "location": "Slovenia, Europe",
+      "condition": "Main town square in Piran, Slovenia",
+      "summary": "Tartini Square — Main town square in Piran, Slovenia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tartini_Square",
+      "notability": 42
+    },
+    {
       "id": "slovenia-government-and-presidential-palace-ljubljana",
       "name": "Government and Presidential Palace, Ljubljana",
       "built": 1899,
@@ -1320,26 +1362,6 @@
       "summary": "Grintovec — Mountain in the Steiner Alps in Slovenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Grintovec",
       "notability": 45
-    },
-    {
-      "id": "slovenia-grotta-gigante",
-      "name": "Grotta Gigante",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 45.709217,
-      "lng": 13.763831,
-      "location": "Slovenia, Europe",
-      "condition": "Cave",
-      "summary": "Grotta Gigante — Cave in Slovenia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grotta_Gigante",
-      "notability": 40
     },
     {
       "id": "slovenia-jalovec",

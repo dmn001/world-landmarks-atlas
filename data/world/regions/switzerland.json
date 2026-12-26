@@ -2,7 +2,7 @@
   "slug": "switzerland",
   "name": "Switzerland",
   "nation": "Europe",
-  "tagline": "Europe · 100 Notable Landmarks",
+  "tagline": "Europe · 102 Notable Landmarks",
   "description": "Explore 11 iconic landmarks in Switzerland (Europe) in 3D.",
   "bbox": [
     5.9715,
@@ -81,6 +81,27 @@
       "summary": "Augusta Raurica — Archaeological site and former Roman colony town on the southern bank of the Rhine near Augst in the canton of Basel-Land, Switzerland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Augusta_Raurica",
       "notability": 58
+    },
+    {
+      "id": "switzerland-saint-john-abbey-m-stair",
+      "name": "Saint John Abbey, Müstair",
+      "built": 701,
+      "yearDisplay": "701",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 46.629762,
+      "lng": 10.44827,
+      "location": "Switzerland, Europe",
+      "condition": "UNESCO World Heritage Site · Benedictine convent in Müstair, in the canton of Grisons, Switzerland",
+      "summary": "Saint John Abbey, Müstair — UNESCO World Heritage Site · Benedictine convent in Müstair, in the canton of Grisons, Switzerland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_John_Abbey,_Müstair",
+      "notability": 85
     },
     {
       "id": "switzerland-abbey-of-saint-gall",
@@ -1999,6 +2020,26 @@
       "summary": "St. Jakob-Park — Sports stadium in Basel, Switzerland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Jakob-Park",
       "notability": 81
+    },
+    {
+      "id": "switzerland-stade-de-gen-ve",
+      "name": "Stade de Genève",
+      "built": 2003,
+      "yearDisplay": "2003",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 46.177778,
+      "lng": 6.1275,
+      "location": "Switzerland, Europe",
+      "condition": "Football stadium in Lancy, Canton of Geneva, Switzerland",
+      "summary": "Stade de Genève — Football stadium in Lancy, Canton of Geneva, Switzerland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_de_Genève",
+      "notability": 71
     },
     {
       "id": "switzerland-stadion-wankdorf",

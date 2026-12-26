@@ -2,7 +2,7 @@
   "slug": "poland",
   "name": "Poland",
   "nation": "Europe",
-  "tagline": "Europe · 100 Notable Landmarks",
+  "tagline": "Europe · 101 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in Poland (Europe) in 3D.",
   "bbox": [
     14.1286,
@@ -500,6 +500,26 @@
       "summary": "Czartoryski Museum — Art museum in Kraków, Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Czartoryski_Museum",
       "notability": 66
+    },
+    {
+      "id": "poland-kruszyniany-mosque",
+      "name": "Kruszyniany Mosque",
+      "built": 1800,
+      "yearDisplay": "1800",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 53.17774,
+      "lng": 23.81377,
+      "location": "Poland, Europe",
+      "condition": "Mosque in Kruszyniany, Podlaskie, Poland",
+      "summary": "Kruszyniany Mosque — Mosque in Kruszyniany, Podlaskie, Poland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kruszyniany_Mosque",
+      "notability": 52
     },
     {
       "id": "poland-modlin-fortress",

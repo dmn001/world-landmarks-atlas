@@ -527,6 +527,19 @@ class ServedExtrasTest(unittest.TestCase):
                 others = [p for p in load_all_landmarks(atlas) if p["regionSlug"] != slug] + rows
                 self.assertEqual([p["name"] for p in others if p["wikipediaUrl"] in moved], [], f"also in {atlas}")
 
+    def test_places_are_in_their_own_country(self) -> None:
+        fixes = json.loads(Path("data/country-fixes.json").read_text(encoding="utf-8"))
+        fields, tiles = load_extra_tiles("world")
+        rows = [dict(zip(fields, row)) for tile in tiles.values() for row in tile]
+        home = {title_of(p["wikipediaUrl"]): p["regionSlug"] for p in [*load_all_landmarks("world"), *rows] if title_of(p["wikipediaUrl"]) in fixes}
+        self.assertEqual({t: home.get(t) for t in fixes if home.get(t) != fixes[t]["to"]}, {}, "run scripts/apply_country_fixes.py")
+        self.assertEqual((home["Fisht Olympic Stadium"], home["Schengen Castle"], home["Ruins of Saint Paul's"]), ("russia", "luxembourg", "macao"))
+        for atlas in ATLAS_CONFIG.keys() - {"vegas", "world", "us", "uk"}:
+            fields, tiles = load_extra_tiles(atlas)
+            rows = [dict(zip(fields, row)) for tile in tiles.values() for row in tile]
+            strangers = [t for p in [*load_all_landmarks(atlas), *rows] if (t := title_of(p["wikipediaUrl"])) in fixes and fixes[t]["from"] == atlas]
+            self.assertEqual(strangers, [], atlas)
+
     def test_small_countries_have_true_outlines(self) -> None:
         client = app.test_client()
         shapes = {f["properties"]["slug"]: f["geometry"] for f in client.get("/api/atlas/world/borders").get_json()["features"]}

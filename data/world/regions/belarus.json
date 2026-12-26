@@ -494,26 +494,6 @@
       "notability": 41
     },
     {
-      "id": "belarus-kruszyniany-mosque",
-      "name": "Kruszyniany Mosque",
-      "built": 1800,
-      "yearDisplay": "1800",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 53.17774,
-      "lng": 23.81377,
-      "location": "Belarus, Europe",
-      "condition": "Mosque in Kruszyniany, Podlaskie, Poland",
-      "summary": "Kruszyniany Mosque — Mosque in Kruszyniany, Podlaskie, Poland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kruszyniany_Mosque",
-      "notability": 52
-    },
-    {
       "id": "belarus-kosava-castle",
       "name": "Kosava Castle",
       "built": 1801,
@@ -933,26 +913,6 @@
       "summary": "Niezaliežnasci Avenue — Street in Minsk, Belarus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Independence_Avenue_(Minsk)",
       "notability": 30
-    },
-    {
-      "id": "belarus-norvili-k-s-castle",
-      "name": "Norviliškės Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 54.236389,
-      "lng": 25.781667,
-      "location": "Belarus, Europe",
-      "condition": "Renaissance style castle in Norviliškės, Lithuania",
-      "summary": "Norviliškės Castle — Renaissance style castle in Norviliškės, Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Norviliškės_Castle",
-      "notability": 29
     },
     {
       "id": "belarus-oginski-canal",
@@ -1937,6 +1897,27 @@
       "notability": 29
     },
     {
+      "id": "belarus-berestye-archeological-museum",
+      "name": "Berestye Archeological Museum",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 52.079962,
+      "lng": 23.654746,
+      "condition": "Archaeological museum in Belarus",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berestye_Archeological_Museum",
+      "notability": 32,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Belarus, Europe",
+      "summary": "Berestye Archeological Museum — Archaeological museum in Belarus."
+    },
+    {
       "id": "belarus-minsk-zoo",
       "name": "Minsk Zoo",
       "built": 1984,
@@ -2014,6 +1995,26 @@
       "summary": "Palace of the Republic — Building in Belarus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_the_Republic,_Minsk",
       "notability": 33
+    },
+    {
+      "id": "belarus-independence-square-minsk",
+      "name": "Independence Square, Minsk",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 53.895556,
+      "lng": 27.547778,
+      "condition": "Square in Minsk, Belarus",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Independence_Square,_Minsk",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Belarus, Europe",
+      "summary": "Independence Square, Minsk — Square in Minsk, Belarus."
     },
     {
       "id": "belarus-central-stadium",

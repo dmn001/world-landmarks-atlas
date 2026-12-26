@@ -201,26 +201,6 @@
       "notability": 22
     },
     {
-      "id": "niger-kukiya-mali",
-      "name": "Kukiya, Mali",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 14.9575,
-      "lng": 0.695833,
-      "location": "Niger, Africa",
-      "condition": "Archaeological site",
-      "summary": "Kukiya, Mali — Archaeological site in Niger.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kukiya,_Mali",
-      "notability": 23
-    },
-    {
       "id": "niger-madama",
       "name": "Madama",
       "built": 1850,
@@ -419,6 +399,27 @@
       "summary": "Zinder Grand Mosque — Historic mosque in Niger (destroyed).",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zinder_Mosque",
       "notability": 22
+    },
+    {
+      "aliases": "Historic Centre of Agadez",
+      "id": "niger-historic-center-of-agadez",
+      "name": "Historic Center of Agadez",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 16.9744,
+      "lng": 7.9896,
+      "condition": "World Heritage Site in Agadez, Niger",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Centre_of_Agadez",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Niger, Africa",
+      "summary": "Historic Center of Agadez — World Heritage Site in Agadez, Niger."
     },
     {
       "id": "niger-our-lady-of-perpetual-help-cathedral",

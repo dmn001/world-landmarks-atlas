@@ -2,7 +2,7 @@
   "slug": "melilla",
   "name": "Melilla",
   "nation": "Southern Spain",
-  "tagline": "Southern Spain · 4 Notable Landmarks",
+  "tagline": "Southern Spain · 8 Notable Landmarks",
   "bbox": [
     -2.9669,
     35.2679,
@@ -103,6 +103,91 @@
       "aliases": "Theatre Kursaal-Fernando Arrabal",
       "location": "Melilla, Southern Spain",
       "summary": "Teatro Kursaal — Theatre in Melilla, Spain."
+    },
+    {
+      "aliases": "Hernandez Park",
+      "id": "melilla-parque-hern-ndez",
+      "name": "Parque Hernández",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 35.291944,
+      "lng": -2.940833,
+      "location": "Melilla, Southern Spain",
+      "condition": "Park in Melilla, Spain",
+      "summary": "Parque Hernández — Park in Melilla, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hernandez_Park",
+      "notability": 38
+    },
+    {
+      "id": "melilla-plaza-de-espa-a-melilla",
+      "name": "Plaza de España, Melilla",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 35.292133,
+      "lng": -2.937908,
+      "condition": "Square in Melilla, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Plaza_de_España_(Melilla)",
+      "notability": 36,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Melilla, Southern Spain",
+      "summary": "Plaza de España, Melilla — Square in Melilla, Spain."
+    },
+    {
+      "aliases": "Estadio Municipal Álvarez Claro",
+      "id": "melilla-lvarez-claro-municipal-stadium",
+      "name": "Álvarez Claro Municipal Stadium",
+      "built": 1945,
+      "yearDisplay": "1945",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 35.285,
+      "lng": -2.949444,
+      "condition": "Football stadium in Melilla, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Municipal_Álvarez_Claro",
+      "notability": 35,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Melilla, Southern Spain",
+      "summary": "Álvarez Claro Municipal Stadium — Football stadium in Melilla, Spain."
+    },
+    {
+      "id": "melilla-conventico-caves",
+      "name": "Conventico Caves",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 35.294331,
+      "lng": -2.93353,
+      "condition": "Cave in Melilla, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Conventico_Caves",
+      "notability": 44,
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "location": "Melilla, Southern Spain",
+      "summary": "Conventico Caves — Cave in Melilla, Spain."
     }
   ]
 }

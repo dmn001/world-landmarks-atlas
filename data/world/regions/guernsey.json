@@ -2,7 +2,7 @@
   "slug": "guernsey",
   "name": "Guernsey",
   "nation": "Europe",
-  "tagline": "Europe · 33 Notable Landmarks",
+  "tagline": "Europe · 34 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Guernsey (Europe) in 3D.",
   "bbox": [
     -2.6461,
@@ -546,6 +546,27 @@
       "summary": "Vale Castle — Castle in Guernsey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vale_Castle,_Guernsey",
       "notability": 23
+    },
+    {
+      "aliases": "Alderney camps",
+      "id": "guernsey-alderney-concentration-camps",
+      "name": "Alderney concentration camps",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 49.716667,
+      "lng": -2.2,
+      "condition": "Nazi prison camps in the British Channel Islands, Guernsey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alderney_camps",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Guernsey, Europe",
+      "summary": "Alderney concentration camps — Nazi prison camps in the British Channel Islands, Guernsey."
     },
     {
       "id": "guernsey-br-hon-tower",

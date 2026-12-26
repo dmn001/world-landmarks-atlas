@@ -4,7 +4,7 @@
   // Keep in sync with the phone media query in style.css
   const MOBILE_QUERY = window.matchMedia("(max-width: 900px), (max-height: 500px)");
   const CAPITALS_URL = new URL("capitals.json?v=3", document.currentScript.src);
-  const DAYS_URL = new URL("days.json?v=3", document.currentScript.src);
+  const DAYS_URL = new URL("days.json?v=4", document.currentScript.src);
   const HOVER_QUERY = window.matchMedia("(hover: hover)");
   // Countries shown by state or province: their atlas and name. Keep in sync with src/index.ts
   const SPLIT_COUNTRIES = {
@@ -661,7 +661,7 @@
     const cacheKey = `${atlas}/${key}`;
     if (!extraTiles.has(cacheKey)) {
       const regions = new Map(meta.grouped.flatMap((g) => g.items.map((r) => [r.slug, { name: r.name, group: g.group }])));
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=19`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=20`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -774,7 +774,7 @@
     if (atlas === "vegas" || !meta || meta.atlas !== atlas) return Promise.resolve(null);
     loadStoredPhotos(atlas, meta.allSlug);
     if (!wholeAtlases.has(atlas)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=18`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=19`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -3540,7 +3540,7 @@
   function fetchStoredPhotos(atlas, slug) {
     const key = `${atlas}/${slug}`;
     if (!photoFiles.has(key)) {
-      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=6`, { priority: "low" })
+      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=7`, { priority: "low" })
         .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`HTTP ${res.status}`))))
         .then((photos) => Object.entries(photos).forEach(([id, short]) => storePhoto(id, short)))
         .catch((e) => {
@@ -4464,7 +4464,7 @@
     await bordersOnTheWay.get(key);
   }
 
-  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=18`;
+  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=19`;
 
   const areaText = (km2) => `${km2 < 10 ? km2 : Math.round(km2).toLocaleString("en")} km²`;
 
@@ -4529,7 +4529,7 @@
           if (state.atlas === atlas && state.region) updateBordersAndOverlays();
         });
       }
-      [meta] = await Promise.all([fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=16`), isInitialLoad ? null : borders]);
+      [meta] = await Promise.all([fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=17`), isInitialLoad ? null : borders]);
     } catch (e) {
       if (seq !== navSeq) return;
       if (state.region && state.atlas !== "vegas") regionSelect.value = state.region.slug;
@@ -4924,7 +4924,7 @@
   function ensureGlobalSearchIndex() {
     if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
     if (!globalSearchPromise) {
-      globalSearchPromise = fetchJson("/api/atlas/search-index?v=18")
+      globalSearchPromise = fetchJson("/api/atlas/search-index?v=19")
         .then((rows) => {
           globalSearchIndex = rows.map((row) => ({
             row,
@@ -5057,6 +5057,8 @@
   let historyRun = null; // the running show
 
   const historyLines = document.getElementById("historyLines");
+  const HISTORY_LINE_MS = 2500; // a new photo keeps its line at least so long, also when the next one comes right after it
+  const HISTORY_LEAD = 0.02; // the show starts this much of the timeline before the first place
   const HISTORY_PHOTOS = 48; // at most, around the edge of the map: as many as fit, some 25 on a laptop
 
   const historyLayer = (i) => `history-${i}`;
@@ -5168,7 +5170,7 @@
     show.faces = places.map((place, i) => makeHistoryPhoto(place, spots[i]));
     show.face = -1;
     markHistoryCard();
-    show.ms = Math.max(HISTORY_MS, places.length * HISTORY_PHOTO_MS);
+    show.ms = Math.max(HISTORY_MS, (places.length * HISTORY_PHOTO_MS) / (1 - Math.min(0.9, show.from))); // for the whole timeline
     drawHistoryLines();
   }
 
@@ -5213,7 +5215,7 @@
     historyRun.resume = false;
   }
 
-  // One photo has a line without pointing at it: that of the open card, or else the newest
+  // These have a line without pointing at them: the one of the open card, or else the new ones
   const hasHistoryLine = (el) => el.matches(state.selectedId ? ".open" : ".latest");
 
   function markHistoryCard() {
@@ -5254,7 +5256,8 @@
     closeFavorites();
     setOptionsOpen(false);
     if (state.selectedId) closeDetailBtn.click();
-    const show = { places, at: replay?.at || 0, ms: HISTORY_MS, last: null, paused: Boolean(replay?.paused), lit: -1, counted: 0, face: -1, frame: 0, marker: null, faces: [], camera: null };
+    const from = places.length ? Math.max(0, places[0].pos / 1000 - HISTORY_LEAD) : 0; // no empty centuries first
+    const show = { places, from, at: replay?.at || from, ms: HISTORY_MS, clock: 0, last: null, paused: Boolean(replay?.paused), lit: -1, counted: 0, face: -1, frame: 0, marker: null, faces: [], camera: null };
     historyRun = show;
     appShell.classList.add("history-on");
     historyShow.classList.remove("hidden");
@@ -5337,8 +5340,9 @@
   function playHistory(now) {
     const show = historyRun;
     if (!show) return;
+    const passed = show.last === null ? 0 : Math.min(100, now - show.last); // a hidden tab does not skip ahead
+    if (!show.paused || show.at === 1) fadeHistoryLines(passed);
     if (!show.paused && !show.dragged) {
-      const passed = show.last === null ? 0 : Math.min(100, now - show.last); // a hidden tab does not skip ahead
       show.at = Math.min(1, show.at + passed / show.ms);
       drawHistory(show.at);
       if (show.at === 1) pauseHistory(true);
@@ -5347,7 +5351,27 @@
     show.frame = requestAnimationFrame(playHistory);
   }
 
-  function drawHistory(at) {
+  // The lines of photos that have had their time go, but not that of the newest one
+  function fadeHistoryLines(passed) {
+    const show = historyRun;
+    show.clock += passed;
+    const over = show.faces.filter(({ until }) => until && until <= show.clock);
+    if (!over.length) return;
+    over.forEach((face) => (face.until = 0));
+    markHistoryPhotos();
+  }
+
+  function markHistoryPhotos() {
+    const show = historyRun;
+    show.faces.forEach(({ el, group, until }, i) => {
+      if (!el) return;
+      [el, group].forEach((part) => part.classList.toggle("shown", i <= show.face));
+      el.classList.toggle("latest", i === show.face || Boolean(until));
+    });
+    markHistoryCard();
+  }
+
+  function drawHistory(at, jump = false) {
     const show = historyRun;
     const pos = at * 1000;
     const year = posToYear(pos);
@@ -5384,16 +5408,18 @@
     while (face + 1 < show.faces.length && show.faces[face + 1].pos <= pos) face += 1;
     while (face >= 0 && show.faces[face].pos > pos) face -= 1;
     if (face !== show.face) {
-      show.face = face;
       if (show.framed) {
-        show.faces.forEach(({ el, group }, i) =>
-          [el, group].forEach((part) => {
-            part.classList.toggle("shown", i <= face);
-            if (part === el) part.classList.toggle("latest", i === face);
-          })
-        );
-        markHistoryCard();
-      } else if (face >= 0) showHistoryFace(show.faces[face].item);
+        if (face - show.face > 4) jump = true; // begins in the middle, or the window changed size
+        show.faces.forEach((one, i) => {
+          if (jump || i > face) one.until = 0;
+          else if (i > show.face) one.until = show.clock + HISTORY_LINE_MS;
+        });
+        show.face = face;
+        markHistoryPhotos();
+        return;
+      }
+      show.face = face;
+      if (face >= 0) showHistoryFace(show.faces[face].item);
       else {
         historyPlace.classList.remove("shown");
         show.marker?.remove();
@@ -5469,7 +5495,7 @@
   function seekHistory(at) {
     if (!historyRun.frame) return; // still getting ready
     historyRun.at = Math.max(0, Math.min(1, at));
-    drawHistory(historyRun.at);
+    drawHistory(historyRun.at, true);
     if (historyRun.paused || historyRun.at === 1) pauseHistory(true); // its button depends on where we are
   }
 

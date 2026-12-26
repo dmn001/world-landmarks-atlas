@@ -2,7 +2,7 @@
   "slug": "grenada",
   "name": "Grenada",
   "nation": "North America",
-  "tagline": "North America · 10 Notable Landmarks",
+  "tagline": "North America · 11 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Grenada (North America) in 3D.",
   "bbox": [
     -61.7822,
@@ -143,6 +143,27 @@
       "summary": "National Cricket Stadium — Cricket stadium in Grenada.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Cricket_Stadium_(Grenada)",
       "notability": 33
+    },
+    {
+      "aliases": "St. Patrick's Church, Carriacou",
+      "id": "grenada-st-patrick-s-church",
+      "name": "St. Patrick's Church",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 12.480611,
+      "lng": -61.461472,
+      "location": "Grenada, North America",
+      "condition": "Church in Carriacou, Grenada",
+      "summary": "St. Patrick's Church — Church in Carriacou, Grenada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Patrick's_Church,_Carriacou",
+      "notability": 14
     },
     {
       "id": "grenada-grand-etang-lake",

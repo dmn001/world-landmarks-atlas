@@ -2,7 +2,7 @@
   "slug": "ceuta",
   "name": "Ceuta",
   "nation": "Southern Spain",
-  "tagline": "Southern Spain · 5 Notable Landmarks",
+  "tagline": "Southern Spain · 6 Notable Landmarks",
   "bbox": [
     -5.3989,
     35.8474,
@@ -100,6 +100,26 @@
       "summary": "Royal Walls — Set of fortifications in the Spanish city of Ceuta.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Walls_of_Ceuta",
       "notability": 44
+    },
+    {
+      "id": "ceuta-monte-hacho",
+      "name": "Monte Hacho",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 35.896925,
+      "lng": -5.286742,
+      "location": "Ceuta, Southern Spain",
+      "condition": "Mountain in Ceuta, Spain",
+      "summary": "Monte Hacho — Mountain in Ceuta, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_Hacho",
+      "notability": 56
     },
     {
       "id": "ceuta-estadio-alfonso-murube",

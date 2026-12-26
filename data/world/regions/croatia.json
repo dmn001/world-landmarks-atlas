@@ -898,27 +898,6 @@
       "notability": 79
     },
     {
-      "id": "croatia-tartini-square",
-      "name": "Tartini Square",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 45.528519,
-      "lng": 13.568286,
-      "location": "Croatia, Europe",
-      "condition": "Main town square in Piran",
-      "summary": "Tartini Square — Main town square in Piran, Croatia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tartini_Square",
-      "notability": 42
-    },
-    {
       "id": "croatia-temple-of-augustus",
       "name": "Temple of Augustus",
       "aliases": "Temple of Augustus, Pula",
@@ -2044,6 +2023,26 @@
       "summary": "Krešimir Ćosić Hall — Sports arena in Zadar, Croatia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Krešimir_Ćosić_Hall",
       "notability": 38
+    },
+    {
+      "id": "croatia-museum-of-broken-relationships",
+      "name": "Museum of Broken Relationships",
+      "built": 2010,
+      "yearDisplay": "2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 45.815167,
+      "lng": 15.973583,
+      "condition": "Specialized museum in Zagreb, Croatia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_of_Broken_Relationships",
+      "notability": 58,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Croatia, Europe",
+      "summary": "Museum of Broken Relationships — Specialized museum in Zagreb, Croatia."
     },
     {
       "id": "croatia-stadion-rujevica",

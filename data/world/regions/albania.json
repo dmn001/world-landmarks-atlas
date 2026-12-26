@@ -105,26 +105,6 @@
       "notability": 152
     },
     {
-      "id": "albania-monastery-of-saint-naum",
-      "name": "Monastery of Saint Naum",
-      "built": 901,
-      "yearDisplay": "901",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 40.913889,
-      "lng": 20.7405,
-      "location": "Albania, Europe",
-      "condition": "Monastery",
-      "summary": "Monastery of Saint Naum — Monastery in Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Naum",
-      "notability": 61
-    },
-    {
       "id": "albania-ardenica-monastery",
       "name": "Ardenica Monastery",
       "built": 1201,
@@ -285,6 +265,26 @@
       "summary": "Lead Mosque — Mosque in Shkodër, Albania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lead_Mosque,_Shkodër",
       "notability": 42
+    },
+    {
+      "id": "albania-et-hem-bey-mosque",
+      "name": "Et'hem Bey Mosque",
+      "built": 1789,
+      "yearDisplay": "1789",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 41.327806,
+      "lng": 19.819361,
+      "condition": "Mosque in Albania",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Et'hem_Bey_Mosque",
+      "notability": 62,
+      "themes": [
+        "historic"
+      ],
+      "location": "Albania, Europe",
+      "summary": "Et'hem Bey Mosque — Mosque in Albania."
     },
     {
       "id": "albania-amantia",
@@ -1021,6 +1021,24 @@
       "notability": 38
     },
     {
+      "id": "albania-national-library-of-albania",
+      "name": "National Library of Albania",
+      "built": 1920,
+      "yearDisplay": "1920",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 41.328333,
+      "lng": 19.819722,
+      "condition": "National library in Albania",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Library_of_Albania",
+      "notability": 60,
+      "themes": [],
+      "location": "Albania, Europe",
+      "summary": "National Library of Albania — National library in Albania."
+    },
+    {
       "id": "albania-mausoleum-of-the-albanian-royal-family",
       "name": "Mausoleum of the Albanian Royal Family",
       "built": 1935,
@@ -1418,26 +1436,6 @@
       "condition": "Mountain in Albania",
       "summary": "Valamara — Mountain in Albania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Valamara",
-      "notability": 36
-    },
-    {
-      "id": "albania-velika-pla-a",
-      "name": "Velika Plaža",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 41.8925,
-      "lng": 19.2958,
-      "location": "Albania, Europe",
-      "condition": "Longest beach in Montenegro",
-      "summary": "Velika Plaža — Longest beach in Montenegro.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Velika_Plaža",
       "notability": 36
     },
     {

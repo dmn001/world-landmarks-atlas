@@ -185,6 +185,28 @@
       "notability": 56
     },
     {
+      "aliases": "Almoravid Qubba",
+      "id": "morocco-almoravid-koubba",
+      "name": "Almoravid Koubba",
+      "built": 1120,
+      "yearDisplay": "1120",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "medieval",
+      "lat": 31.6315,
+      "lng": -7.9872,
+      "condition": "Old water fountain in Marrakesh, Morocco",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Almoravid_Qubba",
+      "notability": 49,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Morocco, Africa",
+      "summary": "Almoravid Koubba — Old water fountain in Marrakesh, Morocco."
+    },
+    {
       "id": "morocco-rabat",
       "name": "Rabat",
       "built": 1146,
@@ -267,6 +289,27 @@
       "summary": "Bab Agnaou — City gate of Marrakesh, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bab_Agnaou",
       "notability": 51
+    },
+    {
+      "aliases": "Kasbah Mosque, Marrakesh",
+      "id": "morocco-al-mansour-mosque",
+      "name": "Al-Mansour Mosque",
+      "built": 1189,
+      "yearDisplay": "1189",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 31.617611,
+      "lng": -7.988889,
+      "condition": "Mosque in Marrakesh, Morocco",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kasbah_Mosque,_Marrakesh",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Morocco, Africa",
+      "summary": "Al-Mansour Mosque — Mosque in Marrakesh, Morocco."
     },
     {
       "id": "morocco-the-great-mosque-of-new-fez",
@@ -409,27 +452,6 @@
       "summary": "Ibn Danan Synagogue — Moroccan cultural heritage site in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ibn_Danan_Synagogue",
       "notability": 41
-    },
-    {
-      "id": "morocco-cathedral-of-st-mary-of-the-assumption",
-      "name": "Cathedral of St Mary of the Assumption",
-      "aliases": "Ceuta Cathedral",
-      "built": 1686,
-      "yearDisplay": "1686",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 35.887778,
-      "lng": -5.316667,
-      "location": "Morocco, Africa",
-      "condition": "Cultural property in Ceuta, Spain",
-      "summary": "Cathedral of St Mary of the Assumption — Cultural property in Ceuta, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ceuta_Cathedral",
-      "notability": 45
     },
     {
       "id": "morocco-mausoleum-of-moulay-ismail",
@@ -945,27 +967,6 @@
       "notability": 40
     },
     {
-      "id": "morocco-melilla-la-vieja",
-      "name": "Melilla la Vieja",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 35.294,
-      "lng": -2.934,
-      "location": "Morocco, Africa",
-      "condition": "Citadel in the Spanish city of Melilla",
-      "summary": "Melilla la Vieja — Citadel in the Spanish city of Melilla in Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Melilla_la_Vieja",
-      "notability": 83
-    },
-    {
       "id": "morocco-menara-gardens",
       "name": "Menara gardens",
       "built": 1850,
@@ -1024,49 +1025,6 @@
       "summary": "Notre-Dame-de-Lourdes Church — Moroccan cultural heritage site in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Notre-Dame_de_Lourdes_Church_(Casablanca)",
       "notability": 38
-    },
-    {
-      "id": "morocco-parque-hern-ndez",
-      "name": "Parque Hernández",
-      "aliases": "Hernandez Park",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 35.291944,
-      "lng": -2.940833,
-      "location": "Morocco, Africa",
-      "condition": "Park in Melilla, Spain",
-      "summary": "Parque Hernández — Park in Melilla, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hernandez_Park",
-      "notability": 38
-    },
-    {
-      "id": "morocco-royal-walls",
-      "name": "Royal Walls",
-      "aliases": "Royal Walls of Ceuta",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 35.888611,
-      "lng": -5.318889,
-      "location": "Morocco, Africa",
-      "condition": "Set of fortifications in the Spanish city of Ceuta",
-      "summary": "Royal Walls — Set of fortifications in the Spanish city of Ceuta in Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Walls_of_Ceuta",
-      "notability": 44
     },
     {
       "id": "morocco-slat-al-azama-synagogue",
@@ -1638,26 +1596,6 @@
       "notability": 43
     },
     {
-      "id": "morocco-monte-hacho",
-      "name": "Monte Hacho",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 35.896925,
-      "lng": -5.286742,
-      "location": "Morocco, Africa",
-      "condition": "Mountain in Ceuta",
-      "summary": "Monte Hacho — Mountain in Ceuta, Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_Hacho",
-      "notability": 56
-    },
-    {
       "id": "morocco-ouanoukrim",
       "name": "Ouanoukrim",
       "built": 1950,
@@ -1756,6 +1694,48 @@
       "summary": "Todgha Gorge — Canyon in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Todgha_Gorge",
       "notability": 46
+    },
+    {
+      "aliases": "Kem Kem Group",
+      "id": "morocco-kem-kem-beds",
+      "name": "Kem Kem Beds",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 30.9,
+      "lng": -4.0,
+      "location": "Morocco, Africa",
+      "condition": "Mountain in Morocco",
+      "summary": "Kem Kem Beds — Mountain in Morocco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kem_Kem_Group",
+      "notability": 42
+    },
+    {
+      "aliases": "Lake Aguelmame Sidi Ali",
+      "id": "morocco-aguelmame-sidi-ali-lake",
+      "name": "Aguelmame Sidi Ali lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 33.071667,
+      "lng": -4.997778,
+      "condition": "Lake in Morocco",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Aguelmame_Sidi_Ali",
+      "notability": 36,
+      "themes": [
+        "nature"
+      ],
+      "location": "Morocco, Africa",
+      "summary": "Aguelmame Sidi Ali lake — Lake in Morocco."
     },
     {
       "id": "morocco-bin-el-ouidane-dam",
@@ -1874,26 +1854,6 @@
       "summary": "Iriqui National Park — National park in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Iriqui_National_Park",
       "notability": 42
-    },
-    {
-      "id": "morocco-estadio-alfonso-murube",
-      "name": "Estadio Alfonso Murube",
-      "built": 1997,
-      "yearDisplay": "1997",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 35.8854,
-      "lng": -5.3279,
-      "location": "Morocco, Africa",
-      "condition": "Football stadium",
-      "summary": "Estadio Alfonso Murube — Football stadium in Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Alfonso_Murube",
-      "notability": 39
     },
     {
       "id": "morocco-museum-of-moroccan-judaism",
@@ -2076,6 +2036,26 @@
       "notability": 41
     },
     {
+      "id": "morocco-yves-saint-laurent-museum-in-marrakesh",
+      "name": "Yves Saint Laurent Museum in Marrakesh",
+      "built": 2017,
+      "yearDisplay": "2017",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 31.642788,
+      "lng": -8.003141,
+      "condition": "Museum dedicated to the fashion designer Yves Saint Laurent in Morocco",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yves_Saint_Laurent_Museum_in_Marrakesh",
+      "notability": 38,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Morocco, Africa",
+      "summary": "Yves Saint Laurent Museum in Marrakesh — Museum dedicated to the fashion designer Yves Saint Laurent in Morocco."
+    },
+    {
       "id": "morocco-prince-moulay-abdellah-stadium",
       "name": "Prince Moulay Abdellah Stadium",
       "built": 2025,
@@ -2094,6 +2074,26 @@
       "summary": "Prince Moulay Abdellah Stadium — Football stadium in Rabat, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Prince_Moulay_Abdellah_Stadium",
       "notability": 54
+    },
+    {
+      "id": "morocco-al-medina-stadium",
+      "name": "Al Medina Stadium",
+      "built": 2025,
+      "yearDisplay": "2025",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 34.005218,
+      "lng": -6.845432,
+      "condition": "Football stadium in Rabat, Morocco",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Medina_Stadium",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Morocco, Africa",
+      "summary": "Al Medina Stadium — Football stadium in Rabat, Morocco."
     }
   ]
 }

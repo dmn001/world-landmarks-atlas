@@ -17,6 +17,7 @@ import argparse
 import json
 import re
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -96,17 +97,32 @@ def as_extra(place: dict, slug: str, name: str, atlas: str) -> dict:
     return {"aliases": "", **place, "id": rename(place, slug), "regionSlug": slug, "condition": place_text(place["condition"], name, atlas)}
 
 
+def patiently(action, *args) -> None:
+    """Another program can hold a file for a moment. A half-written atlas is worse than a short wait"""
+    for wait in (1, 2, 4, 8, None):
+        try:
+            return action(*args)
+        except OSError as error:
+            if wait is None:
+                raise SystemExit(f"NOT COMPLETE, restore data with git and run this again: {error}") from error
+            time.sleep(wait)
+
+
 class Atlas:
     """The files of an atlas that hold places. Read once, changed in memory, written at the end"""
 
     def __init__(self, slug: str):
-        self.slug, self.dir, self.regions = slug, DATA_DIR / slug, {}
+        self.slug, self.dir, self.regions, self.before = slug, DATA_DIR / slug, {}, {}
         self.index = read(self.dir / "regions_index.json")
         extras = read(self.dir / "extras.json")
         self.extras = [dict(zip(extras["fields"], row)) for row in extras["places"]]
+        self.same = json.dumps(self.extras)
 
     def region(self, slug: str) -> dict:
-        return self.regions.setdefault(slug, read(self.dir / "regions" / f"{slug}.json"))
+        if slug not in self.regions:
+            self.regions[slug] = read(self.dir / "regions" / f"{slug}.json")
+            self.before[slug] = json.dumps(self.regions[slug])
+        return self.regions[slug]
 
     def take(self, slug: str, wanted) -> list[dict]:
         """Take places out of a region, main and lesser ones"""
@@ -119,14 +135,18 @@ class Atlas:
         return found
 
     def write(self) -> None:
+        if json.dumps(self.extras) == self.same and all(json.dumps(doc) == self.before[slug] for slug, doc in self.regions.items()):
+            return
         for slug, doc in self.regions.items():
+            if json.dumps(doc) == self.before[slug]:
+                continue
             doc["landmarks"].sort(key=lambda place: place["built"])  # stable: places of the same year keep their order
             entry = next(region for region in self.index["regions"] if region["slug"] == slug)
             entry["count"] = len(doc["landmarks"])
             entry["tagline"] = doc["tagline"] = re.sub(r"\d+(?= Notable)", str(entry["count"]), entry["tagline"])
-            write(self.dir / "regions" / f"{slug}.json", doc)
-        write(self.dir / "regions_index.json", self.index)
-        write_extras(self.dir / "extras.json", self.extras)
+            patiently(write, self.dir / "regions" / f"{slug}.json", doc)
+        patiently(write, self.dir / "regions_index.json", self.index)
+        patiently(write_extras, self.dir / "extras.json", self.extras)
 
 
 def main() -> None:

@@ -2,7 +2,7 @@
   "slug": "serbia",
   "name": "Serbia",
   "nation": "Europe",
-  "tagline": "Europe · 100 Notable Landmarks",
+  "tagline": "Europe · 101 Notable Landmarks",
   "description": "Explore 12 iconic landmarks in Serbia (Europe) in 3D.",
   "bbox": [
     18.8391,
@@ -951,6 +951,26 @@
       "summary": "Viminacium — Roman city in Serbia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Viminacium",
       "notability": 60
+    },
+    {
+      "id": "serbia-tabula-traiana",
+      "name": "Tabula Traiana",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 44.656961,
+      "lng": 22.310057,
+      "location": "Serbia, Europe",
+      "condition": "Roman memorial plaque in Serbia",
+      "summary": "Tabula Traiana — Roman memorial plaque in Serbia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tabula_Traiana",
+      "notability": 46
     },
     {
       "id": "serbia-ru-ica-church",

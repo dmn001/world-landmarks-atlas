@@ -731,26 +731,6 @@
       "notability": 78
     },
     {
-      "id": "austria-dev-n-castle",
-      "name": "Devín Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 48.173889,
-      "lng": 16.978056,
-      "location": "Austria, Europe",
-      "condition": "Castle ruins in Bratislava, suburb Devín, Slovakia",
-      "summary": "Devín Castle — Castle ruins in Bratislava, suburb Devín, Slovakia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Devín_Castle",
-      "notability": 68
-    },
-    {
       "id": "austria-forchtenstein-castle",
       "name": "Forchtenstein Castle",
       "built": 1850,
@@ -1975,6 +1955,24 @@
       "summary": "Hohe Tauern National Park — National park in Austria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hohe_Tauern_National_Park",
       "notability": 56
+    },
+    {
+      "id": "austria-hitler-birthplace-memorial-stone",
+      "name": "Hitler birthplace memorial stone",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 48.256389,
+      "lng": 13.036111,
+      "condition": "Monument in Braunau am Inn, Austria",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hitler_birthplace_memorial_stone",
+      "notability": 39,
+      "themes": [],
+      "location": "Austria, Europe",
+      "summary": "Hitler birthplace memorial stone — Monument in Braunau am Inn, Austria."
     },
     {
       "id": "austria-millennium-tower",

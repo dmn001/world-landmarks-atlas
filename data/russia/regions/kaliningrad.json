@@ -2,7 +2,7 @@
   "slug": "kaliningrad",
   "name": "Kaliningrad",
   "nation": "Northwest Russia",
-  "tagline": "Northwest Russia · 28 Notable Landmarks",
+  "tagline": "Northwest Russia · 30 Notable Landmarks",
   "bbox": [
     19.6095,
     54.3429,
@@ -550,6 +550,26 @@
       "summary": "Vityaz — Motor ship built in 1939 in Kaliningrad, Russia."
     },
     {
+      "id": "kaliningrad-dancing-forest",
+      "name": "Dancing Forest",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 55.18,
+      "lng": 20.862,
+      "location": "Kaliningrad, Northwest Russia",
+      "condition": "Unusual pine forest in Kaliningrad Oblast, Russia",
+      "summary": "Dancing Forest — Unusual pine forest in Kaliningrad Oblast, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dancing_Forest",
+      "notability": 40
+    },
+    {
       "id": "kaliningrad-kaliningrad-regional-amber-museum",
       "name": "Kaliningrad Regional Amber Museum",
       "built": 1979,
@@ -568,6 +588,26 @@
       ],
       "location": "Kaliningrad, Northwest Russia",
       "summary": "Kaliningrad Regional Amber Museum — Museum in Kaliningrad, Russia."
+    },
+    {
+      "id": "kaliningrad-curonian-spit-national-park-q1968858",
+      "name": "Curonian Spit National Park",
+      "built": 1987,
+      "yearDisplay": "1987",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 55.14,
+      "lng": 20.8,
+      "location": "Kaliningrad, Northwest Russia",
+      "condition": "National park in Kaliningrad, Russia",
+      "summary": "Curonian Spit National Park — National park in Kaliningrad, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Curonian_Spit_National_Park_(Russia)",
+      "notability": 40
     },
     {
       "id": "kaliningrad-cathedral-of-christ-the-saviour-q1077954",

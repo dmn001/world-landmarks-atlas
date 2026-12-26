@@ -2,7 +2,7 @@
   "slug": "zambia",
   "name": "Zambia",
   "nation": "Africa",
-  "tagline": "Africa · 77 Notable Landmarks",
+  "tagline": "Africa · 75 Notable Landmarks",
   "description": "Explore 1 iconic landmarks in Zambia (Africa) in 3D.",
   "bbox": [
     21.9789,
@@ -487,21 +487,23 @@
       "notability": 20
     },
     {
-      "id": "zambia-victoria-falls-hotel",
-      "name": "Victoria Falls Hotel",
+      "id": "zambia-ingombe-ilede",
+      "name": "Ingombe Ilede",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
-      "lat": -17.9307,
-      "lng": 25.8426,
+      "lat": -16.55,
+      "lng": 28.733333,
       "location": "Zambia, Africa",
-      "condition": "Building in Zimbabwe",
-      "summary": "Victoria Falls Hotel — Building in Zimbabwe.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Victoria_Falls_Hotel",
+      "condition": "Archaeological site in Zambia",
+      "summary": "Ingombe Ilede — Archaeological site in Zambia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ingombe_Ilede",
       "notability": 30
     },
     {
@@ -523,43 +525,6 @@
       "summary": "Victoria Falls Bridge — Deck arch bridge on the border between Zambia and Zimbabwe.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Victoria_Falls_Bridge",
       "notability": 54
-    },
-    {
-      "id": "zambia-kipushi-mine",
-      "name": "Kipushi Mine",
-      "built": 1925,
-      "yearDisplay": "1925",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "industrial",
-      "lat": -11.769444,
-      "lng": 27.235556,
-      "location": "Zambia, Africa",
-      "condition": "Mine in Democratic Republic of the Congo",
-      "summary": "Kipushi Mine — Mine in Democratic Republic of the Congo.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kipushi_Mine",
-      "notability": 28
-    },
-    {
-      "id": "zambia-statue-of-david-livingstone",
-      "name": "Statue of David Livingstone",
-      "aliases": "Statue of David Livingstone, Victoria Falls",
-      "built": 1930,
-      "yearDisplay": "1930",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "industrial",
-      "lat": -17.922778,
-      "lng": 25.847222,
-      "location": "Zambia, Africa",
-      "condition": "Statue at Victoria Falls, Zimbabwe",
-      "summary": "Statue of David Livingstone — Statue at Victoria Falls, Zimbabwe.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Statue_of_David_Livingstone,_Victoria_Falls",
-      "notability": 25
     },
     {
       "id": "zambia-livingstone-museum",
@@ -1223,6 +1188,26 @@
       "notability": 31
     },
     {
+      "id": "zambia-mount-mumpu",
+      "name": "Mount Mumpu",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -13.345118,
+      "lng": 29.611334,
+      "location": "Zambia, Africa",
+      "condition": "Mountain in Zambia",
+      "summary": "Mount Mumpu — Mountain in Zambia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Mumpu",
+      "notability": 19
+    },
+    {
       "id": "zambia-kariba-dam",
       "name": "Kariba Dam",
       "built": 1955,
@@ -1416,27 +1401,6 @@
       "summary": "Moto Moto Museum — Museum in Mbala, Zambia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Moto_Moto_Museum",
       "notability": 20
-    },
-    {
-      "id": "zambia-mana-pools",
-      "name": "Mana Pools",
-      "aliases": "Mana Pools National Park",
-      "built": 1975,
-      "yearDisplay": "1975",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "nature"
-      ],
-      "era": "modern",
-      "lat": -15.75,
-      "lng": 29.333333,
-      "location": "Zambia, Africa",
-      "condition": "National park",
-      "summary": "Mana Pools — National park in Zambia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mana_Pools_National_Park",
-      "notability": 76
     },
     {
       "id": "zambia-lower-zambezi-national-park",

@@ -2,7 +2,7 @@
   "slug": "lebanon",
   "name": "Lebanon",
   "nation": "Asia",
-  "tagline": "Asia · 100 Notable Landmarks",
+  "tagline": "Asia · 101 Notable Landmarks",
   "description": "Explore 6 iconic landmarks in Lebanon (Asia) in 3D.",
   "bbox": [
     35.1086,
@@ -183,6 +183,26 @@
       "summary": "Cathedral of St. John Mark — Cathedral in Byblos, Lebanon.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._John's_Cathedral,_Byblos",
       "notability": 27
+    },
+    {
+      "id": "lebanon-cathedral-of-the-holy-cross-tyre",
+      "name": "Cathedral of the Holy Cross, Tyre",
+      "built": 1127,
+      "yearDisplay": "1127",
+      "ruinedYear": 1291,
+      "status": "ruined",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 33.270361,
+      "lng": 35.195139,
+      "location": "Lebanon, Asia",
+      "condition": "UNESCO World Heritage Site · Ruins of the Crusader Cathedral in Tyre, Lebanon",
+      "summary": "Cathedral of the Holy Cross, Tyre — UNESCO World Heritage Site · Ruins of the Crusader Cathedral in Tyre, Lebanon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_the_Holy_Cross,_Tyre",
+      "notability": 56
     },
     {
       "id": "lebanon-beaufort-castle",

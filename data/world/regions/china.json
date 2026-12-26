@@ -2,7 +2,7 @@
   "slug": "china",
   "name": "China",
   "nation": "Asia",
-  "tagline": "Asia · 121 Notable Landmarks",
+  "tagline": "Asia · 119 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in China (Asia) in 3D.",
   "bbox": [
     73.6073,
@@ -314,49 +314,6 @@
       "summary": "Forbidden City — Chinese imperial palace in Beijing, China.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Forbidden_City",
       "notability": 158
-    },
-    {
-      "id": "china-a-ma-temple",
-      "name": "A-Ma Temple",
-      "built": 1488,
-      "yearDisplay": "1488",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 22.186111,
-      "lng": 113.531139,
-      "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · Temple in Macau",
-      "summary": "A-Ma Temple — UNESCO World Heritage Site · Temple in Macau, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/A-Ma_Temple",
-      "notability": 78
-    },
-    {
-      "id": "china-ruins-of-st-paul-s",
-      "name": "Ruins of St. Paul's",
-      "aliases": "Ruins of Saint Paul's",
-      "built": 1602,
-      "yearDisplay": "1602",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 22.197468,
-      "lng": 113.54086,
-      "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · Church in Macau",
-      "summary": "Ruins of St. Paul's — UNESCO World Heritage Site · Church in Macau, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ruins_of_Saint_Paul's",
-      "notability": 91
     },
     {
       "id": "china-mukden-palace",
@@ -671,27 +628,6 @@
       "summary": "Great Mosque of Xi'an — Mosque in China.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Mosque_of_Xi'an",
       "notability": 79
-    },
-    {
-      "id": "china-historic-centre-of-macau",
-      "name": "Historic Centre of Macau",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 22.191,
-      "lng": 113.536,
-      "location": "China, Asia",
-      "condition": "UNESCO World Heritage site",
-      "summary": "Historic Centre of Macau — UNESCO World Heritage site in China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Centre_of_Macau",
-      "notability": 84
     },
     {
       "id": "china-hoh-xil",
@@ -1241,6 +1177,28 @@
       "summary": "Zhoukoudian Peking Man Site — UNESCO World Heritage Site · Archaeological site in Fangshan, Beijing, China.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zhoukoudian_Peking_Man_Site",
       "notability": 101
+    },
+    {
+      "aliases": "Soviet aircraft carrier Minsk",
+      "id": "china-minsk",
+      "name": "Minsk",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 31.803958,
+      "lng": 120.990392,
+      "location": "China, Asia",
+      "condition": "1978 Kiev-class aircraft carrier in China",
+      "summary": "Minsk — 1978 Kiev-class aircraft carrier in China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Soviet_aircraft_carrier_Minsk",
+      "notability": 53
     },
     {
       "id": "china-national-library-of-china",

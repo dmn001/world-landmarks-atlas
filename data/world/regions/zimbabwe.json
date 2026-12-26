@@ -2,7 +2,7 @@
   "slug": "zimbabwe",
   "name": "Zimbabwe",
   "nation": "Africa",
-  "tagline": "Africa · 75 Notable Landmarks",
+  "tagline": "Africa · 77 Notable Landmarks",
   "description": "Explore 3 iconic landmarks in Zimbabwe (Africa) in 3D.",
   "bbox": [
     25.2423,
@@ -308,26 +308,6 @@
       "summary": "Hillside Dams — Dam in Bulawayo Province, Zimbabwe.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hillside_Dams",
       "notability": 17
-    },
-    {
-      "id": "zimbabwe-ingombe-ilede",
-      "name": "Ingombe Ilede",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": -16.55,
-      "lng": 28.733333,
-      "location": "Zimbabwe, Africa",
-      "condition": "Archaeological site in Zambia",
-      "summary": "Ingombe Ilede — Archaeological site in Zambia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ingombe_Ilede",
-      "notability": 30
     },
     {
       "id": "zimbabwe-khami",
@@ -758,6 +738,24 @@
       "notability": 14
     },
     {
+      "id": "zimbabwe-victoria-falls-hotel",
+      "name": "Victoria Falls Hotel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "industrial",
+      "lat": -17.9307,
+      "lng": 25.8426,
+      "location": "Zimbabwe, Africa",
+      "condition": "Building in Zimbabwe",
+      "summary": "Victoria Falls Hotel — Building in Zimbabwe.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Victoria_Falls_Hotel",
+      "notability": 30
+    },
+    {
       "id": "zimbabwe-zimbabwe-museum-of-human-sciences",
       "name": "Zimbabwe Museum of Human Sciences",
       "built": 1903,
@@ -816,6 +814,25 @@
       "summary": "Hwange National Park — National park in Zimbabwe.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hwange_National_Park",
       "notability": 57
+    },
+    {
+      "aliases": "Statue of David Livingstone, Victoria Falls",
+      "id": "zimbabwe-statue-of-david-livingstone",
+      "name": "Statue of David Livingstone",
+      "built": 1930,
+      "yearDisplay": "1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "industrial",
+      "lat": -17.922778,
+      "lng": 25.847222,
+      "location": "Zimbabwe, Africa",
+      "condition": "Statue at Victoria Falls, Zimbabwe",
+      "summary": "Statue of David Livingstone — Statue at Victoria Falls, Zimbabwe.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Statue_of_David_Livingstone,_Victoria_Falls",
+      "notability": 25
     },
     {
       "id": "zimbabwe-birchenough-bridge",
@@ -1394,6 +1411,27 @@
       "summary": "Matusadona National Park — National park in Zimbabwe.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Matusadona_National_Park",
       "notability": 35
+    },
+    {
+      "aliases": "Mana Pools National Park",
+      "id": "zimbabwe-mana-pools",
+      "name": "Mana Pools",
+      "built": 1975,
+      "yearDisplay": "1975",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -15.75,
+      "lng": 29.333333,
+      "location": "Zimbabwe, Africa",
+      "condition": "National park in Zimbabwe",
+      "summary": "Mana Pools — National park in Zimbabwe.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mana_Pools_National_Park",
+      "notability": 76
     },
     {
       "id": "zimbabwe-zambezi-national-park",

@@ -2,7 +2,7 @@
   "slug": "kars",
   "name": "Kars",
   "nation": "Eastern Anatolia",
-  "tagline": "Eastern Anatolia · 11 Notable Landmarks",
+  "tagline": "Eastern Anatolia · 12 Notable Landmarks",
   "bbox": [
     42.1504,
     39.9221,
@@ -243,6 +243,26 @@
       "aliases": "St Gregory of Tigran Honents",
       "location": "Kars, Eastern Anatolia",
       "summary": "Church of Saint Gregory of Tigran Honents — Armenian Church in Ani, Kars, Turkey."
+    },
+    {
+      "id": "kars-shirakavan",
+      "name": "Shirakavan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 40.715707,
+      "lng": 43.721908,
+      "location": "Kars, Eastern Anatolia",
+      "condition": "Medieval Armenian town, now in Kars, Turkey",
+      "summary": "Shirakavan — Medieval Armenian town, now in Kars, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shirakavan_(ancient_city)",
+      "notability": 42
     }
   ]
 }
