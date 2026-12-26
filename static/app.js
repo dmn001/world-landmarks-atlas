@@ -609,8 +609,10 @@
     const step = e.target.closest("button");
     if (step?.id === "roundMapBtn") showRoundMap();
     else if (step?.id === "aboutCountryBtn") {
-      if (state.selectedId) closeDetailBtn.click();
-      openCountryCard(countryCard ? null : chosenCountry());
+      const open = countryCard && !state.selectedId;
+      state.selectedId = null;
+      countryCard = open ? null : chosenCountry();
+      renderAll();
     }
     else if (step) goTo(step.dataset.atlas, step.dataset.slug, { keepFilters: true });
   });
@@ -3039,7 +3041,7 @@
   // With onlySwitch it returns nothing, and changes nothing, unless the photos have to go to the edge or come back from it.
   function choosePhotoPins(onlySwitch = false) {
     const mapRect = mlMap.getContainer().getBoundingClientRect();
-    const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".map-legend", ".camera-hud", ".maplibregl-ctrl-top-left", ".mouse-hint", ".tour-bar", ".dock-show", ".timeline-dock", ".today-card"]
+    const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".map-legend", ".camera-hud", ".maplibregl-ctrl-top-left", ".mouse-hint", ".tour-bar", ".dock-show", ".timeline-dock", ".today-card", ".country-mini"]
       .map((sel) => document.querySelector(sel)?.getBoundingClientRect())
       .filter((r) => r && r.width)
       .map((r) => ({ x1: r.left - mapRect.left, x2: r.right - mapRect.left, y1: r.top - mapRect.top, y2: r.bottom - mapRect.top }));
@@ -3873,6 +3875,7 @@
     };
     parts.at(-1).onend = finish;
     parts.forEach((part) => (part.onerror = finish));
+    stopAnthem();
     speechSynthesis.cancel(); // what another page left behind
     speaking = now;
     parts.forEach((part) => speechSynthesis.speak(part));
@@ -3892,13 +3895,13 @@
     if (!item) {
       if (countryCard) renderCountryCard();
       else {
-        stopAnthem();
         detailCard.classList.add("hidden");
+        syncAnthem();
       }
       return;
     }
-    stopAnthem();
     delete detailContent.dataset.country;
+    syncAnthem();
 
     const era = state.eras.find((e) => e.id === item.era);
     const tag = tagInfo(item);
@@ -4053,7 +4056,7 @@
   // static/countries.json has the facts, see scripts/build_countries.py. The introduction comes from Wikipedia, as for places
   let countryCard = null; // the country whose card is open
   let countriesFile = null;
-  let anthem = null; // the recording that is playing
+  let anthem = null; // what is playing: { audio, sound, slug, dragging }
 
   // The country on screen, also when it is shown by region
   function chosenCountry() {
@@ -4062,6 +4065,9 @@
     if (atlas === "world") return region.isOverview ? null : region.slug;
     return region.slug === meta.allSlug ? HOME_COUNTRY[atlas] : null;
   }
+
+  // Also while one of its regions is on screen
+  const countryOnScreen = () => chosenCountry() || HOME_COUNTRY[state.atlas] || null;
 
   function openCountryCard(slug) {
     if (state.selectedId && slug) return;
@@ -4091,6 +4097,7 @@
     const slug = countryCard;
     if (detailContent.dataset.country === slug && !detailCard.classList.contains("hidden")) {
       syncRegionsButton();
+      syncAnthem();
       return;
     }
     const country = (await loadCountries())?.[slug];
@@ -4099,7 +4106,6 @@
       detailCard.classList.add("hidden");
       return;
     }
-    stopAnthem();
     detailContent.dataset.country = slug;
     const split = ownAtlas(slug);
     const areas = (disputedAreas?.features || []).map((area) => area.properties).filter((area) => area.home === slug || area.also.includes(slug));
@@ -4126,8 +4132,8 @@
         <button id="countryRegionsBtn" class="county-jump-btn" type="button"></button>
       </div>
       <div id="anthemPlayer" class="anthem-player hidden">
-        <input id="anthemSlider" type="range" min="0" step="0.1" value="0" aria-label="Position in the anthem" />
-        <span id="anthemTime"></span>
+        <input class="anthem-slider" type="range" min="0" step="0.1" value="0" aria-label="Position in the anthem" />
+        <span class="anthem-time"></span>
       </div>
       <p id="anthemNote" class="country-anthem hidden" role="status"></p>
       <dl class="country-facts">${facts.map(([name, value, isHtml]) => `<dt>${name}</dt><dd>${isHtml ? value : escapeHtml(value)}</dd>`).join("")}</dl>
@@ -4138,7 +4144,9 @@
       </div>`;
     detailCard.classList.remove("hidden");
     detailCard.scrollTop = 0;
-    document.getElementById("anthemBtn")?.addEventListener("click", () => toggleAnthem(sound));
+    document.getElementById("anthemBtn")?.addEventListener("click", () => (anthem ? stopAnthem() : playAnthem(slug, sound)));
+    bindAnthemSlider(document.querySelector("#anthemPlayer .anthem-slider"));
+    syncAnthem();
     document.getElementById("countryHistoryBtn").addEventListener("click", () => startHistory());
     document.getElementById("countryQuizBtn").addEventListener("click", () => startQuiz(split ? `regions:${split}:all-${split}` : "view"));
     document.getElementById("countryRegionsBtn").addEventListener("click", () => {
@@ -4177,59 +4185,121 @@
 
   const formatSeconds = (seconds) => `${Math.floor(Math.round(seconds) / 60)}:${String(Math.round(seconds) % 60).padStart(2, "0")}`;
 
-  // Only ever plays after a click
-  function toggleAnthem(sound) {
-    if (anthem) return stopAnthem();
+  // Only ever starts with a click. It then plays on, whatever is opened, until it ends, is stopped, or another country is chosen
+  function playAnthem(slug, sound) {
     stopSpeaking();
     const audio = new Audio(sound.url);
-    anthem = audio;
-    const button = document.getElementById("anthemBtn");
-    const note = document.getElementById("anthemNote");
-    button.textContent = "■ Stop";
-    note.classList.remove("hidden");
-    note.innerHTML = `♪ ${escapeHtml(sound.name)} · <a href="${escapeHtml(sound.page)}" target="_blank" rel="noopener noreferrer">${escapeHtml([sound.maker, sound.licence].filter(Boolean).join(", "))}</a>`;
+    const now = { audio, sound, slug, dragging: false };
+    anthem = now;
+    anthemOf = slug;
     const failed = () => {
-      if (anthem !== audio) return;
+      if (anthem !== now) return;
       stopAnthem();
+      const note = document.getElementById("anthemNote");
+      if (!note) return;
       note.textContent = "The recording could not be played.";
       note.classList.remove("hidden");
     };
-    const player = document.getElementById("anthemPlayer");
-    const slider = document.getElementById("anthemSlider");
-    const showTime = (at) => {
-      const length = Number.isFinite(audio.duration) ? audio.duration : sound.seconds;
-      const time = `${formatSeconds(at)} / ${formatSeconds(length)}`;
-      slider.max = length;
-      slider.value = at;
-      slider.setAttribute("aria-valuetext", time);
-      document.getElementById("anthemTime").textContent = time;
-    };
-    let dragging = false; // the sound moves when the slider is let go, not at each step on the way
-    slider.oninput = () => {
-      dragging = true;
-      showTime(Number(slider.value));
-    };
-    slider.onchange = () => {
-      dragging = false;
-      audio.currentTime = Number(slider.value);
-    };
-    ["timeupdate", "loadedmetadata"].forEach((type) => audio.addEventListener(type, () => anthem === audio && !dragging && showTime(audio.currentTime)));
-    showTime(0);
-    player.classList.remove("hidden");
-    audio.addEventListener("ended", () => anthem === audio && stopAnthem());
+    ["timeupdate", "loadedmetadata"].forEach((type) => audio.addEventListener(type, () => anthem === now && !now.dragging && showAnthemTime(audio.currentTime)));
+    audio.addEventListener("ended", () => anthem === now && stopAnthem());
     audio.addEventListener("error", failed);
     audio.play().catch(failed);
+    syncAnthem();
   }
 
   function stopAnthem() {
     if (!anthem) return;
-    anthem.pause();
+    anthem.audio.pause();
     anthem = null;
-    const button = document.getElementById("anthemBtn");
-    if (button) button.textContent = "▶ Anthem";
-    document.getElementById("anthemNote")?.classList.add("hidden");
-    document.getElementById("anthemPlayer")?.classList.add("hidden");
+    syncAnthem();
   }
+
+  // In the card of the country, and in the small player for when that is not in view
+  function showAnthemTime(at) {
+    const { audio, sound } = anthem;
+    const length = Number.isFinite(audio.duration) ? audio.duration : sound.seconds;
+    const time = `${formatSeconds(at)} / ${formatSeconds(length)}`;
+    document.querySelectorAll(".anthem-slider").forEach((slider) => {
+      slider.max = length;
+      slider.value = at;
+      slider.setAttribute("aria-valuetext", time);
+    });
+    document.querySelectorAll(".anthem-time").forEach((el) => (el.textContent = time));
+  }
+
+  // The sound moves when the slider is let go, not at each step on the way
+  function bindAnthemSlider(slider) {
+    slider.addEventListener("input", () => {
+      if (!anthem) return;
+      anthem.dragging = true;
+      showAnthemTime(Number(slider.value));
+    });
+    slider.addEventListener("change", () => {
+      if (!anthem) return;
+      anthem.dragging = false;
+      anthem.audio.currentTime = Number(slider.value);
+    });
+  }
+
+  // The country, small in the corner, while its card is not open: closed, behind the card of a place, or during Play
+  // history. There, and where cards of countries are switched off or would cover too much, only once its anthem was started
+  const countryMini = document.getElementById("countryMini");
+  const countryMiniCard = document.getElementById("countryMiniCard");
+  const countryMiniAnthem = document.getElementById("countryMiniAnthem");
+  const smallCountryCards = () => state.countryCards && !historyRun && !MOBILE_QUERY.matches;
+  let anthemOf = null; // the country on screen, if its anthem was started
+  let miniShown = "";
+
+  async function syncAnthem() {
+    const now = anthem;
+    const cardOpen = !state.selectedId && Boolean(countryCard);
+    const button = cardOpen && detailContent.dataset.country === countryCard && document.getElementById("anthemBtn");
+    if (button) {
+      const note = document.getElementById("anthemNote");
+      button.textContent = now ? "■ Stop" : "▶ Anthem";
+      document.getElementById("anthemPlayer").classList.toggle("hidden", !now);
+      note.classList.toggle("hidden", !now);
+      if (now) {
+        const { name, page, maker, licence } = now.sound;
+        note.innerHTML = `♪ ${escapeHtml(name)} · <a href="${escapeHtml(page)}" target="_blank" rel="noopener noreferrer">${escapeHtml([maker, licence].filter(Boolean).join(", "))}</a>`;
+      }
+    }
+    if (now && !now.dragging) showAnthemTime(now.audio.currentTime);
+
+    const wanted = () => {
+      const slug = countryOnScreen();
+      return slug && !(countryCard && !state.selectedId) && !quizRunning() && (anthemOf === slug || smallCountryCards()) ? slug : null;
+    };
+    const slug = wanted();
+    const country = slug && (await loadCountries())?.[slug];
+    if (slug !== wanted() || now !== anthem) return; // a later call shows what is right by now
+    if (country) {
+      const flag = countryMiniCard.querySelector("img");
+      flag.classList.toggle("hidden", !country.flag);
+      if (country.flag) flag.src = PhotoAddress.expand(country.flag).replace("/330px-", "/120px-");
+      countryMiniCard.querySelector("b").textContent = country.name;
+      countryMiniCard.disabled = Boolean(historyRun); // the show has cards of its own
+      countryMiniAnthem.textContent = now ? "■ Stop" : "▶ Anthem";
+      countryMiniAnthem.classList.toggle("hidden", !country.anthem);
+      countryMiniAnthem.onclick = () => (anthem ? stopAnthem() : playAnthem(slug, country.anthem));
+      countryMini.querySelector(".anthem-player").classList.toggle("hidden", !now);
+    }
+    countryMini.classList.toggle("hidden", !country);
+    const shows = country ? `${slug} ${Boolean(now)}` : "";
+    if (shows === miniShown) return;
+    miniShown = shows;
+    if (photosAtEdge && !historyRun) schedulePhotoPins(0); // they make room for it
+  }
+
+  countryMiniCard.addEventListener("click", () => {
+    const slug = countryOnScreen();
+    if (chosenCountry() !== slug) return goTo(state.atlas, state.meta.allSlug); // from one of its regions
+    state.selectedId = null;
+    countryCard = slug;
+    savePrefs();
+    renderAll();
+  });
+  bindAnthemSlider(countryMini.querySelector(".anthem-slider"));
   window.addEventListener("pagehide", stopAnthem);
 
   /* ---------------- FAVORITES (see favorites.js) ---------------- */
@@ -4983,6 +5053,10 @@
     const otherMap = setRoundMap(hasRoundMap() && !flatCloseUp);
     updateAtlasTabsUI();
     updateTrail();
+    if (countryOnScreen() !== anthemOf) {
+      anthemOf = null;
+      stopAnthem();
+    }
     updateSidebarToggle();
 
     ownCamera = { pitch: 44, ...regionCamera(data) };
@@ -5146,8 +5220,8 @@
   detailCard.addEventListener("mouseenter", cancelHoverPreview);
   closeDetailBtn.addEventListener("click", () => {
     cancelHoverPreview();
+    countryCard = state.selectedId && smallCountryCards() ? chosenCountry() : null; // back from a place to its country
     state.selectedId = null;
-    countryCard = null;
     savePrefs();
     renderAll();
     if (historyRun) closeHistoryCard();
@@ -5619,10 +5693,16 @@
     stopSpeaking();
     closeFavorites();
     setOptionsOpen(false);
-    if (state.selectedId || countryCard) closeDetailBtn.click();
+    const card = replay ? replay.card : Boolean(countryCard || (state.selectedId && smallCountryCards())); // comes back when the show closes
+    if (state.selectedId || countryCard) {
+      state.selectedId = null;
+      countryCard = null;
+      renderAll();
+    }
     const from = places.length ? Math.max(0, places[0].pos / 1000 - HISTORY_LEAD) : 0; // no empty centuries first
-    const show = { places, from, at: replay?.at || from, ms: HISTORY_MS, clock: 0, last: null, paused: Boolean(replay?.paused), lit: -1, counted: 0, face: -1, frame: 0, marker: null, faces: [], camera: null };
+    const show = { places, from, card, at: replay?.at || from, ms: HISTORY_MS, clock: 0, last: null, paused: Boolean(replay?.paused), lit: -1, counted: 0, face: -1, frame: 0, marker: null, faces: [], camera: null };
     historyRun = show;
+    syncAnthem();
     appShell.classList.add("history-on");
     historyShow.classList.remove("hidden");
     drawHistoryChart(places);
@@ -5834,12 +5914,13 @@
       if (mlMap.getSource("history")) mlMap.removeSource("history");
     }
     const paused = show.paused && !show.resume && show.at < 1;
-    return { paused, at: paused ? show.at : 0 };
+    return { paused, at: paused ? show.at : 0, card: show.card };
   }
 
   function stopHistory() {
     if (!historyRun) return;
-    clearHistory();
+    const { card } = clearHistory();
+    if (card && !state.selectedId) countryCard = chosenCountry();
     historyShow.classList.add("hidden");
     historyPauseBtn.textContent = "Pause";
     appShell.classList.remove("history-on");
@@ -6322,6 +6403,7 @@
     state.sheetOpen = false;
     appShell.classList.add("quiz-on");
     stopSpeaking();
+    stopAnthem();
     applySidebar();
     mlMap?.resize();
     renderQuiz();

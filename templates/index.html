@@ -48,7 +48,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=56" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=57" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -307,6 +307,16 @@
         <div id="detailContent"></div>
       </section>
 
+      <!-- The country, small, while its card is not open -->
+      <section id="countryMini" class="country-mini hidden" aria-label="Country">
+        <button id="countryMiniCard" class="country-mini-card" type="button" title="Show the card of the country"><img alt="" /><b></b></button>
+        <button id="countryMiniAnthem" class="county-jump-btn" type="button" title="Play or stop the national anthem">▶ Anthem</button>
+        <div class="anthem-player hidden">
+          <input class="anthem-slider" type="range" min="0" step="0.1" value="0" aria-label="Position in the anthem" />
+          <span class="anthem-time"></span>
+        </div>
+      </section>
+
       <!-- Bottom Dock: Switchable Thumbnails Strip / Chronological Timeline -->
       <!-- Brings the bottom bar back -->
       <button id="dockShowBtn" class="dock-show" type="button" aria-controls="bottomDock" aria-expanded="false" title="Show the bottom bar. Shortcut: B"></button>
@@ -371,6 +381,6 @@
   <script src="{{ url_for('static', filename='photos.js') }}?v=3"></script>
   <script src="{{ url_for('static', filename='photo-layout.js') }}?v=10"></script>
   <script src="{{ url_for('static', filename='favorites.js') }}?v=2"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=81"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=82"></script>
 </body>
 </html>
