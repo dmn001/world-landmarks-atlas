@@ -4129,8 +4129,8 @@
     ].filter(([, value]) => value);
     const sound = country.anthem;
     detailContent.innerHTML = `
+      <div class="country-head"><h2 class="detail-title">${escapeHtml(country.name)}</h2></div>
       ${country.flag ? `<div class="country-flag"><img src="${escapeHtml(PhotoAddress.expand(country.flag).replace("/330px-", "/960px-"))}" alt="Flag of ${escapeHtml(country.name)}" /></div>` : ""}
-      <h2 class="detail-title">${escapeHtml(country.name)}</h2>
       ${country.belongs ? `<p class="country-belongs">${escapeHtml(country.belongs)}</p>` : ""}
       ${country.status ? `<div class="detail-disputed"><b>Status</b>${escapeHtml(country.status)}</div>` : ""}
       ${areas.map((area) => `<div class="detail-disputed"><b>Disputed territory · ${escapeHtml(area.name)}</b>${escapeHtml(area.note)}</div>`).join("")}

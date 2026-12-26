@@ -1284,7 +1284,10 @@ html, body {
 .close-btn:hover { background: rgba(var(--tint), 0.16); }
 
 /* The card of a country */
-.country-flag { display: grid; place-items: center; min-height: 140px; margin: -18px -18px 14px; padding: 12px; border-bottom: 1px solid var(--border); background: var(--photo-a); text-align: center; }
+/* The name and, on its right, the button that closes the card: so that this is not on the flag */
+.country-head { display: flex; align-items: center; min-height: 52px; margin: -18px -18px 0; padding: 6px 48px 6px 18px; background: var(--photo-a); }
+.country-head .detail-title { margin: 0; }
+.country-flag { display: grid; place-items: center; min-height: 140px; margin: 0 -18px 14px; padding: 0 12px 12px; border-bottom: 1px solid var(--border); background: var(--photo-a); text-align: center; }
 .country-flag img { display: block; max-width: 100%; max-height: min(220px, 26vh); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25); } /* its own shape, with square corners */
 .country-belongs { margin: 2px 0 10px; font-size: 0.82rem; color: var(--text-muted); }
 .country-actions { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
@@ -2309,7 +2312,8 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .tour-bar button { width: 40px; height: 40px; }
   .tour-bar select { height: 40px; font-size: 16px; }
   .detail-photo-wrap { width: calc(100% + 28px); margin: -14px -14px 10px; height: 110px; }
-  .country-flag { min-height: 0; margin: -14px -14px 10px; padding: 10px; }
+  .country-head { min-height: 56px; margin: -14px -14px 0; padding: 8px 56px 8px 14px; }
+  .country-flag { min-height: 0; margin: 0 -14px 10px; padding: 0 10px 10px; }
   .country-flag img { max-height: 100px; }
   .close-btn { width: 40px; height: 40px; top: 8px; right: 8px; }
   .detail-title { margin-right: 44px; }
@@ -2431,6 +2435,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .map-trail button { min-height: 40px; padding-inline: 11px; }
   .map-trail .map-trail-more { margin-left: 6px; }
   .place-groups button, .pill, .rank-pill, .sort-chip, #sortChronoBtn, #sortRankBtn { min-height: 40px; }
+  .country-head { min-height: 68px; padding-right: 64px; }
   .anthem-player input { height: 40px; }
   .app-shell.flat .map-stage { --hud-h: 55px; }
 }
