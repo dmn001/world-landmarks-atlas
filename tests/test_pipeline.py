@@ -527,6 +527,17 @@ class ServedExtrasTest(unittest.TestCase):
                 others = [p for p in load_all_landmarks(atlas) if p["regionSlug"] != slug] + rows
                 self.assertEqual([p["name"] for p in others if p["wikipediaUrl"] in moved], [], f"also in {atlas}")
 
+    def test_small_countries_have_true_outlines(self) -> None:
+        client = app.test_client()
+        shapes = {f["properties"]["slug"]: f["geometry"] for f in client.get("/api/atlas/world/borders").get_json()["features"]}
+        for slug, country in (("monaco", "france"), ("san-marino", "italy"), ("vatican", "italy")):
+            places = client.get(f"/api/atlas/world/region/{slug}").get_json()["landmarks"]
+            places = [p for p in places if p["name"] != "Chemin des Révoires"]  # lies on the border itself
+            outside = [p["name"] for p in places if not point_in_geom(p["lng"], p["lat"], shapes[slug])]
+            self.assertEqual(outside, [], f"{slug}: run scripts/build_small_outlines.py")
+            self.assertEqual([p["name"] for p in places if point_in_geom(p["lng"], p["lat"], shapes[country])], [], f"{slug} is also in {country}")
+        self.assertTrue(point_in_geom(7.4018, 43.7448, shapes["france"]), "La Turbie, above Monaco")
+
     def test_every_region_has_a_size(self) -> None:
         client = app.test_client()
         for atlas in ATLAS_CONFIG.keys() - {"vegas"}:

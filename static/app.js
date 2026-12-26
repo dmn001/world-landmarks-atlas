@@ -4426,7 +4426,7 @@
 
   const bordersOnTheWay = new Map();
   const roughBorders = new Set(); // atlases of which only the light borders are there
-  const bordersUrl = (atlas, light = roughBorders.has(atlas)) => `/api/atlas/${encodeURIComponent(atlas)}/borders${light ? "-light" : ""}?v=7`;
+  const bordersUrl = (atlas, light = roughBorders.has(atlas)) => `/api/atlas/${encodeURIComponent(atlas)}/borders${light ? "-light" : ""}?v=8`;
   const DETAIL_ZOOM = 3.5; // from here on the difference shows. See LIGHT_DEGREES in scripts/build_borders.py
 
   // The detailed borders of the world are 3.4 MB, so they wait until they are needed
