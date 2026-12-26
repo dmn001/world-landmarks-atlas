@@ -914,6 +914,7 @@
   function regionTagline() {
     const { region, atlas, meta, viewOnly } = state;
     if (!region) return "";
+    if (region.slug === "all-world" && meta) return `${meta.totalLandmarks.toLocaleString("en")} landmarks in ${meta.regionCount} ${meta.unitPlural}`;
     if (!viewOnly || atlas === "vegas" || !meta || region.slug === meta.allSlug) return region.tagline;
     return `Listing everything on screen, in any ${meta.unit}`;
   }
@@ -5261,7 +5262,7 @@
 
     if (state.atlas !== "vegas") regionSelect.value = data.slug;
     regionTitleEl.textContent = data.name;
-    regionTotalPill.classList.toggle("hidden", state.atlas === "world" && data.slug !== "all-world"); // leaves room for long names
+    regionTotalPill.classList.toggle("hidden", state.atlas === "world"); // the line below says it, and long names need the room
     regionTaglineEl.textContent = regionTagline();
     syncTitle();
     const linkCamera = isInitialLoad && link?.camera;
