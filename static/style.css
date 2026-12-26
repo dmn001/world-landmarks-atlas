@@ -143,6 +143,24 @@ html, body {
 .app-shell.sidebar-collapsed .sidebar { display: none; }
 .app-shell.sidebar-collapsed .map-stage { grid-column: 1; }
 
+/* On a computer the closed sidebar leaves a small panel on the map: the tabs, search and the choice of country,
+   and the filters when opened. What else is at the top left of the map moves to the right of it */
+.panel-buttons { display: none; }
+.app-shell.compact-panel { position: relative; --panel-w: 390px; }
+.app-shell.compact-panel:not(.quiz-on, .history-on) :is(.atlas-switcher, .sidebar) { position: absolute; left: 8px; z-index: 610; width: var(--panel-w); border: 1px solid var(--border); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+.app-shell.compact-panel:not(.quiz-on, .history-on) .atlas-switcher { display: grid; top: 8px; height: 46px; border-radius: 12px 12px 0 0; }
+.app-shell.compact-panel:not(.quiz-on, .history-on) .sidebar { display: flex; top: 53px; border-radius: 0 0 12px 12px; box-shadow: var(--shadow); }
+.app-shell.compact-panel .landmark-list, .app-shell.compact-panel .sidebar-toggle, .app-shell.compact-panel:not(.filters-open) :is(.place-groups, .filter-pills, .notability-bar) { display: none; }
+.app-shell.compact-panel .sidebar-header { display: flex; flex-direction: column; padding: 11px 12px 12px; border-bottom: 0; }
+.app-shell.compact-panel .search-box { order: 1; }
+.app-shell.compact-panel .county-picker-row { order: 2; }
+.app-shell.compact-panel .panel-buttons { order: 3; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.app-shell.compact-panel .panel-buttons .action-btn { padding: 7px 9px; box-shadow: none; }
+.app-shell.compact-panel :is(.place-groups, .filter-pills, .notability-bar) { order: 4; margin: 9px 0 0; }
+.app-shell.compact-panel:not(.quiz-on, .history-on) .map-stage { --beside-panel: calc(var(--panel-w) + 8px); }
+/* The bar at the top folds by its own width, as the panel takes a part of the map's */
+.app-shell.compact-panel:not(.quiz-on) .map-top-bar { left: calc(var(--panel-w) + 16px); container: stage / inline-size; }
+
 .atlas-switcher {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr)) auto 1px auto;
@@ -724,7 +742,7 @@ html, body {
 .map-legend {
   position: absolute;
   top: 52px;
-  left: 8px;
+  left: calc(8px + var(--beside-panel, 0px));
   z-index: 500;
   display: flex;
   gap: 11px;
@@ -745,8 +763,8 @@ html, body {
 .map-trail {
   position: absolute;
   top: var(--hud-top, 86px);
-  left: 60px;
-  max-width: calc(100% - 68px);
+  left: calc(60px + var(--beside-panel, 0px));
+  max-width: calc(100% - 68px - var(--beside-panel, 0px));
   z-index: 500;
   display: flex;
   align-items: center;
@@ -1000,7 +1018,7 @@ html, body {
 .camera-hud {
   position: absolute;
   top: var(--hud-top, 86px);
-  left: 8px;
+  left: calc(8px + var(--beside-panel, 0px));
   z-index: 500;
   display: flex;
   flex-direction: column;
@@ -1509,7 +1527,7 @@ body.resizing-dock {
 .timeline-ticks { display: flex; justify-content: space-between; font-size: 0.75rem; color: var(--text-muted); margin-top: 2px; font-variant-numeric: tabular-nums; }
 
 /* MapLibre Controls & Markers */
-.maplibregl-ctrl-top-left { top: calc(var(--hud-top, 86px) + var(--hud-h, 188px)); left: -2px; }
+.maplibregl-ctrl-top-left { top: calc(var(--hud-top, 86px) + var(--hud-h, 188px)); left: calc(var(--beside-panel, 0px) - 2px); }
 .maplibregl-ctrl-bottom-right { bottom: var(--dock-h); right: 0; }
 .maplibregl-ctrl-group {
   background: var(--bg-panel) !important;

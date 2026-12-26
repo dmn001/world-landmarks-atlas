@@ -60,6 +60,11 @@
     [-115.1566, 36.1475],
   ];
 
+  // All of Anglesey is sea in the map of 20 December 2026, and land in the one before. A newer map is used as it is, and when
+  // OpenFreeMap no longer has the older one it answers with its newest
+  const FAULTY_MAP = "/planet/20261220_080001_pt/";
+  const SOUND_MAP = "/planet/20261214_190122_pt/";
+
   const TERRAIN_SOURCE = {
     type: "raster-dem",
     tiles: ["https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png"],
@@ -144,7 +149,8 @@
     styleReady: false,
     themeChoice: saved.theme === "light" || saved.theme === "dark" ? saved.theme : null,
     theme: document.documentElement.dataset.theme === "light" ? "light" : "dark",
-    sidebarOpen: saved.sidebarOpen !== false,
+    sidebarOpen: Boolean(saved.sidebarOpen), // else its header is a small panel on the map
+    filtersOpen: Boolean(saved.filtersOpen), // in that panel
     sheetOpen: false,
     savedRegionSlug: saved.regionSlug || null,
     savedCamera: saved.camera || null,
@@ -243,6 +249,7 @@
         mapStyle: state.mapStyle,
         theme: state.themeChoice,
         sidebarOpen: state.sidebarOpen,
+        filtersOpen: state.filtersOpen,
         is3D: quizRunning() ? quiz.was3D : state.is3D,
         terrainOn: state.terrainOn,
         showLabels: state.showLabels,
@@ -1890,6 +1897,7 @@
     mlMap = new maplibregl.Map({
       container: "map",
       style: getStyleConfig(state.mapStyle),
+      transformRequest: (url) => ({ url: url.replace(FAULTY_MAP, SOUND_MAP) }),
       center: camera.center,
       zoom: camera.zoom,
       pitch: state.is3D ? (typeof camera.pitch === "number" ? camera.pitch : 44) : 0,
@@ -2256,7 +2264,7 @@
         "=": () => zoomByKey(1),
         "-": () => zoomByKey(-1),
         "/": () => {
-          setSidebarOpen(true);
+          if (MOBILE_QUERY.matches) setSidebarOpen(true); // else it is always in view
           searchInput.focus();
         },
         v: () => setViewOnly(!state.viewOnly),
@@ -3043,7 +3051,7 @@
   // With onlySwitch it returns nothing, and changes nothing, unless the photos have to go to the edge or come back from it.
   function choosePhotoPins(onlySwitch = false) {
     const mapRect = mlMap.getContainer().getBoundingClientRect();
-    const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".map-legend", ".camera-hud", ".maplibregl-ctrl-top-left", ".mouse-hint", ".tour-bar", ".dock-show", ".timeline-dock", ".today-card", ".country-mini"]
+    const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".map-legend", ".camera-hud", ".maplibregl-ctrl-top-left", ".mouse-hint", ".tour-bar", ".dock-show", ".timeline-dock", ".today-card", ".country-mini", ".compact-panel .atlas-switcher", ".compact-panel .sidebar"]
       .map((sel) => document.querySelector(sel)?.getBoundingClientRect())
       .filter((r) => r && r.width)
       .map((r) => ({ x1: r.left - mapRect.left, x2: r.right - mapRect.left, y1: r.top - mapRect.top, y2: r.bottom - mapRect.top }));
@@ -4799,6 +4807,7 @@
 
   function renderAll() {
     updateAddress();
+    syncFiltersButton();
     const visible = getFilteredLandmarks();
     renderLandmarkList(visible);
     renderThumbStrip(visible);
@@ -5322,6 +5331,23 @@
   let tourStops = [];
   let tourIdx = 0;
 
+  // Every country and region that has places, once
+  let searchRegions = [];
+  const REGIONS_FOUND = 3; // at most, above the landmarks
+
+  function regionsToSearch(rows) {
+    const regions = new Map(rows.map(([atlas, slug, name]) => [`${atlas}/${slug}`, { atlas, slug, name, kind: atlas === "world" ? "Country" : `Region · ${SPLIT_COUNTRIES[atlas] || "USA"}` }]));
+    Object.entries(SPLIT_COUNTRIES).forEach(([atlas, name]) => regions.set(`${atlas} as a whole`, { atlas: "world", slug: HOME_COUNTRY[atlas], name, kind: "Country" }));
+    return [...regions.values()].map((region) => ({ ...region, text: searchText(region.name) }));
+  }
+
+  // Those that start with what was typed first, and the whole name before all
+  function findRegions(q) {
+    const place = ({ text }) => (text === q ? 0 : text.startsWith(q) ? 1 : text.includes(` ${q}`) ? 2 : 3);
+    const found = searchRegions.filter((region) => place(region) < 3).sort((a, b) => place(a) - place(b) || (a.kind === "Country" ? 0 : 1) - (b.kind === "Country" ? 0 : 1) || a.text.length - b.text.length);
+    return found.filter((region, i) => found.findIndex(({ atlas, slug }) => atlas === region.atlas && slug === region.slug) === i).slice(0, REGIONS_FOUND);
+  }
+
   function ensureGlobalSearchIndex() {
     if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
     if (!globalSearchPromise) {
@@ -5333,6 +5359,7 @@
             region: searchText(row[2]),
             aliases: (row[10] || "").split("; ").map((alias) => ({ alias, text: searchText(alias) })),
           }));
+          searchRegions = regionsToSearch(rows);
           return globalSearchIndex;
         })
         .catch((e) => {
@@ -5365,13 +5392,24 @@
       const other = name.includes(q) ? null : aliases.find(({ text }) => text.includes(q));
       if (other || name.includes(q) || region.includes(q)) matches.push({ row, other: other?.alias });
     }
-    if (!matches.length) {
+    const regions = findRegions(q);
+    if (!matches.length && !regions.length) {
       hideGlobalSearch();
       return;
     }
     const atlasLabels = { world: "World", ...SPLIT_COUNTRIES, vegas: "Vegas" };
     globalSearchResultsEl.innerHTML =
-      `<div class="global-search-header">Jump to Landmark Worldwide</div>` +
+      (regions.length ? '<div class="global-search-header">Countries and regions</div>' : "") +
+      regions
+        .map(
+          ({ name, kind }, idx) => `
+          <button type="button" class="global-search-item" data-region="${idx}" role="option">
+            <span class="global-search-main"><span class="global-search-name">${escapeHtml(name)}</span></span>
+            <span class="global-search-badge">${escapeHtml(kind)}</span>
+          </button>`
+        )
+        .join("") +
+      (matches.length ? '<div class="global-search-header">Landmarks</div>' : "") +
       matches
         .map(
           ({ row: r, other }, idx) => `
@@ -5388,6 +5426,12 @@
 
     globalSearchResultsEl.querySelectorAll(".global-search-item").forEach((btn) => {
       btn.addEventListener("click", async () => {
+        const region = regions[btn.dataset.region];
+        if (region) {
+          searchInput.blur();
+          await goToPlace(region.atlas, region.slug, {});
+          return;
+        }
         const hit = matches[Number(btn.dataset.idx)];
         if (!hit) return;
         const [targetAtlas, targetSlug, , targetId, , , , , lat, lng] = hit.row;
@@ -5434,6 +5478,7 @@
   searchInput.addEventListener("input", () => updateGlobalSearchDropdown());
   searchInput.addEventListener("keydown", (e) => {
     if (e.key === "Escape") hideGlobalSearch();
+    if (e.key === "Enter" && !globalSearchResultsEl.classList.contains("hidden")) globalSearchResultsEl.querySelector(".global-search-item")?.click();
   });
   document.addEventListener("click", (e) => {
     if (!e.target.closest(".search-box")) hideGlobalSearch();
@@ -5497,32 +5542,103 @@
       .join("");
   }
 
-  // Room around the edge for the photos, and all places in what is left
+  // The country or region on screen, in Mercator coordinates: its mainland, the islands near it, and other parts with many
+  // of its landmarks. So with Hokkaido, but without Alaska and Svalbard. Null for the world and groups of countries
+  const NEAR_MAINLAND = 0.15; // as a share of the size of what is already in
+  const MANY_LANDMARKS = 0.15; // of all
+
+  function outlineBox(own, landmarks) {
+    const { atlas, region, meta } = state;
+    const all = state.bordersByAtlas.get(atlas)?.features || [];
+    const features = atlas !== "world" && region.slug === meta.allSlug ? all : all.filter((f) => f.properties.slug === region.slug);
+    const center = maplibregl.MercatorCoordinate.fromLngLat(own.center);
+    const parts = features
+      .flatMap(({ geometry }) => (geometry.type === "Polygon" ? [geometry.coordinates] : geometry.coordinates))
+      .map(([outer]) => {
+        const xs = [], ys = [];
+        let twiceArea = 0;
+        outer.forEach((at, i) => {
+          const { x, y } = maplibregl.MercatorCoordinate.fromLngLat(at);
+          xs.push(x);
+          ys.push(y);
+          if (i) twiceArea += xs[i - 1] * y - x * ys[i - 1];
+        });
+        const bounds = (values) => values.reduce(([low, high], value) => [Math.min(low, value), Math.max(high, value)], [Infinity, -Infinity]);
+        const [x, y] = [bounds(xs), bounds(ys)];
+        const turn = Math.round(center.x - (x[0] + x[1]) / 2); // the copy of the world that is in view
+        return { x: x.map((value) => value + turn), y, area: Math.abs(twiceArea) };
+      });
+    if (!parts.length) return null;
+    const main = parts.reduce((a, b) => (b.area > a.area ? b : a));
+    const holds = ({ x, y }, spot) => spot.x >= x[0] && spot.x <= x[1] && spot.y >= y[0] && spot.y <= y[1];
+    const box = { x: [...main.x], y: [...main.y] };
+    const add = (part) => ["x", "y"].forEach((axis) => (box[axis] = [Math.min(box[axis][0], part[axis][0]), Math.max(box[axis][1], part[axis][1])]));
+    const isNear = (part) => {
+      const gap = (axis) => Math.max(0, part[axis][0] - box[axis][1], box[axis][0] - part[axis][1]);
+      return Math.hypot(gap("x"), gap("y")) < NEAR_MAINLAND * Math.max(box.x[1] - box.x[0], box.y[1] - box.y[0]);
+    };
+    let others = parts.filter((part) => part !== main && part.area > main.area / 100);
+    others.filter((part) => landmarks.filter((spot) => holds(part, spot)).length > landmarks.length * MANY_LANDMARKS).forEach(add);
+    // From island to island, as in Indonesia
+    for (let found = others; found.length; ) {
+      found = others.filter(isNear);
+      found.forEach(add);
+      others = others.filter((part) => !found.includes(part));
+    }
+    return box;
+  }
+
+  // A country that would have to shrink by more than this many levels leaves out what is empty, like the far north of
+  // Canada: where its landmarks take up less than this share of its height or width, only their part is shown, and this much around it
+  const HISTORY_SHRINK = 0.7;
+  const HISTORY_EMPTY = 0.55;
+  const HISTORY_AROUND = 0.25;
+
+  // Room around the edge for the photos. In what is left the whole country, or, where that would be too small, the part
+  // of it with the places
   function historyFrameCamera(places, foot) {
     const { width, height } = PhotoLayout.tileFor(mlMap.getContainer().clientWidth);
     const padding = { top: height + 34, right: width + 34, bottom: foot + 14, left: width + 34 };
     const free = { x: mlMap.getContainer().clientWidth - padding.left - padding.right, y: mlMap.getContainer().clientHeight - padding.top - padding.bottom };
     const own = regionCamera(state.region);
     const world = state.region.slug === "all-world";
+    const spotOf = (item) => maplibregl.MercatorCoordinate.fromLngLat(nearestCopy(onMap(item), own.center[0]));
     const spots = places
       .filter(({ item }) => !world || (item.lat > -48 && item.lat < 68)) // the far north and south would make the rest small
-      .map(({ item }) => maplibregl.MercatorCoordinate.fromLngLat(nearestCopy(onMap(item), own.center[0])));
-    const fit = (cut) => {
+      .map(({ item }) => spotOf(item));
+    const fit = (cut, among = spots) => {
       const range = (axis) => {
-        const values = spots.map((spot) => spot[axis]).sort((a, b) => a - b);
+        const values = among.map((spot) => spot[axis]).sort((a, b) => a - b);
         const left = Math.ceil(values.length * cut);
         return [values[left], values.at(-1 - left)];
       };
       const [x, y] = [range("x"), range("y")];
-      return { x, y, zoom: Math.log2(Math.min(free.x / (x[1] - x[0]), free.y / (y[1] - y[0])) / 512) };
+      return { x, y, zoom: zoomFor({ x, y }) };
     };
+    const zoomFor = ({ x, y }) => Math.log2(Math.min(free.x / (x[1] - x[0]), free.y / (y[1] - y[0])) / 512);
+    const middle = ([low, high]) => (low + high) / 2;
+    const at = (x, y) => Object.values(new maplibregl.MercatorCoordinate(x, y).toLngLat());
     // Few places say little about the size of a country, and some islands far away should not make the rest tiny
-    const fits = spots.length < 4 ? [] : [0, 0.04].map(fit);
-    const best = world || state.atlas === "vegas" ? fits[0] : fits.find(({ zoom }) => zoom > own.zoom - 1.2);
-    if (!best) return { center: own.center, zoom: own.zoom - 0.6, padding };
-    const { x, y, zoom } = best;
-    const { lng, lat } = new maplibregl.MercatorCoordinate((x[0] + x[1]) / 2, (y[0] + y[1]) / 2).toLngLat();
-    return { center: [lng, lat], zoom: Math.min(zoom, own.zoom + 1.2), padding };
+    const fits = spots.length < 4 ? [] : [0, 0.04].map((cut) => fit(cut));
+    const best = world || state.atlas === "vegas" ? fits[0] : fits.find(({ zoom }) => zoom > own.zoom - 1.2) || null;
+    // All landmarks, also those without a year, but a few far away do not count
+    const listed = (state.region.landmarks || []).map(spotOf);
+    const most = listed.length < 4 ? null : fit(0.04, listed);
+    const outline = world || state.atlas === "vegas" ? null : outlineBox(own, listed);
+    if (!outline) return best ? { center: at(middle(best.x), middle(best.y)), zoom: Math.min(best.zoom, own.zoom + 1.2), padding } : { center: own.center, zoom: own.zoom - 0.6, padding };
+
+    // In the middle of the free part, as large as in the normal view or else as large as fits
+    const country = state.atlas === "world" || state.region.slug === state.meta.allSlug; // a state or province always shows whole
+    const shrinks = zoomFor(outline) < own.zoom - HISTORY_SHRINK;
+    const shown = (axis) => {
+      const [low, high] = outline[axis];
+      if (!most || !shrinks || !country) return [low, high];
+      const [from, to] = most[axis];
+      const around = (to - from) * HISTORY_AROUND;
+      return to - from < (high - low) * HISTORY_EMPTY ? [Math.max(low, from - around), Math.min(high, to + around)] : [low, high];
+    };
+    const view = { x: shown("x"), y: shown("y") };
+    return { center: at(middle(view.x), middle(view.y)), zoom: Math.min(own.zoom, zoomFor(view)), padding };
   }
 
   const canShowInHistory = ({ item }) => /\.jpe?g/i.test(storedPhotos.get(item.id) || "") && !GRIM.test(`${item.name} ${item.condition}`);
@@ -5681,6 +5797,8 @@
     // In 3D the globe turns from the ancient Near East by way of Europe to the Americas
     show.turns = world && state.is3D && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const cam = regionCamera(state.region);
+    // The panel gets its text later on, and must have its full height now
+    ["historyYear", "historyEra", "historyCount"].forEach((id) => (document.getElementById(id).textContent ||= "\u00a0"));
     const foot = historyShow.querySelector(".history-foot").offsetHeight + 34;
     // One card in the corner while the globe turns, as places come and go there, and on small screens
     show.framed = !show.turns && mlMap.getContainer().clientWidth >= 700 && mlMap.getContainer().clientHeight >= 620;
@@ -6852,9 +6970,29 @@
     sidebarToggleBtn.title = shown ? "Hide the sidebar" : "Browse places, search and filters";
   }
 
+  // Says how many filters are on, as they are out of sight while folded in
+  const panelFiltersBtn = document.getElementById("panelFiltersBtn");
+  function syncFiltersButton() {
+    const on = [state.filter !== "all", state.placeGroup !== "all", state.rankMode !== "auto" && state.rankMode !== "all", state.viewOnly].filter(Boolean).length;
+    appShell.classList.toggle("filters-open", state.filtersOpen);
+    panelFiltersBtn.textContent = `Filters${on ? ` · ${on}` : ""} ${state.filtersOpen ? "▴" : "▾"}`;
+    panelFiltersBtn.classList.toggle("is-active", on > 0);
+    panelFiltersBtn.setAttribute("aria-expanded", String(state.filtersOpen));
+  }
+
+  panelFiltersBtn.addEventListener("click", () => {
+    state.filtersOpen = !state.filtersOpen;
+    syncFiltersButton();
+    savePrefs();
+    schedulePhotoPins(0); // the photos make room for it
+  });
+  document.getElementById("panelListBtn").addEventListener("click", () => setSidebarOpen(true));
+
   function applySidebar() {
     const mobile = MOBILE_QUERY.matches;
     appShell.classList.toggle("sidebar-collapsed", !state.sidebarOpen);
+    appShell.classList.toggle("compact-panel", !mobile && !state.sidebarOpen);
+    syncFiltersButton();
     appShell.classList.toggle("sheet-open", mobile && state.sheetOpen);
     updateSidebarToggle();
     applyDockTab();
@@ -6934,7 +7072,8 @@
     state.theme = theme;
     document.documentElement.dataset.theme = theme;
     document.querySelector('meta[name="theme-color"]').content = theme === "light" ? "#e3e9ef" : "#0a1017";
-    themeBtn.textContent = theme === "light" ? "Dark mode" : "Light mode";
+    themeBtn.classList.toggle("is-active", theme === "dark");
+    themeBtn.setAttribute("aria-pressed", String(theme === "dark"));
     baseStyleBtn.textContent = theme === "light" ? "Light" : "Dark";
     // Only the plain basemap follows the theme; Topo and Satellite look the same in both
     if (changed && shownStyle() === "dark") reloadMapStyle();

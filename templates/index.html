@@ -48,7 +48,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=59" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=60" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -95,10 +95,16 @@
           <input
             id="searchInput"
             type="search"
-            placeholder="Search any landmark worldwide…"
+            placeholder="Search landmarks, countries and regions…"
             autocomplete="off"
           />
           <div id="globalSearchResults" class="global-search-results hidden" role="listbox" aria-label="Global search results"></div>
+        </div>
+
+        <!-- While the list is closed, this header is a small panel on the map. These open the rest of it -->
+        <div class="panel-buttons">
+          <button id="panelFiltersBtn" class="action-btn" type="button" aria-expanded="false" title="Choose which kinds of places the map shows">Filters ▾</button>
+          <button id="panelListBtn" class="action-btn" type="button" title="Every place here in a list, beside the map. Shortcut: L">Show list</button>
         </div>
 
         <div id="placeGroups" class="place-groups" role="radiogroup" aria-label="Kind of place">
@@ -194,7 +200,7 @@
             <button class="action-btn menu-btn" type="button" aria-expanded="false" aria-controls="settingsPanel" title="Appearance and behaviour">Settings ▾</button>
             <div id="settingsPanel" class="menu-panel" data-title="Settings">
               <button id="countryCardsBtn" class="action-btn switch" type="button" title="Open the card of a country when you choose it: flag, facts, best-known landmarks and anthem">Country cards</button>
-              <button id="themeBtn" class="action-btn" type="button" title="Switch between light and dark mode">Light mode</button>
+              <button id="themeBtn" class="action-btn switch" type="button" aria-pressed="false" title="Dark colours for the map and the panels. Off: light colours">Dark mode</button>
               <div class="text-size" role="group" aria-label="Text size of the list and place details">
                 <button id="textSmallerBtn" class="action-btn" type="button" title="Smaller text in the list and place details" aria-label="Smaller text">−</button>
                 <button id="textSizeBtn" class="action-btn" type="button" title="Back to the normal text size">Text 100%</button>
@@ -374,6 +380,6 @@
   <script src="{{ url_for('static', filename='photos.js') }}?v=3"></script>
   <script src="{{ url_for('static', filename='photo-layout.js') }}?v=10"></script>
   <script src="{{ url_for('static', filename='favorites.js') }}?v=2"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=84"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=85"></script>
 </body>
 </html>
