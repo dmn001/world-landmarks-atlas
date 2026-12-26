@@ -331,21 +331,98 @@
     });
   }
 
-  // Not at every step: browsers only allow so many changes of the address
-  function updateAddress() {
-    addressTimer ||= setTimeout(() => {
-      addressTimer = null;
-      if (!mlMap || !state.region || state.meta?.atlas !== state.atlas) return;
-      try {
-        history.replaceState(history.state, "", currentLink());
-      } catch (e) {
-        console.warn("Address not updated:", e);
-      }
-    }, 400);
+  // Each country, region or place that is opened is a step in the history of the browser, so that Back leads to the one
+  // before. Moving the map only changes the address of the step. A tour, Play history, a quiz, or looking at cards by
+  // resting the mouse on places, is one step however much it shows. Closing a card is a step that Back and Forward pass over
+  let step = null; // the one on screen: { index, place, brief }
+  let arriving = false; // on the way to a place in another region: the region alone is not a step
+  let goingBack = 0; // counts the times, as another one can start before the last has arrived
+  let backUnderWay = false;
+  let hovered = null; // the place whose card opened by resting the mouse on it
+
+  function stepNow() {
+    const brief = Boolean(tourActive || historyRun || quizRunning() || (hovered && hovered === state.selectedId));
+    const region = quizRunning() ? `quiz ${quiz.set}` : `${state.atlas}/${state.region.slug}`;
+    return { region, place: `${region} ${state.selectedId || ""}`, open: Boolean(state.selectedId), brief };
   }
 
+  function writeAddress() {
+    addressTimer = null;
+    if (!mlMap || !state.region || state.meta?.atlas !== state.atlas || backUnderWay || arriving) return;
+    const now = stepNow();
+    const isNew = step && now.place !== step.place && !(now.brief && step.brief);
+    if (step && !isNew && now.brief && !step.brief) return; // a show, with a view of its own, that has not shown a place yet
+    const closed = isNew && !now.brief && !now.open && step.open && now.region === step.region;
+    const index = step ? step.index + (isNew ? 1 : 0) : history.state?.step ?? history.length;
+    try {
+      const entry = { step: index, closed: isNew ? closed : Boolean(history.state?.closed) };
+      if (isNew) history.pushState(entry, "", currentLink());
+      else history.replaceState(entry, "", currentLink());
+      // A show or tour that starts here does not make this step a part of it
+      step = { ...now, index, brief: now.brief && (isNew || !step || step.brief) };
+    } catch (e) {
+      console.warn("Address not updated:", e);
+    }
+  }
+
+  // Not at every movement: browsers only allow so many changes of the address. A new step is written almost at once, so
+  // that Back can be pressed right after it
+  function updateAddress() {
+    const isNew = step && state.region && stepNow().place !== step.place;
+    if (addressTimer && !isNew) return;
+    clearTimeout(addressTimer);
+    addressTimer = setTimeout(writeAddress, isNew ? 60 : 400);
+  }
+
+  window.addEventListener("popstate", (e) => {
+    const index = e.state?.step;
+    if (index === undefined || !step) return; // another link opened in this tab: see hashchange
+    clearTimeout(addressTimer);
+    addressTimer = null;
+    const direction = index < step.index ? -1 : 1;
+    const attempt = ++goingBack;
+    step = { ...step, index };
+    if (!e.state.closed) return void showStep(attempt);
+    history.go(direction);
+    // The last step has nothing after it
+    setTimeout(() => attempt === goingBack && showStep(attempt), 300);
+  });
+
   // Another link opened in this tab, which on its own would not load anything
-  window.addEventListener("hashchange", () => location.reload());
+  window.addEventListener("hashchange", () => history.state?.step === undefined && location.reload());
+
+  // Shows what the address says, without loading the page again. The visitor's map style and filters stay
+  async function showStep(attempt) {
+    const view = AtlasLinks.parse(location.hash);
+    if (!view || view.quizSet || !VALID_ATLASES.includes(view.atlas)) return location.reload();
+    backUnderWay = true;
+    cancelHoverPreview();
+    hovered = null;
+    closeFavorites();
+    if (historyRun) stopHistory();
+    if (quiz) stopQuiz();
+    stopTour();
+    const slug = view.regionSlug || (view.atlas === "vegas" ? "strip" : `all-${view.atlas}`);
+    if (state.atlas !== view.atlas || state.region?.slug !== slug) await goTo(view.atlas, slug, { keepFilters: true, keepCamera: Boolean(view.camera) });
+    if (view.placeTile && attempt === goingBack) await loadExtraTile(view.placeTile);
+    if (attempt !== goingBack) return;
+    if (state.atlas === view.atlas && state.region?.slug === slug) {
+      state.selectedId = findPlace(view.selectedId) ? view.selectedId : null;
+      countryCard = !state.selectedId && smallCountryCards() ? chosenCountry() : null;
+      const { center, zoom, pitch, bearing } = view.camera || ownCamera;
+      mlMap.flyTo({
+        center: view.camera && roundMap ? PolarMap.project(center) : center,
+        zoom,
+        pitch: state.is3D ? pitch || 0 : 0,
+        bearing: state.is3D ? bearing || 0 : 0,
+        duration: 900,
+      });
+    }
+    backUnderWay = false;
+    step = { ...stepNow(), index: history.state?.step ?? step.index };
+    savePrefs();
+    renderAll();
+  }
 
   const copyLinkBtn = document.getElementById("copyLinkBtn");
   copyLinkBtn.addEventListener("click", async () => {
@@ -1670,6 +1747,7 @@
         paint: { "circle-color": ["get", "color"], ...selectionLook().points },
       });
     }
+    addFavoriteHearts();
     const lightLabels = shownStyle() === "dark" && state.theme === "light";
     if (!mlMap.getLayer("atlas-gpu-labels")) {
       mlMap.addLayer({
@@ -1826,6 +1904,7 @@
       mlMap.setPaintProperty("atlas-region-names", "text-opacity", !inShow ? 0.94 : isOverview ? 0.65 : ["case", activeExpr, 1, 0.6]);
       mlMap.setPaintProperty("atlas-region-names", "text-halo-color", pal.labelHalo);
     }
+    syncFavoriteHearts();
     if (historyRun) hideLayersForHistory();
     showDisputedAreas();
   }
@@ -2063,6 +2142,8 @@
       const lmLayers = ["atlas-gpu-points", "atlas-gpu-labels"].filter((id) => mlMap.getLayer(id));
       // Names are drawn on top, and are the easy target where landmarks fill the map
       const hitName = mlMap.getLayer("atlas-region-names") ? await featuresAt(e.point, ["atlas-region-names"]) : [];
+      const [heart] = mlMap.getLayer("atlas-favorites") ? await featuresAt(e.point, ["atlas-favorites"]) : [];
+      if (heart) return openHeart(heart.properties.key);
       if (state.usingGpuPoints && lmLayers.length && !hitName.length) {
         // Fingers are less precise than a cursor, so search a small box around the tap
         const r = lastPointerType === "touch" ? 11 : 0;
@@ -2104,6 +2185,8 @@
       }
     });
 
+    mlMap.on("mouseenter", "atlas-favorites", () => (mlMap.getCanvas().style.cursor = "pointer"));
+    mlMap.on("mouseleave", "atlas-favorites", () => (mlMap.getCanvas().style.cursor = ""));
     mlMap.on("mouseenter", "atlas-region-names", () => (mlMap.getCanvas().style.cursor = "pointer"));
     mlMap.on("mouseleave", "atlas-region-names", () => (mlMap.getCanvas().style.cursor = ""));
 
@@ -3035,6 +3118,7 @@
   let hiddenNames = null;
 
   function hidePinsUnderPhotos() {
+    syncFavoriteHearts();
     mlMarkers.forEach((marker, id) => marker.getElement().classList.toggle("has-photo", photoPins.has(id)));
     if (mlMap && state.styleReady && mlMap.getLayer("atlas-gpu-labels")) {
       // Each change makes the map lay out all its names again, so do it once for all photos, not as each one comes in
@@ -4475,6 +4559,63 @@
     });
   }
 
+  // On the map a favorite has a heart at its dot, or on its photo
+  const HEART_PATH = "M12 20.5 4.4 13a4.9 4.9 0 0 1 0-7 5 5 0 0 1 7 0l.6.6.6-.6a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 7z"; // as in the buttons
+
+  function addFavoriteHearts() {
+    if (!mlMap.hasImage("favorite-heart")) {
+      const size = 48;
+      const ctx = Object.assign(document.createElement("canvas"), { width: size, height: size }).getContext("2d");
+      ctx.scale(size / 24, size / 24);
+      const heart = new Path2D(HEART_PATH);
+      Object.assign(ctx, { strokeStyle: "#ffffff", lineWidth: 3.4, lineJoin: "round", fillStyle: "#ef4461" });
+      ctx.stroke(heart);
+      ctx.fill(heart);
+      mlMap.addImage("favorite-heart", ctx.getImageData(0, 0, size, size), { pixelRatio: 3 });
+    }
+    if (!mlMap.getSource("atlas-favorites")) mlMap.addSource("atlas-favorites", { type: "geojson", data: NO_FEATURES });
+    if (!mlMap.getLayer("atlas-favorites")) {
+      mlMap.addLayer({
+        id: "atlas-favorites",
+        type: "symbol",
+        source: "atlas-favorites",
+        layout: {
+          "icon-image": "favorite-heart",
+          "icon-size": ["interpolate", ["linear"], ["zoom"], 2, 0.8, 8, 1.05],
+          "icon-offset": [7, -7], // beside the dot, which keeps its colour
+          "icon-allow-overlap": true,
+          "icon-ignore-placement": true,
+        },
+      });
+    }
+    syncFavoriteHearts();
+  }
+
+  let sentHearts = null; // what the map has now
+
+  function syncFavoriteHearts() {
+    photoPins.forEach((pin) => pin.el.classList.toggle("is-saved", isFavorite(itemOf.get(pin.el))));
+    if (!mlMap || !state.styleReady || !mlMap.getLayer("atlas-favorites")) return;
+    const onPhotos = new Set([...photoPins.values()].map((pin) => favoriteKey(itemOf.get(pin.el))));
+    const features = favorites
+      .filter((place) => !Favorites.isCountry(place) && (!roundMap || place.lat <= PolarMap.EDGE) && !onPhotos.has(favoriteKey(place)))
+      .map((place) => ({ type: "Feature", geometry: { type: "Point", coordinates: onMap(place) }, properties: { key: favoriteKey(place) } }));
+    const sent = { text: JSON.stringify(features), source: mlMap.getSource("atlas-favorites") };
+    if (sentHearts?.text !== sent.text || sentHearts.source !== sent.source) {
+      setSourceData("atlas-favorites", { type: "FeatureCollection", features });
+      sentHearts = sent;
+    }
+    mlMap.setLayoutProperty("atlas-favorites", "visibility", historyRun || quizRunning() ? "none" : "visible");
+  }
+
+  // A favorite can lie outside the country on screen, and then has a heart but no dot
+  function openHeart(key) {
+    const item = getMapLandmarks().find((other) => favoriteKey(other) === key);
+    if (item) return pickOnMap(item.id);
+    const place = favorites.find((other) => favoriteKey(other) === key);
+    if (place) openFavorite(place);
+  }
+
   function favoriteUrl({ kind, atlas, slug, id, tile, lat, lng }) {
     const hash = AtlasLinks.build({
       atlas,
@@ -4490,6 +4631,7 @@
   function showFavorites() {
     const known = findPlace(state.selectedId);
     syncHeart(known);
+    syncFavoriteHearts();
     if (countryCard) syncHeart({ kind: "country", slug: countryCard }, document.getElementById("countryFavoriteBtn"));
     favoritesBtn.classList.toggle("is-favorite", favorites.length > 0);
     document.getElementById("favoritesCount").textContent = favorites.length || "";
@@ -4839,9 +4981,10 @@
       hoverTimer = null;
       pendingHoverId = null;
       if (id === state.selectedId) return;
-      state.selectedId = id;
+      state.selectedId = hovered = id;
       updateSelectionVisualsOnly();
       renderDetailCard();
+      updateAddress();
     }, HOVER_DELAY_MS);
   }
 
@@ -4866,6 +5009,7 @@
   function selectLandmark(id, shouldFly = false, fromTour = false) {
     if (!fromTour) pauseTour();
     cancelHoverPreview();
+    hovered = null;
     state.selectedId = id;
     savePrefs();
     const item = findPlace(id);
@@ -5531,7 +5675,20 @@
   }
 
   // Loads the region of a place, and the lesser places around it. False if that failed or the user went elsewhere meanwhile
-  async function goToPlace(targetAtlas, targetSlug, { lat, lng }, opts = {}) {
+  async function goToPlace(...target) {
+    arriving = true;
+    try {
+      return await goToRegionOf(...target);
+    } finally {
+      // The place itself is opened right after this
+      setTimeout(() => {
+        arriving = false;
+        updateAddress();
+      }, 50);
+    }
+  }
+
+  async function goToRegionOf(targetAtlas, targetSlug, { lat, lng }, opts = {}) {
     hideGlobalSearch();
     stopTour();
     searchInput.value = "";
@@ -5582,7 +5739,7 @@
   const HISTORY_PHOTO_MS = 1150; // for each photo around the map, so that a wide screen with more of them takes longer
   const HISTORY_STEPS = 48; // groups of places that light up together, each a layer: changing one number of a layer is cheap
   const HISTORY_FACES = 18; // best-known places that are shown with their photo
-  const HISTORY_HIDDEN = ["atlas-gpu-points", "atlas-gpu-labels", "vegas-strip-core"];
+  const HISTORY_HIDDEN = ["atlas-favorites", "atlas-gpu-points", "atlas-gpu-labels", "vegas-strip-core"];
   const HISTORY_NEAR_KM = 7200;
   const GRIM = /camp\b|massacre|genocide|holocaust|prison|execution|extermination/i;
   const historyShow = document.getElementById("historyShow");

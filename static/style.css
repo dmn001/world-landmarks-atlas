@@ -1288,6 +1288,8 @@ html, body {
 .country-head { display: flex; align-items: center; min-height: 52px; margin: -18px -18px 0; padding: 6px 48px 6px 18px; background: var(--photo-a); }
 .country-head .detail-title { margin: 0; }
 .favorite-photo.is-flag img { object-fit: contain; }
+/* Favorites on the map: a heart in the corner of the photo */
+.is-saved :is(.photo-pin-card, .frame-photo-card)::after { content: ""; position: absolute; top: 3px; right: 3px; width: 18px; height: 18px; background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20.5 4.4 13a4.9 4.9 0 0 1 0-7 5 5 0 0 1 7 0l.6.6.6-.6a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 7z" fill="%23ef4461" stroke="white" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke"/></svg>') center / contain no-repeat; pointer-events: none; }
 .country-flag { display: grid; place-items: center; min-height: 140px; margin: 0 -18px 14px; padding: 0 12px 12px; border-bottom: 1px solid var(--border); background: var(--photo-a); text-align: center; }
 .country-flag img { display: block; max-width: 100%; max-height: min(220px, 26vh); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25); } /* its own shape, with square corners */
 .country-belongs { margin: 2px 0 10px; font-size: 0.82rem; color: var(--text-muted); }
