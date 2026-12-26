@@ -558,6 +558,19 @@ class ServedExtrasTest(unittest.TestCase):
         self.assertEqual(places["Knesset building"]["condition"], "Building in Jerusalem")
         self.assertNotIn("crimea-disputed", [r["slug"] for g in client.get("/api/atlas/russia/meta").get_json()["grouped"] for r in g["items"]])
 
+    def test_disputed_areas_name_both_countries(self) -> None:
+        client = app.test_client()
+        areas = client.get("/static/disputed.json").get_json()["features"]
+        self.assertEqual([a["properties"]["name"] for a in areas], ["Crimea", "Golan Heights", "East Jerusalem"])
+        slugs = {r["slug"] for g in client.get("/api/atlas/world/meta").get_json()["grouped"] for r in g["items"]}
+        for area in areas:
+            about = area["properties"]
+            self.assertEqual({about["home"], *about["also"]} - slugs, set())
+            self.assertNotIn(about["home"], about["also"])
+            self.assertTrue(about["note"].endswith("."))
+            places = client.get(f"/api/atlas/world/region/{about['home']}").get_json()["landmarks"]
+            self.assertTrue([p for p in places if point_in_geom(p["lng"], p["lat"], area["geometry"])], about["name"])
+
     def test_small_countries_have_true_outlines(self) -> None:
         client = app.test_client()
         shapes = {f["properties"]["slug"]: f["geometry"] for f in client.get("/api/atlas/world/borders").get_json()["features"]}

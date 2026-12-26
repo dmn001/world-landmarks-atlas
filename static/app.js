@@ -4,6 +4,7 @@
   // Keep in sync with the phone media query in style.css
   const MOBILE_QUERY = window.matchMedia("(max-width: 900px), (max-height: 500px)");
   const CAPITALS_URL = new URL("capitals.json?v=3", document.currentScript.src);
+  const DISPUTED_URL = new URL("disputed.json?v=1", document.currentScript.src);
   const DAYS_URL = new URL("days.json?v=4", document.currentScript.src);
   const HOVER_QUERY = window.matchMedia("(hover: hover)");
   // Countries shown by state or province: their atlas and name. Keep in sync with src/index.ts
@@ -733,7 +734,7 @@
     const { region } = state;
     if (!region) return false;
     if (state.viewOnly) return true;
-    if (!region.isOverview) return item.regionSlug === region.slug;
+    if (!region.isOverview) return item.regionSlug === region.slug || disputedAreaOf(item)?.properties.also.includes(region.slug);
     return !region.groupFilter || item.groupName === region.groupFilter;
   }
 
@@ -1674,6 +1675,7 @@
       mlMap.setPaintProperty("atlas-region-names", "text-halo-color", pal.labelHalo);
     }
     if (historyRun) hideLayersForHistory();
+    showDisputedAreas();
   }
 
   /* ---------------- MAP INIT & 3D/2D CONTROLS ---------------- */
@@ -1693,6 +1695,63 @@
       if (yi > y !== yj > y && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) inside = !inside;
     }
     return inside;
+  }
+
+  /* ---------------- DISPUTED AREAS ---------------- */
+
+  // static/disputed.json has areas that two countries claim. Each place there belongs to one country, by the position of the
+  // United Nations and most countries, but the other country shows it as well, and the map marks the area
+  let disputedAreas = null;
+  const disputedFile = fetchJson(DISPUTED_URL)
+    .then((file) => (disputedAreas = file))
+    .catch((e) => console.warn("Disputed areas not loaded:", e));
+
+  const disputedAreaOf = ({ lng, lat }) => (state.atlas !== "vegas" && disputedAreas ? findFeatureAt(disputedAreas, { lng, lat }) : null);
+
+  // A country with the places of the areas that it claims
+  async function withDisputedPlaces(data) {
+    await disputedFile;
+    const areas = state.atlas === "world" && disputedAreas ? disputedAreas.features.filter((area) => area.properties.also.includes(data.slug)) : [];
+    if (!areas.length || data.withDisputed) return data;
+    areas.forEach((area) => loadStoredPhotos("world", area.properties.home));
+    const homes = await Promise.all(areas.map((area) => fetchJson(regionUrl("world", area.properties.home)).catch(() => null)));
+    const more = areas.flatMap((area, i) => (homes[i]?.landmarks || []).filter((item) => findFeatureAt({ features: [area] }, item)));
+    const landmarks = [...data.landmarks, ...more].sort((a, b) => a.built - b.built);
+    return { ...data, landmarks, withDisputed: true };
+  }
+
+  function showDisputedAreas() {
+    if (!disputedAreas) {
+      disputedFile.then(() => disputedAreas && mlMap && state.styleReady && showDisputedAreas());
+      return;
+    }
+    const wanted = state.atlas !== "vegas" && !roundMap && !quizRunning() && (state.showBorders || Boolean(historyRun));
+    if (!mlMap.getSource("disputed")) {
+      const line = isLightBasemap() ? [30, 41, 59] : [226, 232, 240];
+      const size = 12;
+      const stripes = new Uint8Array(size * size * 4);
+      for (let y = 0; y < size; y++)
+        for (let x = 0; x < size; x++) if ((x + y) % size < 2) stripes.set([...line, 150], (y * size + x) * 4);
+      if (mlMap.hasImage("disputed-stripes")) mlMap.removeImage("disputed-stripes");
+      mlMap.addImage("disputed-stripes", { width: size, height: size, data: stripes });
+      mlMap.addSource("disputed", { type: "geojson", data: disputedAreas });
+      const below = mlMap.getLayer("atlas-border-casing") ? "atlas-border-casing" : undefined;
+      mlMap.addLayer({ id: "disputed-fill", type: "fill", source: "disputed", paint: { "fill-pattern": "disputed-stripes", "fill-opacity": 0.55 } }, below);
+      mlMap.addLayer(
+        {
+          id: "disputed-line", type: "line", source: "disputed",
+          layout: { "line-cap": "round", "line-join": "round" },
+          paint: { "line-color": `rgb(${line})`, "line-width": 2.2, "line-opacity": 0.8, "line-dasharray": [0.1, 2.2] },
+        },
+        below
+      );
+      mlMap.addLayer({
+        id: "disputed-name", type: "symbol", source: "disputed", minzoom: 5,
+        layout: { "text-field": ["concat", ["get", "name"], "\n(disputed)"], "text-font": ["Noto Sans Bold"], "text-size": 12, "text-max-width": 12, "text-padding": 4 },
+        paint: { "text-color": `rgb(${line})`, "text-halo-color": isLightBasemap() ? "#ffffff" : "#060b10", "text-halo-width": 2 },
+      });
+    }
+    ["disputed-fill", "disputed-line", "disputed-name"].forEach((id) => mlMap.setLayoutProperty(id, "visibility", wanted ? "visible" : "none"));
   }
 
   function findFeatureAt(featureCollection, lngLat) {
@@ -3771,6 +3830,8 @@
     const pred = findVegasPartner(item.replaces);
     const succ = findVegasPartner(item.replacedBy);
 
+    const disputed = disputedAreaOf(item)?.properties;
+
     detailContent.innerHTML = `
       <div id="detailPhotoWrap" class="detail-photo-wrap">
         <img id="detailPhoto" class="detail-photo" alt="${escapeHtml(item.name)}" />
@@ -3790,6 +3851,7 @@
         ${item.rooms ? `<span class="detail-chip">${item.rooms.toLocaleString()} rooms</span>` : ""}
       </div>
       <p class="detail-summary">${escapeHtml(item.summary)}</p>
+      ${disputed ? `<div class="detail-disputed"><b>Disputed territory · ${escapeHtml(disputed.name)}</b>${escapeHtml(disputed.note)}</div>` : ""}
       <div class="detail-grid">
         <div class="detail-row">
           <strong>Location</strong>
@@ -4599,6 +4661,7 @@
     try {
       data = (await opts.fetched) || (await fetchJson(regionUrl(state.atlas, slug)));
       if (slug === ROUND_SLUG) await ensureAtlasBordersLoaded(state.atlas, true); // the round map is drawn from them
+      data = await withDisputedPlaces(data);
     } catch (e) {
       if (seq !== navSeq) return;
       if (state.region && state.atlas !== "vegas") regionSelect.value = state.region.slug;
