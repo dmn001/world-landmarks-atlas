@@ -266,7 +266,7 @@ html, body {
 
 .county-picker-row {
   display: grid;
-  grid-template-columns: 28px 1fr 28px;
+  grid-template-columns: 28px minmax(0, 1fr) 28px auto;
   gap: 6px;
   margin-bottom: 9px;
 }
@@ -285,6 +285,8 @@ html, body {
   place-items: center;
 }
 
+.region-order { min-width: 48px; padding: 0 7px; font-size: calc(0.75rem * var(--text-scale)); white-space: nowrap; }
+.region-order.is-active { border-color: var(--border-strong); background: var(--accent-soft); color: var(--accent); }
 .nav-county-btn:hover { border-color: var(--border-strong); color: var(--accent); }
 
 .county-select {
@@ -2105,7 +2107,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   }
   .sidebar-header { flex-shrink: 0; }
   .landmark-list { flex: none; overflow: visible; }
-  .county-picker-row { grid-template-columns: 42px minmax(0, 1fr) 42px; }
+  .county-picker-row { grid-template-columns: 42px minmax(0, 1fr) 42px auto; }
   /* 16px stops iOS zooming the page when a field gets focus */
   .county-select, .search-box input { font-size: 16px; min-height: 42px; }
   .filter-pills {

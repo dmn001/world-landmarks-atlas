@@ -26,8 +26,11 @@ CORRECTIONS: dict[str, tuple] = {
     "burundi": ("Gitega",),  # since 2019
     "cyprus": ("Nicosia", 33.3666, 35.1667),  # divided, so it can match the north
     "eq-guinea": ("Ciudad de la Paz", 10.8225, 1.5889),  # since January 2026
+    "maldives": ("Malé", 73.5089, 4.1755),
+    "mauritius": ("Port Louis", 57.5012, -20.1609),
     "nauru": ("Yaren", 166.9209, -0.5477),  # the seat of government; there is no official capital
     "palau": ("Ngerulmud", 134.6242, 7.5006),
+    "seychelles": ("Victoria", 55.454, -4.6191),
     "south-africa": ("Pretoria",),  # one of three
     "sri-lanka": ("Sri Jayawardenepura Kotte",),
     "tanzania": ("Dodoma",),
@@ -60,11 +63,11 @@ LEVELS = [
     Bishkek; Dushanbe; Ashgabat; Thimphu; Vientiane; Naypyidaw; Sri Jayawardenepura Kotte; San José; Guatemala City;
     San Salvador; Managua; Tegucigalpa; Santo Domingo; Port-au-Prince; Nassau; Bridgetown; Port of Spain; Asunción; Sucre;
     Georgetown; Abuja; Kampala; Kigali; Lusaka; Luanda; Maputo; Windhoek; Gaborone; Antananarivo; Bamako; Monrovia;
-    Freetown; Dodoma; Suva; Port Moresby""",
+    Freetown; Dodoma; Suva; Port Moresby; Malé; Port Louis""",
     """Belmopan; Paramaribo; St. George's; St. John's; Basseterre; Castries; Roseau; Kingstown; Bandar Seri Begawan; Dili;
     Lilongwe; Gitega; Juba; Asmara; Djibouti; Yaoundé; Libreville; Brazzaville; Bangui; N'Djamena; Niamey; Ouagadougou;
     Yamoussoukro; Lomé; Porto-Novo; Conakry; Bissau; Banjul; Nouakchott; Praia; São Tomé; Ciudad de la Paz; Maseru; Mbabane;
-    Moroni; Honiara; Port Vila; Apia; Nuku'alofa; South Tarawa; Funafuti; Majuro; Palikir; Ngerulmud; Yaren""",
+    Moroni; Honiara; Port Vila; Apia; Nuku'alofa; South Tarawa; Funafuti; Majuro; Palikir; Ngerulmud; Yaren; Victoria""",
 ]
 COASTAL_DEGREES = 0.5  # small islands are drawn coarsely, so their capital can lie just off the shore
 

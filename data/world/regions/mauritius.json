@@ -1,0 +1,565 @@
+{
+  "slug": "mauritius",
+  "name": "Mauritius",
+  "nation": "Africa",
+  "tagline": "Africa · 25 Notable Landmarks",
+  "description": "Explore 25 landmarks in Mauritius (Africa) in 3D.",
+  "bbox": [
+    56.5242,
+    -20.5173,
+    63.4939,
+    -10.3239
+  ],
+  "camera": {
+    "center": [
+      57.5496,
+      -20.2483
+    ],
+    "zoom": 9.2,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "mauritius-aapravasi-ghat",
+      "name": "Aapravasi Ghat",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": -20.158611,
+      "lng": 57.503056,
+      "location": "Mauritius, Africa",
+      "condition": "UNESCO World Heritage Site · Building complex in Port Louis, on the Indian Ocean island of Mauritius",
+      "summary": "Aapravasi Ghat — UNESCO World Heritage Site · Building complex in Port Louis, on the Indian Ocean island of Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aapravasi_Ghat",
+      "notability": 90
+    },
+    {
+      "id": "mauritius-black-river-gorges-national-park",
+      "name": "Black River Gorges National Park",
+      "built": 1994,
+      "yearDisplay": "1994",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -20.416667,
+      "lng": 57.416667,
+      "location": "Mauritius, Africa",
+      "condition": "Delet",
+      "summary": "Black River Gorges National Park — Delet in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Black_River_Gorges_National_Park",
+      "notability": 47
+    },
+    {
+      "id": "mauritius-piton-de-la-petite-rivi-re-noire",
+      "name": "Piton de la Petite Rivière Noire",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -20.408795,
+      "lng": 57.407692,
+      "location": "Mauritius, Africa",
+      "condition": "Mountain in Mauritius",
+      "summary": "Piton de la Petite Rivière Noire — Mountain in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Piton_de_la_Petite_Rivière_Noire",
+      "notability": 47
+    },
+    {
+      "id": "mauritius-ganga-talao",
+      "name": "Ganga Talao",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -20.418056,
+      "lng": 57.491944,
+      "location": "Mauritius, Africa",
+      "condition": "Hindu holy lake in Mauritius",
+      "summary": "Ganga Talao — Hindu holy lake in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ganga_Talao",
+      "notability": 45
+    },
+    {
+      "id": "mauritius-trou-aux-cerfs",
+      "name": "Trou aux Cerfs",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -20.318119,
+      "lng": 57.511532,
+      "location": "Mauritius, Africa",
+      "condition": "Mountain",
+      "summary": "Trou aux Cerfs — Mountain in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trou_aux_Cerfs",
+      "notability": 43
+    },
+    {
+      "id": "mauritius-sir-seewoosagur-ramgoolam-botanical-garden",
+      "name": "Sir Seewoosagur Ramgoolam Botanical Garden",
+      "built": 1770,
+      "yearDisplay": "1770",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": -20.108153,
+      "lng": 57.577253,
+      "location": "Mauritius, Africa",
+      "condition": "Garden in Pamplemousses, near Port Louis, Mauritius",
+      "summary": "Sir Seewoosagur Ramgoolam Botanical Garden — Garden in Pamplemousses, near Port Louis, Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sir_Seewoosagur_Ramgoolam_Botanical_Garden",
+      "notability": 39
+    },
+    {
+      "id": "mauritius-pieter-both",
+      "name": "Pieter Both",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -20.192271,
+      "lng": 57.555172,
+      "location": "Mauritius, Africa",
+      "condition": "Mountain",
+      "summary": "Pieter Both — Mountain in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pieter_Both_(mountain)",
+      "notability": 38
+    },
+    {
+      "id": "mauritius-le-pouce",
+      "name": "Le Pouce",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -20.197222,
+      "lng": 57.5285,
+      "location": "Mauritius, Africa",
+      "condition": "Mountain in Mauritius",
+      "summary": "Le Pouce — Mountain in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Le_Pouce",
+      "notability": 34
+    },
+    {
+      "id": "mauritius-mangal-mahadev",
+      "name": "Mangal Mahadev",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -20.4164,
+      "lng": 57.4924,
+      "location": "Mauritius, Africa",
+      "condition": "Shiva statue in Mauritius",
+      "summary": "Mangal Mahadev — Shiva statue in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mangal_Mahadev",
+      "notability": 32
+    },
+    {
+      "id": "mauritius-mare-aux-vacoas",
+      "name": "Mare aux Vacoas",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -20.366667,
+      "lng": 57.5,
+      "location": "Mauritius, Africa",
+      "condition": "Lake",
+      "summary": "Mare aux Vacoas — Lake in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mare_aux_Vacoas",
+      "notability": 31
+    },
+    {
+      "id": "mauritius-bank-of-mauritius-tower",
+      "name": "Bank of Mauritius Tower",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": -20.161841,
+      "lng": 57.503752,
+      "location": "Mauritius, Africa",
+      "condition": "Building in Mauritius",
+      "summary": "Bank of Mauritius Tower — Building in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bank_of_Mauritius_Tower",
+      "notability": 29
+    },
+    {
+      "id": "mauritius-stade-anjalay",
+      "name": "Stade Anjalay",
+      "aliases": "Anjalay Stadium",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -20.078889,
+      "lng": 57.6,
+      "location": "Mauritius, Africa",
+      "condition": "Stadium in Mauritius",
+      "summary": "Stade Anjalay — Stadium in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anjalay_Stadium",
+      "notability": 28
+    },
+    {
+      "id": "mauritius-stade-george-v",
+      "name": "Stade George V",
+      "aliases": "George V Stadium",
+      "built": 1955,
+      "yearDisplay": "1955",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -20.321267,
+      "lng": 57.52965,
+      "location": "Mauritius, Africa",
+      "condition": "Building in Mauritius",
+      "summary": "Stade George V — Building in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/George_V_Stadium",
+      "notability": 28
+    },
+    {
+      "id": "mauritius-tamarind-falls",
+      "name": "Tamarind Falls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -20.344444,
+      "lng": 57.466389,
+      "location": "Mauritius, Africa",
+      "condition": "Series of waterfalls in Mauritius",
+      "summary": "Tamarind Falls — Series of waterfalls in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tamarind_Falls",
+      "notability": 28
+    },
+    {
+      "id": "mauritius-maheswarnath-mandir",
+      "name": "Maheswarnath Mandir",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": -20.0424,
+      "lng": 57.5524,
+      "location": "Mauritius, Africa",
+      "condition": "Hindu temple located in the town of Triolet, Mauritius",
+      "summary": "Maheswarnath Mandir — Hindu temple located in the town of Triolet, Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maheswarnath_Mandir",
+      "notability": 26
+    },
+    {
+      "id": "mauritius-port-louis-jummah-mosque",
+      "name": "Port Louis Jummah Mosque",
+      "aliases": "Jummah Mosque (Mauritius)",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": -20.159684,
+      "lng": 57.505028,
+      "location": "Mauritius, Africa",
+      "condition": "Mosque in Port Louis, Mauritius",
+      "summary": "Port Louis Jummah Mosque — Mosque in Port Louis, Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jummah_Mosque_(Mauritius)",
+      "notability": 25
+    },
+    {
+      "id": "mauritius-national-library-of-mauritius",
+      "name": "National Library of Mauritius",
+      "built": 1996,
+      "yearDisplay": "1996",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": -20.164527,
+      "lng": 57.500344,
+      "location": "Mauritius, Africa",
+      "condition": "National library",
+      "summary": "National Library of Mauritius — National library in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Library_of_Mauritius",
+      "notability": 25
+    },
+    {
+      "id": "mauritius-rempart-mountain",
+      "name": "Rempart Mountain",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -20.35,
+      "lng": 57.375,
+      "location": "Mauritius, Africa",
+      "condition": "Mountain in Mauritius",
+      "summary": "Rempart Mountain — Mountain in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rempart_Mountain",
+      "notability": 25
+    },
+    {
+      "id": "mauritius-state-house",
+      "name": "State House",
+      "aliases": "State House, Mauritius",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "industrial",
+      "lat": -20.229,
+      "lng": 57.487,
+      "location": "Mauritius, Africa",
+      "condition": "The official residence of the President of the Republic of Mauritius",
+      "summary": "State House — The official residence of the President of the Republic of Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/State_House,_Mauritius",
+      "notability": 25
+    },
+    {
+      "id": "mauritius-st-gabriel-cathedral-rodrigues",
+      "name": "St. Gabriel Cathedral, Rodrigues",
+      "built": 1936,
+      "yearDisplay": "1936",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": -19.7179,
+      "lng": 63.4385,
+      "location": "Mauritius, Africa",
+      "condition": "Cathedral in Rodruigues, Mauritius",
+      "summary": "St. Gabriel Cathedral, Rodrigues — Cathedral in Rodruigues, Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Gabriel_Cathedral,_Rodrigues",
+      "notability": 23
+    },
+    {
+      "id": "mauritius-rochester-falls",
+      "name": "Rochester Falls",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -20.50262,
+      "lng": 57.51695,
+      "location": "Mauritius, Africa",
+      "condition": "Waterfall in Mauritius",
+      "summary": "Rochester Falls — Waterfall in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rochester_Falls",
+      "notability": 23
+    },
+    {
+      "id": "mauritius-mont-limon",
+      "name": "Mont Limon",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -19.7,
+      "lng": 63.433333,
+      "location": "Mauritius, Africa",
+      "condition": "Mountain in Mauritius",
+      "summary": "Mont Limon — Mountain in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mont_Limon",
+      "notability": 23
+    },
+    {
+      "id": "mauritius-lion-mountain",
+      "name": "Lion Mountain",
+      "aliases": "Lion Mountain, Mauritius",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -20.3606,
+      "lng": 57.725,
+      "location": "Mauritius, Africa",
+      "condition": "Mountain in Mauritius",
+      "summary": "Lion Mountain — Mountain in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lion_Mountain,_Mauritius",
+      "notability": 22
+    },
+    {
+      "id": "mauritius-vall-e-de-ferney",
+      "name": "Vallée de Ferney",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -20.362259,
+      "lng": 57.705948,
+      "location": "Mauritius, Africa",
+      "condition": "Nature reserve in Mauritius",
+      "summary": "Vallée de Ferney — Nature reserve in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vallée_de_Ferney",
+      "notability": 16
+    },
+    {
+      "id": "mauritius-mont-malartic",
+      "name": "Mont Malartic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -19.716667,
+      "lng": 63.433333,
+      "location": "Mauritius, Africa",
+      "condition": "Mountain in Mauritius",
+      "summary": "Mont Malartic — Mountain in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mont_Malartic",
+      "notability": 16
+    }
+  ]
+}

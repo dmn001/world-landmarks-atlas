@@ -1,5 +1,8 @@
 """Tunable taxonomy, heritage boosts, and scoring rules for rapid offline iteration."""
 
+import json
+from pathlib import Path
+
 # Primary Wikidata P31 (instance of) -> Atlas category mapping.
 # Ordered by priority when an entity has multiple P31 values.
 P31_CATEGORY_MAP = {
@@ -567,10 +570,9 @@ HERITAGE_BOOSTS = {
 
 DEFAULT_HERITAGE_BOOST = 4.0  # Any other P1435 heritage designation
 
-# Places that Wikidata puts in the wrong spot, with their location on English Wikipedia (lat, lng).
-COORDINATE_FIXES = {
-    "Q219555": (40.753056, -73.981944),  # New York Public Library: had the general point of New York City
-}
+# Places that Wikidata puts in the wrong spot, with their right location (lat, lng). See scripts/apply_location_fixes.py
+LOCATION_FIXES_FILE = Path(__file__).resolve().parent.parent / "data" / "location-fixes.json"
+COORDINATE_FIXES = {qid: tuple(fix["at"]) for qid, fix in json.loads(LOCATION_FIXES_FILE.read_text(encoding="utf-8")).items()}
 
 # Default spatial deduplication radius in meters (~150m collapses castle + castle museum).
 DEFAULT_DEDUP_METERS = 150.0

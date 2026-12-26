@@ -48,7 +48,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=46" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=47" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -87,6 +87,7 @@
           <button id="prevRegionBtn" class="nav-county-btn" title="Previous region">‹</button>
           <select id="regionSelect" class="county-select" aria-label="Choose country, state, or county"></select>
           <button id="nextRegionBtn" class="nav-county-btn" title="Next region">›</button>
+          <button id="regionOrderBtn" class="nav-county-btn region-order"></button>
         </div>
 
         <div class="search-box">
@@ -364,6 +365,6 @@
   <script src="{{ url_for('static', filename='photos.js') }}?v=3"></script>
   <script src="{{ url_for('static', filename='photo-layout.js') }}?v=8"></script>
   <script src="{{ url_for('static', filename='favorites.js') }}?v=2"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=65"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=66"></script>
 </body>
 </html>

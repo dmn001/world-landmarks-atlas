@@ -6,7 +6,7 @@ import unittest
 from datetime import date, timedelta
 from pathlib import Path
 
-from app import ATLAS_CONFIG, SPLIT_ATLASES, app, get_regions_dir, load_all_landmarks
+from app import ATLAS_CONFIG, SPLIT_ATLASES, app, get_regions_dir, load_all_landmarks, load_extra_tiles
 from pipeline.config import CATEGORY_PRIORITY, P31_CATEGORY_MAP
 from pipeline.curate import (
     curate_from_db,
@@ -28,6 +28,29 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from build_photos import expand, photos_by_title, shorten, title_of, with_choices  # noqa: E402
 from country_regions import COUNTRIES  # noqa: E402
+
+
+# The 193 members of the United Nations, by their names in the web address
+UN_MEMBERS = """
+    afghanistan albania algeria andorra angola antigua-and-barb argentina armenia australia austria azerbaijan
+    bahamas bahrain bangladesh barbados belarus belgium belize benin bhutan bolivia bosnia-and-herz botswana
+    brazil brunei bulgaria burkina-faso burundi c-te-d-ivoire cabo-verde cambodia cameroon canada
+    central-african-rep chad chile china colombia comoros congo costa-rica croatia cuba cyprus czechia
+    dem-rep-congo denmark djibouti dominica dominican-rep ecuador egypt el-salvador eq-guinea eritrea estonia
+    eswatini ethiopia fiji finland france gabon gambia georgia germany ghana greece grenada guatemala guinea
+    guinea-bissau guyana haiti honduras hungary iceland india indonesia iran iraq ireland israel italy jamaica
+    japan jordan kazakhstan kenya kiribati kuwait kyrgyzstan laos latvia lebanon lesotho liberia libya
+    liechtenstein lithuania luxembourg madagascar malawi malaysia maldives mali malta marshall-is mauritania
+    mauritius mexico micronesia moldova monaco mongolia montenegro morocco mozambique myanmar namibia nauru
+    nepal netherlands new-zealand nicaragua niger nigeria north-korea north-macedonia norway oman pakistan palau
+    panama papua-new-guinea paraguay peru philippines poland portugal qatar romania russia rwanda
+    s-o-tom-and-principe s-sudan saint-lucia samoa san-marino saudi-arabia senegal serbia seychelles
+    sierra-leone singapore slovakia slovenia solomon-is somalia south-africa south-korea spain sri-lanka
+    st-kitts-and-nevis st-vin-and-gren sudan suriname sweden switzerland syria tajikistan tanzania thailand
+    timor-leste togo tonga trinidad-and-tobago tunisia turkey turkmenistan tuvalu uganda ukraine
+    united-arab-emirates united-kingdom united-states-of-america uruguay uzbekistan vanuatu venezuela vietnam
+    yemen zambia zimbabwe
+""".split()
 
 
 def make_wd_item(
@@ -418,7 +441,7 @@ class ServedExtrasTest(unittest.TestCase):
 
     def test_country_and_state_borders_are_detailed(self) -> None:
         shapes = {}
-        for atlas, count in (("world", 234), ("us", 51)):
+        for atlas, count in (("world", 237), ("us", 51)):
             borders = app.test_client().get(f"/api/atlas/{atlas}/borders").get_json()["features"]
             self.assertEqual(len(borders), count)
             for name, point in (("Michigan", (-87, 43.5)), ("Superior", (-88, 47.8)), ("Victoria", (33, -1))):
@@ -435,7 +458,7 @@ class ServedExtrasTest(unittest.TestCase):
     def test_antarctica(self) -> None:
         client = app.test_client()
         meta = client.get("/api/atlas/world/meta").get_json()
-        self.assertEqual(meta["regionCount"], 232, "Antarctica is not a country")
+        self.assertEqual(meta["regionCount"], 235, "Antarctica is not a country")
         self.assertEqual([g["count"] for g in meta["grouped"] if g["group"] == "Antarctica"], [1])
         self.assertNotIn("group-antarctica", [o["slug"] for o in meta["overviews"]], "the same as the region")
         places = {p["name"]: p for p in client.get("/api/atlas/world/region/antarctica").get_json()["landmarks"]}
@@ -445,6 +468,39 @@ class ServedExtrasTest(unittest.TestCase):
         elsewhere = [p["name"] for p in load_all_landmarks("world") if p["lat"] < -60 and p["regionSlug"] != "antarctica"]
         self.assertEqual(elsewhere, [], "filed under a country")
         self.assertEqual([key for key in meta["extraTiles"] if int(key.split("_")[1]) * 5 - 90 < -60], [])
+
+    def test_every_country_of_the_united_nations_is_there(self) -> None:
+        self.assertEqual(len(set(UN_MEMBERS)), 193)
+        client = app.test_client()
+        regions = {r["slug"]: r for g in client.get("/api/atlas/world/meta").get_json()["grouped"] for r in g["items"]}
+        shapes = {f["properties"]["slug"] for f in client.get("/api/atlas/world/borders").get_json()["features"]}
+        self.assertEqual([slug for slug in UN_MEMBERS if not regions.get(slug, {}).get("count") or slug not in shapes], [])
+
+    def test_corrected_locations_are_in_every_atlas(self) -> None:
+        fixes = json.loads(Path("data/location-fixes.json").read_text(encoding="utf-8"))
+        right = {fix["article"]: fix["at"] for fix in fixes.values()}
+        seen, wrong = set(), []
+        for atlas in ATLAS_CONFIG.keys() - {"vegas"}:
+            for place in [*load_all_landmarks(atlas), *(p for tile in load_extra_tiles(atlas)[1].values() for p in tile)]:
+                url = place["wikipediaUrl"] if isinstance(place, dict) else place[load_extra_tiles(atlas)[0].index("wikipediaUrl")]
+                at = [place["lat"], place["lng"]] if isinstance(place, dict) else [place[load_extra_tiles(atlas)[0].index(k)] for k in ("lat", "lng")]
+                title = title_of(url) if url else None
+                if title in right:
+                    seen.add(title)
+                    wrong += [(atlas, title)] * (at != right[title])
+        self.assertEqual(wrong, [], "run scripts/apply_location_fixes.py")
+        self.assertEqual(right.keys() - seen, set())
+        self.assertEqual([fix["article"] for fix in fixes.values() if fix["at"] == fix["was"]], [])
+
+    def test_every_region_has_a_size(self) -> None:
+        client = app.test_client()
+        for atlas in ATLAS_CONFIG.keys() - {"vegas"}:
+            regions = [r for g in client.get(f"/api/atlas/{atlas}/meta").get_json()["grouped"] for r in g["items"]]
+            self.assertEqual([r["name"] for r in regions if not r.get("area")], [], "run scripts/build_sizes.py")
+        area = {r["slug"]: r["area"] for g in client.get("/api/atlas/world/meta").get_json()["grouped"] for r in g["items"]}
+        self.assertEqual(sorted(area, key=area.get)[:3], ["vatican", "monaco", "nauru"])
+        self.assertEqual(max(area, key=area.get), "russia")
+        self.assertTrue(330_000 < area["germany"] < 370_000)
 
     def test_china_is_split_into_provinces(self) -> None:
         client = app.test_client()

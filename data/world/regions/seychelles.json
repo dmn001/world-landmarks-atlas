@@ -1,0 +1,307 @@
+{
+  "slug": "seychelles",
+  "name": "Seychelles",
+  "nation": "Africa",
+  "tagline": "Africa · 12 Notable Landmarks",
+  "description": "Explore 12 landmarks in Seychelles (Africa) in 3D.",
+  "bbox": [
+    46.2074,
+    -9.7555,
+    56.2874,
+    -3.7911
+  ],
+  "camera": {
+    "center": [
+      55.4518,
+      -4.6822
+    ],
+    "zoom": 10.6,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "seychelles-vall-e-de-mai",
+      "name": "Vallée de Mai",
+      "built": 1966,
+      "yearDisplay": "1966",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -4.329167,
+      "lng": 55.7375,
+      "location": "Seychelles, Africa",
+      "condition": "UNESCO World Heritage Site · Protected area",
+      "summary": "Vallée de Mai — UNESCO World Heritage Site · Protected area in the Seychelles.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vallée_de_Mai",
+      "notability": 90
+    },
+    {
+      "id": "seychelles-morne-seychellois",
+      "name": "Morne Seychellois",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -4.643833,
+      "lng": 55.4389,
+      "location": "Seychelles, Africa",
+      "condition": "Mountain",
+      "summary": "Morne Seychellois — Mountain in the Seychelles.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Morne_Seychellois",
+      "notability": 42
+    },
+    {
+      "id": "seychelles-sainte-anne-marine-national-park",
+      "name": "Sainte Anne Marine National Park",
+      "built": 1973,
+      "yearDisplay": "1973",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -4.621111,
+      "lng": 55.500278,
+      "location": "Seychelles, Africa",
+      "condition": "National Park that lies about 5 km from Victoria, the capital city of the Seychelles",
+      "summary": "Sainte Anne Marine National Park — National Park that lies about 5 km from Victoria, the capital city of the Seychelles.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sainte_Anne_Marine_National_Park",
+      "notability": 38
+    },
+    {
+      "id": "seychelles-stade-linit",
+      "name": "Stade Linité",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -4.635511,
+      "lng": 55.470461,
+      "location": "Seychelles, Africa",
+      "condition": "Stadium in Victoria, Seychelles",
+      "summary": "Stade Linité — Stadium in Victoria, Seychelles.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Linité",
+      "notability": 35
+    },
+    {
+      "id": "seychelles-immaculate-conception-cathedral-seychelles",
+      "name": "Immaculate Conception Cathedral, Seychelles",
+      "built": 1874,
+      "yearDisplay": "1874",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": -4.61977,
+      "lng": 55.4516,
+      "location": "Seychelles, Africa",
+      "condition": "Building in Seychelles",
+      "summary": "Immaculate Conception Cathedral, Seychelles — Building in Seychelles.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Immaculate_Conception_Cathedral,_Seychelles",
+      "notability": 30
+    },
+    {
+      "id": "seychelles-victoria-botanical-gardens",
+      "name": "Victoria Botanical Gardens",
+      "aliases": "National Botanical Garden of Seychelles",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": -4.631,
+      "lng": 55.4512,
+      "location": "Seychelles, Africa",
+      "condition": "Botanical garden",
+      "summary": "Victoria Botanical Gardens — Botanical garden in the Seychelles.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Botanical_Garden_of_Seychelles",
+      "notability": 26
+    },
+    {
+      "id": "seychelles-people-s-stadium-seychelles",
+      "name": "People's Stadium, Seychelles",
+      "built": 1970,
+      "yearDisplay": "1970",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -4.62444,
+      "lng": 55.4541,
+      "location": "Seychelles, Africa",
+      "condition": "Building in Seychelles",
+      "summary": "People's Stadium, Seychelles — Building in Seychelles.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/People's_Stadium,_Seychelles",
+      "notability": 25
+    },
+    {
+      "id": "seychelles-anse-intendance",
+      "name": "Anse Intendance",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -4.784167,
+      "lng": 55.500278,
+      "location": "Seychelles, Africa",
+      "condition": "Beach in Mahé island, Seychelles",
+      "summary": "Anse Intendance — Beach in Mahé island, Seychelles.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anse_Intendance",
+      "notability": 24
+    },
+    {
+      "id": "seychelles-sheikh-mohamed-bin-khalifa-mosque",
+      "name": "Sheikh Mohamed bin Khalifa Mosque",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": -4.625639,
+      "lng": 55.452389,
+      "location": "Seychelles, Africa",
+      "condition": "Mosque in Bel Air, Victoria, Seychelles",
+      "summary": "Sheikh Mohamed bin Khalifa Mosque — Mosque in Bel Air, Victoria, Seychelles.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sheikh_Mohamed_bin_Khalifa_Mosque",
+      "notability": 24
+    },
+    {
+      "id": "seychelles-st-francis-of-assisi-church",
+      "name": "St. Francis of Assisi Church",
+      "aliases": "St. Francis of Assisi Church, Baie Lazare",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": -4.75309,
+      "lng": 55.48155,
+      "location": "Seychelles, Africa",
+      "condition": "Building in Baie Lazare, Seychelles",
+      "summary": "St. Francis of Assisi Church — Building in Baie Lazare, Seychelles.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Francis_of_Assisi_Church,_Baie_Lazare",
+      "notability": 22
+    },
+    {
+      "id": "seychelles-praslin-national-park",
+      "name": "Praslin National Park",
+      "aliases": "Praslin National Park and surrounding areas Important Bird Area",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -4.33333,
+      "lng": 55.7333,
+      "location": "Seychelles, Africa",
+      "condition": "National park",
+      "summary": "Praslin National Park — National park in the Seychelles.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Praslin_National_Park_and_surrounding_areas_Important_Bird_Area",
+      "notability": 16
+    },
+    {
+      "id": "seychelles-stade-d-amiti",
+      "name": "Stade d’Amitié",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": -4.32167,
+      "lng": 55.6893,
+      "location": "Seychelles, Africa",
+      "condition": "Stadium in Praslin, Seychelles",
+      "summary": "Stade d’Amitié — Stadium in Praslin, Seychelles.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_d'Amitié",
+      "notability": 16
+    }
+  ]
+}

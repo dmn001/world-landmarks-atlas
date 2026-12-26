@@ -87,10 +87,13 @@ Each place also gets `themes`, the Historic / Attractions / Nature buttons it be
 
 `naming.py` decides the names and descriptions. Places keep their Wikidata label, except the few in `RENAMES`. When Wikipedia uses another name, it goes in `aliases`, which the app searches but does not show on the map. Descriptions mention the country, state or county once.
 
-After exporting the world atlas, run three more scripts:
+After exporting the world atlas, run these scripts:
 
 - `python scripts/build_antarctica.py --db ./landmarks.sqlite`. Antarctica is not a country, so the export leaves its places out.
+- `python scripts/build_ocean_countries.py --db ./landmarks.sqlite`. Only needed if the Maldives, Mauritius or Seychelles are missing. Run `python scripts/build_borders.py --only-light` after it.
 - `python scripts/build_country_atlas.py all`. The countries in the Regions menu, except the US and UK, are made from the world atlas.
+- `python scripts/apply_location_fixes.py`. Moves places that Wikidata has in the wrong spot, listed in `data/location-fixes.json`. The export already uses that list, so this is only needed after adding to it.
+- `python scripts/build_sizes.py`. Adds the size of each country and region to the index files, which the scripts above write without it.
 - `python scripts/build_photos.py`. New places have no stored photo address yet; until then the app asks Wikipedia for each one.
 
 If a famous place is missing, look up its `p31_qids` in the `entities` table: its type is probably not in `P31_CATEGORY_MAP`. Railway stations, rivers, islands and neighbourhoods are left out on purpose. Types that also cover institutions (a university is a "building complex") belong in `BROAD_TYPE_MATCHES` as well.

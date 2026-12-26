@@ -33,6 +33,7 @@ An interactive, zero-API-key **3D map and chronological timeline** exploring his
 - **Read Aloud** — The speaker button beside the name of an open place reads its name and description, with the speech that is built into the browser.
 - **Google Maps** — A link on the card of a place opens it there, with opening hours, reviews, what is nearby and the way to it.
 - **Today's Landmark** — Each day of the year has its own landmark, with what happened there on that date, such as the opening of a bridge or the first climb of a mountain. A card with the date shows it, and the calendar button in the top bar always leads back to it.
+- **Smallest First** — The button beside the list of countries, states or counties sorts it by size. The arrows then lead from the smallest to the largest, starting with Vatican City.
 - **Surprise Me** — The dice button flies to a random place that is worth seeing but not world-famous.
 - **Favorites** — The heart beside the name of an open place saves it, and the heart in the top bar lists what you saved. Export the list as text, as JSON, or as a page with photos to print or save as PDF. It stays in your browser, without an account; the JSON file can be loaded again, also on another computer, and is GeoJSON, which map programs can open. The format is described in `static/favorites.js`.
 - **Phone-Friendly, Light & Dark** — Full-screen touch map with a slide-up places panel on phones, a collapsible sidebar on desktop, and a light/dark mode that follows the system setting until changed.
@@ -80,6 +81,7 @@ python -m unittest discover -s tests -v
 - **US state borders:** [Natural Earth](https://www.naturalearthdata.com/) (`ne_10m_admin_1_states_provinces_lakes`, Public Domain), written by the same script
 - **Regions of 15 countries, such as China and Canada:** landmarks from the world atlas, with borders from the same Natural Earth file, written by `scripts/build_country_atlas.py`
 - **Antarctica:** a chosen list of places from the same Wikidata store, written by `scripts/build_antarctica.py`
+- **Sizes of countries and regions:** measured from those outlines by `scripts/build_sizes.py`; for the smallest countries, from Wikidata
 - **Capital cities in the quiz:** [Natural Earth](https://www.naturalearthdata.com/) (`ne_10m_populated_places_simple`, Public Domain) with a few corrections, written by `scripts/build_capitals.py`
 - **Today's landmarks:** chosen by hand for `static/days.json`, from dates in Wikidata that the Wikipedia article of the place confirms
 - **Photos:** loaded from Wikimedia's image servers. Their addresses are in `data/photos.json`, collected from Wikipedia by `scripts/build_photos.py`; run it with `--refresh` now and then to pick up changed photos. If an address no longer works, the app asks Wikipedia for the present one. Photographer and license credits appear on each open place card, linked to the Wikimedia file page. Pictures chosen by hand, mostly instead of logos that are not free to use, are in `data/photo-choices.json` together with the ones they replaced; `--without-choices` puts those back

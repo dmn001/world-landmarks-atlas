@@ -1,0 +1,277 @@
+{
+  "slug": "maldives",
+  "name": "Maldives",
+  "nation": "Asia",
+  "tagline": "Asia · 11 Notable Landmarks",
+  "description": "Explore 11 landmarks in Maldives (Asia) in 3D.",
+  "bbox": [
+    72.6848,
+    -0.6886,
+    73.7532,
+    7.1072
+  ],
+  "camera": {
+    "center": [
+      73.4921,
+      4.2026
+    ],
+    "zoom": 10.6,
+    "pitch": 44,
+    "bearing": 0
+  },
+  "eras": [
+    {
+      "id": "ancient",
+      "name": "Ancient & Classical",
+      "start": -3500,
+      "end": 500,
+      "label": "3500 BC–500 AD",
+      "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early world civilizations."
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval & Dynastic",
+      "start": 501,
+      "end": 1500,
+      "label": "501–1500",
+      "summary": "Gothic cathedrals, castles, grand mosques, temple complexes, and fortress cities."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance & Imperial",
+      "start": 1501,
+      "end": 1800,
+      "label": "1501–1800",
+      "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture."
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial & Belle Époque",
+      "start": 1801,
+      "end": 1945,
+      "label": "1801–1945",
+      "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers."
+    },
+    {
+      "id": "modern",
+      "name": "Modern & Natural Wonders",
+      "start": 1946,
+      "end": 2026,
+      "label": "1946–Present",
+      "summary": "Contemporary architectural icons, cultural landmarks, and timeless natural wonders."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "maldives-mal-friday-mosque",
+      "name": "Malé Friday Mosque",
+      "built": 1658,
+      "yearDisplay": "1658",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 4.178056,
+      "lng": 73.5125,
+      "location": "Maldives, Asia",
+      "condition": "Ancient decorated mosque",
+      "summary": "Malé Friday Mosque — Ancient decorated mosque in the Maldives.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Malé_Friday_Mosque",
+      "notability": 47
+    },
+    {
+      "id": "maldives-galolhu-national-stadium",
+      "name": "Galolhu National Stadium",
+      "aliases": "National Football Stadium (Maldives)",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 4.174083,
+      "lng": 73.513083,
+      "location": "Maldives, Asia",
+      "condition": "Stadium",
+      "summary": "Galolhu National Stadium — Stadium in the Maldives.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Football_Stadium_(Maldives)",
+      "notability": 45
+    },
+    {
+      "id": "maldives-national-museum-of-maldives",
+      "name": "National Museum of Maldives",
+      "aliases": "National Museum (Maldives)",
+      "built": 1952,
+      "yearDisplay": "1952",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 4.177177,
+      "lng": 73.510137,
+      "location": "Maldives, Asia",
+      "condition": "Museum in Maldives’ capital city: Malé",
+      "summary": "National Museum of Maldives — Museum in Maldives’ capital city: Malé.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Museum_(Maldives)",
+      "notability": 38
+    },
+    {
+      "id": "maldives-sinamal-bridge",
+      "name": "Sinamalé Bridge",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 4.17328,
+      "lng": 73.524469,
+      "location": "Maldives, Asia",
+      "condition": "Bridge connecting Malé and Hulhumalé in the Maldives",
+      "summary": "Sinamalé Bridge — Bridge connecting Malé and Hulhumalé in the Maldives.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sinamalé_Bridge",
+      "notability": 37
+    },
+    {
+      "id": "maldives-villingili",
+      "name": "Villingili",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -0.678611,
+      "lng": 73.193611,
+      "location": "Maldives, Asia",
+      "condition": "Island in Addu Atoll, Maldives",
+      "summary": "Villingili — Island in Addu Atoll, Maldives.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Villingili_(Addu_Atoll)",
+      "notability": 34
+    },
+    {
+      "id": "maldives-thilamal-bridge",
+      "name": "Thilamalé Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 4.1712,
+      "lng": 73.4796,
+      "location": "Maldives, Asia",
+      "condition": "Bridge in the Maldives",
+      "summary": "Thilamalé Bridge — Bridge in the Maldives.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thilamalé_Bridge",
+      "notability": 32
+    },
+    {
+      "id": "maldives-king-salman-mosque",
+      "name": "King Salman Mosque",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 4.175667,
+      "lng": 73.5185,
+      "location": "Maldives, Asia",
+      "condition": "Mosque in Malé, Maldives",
+      "summary": "King Salman Mosque — Mosque in Malé, Maldives.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/King_Salman_Mosque",
+      "notability": 30
+    },
+    {
+      "id": "maldives-kurumba-maldives",
+      "name": "Kurumba Maldives",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 4.22519,
+      "lng": 73.52007,
+      "location": "Maldives, Asia",
+      "condition": "Resort in Maldives",
+      "summary": "Kurumba Maldives — Resort in Maldives.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kurumba_Maldives",
+      "notability": 30
+    },
+    {
+      "id": "maldives-hulhumal-mosque",
+      "name": "Hulhumalé Mosque",
+      "aliases": "Hulhumalé Grand Mosque",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 4.218056,
+      "lng": 73.543889,
+      "location": "Maldives, Asia",
+      "condition": "Mosque in Hulhumalé, Kaafu Atoll, Maldives",
+      "summary": "Hulhumalé Mosque — Mosque in Hulhumalé, Kaafu Atoll, Maldives.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hulhumalé_Grand_Mosque",
+      "notability": 24
+    },
+    {
+      "id": "maldives-mal-sports-complex",
+      "name": "Malé Sports Complex",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 4.170372,
+      "lng": 73.506405,
+      "location": "Maldives, Asia",
+      "condition": "Sports venue",
+      "summary": "Malé Sports Complex — Sports venue in the Maldives.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Malé_Sports_Complex_(Ekuveni)",
+      "notability": 22
+    },
+    {
+      "id": "maldives-theemuge",
+      "name": "Theemuge",
+      "built": 1994,
+      "yearDisplay": "1994",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 4.178889,
+      "lng": 73.508611,
+      "location": "Maldives, Asia",
+      "condition": "Office in Malé city, Maldives",
+      "summary": "Theemuge — Office in Malé city, Maldives.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Theemuge",
+      "notability": 22
+    }
+  ]
+}

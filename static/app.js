@@ -3,7 +3,7 @@
   const HOVER_DELAY_MS = 200;
   // Keep in sync with the phone media query in style.css
   const MOBILE_QUERY = window.matchMedia("(max-width: 900px), (max-height: 500px)");
-  const CAPITALS_URL = new URL("capitals.json?v=2", document.currentScript.src);
+  const CAPITALS_URL = new URL("capitals.json?v=3", document.currentScript.src);
   const DAYS_URL = new URL("days.json?v=2", document.currentScript.src);
   const HOVER_QUERY = window.matchMedia("(hover: hover)");
   // Countries shown by state or province: their atlas and name. Keep in sync with src/index.ts
@@ -105,6 +105,7 @@
     thumbHeight: typeof saved.thumbHeight === "number" ? Math.max(52, Math.min(240, saved.thumbHeight)) : 84,
     rankMode: VALID_RANK_MODES.includes(saved.rankMode) ? saved.rankMode : "auto",
     sortMode: saved.sortMode === "chrono" ? "chrono" : "rank",
+    regionsBySize: Boolean(saved.regionsBySize), // the list of countries, from the smallest
     viewOnly: Boolean(saved.viewOnly),
     textSize: saved.textSize >= 80 && saved.textSize <= 160 ? saved.textSize : 100, // percent
     tourStay: [3, 6, 10, 20].includes(saved.tourStay) ? saved.tourStay : 6, // seconds at each tour stop
@@ -167,6 +168,7 @@
   const regionSelect = document.getElementById("regionSelect");
   const prevRegionBtn = document.getElementById("prevRegionBtn");
   const nextRegionBtn = document.getElementById("nextRegionBtn");
+  const regionOrderBtn = document.getElementById("regionOrderBtn");
   const searchInput = document.getElementById("searchInput");
   const filterPillsEl = document.getElementById("filterPills");
   const placeGroupsEl = document.getElementById("placeGroups");
@@ -257,6 +259,7 @@
         eraFilter: state.eraFilter,
         rankMode: state.rankMode,
         sortMode: state.sortMode,
+        regionsBySize: state.regionsBySize,
         viewOnly: state.viewOnly,
         textSize: state.textSize,
         tourStay: state.tourStay,
@@ -658,7 +661,7 @@
     const cacheKey = `${atlas}/${key}`;
     if (!extraTiles.has(cacheKey)) {
       const regions = new Map(meta.grouped.flatMap((g) => g.items.map((r) => [r.slug, { name: r.name, group: g.group }])));
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=16`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=17`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -771,7 +774,7 @@
     if (atlas === "vegas" || !meta || meta.atlas !== atlas) return Promise.resolve(null);
     loadStoredPhotos(atlas, meta.allSlug);
     if (!wholeAtlases.has(atlas)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=14`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=15`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -3526,7 +3529,7 @@
   function fetchStoredPhotos(atlas, slug) {
     const key = `${atlas}/${slug}`;
     if (!photoFiles.has(key)) {
-      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=3`, { priority: "low" })
+      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=4`, { priority: "low" })
         .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`HTTP ${res.status}`))))
         .then((photos) => Object.entries(photos).forEach(([id, short]) => storePhoto(id, short)))
         .catch((e) => {
@@ -4412,7 +4415,7 @@
 
   const bordersOnTheWay = new Map();
   const roughBorders = new Set(); // atlases of which only the light borders are there
-  const bordersUrl = (atlas, light = roughBorders.has(atlas)) => `/api/atlas/${encodeURIComponent(atlas)}/borders${light ? "-light" : ""}?v=4`;
+  const bordersUrl = (atlas, light = roughBorders.has(atlas)) => `/api/atlas/${encodeURIComponent(atlas)}/borders${light ? "-light" : ""}?v=5`;
   const DETAIL_ZOOM = 3.5; // from here on the difference shows. See LIGHT_DEGREES in scripts/build_borders.py
 
   // The detailed borders of the world are 3.4 MB, so they wait until they are needed
@@ -4450,7 +4453,9 @@
     await bordersOnTheWay.get(key);
   }
 
-  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=14`;
+  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=15`;
+
+  const areaText = (km2) => `${km2 < 10 ? km2 : Math.round(km2).toLocaleString("en")} km²`;
 
   function populateRegionSelect(meta) {
     if (state.atlas === "vegas") {
@@ -4462,6 +4467,10 @@
     const overviewHtml = `<optgroup label="Overview (${escapeHtml(meta.title)})">${meta.overviews
       .map((o) => `<option value="${escapeHtml(o.slug)}">${escapeHtml(o.name)}</option>`)
       .join("")}</optgroup>`;
+    const bySize = meta.grouped.flatMap((g) => g.items).sort((a, b) => a.area - b.area);
+    const sizesHtml = `<optgroup label="Smallest first (${bySize.length})">${bySize
+      .map((r) => `<option value="${escapeHtml(r.slug)}">${escapeHtml(r.name)} · ${areaText(r.area)}</option>`)
+      .join("")}</optgroup>`;
     const groupsHtml = meta.grouped
       .map(
         (g) =>
@@ -4470,7 +4479,10 @@
             .join("")}</optgroup>`
       )
       .join("");
-    regionSelect.innerHTML = overviewHtml + groupsHtml;
+    regionSelect.innerHTML = overviewHtml + (state.regionsBySize ? sizesHtml : groupsHtml);
+    regionOrderBtn.textContent = state.regionsBySize ? "Size" : "A–Z";
+    regionOrderBtn.title = state.regionsBySize ? "The list starts with the smallest. Click for A to Z" : "The list is in A to Z order. Click for the smallest first";
+    regionOrderBtn.classList.toggle("is-active", state.regionsBySize);
   }
 
   const loadErrorEl = document.getElementById("loadError");
@@ -4506,7 +4518,7 @@
           if (state.atlas === atlas && state.region) updateBordersAndOverlays();
         });
       }
-      [meta] = await Promise.all([fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=13`), isInitialLoad ? null : borders]);
+      [meta] = await Promise.all([fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=14`), isInitialLoad ? null : borders]);
     } catch (e) {
       if (seq !== navSeq) return;
       if (state.region && state.atlas !== "vegas") regionSelect.value = state.region.slug;
@@ -4666,13 +4678,22 @@
 
   regionSelect.addEventListener("change", (e) => loadRegion(e.target.value));
   const stepRegion = (delta) => {
-    const opts = Array.from(regionSelect.options).map((o) => o.value);
+    let opts = Array.from(regionSelect.options).map((o) => o.value);
     if (!opts.length) return;
+    // By size, the arrows go from the whole map straight to the smallest
+    if (state.regionsBySize) opts = opts.filter((slug) => slug === regionSelect.value || !slug.startsWith("group-"));
     const cur = opts.indexOf(regionSelect.value);
     loadRegion(opts[(cur + delta + opts.length) % opts.length]);
   };
   prevRegionBtn.addEventListener("click", () => stepRegion(-1));
   nextRegionBtn.addEventListener("click", () => stepRegion(1));
+  regionOrderBtn.addEventListener("click", () => {
+    const current = regionSelect.value;
+    state.regionsBySize = !state.regionsBySize;
+    populateRegionSelect(state.meta);
+    regionSelect.value = current;
+    savePrefs();
+  });
 
   document.querySelectorAll(".style-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -4889,7 +4910,7 @@
   function ensureGlobalSearchIndex() {
     if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
     if (!globalSearchPromise) {
-      globalSearchPromise = fetchJson("/api/atlas/search-index?v=15")
+      globalSearchPromise = fetchJson("/api/atlas/search-index?v=16")
         .then((rows) => {
           globalSearchIndex = rows.map((row) => ({
             row,

@@ -277,6 +277,10 @@ def point_in_geom(lng, lat, geom):
     return False
 
 
+# Natural Earth files these countries under "Seven seas (open ocean)"
+OCEAN_COUNTRIES = {"Maldives": "Asia", "Mauritius": "Africa", "Seychelles": "Africa"}
+
+
 def parse_point(wkt):
     m = re.match(r"Point\(([-0-9.]+)\s+([-0-9.]+)\)", wkt or "")
     return (float(m.group(1)), float(m.group(2))) if m else None
@@ -803,7 +807,7 @@ def build_world():
     seen_slugs = set()
     for f in raw["features"]:
         props = f["properties"]
-        cont = props.get("CONTINENT", "")
+        cont = OCEAN_COUNTRIES.get(props.get("NAME"), props.get("CONTINENT", ""))
         if cont not in valid_conts:
             continue
         name = props.get("NAME") or props.get("ADMIN")
