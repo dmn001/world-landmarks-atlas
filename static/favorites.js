@@ -1,4 +1,4 @@
-/* Favorite places: what is kept of each one, and the formats to export them in.
+/* Favorite places and countries: what is kept of each one, and the formats to export them in. A country has kind "country".
    They are stored in the browser as GeoJSON, an open format that map programs can read, and the exported
    JSON file is the same text. People keep these files, so old ones must keep working: add properties, but
    do not rename any. Everything in a file is checked when it is read, as it may come from anyone. */
@@ -8,7 +8,9 @@
   const LINKS = ["article", "photo"];
 
   // The same place has another id in the atlas of its country, but the same article
-  const key = ({ atlas, id, article, wikipediaUrl }) => article || wikipediaUrl || `${atlas}/${id}`;
+  // A country is not the landmark that shares its article, such as Vatican City
+  const isCountry = ({ kind }) => kind === "country";
+  const key = ({ kind, slug, atlas, id, article, wikipediaUrl }) => (isCountry({ kind }) ? `country/${slug}` : article || wikipediaUrl || `${atlas}/${id}`);
 
   // From a place on the map. text and photo are what its card shows
   function fromItem(item, { atlas, atlasName, text, photo, tile, added }) {
@@ -47,7 +49,7 @@
     if (![atlas, slug, id, name].every((value) => typeof value === "string" && value)) return null;
     if (![atlas, slug].every((value) => /^[a-z0-9-]+$/.test(value))) return null;
     if (!Number.isFinite(lat) || !Number.isFinite(lng) || Math.abs(lat) > 90 || Math.abs(lng) > 180) return null;
-    const place = { atlas, slug, id, name, lat, lng };
+    const place = { ...(isCountry(rest) && { kind: "country" }), atlas, slug, id, name, lat, lng };
     TEXTS.forEach((field) => {
       const value = rest[field];
       if (typeof value === "string" && value && (!LINKS.includes(field) || value.startsWith("https://"))) place[field] = value;
@@ -73,7 +75,7 @@
   function byCountry(places) {
     const groups = new Map();
     [...places]
-      .sort((a, b) => a.name.localeCompare(b.name))
+      .sort((a, b) => isCountry(b) - isCountry(a) || a.name.localeCompare(b.name)) // the country itself before its places
       .forEach((place) => {
         const country = place.country || "Elsewhere";
         groups.set(country, [...(groups.get(country) || []), place]);
@@ -81,7 +83,16 @@
     return [...groups].sort(([a], [b]) => a.localeCompare(b));
   }
 
-  const count = (places) => `${places.length.toLocaleString("en")} place${places.length === 1 ? "" : "s"}`;
+  function count(places) {
+    const countries = places.filter(isCountry).length;
+    const amount = (n, one, more) => `${n.toLocaleString("en")} ${n === 1 ? one : more}`;
+    return [
+      (places.length > countries || !countries) && amount(places.length - countries, "place", "places"),
+      countries > 0 && amount(countries, "country", "countries"),
+    ]
+      .filter(Boolean)
+      .join(" and ");
+  }
   const dateText = (date) => date.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
   const SOURCES = "Descriptions from Wikipedia (CC BY-SA 4.0) and Wikidata.";
   const PHOTO_SOURCES = "Photos from Wikimedia Commons and Wikipedia. Where no credit is shown, the article of the place leads to the photographer and licence.";
@@ -94,7 +105,7 @@
           `${place.name}${place.year ? ` (${place.year})` : ""}`,
           place.region,
           place.text,
-          `${place.lat.toFixed(5)}, ${place.lng.toFixed(5)}`,
+          !isCountry(place) && `${place.lat.toFixed(5)}, ${place.lng.toFixed(5)}`,
           place.article,
           urlOf(place),
         ]
@@ -137,14 +148,17 @@
     };
     const card = (place) => `
       <article>
-        ${place.photo ? `<figure><img src="${escape(place.photo)}" alt="" />${creditText(place)}</figure>` : ""}
+        ${place.photo ? `<figure${isCountry(place) ? ' class="flag"' : ""}><img src="${escape(place.photo)}" alt="" />${creditText(place)}</figure>` : ""}
         <div>
           <h3><a href="${escape(urlOf(place))}">${escape(place.name)}</a></h3>
           <p class="facts">${[place.year, place.region].filter(Boolean).map(escape).join(" · ")}</p>
           <p>${escape(shorten(place.text))}</p>
-          <p class="facts">${place.lat.toFixed(5)}, ${place.lng.toFixed(5)}${
-            place.article ? ` · <a href="${escape(place.article)}">${escape(readable(place.article))}</a>` : ""
-          }</p>
+          <p class="facts">${[
+            !isCountry(place) && `${place.lat.toFixed(5)}, ${place.lng.toFixed(5)}`,
+            place.article && `<a href="${escape(place.article)}">${escape(readable(place.article))}</a>`,
+          ]
+            .filter(Boolean)
+            .join(" · ")}</p>
         </div>
       </article>`;
     return `<!DOCTYPE html>
@@ -171,6 +185,7 @@
   figure:has(.failed) { display: none; }
   figcaption { margin-top: 3px; color: #5a6876; font-size: 9px; line-height: 1.3; overflow-wrap: anywhere; }
   img { display: block; width: 144px; height: 100px; border-radius: 6px; object-fit: cover; background: #e6ebf0; }
+  .flag img { height: auto; max-height: 100px; border-radius: 0; object-fit: contain; background: none; }
   footer { margin-top: 22px; padding-top: 8px; border-top: 1px solid #d5dce3; color: #5a6876; font-size: 10.5px; }
   button { padding: 9px 14px; border: 1px solid #b98a2f; border-radius: 8px; background: #fff8e8; color: #7a5410; font: 600 13px Inter, system-ui, sans-serif; cursor: pointer; }
   @page { margin: 14mm; }
@@ -193,5 +208,5 @@ ${byCountry(places)
 </html>`;
   }
 
-  globalThis.Favorites = { key, fromItem, toJson, fromJson, merge, toText, toPage };
+  globalThis.Favorites = { isCountry, key, fromItem, toJson, fromJson, merge, toText, toPage };
 })();

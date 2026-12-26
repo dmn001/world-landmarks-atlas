@@ -1432,6 +1432,57 @@
     return ctx.getImageData(0, 0, width, height);
   }
 
+  // How far a point is inside a ring of [x, y], or below zero how far outside
+  function depthInRing([px, py], ring) {
+    let inside = false;
+    let nearest = Infinity;
+    for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+      const [ax, ay] = ring[i], [bx, by] = ring[j];
+      if (ay > py !== by > py && px < ((bx - ax) * (py - ay)) / (by - ay) + ax) inside = !inside;
+      const dx = bx - ax, dy = by - ay;
+      const along = Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / (dx * dx + dy * dy || 1)));
+      nearest = Math.min(nearest, (px - ax - along * dx) ** 2 + (py - ay - along * dy) ** 2);
+    }
+    return Math.sqrt(nearest) * (inside ? 1 : -1);
+  }
+
+  // The point deepest inside, found by looking closer and closer around the best ones of a grid
+  function deepestPoint(ring) {
+    const xs = ring.map(([x]) => x), ys = ring.map(([, y]) => y);
+    const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+    const GRID = 14;
+    let half = Math.max(x1 - x0, y1 - y0) / GRID / 2;
+    const at = (x, y) => ({ x, y, depth: depthInRing([x, y], ring) });
+    let best = [];
+    for (let x = x0 + half; x < x1; x += 2 * half) for (let y = y0 + half; y < y1; y += 2 * half) best.push(at(x, y));
+    for (let step = 0; step < 5; step++) {
+      best = best.sort((a, b) => b.depth - a.depth).slice(0, 4);
+      half /= 2;
+      best = best.flatMap((spot) => [spot, ...[[-1, -1], [1, -1], [-1, 1], [1, 1]].map(([dx, dy]) => at(spot.x + dx * half, spot.y + dy * half))]);
+    }
+    const { x, y } = best.reduce((a, b) => (b.depth > a.depth ? b : a));
+    return [x, y];
+  }
+
+  // Of a country that bends around its neighbour, such as Norway, the centre is outside or at the edge. The name then goes
+  // where there is most room
+  const LABEL_DEPTH = 0.03; // as a share of the square root of the area
+
+  function labelSpot(center, ring) {
+    const flat = ([lng, lat]) => {
+      const { x, y } = maplibregl.MercatorCoordinate.fromLngLat([lng, Math.max(-85, Math.min(85, lat))]);
+      return [x, y];
+    };
+    const step = Math.ceil(ring.length / 600); // precise enough, and quick
+    const points = ring.filter((_, i) => i % step === 0 || i === ring.length - 1).map(flat);
+    let twiceArea = 0;
+    points.forEach(([x, y], i) => i && (twiceArea += points[i - 1][0] * y - x * points[i - 1][1]));
+    if (depthInRing(flat(center), points) >= LABEL_DEPTH * Math.sqrt(Math.abs(twiceArea) / 2)) return center;
+    const [x, y] = deepestPoint(points);
+    const { lng, lat } = new maplibregl.MercatorCoordinate(x, y).toLngLat();
+    return [lng + 360 * Math.round((center[0] - lng) / 360), lat];
+  }
+
   function computeRegionLabelGeoJson(bordersFc) {
     const ringArea = (ring) => {
       let a = 0;
@@ -1466,7 +1517,7 @@
       const center = twiceArea ? [x0 + sx / (3 * twiceArea), y0 + sy / (3 * twiceArea)] : [x0, y0];
       return {
         type: "Feature",
-        geometry: { type: "Point", coordinates: center },
+        geometry: { type: "Point", coordinates: labelSpot(center, bestRing) },
         properties: {
           slug: f.properties.slug,
           name: f.properties.name,
@@ -3894,10 +3945,19 @@
 
   if (canSpeak) window.addEventListener("pagehide", stopSpeaking);
 
+  // The name for a bookmark, like the address: the open place with its country, else what the map shows
+  function syncTitle(item = null) {
+    if (!state.region) return;
+    const country = state.atlas === "vegas" ? "Las Vegas" : SPLIT_COUNTRIES[state.atlas] || item?.regionName;
+    const place = item && (country && !item.name.includes(country) ? `${item.name}, ${country}` : item.name);
+    document.title = !place && state.region.slug === "all-world" ? "Picture Atlas | 3D World Landmarks Map" : `${place || state.region.name} | Picture Atlas`;
+  }
+
   function renderDetailCard() {
     const visible = getFilteredLandmarks();
     const item = visible.find((x) => x.id === state.selectedId) || findPlace(state.selectedId);
     updatePickRing(item);
+    syncTitle(item);
     if (speaking && speaking.id !== item?.id) stopSpeaking();
     // The photos around the edge make room for the card, and take it back when the card closes
     if (item) countryCard = null;
@@ -4088,6 +4148,8 @@
   const countWords = (n) =>
     n >= 1e9 ? `${(n / 1e9).toFixed(2)} billion` : n >= 1e6 ? `${(n / 1e6).toFixed(n >= 1e7 ? 0 : 1)} million` : n.toLocaleString("en");
 
+  const countryArticle = (title) => `https://en.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, "_"))}`;
+
   // The first sentences, up to some length
   function shortIntro(text) {
     const cut = text.length > 330 ? text.slice(0, 330).lastIndexOf(". ") : -1;
@@ -4119,7 +4181,7 @@
     detailContent.dataset.country = slug;
     const split = ownAtlas(slug);
     const areas = (disputedAreas?.features || []).map((area) => area.properties).filter((area) => area.home === slug || area.also.includes(slug));
-    const wikiUrl = `https://en.wikipedia.org/wiki/${encodeURIComponent(country.article.replace(/ /g, "_"))}`;
+    const wikiUrl = countryArticle(country.article);
     const facts = [
       ["Capital", country.capital],
       ["People", country.people && `${countWords(country.people[0])} <small>(${country.people[1]})</small>`, true],
@@ -4129,7 +4191,7 @@
     ].filter(([, value]) => value);
     const sound = country.anthem;
     detailContent.innerHTML = `
-      <div class="country-head"><h2 class="detail-title">${escapeHtml(country.name)}</h2></div>
+      <div class="country-head"><h2 class="detail-title">${escapeHtml(country.name)} <button id="countryFavoriteBtn" class="heart-btn">${HEART}</button></h2></div>
       ${country.flag ? `<div class="country-flag"><img src="${escapeHtml(PhotoAddress.expand(country.flag).replace("/330px-", "/960px-"))}" alt="Flag of ${escapeHtml(country.name)}" /></div>` : ""}
       ${country.belongs ? `<p class="country-belongs">${escapeHtml(country.belongs)}</p>` : ""}
       ${country.status ? `<div class="detail-disputed"><b>Status</b>${escapeHtml(country.status)}</div>` : ""}
@@ -4157,6 +4219,9 @@
     document.getElementById("anthemBtn")?.addEventListener("click", () => (anthem ? stopAnthem() : playAnthem(slug, sound)));
     bindAnthemSlider(document.querySelector("#anthemPlayer .anthem-slider"));
     syncAnthem();
+    const asFavorite = countryFavorite(slug, country);
+    document.getElementById("countryFavoriteBtn").addEventListener("click", () => toggleFavorite(asFavorite, () => countryFavorite(slug, country)));
+    syncHeart(asFavorite, document.getElementById("countryFavoriteBtn"));
     document.getElementById("countryHistoryBtn").addEventListener("click", () => startHistory());
     document.getElementById("countryQuizBtn").addEventListener("click", () => startQuiz(split ? `regions:${split}:all-${split}` : "view"));
     document.getElementById("countryRegionsBtn").addEventListener("click", () => {
@@ -4376,32 +4441,47 @@
     });
   }
 
+  // The country itself, with its flag as the photo and the text of its card
+  function countryFavorite(slug, { name, article, flag }) {
+    const id = `country-${slug}`;
+    const [lng, lat] = state.region.camera.center;
+    const extract = wikiImageCache.get(id)?.extract;
+    const wikipediaUrl = countryArticle(article);
+    return {
+      kind: "country", atlas: "world", slug, id, name, lat, lng, country: name, article: wikipediaUrl, wikipediaUrl,
+      ...(extract && { text: shortIntro(extract) }),
+      ...(flag && { photo: PhotoAddress.expand(flag) }),
+      added: new Date().toISOString(),
+    };
+  }
+
   // The picture of a place may have changed since it was saved
   const withPhoto = (place) => (storedPhotos.has(place.id) ? { ...place, photo: storedPhotos.get(place.id) || undefined } : place);
 
   const withoutFavorite = (place) => (list) => list.filter((other) => favoriteKey(other) !== favoriteKey(place));
 
-  function toggleFavorite(item) {
+  // make gives what is kept of it: a place on the map, unless said otherwise
+  function toggleFavorite(item, make = (added) => favoriteFrom(item, added)) {
     if (isFavorite(item)) return changeFavorites(withoutFavorite(item));
-    const place = favoriteFrom(item, new Date().toISOString());
+    const place = make(new Date().toISOString());
     if (!changeFavorites((list) => Favorites.merge(list, [place]))) return;
     if (wikiImageCache.has(item.id)) return;
     const { atlas } = state;
     // The text and photo of the card were still on their way
     resolveWikipediaInfo(item).then((res) => {
-      if (res.retry || state.atlas !== atlas || !isFavorite(item)) return;
-      const complete = favoriteFrom(item, place.added);
+      if (res.retry || (state.atlas !== atlas && !Favorites.isCountry(item)) || !isFavorite(item)) return;
+      const complete = { ...make(place.added), added: place.added };
       changeFavorites((list) => list.map((other) => (favoriteKey(other) === favoriteKey(item) ? complete : other)));
     });
   }
 
-  function favoriteUrl({ atlas, slug, id, tile, lat, lng }) {
+  function favoriteUrl({ kind, atlas, slug, id, tile, lat, lng }) {
     const hash = AtlasLinks.build({
       atlas,
       regionSlug: atlas === "vegas" ? null : slug,
-      selectedId: id,
+      selectedId: kind === "country" ? null : id,
       placeTile: tile,
-      camera: lat > PolarMap.EDGE ? { center: [lng, lat], zoom: 13, pitch: 0, bearing: 0 } : null,
+      camera: kind !== "country" && lat > PolarMap.EDGE ? { center: [lng, lat], zoom: 13, pitch: 0, bearing: 0 } : null,
     });
     return location.origin + location.pathname + hash;
   }
@@ -4410,6 +4490,7 @@
   function showFavorites() {
     const known = findPlace(state.selectedId);
     syncHeart(known);
+    if (countryCard) syncHeart({ kind: "country", slug: countryCard }, document.getElementById("countryFavoriteBtn"));
     favoritesBtn.classList.toggle("is-favorite", favorites.length > 0);
     document.getElementById("favoritesCount").textContent = favorites.length || "";
     favoritesBtn.setAttribute("aria-label", `Favorites: ${favorites.length}`);
@@ -4425,11 +4506,11 @@
       .reverse() // the latest first
       .map(({ place, on }) => {
         const id = escapeHtml(favoriteKey(place));
-        const where = [place.region, place.country, place.year].filter(Boolean).join(" · ");
+        const where = Favorites.isCountry(place) ? "Country" : [place.region, place.country, place.year].filter(Boolean).join(" · ");
         const heartTitle = `${on ? "Remove from" : "Put back in"} favorites`;
         return `<div class="favorite${on ? "" : " removed"}">
           <button type="button" class="favorite-open" data-key="open ${id}" data-open="${id}">
-            <span class="favorite-photo">${place.photo ? `<img src="${escapeHtml(place.photo)}" alt="" loading="lazy" />` : ""}</span>
+            <span class="favorite-photo${Favorites.isCountry(place) ? " is-flag" : ""}">${place.photo ? `<img src="${escapeHtml(place.photo)}" alt="" loading="lazy" />` : ""}</span>
             <span><b>${escapeHtml(place.name)}</b><small>${escapeHtml(where)}</small></span>
           </button>
           <button type="button" class="heart-btn${on ? " is-favorite" : ""}" data-key="heart ${id}" data-heart="${id}" title="${heartTitle}" aria-label="${heartTitle}">${HEART}</button>
@@ -4441,7 +4522,7 @@
       <h2>Favorites</h2>
       <button type="button" class="quiz-close" data-favorites="close" title="Close (Esc)" aria-label="Close favorites">×</button>
       ${favoritesMessage ? `<p class="favorites-message" role="status">${escapeHtml(favoritesMessage)}</p>` : ""}
-      ${rows ? `<div class="favorites-list">${rows}</div>` : "<p>None yet. Open a place and press the heart beside its name.</p>"}
+      ${rows ? `<div class="favorites-list">${rows}</div>` : "<p>None yet. Open a place or a country and press the heart beside its name.</p>"}
       <div class="favorites-foot">
         <p>Kept in this browser only. Export them as JSON to have a copy, or to load them on another computer.</p>
         <div>
@@ -4477,6 +4558,14 @@
   // Stays in the region on show if the place is listed there, also under the id of another atlas
   async function openFavorite(place) {
     closeFavorites();
+    if (Favorites.isCountry(place)) {
+      if (!(await goToPlace(place.atlas, place.slug, {}))) return;
+      state.selectedId = null;
+      countryCard = place.slug; // also where cards of countries do not open by themselves
+      savePrefs();
+      renderAll();
+      return;
+    }
     const wanted = favoriteKey(place);
     const find = (items) => items.find((item) => favoriteKey(item) === wanted);
     const listed = find(getFilteredLandmarks(true));
@@ -5030,7 +5119,7 @@
     regionTitleEl.textContent = data.name;
     regionTotalPill.classList.toggle("hidden", state.atlas === "world" && data.slug !== "all-world"); // leaves room for long names
     regionTaglineEl.textContent = regionTagline();
-    document.title = data.slug === "all-world" ? "Picture Atlas | 3D World Landmarks Map" : `${data.name} | Picture Atlas`;
+    syncTitle();
     const linkCamera = isInitialLoad && link?.camera;
     const savedCamera =
       isInitialLoad && state.savedAtlas === state.atlas && state.savedRegionSlug === data.slug && !linkCamera && state.savedCamera;
@@ -6299,7 +6388,7 @@
   // Quizzes about places, and what to do when there are fewer than three
   const PLACE_QUIZZES = {
     view: "There are not enough places on screen. Move the map, or clear the filters.",
-    favorites: "Save at least 3 favorites first: open a place and press the heart beside its name.",
+    favorites: "Save at least 3 landmarks as favorites first: open a place and press the heart beside its name.",
   };
   const QUIZ_VIEW_PLACES = 40; // only the best known places on screen are asked
   const quizBtn = document.getElementById("quizBtn");
@@ -6417,7 +6506,7 @@
     const regions = Object.entries(SPLIT_COUNTRIES).map(([atlas, name]) => `<option value="regions:${atlas}:all-${atlas}">Regions of ${atlas === "us" || atlas === "uk" ? "the " : ""}${name}</option>`);
     return `<optgroup label="Places">
         <option value="view">Places on screen now</option>
-        <option value="favorites">My favorites (${favorites.length})</option>
+        <option value="favorites">My favorites (${favorites.filter((place) => !Favorites.isCountry(place)).length})</option>
       </optgroup>
       <optgroup label="Countries">${places("countries")}</optgroup>
       <optgroup label="Capitals">${places("capitals")}</optgroup>
@@ -6429,7 +6518,7 @@
     const ask = (place, where, photo) => ({ name: place.name, where, photo, city: [place.lng, place.lat], feature: null });
     let places;
     if (set === "favorites") {
-      places = favorites.map((place) => ask(place, [place.region, place.country].filter(Boolean).join(", "), place.photo));
+      places = favorites.filter((place) => !Favorites.isCountry(place)).map((place) => ask(place, [place.region, place.country].filter(Boolean).join(", "), place.photo));
     } else if (roundMap || !mlMap) {
       return [];
     } else {
