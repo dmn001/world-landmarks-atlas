@@ -48,7 +48,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=57" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=58" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -111,10 +111,10 @@
 
         <div class="notability-bar">
           <div class="notability-header">
-            <span>Highlight / Tour Mode</span>
+            <span>Show</span>
             <div class="sort-toggle" role="group" aria-label="Sort list">
-              <button id="sortRankBtn" class="sort-chip active" data-sort="rank" title="Best-known places first">Ranked</button>
-              <button id="sortChronoBtn" class="sort-chip" data-sort="chrono" title="Oldest places first">Chrono</button>
+              <button id="sortRankBtn" class="sort-chip active" data-sort="rank" title="Best-known places first">Best known</button>
+              <button id="sortChronoBtn" class="sort-chip" data-sort="chrono" title="Oldest places first">Oldest</button>
             </div>
           </div>
           <div class="rank-pills" role="radiogroup" aria-label="Show top landmarks">
@@ -126,20 +126,14 @@
             <button class="rank-pill" data-rank="top50" role="radio" aria-checked="false" aria-label="Top 50" title="Only the 50 best-known places">50</button>
             <button class="rank-pill" data-rank="top100" role="radio" aria-checked="false" aria-label="Top 100" title="Only the 100 best-known places">100</button>
           </div>
-          <label class="toggle-label view-toggle" title="List and rank only the places on screen, in any country. Updates when you move the map. Shortcut: V">
-            <input type="checkbox" id="viewOnlyToggle" />
-            <span class="toggle-track"></span>
-            <span>Current view only</span>
-          </label>
-        </div>
-
-        <div class="mode-bar">
-          <label class="toggle-label" title="Show only sites standing in the selected timeline year">
-            <input type="checkbox" id="timeMachineToggle" />
-            <span class="toggle-track"></span>
-            <span>Time Machine</span>
-          </label>
-          <span id="visibleCount" class="count-badge">0 sites</span>
+          <div class="mode-bar">
+            <label class="toggle-label view-toggle" title="List and rank only the places on screen, in any country. Updates when you move the map. Shortcut: V">
+              <input type="checkbox" id="viewOnlyToggle" />
+              <span class="toggle-track"></span>
+              <span>Current view only</span>
+            </label>
+            <span id="visibleCount" class="count-badge">0 sites</span>
+          </div>
         </div>
       </header>
 
@@ -173,7 +167,7 @@
              On narrow screens Options opens all of it at once -->
         <div id="mapActions" class="map-actions">
           <div class="action-group">
-            <button id="toggle3dBtn" class="action-btn" title="Toggle 3D tilt vs 2D Google Maps pan">2D View</button>
+            <button id="toggle3dBtn" class="action-btn switch" type="button" aria-pressed="false" title="Tilt the map to see mountains and buildings in 3D. Off: seen from straight above">3D</button>
             <button id="fitBtn" class="action-btn" title="Recenter current region">Center</button>
             <button id="orbitBtn" class="action-btn" title="Slowly orbit camera around current view">⟳ Orbit</button>
             <button id="tourBtn" class="action-btn" title="Guided tour of the top 10 places in the list: see where each one is, then fly in">▶ Tour</button>
@@ -185,7 +179,8 @@
             <div id="layersPanel" class="menu-panel" data-title="Layers">
               <button id="bordersBtn" class="action-btn switch is-active" title="Toggle dashed borders">Borders</button>
               <button id="regionNamesBtn" class="action-btn switch" title="Show bold country/state/county names">Country Names</button>
-              <button id="labelsBtn" class="action-btn switch is-active" title="Toggle landmark labels">Labels</button>
+              <button id="countryFlagsBtn" class="action-btn switch" type="button" title="Show the flag of each country with its name, on the map of the world">Country flags</button>
+              <button id="labelsBtn" class="action-btn switch is-active" title="Show the names of landmarks">Landmark names</button>
               <button id="photosBtn" class="action-btn switch is-active" title="Show photos of the most notable places in view">Photos</button>
               <div class="photo-spots" role="radiogroup" aria-label="Where photos go" title="Auto: at the edge of the map when zoomed out, and on the map once they fit">
                 <button type="button" role="radio" data-photo-spots="auto">Auto</button>
@@ -199,7 +194,6 @@
             <button class="action-btn menu-btn" type="button" aria-expanded="false" aria-controls="settingsPanel" title="Appearance and behaviour">Settings ▾</button>
             <div id="settingsPanel" class="menu-panel" data-title="Settings">
               <button id="countryCardsBtn" class="action-btn switch" type="button" title="Open the card of a country when you choose it: flag, facts, best-known landmarks and anthem">Country cards</button>
-              <button id="countryFlagsBtn" class="action-btn switch" type="button" title="Show the flag of each country with its name, on the map of the world">Country flags</button>
               <button id="themeBtn" class="action-btn" type="button" title="Switch between light and dark mode">Light mode</button>
               <div class="text-size" role="group" aria-label="Text size of the list and place details">
                 <button id="textSmallerBtn" class="action-btn" type="button" title="Smaller text in the list and place details" aria-label="Smaller text">−</button>
@@ -208,7 +202,7 @@
               </div>
             </div>
           </div>
-          <button id="hoverCardsBtn" class="action-btn switch" type="button" title="Open the card of a place when the mouse rests on it. Off: click a place to open its card">Hover</button>
+          <button id="hoverCardsBtn" class="action-btn switch" type="button" title="Open the card of a place when the mouse rests on it. Off: click a place to open its card">Hover cards</button>
         </div>
 
         <button id="todayBtn" class="action-btn today-btn hidden" type="button">
@@ -347,10 +341,9 @@
         <div id="dockPanelTimeline" class="dock-panel hidden">
           <div class="timeline-header">
             <div class="timeline-controls">
-              <button id="playPauseBtn" class="play-btn" title="Play chronological history">▶ Play</button>
               <div class="year-readout">
                 <span id="yearLabel" class="year-value">All Eras</span>
-                <span id="eraLabel" class="era-caption">Drag slider or enable Time Machine to step through history</span>
+                <span id="eraLabel" class="era-caption">Drag the slider to see what stood in any year</span>
               </div>
             </div>
 
@@ -381,6 +374,6 @@
   <script src="{{ url_for('static', filename='photos.js') }}?v=3"></script>
   <script src="{{ url_for('static', filename='photo-layout.js') }}?v=10"></script>
   <script src="{{ url_for('static', filename='favorites.js') }}?v=2"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=82"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=83"></script>
 </body>
 </html>

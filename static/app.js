@@ -135,8 +135,6 @@
     quizKeepsAnswers: saved.quizKeepsAnswers !== false, // earlier guesses stay on the map
     orbiting: false,
     orbitRaf: null,
-    playing: false,
-    playTimer: null,
     bordersByAtlas: new Map(),
     regionLabelsByAtlas: new Map(),
     wasDragging: false,
@@ -177,7 +175,6 @@
   const filterPillsEl = document.getElementById("filterPills");
   const placeGroupsEl = document.getElementById("placeGroups");
   const top3UnitBtn = document.getElementById("top3UnitBtn");
-  const timeMachineToggle = document.getElementById("timeMachineToggle");
   const viewOnlyToggle = document.getElementById("viewOnlyToggle");
   const viewOnlyBtn = document.getElementById("viewOnlyBtn"); // on the map, while the sidebar is hidden
   const visibleCountEl = document.getElementById("visibleCount");
@@ -202,7 +199,6 @@
   const detailCard = document.getElementById("detailCard");
   const detailContent = document.getElementById("detailContent");
   const closeDetailBtn = document.getElementById("closeDetailBtn");
-  const playPauseBtn = document.getElementById("playPauseBtn");
   const yearLabel = document.getElementById("yearLabel");
   const eraLabel = document.getElementById("eraLabel");
   const eraChipsEl = document.getElementById("eraChips");
@@ -556,6 +552,11 @@
     });
   }
 
+  function syncCountryCards() {
+    document.getElementById("countryCardsBtn").classList.toggle("is-active", state.countryCards);
+    appShell.classList.toggle("country-cards", state.countryCards); // the small card then does what "About" does
+  }
+
   function syncHoverCards() {
     hoverCardsBtn.classList.toggle("is-active", state.hoverCards);
     hoverCardsBtn.setAttribute("aria-pressed", String(state.hoverCards));
@@ -574,12 +575,11 @@
     labelsBtn.classList.toggle("is-active", state.showLabels);
     photosBtn.classList.toggle("is-active", state.showPhotos);
     syncPhotoSpots();
-    document.getElementById("countryCardsBtn").classList.toggle("is-active", state.countryCards);
+    syncCountryCards();
     document.getElementById("countryFlagsBtn").classList.toggle("is-active", state.countryFlags);
     syncHoverCards();
     terrainBtn.classList.toggle("is-active", state.terrainOn);
     document.getElementById("map").classList.toggle("hide-labels", !state.showLabels);
-    timeMachineToggle.checked = state.timeMachine;
     syncViewOnly();
     eraSlider.value = state.sliderPos;
     document.querySelectorAll(".rank-pill").forEach((btn) => {
@@ -2285,8 +2285,9 @@
 
   function update3DButton() {
     const tilted = isTilted();
-    toggle3dBtn.textContent = tilted ? "3D View" : "2D View";
+    toggle3dBtn.setAttribute("aria-pressed", String(tilted));
     toggle3dBtn.classList.toggle("is-active", tilted);
+    appShell.classList.toggle("flat", !tilted); // hides the buttons that only make sense in 3D
     applyGlobe();
     mouseHintEl.textContent = spinsGlobe()
       ? "Globe · Drag or Arrow keys: Spin · Right-drag or Shift+drag: Tilt · Scroll: Zoom"
@@ -3372,7 +3373,7 @@
   let switchCheckedZoom = 0;
 
   function switchPhotosWhileZooming() {
-    if (!photoPins.size || !state.showPhotos || !state.styleReady || state.playing || tourActive || MOBILE_QUERY.matches || quizRunning()) return;
+    if (!photoPins.size || !state.showPhotos || !state.styleReady || tourActive || MOBILE_QUERY.matches || quizRunning()) return;
     if (performance.now() - switchCheckedAt < SWITCH_CHECK_MS || mlMap.getZoom() === switchCheckedZoom) return;
     const zoomedIn = mlMap.getZoom() > switchCheckedZoom;
     switchCheckedZoom = mlMap.getZoom();
@@ -3398,7 +3399,7 @@
       hidePinsUnderPhotos();
       return;
     }
-    if (!mlMap || !state.styleReady || state.playing) return;
+    if (!mlMap || !state.styleReady) return;
     if (mlMap.isMoving()) return; // moveend schedules the next run
     await photoFile;
     if (run !== photoRun || mlMap.isMoving()) return;
@@ -3596,7 +3597,7 @@
   }
 
   function renderEraChips() {
-    const allChip = `<button class="era-chip ${state.eraFilter === "all" ? "active" : ""}" data-era="all">All Eras</button>`;
+    const allChip = `<button class="era-chip ${state.eraFilter === "all" && !state.timeMachine ? "active" : ""}" data-era="all" title="Every place, whatever the year">All Eras</button>`;
     const chips = state.eras
       .map(
         (e) =>
@@ -3611,9 +3612,7 @@
       btn.addEventListener("click", () => {
         state.eraFilter = btn.dataset.era;
         if (state.eraFilter === "all") {
-          if (state.playing) setPlaying(false);
           state.timeMachine = false;
-          timeMachineToggle.checked = false;
           state.sliderPos = 1000;
           state.year = posToYear(1000);
           eraSlider.value = 1000;
@@ -3666,6 +3665,7 @@
   }
 
   function renderTimelineHeader() {
+    syncDockShowBtn();
     if (state.timeMachine) {
       const era = state.eras.find((e) => state.year >= e.start && state.year <= e.end) || state.eras[state.eras.length - 1];
       yearLabel.textContent = formatYear(state.year);
@@ -3675,7 +3675,7 @@
       const era = state.eraFilter !== "all" ? state.eras.find((e) => e.id === state.eraFilter) : null;
       eraLabel.textContent = era
         ? `${era.name} · ${era.summary}`
-        : `${regionTagline()} · Drag slider or enable Time Machine`;
+        : `${regionTagline()} · Drag the slider to see what stood in any year`;
     }
   }
 
@@ -4806,36 +4806,6 @@
     renderDetailCard();
   }
 
-  function setPlaying(shouldPlay) {
-    state.playing = shouldPlay;
-    playPauseBtn.textContent = shouldPlay ? "⏸ Pause" : "▶ Play";
-    if (state.playTimer) {
-      clearInterval(state.playTimer);
-      state.playTimer = null;
-    }
-    if (!shouldPlay) schedulePhotoPins();
-    if (shouldPlay) {
-      if (!state.timeMachine || state.sliderPos >= 1000) {
-        state.timeMachine = true;
-        timeMachineToggle.checked = true;
-        state.sliderPos = 0;
-        state.year = posToYear(0);
-        eraSlider.value = 0;
-      }
-      renderAll();
-      state.playTimer = setInterval(() => {
-        if (state.sliderPos >= 1000) {
-          setPlaying(false);
-          return;
-        }
-        state.sliderPos = Math.min(1000, state.sliderPos + 14);
-        state.year = posToYear(state.sliderPos);
-        eraSlider.value = state.sliderPos;
-        renderAll();
-      }, 280);
-    }
-  }
-
   /* ---------------- ATLAS & REGION LOADING ---------------- */
 
   const bordersOnTheWay = new Map();
@@ -4927,7 +4897,6 @@
 
   async function switchAtlas(atlas, startRegionSlug = null, isInitialLoad = false, opts = {}) {
     const seq = ++navSeq;
-    if (state.playing) setPlaying(false);
     cancelHoverPreview();
 
     let meta;
@@ -5173,14 +5142,6 @@
     });
   });
 
-  timeMachineToggle.addEventListener("change", (e) => {
-    state.timeMachine = e.target.checked;
-    if (state.timeMachine && !state.dockShown) setDockOpen(true); // the years are in the bar at the bottom
-    if (!state.timeMachine && state.playing) setPlaying(false);
-    savePrefs();
-    renderAll();
-  });
-
   async function setViewOnly(on) {
     viewHeld = false;
     state.viewOnly = on;
@@ -5208,15 +5169,11 @@
   eraSlider.addEventListener("input", (e) => {
     state.sliderPos = Number(e.target.value);
     state.year = posToYear(state.sliderPos);
-    if (!state.timeMachine) {
-      state.timeMachine = true;
-      timeMachineToggle.checked = true;
-    }
+    state.timeMachine = true; // "All Eras" ends it
     savePrefs();
     renderAll();
   });
 
-  playPauseBtn.addEventListener("click", () => setPlaying(!state.playing));
   detailCard.addEventListener("mouseenter", cancelHoverPreview);
   closeDetailBtn.addEventListener("click", () => {
     cancelHoverPreview();
@@ -5268,9 +5225,9 @@
     updateBordersAndOverlays();
     savePrefs();
   });
-  document.getElementById("countryCardsBtn").addEventListener("click", (e) => {
+  document.getElementById("countryCardsBtn").addEventListener("click", () => {
     state.countryCards = !state.countryCards;
-    e.currentTarget.classList.toggle("is-active", state.countryCards);
+    syncCountryCards();
     openCountryCard(state.countryCards ? chosenCountry() : null); // shows at once what the switch does
     savePrefs();
   });
@@ -5444,7 +5401,6 @@
     state.placeGroup = "all";
     state.eraFilter = "all";
     if (state.rankMode !== "all") state.rankMode = "auto";
-    if (state.playing) setPlaying(false);
     state.timeMachine = false;
     state.sliderPos = 1000;
     state.year = posToYear(1000);
@@ -5688,7 +5644,6 @@
     const places = historyPlaces();
     if (quiz) stopQuiz();
     if (state.orbiting) setOrbiting(false);
-    if (state.playing) setPlaying(false);
     stopTour();
     stopSpeaking();
     closeFavorites();
@@ -6183,7 +6138,6 @@
     const visible = getFilteredLandmarks();
     if (!visible.length || !mlMap) return;
     if (state.orbiting) setOrbiting(false);
-    if (state.playing) setPlaying(false);
     if (hasRoundMap() && !roundMap) showRoundMap();
     setOptionsOpen(false);
     tourStops = [...visible]
@@ -6395,7 +6349,6 @@
     const run = { places, phase: "loading", set, was3D: quizRunning() ? quiz.was3D : state.is3D };
     quiz = run;
     if (state.orbiting) setOrbiting(false);
-    if (state.playing) setPlaying(false);
     stopTour();
     // Flat, with north up: a drag then moves the map, and nobody gets lost
     state.is3D = false;
@@ -6671,10 +6624,15 @@
   const thumbNextBtn = document.getElementById("thumbNextBtn");
   let thumbObserver = null;
 
+  // With the bar hidden this still says that the map shows one year only
+  function syncDockShowBtn() {
+    dockShowBtn.textContent = state.timeMachine ? `▴ Timeline · ${formatYear(state.year)}` : `▴ ${bottomDockEl.classList.contains("showing-timeline") ? "Timeline" : "Thumbnails"}`;
+  }
+
   // The bar with the thumbnails and the timeline can make way for the map
   function applyDock() {
     appShell.classList.toggle("dock-hidden", !state.dockShown);
-    dockShowBtn.textContent = `▴ ${bottomDockEl.classList.contains("showing-timeline") ? "Timeline" : "Thumbnails"}`;
+    syncDockShowBtn();
   }
 
   function setDockOpen(open) {
@@ -6695,6 +6653,8 @@
     dockShowBtn.focus({ preventScroll: true });
   });
   dockShowBtn.addEventListener("click", () => {
+    if (state.timeMachine) state.dockTab = "timeline"; // as it says
+    applyDockTab();
     setDockOpen(true);
     dockHideBtn.focus({ preventScroll: true });
   });

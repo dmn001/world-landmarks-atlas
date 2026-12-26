@@ -134,6 +134,7 @@ html, body {
 /* The open sidebar's filter pills already explain the colours, so the legend is not needed */
 .app-shell:not(.sidebar-collapsed) .map-legend { display: none; }
 .app-shell:not(.sidebar-collapsed) .map-stage { --hud-top: 52px; }
+.app-shell.flat .map-stage { --hud-h: 51px; }
 .mouse-hint.hidden { display: none; }
 
 /* Desktop: collapsed sidebar hands the full width to the map */
@@ -456,6 +457,7 @@ html, body {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
+  margin-top: 8px;
   font-size: calc(0.76rem * var(--text-scale));
 }
 
@@ -463,7 +465,7 @@ html, body {
 .toggle-label { position: relative; }
 .toggle-label input { position: absolute; opacity: 0; width: 34px; height: 19px; margin: 0; cursor: pointer; }
 .toggle-label input:focus-visible + .toggle-track { outline: 2px solid var(--accent); outline-offset: 2px; }
-.view-toggle { margin-top: 8px; font-size: calc(0.76rem * var(--text-scale)); }
+.view-toggle { font-size: calc(0.76rem * var(--text-scale)); }
 .toggle-track {
   width: 34px;
   height: 19px;
@@ -696,10 +698,13 @@ html, body {
 .photo-spots button.active { background: var(--accent-soft); color: var(--accent); }
 .menu-panel .text-size { margin-top: 4px; padding-top: 6px; border-top: 1px solid var(--border); }
 .menu-panel .text-size .action-btn { padding: 9px 12px; }
-/* Hover cards, beside Settings: often switched, so not inside it */
-#hoverCardsBtn { display: inline-flex; align-items: center; gap: 6px; }
-#hoverCardsBtn.is-active { background: transparent; color: var(--text-main); }
-#hoverCardsBtn:hover { background: rgba(var(--tint), 0.07); }
+/* The switches in the bar itself. Hover cards is beside Settings, as it is often switched */
+:is(#hoverCardsBtn, #toggle3dBtn) { display: inline-flex; align-items: center; justify-content: space-between; gap: 6px; }
+.map-actions :is(#hoverCardsBtn, #toggle3dBtn).is-active { background: transparent; color: var(--text-main); }
+.map-actions :is(#hoverCardsBtn, #toggle3dBtn):hover { background: rgba(var(--tint), 0.07); }
+@media (min-width: 901px) and (min-height: 501px) {
+  .app-shell.country-cards #aboutCountryBtn { display: none; }
+}
 /* A switch at the end of the row says on or off */
 .menu-panel > .action-btn.switch.is-active { background: transparent; color: var(--text-main); }
 .menu-panel > .action-btn.switch:hover { background: rgba(var(--tint), 0.07); }
@@ -1036,6 +1041,7 @@ html, body {
 .north-label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em; color: #f87171; line-height: 1; }
 .north-needle { display: grid; place-items: center; width: 20px; height: 20px; transition: transform 0.06s linear; }
 .hud-divider { height: 1px; background: var(--border); margin: 2px 3px; }
+.app-shell.flat :is(.camera-hud > :not(.north-btn), #orbitBtn) { display: none; }
 
 .mouse-hint {
   position: absolute;
@@ -1442,17 +1448,6 @@ body.resizing-dock {
 }
 .timeline-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 9px; flex-wrap: wrap; }
 .timeline-controls { display: flex; align-items: center; gap: 11px; }
-.play-btn {
-  padding: 6px 13px;
-  border-radius: 9px;
-  border: 1px solid var(--border-strong);
-  background: var(--accent-soft);
-  color: var(--accent);
-  font-weight: 600;
-  font-size: 0.79rem;
-  cursor: pointer;
-  min-width: 80px;
-}
 .year-readout { display: flex; align-items: baseline; gap: 9px; }
 .year-value { font-family: "Playfair Display", Georgia, serif; font-size: 1.18rem; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
 .era-caption { font-size: 0.75rem; color: var(--text-muted); }
@@ -2062,7 +2057,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .map-actions.open { display: block; }
   .action-group { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
   .action-group .action-btn { padding: 9px 8px; border-color: var(--border); }
-  .action-group .action-btn:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .action-group .action-btn:last-child:nth-child(odd), .app-shell.flat #copyLinkBtn { grid-column: 1 / -1; }
   .action-menu, .action-group + .action-menu { display: block; margin: 0; padding: 0; border: none; }
   .menu-btn { display: none; }
   #hoverCardsBtn { width: 100%; justify-content: space-between; margin-top: 6px; padding: 9px 10px; }
@@ -2107,7 +2102,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .map-actions.open { display: block; }
   .action-group { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
   .action-group .action-btn { padding: 9px 8px; border-color: var(--border); }
-  .action-group .action-btn:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .action-group .action-btn:last-child:nth-child(odd), .app-shell.flat #copyLinkBtn { grid-column: 1 / -1; }
   .action-menu, .action-group + .action-menu { display: block; margin: 0; padding: 0; border: none; }
   .menu-btn { display: none; }
   #hoverCardsBtn { width: 100%; justify-content: space-between; margin-top: 6px; padding: 9px 10px; }
@@ -2283,7 +2278,6 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .dock-panel { flex: none; }
   .thumb-strip { overscroll-behavior-x: contain; scrollbar-width: none; }
   .timeline-header { margin-bottom: 4px; gap: 6px; }
-  .play-btn { min-height: 38px; }
   .year-readout { min-width: 0; }
   .year-value { white-space: nowrap; }
   .timeline-controls { width: 100%; }
@@ -2415,7 +2409,6 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .era-chip { flex-shrink: 0; }
   #sortChronoBtn, #sortRankBtn { min-height: 32px; padding-inline: 10px; }
   #prevRegionBtn, #nextRegionBtn { min-height: 36px; min-width: 36px; }
-  .play-btn { min-height: 38px; }
   .thumb-controls { justify-content: center; }
   .year-slider { --thumb: 26px; height: 30px; }
   .close-btn { width: 38px; height: 38px; }
