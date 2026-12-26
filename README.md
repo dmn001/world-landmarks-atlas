@@ -82,6 +82,7 @@ python -m unittest discover -s tests -v
 - **Regions of 15 countries, such as China and Canada:** landmarks from the world atlas, with borders from the same Natural Earth file, written by `scripts/build_country_atlas.py`
 - **Outline of Gibraltar:** [geoBoundaries](https://www.geoboundaries.org/) (CC BY 4.0), simplified, written by `scripts/build_gibraltar.py`
 - **Outlines of 40 small countries and territories,** from Vatican City to Luxembourg: [Global LSIB Polygons Detailed](https://data.humdata.org/dataset/global-lsib-polygons-detailed) of the US Department of State (public domain), put in by `scripts/build_small_outlines.py`
+- **Disputed areas** follow one rule, the position of the United Nations and most countries: Crimea in Ukraine, the Golan Heights in Syria, East Jerusalem in Palestine and West Jerusalem in Israel
 - **Antarctica:** a chosen list of places from the same Wikidata store, written by `scripts/build_antarctica.py`
 - **Sizes of countries and regions:** measured from those outlines by `scripts/build_sizes.py`; for the smallest countries, from Wikidata
 - **Capital cities in the quiz:** [Natural Earth](https://www.naturalearthdata.com/) (`ne_10m_populated_places_simple`, Public Domain) with a few corrections, written by `scripts/build_capitals.py`

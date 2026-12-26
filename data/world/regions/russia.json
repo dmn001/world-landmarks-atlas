@@ -2,7 +2,7 @@
   "slug": "russia",
   "name": "Russia",
   "nation": "Europe",
-  "tagline": "Europe · 122 Notable Landmarks",
+  "tagline": "Europe · 116 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in Russia (Europe) in 3D.",
   "bbox": [
     -180,
@@ -84,27 +84,6 @@
       "notability": 71
     },
     {
-      "id": "russia-chersonesus",
-      "name": "Chersonesus",
-      "built": -500,
-      "yearDisplay": "500 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 44.611627,
-      "lng": 33.493302,
-      "location": "Russia, Europe",
-      "condition": "Ancient city in today's Sevastopol, Crimea",
-      "summary": "Chersonesus — Ancient city in today's Sevastopol, Crimea in Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chersonesus",
-      "notability": 104
-    },
-    {
       "id": "russia-tanais",
       "name": "Tanais",
       "built": -300,
@@ -126,27 +105,6 @@
       "notability": 71
     },
     {
-      "id": "russia-mangup",
-      "name": "Mangup",
-      "built": 300,
-      "yearDisplay": "300",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 44.593056,
-      "lng": 33.801389,
-      "location": "Russia, Europe",
-      "condition": "Medieval cave town and former capital of the Principality of Theodoro in Crimea",
-      "summary": "Mangup — Medieval cave town and former capital of the Principality of Theodoro in Crimea, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mangup",
-      "notability": 72
-    },
-    {
       "id": "russia-derbent",
       "name": "Derbent",
       "built": 438,
@@ -166,27 +124,6 @@
       "summary": "Derbent — UNESCO World Heritage Site · City in Dagestan, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Derbent",
       "notability": 164
-    },
-    {
-      "id": "russia-chufut-kale",
-      "name": "Chufut-Kale",
-      "built": 500,
-      "yearDisplay": "500",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 44.741028,
-      "lng": 33.924467,
-      "location": "Russia, Europe",
-      "condition": "Historic fortress in Crimea",
-      "summary": "Chufut-Kale — Historic fortress in Crimea, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chufut-Kale",
-      "notability": 71
     },
     {
       "id": "russia-k-nigsberg",
@@ -356,28 +293,6 @@
       "summary": "Red Square — The main square in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Red_Square",
       "notability": 147
-    },
-    {
-      "id": "russia-khan-s-palace",
-      "name": "Bakhchysarai Palace",
-      "aliases": "Khan's Palace",
-      "built": 1501,
-      "yearDisplay": "1501",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 44.748611,
-      "lng": 33.881944,
-      "location": "Russia, Europe",
-      "condition": "Former residence of the Crimean Khans in Bakhchysarai",
-      "summary": "Bakhchysarai Palace — Former residence of the Crimean Khans in Bakhchysarai, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bakhchysarai_Palace",
-      "notability": 74
     },
     {
       "id": "russia-cathedral-of-the-archangel",
@@ -1388,27 +1303,6 @@
       "notability": 86
     },
     {
-      "id": "russia-livadia-palace",
-      "name": "Livadia Palace",
-      "built": 1910,
-      "yearDisplay": "1910",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 44.467778,
-      "lng": 34.143611,
-      "location": "Russia, Europe",
-      "condition": "Palace on the Crimea",
-      "summary": "Livadia Palace — Palace on the Crimea, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Livadia_Palace",
-      "notability": 86
-    },
-    {
       "id": "russia-pushkin-museum-of-fine-arts",
       "name": "Pushkin Museum of Fine Arts",
       "built": 1912,
@@ -1428,27 +1322,6 @@
       "summary": "Pushkin Museum of Fine Arts — Museum of European art in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pushkin_Museum",
       "notability": 85
-    },
-    {
-      "id": "russia-swallow-s-nest",
-      "name": "Swallow's Nest",
-      "built": 1912,
-      "yearDisplay": "1912",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 44.43057,
-      "lng": 34.12851,
-      "location": "Russia, Europe",
-      "condition": "Decorative castle located between Yalta and Alupka on the Crimean peninsula",
-      "summary": "Swallow's Nest — Decorative castle located between Yalta and Alupka on the Crimean peninsula in Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Swallow's_Nest",
-      "notability": 75
     },
     {
       "id": "russia-kremlin-wall-necropolis",

@@ -251,8 +251,6 @@ COUNTRIES = {
             "Udmurt": "Udmurtia", "Moskovskaya": "Moscow Oblast", "Moskva": "Moscow",
             "Chukchi Autonomous Okrug": "Chukotka", "Khanty-Mansiy": "Khanty-Mansi", "Yamal-Nenets": "Yamalo-Nenets",
             "Yevrey": "Jewish Autonomous Oblast",
-            # Natural Earth draws who controls the land. Most countries recognise it as part of Ukraine.
-            "Crimea": "Crimea (disputed)", "Sevastopol": "Crimea (disputed)",
         },
         "groups": {
             "Central Russia": [
@@ -264,7 +262,7 @@ COUNTRIES = {
                 "Murmansk", "Nenets", "Novgorod", "Pskov", "Vologda",
             ],
             "Southern Russia": [
-                "Adygea", "Astrakhan", "Kalmykia", "Krasnodar Krai", "Rostov", "Volgograd", "Crimea (disputed)",
+                "Adygea", "Astrakhan", "Kalmykia", "Krasnodar Krai", "Rostov", "Volgograd",  # not Crimea, see build_disputed_areas.py
             ],
             "North Caucasus": [
                 "Chechnya", "Dagestan", "Ingushetia", "Kabardino-Balkaria", "Karachay-Cherkessia", "North Ossetia",

@@ -2,7 +2,7 @@
   "slug": "syria",
   "name": "Syria",
   "nation": "Asia",
-  "tagline": "Asia · 100 Notable Landmarks",
+  "tagline": "Asia · 108 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in Syria (Asia) in 3D.",
   "bbox": [
     35.7645,
@@ -1758,6 +1758,129 @@
       "notability": 52
     },
     {
+      "id": "syria-banias",
+      "name": "Banias",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 33.247222,
+      "lng": 35.693889,
+      "location": "Syria, Asia",
+      "condition": "Archaeological site in the Golan Heights, Syria",
+      "summary": "Banias — Archaeological site in the Golan Heights, Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Banias",
+      "notability": 58
+    },
+    {
+      "id": "syria-bethsaida",
+      "name": "Bethsaida",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 32.90995,
+      "lng": 35.630536,
+      "location": "Syria, Asia",
+      "condition": "Archaeological site in Syria",
+      "summary": "Bethsaida — Archaeological site in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bethsaida",
+      "notability": 86
+    },
+    {
+      "id": "syria-caesarea-philippi",
+      "name": "Caesarea Philippi",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 33.246111,
+      "lng": 35.693333,
+      "location": "Syria, Asia",
+      "condition": "Ancient Roman city in Syria",
+      "summary": "Caesarea Philippi — Ancient Roman city in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Caesarea_Philippi",
+      "notability": 46
+    },
+    {
+      "id": "syria-gamla",
+      "name": "Gamla",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 32.902778,
+      "lng": 35.740556,
+      "location": "Syria, Asia",
+      "condition": "Archaeological site in the occupied Golan Heights in Syria",
+      "summary": "Gamla — Archaeological site in the occupied Golan Heights in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gamla",
+      "notability": 49
+    },
+    {
+      "aliases": "Nimrod Castle",
+      "id": "syria-nimrod-fortress",
+      "name": "Nimrod Fortress",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "era": "industrial",
+      "lat": 33.252778,
+      "lng": 35.714722,
+      "location": "Syria, Asia",
+      "condition": "Medieval fortress situated in the occupied Golan Heights in Syria",
+      "summary": "Nimrod Fortress — Medieval fortress situated in the occupied Golan Heights in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nimrod_Castle",
+      "notability": 44
+    },
+    {
+      "id": "syria-rujm-el-hiri",
+      "name": "Rujm el-Hiri",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 32.908611,
+      "lng": 35.801111,
+      "location": "Syria, Asia",
+      "condition": "Monument in the Golan Heights, Syria",
+      "summary": "Rujm el-Hiri — Monument in the Golan Heights, Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rujm_el-Hiri",
+      "notability": 48
+    },
+    {
       "id": "syria-khalid-ibn-al-walid-mosque",
       "name": "Khalid ibn al-Walid Mosque",
       "built": 1908,
@@ -1914,6 +2037,47 @@
       "summary": "Sabkhat al-Jabbul — Lake in Syria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sabkhat_al-Jabbul",
       "notability": 44
+    },
+    {
+      "aliases": "Banias River",
+      "id": "syria-banyas",
+      "name": "Banyas",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 33.2484,
+      "lng": 35.6945,
+      "location": "Syria, Asia",
+      "condition": "River in Syria",
+      "summary": "Banyas — River in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Banias_River",
+      "notability": 46
+    },
+    {
+      "id": "syria-mount-hermon",
+      "name": "Mount Hermon",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 33.4,
+      "lng": 35.85,
+      "location": "Syria, Asia",
+      "condition": "Mountain range in Syria and Lebanon",
+      "summary": "Mount Hermon — Mountain range in Syria and Lebanon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Hermon",
+      "notability": 106
     },
     {
       "id": "syria-abbasiyyin-stadium",

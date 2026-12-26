@@ -3,7 +3,11 @@
 The export sorted places by rough borders, so stadiums in Sochi came under Georgia and the centre of Macao under China. The
 places to move are in data/country-fixes.json, by Wikipedia article. Each lies inside the borders of its new country (or
 on its coast), and Wikidata names that country only. Not in the list: mountains, bridges and lakes that belong to both sides,
-and places in disputed areas. "text" is a new description, where the old one names the wrong country or repeats itself.
+and places where the two do not agree. "text" is a new description, where the old one names the wrong country or repeats itself.
+
+Disputed areas follow one rule, the position of the United Nations and most countries: Crimea is in Ukraine, the Golan Heights
+in Syria, East Jerusalem with the Old City in Palestine and West Jerusalem in Israel. Descriptions of places in Jerusalem
+name the city and no country, also those that stay where they are ("from" and "to" are the same).
 
     python scripts/apply_country_fixes.py [--dry-run]
 
@@ -108,6 +112,13 @@ def main() -> None:
 
     for title, fix in fixes.items():
         old, new = fix["from"], fix["to"]
+        if old == new:
+            for place in [*world.region(old)["landmarks"], *(row for row in world.extras if row["regionSlug"] == old)]:
+                if article(place) == title and place["condition"] != fix["text"]:
+                    place |= {"condition": fix["text"]} | ({"summary": summary(place["name"], fix["text"])} if "summary" in place else {})
+                    done += 1
+                    print(f"{old}: {place['name']} — {fix['text']}")
+            continue
         found = world.take(old, lambda place: article(place) == title)
         if not found:
             there = [p for p in [*world.region(new)["landmarks"], *(r for r in world.extras if r["regionSlug"] == new)] if article(p) == title]

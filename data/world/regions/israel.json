@@ -2,7 +2,7 @@
   "slug": "israel",
   "name": "Israel",
   "nation": "Asia",
-  "tagline": "Asia · 100 Notable Landmarks",
+  "tagline": "Asia · 117 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in Israel (Asia) in 3D.",
   "bbox": [
     34.2453,
@@ -145,6 +145,27 @@
       "summary": "Caesarea Maritima — Ancient Levantine city in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Caesarea_Maritima",
       "notability": 100
+    },
+    {
+      "aliases": "Monastery of the Cross",
+      "id": "israel-monastery-of-the-holy-cross",
+      "name": "Monastery of the Holy Cross",
+      "built": 400,
+      "yearDisplay": "400",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 31.7721,
+      "lng": 35.208,
+      "location": "Israel, Asia",
+      "condition": "Monastery in Jerusalem",
+      "summary": "Monastery of the Holy Cross — Monastery in Jerusalem.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_the_Cross",
+      "notability": 53
     },
     {
       "id": "israel-belvoir-fortress",
@@ -396,47 +417,6 @@
       "notability": 72
     },
     {
-      "id": "israel-banias",
-      "name": "Banias",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 33.247222,
-      "lng": 35.693889,
-      "location": "Israel, Asia",
-      "condition": "Archaeological site in the Golan Heights",
-      "summary": "Banias — Archaeological site in the Golan Heights, Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Banias",
-      "notability": 58
-    },
-    {
-      "id": "israel-bethsaida",
-      "name": "Bethsaida",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 32.90995,
-      "lng": 35.630536,
-      "location": "Israel, Asia",
-      "condition": "Archaeological site in Israel",
-      "summary": "Bethsaida — Archaeological site in Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bethsaida",
-      "notability": 86
-    },
-    {
       "id": "israel-bloomfield-stadium",
       "name": "Bloomfield Stadium",
       "built": 1850,
@@ -455,26 +435,6 @@
       "summary": "Bloomfield Stadium — Football stadium in Tel Aviv, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bloomfield_Stadium",
       "notability": 60
-    },
-    {
-      "id": "israel-caesarea-philippi",
-      "name": "Caesarea Philippi",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 33.246111,
-      "lng": 35.693333,
-      "location": "Israel, Asia",
-      "condition": "Ancient Roman city",
-      "summary": "Caesarea Philippi — Ancient Roman city in Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Caesarea_Philippi",
-      "notability": 46
     },
     {
       "id": "israel-daughters-of-jacob-bridge",
@@ -535,26 +495,6 @@
       "summary": "Ekron — Archaeological site in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ekron",
       "notability": 64
-    },
-    {
-      "id": "israel-gamla",
-      "name": "Gamla",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 32.902778,
-      "lng": 35.740556,
-      "location": "Israel, Asia",
-      "condition": "Archaeological site in the occupied Golan Heights",
-      "summary": "Gamla — Archaeological site in the occupied Golan Heights in Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gamla",
-      "notability": 49
     },
     {
       "id": "israel-gath",
@@ -847,28 +787,6 @@
       "notability": 75
     },
     {
-      "id": "israel-nimrod-fortress",
-      "name": "Nimrod Fortress",
-      "aliases": "Nimrod Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "nature"
-      ],
-      "era": "industrial",
-      "lat": 33.252778,
-      "lng": 35.714722,
-      "location": "Israel, Asia",
-      "condition": "Medieval fortress situated in the occupied Golan Heights",
-      "summary": "Nimrod Fortress — Medieval fortress situated in the occupied Golan Heights in Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nimrod_Castle",
-      "notability": 44
-    },
-    {
       "id": "israel-ohalo",
       "name": "Ohalo",
       "aliases": "Ohalo II",
@@ -931,26 +849,6 @@
       "summary": "Rehov — Tel in northern Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tel_Rehov",
       "notability": 45
-    },
-    {
-      "id": "israel-rujm-el-hiri",
-      "name": "Rujm el-Hiri",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 32.908611,
-      "lng": 35.801111,
-      "location": "Israel, Asia",
-      "condition": "Monument in the Golan Heights",
-      "summary": "Rujm el-Hiri — Monument in the Golan Heights, Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rujm_el-Hiri",
-      "notability": 48
     },
     {
       "id": "israel-sepphoris",
@@ -1201,6 +1099,102 @@
       "notability": 93
     },
     {
+      "id": "israel-cenacle",
+      "name": "Cenacle",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 31.771764,
+      "lng": 35.229167,
+      "location": "Israel, Asia",
+      "condition": "In Christian tradition, the room in which the Last Supper was held in Jerusalem",
+      "summary": "Cenacle — In Christian tradition, the room in which the Last Supper was held in Jerusalem.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cenacle",
+      "notability": 66
+    },
+    {
+      "id": "israel-jerusalem-chords-bridge",
+      "name": "Jerusalem Chords Bridge",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 31.788986,
+      "lng": 35.200108,
+      "location": "Israel, Asia",
+      "condition": "Bridge in Jerusalem",
+      "summary": "Jerusalem Chords Bridge — Bridge in Jerusalem.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chords_Bridge",
+      "notability": 53
+    },
+    {
+      "id": "israel-jaffa-road",
+      "name": "Jaffa Road",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "industrial",
+      "lat": 31.786442,
+      "lng": 35.210108,
+      "location": "Israel, Asia",
+      "condition": "Major thoroughfare in Jerusalem",
+      "summary": "Jaffa Road — Major thoroughfare in Jerusalem.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jaffa_Road",
+      "notability": 47
+    },
+    {
+      "id": "israel-kiriath-jearim",
+      "name": "Kiriath-Jearim",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 31.808957,
+      "lng": 35.10378,
+      "location": "Israel, Asia",
+      "condition": "Archaeological tell in Israel",
+      "summary": "Kiriath-Jearim — Archaeological tell in Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kiriath-Jearim",
+      "notability": 48
+    },
+    {
+      "id": "israel-russian-compound-in-jerusalem",
+      "name": "Russian Compound in Jerusalem",
+      "built": 1857,
+      "yearDisplay": "1857",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 31.782075,
+      "lng": 35.221714,
+      "location": "Israel, Asia",
+      "condition": "Church building in Jerusalem",
+      "summary": "Russian Compound in Jerusalem — Church building in Jerusalem.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Russian_Compound",
+      "notability": 48
+    },
+    {
       "id": "israel-church-of-saint-george",
       "name": "Church of Saint George",
       "built": 1872,
@@ -1219,6 +1213,27 @@
       "summary": "Church of Saint George — Church building in Lod, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Saint_George_(Lod)",
       "notability": 47
+    },
+    {
+      "id": "israel-national-library-of-israel",
+      "name": "National Library of Israel",
+      "built": 1892,
+      "yearDisplay": "1892",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 31.777466,
+      "lng": 35.20319,
+      "location": "Israel, Asia",
+      "condition": "National library in Jerusalem",
+      "summary": "National Library of Israel — National library in Jerusalem.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Library_of_Israel",
+      "notability": 114
     },
     {
       "id": "israel-trumpeldor-cemetery",
@@ -1297,6 +1312,26 @@
       "notability": 55
     },
     {
+      "id": "israel-zion-square",
+      "name": "Zion Square",
+      "built": 1924,
+      "yearDisplay": "1924",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 31.782036,
+      "lng": 35.219614,
+      "location": "Israel, Asia",
+      "condition": "Public square in Jerusalem",
+      "summary": "Zion Square — Public square in Jerusalem.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zion_Square",
+      "notability": 43
+    },
+    {
       "id": "israel-independence-hall",
       "name": "Independence Hall",
       "built": 1930,
@@ -1316,6 +1351,26 @@
       "summary": "Independence Hall — Building in Tel Aviv, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Independence_Hall_(Israel)",
       "notability": 45
+    },
+    {
+      "id": "israel-king-david-hotel",
+      "name": "King David Hotel",
+      "built": 1931,
+      "yearDisplay": "1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 31.774444,
+      "lng": 35.222222,
+      "location": "Israel, Asia",
+      "condition": "Hotel in Jerusalem",
+      "summary": "King David Hotel — Hotel in Jerusalem.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/King_David_Hotel",
+      "notability": 65
     },
     {
       "id": "israel-expo-tel-aviv",
@@ -1417,6 +1472,26 @@
       "notability": 47
     },
     {
+      "id": "israel-beit-aghion",
+      "name": "Beit Aghion",
+      "built": 1938,
+      "yearDisplay": "1938",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 31.773441,
+      "lng": 35.217394,
+      "location": "Israel, Asia",
+      "condition": "Official residence of the Prime Minister of Israel",
+      "summary": "Beit Aghion — Official residence of the Prime Minister of Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beit_Aghion",
+      "notability": 59
+    },
+    {
       "id": "israel-jerusalem-biblical-zoo",
       "name": "Jerusalem Biblical Zoo",
       "built": 1940,
@@ -1437,6 +1512,26 @@
       "notability": 45
     },
     {
+      "id": "israel-mount-herzl",
+      "name": "Mount Herzl",
+      "built": 1948,
+      "yearDisplay": "1948",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 31.774117,
+      "lng": 35.180567,
+      "location": "Israel, Asia",
+      "condition": "Site of Israel's national cemetery in Jerusalem",
+      "summary": "Mount Herzl — Site of Israel's national cemetery in Jerusalem.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Herzl",
+      "notability": 85
+    },
+    {
       "id": "israel-ayalon-prison",
       "name": "Ayalon Prison",
       "built": 1950,
@@ -1453,27 +1548,6 @@
       "summary": "Ayalon Prison — Prison in Ramla, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ayalon_Prison",
       "notability": 45
-    },
-    {
-      "id": "israel-banyas",
-      "name": "Banyas",
-      "aliases": "Banias River",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 33.2484,
-      "lng": 35.6945,
-      "location": "Israel, Asia",
-      "condition": "River",
-      "summary": "Banyas — River in Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Banias_River",
-      "notability": 46
     },
     {
       "id": "israel-beit-guvrin-national-park",
@@ -1575,26 +1649,6 @@
       "summary": "Mount Arbel — Israeli mountain in The Lower Galilee near Tiberias, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Arbel",
       "notability": 51
-    },
-    {
-      "id": "israel-mount-hermon",
-      "name": "Mount Hermon",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 33.4,
-      "lng": 35.85,
-      "location": "Israel, Asia",
-      "condition": "Mountain range in Syria and Lebanon",
-      "summary": "Mount Hermon — Mountain range in Syria and Lebanon, Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Hermon",
-      "notability": 106
     },
     {
       "id": "israel-meron",
@@ -1718,6 +1772,46 @@
       "notability": 140
     },
     {
+      "id": "israel-mount-scopus",
+      "name": "Mount Scopus",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 31.7925,
+      "lng": 35.244167,
+      "location": "Israel, Asia",
+      "condition": "Mountain in East Jerusalem",
+      "summary": "Mount Scopus — Mountain in East Jerusalem.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Scopus",
+      "notability": 86
+    },
+    {
+      "id": "israel-mount-zion",
+      "name": "Mount Zion",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 31.771667,
+      "lng": 35.228611,
+      "location": "Israel, Asia",
+      "condition": "Hill in Jerusalem",
+      "summary": "Mount Zion — Hill in Jerusalem.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Zion",
+      "notability": 105
+    },
+    {
       "id": "israel-ramat-gan-stadium",
       "name": "Ramat Gan Stadium",
       "built": 1951,
@@ -1736,6 +1830,44 @@
       "summary": "Ramat Gan Stadium — Football stadium in the Tel Aviv District, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramat_Gan_Stadium",
       "notability": 56
+    },
+    {
+      "id": "israel-har-hamenuchot",
+      "name": "Har HaMenuchot",
+      "built": 1951,
+      "yearDisplay": "1951",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 31.798133,
+      "lng": 35.177728,
+      "location": "Israel, Asia",
+      "condition": "Mountain and cemetery in Jerusalem",
+      "summary": "Har HaMenuchot — Mountain and cemetery in Jerusalem.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Har_HaMenuchot",
+      "notability": 52
+    },
+    {
+      "id": "israel-yad-vashem",
+      "name": "Yad Vashem",
+      "built": 1953,
+      "yearDisplay": "1953",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 31.774424,
+      "lng": 35.177248,
+      "location": "Israel, Asia",
+      "condition": "Israel's official memorial to the Jewish victims of the Holocaust",
+      "summary": "Yad Vashem — Israel's official memorial to the Jewish victims of the Holocaust.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yad_Vashem",
+      "notability": 103
     },
     {
       "id": "israel-church-of-the-visitation",
@@ -1816,6 +1948,24 @@
       "notability": 54
     },
     {
+      "id": "israel-international-convention-center",
+      "name": "International Convention Center",
+      "built": 1963,
+      "yearDisplay": "1963",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 31.7862,
+      "lng": 35.2027,
+      "location": "Israel, Asia",
+      "condition": "Concert and congress hall in Jerusalem",
+      "summary": "International Convention Center — Concert and congress hall in Jerusalem.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/International_Convention_Center_(Jerusalem)",
+      "notability": 53
+    },
+    {
       "id": "israel-rabin-square",
       "name": "Rabin Square",
       "built": 1964,
@@ -1836,6 +1986,44 @@
       "notability": 50
     },
     {
+      "id": "israel-israel-museum",
+      "name": "Israel Museum",
+      "built": 1965,
+      "yearDisplay": "1965",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 31.7725,
+      "lng": 35.204167,
+      "location": "Israel, Asia",
+      "condition": "National museum of the state of Israel in Jerusalem",
+      "summary": "Israel Museum — National museum of the state of Israel in Jerusalem.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Israel_Museum",
+      "notability": 125
+    },
+    {
+      "id": "israel-shrine-of-the-book",
+      "name": "Shrine of the Book",
+      "built": 1965,
+      "yearDisplay": "1965",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 31.773333,
+      "lng": 35.202778,
+      "location": "Israel, Asia",
+      "condition": "Building in the Israel Museum in Jerusalem",
+      "summary": "Shrine of the Book — Building in the Israel Museum in Jerusalem.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shrine_of_the_Book",
+      "notability": 61
+    },
+    {
       "id": "israel-basilica-of-the-annunciation",
       "name": "Basilica of the Annunciation",
       "built": 1969,
@@ -1852,6 +2040,24 @@
       "summary": "Basilica of the Annunciation — Minor basilica in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_the_Annunciation",
       "notability": 65
+    },
+    {
+      "id": "israel-beit-hanassi",
+      "name": "Beit HaNassi",
+      "built": 1971,
+      "yearDisplay": "1971",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 31.769722,
+      "lng": 35.214167,
+      "location": "Israel, Asia",
+      "condition": "Official residence of the President of Israel",
+      "summary": "Beit HaNassi — Official residence of the President of Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beit_HaNassi",
+      "notability": 54
     },
     {
       "id": "israel-yarkon-park",
@@ -1933,6 +2139,26 @@
       "notability": 50
     },
     {
+      "id": "israel-yad-la-shiryon",
+      "name": "Yad La-Shiryon",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 31.8381,
+      "lng": 34.9804,
+      "location": "Israel, Asia",
+      "condition": "Military museum in Latrun, Israel",
+      "summary": "Yad La-Shiryon — Military museum in Latrun, Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yad_La-Shiryon",
+      "notability": 47
+    },
+    {
       "id": "israel-museum-of-philistine-culture",
       "name": "Museum of Philistine Culture",
       "built": 1990,
@@ -1967,10 +2193,51 @@
       "lat": 31.751167,
       "lng": 35.190617,
       "location": "Israel, Asia",
-      "condition": "Football stadium in Jerusalem, Israel",
-      "summary": "Teddy Stadium — Football stadium in Jerusalem, Israel.",
+      "condition": "Football stadium in Jerusalem",
+      "summary": "Teddy Stadium — Football stadium in Jerusalem.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Teddy_Stadium",
       "notability": 62
+    },
+    {
+      "id": "israel-bible-lands-museum",
+      "name": "Bible Lands Museum",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 31.774955,
+      "lng": 35.202476,
+      "location": "Israel, Asia",
+      "condition": "Аchaeological museum in Jerusalem",
+      "summary": "Bible Lands Museum — Аchaeological museum in Jerusalem.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bible_Lands_Museum",
+      "notability": 89
+    },
+    {
+      "id": "israel-heichal-shlomo",
+      "name": "Heichal Shlomo",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 31.775789,
+      "lng": 35.216911,
+      "location": "Israel, Asia",
+      "condition": "Former seat of the Chief Rabbinate of Israel, located adjacent to the Great Synagogue on King George Street, Jerusalem",
+      "summary": "Heichal Shlomo — Former seat of the Chief Rabbinate of Israel, located adjacent to the Great Synagogue on King George Street, Jerusalem.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Heichal_Shlomo",
+      "notability": 43
     },
     {
       "id": "israel-azrieli-center",
@@ -2007,6 +2274,64 @@
       "summary": "Moshe Aviv Tower — Skyscraper in Ramat Gan, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Moshe_Aviv_Tower",
       "notability": 49
+    },
+    {
+      "aliases": "Belz Great Synagogue",
+      "id": "israel-belz-beis-hamedrash-hagadol",
+      "name": "Belz Beis HaMedrash HaGadol",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 31.797122,
+      "lng": 35.207608,
+      "location": "Israel, Asia",
+      "condition": "Large Hasidic synagogue in Jerusalem",
+      "summary": "Belz Beis HaMedrash HaGadol — Large Hasidic synagogue in Jerusalem.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Belz_Great_Synagogue",
+      "notability": 44
+    },
+    {
+      "id": "israel-mini-israel",
+      "name": "Mini Israel",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 31.842165,
+      "lng": 34.968367,
+      "location": "Israel, Asia",
+      "condition": "Miniature park in Israel",
+      "summary": "Mini Israel — Miniature park in Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mini_Israel",
+      "notability": 69
+    },
+    {
+      "aliases": "Garden of the Missing in Action",
+      "id": "israel-garden-of-the-missing-soldiers",
+      "name": "Garden of the Missing Soldiers",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 31.776161,
+      "lng": 35.179706,
+      "location": "Israel, Asia",
+      "condition": "Garden on Mount Herzl in Jerusalem, in memory of Israeli soldiers whose burial place is unknown",
+      "summary": "Garden of the Missing Soldiers — Garden on Mount Herzl in Jerusalem, in memory of Israeli soldiers whose burial place is unknown.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Garden_of_the_Missing_in_Action",
+      "notability": 44
     },
     {
       "id": "israel-netanya-stadium",

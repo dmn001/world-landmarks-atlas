@@ -540,6 +540,24 @@ class ServedExtrasTest(unittest.TestCase):
             strangers = [t for p in [*load_all_landmarks(atlas), *rows] if (t := title_of(p["wikipediaUrl"])) in fixes and fixes[t]["from"] == atlas]
             self.assertEqual(strangers, [], atlas)
 
+    def test_disputed_areas_follow_one_rule(self) -> None:
+        """The position of the United Nations and most countries, for the outlines and the places alike"""
+        client = app.test_client()
+        shapes = {f["properties"]["slug"]: f["geometry"] for f in client.get("/api/atlas/world/borders").get_json()["features"]}
+        for what, lng, lat, slug in (
+            ("Crimea", 34.1, 44.95, "ukraine"), ("Golan Heights", 35.69, 32.99, "syria"), ("Old City of Jerusalem", 35.2345, 31.7767, "palestine"),
+            ("West Jerusalem", 35.205, 31.777, "israel"), ("Hebron", 35.1, 31.53, "palestine"), ("Haifa", 35.0, 32.8, "israel"),
+        ):
+            homes = [name for name in ("ukraine", "russia", "syria", "israel", "palestine") if point_in_geom(lng, lat, shapes[name])]
+            self.assertEqual(homes, [slug], f"{what}: run scripts/build_disputed_areas.py")
+        fields, tiles = load_extra_tiles("world")
+        rows = [dict(zip(fields, row)) for tile in tiles.values() for row in tile]
+        places = {p["name"]: p for p in [*rows, *load_all_landmarks("world")] if p["regionSlug"] in ("ukraine", "russia", "syria", "israel", "palestine")}
+        for name, slug in {"Livadia Palace": "ukraine", "Or Qapi": "ukraine", "Nimrod Fortress": "syria", "Yad Vashem": "israel", "Western Wall": "palestine", "Zion Gate": "palestine"}.items():
+            self.assertEqual(places[name]["regionSlug"], slug, name)
+        self.assertEqual(places["Knesset building"]["condition"], "Building in Jerusalem")
+        self.assertNotIn("crimea-disputed", [r["slug"] for g in client.get("/api/atlas/russia/meta").get_json()["grouped"] for r in g["items"]])
+
     def test_small_countries_have_true_outlines(self) -> None:
         client = app.test_client()
         shapes = {f["properties"]["slug"]: f["geometry"] for f in client.get("/api/atlas/world/borders").get_json()["features"]}

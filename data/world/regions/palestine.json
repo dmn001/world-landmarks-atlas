@@ -230,27 +230,6 @@
       "notability": 127
     },
     {
-      "id": "palestine-monastery-of-the-holy-cross",
-      "name": "Monastery of the Holy Cross",
-      "aliases": "Monastery of the Cross",
-      "built": 400,
-      "yearDisplay": "400",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 31.7721,
-      "lng": 35.208,
-      "location": "Palestine, Asia",
-      "condition": "Monastery in Jerusalem, Israel",
-      "summary": "Monastery of the Holy Cross — Monastery in Jerusalem, Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_the_Cross",
-      "notability": 53
-    },
-    {
       "id": "palestine-holy-lavra-of-saint-sabbas",
       "name": "Holy Lavra of Saint Sabbas",
       "aliases": "Mar Saba",
@@ -291,6 +270,26 @@
       "summary": "St. George's Monastery — Monastery in Wadi Qelt, West Bank, Palestine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_Saint_George_of_Choziba",
       "notability": 49
+    },
+    {
+      "id": "palestine-gaza-synagogue",
+      "name": "Gaza synagogue",
+      "built": 508,
+      "yearDisplay": "508",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 31.520533,
+      "lng": 34.432547,
+      "condition": "Ancient synagogue in Palestine",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gaza_synagogue",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Gaza synagogue — Ancient synagogue in Palestine."
     },
     {
       "id": "palestine-dome-of-the-rock",
@@ -355,6 +354,26 @@
       "notability": 55
     },
     {
+      "id": "palestine-huldah-gates",
+      "name": "Huldah Gates",
+      "built": 1034,
+      "yearDisplay": "1034",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "medieval",
+      "lat": 31.775944,
+      "lng": 35.236611,
+      "condition": "Gate of the Old City of Jerusalem",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Huldah_Gates",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Huldah Gates — Gate of the Old City of Jerusalem."
+    },
+    {
       "id": "palestine-church-of-saint-porphyrius",
       "name": "Church of Saint Porphyrius",
       "built": 1101,
@@ -390,8 +409,8 @@
       "lat": 31.7814,
       "lng": 35.236447,
       "location": "Palestine, Asia",
-      "condition": "Archaeological site in Israel",
-      "summary": "Saint Anne's Church — Archaeological site in Israel.",
+      "condition": "Archaeological site in Jerusalem",
+      "summary": "Saint Anne's Church — Archaeological site in Jerusalem.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Saint_Anne,_Jerusalem",
       "notability": 49
     },
@@ -537,6 +556,46 @@
       "notability": 66
     },
     {
+      "id": "palestine-zion-gate",
+      "name": "Zion Gate",
+      "built": 1540,
+      "yearDisplay": "1540",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "renaissance",
+      "lat": 31.772864,
+      "lng": 35.229517,
+      "condition": "One of seven open Gates in Jerusalem's Old City Walls",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zion_Gate",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Zion Gate — One of seven open Gates in Jerusalem's Old City Walls."
+    },
+    {
+      "id": "palestine-christ-church-jerusalem",
+      "name": "Christ Church, Jerusalem",
+      "built": 1849,
+      "yearDisplay": "1849",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 31.775833,
+      "lng": 35.229167,
+      "condition": "Church in East Jerusalem",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Christ_Church,_Jerusalem",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Christ Church, Jerusalem — Church in East Jerusalem."
+    },
+    {
       "id": "palestine-aelia-capitolina",
       "name": "Aelia Capitolina",
       "built": 1850,
@@ -555,27 +614,6 @@
       "summary": "Aelia Capitolina — Former Roman colony in Palestine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aelia_Capitolina",
       "notability": 69
-    },
-    {
-      "id": "palestine-al-maghtas",
-      "name": "Al Maghtas",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 31.837222,
-      "lng": 35.550278,
-      "location": "Palestine, Asia",
-      "condition": "UNESCO World Heritage Site · Archaeological site",
-      "summary": "Al Maghtas — UNESCO World Heritage Site · Archaeological site in Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Maghtas",
-      "notability": 102
     },
     {
       "id": "palestine-cavern-of-the-patriarchs",
@@ -599,26 +637,6 @@
       "summary": "Cave of the Patriarchs — Series of caves located in the heart of the old city of Hebron in Palestine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cave_of_the_Patriarchs",
       "notability": 96
-    },
-    {
-      "id": "palestine-cenacle",
-      "name": "Cenacle",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 31.771764,
-      "lng": 35.229167,
-      "location": "Palestine, Asia",
-      "condition": "In Christian tradition, the room in which the Last Supper was held",
-      "summary": "Cenacle — In Christian tradition, the room in which the Last Supper was held in Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cenacle",
-      "notability": 66
     },
     {
       "id": "palestine-faisal-al-husseini-international-stadium",
@@ -782,62 +800,6 @@
       "summary": "Jacob's Well — Biblical place at the West Bank.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jacob's_Well",
       "notability": 61
-    },
-    {
-      "id": "palestine-jaffa-road",
-      "name": "Jaffa Road",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "industrial",
-      "lat": 31.786442,
-      "lng": 35.210108,
-      "location": "Palestine, Asia",
-      "condition": "Major thoroughfare in Jerusalem",
-      "summary": "Jaffa Road — Major thoroughfare in Jerusalem, Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jaffa_Road",
-      "notability": 47
-    },
-    {
-      "id": "palestine-jerusalem-chords-bridge",
-      "name": "Jerusalem Chords Bridge",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 31.788986,
-      "lng": 35.200108,
-      "location": "Palestine, Asia",
-      "condition": "Bridge in Jerusalem, Israel",
-      "summary": "Jerusalem Chords Bridge — Bridge in Jerusalem, Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chords_Bridge",
-      "notability": 53
-    },
-    {
-      "id": "palestine-kiriath-jearim",
-      "name": "Kiriath-Jearim",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 31.808957,
-      "lng": 35.10378,
-      "location": "Palestine, Asia",
-      "condition": "Archaeological tell",
-      "summary": "Kiriath-Jearim — Archaeological tell in Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kiriath-Jearim",
-      "notability": 48
     },
     {
       "id": "palestine-masjid-al-aqsa",
@@ -1083,8 +1045,8 @@
       "lat": 31.751403,
       "lng": 35.235197,
       "location": "Palestine, Asia",
-      "condition": "Grave south of Jerusalem, Israel",
-      "summary": "Talpiot Tomb — Grave south of Jerusalem, Israel.",
+      "condition": "Grave south of Jerusalem",
+      "summary": "Talpiot Tomb — Grave south of Jerusalem.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Talpiot_Tomb",
       "notability": 53
     },
@@ -1232,24 +1194,287 @@
       "notability": 58
     },
     {
-      "id": "palestine-russian-compound-in-jerusalem",
-      "name": "Russian Compound in Jerusalem",
-      "built": 1857,
-      "yearDisplay": "1857",
+      "id": "palestine-betar",
+      "name": "Betar",
+      "built": 1850,
+      "yearDisplay": "Historic",
       "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 31.73,
+      "lng": 35.135556,
+      "condition": "Last Judah's fort held in the Bar Kokhba's revolt and adjacent modern locations in Palestine",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Betar_(ancient_city)",
+      "notability": 40,
       "themes": [
         "historic"
       ],
-      "era": "industrial",
-      "lat": 31.782075,
-      "lng": 35.221714,
       "location": "Palestine, Asia",
-      "condition": "Church building in Jerusalem, Israel",
-      "summary": "Russian Compound in Jerusalem — Church building in Jerusalem, Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Russian_Compound",
-      "notability": 48
+      "summary": "Betar — Last Judah's fort held in the Bar Kokhba's revolt and adjacent modern locations in Palestine."
+    },
+    {
+      "id": "palestine-susya",
+      "name": "Susya",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 31.391853,
+      "lng": 35.112347,
+      "condition": "Ancient city near Mount Hebron, Judea, or Al Khalil Mountains in Palestine",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Susya",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Susya — Ancient city near Mount Hebron, Judea, or Al Khalil Mountains in Palestine."
+    },
+    {
+      "id": "palestine-western-wall-plaza",
+      "name": "Western Wall Plaza",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 31.776481,
+      "lng": 35.233667,
+      "condition": "Public square in the Old City of Jerusalem",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Western_Wall_Plaza",
+      "notability": 65,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Western Wall Plaza — Public square in the Old City of Jerusalem."
+    },
+    {
+      "aliases": "Solomon's Stables",
+      "id": "palestine-marwani-mosque",
+      "name": "Marwani Mosque",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 31.776389,
+      "lng": 35.236944,
+      "condition": "Underground vaulted space within the Temple Mount of Jerusalem, currently as a Muslim prayer hall",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Solomon's_Stables",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Marwani Mosque — Underground vaulted space within the Temple Mount of Jerusalem, currently as a Muslim prayer hall."
+    },
+    {
+      "id": "palestine-tomb-of-zechariah",
+      "name": "Tomb of Zechariah",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 31.776236,
+      "lng": 35.239119,
+      "condition": "Tomb in East Jerusalem",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Zechariah",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Tomb of Zechariah — Tomb in East Jerusalem."
+    },
+    {
+      "id": "palestine-chapel-of-saint-helena-jerusalem",
+      "name": "Chapel of Saint Helena, Jerusalem",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 31.778444,
+      "lng": 35.22975,
+      "condition": "Church building in Jerusalem",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chapel_of_Saint_Helena,_Jerusalem",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Chapel of Saint Helena, Jerusalem — Church building in Jerusalem."
+    },
+    {
+      "id": "palestine-sayed-al-hashim-mosque",
+      "name": "Sayed al-Hashim Mosque",
+      "built": 1850,
+      "yearDisplay": "1850",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 31.508056,
+      "lng": 34.463347,
+      "condition": "Mosque in Gaza Strip, Palestine",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sayed_al-Hashim_Mosque",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Sayed al-Hashim Mosque — Mosque in Gaza Strip, Palestine."
+    },
+    {
+      "id": "palestine-shuqba-cave",
+      "name": "Shuqba cave",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 31.981944,
+      "lng": 35.043611,
+      "condition": "Cave and archaeological site in the West Bank",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shuqba_Cave",
+      "notability": 42,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Shuqba cave — Cave and archaeological site in the West Bank."
+    },
+    {
+      "aliases": "Tel Dothan",
+      "id": "palestine-dothan",
+      "name": "Dothan",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 32.413528,
+      "lng": 35.239861,
+      "condition": "Biblical city and archaeological site in Palestine",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tel_Dothan",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Dothan — Biblical city and archaeological site in Palestine."
+    },
+    {
+      "aliases": "Chapel of the Shepherds' Field",
+      "id": "palestine-shepherds-field-chapel",
+      "name": "Shepherds' Field Chapel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 31.707306,
+      "lng": 35.230111,
+      "condition": "Roman Catholic chapel in Bethlehem, Palestine",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chapel_of_the_Shepherds'_Field",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Shepherds' Field Chapel — Roman Catholic chapel in Bethlehem, Palestine."
+    },
+    {
+      "id": "palestine-tomb-of-lazarus",
+      "name": "Tomb of Lazarus",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 31.771661,
+      "lng": 35.255903,
+      "condition": "Place of pilgrimage in Palestine",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Lazarus",
+      "notability": 41,
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Tomb of Lazarus — Place of pilgrimage in Palestine."
+    },
+    {
+      "id": "palestine-monastery-of-saint-mark",
+      "name": "Monastery of Saint Mark",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 31.775952,
+      "lng": 35.230478,
+      "condition": "Church building in East Jerusalem",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Mark",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Monastery of Saint Mark — Church building in East Jerusalem."
+    },
+    {
+      "id": "palestine-national-headquarters-of-the-israel-police",
+      "name": "National Headquarters of the Israel Police",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 31.797161,
+      "lng": 35.232628,
+      "condition": "Building in Jerusalem",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Headquarters_of_the_Israel_Police",
+      "notability": 40,
+      "themes": [],
+      "location": "Palestine, Asia",
+      "summary": "National Headquarters of the Israel Police — Building in Jerusalem."
+    },
+    {
+      "id": "palestine-tombs-of-the-kings",
+      "name": "Tombs of the Kings",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 31.78852,
+      "lng": 35.22919,
+      "condition": "Burial site belonging to France in Jerusalem",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tombs_of_the_Kings_(Jerusalem)",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Tombs of the Kings — Burial site belonging to France in Jerusalem."
     },
     {
       "id": "palestine-mosque-of-omar-q2667420",
@@ -1270,6 +1495,67 @@
       "summary": "Mosque of Omar — Mosque in the Old City of Bethlehem, West Bank, State of Palestine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mosque_of_Omar_(Bethlehem)",
       "notability": 47
+    },
+    {
+      "id": "palestine-hurva-synagogue",
+      "name": "Hurva Synagogue",
+      "built": 1864,
+      "yearDisplay": "1864",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 31.7751,
+      "lng": 35.23135,
+      "condition": "Synagogue in Jerusalem",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hurva_Synagogue",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Hurva Synagogue — Synagogue in Jerusalem."
+    },
+    {
+      "aliases": "Chapel of the Milk Grotto",
+      "id": "palestine-milk-grotto-chapel",
+      "name": "Milk Grotto Chapel",
+      "built": 1872,
+      "yearDisplay": "1872",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 31.703444,
+      "lng": 35.208778,
+      "condition": "Church in Bethlehem, Palestine",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chapel_of_the_Milk_Grotto",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Milk Grotto Chapel — Church in Bethlehem, Palestine."
+    },
+    {
+      "id": "palestine-tiferet-yisrael-synagogue",
+      "name": "Tiferet Yisrael Synagogue",
+      "built": 1872,
+      "yearDisplay": "1872",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 31.775369,
+      "lng": 35.232339,
+      "condition": "Synagogue in Jerusalem",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tiferet_Yisrael_Synagogue",
+      "notability": 46,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Tiferet Yisrael Synagogue — Synagogue in Jerusalem."
     },
     {
       "id": "palestine-herod-s-gate",
@@ -1353,27 +1639,6 @@
       "notability": 47
     },
     {
-      "id": "palestine-national-library-of-israel",
-      "name": "National Library of Israel",
-      "built": 1892,
-      "yearDisplay": "1892",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 31.777466,
-      "lng": 35.20319,
-      "location": "Palestine, Asia",
-      "condition": "National library in Israel",
-      "summary": "National Library of Israel — National library in Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Library_of_Israel",
-      "notability": 114
-    },
-    {
       "id": "palestine-st-george-s-cathedral",
       "name": "St. George's Cathedral",
       "aliases": "St. George's Cathedral, Jerusalem",
@@ -1393,6 +1658,65 @@
       "summary": "St. George's Cathedral — Anglican cathedral in Jerusalem, Palestine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._George's_Cathedral,_Jerusalem",
       "notability": 48
+    },
+    {
+      "aliases": "Church of the Redeemer, Jerusalem",
+      "id": "palestine-lutheran-church-of-the-redeemer",
+      "name": "Lutheran Church of the Redeemer",
+      "built": 1898,
+      "yearDisplay": "1898",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 31.777778,
+      "lng": 35.230556,
+      "condition": "Church building in Jerusalem",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_the_Redeemer,_Jerusalem",
+      "notability": 50,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Lutheran Church of the Redeemer — Church building in Jerusalem."
+    },
+    {
+      "id": "palestine-church-of-the-condemnation-and-imposition-of-the-cross",
+      "name": "Church of the Condemnation and Imposition of the Cross",
+      "built": 1904,
+      "yearDisplay": "1904",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 31.78035,
+      "lng": 35.233711,
+      "condition": "Roman Catholic church located within the Franciscan compound that also contains the Church of the Flagellation in the old city of Jerusalem",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_the_Condemnation_and_Imposition_of_the_Cross",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Church of the Condemnation and Imposition of the Cross — Roman Catholic church located within the Franciscan compound that also contains the Church of the Flagellation in the old city of Jerusalem."
+    },
+    {
+      "id": "palestine-omar-mukhtar-street",
+      "name": "Omar Mukhtar Street",
+      "built": 1915,
+      "yearDisplay": "1915",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 31.514489,
+      "lng": 34.450856,
+      "condition": "Street in Gaza City, Palestine",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Omar_Mukhtar_Street",
+      "notability": 40,
+      "themes": [],
+      "location": "Palestine, Asia",
+      "summary": "Omar Mukhtar Street — Street in Gaza City, Palestine."
     },
     {
       "id": "palestine-church-of-all-nations",
@@ -1430,30 +1754,10 @@
       "lat": 31.77132,
       "lng": 35.232112,
       "location": "Palestine, Asia",
-      "condition": "Church building in Jerusalem, Israel",
-      "summary": "Church of St. Peter in Gallicantu — Church building in Jerusalem, Israel.",
+      "condition": "Church building in Jerusalem",
+      "summary": "Church of St. Peter in Gallicantu — Church building in Jerusalem.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Saint_Peter_in_Gallicantu",
       "notability": 49
-    },
-    {
-      "id": "palestine-zion-square",
-      "name": "Zion Square",
-      "built": 1924,
-      "yearDisplay": "1924",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 31.782036,
-      "lng": 35.219614,
-      "location": "Palestine, Asia",
-      "condition": "Public square in Jerusalem",
-      "summary": "Zion Square — Public square in Jerusalem, Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zion_Square",
-      "notability": 43
     },
     {
       "id": "palestine-church-of-the-flagellation",
@@ -1496,66 +1800,6 @@
       "summary": "Rockefeller Museum — Archaeological museum located in East Jerusalem, Palestine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rockefeller_Archaeological_Museum",
       "notability": 50
-    },
-    {
-      "id": "palestine-king-david-hotel",
-      "name": "King David Hotel",
-      "built": 1931,
-      "yearDisplay": "1931",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 31.774444,
-      "lng": 35.222222,
-      "location": "Palestine, Asia",
-      "condition": "Hotel in Jerusalem, Israel",
-      "summary": "King David Hotel — Hotel in Jerusalem, Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/King_David_Hotel",
-      "notability": 65
-    },
-    {
-      "id": "palestine-beit-aghion",
-      "name": "Beit Aghion",
-      "built": 1938,
-      "yearDisplay": "1938",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 31.773441,
-      "lng": 35.217394,
-      "location": "Palestine, Asia",
-      "condition": "Official residence of the Prime Minister of Israel",
-      "summary": "Beit Aghion — Official residence of the Prime Minister of Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beit_Aghion",
-      "notability": 59
-    },
-    {
-      "id": "palestine-mount-herzl",
-      "name": "Mount Herzl",
-      "built": 1948,
-      "yearDisplay": "1948",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 31.774117,
-      "lng": 35.180567,
-      "location": "Palestine, Asia",
-      "condition": "Site of Israel's national cemetery in Jerusalem",
-      "summary": "Mount Herzl — Site of Israel's national cemetery in Jerusalem, Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Herzl",
-      "notability": 85
     },
     {
       "id": "palestine-calvary",
@@ -1616,46 +1860,6 @@
       "summary": "Mount Gerizim — Mountain in Judea and Samaria Area, Palestine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Gerizim",
       "notability": 86
-    },
-    {
-      "id": "palestine-mount-scopus",
-      "name": "Mount Scopus",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 31.7925,
-      "lng": 35.244167,
-      "location": "Palestine, Asia",
-      "condition": "Mountain in East Jerusalem",
-      "summary": "Mount Scopus — Mountain in East Jerusalem, Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Scopus",
-      "notability": 86
-    },
-    {
-      "id": "palestine-mount-zion",
-      "name": "Mount Zion",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 31.771667,
-      "lng": 35.228611,
-      "location": "Palestine, Asia",
-      "condition": "Hill in Jerusalem",
-      "summary": "Mount Zion — Hill in Jerusalem, Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Zion",
-      "notability": 105
     },
     {
       "id": "palestine-mount-of-olives",
@@ -1778,24 +1982,45 @@
       "notability": 50
     },
     {
-      "id": "palestine-har-hamenuchot",
-      "name": "Har HaMenuchot",
-      "built": 1951,
-      "yearDisplay": "1951",
+      "id": "palestine-ophel",
+      "name": "Ophel",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
       "category": "natural",
+      "era": "modern",
+      "lat": 31.775333,
+      "lng": 35.236222,
+      "condition": "Mountain in Ancient Jerusalem",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ophel",
+      "notability": 42,
       "themes": [
         "nature"
       ],
-      "era": "modern",
-      "lat": 31.798133,
-      "lng": 35.177728,
       "location": "Palestine, Asia",
-      "condition": "Mountain and cemetery in Jerusalem",
-      "summary": "Har HaMenuchot — Mountain and cemetery in Jerusalem, Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Har_HaMenuchot",
-      "notability": 52
+      "summary": "Ophel — Mountain in Ancient Jerusalem."
+    },
+    {
+      "aliases": "Mount Nabi Yunis, Palestine",
+      "id": "palestine-mount-nabi-yunis",
+      "name": "Mount Nabi Yunis",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 31.579444,
+      "lng": 35.105,
+      "condition": "Hill in Palestine",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Nabi_Yunis,_Palestine",
+      "notability": 41,
+      "themes": [
+        "nature"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Mount Nabi Yunis — Hill in Palestine."
     },
     {
       "id": "palestine-dominus-flevit-church",
@@ -1818,42 +2043,6 @@
       "notability": 55
     },
     {
-      "id": "palestine-yad-vashem",
-      "name": "Yad Vashem",
-      "built": 1953,
-      "yearDisplay": "1953",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 31.774424,
-      "lng": 35.177248,
-      "location": "Palestine, Asia",
-      "condition": "Israel's official memorial to the Jewish victims of the Holocaust",
-      "summary": "Yad Vashem — Israel's official memorial to the Jewish victims of the Holocaust in Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yad_Vashem",
-      "notability": 103
-    },
-    {
-      "id": "palestine-international-convention-center",
-      "name": "International Convention Center",
-      "built": 1963,
-      "yearDisplay": "1963",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 31.7862,
-      "lng": 35.2027,
-      "location": "Palestine, Asia",
-      "condition": "Concert and congress hall in Jerusalem",
-      "summary": "International Convention Center — Concert and congress hall in Jerusalem, Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/International_Convention_Center_(Jerusalem)",
-      "notability": 53
-    },
-    {
       "id": "palestine-holy-family-church",
       "name": "Holy Family Church",
       "aliases": "Holy Family Church, Gaza",
@@ -1871,82 +2060,6 @@
       "summary": "Holy Family Church — Church in Gaza.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Family_Church,_Gaza",
       "notability": 50
-    },
-    {
-      "id": "palestine-israel-museum",
-      "name": "Israel Museum",
-      "built": 1965,
-      "yearDisplay": "1965",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 31.7725,
-      "lng": 35.204167,
-      "location": "Palestine, Asia",
-      "condition": "National museum of the state of Israel in Jerusalem",
-      "summary": "Israel Museum — National museum of the state of Israel in Jerusalem, Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Israel_Museum",
-      "notability": 125
-    },
-    {
-      "id": "palestine-shrine-of-the-book",
-      "name": "Shrine of the Book",
-      "built": 1965,
-      "yearDisplay": "1965",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 31.773333,
-      "lng": 35.202778,
-      "location": "Palestine, Asia",
-      "condition": "Building in the Israel Museum in Jerusalem",
-      "summary": "Shrine of the Book — Building in the Israel Museum in Jerusalem, Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shrine_of_the_Book",
-      "notability": 61
-    },
-    {
-      "id": "palestine-beit-hanassi",
-      "name": "Beit HaNassi",
-      "built": 1971,
-      "yearDisplay": "1971",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 31.769722,
-      "lng": 35.214167,
-      "location": "Palestine, Asia",
-      "condition": "Official residence of the President of Israel",
-      "summary": "Beit HaNassi — Official residence of the President of Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beit_HaNassi",
-      "notability": 54
-    },
-    {
-      "id": "palestine-yad-la-shiryon",
-      "name": "Yad La-Shiryon",
-      "built": 1982,
-      "yearDisplay": "1982",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 31.8381,
-      "lng": 34.9804,
-      "location": "Palestine, Asia",
-      "condition": "Military museum in Latrun, Israel",
-      "summary": "Yad La-Shiryon — Military museum in Latrun, Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yad_La-Shiryon",
-      "notability": 47
     },
     {
       "id": "palestine-the-temple-institute",
@@ -1967,105 +2080,6 @@
       "summary": "The Temple Institute — Organization in Jerusalem, Palestine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_Institute",
       "notability": 108
-    },
-    {
-      "id": "palestine-bible-lands-museum",
-      "name": "Bible Lands Museum",
-      "built": 1992,
-      "yearDisplay": "1992",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 31.774955,
-      "lng": 35.202476,
-      "location": "Palestine, Asia",
-      "condition": "Аchaeological museum in Jerusalem",
-      "summary": "Bible Lands Museum — Аchaeological museum in Jerusalem, Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bible_Lands_Museum",
-      "notability": 89
-    },
-    {
-      "id": "palestine-heichal-shlomo",
-      "name": "Heichal Shlomo",
-      "built": 1992,
-      "yearDisplay": "1992",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 31.775789,
-      "lng": 35.216911,
-      "location": "Palestine, Asia",
-      "condition": "Former seat of the Chief Rabbinate of Israel, located adjacent to the Great Synagogue on King George Street, Jerusalem",
-      "summary": "Heichal Shlomo — Former seat of the Chief Rabbinate of Israel, located adjacent to the Great Synagogue on King George Street, Jerusalem, Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Heichal_Shlomo",
-      "notability": 43
-    },
-    {
-      "id": "palestine-belz-beis-hamedrash-hagadol",
-      "name": "Belz Beis HaMedrash HaGadol",
-      "aliases": "Belz Great Synagogue",
-      "built": 2002,
-      "yearDisplay": "2002",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 31.797122,
-      "lng": 35.207608,
-      "location": "Palestine, Asia",
-      "condition": "Large Hasidic synagogue in Jerusalem",
-      "summary": "Belz Beis HaMedrash HaGadol — Large Hasidic synagogue in Jerusalem, Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Belz_Great_Synagogue",
-      "notability": 44
-    },
-    {
-      "id": "palestine-mini-israel",
-      "name": "Mini Israel",
-      "built": 2002,
-      "yearDisplay": "2002",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 31.842165,
-      "lng": 34.968367,
-      "location": "Palestine, Asia",
-      "condition": "Miniature park in Israel",
-      "summary": "Mini Israel — Miniature park in Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mini_Israel",
-      "notability": 69
-    },
-    {
-      "id": "palestine-garden-of-the-missing-soldiers",
-      "name": "Garden of the Missing Soldiers",
-      "aliases": "Garden of the Missing in Action",
-      "built": 2004,
-      "yearDisplay": "2004",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 31.776161,
-      "lng": 35.179706,
-      "location": "Palestine, Asia",
-      "condition": "Garden in memory of Israeli soldiers whose burial site is unknown",
-      "summary": "Garden of the Missing Soldiers — Garden in memory of Israeli soldiers whose burial site is unknown in Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Garden_of_the_Missing_in_Action",
-      "notability": 44
     },
     {
       "id": "palestine-allenby-bridge",

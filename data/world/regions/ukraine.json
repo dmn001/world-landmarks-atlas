@@ -2,7 +2,7 @@
   "slug": "ukraine",
   "name": "Ukraine",
   "nation": "Europe",
-  "tagline": "Europe · 100 Notable Landmarks",
+  "tagline": "Europe · 106 Notable Landmarks",
   "description": "Explore 21 iconic landmarks in Ukraine (Europe) in 3D.",
   "bbox": [
     22.1318,
@@ -102,6 +102,69 @@
       "summary": "Tyras — Ancient Greek city-state in Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tyras",
       "notability": 55
+    },
+    {
+      "id": "ukraine-chersonesus",
+      "name": "Chersonesus",
+      "built": -500,
+      "yearDisplay": "500 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 44.611627,
+      "lng": 33.493302,
+      "location": "Ukraine, Europe",
+      "condition": "Ancient city in today's Sevastopol, Crimea in Ukraine",
+      "summary": "Chersonesus — Ancient city in today's Sevastopol, Crimea in Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chersonesus",
+      "notability": 104
+    },
+    {
+      "id": "ukraine-mangup",
+      "name": "Mangup",
+      "built": 300,
+      "yearDisplay": "300",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 44.593056,
+      "lng": 33.801389,
+      "location": "Ukraine, Europe",
+      "condition": "Medieval cave town and former capital of the Principality of Theodoro in Crimea, Ukraine",
+      "summary": "Mangup — Medieval cave town and former capital of the Principality of Theodoro in Crimea, Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mangup",
+      "notability": 72
+    },
+    {
+      "id": "ukraine-chufut-kale",
+      "name": "Chufut-Kale",
+      "built": 500,
+      "yearDisplay": "500",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 44.741028,
+      "lng": 33.924467,
+      "location": "Ukraine, Europe",
+      "condition": "Historic fortress in Crimea, Ukraine",
+      "summary": "Chufut-Kale — Historic fortress in Crimea, Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chufut-Kale",
+      "notability": 71
     },
     {
       "id": "ukraine-saint-sophia-cathedral",
@@ -351,6 +414,28 @@
       "summary": "Sviatohirsk Lavra — Monastery in Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sviatohirsk_Lavra",
       "notability": 64
+    },
+    {
+      "aliases": "Khan's Palace",
+      "id": "ukraine-khan-s-palace",
+      "name": "Bakhchysarai Palace",
+      "built": 1501,
+      "yearDisplay": "1501",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 44.748611,
+      "lng": 33.881944,
+      "location": "Ukraine, Europe",
+      "condition": "Former residence of the Crimean Khans in Bakhchysarai, Ukraine",
+      "summary": "Bakhchysarai Palace — Former residence of the Crimean Khans in Bakhchysarai, Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bakhchysarai_Palace",
+      "notability": 74
     },
     {
       "id": "ukraine-dormition-church",
@@ -1362,6 +1447,48 @@
       "summary": "Kyiv Zoo — Zoo in Kyiv, Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kyiv_Zoo",
       "notability": 50
+    },
+    {
+      "id": "ukraine-livadia-palace",
+      "name": "Livadia Palace",
+      "built": 1910,
+      "yearDisplay": "1910",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 44.467778,
+      "lng": 34.143611,
+      "location": "Ukraine, Europe",
+      "condition": "Palace on the Crimea, Ukraine",
+      "summary": "Livadia Palace — Palace on the Crimea, Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Livadia_Palace",
+      "notability": 86
+    },
+    {
+      "id": "ukraine-swallow-s-nest",
+      "name": "Swallow's Nest",
+      "built": 1912,
+      "yearDisplay": "1912",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 44.43057,
+      "lng": 34.12851,
+      "location": "Ukraine, Europe",
+      "condition": "Decorative castle located between Yalta and Alupka on the Crimean peninsula in Ukraine",
+      "summary": "Swallow's Nest — Decorative castle located between Yalta and Alupka on the Crimean peninsula in Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Swallow's_Nest",
+      "notability": 75
     },
     {
       "id": "ukraine-vernadsky-national-library-of-ukraine",
