@@ -5038,6 +5038,7 @@
   const historyShow = document.getElementById("historyShow");
   const historyPlace = document.getElementById("historyPlace");
   const historyPauseBtn = document.getElementById("historyPauseBtn");
+  const historyTrack = document.getElementById("historyTrack");
   let historyRun = null; // the running show
 
   const historyLayer = (i) => `history-${i}`;
@@ -5051,6 +5052,30 @@
       .filter((item) => item.category !== "natural" && /\d/.test(item.yearDisplay) && !(roundMap && item.lat > PolarMap.EDGE))
       .map((item) => ({ item, pos: yearToPos(item.built) }))
       .sort((a, b) => a.pos - b.pos);
+  }
+
+  const historyStep = (pos) => Math.min(HISTORY_STEPS - 1, Math.floor((pos / 1000) * HISTORY_STEPS));
+
+  // How many places come from each stretch of the timeline. It is the timeline of the slider, where recent
+  // centuries get more room than ancient ones
+  function drawHistoryChart(places) {
+    const counts = Array(HISTORY_STEPS).fill(0);
+    places.forEach(({ pos }) => (counts[historyStep(pos)] += 1));
+    const most = Math.max(...counts, 1);
+    const bars = counts
+      .map((count, i) => {
+        const height = count && Math.max(3, (count / most) * 100); // even one place can be seen
+        return `<rect x="${i + 0.1}" y="${100 - height}" width="0.8" height="${height}" />`;
+      })
+      .join("");
+    for (const id of ["historyChart", "historyBar"]) {
+      const svg = document.getElementById(id);
+      svg.setAttribute("viewBox", `0 0 ${HISTORY_STEPS} 100`);
+      svg.innerHTML = bars;
+    }
+    document.getElementById("historyScale").innerHTML = [0, 250, 500, 750, 1000]
+      .map((pos) => `<span style="left:${pos / 10}%">${escapeHtml(formatYear(posToYear(pos)))}</span>`)
+      .join("");
   }
 
   async function startHistory() {
@@ -5068,6 +5093,7 @@
     historyRun = show;
     appShell.classList.add("history-on");
     historyShow.classList.remove("hidden");
+    drawHistoryChart(places);
     mlMap.resize();
 
     const world = state.region.slug === "all-world";
@@ -5075,10 +5101,9 @@
     show.turns = world && state.is3D && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const cam = regionCamera(state.region);
     const foot = historyShow.querySelector(".history-foot").offsetHeight + 34;
-    mlMap.jumpTo({ center: show.turns ? historyCenter(0) : cam.center, zoom: cam.zoom - (world ? 0.12 : 0.35), pitch: 0, bearing: 0, padding: { top: 0, right: 0, left: 0, bottom: foot } });
+    mlMap.jumpTo({ center: show.turns ? historyCenter(0) : cam.center, zoom: cam.zoom - (world ? 0.25 : 0.35), pitch: 0, bearing: 0, padding: { top: 0, right: 0, left: 0, bottom: foot } });
 
     HISTORY_HIDDEN.forEach((id) => mlMap.getLayer(id) && mlMap.setLayoutProperty(id, "visibility", "none"));
-    const stepOf = (pos) => Math.min(HISTORY_STEPS - 1, Math.floor((pos / 1000) * HISTORY_STEPS));
     mlMap.addSource("history", {
       type: "geojson",
       data: {
@@ -5086,7 +5111,7 @@
         features: places.map(({ item, pos }) => ({
           type: "Feature",
           geometry: { type: "Point", coordinates: onMap(item) },
-          properties: { step: stepOf(pos), color: markerColor(item) },
+          properties: { step: historyStep(pos), color: markerColor(item) },
         })),
       },
     });
@@ -5129,7 +5154,7 @@
   function playHistory(now) {
     const show = historyRun;
     if (!show) return;
-    if (!show.paused) {
+    if (!show.paused && !show.dragged) {
       const passed = show.last === null ? 0 : Math.min(100, now - show.last); // a hidden tab does not skip ahead
       show.at = Math.min(1, show.at + passed / HISTORY_MS);
       drawHistory(show.at);
@@ -5146,7 +5171,10 @@
     document.getElementById("historyYear").textContent = formatYear(year);
     const era = state.eras.find((e) => year >= e.start && year <= e.end) || state.eras.at(-1);
     document.getElementById("historyEra").textContent = era?.name || "";
-    document.getElementById("historyBar").style.transform = `scaleX(${at})`;
+    document.getElementById("historyBar").style.clipPath = `inset(0 ${100 - at * 100}% 0 0)`;
+    document.getElementById("historyHead").style.left = `${at * 100}%`;
+    historyTrack.setAttribute("aria-valuenow", Math.round(at * 100));
+    historyTrack.setAttribute("aria-valuetext", formatYear(year));
     if (show.turns) mlMap.jumpTo({ center: historyCenter(at) });
 
     const step = at === 1 ? HISTORY_STEPS - 1 : Math.floor(at * HISTORY_STEPS) - 1;
@@ -5157,14 +5185,27 @@
       mlMap.setPaintProperty(id, "circle-radius", historyRadius());
       mlMap.setPaintProperty(id, "circle-blur", 0);
     }
+    while (show.lit > step) { // dragged back in time
+      const id = historyLayer(show.lit);
+      mlMap.setPaintProperty(id, "circle-opacity", 0);
+      mlMap.setPaintProperty(id, "circle-radius", 11);
+      mlMap.setPaintProperty(id, "circle-blur", 0.9);
+      show.lit -= 1;
+    }
+    while (show.counted && at < 1 && show.places[show.counted - 1].pos > pos) show.counted -= 1;
     while (show.counted < show.places.length && (at === 1 || show.places[show.counted].pos <= pos)) show.counted += 1;
     document.getElementById("historyCount").textContent = `${show.counted.toLocaleString("en")} of ${show.places.length.toLocaleString("en")} places with a known year`;
 
     let face = show.face;
     while (face + 1 < show.faces.length && show.faces[face + 1].pos <= pos) face += 1;
+    while (face >= 0 && show.faces[face].pos > pos) face -= 1;
     if (face !== show.face) {
       show.face = face;
-      showHistoryFace(show.faces[face].item);
+      if (face >= 0) showHistoryFace(show.faces[face].item);
+      else {
+        historyPlace.classList.remove("shown");
+        show.marker?.remove();
+      }
     }
   }
 
@@ -5176,7 +5217,7 @@
     element.className = "history-ring";
     show.marker = new maplibregl.Marker({ element }).setLngLat(onMap(item)).addTo(mlMap);
     setTimeout(() => {
-      if (historyRun !== show || show.faces[show.face].item !== item) return;
+      if (historyRun !== show || show.faces[show.face]?.item !== item) return;
       historyPlace.innerHTML = `<img src="${escapeHtml(storedPhotos.get(item.id))}" alt="" /><div><b>${escapeHtml(item.name)}</b><small>${escapeHtml([item.yearDisplay, item.regionName].filter(Boolean).join(" · "))}</small></div>`;
       historyPlace.classList.add("shown");
     }, 180);
@@ -5217,6 +5258,35 @@
     mlMap.jumpTo({ center: cam.center, zoom: cam.zoom, pitch: state.is3D ? cam.pitch ?? 44 : 0, bearing: 0, padding: { top: 0, right: 0, bottom: 0, left: 0 } });
     renderAll();
   }
+
+  /* Drag along the bars, or use the arrow keys, to go back and forth in time */
+
+  function seekHistory(at) {
+    historyRun.at = Math.max(0, Math.min(1, at));
+    drawHistory(historyRun.at);
+    if (historyRun.paused || historyRun.at === 1) pauseHistory(true); // its button depends on where we are
+  }
+
+  const seekHistoryTo = (e) => {
+    const { left, width } = historyTrack.getBoundingClientRect();
+    seekHistory((e.clientX - left) / width);
+  };
+
+  historyTrack.addEventListener("pointerdown", (e) => {
+    if (!historyRun || e.button) return;
+    historyTrack.setPointerCapture(e.pointerId);
+    historyRun.dragged = true;
+    seekHistoryTo(e);
+  });
+  historyTrack.addEventListener("pointermove", (e) => historyRun?.dragged && seekHistoryTo(e));
+  ["pointerup", "pointercancel"].forEach((type) => historyTrack.addEventListener(type, () => historyRun && (historyRun.dragged = false)));
+  historyTrack.addEventListener("keydown", (e) => {
+    const move = { ArrowLeft: -1, ArrowDown: -1, ArrowRight: 1, ArrowUp: 1 }[e.key];
+    if (!historyRun || !move) return;
+    e.preventDefault();
+    e.stopPropagation(); // they move the map otherwise
+    seekHistory(historyRun.at + move / HISTORY_STEPS);
+  });
 
   const historyBtn = document.getElementById("historyBtn");
   historyBtn.addEventListener("click", startHistory);

@@ -48,7 +48,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=47" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=48" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -237,7 +237,8 @@
         <div class="history-foot">
           <strong id="historyYear" class="history-year"></strong>
           <span id="historyEra" class="history-era"></span>
-          <div class="history-bar" aria-hidden="true"><span id="historyBar"></span></div>
+          <div id="historyTrack" class="history-chart" role="slider" tabindex="0" aria-label="Year" aria-valuemin="0" aria-valuemax="100" title="Drag to go through time"><svg id="historyChart" preserveAspectRatio="none" aria-hidden="true"></svg><svg id="historyBar" preserveAspectRatio="none" aria-hidden="true"></svg><span id="historyHead" class="history-head"></span></div>
+          <div id="historyScale" class="history-scale" aria-hidden="true"></div>
           <span id="historyCount" class="history-count"></span>
           <div class="history-buttons">
             <button id="historyPauseBtn" class="action-btn" type="button">Pause</button>
@@ -365,6 +366,6 @@
   <script src="{{ url_for('static', filename='photos.js') }}?v=3"></script>
   <script src="{{ url_for('static', filename='photo-layout.js') }}?v=8"></script>
   <script src="{{ url_for('static', filename='favorites.js') }}?v=2"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=66"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=67"></script>
 </body>
 </html>
