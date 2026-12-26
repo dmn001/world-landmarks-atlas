@@ -1633,10 +1633,6 @@ body.resizing-dock {
 .frame-photo:is(.lit, .selected) .frame-photo-card { box-shadow: 0 0 0 3px var(--accent), 0 4px 14px rgba(0, 0, 0, 0.5); }
 .frame-photo.lit .frame-photo-card { transform: scale(1.12); }
 
-/* On its way from the map to the card */
-.photo-flight { position: fixed; z-index: 2000; object-fit: cover; pointer-events: none; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45); }
-.detail-photo-wrap.awaited .detail-photo { opacity: 0; transition: none; }
-
 /* A photo that moves to another side of its dot */
 .photo-pin.arriving :is(.photo-pin-box, .photo-pin-line) { transition: none; animation: photo-pin-in 0.3s ease; }
 @keyframes photo-pin-in { from { opacity: 0; } }

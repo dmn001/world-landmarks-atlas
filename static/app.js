@@ -4336,35 +4336,8 @@
   // A click on a place on the map. The map stays still when the place is well in view, and else brings it to the middle of the free part
   const NEAR_EDGE = 0.12; // as a share of the map
 
-  // The photo of the place grows into the one on its card
-  function growIntoCard(id) {
-    const from = photoPins.get(id)?.el.querySelector("img");
-    if (!from?.naturalWidth || id === state.selectedId || MOBILE_QUERY.matches || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return () => {};
-    const start = from.getBoundingClientRect();
-    const { src } = from;
-    return () => {
-      const wrap = document.getElementById("detailPhotoWrap");
-      const end = wrap?.getBoundingClientRect();
-      if (!end?.width || !start.width) return;
-      const flying = new Image();
-      flying.src = src;
-      flying.alt = "";
-      flying.className = "photo-flight";
-      document.body.append(flying);
-      wrap.classList.add("awaited");
-      const box = ({ left, top, width, height }, radius) => ({ left: `${left}px`, top: `${top}px`, width: `${width}px`, height: `${height}px`, borderRadius: radius });
-      const land = () => {
-        flying.remove();
-        wrap.classList.remove("awaited");
-      };
-      flying.animate([box(start, "7px"), box(end, "14px 14px 0 0")], { duration: 380, easing: "cubic-bezier(0.2, 0.8, 0.2, 1)" }).finished.then(land, land);
-    };
-  }
-
   function pickOnMap(id) {
-    const grow = growIntoCard(id);
     selectLandmark(id);
-    grow();
     const item = findPlace(id);
     if (!item || !mlMap || roundMap || MOBILE_QUERY.matches || state.orbiting || mlMap.isMoving()) return;
     const map = mlMap.getContainer().getBoundingClientRect();
