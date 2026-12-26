@@ -2420,6 +2420,17 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
 @media (hover: none) and (pointer: coarse) and (min-width: 901px) and (min-height: 501px) {
   .detail-card, .today-card { top: 62px; }
 }
+/* Tablets: room for fingers. Only where the main input is touch, so nothing of this reaches a screen with a mouse */
+@media (hover: none) and (pointer: coarse) and (min-width: 600px) and (min-height: 501px) {
+  .county-jump-btn, .ext-link-btn, .country-mini-card, .dock-show { min-height: 44px; }
+  .county-jump-btn { padding-inline: 14px; }
+  .close-btn, .speak-btn, .heart-btn, .maplibregl-ctrl-group button { width: 44px; height: 44px; }
+  .map-trail button { min-height: 40px; padding-inline: 11px; }
+  .map-trail .map-trail-more { margin-left: 6px; }
+  .place-groups button, .pill, .rank-pill, .sort-chip, #sortChronoBtn, #sortRankBtn { min-height: 40px; }
+  .anthem-player input { height: 40px; }
+  .app-shell.flat .map-stage { --hud-h: 55px; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   .app-shell .sidebar, .sidebar-backdrop, .photo-pin-card, .photo-pin-box, .photo-pin-line, .pick-ring span::after, .heart-btn .heart, .history-ring::after { transition: none !important; animation: none !important; }

@@ -8,6 +8,7 @@
   const DISPUTED_URL = new URL("disputed.json?v=1", document.currentScript.src);
   const DAYS_URL = new URL("days.json?v=4", document.currentScript.src);
   const HOVER_QUERY = window.matchMedia("(hover: hover)");
+  const TOUCH_QUERY = window.matchMedia("(hover: none) and (pointer: coarse)"); // not by the name of the browser: an iPad says it is a Mac
   // Countries shown by state or province: their atlas and name. Keep in sync with src/index.ts
   const SPLIT_COUNTRIES = {
     australia: "Australia",
@@ -2372,7 +2373,7 @@
       zoom: targetZoom,
       pitch: roundMap ? mlMap.getPitch() : !state.is3D ? 0 : mlMap.getPitch() > 15 ? mlMap.getPitch() : 50, // a paused tour may be flat
       bearing: state.is3D ? mlMap.getBearing() : 0,
-      offset: mobileFlyOffset(),
+      offset: TOUCH_QUERY.matches ? offsetBesideCard() : mobileFlyOffset(), // the map of a tablet is small, and the card covers half of it
       duration: allTheWay ? 900 : 1400,
     });
   }
@@ -4692,16 +4693,21 @@
     if (item) surprised.add(item.id);
   }
 
-  // Over the globe to a place that can be anywhere
-  function flyFar(item) {
+  // The middle of the part of the map that the open card leaves free
+  function offsetBesideCard() {
     const map = mlMap.getContainer().getBoundingClientRect();
     const card = detailCard.getBoundingClientRect();
+    return MOBILE_QUERY.matches || !card.width ? mobileFlyOffset() : [(card.left - map.right) / 2, 0];
+  }
+
+  // Over the globe to a place that can be anywhere
+  function flyFar(item) {
     flyKeepingView(item, {
       center: onMap(item),
       zoom: item.category === "natural" ? 10.5 : 13,
       pitch: state.is3D ? 50 : 0,
       bearing: 0,
-      offset: MOBILE_QUERY.matches || !card.width ? mobileFlyOffset() : [(card.left - map.right) / 2, 0],
+      offset: offsetBesideCard(),
       duration: 4500,
     });
   }
