@@ -3178,7 +3178,7 @@
   // With onlySwitch it returns nothing, and changes nothing, unless the photos have to go to the edge or come back from it.
   function choosePhotoPins(onlySwitch = false) {
     const mapRect = mlMap.getContainer().getBoundingClientRect();
-    const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".camera-hud", ".maplibregl-ctrl-top-left", ".mouse-hint", ".tour-bar", ".dock-show", ".timeline-dock", ".today-card", ".country-mini", ".compact-panel .atlas-switcher", ".compact-panel .sidebar"]
+    const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".camera-hud", ".maplibregl-ctrl-top-left", ".mouse-hint", ".tour-bar", ".dock-show", ".timeline-dock", ".today-card", ".country-mini", ".compact-panel .atlas-switcher", ".compact-panel .sidebar", ".system-corner"]
       .map((sel) => document.querySelector(sel)?.getBoundingClientRect())
       .filter((r) => r && r.width)
       .map((r) => ({ x1: r.left - mapRect.left, x2: r.right - mapRect.left, y1: r.top - mapRect.top, y2: r.bottom - mapRect.top }));
@@ -5890,9 +5890,10 @@
       const rect = el?.getBoundingClientRect();
       return rect?.width ? { x1: rect.left - map.left, x2: rect.right - map.left, y1: rect.top - map.top, y2: rect.bottom - map.top } : null;
     };
-    const area = { x1: 12, x2: map.width - 12, y1: 12, y2: map.height - 12 };
+    const corner = boxOf(document.querySelector(".system-corner"));
+    const area = { x1: 12, x2: map.width - 12, y1: corner ? 28 : 12, y2: map.height - 12 }; // below the clock
     const panel = boxOf(historyShow.querySelector(".history-foot"));
-    const taken = [panel, boxOf(document.querySelector(".maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib"))].filter(Boolean);
+    const taken = [panel, corner, boxOf(document.querySelector(".maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib"))].filter(Boolean);
     const most = PhotoLayout.clock({ area, taken, max: HISTORY_PHOTOS }).length;
     const { width, height } = PhotoLayout.tileFor(area.x2 - area.x1);
     appShell.style.setProperty("--ring-w", `${width + 24}px`); // the card stays inside the photos
@@ -7241,6 +7242,8 @@
   const page = document.documentElement;
   const enterFullscreen = page.requestFullscreen || page.webkitRequestFullscreen;
   const isFullscreen = () => Boolean(document.fullscreenElement || document.webkitFullscreenElement);
+  // In full screen an iPad puts a button to leave it in the corner, and the clock along the top: only the name of the device tells
+  const IS_IPAD = /iPad|Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1;
   if (TOUCH_QUERY.matches && enterFullscreen && (document.fullscreenEnabled || document.webkitFullscreenEnabled)) {
     fullscreenBtn.classList.remove("hidden");
     fullscreenBtn.addEventListener("click", async () => {
@@ -7257,6 +7260,8 @@
         fullscreenBtn.classList.toggle("is-active", on);
         fullscreenBtn.title = on ? "Leave full screen" : "Full screen";
         fullscreenBtn.setAttribute("aria-label", fullscreenBtn.title);
+        appShell.classList.toggle("ipad-fullscreen", on && IS_IPAD);
+        schedulePhotoPins(0);
       })
     );
   }

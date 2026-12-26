@@ -129,7 +129,13 @@ html, body {
 }
 .sheet-bar, .sidebar-backdrop { display: none; }
 
-.map-stage { --hud-top: 52px; }
+.map-stage { --hud-top: calc(52px + var(--system-top, 0px)); }
+/* What an iPad draws over a page in full screen: a button in the corner, 80 by 79, and the clock above 24. The first row
+   goes beside the button and just below the clock, the second row below both */
+.app-shell.ipad-fullscreen { --system-top: 18px; --system-left: 84px; }
+.system-corner { display: none; position: absolute; top: 0; left: 0; width: 88px; height: 80px; visibility: hidden; pointer-events: none; }
+.app-shell.ipad-fullscreen .system-corner { display: block; }
+.app-shell.ipad-fullscreen:not(.sidebar-collapsed) .atlas-switcher { padding: 27px 10px 8px 90px; }
 .app-shell.flat .map-stage { --hud-h: 51px; }
 .mouse-hint.hidden { display: none; }
 
@@ -146,9 +152,9 @@ html, body {
 .app-shell.compact-panel .panel-hide { display: grid; place-items: center; height: 29px; padding: 0; border: 0; border-radius: 8px; background: none; color: var(--text-muted); cursor: pointer; }
 .app-shell.compact-panel .panel-hide:hover { background: rgba(var(--tint), 0.09); color: var(--text-main); }
 .app-shell.compact-panel { position: relative; --panel-w: 390px; }
-.app-shell.compact-panel:not(.quiz-on, .history-on) :is(.atlas-switcher, .sidebar) { position: absolute; left: 8px; z-index: 610; width: var(--panel-w); border: 1px solid var(--border); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
-.app-shell.compact-panel:not(.quiz-on, .history-on) .atlas-switcher { display: grid; top: 8px; height: 46px; border-radius: 12px 12px 0 0; }
-.app-shell.compact-panel:not(.quiz-on, .history-on) .sidebar { display: flex; top: 53px; border-radius: 0 0 12px 12px; box-shadow: var(--shadow); }
+.app-shell.compact-panel:not(.quiz-on, .history-on) :is(.atlas-switcher, .sidebar) { position: absolute; left: calc(8px + var(--system-left, 0px)); z-index: 610; width: var(--panel-w); border: 1px solid var(--border); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+.app-shell.compact-panel:not(.quiz-on, .history-on) .atlas-switcher { display: grid; top: calc(8px + var(--system-top, 0px)); height: 46px; border-radius: 12px 12px 0 0; }
+.app-shell.compact-panel:not(.quiz-on, .history-on) .sidebar { display: flex; top: calc(53px + var(--system-top, 0px)); border-radius: 0 0 12px 12px; box-shadow: var(--shadow); }
 .app-shell.compact-panel .landmark-list, .app-shell.compact-panel .sidebar-toggle, .app-shell.compact-panel:not(.filters-open) :is(.place-groups, .filter-pills, .notability-bar) { display: none; }
 .app-shell.compact-panel .sidebar-header { display: flex; flex-direction: column; padding: 11px 12px 12px; border-bottom: 0; }
 .app-shell.compact-panel .search-box { order: 1; }
@@ -156,9 +162,9 @@ html, body {
 .app-shell.compact-panel .panel-buttons { order: 3; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
 .app-shell.compact-panel .panel-buttons .action-btn { padding: 7px 9px; box-shadow: none; }
 .app-shell.compact-panel :is(.place-groups, .filter-pills, .notability-bar) { order: 4; margin: 9px 0 0; }
-.app-shell.compact-panel:not(.quiz-on, .history-on) .map-stage { --beside-panel: calc(var(--panel-w) + 8px); }
+.app-shell.compact-panel:not(.quiz-on, .history-on) .map-stage { --beside-panel: calc(var(--panel-w) + 8px + var(--system-left, 0px)); }
 /* The bar at the top folds by its own width, as the panel takes a part of the map's */
-.app-shell.compact-panel:not(.quiz-on) .map-top-bar { left: calc(var(--panel-w) + 16px); container: stage / inline-size; }
+.app-shell.compact-panel:not(.quiz-on) .map-top-bar { left: calc(var(--panel-w) + 16px + var(--system-left, 0px)); container: stage / inline-size; }
 
 .atlas-switcher {
   display: grid;
@@ -580,8 +586,8 @@ html, body {
 
 .map-top-bar {
   position: absolute;
-  top: 8px;
-  left: 8px;
+  top: calc(8px + var(--system-top, 0px));
+  left: calc(8px + var(--system-left, 0px));
   right: 8px;
   display: flex;
   align-items: center;
@@ -927,7 +933,7 @@ html, body {
 .today-tile i { height: 5px; background: #ef4461; font-style: normal; font-size: 0; }
 .today-card {
   position: absolute;
-  top: 52px;
+  top: calc(52px + var(--system-top, 0px));
   right: 8px;
   z-index: 549;
   width: 350px;
@@ -948,7 +954,7 @@ html, body {
 .today-text strong { display: block; margin: 2px 0 3px; padding-right: 36px; /* room for the close button */ font-family: "Playfair Display", Georgia, serif; font-size: 1.08rem; line-height: 1.25; color: var(--text-main); }
 .favorites-panel {
   position: absolute;
-  top: 52px;
+  top: calc(52px + var(--system-top, 0px));
   right: 8px;
   z-index: 568; /* above the card of a place */
   display: flex;
@@ -1189,7 +1195,7 @@ html, body {
 /* Detail Card */
 .detail-card {
   position: absolute;
-  top: 52px;
+  top: calc(52px + var(--system-top, 0px));
   right: 8px;
   width: 350px;
   max-height: calc(100% - var(--dock-h) - 64px);
@@ -2212,15 +2218,15 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .toggle-label { min-height: 36px; }
 
   /* Map controls */
-  .map-top-bar { top: 8px; left: calc(8px + env(safe-area-inset-left)); right: calc(8px + env(safe-area-inset-right)); gap: 6px; }
+  .map-top-bar { top: calc(8px + var(--system-top, 0px)); left: calc(8px + var(--system-left, 0px) + env(safe-area-inset-left)); right: calc(8px + env(safe-area-inset-right)); gap: 6px; }
   .map-top-bar .action-btn { min-height: 40px; }
   .style-btn { min-height: 32px; }
   .map-style-switcher { padding: 3px; gap: 2px; flex-wrap: nowrap; }
   .sidebar-toggle { flex: 0 1 auto; }
   #photosBtn, .photo-spots, .app-shell.sidebar-collapsed:not(.quiz-on) .view-only-btn, .mouse-hint, .maplibregl-ctrl-top-left { display: none; }
-  .camera-hud { top: 58px; left: calc(8px + env(safe-area-inset-left)); }
+  .camera-hud { top: calc(58px + var(--system-top, 0px)); left: calc(8px + env(safe-area-inset-left)); }
   .camera-hud > :not(.north-btn) { display: none; }
-  .map-trail { top: 58px; left: calc(58px + env(safe-area-inset-left)); max-width: calc(100% - 126px); }
+  .map-trail { top: calc(58px + var(--system-top, 0px)); left: calc(58px + env(safe-area-inset-left)); max-width: calc(100% - 126px); }
   .map-top-bar .quiz-btn { position: absolute; top: 50px; right: 0; }
   .map-top-bar .favorites-btn { position: absolute; top: 96px; right: 0; min-width: 40px; }
   .map-top-bar .surprise-btn { position: absolute; top: 142px; right: 0; min-width: 40px; }
@@ -2295,7 +2301,9 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .dock-hide { flex-direction: row; gap: 4px; min-height: 36px; padding-inline: 10px; }
   .dock-show { min-height: 38px; }
   /* The open card fills the space above the dock, so the tour controls go to the top */
-  .tour-bar { top: 62px; bottom: auto; }
+  .tour-bar { top: calc(62px + var(--system-top, 0px)); bottom: auto; }
+  .app-shell.ipad-fullscreen .favorites-panel { top: 84px; }
+  .app-shell.ipad-fullscreen .map-trail { top: 80px; }
   .tour-bar button { width: 40px; height: 40px; }
   .tour-bar select { height: 40px; font-size: 16px; }
   .detail-photo-wrap { width: calc(100% + 28px); margin: -14px -14px 10px; height: 110px; }
@@ -2406,11 +2414,11 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .thumb-controls { justify-content: center; }
   .year-slider { --thumb: 26px; height: 30px; }
   .close-btn { width: 38px; height: 38px; }
-  .map-stage { --hud-top: 62px; --hud-h: 226px; }
+  .map-stage { --hud-top: calc(62px + var(--system-top, 0px)); --hud-h: 226px; }
 }
 /* On phones the card has its own place, above the dock */
 @media (hover: none) and (pointer: coarse) and (min-width: 901px) and (min-height: 501px) {
-  .detail-card, .today-card { top: 62px; }
+  .detail-card, .today-card { top: calc(62px + var(--system-top, 0px)); }
 }
 /* Tablets: room for fingers. Only where the main input is touch, so nothing of this reaches a screen with a mouse */
 @media (hover: none) and (pointer: coarse) and (min-width: 600px) and (min-height: 501px) {
