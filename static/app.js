@@ -151,6 +151,7 @@
     theme: document.documentElement.dataset.theme === "light" ? "light" : "dark",
     sidebarOpen: Boolean(saved.sidebarOpen), // else its header is a small panel on the map
     filtersOpen: Boolean(saved.filtersOpen), // in that panel
+    panelHidden: saved.panelHidden ?? TOUCH_QUERY.matches, // and only a button is left of it. A tablet has little room
     sheetOpen: false,
     savedRegionSlug: saved.regionSlug || null,
     savedCamera: saved.camera || null,
@@ -194,7 +195,6 @@
   const toggle3dBtn = document.getElementById("toggle3dBtn");
   const orbitBtn = document.getElementById("orbitBtn");
   const fitBtn = document.getElementById("fitBtn");
-  const mapLegendEl = document.getElementById("mapLegend");
   const northBtn = document.getElementById("northBtn");
   const northNeedle = document.getElementById("northNeedle");
   const northLabelEl = northBtn.querySelector(".north-label");
@@ -250,6 +250,7 @@
         theme: state.themeChoice,
         sidebarOpen: state.sidebarOpen,
         filtersOpen: state.filtersOpen,
+        panelHidden: state.panelHidden,
         is3D: quizRunning() ? quiz.was3D : state.is3D,
         terrainOn: state.terrainOn,
         showLabels: state.showLabels,
@@ -538,7 +539,7 @@
     return { text: "Modern", cls: "tag-natural" };
   }
 
-  function renderAtlasFilterPillsAndLegend() {
+  function renderFilterPills() {
     if (state.atlas === "vegas") {
       const pills = [
         ["all", "All", null],
@@ -555,12 +556,6 @@
             }${lbl}</button>`
         )
         .join("");
-      mapLegendEl.innerHTML = `
-        <span><i class="dot dot-open"></i> Present</span>
-        <span><i class="dot dot-ruin"></i> Past / Demolished</span>
-        <span><i class="dot dot-new"></i> Newest / Upcoming</span>
-        <span><i class="dot dot-ancient"></i> Landmark</span>
-      `;
     } else {
       const castleLabel = state.atlas === "us" ? "Forts & Mon." : "Castles";
       const estateLabel = state.atlas === "us" || state.atlas === "uk" ? "Estates & Kirks" : "Palaces & Sacred";
@@ -582,13 +577,6 @@
             }${lbl}</button>`
         )
         .join("");
-      mapLegendEl.innerHTML = `
-        <span><i class="dot dot-castle"></i> ${castleLabel}</span>
-        <span><i class="dot dot-ancient"></i> Ancient</span>
-        <span><i class="dot dot-estate"></i> ${estateLabel}</span>
-        <span><i class="dot dot-engineering"></i> Engineering</span>
-        <span><i class="dot dot-natural"></i> Natural / Modern</span>
-      `;
     }
 
     placeGroupsEl.classList.toggle("hidden", state.atlas === "vegas");
@@ -616,7 +604,7 @@
     btn.addEventListener("click", () => {
       state.placeGroup = btn.dataset.group;
       state.listLimit = 120;
-      renderAtlasFilterPillsAndLegend();
+      renderFilterPills();
       savePrefs();
       renderAll();
       refreshExtras();
@@ -2400,11 +2388,12 @@
         "=": () => zoomByKey(1),
         "-": () => zoomByKey(-1),
         "/": () => {
-          if (MOBILE_QUERY.matches) setSidebarOpen(true); // else it is always in view
+          if (MOBILE_QUERY.matches) setSidebarOpen(true);
+          else if (!state.sidebarOpen && state.panelHidden) setPanelHidden(false);
           searchInput.focus();
         },
         v: () => setViewOnly(!state.viewOnly),
-        l: () => sidebarToggleBtn.click(),
+        l: () => setSidebarOpen(!isSidebarShown()),
         b: () => setDockOpen(!state.dockShown),
         n: () => northBtn.click(),
         t: goToday,
@@ -2424,6 +2413,7 @@
 
   function updateNorthCompass(bearing) {
     northNeedle.style.transform = `rotate(${-bearing}deg)`;
+    appShell.classList.toggle("north-up", Math.abs(((bearing % 360) + 540) % 360 - 180) < 0.5); // a tablet then shows no compass
     const deg = ((Math.round(bearing) % 360) + 360) % 360;
     northBtn.title = `Compass (${deg}°) — ${roundMap ? "click to turn Greenwich (0°) to the top" : "click to face North"}`;
   }
@@ -3188,7 +3178,7 @@
   // With onlySwitch it returns nothing, and changes nothing, unless the photos have to go to the edge or come back from it.
   function choosePhotoPins(onlySwitch = false) {
     const mapRect = mlMap.getContainer().getBoundingClientRect();
-    const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".map-legend", ".camera-hud", ".maplibregl-ctrl-top-left", ".mouse-hint", ".tour-bar", ".dock-show", ".timeline-dock", ".today-card", ".country-mini", ".compact-panel .atlas-switcher", ".compact-panel .sidebar"]
+    const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".camera-hud", ".maplibregl-ctrl-top-left", ".mouse-hint", ".tour-bar", ".dock-show", ".timeline-dock", ".today-card", ".country-mini", ".compact-panel .atlas-switcher", ".compact-panel .sidebar"]
       .map((sel) => document.querySelector(sel)?.getBoundingClientRect())
       .filter((r) => r && r.width)
       .map((r) => ({ x1: r.left - mapRect.left, x2: r.right - mapRect.left, y1: r.top - mapRect.top, y2: r.bottom - mapRect.top }));
@@ -5208,7 +5198,7 @@
     }
 
     populateRegionSelect(meta);
-    renderAtlasFilterPillsAndLegend();
+    renderFilterPills();
     syncToolbarFromState();
 
     const validSlugs = new Set(Array.from(regionSelect.options).map((o) => o.value));
@@ -5702,7 +5692,7 @@
     state.timeMachine = false;
     state.sliderPos = 1000;
     state.year = posToYear(1000);
-    renderAtlasFilterPillsAndLegend();
+    renderFilterPills();
     syncToolbarFromState();
     if (state.atlas !== targetAtlas) {
       await switchAtlas(targetAtlas, targetSlug, false, opts);
@@ -7215,7 +7205,7 @@
     const shown = isSidebarShown();
     sidebarToggleLabel.textContent = shown ? "Hide list" : state.region ? state.region.name : "Places";
     sidebarToggleBtn.setAttribute("aria-expanded", String(shown));
-    sidebarToggleBtn.title = shown ? "Hide the sidebar" : "Browse places, search and filters";
+    sidebarToggleBtn.title = shown ? "Hide the list" : "Search, countries and filters";
   }
 
   // Says how many filters are on, as they are out of sight while folded in
@@ -7239,11 +7229,44 @@
   function applySidebar() {
     const mobile = MOBILE_QUERY.matches;
     appShell.classList.toggle("sidebar-collapsed", !state.sidebarOpen);
-    appShell.classList.toggle("compact-panel", !mobile && !state.sidebarOpen);
+    appShell.classList.toggle("compact-panel", !mobile && !state.sidebarOpen && !state.panelHidden);
     syncFiltersButton();
     appShell.classList.toggle("sheet-open", mobile && state.sheetOpen);
     updateSidebarToggle();
     applyDockTab();
+  }
+
+  // Only where the browser lets a page do it, and on touch screens: a computer has F11
+  const fullscreenBtn = document.getElementById("fullscreenBtn");
+  const page = document.documentElement;
+  const enterFullscreen = page.requestFullscreen || page.webkitRequestFullscreen;
+  const isFullscreen = () => Boolean(document.fullscreenElement || document.webkitFullscreenElement);
+  if (TOUCH_QUERY.matches && enterFullscreen && (document.fullscreenEnabled || document.webkitFullscreenEnabled)) {
+    fullscreenBtn.classList.remove("hidden");
+    fullscreenBtn.addEventListener("click", async () => {
+      try {
+        if (isFullscreen()) await (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+        else await enterFullscreen.call(page);
+      } catch (e) {
+        console.warn("No full screen:", e);
+      }
+    });
+    ["fullscreenchange", "webkitfullscreenchange"].forEach((type) =>
+      document.addEventListener(type, () => {
+        const on = isFullscreen();
+        fullscreenBtn.classList.toggle("is-active", on);
+        fullscreenBtn.title = on ? "Leave full screen" : "Full screen";
+        fullscreenBtn.setAttribute("aria-label", fullscreenBtn.title);
+      })
+    );
+  }
+
+  // The panel on the map can shrink to the button with the name of the region
+  function setPanelHidden(hidden) {
+    state.panelHidden = hidden;
+    applySidebar();
+    savePrefs();
+    schedulePhotoPins(0); // the photos make room for it, or take it
   }
 
   function setSidebarOpen(open) {
@@ -7327,7 +7350,14 @@
     if (changed && shownStyle() === "dark") reloadMapStyle();
   }
 
-  sidebarToggleBtn.addEventListener("click", () => setSidebarOpen(!isSidebarShown()));
+  sidebarToggleBtn.addEventListener("click", () => {
+    if (!MOBILE_QUERY.matches && !state.sidebarOpen && state.panelHidden) setPanelHidden(false);
+    else setSidebarOpen(!isSidebarShown());
+  });
+  document.getElementById("panelHideBtn").addEventListener("click", () => {
+    setPanelHidden(true);
+    sidebarToggleBtn.focus({ preventScroll: true });
+  });
   document.getElementById("closeSidebarBtn").addEventListener("click", () => setSidebarOpen(false));
   document.getElementById("sidebarBackdrop").addEventListener("click", () => setSidebarOpen(false));
   mapOptionsBtn.addEventListener("click", () => setOptionsOpen(!mapActionsEl.classList.contains("open")));

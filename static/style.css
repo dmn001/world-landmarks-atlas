@@ -129,9 +129,7 @@ html, body {
 }
 .sheet-bar, .sidebar-backdrop { display: none; }
 
-/* The open sidebar's filter pills already explain the colours, so the legend is not needed */
-.app-shell:not(.sidebar-collapsed) .map-legend { display: none; }
-.app-shell:not(.sidebar-collapsed) .map-stage { --hud-top: 52px; }
+.map-stage { --hud-top: 52px; }
 .app-shell.flat .map-stage { --hud-h: 51px; }
 .mouse-hint.hidden { display: none; }
 
@@ -143,7 +141,10 @@ html, body {
 
 /* On a computer the closed sidebar leaves a small panel on the map: the tabs, search and the choice of country,
    and the filters when opened. What else is at the top left of the map moves to the right of it */
-.panel-buttons { display: none; }
+.panel-buttons, .panel-hide { display: none; }
+.app-shell.compact-panel .atlas-switcher { grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.3fr) 28px; }
+.app-shell.compact-panel .panel-hide { display: grid; place-items: center; height: 29px; padding: 0; border: 0; border-radius: 8px; background: none; color: var(--text-muted); cursor: pointer; }
+.app-shell.compact-panel .panel-hide:hover { background: rgba(var(--tint), 0.09); color: var(--text-main); }
 .app-shell.compact-panel { position: relative; --panel-w: 390px; }
 .app-shell.compact-panel:not(.quiz-on, .history-on) :is(.atlas-switcher, .sidebar) { position: absolute; left: 8px; z-index: 610; width: var(--panel-w); border: 1px solid var(--border); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
 .app-shell.compact-panel:not(.quiz-on, .history-on) .atlas-switcher { display: grid; top: 8px; height: 46px; border-radius: 12px 12px 0 0; }
@@ -724,30 +725,10 @@ html, body {
 }
 :root[data-theme="light"] .action-btn.switch { --switch-knob: #ffffff; }
 
-.map-legend {
-  position: absolute;
-  top: 52px;
-  left: calc(8px + var(--beside-panel, 0px));
-  z-index: 500;
-  display: flex;
-  gap: 11px;
-  flex-wrap: wrap;
-  padding: 4px 9px;
-  border-radius: 10px;
-  background: var(--bg-panel);
-  border: 1px solid var(--border);
-  font-size: 0.75rem;
-  color: var(--text-muted);
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
-  box-shadow: var(--shadow);
-}
-.map-legend span { display: inline-flex; align-items: center; gap: 5px; }
-
 /* World › Canada › Ontario, beside the compass */
 .map-trail {
   position: absolute;
-  top: var(--hud-top, 86px);
+  top: var(--hud-top);
   left: calc(60px + var(--beside-panel, 0px));
   max-width: calc(100% - 68px - var(--beside-panel, 0px));
   z-index: 500;
@@ -836,7 +817,7 @@ html, body {
 .quiz-close:hover { background: var(--accent-soft); color: var(--accent); }
 .app-shell.quiz-on { grid-template-columns: minmax(0, 1fr); }
 .app-shell.quiz-on .map-stage { grid-column: 1; }
-.app-shell.quiz-on :is(.atlas-switcher, .sidebar, .sidebar-backdrop, .timeline-dock, .map-legend, .map-trail, .mouse-hint, .detail-card, .sidebar-toggle, .map-actions, .map-options-btn, .quiz-btn) { display: none; }
+.app-shell.quiz-on :is(.atlas-switcher, .sidebar, .sidebar-backdrop, .timeline-dock, .map-trail, .mouse-hint, .detail-card, .sidebar-toggle, .map-actions, .map-options-btn, .quiz-btn) { display: none; }
 .app-shell.quiz-on .map-canvas .maplibregl-canvas-container { cursor: crosshair; }
 .quiz-pin { font-size: 1.75rem; line-height: 1; pointer-events: none; }
 .quiz-city { width: 13px; height: 13px; border: 2.5px solid #ffffff; border-radius: 50%; background: #16a34a; box-shadow: 0 0 5px #000000; pointer-events: none; }
@@ -863,7 +844,7 @@ html, body {
 /* Play history: only the map, a year and one place */
 .app-shell.history-on { grid-template-columns: minmax(0, 1fr); }
 .app-shell.history-on .map-stage { grid-column: 1; }
-.app-shell.history-on :is(.atlas-switcher, .sidebar, .sidebar-backdrop, .timeline-dock, .dock-show, .map-top-bar, .map-legend, .map-trail, .mouse-hint, .today-card, .favorites-panel, .camera-hud, .maplibregl-ctrl-top-left, .photo-pin, .frame-photo, .frame-lines:not(#historyLines), .atlas-marker, .pick-ring) { display: none; }
+.app-shell.history-on :is(.atlas-switcher, .sidebar, .sidebar-backdrop, .timeline-dock, .dock-show, .map-top-bar, .map-trail, .mouse-hint, .today-card, .favorites-panel, .camera-hud, .maplibregl-ctrl-top-left, .photo-pin, .frame-photo, .frame-lines:not(#historyLines), .atlas-marker, .pick-ring) { display: none; }
 .app-shell.history-on .detail-card { z-index: 570; }
 .app-shell.history-on #zoomSiteBtn { display: none; }
 .history-show { position: absolute; inset: 0; z-index: 560; pointer-events: none; }
@@ -934,6 +915,8 @@ html, body {
 .is-favorite .heart { fill: #ef4461; stroke: #ef4461; }
 .favorites-btn, .surprise-btn, .today-btn:not(.hidden) { display: inline-flex; align-items: center; justify-content: center; gap: 5px; flex-shrink: 0; min-height: 30px; pointer-events: auto; }
 .favorites-btn span:empty { display: none; }
+.fullscreen-btn:not(.hidden) { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; min-height: 30px; pointer-events: auto; }
+.app-shell.quiz-on .fullscreen-btn { display: none; }
 .surprise-btn:disabled, .today-btn:disabled { opacity: 0.6; cursor: progress; }
 @container stage (max-width: 1280px) {
   .map-top-bar .bar-label { display: none; }
@@ -1002,7 +985,7 @@ html, body {
 /* 3D Camera HUD */
 .camera-hud {
   position: absolute;
-  top: var(--hud-top, 86px);
+  top: var(--hud-top);
   left: calc(8px + var(--beside-panel, 0px));
   z-index: 500;
   display: flex;
@@ -1518,7 +1501,7 @@ body.resizing-dock {
 .timeline-ticks { display: flex; justify-content: space-between; font-size: 0.75rem; color: var(--text-muted); margin-top: 2px; font-variant-numeric: tabular-nums; }
 
 /* MapLibre Controls & Markers */
-.maplibregl-ctrl-top-left { top: calc(var(--hud-top, 86px) + var(--hud-h, 188px)); left: calc(var(--beside-panel, 0px) - 2px); }
+.maplibregl-ctrl-top-left { top: calc(var(--hud-top) + var(--hud-h, 188px)); left: calc(var(--beside-panel, 0px) - 2px); }
 .maplibregl-ctrl-bottom-right { bottom: var(--dock-h); right: 0; }
 .maplibregl-ctrl-group {
   background: var(--bg-panel) !important;
@@ -2234,7 +2217,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .style-btn { min-height: 32px; }
   .map-style-switcher { padding: 3px; gap: 2px; flex-wrap: nowrap; }
   .sidebar-toggle { flex: 0 1 auto; }
-  #photosBtn, .photo-spots, .app-shell.sidebar-collapsed:not(.quiz-on) .view-only-btn, .map-legend, .mouse-hint, .maplibregl-ctrl-top-left { display: none; }
+  #photosBtn, .photo-spots, .app-shell.sidebar-collapsed:not(.quiz-on) .view-only-btn, .mouse-hint, .maplibregl-ctrl-top-left { display: none; }
   .camera-hud { top: 58px; left: calc(8px + env(safe-area-inset-left)); }
   .camera-hud > :not(.north-btn) { display: none; }
   .map-trail { top: 58px; left: calc(58px + env(safe-area-inset-left)); max-width: calc(100% - 126px); }
@@ -2242,6 +2225,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .map-top-bar .favorites-btn { position: absolute; top: 96px; right: 0; min-width: 40px; }
   .map-top-bar .surprise-btn { position: absolute; top: 142px; right: 0; min-width: 40px; }
   .map-top-bar .today-btn { position: absolute; top: 188px; right: 0; min-width: 40px; }
+  .map-top-bar .fullscreen-btn { position: absolute; top: 234px; right: 0; min-width: 40px; }
   .today-card {
     top: auto;
     left: calc(8px + env(safe-area-inset-left));
@@ -2422,9 +2406,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .thumb-controls { justify-content: center; }
   .year-slider { --thumb: 26px; height: 30px; }
   .close-btn { width: 38px; height: 38px; }
-  .map-stage { --hud-top: 100px; --hud-h: 226px; }
-  .app-shell:not(.sidebar-collapsed) .map-stage { --hud-top: 62px; }
-  .map-legend { top: 62px; }
+  .map-stage { --hud-top: 62px; --hud-h: 226px; }
 }
 /* On phones the card has its own place, above the dock */
 @media (hover: none) and (pointer: coarse) and (min-width: 901px) and (min-height: 501px) {
@@ -2441,6 +2423,18 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .country-head { min-height: 68px; padding-right: 64px; }
   .anthem-player input { height: 40px; }
   .app-shell.flat .map-stage { --hud-h: 55px; }
+  .app-shell.compact-panel .atlas-switcher { grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.3fr) 40px; }
+  .app-shell.compact-panel .panel-hide { height: 36px; }
+  /* Two fingers zoom and turn the map, so only a compass, and that while the map is turned */
+  .maplibregl-ctrl-top-left, .app-shell.flat.north-up .camera-hud { display: none; }
+  .app-shell.flat.north-up .map-trail { left: calc(8px + var(--beside-panel, 0px)); }
+}
+/* The country in one slim row on a tablet too, as on phones */
+@media (hover: none) and (pointer: coarse) and (min-width: 901px) and (min-height: 501px) {
+  .country-mini { grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; width: 350px; padding: 3px 5px 3px 10px; }
+  .country-mini .county-jump-btn { grid-column: 3; }
+  .country-mini .anthem-player { grid-area: 1 / 2; }
+  .country-mini:has(.anthem-player:not(.hidden)) b { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
