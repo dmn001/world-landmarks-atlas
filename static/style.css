@@ -254,6 +254,7 @@ html, body {
   padding: 2px 7px;
   flex-shrink: 0;
 }
+.county-total-pill.hidden { display: none; }
 
 .subtitle {
   margin: 2px 0 0;

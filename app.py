@@ -19,7 +19,7 @@ ATLAS_CONFIG = {
     "world": {
         "title": "Picture Atlas",
         "unit": "country",
-        "unitPlural": "Countries",
+        "unitPlural": "countries and territories",
         "groups": ["Europe", "Asia", "Africa", "North America", "South America", "Oceania", "Antarctica"],
         "allSlug": "all-world",
         "allName": "All World",

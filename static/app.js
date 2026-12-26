@@ -4529,7 +4529,7 @@
           if (state.atlas === atlas && state.region) updateBordersAndOverlays();
         });
       }
-      [meta] = await Promise.all([fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=18`), isInitialLoad ? null : borders]);
+      [meta] = await Promise.all([fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=19`), isInitialLoad ? null : borders]);
     } catch (e) {
       if (seq !== navSeq) return;
       if (state.region && state.atlas !== "vegas") regionSelect.value = state.region.slug;
@@ -4628,6 +4628,7 @@
 
     if (state.atlas !== "vegas") regionSelect.value = data.slug;
     regionTitleEl.textContent = data.name;
+    regionTotalPill.classList.toggle("hidden", state.atlas === "world" && data.slug !== "all-world"); // leaves room for long names
     regionTaglineEl.textContent = regionTagline();
     document.title = data.slug === "all-world" ? "Picture Atlas | 3D World Landmarks Map" : `${data.name} | Picture Atlas`;
     const linkCamera = isInitialLoad && link?.camera;
