@@ -1,6 +1,6 @@
 (() => {
   const STORAGE_KEY = "world_atlas_3d_state_v1";
-  const HOVER_DELAY_MS = 200;
+  const HOVER_DELAY_MS = 400;
   // Keep in sync with the phone media query in style.css
   const MOBILE_QUERY = window.matchMedia("(max-width: 900px), (max-height: 500px)");
   const CAPITALS_URL = new URL("capitals.json?v=3", document.currentScript.src);
@@ -556,6 +556,11 @@
     });
   }
 
+  function syncHoverCards() {
+    hoverCardsBtn.classList.toggle("is-active", state.hoverCards);
+    hoverCardsBtn.setAttribute("aria-pressed", String(state.hoverCards));
+  }
+
   function syncViewOnly() {
     viewOnlyToggle.checked = state.viewOnly;
     viewOnlyBtn.classList.toggle("is-active", state.viewOnly);
@@ -571,7 +576,7 @@
     syncPhotoSpots();
     document.getElementById("countryCardsBtn").classList.toggle("is-active", state.countryCards);
     document.getElementById("countryFlagsBtn").classList.toggle("is-active", state.countryFlags);
-    hoverCardsBtn.classList.toggle("is-active", state.hoverCards);
+    syncHoverCards();
     terrainBtn.classList.toggle("is-active", state.terrainOn);
     document.getElementById("map").classList.toggle("hide-labels", !state.showLabels);
     timeMachineToggle.checked = state.timeMachine;
@@ -614,6 +619,16 @@
     return atlas === state.atlas ? loadRegion(slug, opts) : switchAtlas(atlas, slug, false, opts);
   }
 
+  // Between a country as a whole and the same country by region. null where that is not possible
+  function regionsSwitch() {
+    if (state.atlas === "world") {
+      const atlas = ownAtlas(state.region.slug);
+      return atlas ? { atlas, slug: `all-${atlas}`, label: "Show regions" } : null;
+    }
+    const home = HOME_COUNTRY[state.atlas];
+    return home && state.region.slug === state.meta.allSlug ? { atlas: "world", slug: home, label: "Hide regions" } : null;
+  }
+
   // World › Canada › Ontario
   function updateTrail() {
     const steps = state.atlas === "vegas" ? [] : [["world", "all-world", "World"]];
@@ -629,7 +644,8 @@
           : `<button type="button" data-atlas="${atlas}" data-slug="${escapeHtml(slug)}">${escapeHtml(name)}</button>`
       )
       .join('<span aria-hidden="true">›</span>');
-    if (atlas) mapTrail.innerHTML += `<button type="button" class="map-trail-more" data-atlas="${atlas}" data-slug="all-${atlas}">Show regions</button>`;
+    const regions = regionsSwitch();
+    if (regions) mapTrail.innerHTML += `<button type="button" class="map-trail-more" data-atlas="${regions.atlas}" data-slug="${regions.slug}">${regions.label}</button>`;
     if (chosenCountry()) mapTrail.innerHTML += '<button type="button" id="aboutCountryBtn" class="map-trail-more">About</button>';
     if (hasRoundMap() && !roundMap) mapTrail.innerHTML += '<button type="button" id="roundMapBtn" class="map-trail-more">Round map</button>';
   }
@@ -4073,7 +4089,10 @@
 
   async function renderCountryCard() {
     const slug = countryCard;
-    if (detailContent.dataset.country === slug && !detailCard.classList.contains("hidden")) return;
+    if (detailContent.dataset.country === slug && !detailCard.classList.contains("hidden")) {
+      syncRegionsButton();
+      return;
+    }
     const country = (await loadCountries())?.[slug];
     if (countryCard !== slug || state.selectedId) return;
     if (!country) {
@@ -4094,7 +4113,7 @@
     ].filter(([, value]) => value);
     const sound = country.anthem;
     detailContent.innerHTML = `
-      ${country.flag ? `<div class="country-flag"><img src="${escapeHtml(PhotoAddress.expand(country.flag))}" alt="Flag of ${escapeHtml(country.name)}" /></div>` : ""}
+      ${country.flag ? `<div class="country-flag"><img src="${escapeHtml(PhotoAddress.expand(country.flag).replace("/330px-", "/960px-"))}" alt="Flag of ${escapeHtml(country.name)}" /></div>` : ""}
       <h2 class="detail-title">${escapeHtml(country.name)}</h2>
       ${country.belongs ? `<p class="country-belongs">${escapeHtml(country.belongs)}</p>` : ""}
       ${country.status ? `<div class="detail-disputed"><b>Status</b>${escapeHtml(country.status)}</div>` : ""}
@@ -4104,7 +4123,11 @@
         ${sound ? `<button id="anthemBtn" class="county-jump-btn" type="button" title="${escapeHtml(`${sound.name}, ${formatSeconds(sound.seconds)}`)}">▶ Anthem</button>` : ""}
         <button id="countryHistoryBtn" class="county-jump-btn" type="button">History</button>
         <button id="countryQuizBtn" class="county-jump-btn" type="button">Quiz</button>
-        ${split && state.atlas === "world" ? '<button id="countryRegionsBtn" class="county-jump-btn" type="button">Show regions</button>' : ""}
+        <button id="countryRegionsBtn" class="county-jump-btn" type="button"></button>
+      </div>
+      <div id="anthemPlayer" class="anthem-player hidden">
+        <input id="anthemSlider" type="range" min="0" step="0.1" value="0" aria-label="Position in the anthem" />
+        <span id="anthemTime"></span>
       </div>
       <p id="anthemNote" class="country-anthem hidden" role="status"></p>
       <dl class="country-facts">${facts.map(([name, value, isHtml]) => `<dt>${name}</dt><dd>${isHtml ? value : escapeHtml(value)}</dd>`).join("")}</dl>
@@ -4118,7 +4141,11 @@
     document.getElementById("anthemBtn")?.addEventListener("click", () => toggleAnthem(sound));
     document.getElementById("countryHistoryBtn").addEventListener("click", () => startHistory());
     document.getElementById("countryQuizBtn").addEventListener("click", () => startQuiz(split ? `regions:${split}:all-${split}` : "view"));
-    document.getElementById("countryRegionsBtn")?.addEventListener("click", () => goTo(split, `all-${split}`, { keepFilters: true }));
+    document.getElementById("countryRegionsBtn").addEventListener("click", () => {
+      const regions = regionsSwitch();
+      if (regions) goTo(regions.atlas, regions.slug, { keepFilters: true });
+    });
+    syncRegionsButton();
 
     resolveWikipediaInfo({ id: `country-${slug}`, name: country.name, wikipediaUrl: wikiUrl }).then(({ extract }) => {
       const intro = document.getElementById("countryIntro");
@@ -4140,7 +4167,15 @@
     });
   }
 
-  const formatSeconds = (seconds) => `${Math.floor(seconds / 60)}:${String(Math.round(seconds) % 60).padStart(2, "0")}`;
+  // The card stays as it is, with its anthem, when the same country is shown by region or as a whole again
+  function syncRegionsButton() {
+    const button = document.getElementById("countryRegionsBtn");
+    const label = regionsSwitch()?.label;
+    button.textContent = label || "";
+    button.classList.toggle("hidden", !label);
+  }
+
+  const formatSeconds = (seconds) => `${Math.floor(Math.round(seconds) / 60)}:${String(Math.round(seconds) % 60).padStart(2, "0")}`;
 
   // Only ever plays after a click
   function toggleAnthem(sound) {
@@ -4159,6 +4194,28 @@
       note.textContent = "The recording could not be played.";
       note.classList.remove("hidden");
     };
+    const player = document.getElementById("anthemPlayer");
+    const slider = document.getElementById("anthemSlider");
+    const showTime = (at) => {
+      const length = Number.isFinite(audio.duration) ? audio.duration : sound.seconds;
+      const time = `${formatSeconds(at)} / ${formatSeconds(length)}`;
+      slider.max = length;
+      slider.value = at;
+      slider.setAttribute("aria-valuetext", time);
+      document.getElementById("anthemTime").textContent = time;
+    };
+    let dragging = false; // the sound moves when the slider is let go, not at each step on the way
+    slider.oninput = () => {
+      dragging = true;
+      showTime(Number(slider.value));
+    };
+    slider.onchange = () => {
+      dragging = false;
+      audio.currentTime = Number(slider.value);
+    };
+    ["timeupdate", "loadedmetadata"].forEach((type) => audio.addEventListener(type, () => anthem === audio && !dragging && showTime(audio.currentTime)));
+    showTime(0);
+    player.classList.remove("hidden");
     audio.addEventListener("ended", () => anthem === audio && stopAnthem());
     audio.addEventListener("error", failed);
     audio.play().catch(failed);
@@ -4171,6 +4228,7 @@
     const button = document.getElementById("anthemBtn");
     if (button) button.textContent = "▶ Anthem";
     document.getElementById("anthemNote")?.classList.add("hidden");
+    document.getElementById("anthemPlayer")?.classList.add("hidden");
   }
   window.addEventListener("pagehide", stopAnthem);
 
@@ -4580,7 +4638,7 @@
 
   surpriseBtn.addEventListener("click", surpriseMe);
 
-  /* ---------------- HOVER (200ms DWELL) & SELECTION ---------------- */
+  /* ---------------- HOVER (SHORT DWELL) & SELECTION ---------------- */
 
   function cancelHoverPreview() {
     if (hoverTimer) {
@@ -5123,7 +5181,7 @@
 
   hoverCardsBtn.addEventListener("click", () => {
     state.hoverCards = !state.hoverCards;
-    hoverCardsBtn.classList.toggle("is-active", state.hoverCards);
+    syncHoverCards();
     cancelHoverPreview();
     savePrefs();
   });
