@@ -7,7 +7,9 @@ Explore 53,000 landmarks in 236 countries and territories, on a map full of phot
 
 **[Open the map: pictureatlas.pages.dev](https://pictureatlas.pages.dev)**
 
-[![Picture Atlas: a globe full of landmarks, with photos of five of them joined to their places](static/preview.jpg)](https://pictureatlas.pages.dev)
+[![Lower Manhattan side by side: Google Maps shows streets and businesses, Picture Atlas shows landmarks with their photos](docs/manhattan.jpg)](https://pictureatlas.pages.dev/#world/united-states-of-america?at=40.72285,-74.00473,13&map=topo&view=1)
+
+<sub>The same part of New York on both maps. [Who took the photos](docs/manhattan-photos.md)</sub>
 
 ## Highlights
 
@@ -17,7 +19,8 @@ Explore 53,000 landmarks in 236 countries and territories, on a map full of phot
 - **Quiz.** Find countries, capitals, regions or landmarks on the map, and score by how close you were.
 - **Regions.** The USA, the UK and 15 other countries, such as Japan and Italy, by state, county or province.
 - **Las Vegas Strip.** Its hotels and sights from 1941 to 2028, building by building.
-- **Ways to wander.** A guided tour of the top 10, a landmark for each day of the year, and a button for a surprise.
+- **Today's landmark.** A different one for each day of the year, with what happened there on that date.
+- **Ways to wander.** A guided tour of the top 10, and a button that flies to a surprise.
 - **2D, 3D and a globe,** with dark, light, topographic and satellite maps.
 - **Yours to keep and share.** Save favorites in your browser and export them, or copy a link to exactly what you see.
 
