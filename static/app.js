@@ -774,7 +774,7 @@
     if (atlas === "vegas" || !meta || meta.atlas !== atlas) return Promise.resolve(null);
     loadStoredPhotos(atlas, meta.allSlug);
     if (!wholeAtlases.has(atlas)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=16`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=17`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -4415,7 +4415,7 @@
 
   const bordersOnTheWay = new Map();
   const roughBorders = new Set(); // atlases of which only the light borders are there
-  const bordersUrl = (atlas, light = roughBorders.has(atlas)) => `/api/atlas/${encodeURIComponent(atlas)}/borders${light ? "-light" : ""}?v=6`;
+  const bordersUrl = (atlas, light = roughBorders.has(atlas)) => `/api/atlas/${encodeURIComponent(atlas)}/borders${light ? "-light" : ""}?v=7`;
   const DETAIL_ZOOM = 3.5; // from here on the difference shows. See LIGHT_DEGREES in scripts/build_borders.py
 
   // The detailed borders of the world are 3.4 MB, so they wait until they are needed
@@ -4453,7 +4453,7 @@
     await bordersOnTheWay.get(key);
   }
 
-  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=16`;
+  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=17`;
 
   const areaText = (km2) => `${km2 < 10 ? km2 : Math.round(km2).toLocaleString("en")} km²`;
 

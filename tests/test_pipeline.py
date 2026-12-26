@@ -497,6 +497,10 @@ class ServedExtrasTest(unittest.TestCase):
         places = client.get("/api/atlas/world/region/gibraltar").get_json()["landmarks"]
         self.assertEqual(len(places), 20)
         self.assertEqual([p["name"] for p in places if "Gibraltar" not in p["condition"] or "Spain" in p["summary"]], [])
+        shapes = {f["properties"]["slug"]: f["geometry"] for f in client.get("/api/atlas/world/borders").get_json()["features"]}
+        self.assertEqual([p["name"] for p in places if not point_in_geom(p["lng"], p["lat"], shapes["gibraltar"])], [])
+        self.assertEqual([p["name"] for p in places if point_in_geom(p["lng"], p["lat"], shapes["spain"])], [])
+        self.assertTrue(point_in_geom(-5.3475, 36.1680, shapes["spain"]), "La Línea")
         for atlas in ("world", "spain"):
             ours = [p["name"] for p in load_all_landmarks(atlas) if "gibraltar" in p["id"] and p["regionSlug"] != "gibraltar"]
             fields, tiles = load_extra_tiles(atlas)
