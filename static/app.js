@@ -79,9 +79,15 @@
   // A link decides what is on screen for this visit. The visitor's own settings stay as they are: see keepOwnSettings
   const link = AtlasLinks.parse(location.hash);
   const ownPrefs = loadSavedPrefs();
+  // Before there was "auto", everyone had "all" and the oldest places first, chosen or not
+  const NEW_DEFAULTS = 2;
+  if (!(ownPrefs.defaults >= NEW_DEFAULTS)) {
+    if (ownPrefs.rankMode === "all") delete ownPrefs.rankMode;
+    if (ownPrefs.sortMode === "chrono") delete ownPrefs.sortMode;
+  }
   const saved = { ...ownPrefs, ...link };
   const VALID_ATLASES = ["world", ...Object.keys(SPLIT_COUNTRIES), "vegas"];
-  const VALID_RANK_MODES = ["all", "top3-unit", "top10", "top20", "top50", "top100"];
+  const VALID_RANK_MODES = ["auto", "all", "top3-unit", "top10", "top20", "top50", "top100"];
 
   const state = {
     atlas: VALID_ATLASES.includes(saved.atlas) ? saved.atlas : "world",
@@ -97,8 +103,8 @@
     dockTab: saved.dockTab === "timeline" ? "timeline" : "thumbnails",
     dockShown: saved.dockShown === true, // hidden until asked for: the photos are on the map
     thumbHeight: typeof saved.thumbHeight === "number" ? Math.max(52, Math.min(240, saved.thumbHeight)) : 84,
-    rankMode: VALID_RANK_MODES.includes(saved.rankMode) ? saved.rankMode : "all",
-    sortMode: saved.sortMode === "rank" ? "rank" : "chrono",
+    rankMode: VALID_RANK_MODES.includes(saved.rankMode) ? saved.rankMode : "auto",
+    sortMode: saved.sortMode === "chrono" ? "chrono" : "rank",
     viewOnly: Boolean(saved.viewOnly),
     textSize: saved.textSize >= 80 && saved.textSize <= 160 ? saved.textSize : 100, // percent
     tourStay: [3, 6, 10, 20].includes(saved.tourStay) ? saved.tourStay : 6, // seconds at each tour stop
@@ -227,6 +233,7 @@
   function savePrefs() {
     try {
       const payload = {
+        defaults: NEW_DEFAULTS,
         atlas: state.atlas,
         regionSlug: state.region ? state.region.slug : state.savedRegionSlug,
         selectedId: state.selectedId,
@@ -651,7 +658,7 @@
     const cacheKey = `${atlas}/${key}`;
     if (!extraTiles.has(cacheKey)) {
       const regions = new Map(meta.grouped.flatMap((g) => g.items.map((r) => [r.slug, { name: r.name, group: g.group }])));
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=14`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=15`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -854,9 +861,8 @@
   }
 
   // With no "top N" limit, keep off-screen pins drawn so they are already there when the map is dragged.
-  // Pins numbered within the current view are the exception: they must match the list.
   function mapDrawsWholeRegion() {
-    return state.rankMode === "all" && !(state.viewOnly && state.sortMode === "rank");
+    return state.rankMode === "all" || state.rankMode === "auto";
   }
 
   function getMapLandmarks() {
@@ -992,6 +998,7 @@
           id: "hillshade",
           type: "hillshade",
           source: "terrain-dem",
+          minzoom: 4, // on the globe it hardly shows, and is a quarter of the first download
           paint: {
             "hillshade-shadow-color": c.shadeShadow,
             "hillshade-highlight-color": c.shadeHighlight,
@@ -1419,6 +1426,7 @@
           id: "hillshade-topo",
           type: "hillshade",
           source: "terrain-dem",
+          minzoom: 4,
           paint: { "hillshade-exaggeration": 0.4, "hillshade-shadow-color": "#475569" },
         },
         firstSym ? firstSym.id : undefined
@@ -1511,7 +1519,7 @@
         id: "atlas-gpu-points",
         type: "circle",
         source: "atlas-gpu",
-        paint: { "circle-color": ["get", "color"], "circle-opacity": 0.95, ...selectionLook().points },
+        paint: { "circle-color": ["get", "color"], ...selectionLook().points },
       });
     }
     const lightLabels = shownStyle() === "dark" && state.theme === "light";
@@ -1693,7 +1701,7 @@
   async function findForeignCountry(lngLat) {
     const home = HOME_COUNTRY[state.atlas];
     if (!home) return null;
-    await ensureAtlasBordersLoaded("world");
+    await ensureAtlasBordersLoaded("world", true);
     const borders = state.bordersByAtlas.get("world");
     const hit = borders && findFeatureAt(borders, lngLat.wrap());
     return hit && hit.properties.slug !== home ? hit.properties.slug : null;
@@ -1745,6 +1753,7 @@
       state.styleReady = true;
       applyGlobe();
       ensureOverlaysOnMap();
+      loadDetailedBorders();
       quizHiddenLayers = []; // a new style starts with all its names
       if (quizRunning()) applyQuizToMap();
       renderMapMarkers(getMapLandmarks());
@@ -1776,6 +1785,7 @@
       savePrefs();
     });
     mlMap.on("zoomend", () => {
+      loadDetailedBorders();
       if (quizRunning()) drawQuizAnswer(); // names fit inside more or fewer areas
       if (showsGlobe()) update3DButton(); // dragging does something else further out
     });
@@ -2068,6 +2078,13 @@
         e.preventDefault();
         arrowsHeld.add(e.key);
         startGlide();
+        return;
+      }
+      if (historyRun) {
+        if (e.key === " " && !e.target.closest?.("button")) {
+          e.preventDefault();
+          toggleHistory();
+        }
         return;
       }
       if (e.repeat && e.key !== "+" && e.key !== "=" && e.key !== "-") return;
@@ -2455,9 +2472,24 @@
   // the map need not consider the thousands of others: it works out every name again in each frame.
   const NAMES_PER_SQUARE = 5;
   const SQUARES_ACROSS = 32; // at zoom 0, so 16 to 32 pixels each
+  const AUTO_NAMES = { perSquare: 1, across: 6 }; // calmer: one name in 85 to 170 pixels
+  const MANY_PLACES = 400; // from here on "Auto" thins out the names
+
+  // "Auto" gives this many places the largest points, the next ones medium points, and so on. The rest get specks.
+  // So a country with few places looks the same as with "All", and only a crowded map becomes calmer.
+  const FAME_RANKS = [1800, 360, 60];
+  let fameSteps = [-3, -2, -1]; // notability from which a place belongs to each group, the least known first
+
+  function findFameSteps(items) {
+    const sorted = items.map((item) => item.notability || 1).sort((a, b) => b - a);
+    const steps = FAME_RANKS.map((rank, i) => (sorted.length > rank ? sorted[rank] : i - 3));
+    for (let i = 1; i < steps.length; i++) steps[i] = Math.max(steps[i], steps[i - 1] + 0.5);
+    return steps;
+  }
   const ALL_NAMES_ZOOM = 14;
 
   function nameZooms(items) {
+    const { perSquare, across: squares } = state.rankMode === "auto" && items.length > MANY_PLACES ? AUTO_NAMES : { perSquare: NAMES_PER_SQUARE, across: SQUARES_ACROSS };
     const counts = Array.from({ length: ALL_NAMES_ZOOM }, () => new Map());
     const zooms = new Map();
     for (const item of [...items].sort((a, b) => (b.notability || 1) - (a.notability || 1))) {
@@ -2465,10 +2497,10 @@
       const { x, y } = maplibregl.MercatorCoordinate.fromLngLat([lng, Math.max(-85, Math.min(85, lat))]);
       let from = ALL_NAMES_ZOOM;
       for (let zoom = ALL_NAMES_ZOOM - 1; zoom >= 0; zoom--) {
-        const across = SQUARES_ACROSS * 2 ** zoom;
+        const across = squares * 2 ** zoom;
         const square = Math.floor(x * across) * across + Math.floor(y * across);
         const count = counts[zoom].get(square) || 0;
-        if (count >= NAMES_PER_SQUARE) break; // further out the square is larger, so just as full
+        if (count >= perSquare) break; // further out the square is larger, so just as full
         counts[zoom].set(square, count + 1);
         from = zoom;
       }
@@ -2489,8 +2521,27 @@
   function selectionLook() {
     const selected = isSelectedPin();
     const light = shownStyle() === "dark" && state.theme === "light";
+    // Zoomed out, "Auto" draws a place by how well known it is, so that the famous ones stand out of the thousands
+    const byFame = (few, some, many, most) => ["step", ["get", "notability"], few, fameSteps[0], some, fameSteps[1], many, fameSteps[2], most];
+    const auto = state.rankMode === "auto" && {
+      "circle-radius": [
+        "interpolate", ["linear"], ["zoom"],
+        2, ["case", selected, 7.5, byFame(1.1, 1.5, 2.6, 4.2)],
+        5, ["case", selected, 8.5, byFame(1.8, 2.6, 4.2, 5.6)],
+        8, ["case", selected, 9.5, byFame(3.6, 4.6, 5.8, 6.6)],
+        12, ["case", selected, 11, ["==", ["get", "extra"], 1], 5, 7.2],
+      ],
+      "circle-stroke-width": [
+        "interpolate", ["linear"], ["zoom"],
+        2, ["case", selected, 2.8, byFame(0, 0, 0.6, 1.1)],
+        5, ["case", selected, 2.8, byFame(0.4, 0.7, 1.3, 1.4)],
+        8, ["case", selected, 2.8, 1.4],
+      ],
+      "circle-opacity": ["interpolate", ["linear"], ["zoom"], 2, ["case", selected, 1, byFame(0.55, 0.7, 0.9, 1)], 7, 0.95],
+    };
     return {
       points: {
+        "circle-opacity": 0.95,
         "circle-radius": [
           "interpolate",
           ["linear"],
@@ -2504,6 +2555,7 @@
         ],
         "circle-stroke-color": ["case", selected, "#ffffff", "#0b1116"],
         "circle-stroke-width": ["case", selected, 2.8, 1.4],
+        ...auto,
       },
       nameOrder: ["case", selected, -1000, ["-", 0, ["coalesce", ["get", "notability"], 1]]],
       nameColor: ["case", selected, light ? "#9f1239" : "#f5c451", light ? "#14212d" : "#eef4f8"],
@@ -2514,8 +2566,8 @@
 
   function showSelectionOnPins() {
     if (!mlMap || !state.styleReady || !mlMap.getLayer("atlas-gpu-labels")) return;
-    const now = { id: state.selectedId, source: mlMap.getSource("atlas-gpu") };
-    if (shownSelection?.id === now.id && shownSelection.source === now.source) return;
+    const now = { id: state.selectedId, mode: `${state.rankMode} ${fameSteps}`, source: mlMap.getSource("atlas-gpu") };
+    if (shownSelection?.id === now.id && shownSelection.mode === now.mode && shownSelection.source === now.source) return;
     shownSelection = now;
     const look = selectionLook();
     Object.entries(look.points).forEach(([name, value]) => mlMap.setPaintProperty("atlas-gpu-points", name, value));
@@ -2567,6 +2619,7 @@
       cachedMainPins.main.every((item, i) => item.id === main[i].id && item._unitRank === main[i]._unitRank);
     if (!sameMain) {
       const zooms = nameZooms(main);
+      fameSteps = findFameSteps(main);
       cachedMainPins = {
         key,
         main,
@@ -2993,7 +3046,9 @@
 
   function showFramePhoto({ item, at, box }, src) {
     let pin = photoPins.get(item.id);
+    const fit = (el) => Object.assign(el.style, { width: `${box.x2 - box.x1}px`, height: `${box.y2 - box.y1}px` });
     if (pin?.box) {
+      fit(pin.el);
       Object.assign(pin, { at, box });
       pin.el.classList.toggle("selected", item.id === state.selectedId);
       pin.group.classList.toggle("selected", item.id === state.selectedId);
@@ -3010,6 +3065,7 @@
     const drawing = frameDrawing();
     const el = document.createElement("div");
     el.className = `frame-photo ${from === box ? "arriving" : ""}`;
+    fit(el);
     el.style.setProperty("--pin-color", markerColor(item));
     el.title = `${item.name} (${item.yearDisplay})`;
     el.innerHTML = `
@@ -3470,7 +3526,7 @@
   function fetchStoredPhotos(atlas, slug) {
     const key = `${atlas}/${slug}`;
     if (!photoFiles.has(key)) {
-      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=1`, { priority: "low" })
+      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=2`, { priority: "low" })
         .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`HTTP ${res.status}`))))
         .then((photos) => Object.entries(photos).forEach(([id, short]) => storePhoto(id, short)))
         .catch((e) => {
@@ -3488,7 +3544,8 @@
 
   // The latest answer of Wikipedia, else what is stored, else undefined
   function knownPhoto(item) {
-    return wikiImageCache.get(item.id) || (storedPhotos.has(item.id) ? { img: storedPhotos.get(item.id) } : undefined);
+    const live = wikiImageCache.get(item.id);
+    return !live?.img && storedPhotos.has(item.id) ? { img: storedPhotos.get(item.id) } : live;
   }
 
   // A stored address that does not work: true the first time, and then Wikipedia is asked for the present one
@@ -3558,6 +3615,12 @@
     return wikiInFlight.get(item.id);
   }
 
+  // Wikipedia keeps pictures that others may not use, such as logos, on its own server. Those that are free are stored
+  function freePhoto(item, src) {
+    const local = src && src.includes("/wikipedia/en/") && PhotoAddress.titleOf(src) !== PhotoAddress.titleOf(storedPhotos.get(item.id));
+    return local ? null : src;
+  }
+
   async function fetchWikipediaInfo(item) {
     // Rate limits and outages are not cached, so the photo can still load later
     const temporaryFailure = { img: null, url: null, extract: null, retry: true };
@@ -3574,7 +3637,7 @@
         if (res.ok) {
           const j = await res.json();
           const out = {
-            img: (j.thumbnail && j.thumbnail.source) || (j.originalimage && j.originalimage.source) || null,
+            img: freePhoto(item, (j.thumbnail && j.thumbnail.source) || (j.originalimage && j.originalimage.source) || null),
             url: (j.content_urls && j.content_urls.desktop && j.content_urls.desktop.page) || null,
             extract: j.extract || null,
           };
@@ -3772,8 +3835,10 @@
       img.src = stored;
       showDetailPhotoCredit(reqId, stored);
     }
-    resolveWikipediaInfo(item).then((res) => {
+    resolveWikipediaInfo(item).then(async (res) => {
+      if (!res.img) await photoFile; // then a stored one may still be on its way
       if (state.selectedId !== reqId) return;
+      const photo = res.img || knownPhoto(item)?.img;
       const wrap = document.getElementById("detailPhotoWrap");
       const img = document.getElementById("detailPhoto");
       const wikiBtn = document.getElementById("wikiLinkBtn");
@@ -3783,15 +3848,15 @@
         const sumEl = detailContent.querySelector(".detail-summary");
         if (sumEl) sumEl.textContent = res.extract;
       }
-      if (res.img) {
+      if (photo) {
         img.onload = () => wrap.classList.add("loaded");
         img.onerror = () => wrap.classList.add("hidden");
-        if (img.src !== res.img || (img.complete && !img.naturalWidth)) {
+        if (img.src !== photo || (img.complete && !img.naturalWidth)) {
           document.getElementById("detailPhotoCredit")?.classList.add("hidden");
-          img.src = res.img;
-          showDetailPhotoCredit(reqId, res.img);
+          img.src = photo;
+          showDetailPhotoCredit(reqId, photo);
         }
-      } else if (!(res.retry && stored)) {
+      } else {
         wrap.classList.add("hidden");
       }
     });
@@ -3861,6 +3926,9 @@
     });
   }
 
+  // The picture of a place may have changed since it was saved
+  const withPhoto = (place) => (storedPhotos.has(place.id) ? { ...place, photo: storedPhotos.get(place.id) || undefined } : place);
+
   const withoutFavorite = (place) => (list) => list.filter((other) => favoriteKey(other) !== favoriteKey(place));
 
   function toggleFavorite(item) {
@@ -3903,7 +3971,7 @@
     const scrolled = favoritesPanel.querySelector(".favorites-list")?.scrollTop || 0;
     const focused = favoritesPanel.contains(document.activeElement) ? document.activeElement.dataset.key : null;
     const rows = favoritesShown
-      .map((place) => ({ place, on: isFavorite(place) }))
+      .map((place) => ({ place: withPhoto(place), on: isFavorite(place) }))
       .reverse() // the latest first
       .map(({ place, on }) => {
         const id = escapeHtml(favoriteKey(place));
@@ -3989,11 +4057,12 @@
       return;
     }
     page.document.body.textContent = "Preparing your page…";
-    const credits = await resolvePhotoCredits(favorites.map(({ photo }) => photo).filter(Boolean), 6000);
+    const printed = favorites.map(withPhoto);
+    const credits = await resolvePhotoCredits(printed.map(({ photo }) => photo).filter(Boolean), 6000);
     if (page.closed) return;
     const creditOf = ({ photo }) => credits.has(photo) && { ...credits.get(photo), label: PhotoAddress.labelOf(photo) };
     page.document.open();
-    page.document.write(Favorites.toPage(favorites, favoriteUrl, new Date(), creditOf));
+    page.document.write(Favorites.toPage(printed, favoriteUrl, new Date(), creditOf));
     page.document.close();
     const photos = [...page.document.images].map(
       (img) =>
@@ -4267,8 +4336,35 @@
   // A click on a place on the map. The map stays still when the place is well in view, and else brings it to the middle of the free part
   const NEAR_EDGE = 0.12; // as a share of the map
 
+  // The photo of the place grows into the one on its card
+  function growIntoCard(id) {
+    const from = photoPins.get(id)?.el.querySelector("img");
+    if (!from?.naturalWidth || id === state.selectedId || MOBILE_QUERY.matches || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return () => {};
+    const start = from.getBoundingClientRect();
+    const { src } = from;
+    return () => {
+      const wrap = document.getElementById("detailPhotoWrap");
+      const end = wrap?.getBoundingClientRect();
+      if (!end?.width || !start.width) return;
+      const flying = new Image();
+      flying.src = src;
+      flying.alt = "";
+      flying.className = "photo-flight";
+      document.body.append(flying);
+      wrap.classList.add("awaited");
+      const box = ({ left, top, width, height }, radius) => ({ left: `${left}px`, top: `${top}px`, width: `${width}px`, height: `${height}px`, borderRadius: radius });
+      const land = () => {
+        flying.remove();
+        wrap.classList.remove("awaited");
+      };
+      flying.animate([box(start, "7px"), box(end, "14px 14px 0 0")], { duration: 380, easing: "cubic-bezier(0.2, 0.8, 0.2, 1)" }).finished.then(land, land);
+    };
+  }
+
   function pickOnMap(id) {
+    const grow = growIntoCard(id);
     selectLandmark(id);
+    grow();
     const item = findPlace(id);
     if (!item || !mlMap || roundMap || MOBILE_QUERY.matches || state.orbiting || mlMap.isMoving()) return;
     const map = mlMap.getContainer().getBoundingClientRect();
@@ -4330,29 +4426,43 @@
   /* ---------------- ATLAS & REGION LOADING ---------------- */
 
   const bordersOnTheWay = new Map();
-  const bordersUrl = (atlas) => `/api/atlas/${encodeURIComponent(atlas)}/borders?v=4`;
+  const roughBorders = new Set(); // atlases of which only the light borders are there
+  const bordersUrl = (atlas, light = roughBorders.has(atlas)) => `/api/atlas/${encodeURIComponent(atlas)}/borders${light ? "-light" : ""}?v=4`;
+  const DETAIL_ZOOM = 3.5; // from here on the difference shows. See LIGHT_DEGREES in scripts/build_borders.py
 
-  async function ensureAtlasBordersLoaded(atlas) {
+  // The detailed borders of the world are 3.4 MB, so they wait until they are needed
+  async function loadDetailedBorders() {
+    if (state.atlas !== "world" || !roughBorders.has("world") || roundMap || mlMap.getZoom() < DETAIL_ZOOM) return;
+    await ensureAtlasBordersLoaded("world", true);
+    if (state.atlas === "world" && !roughBorders.has("world")) updateBordersAndOverlays();
+  }
+
+  async function ensureAtlasBordersLoaded(atlas, detailed = false) {
     if (atlas === "vegas") {
       state.bordersByAtlas.set("vegas", { type: "FeatureCollection", features: [] });
       state.regionLabelsByAtlas.set("vegas", { type: "FeatureCollection", features: [] });
       return;
     }
-    if (state.bordersByAtlas.has(atlas)) return;
-    if (!bordersOnTheWay.has(atlas)) {
+    if (state.bordersByAtlas.has(atlas) && !(detailed && roughBorders.has(atlas))) return;
+    const light = atlas === "world" && !detailed;
+    const key = `${atlas}${light ? " light" : ""}`;
+    if (!bordersOnTheWay.has(key)) {
       const load = async () => {
         try {
-          const geo = await fetchJson(bordersUrl(atlas));
+          const geo = await fetchJson(bordersUrl(atlas, light));
+          if (light && state.bordersByAtlas.has(atlas)) return; // the detailed ones were faster
+          roughBorders[light ? "add" : "delete"](atlas);
           state.bordersByAtlas.set(atlas, geo);
           state.regionLabelsByAtlas.set(atlas, computeRegionLabelGeoJson(geo));
         } catch (e) {
           console.warn("Borders load error:", e);
+        } finally {
+          bordersOnTheWay.delete(key);
         }
-        bordersOnTheWay.delete(atlas);
       };
-      bordersOnTheWay.set(atlas, load());
+      bordersOnTheWay.set(key, load());
     }
-    await bordersOnTheWay.get(atlas);
+    await bordersOnTheWay.get(key);
   }
 
   const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=13`;
@@ -4453,7 +4563,7 @@
       regionNamesBtn.textContent = `${capUnit} Names`;
       top3UnitBtn.textContent = `Top 3 / ${meta.unit}`;
     } else if (state.rankMode === "top3-unit") {
-      state.rankMode = "all";
+      state.rankMode = "auto";
     }
 
     populateRegionSelect(meta);
@@ -4480,7 +4590,7 @@
     let data;
     try {
       data = (await opts.fetched) || (await fetchJson(regionUrl(state.atlas, slug)));
-      if (slug === ROUND_SLUG) await ensureAtlasBordersLoaded(state.atlas); // the round map is drawn from them
+      if (slug === ROUND_SLUG) await ensureAtlasBordersLoaded(state.atlas, true); // the round map is drawn from them
     } catch (e) {
       if (seq !== navSeq) return;
       if (state.region && state.atlas !== "vegas") regionSelect.value = state.region.slug;
@@ -4875,7 +4985,7 @@
     state.filter = "all";
     state.placeGroup = "all";
     state.eraFilter = "all";
-    state.rankMode = "all";
+    if (state.rankMode !== "all") state.rankMode = "auto";
     if (state.playing) setPlaying(false);
     state.timeMachine = false;
     state.sliderPos = 1000;
@@ -4907,6 +5017,207 @@
   });
   document.addEventListener("click", (e) => {
     if (!e.target.closest(".search-box")) hideGlobalSearch();
+  });
+
+  /* ---------------- PLAY HISTORY ---------------- */
+
+  // The places of the region appear in the order in which they were built. Only those with a known year: natural
+  // places and the ones that are just "historic" have a stand-in year.
+  const HISTORY_MS = 34000;
+  const HISTORY_STEPS = 48; // groups of places that light up together, each a layer: changing one number of a layer is cheap
+  const HISTORY_FACES = 18; // best-known places that are shown with their photo
+  const HISTORY_HIDDEN = ["atlas-gpu-points", "atlas-gpu-labels", "atlas-region-names", "atlas-borders-others", "atlas-border-casing", "atlas-border-dashed", "vegas-strip-core"];
+  const HISTORY_NEAR_KM = 7200;
+  const GRIM = /camp\b|massacre|genocide|holocaust|prison|execution|extermination/i;
+  const historyShow = document.getElementById("historyShow");
+  const historyPlace = document.getElementById("historyPlace");
+  const historyPauseBtn = document.getElementById("historyPauseBtn");
+  let historyRun = null; // the running show
+
+  const historyLayer = (i) => `history-${i}`;
+  const historyRadius = () => (mlMap.getZoom() < 3 ? 2.3 : 3.6);
+
+  // Where the globe is turned to: over all the time from the first to the last year
+  const historyCenter = (at) => [70 - 160 * at, 26 + 8 * Math.sin(Math.PI * at)];
+
+  function historyPlaces() {
+    return (state.region?.landmarks || [])
+      .filter((item) => item.category !== "natural" && /\d/.test(item.yearDisplay) && !(roundMap && item.lat > PolarMap.EDGE))
+      .map((item) => ({ item, pos: yearToPos(item.built) }))
+      .sort((a, b) => a.pos - b.pos);
+  }
+
+  async function startHistory() {
+    if (!mlMap || !state.styleReady || historyRun) return;
+    const places = historyPlaces();
+    if (quiz) stopQuiz();
+    if (state.orbiting) setOrbiting(false);
+    if (state.playing) setPlaying(false);
+    stopTour();
+    stopSpeaking();
+    closeFavorites();
+    setOptionsOpen(false);
+    if (state.selectedId) closeDetailBtn.click();
+    const show = { places, at: 0, last: null, paused: false, lit: -1, counted: 0, face: -1, frame: 0, marker: null, faces: [], camera: null };
+    historyRun = show;
+    appShell.classList.add("history-on");
+    historyShow.classList.remove("hidden");
+    mlMap.resize();
+
+    const world = state.region.slug === "all-world";
+    // In 3D the globe turns from the ancient Near East by way of Europe to the Americas
+    show.turns = world && state.is3D && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const cam = regionCamera(state.region);
+    const foot = historyShow.querySelector(".history-foot").offsetHeight + 34;
+    mlMap.jumpTo({ center: show.turns ? historyCenter(0) : cam.center, zoom: cam.zoom - (world ? 0.12 : 0.35), pitch: 0, bearing: 0, padding: { top: 0, right: 0, left: 0, bottom: foot } });
+
+    HISTORY_HIDDEN.forEach((id) => mlMap.getLayer(id) && mlMap.setLayoutProperty(id, "visibility", "none"));
+    const stepOf = (pos) => Math.min(HISTORY_STEPS - 1, Math.floor((pos / 1000) * HISTORY_STEPS));
+    mlMap.addSource("history", {
+      type: "geojson",
+      data: {
+        type: "FeatureCollection",
+        features: places.map(({ item, pos }) => ({
+          type: "Feature",
+          geometry: { type: "Point", coordinates: onMap(item) },
+          properties: { step: stepOf(pos), color: markerColor(item) },
+        })),
+      },
+    });
+    for (let i = 0; i < HISTORY_STEPS; i++) {
+      mlMap.addLayer({
+        id: historyLayer(i),
+        type: "circle",
+        source: "history",
+        filter: ["==", ["get", "step"], i],
+        paint: {
+          "circle-color": ["get", "color"],
+          "circle-opacity": 0,
+          "circle-opacity-transition": { duration: 250 },
+          "circle-radius": 11,
+          "circle-radius-transition": { duration: 1100 },
+          "circle-blur": 0.9,
+          "circle-blur-transition": { duration: 1100 },
+        },
+      });
+    }
+
+    // One face for each stretch of the timeline: its best-known place that has a photo
+    await photoFile;
+    if (historyRun !== show) return;
+    for (let i = 0; i < HISTORY_FACES; i++) {
+      const from = (i / HISTORY_FACES) * 1000;
+      const best = places
+        .filter(({ item, pos }) => pos >= from && pos < from + 1000 / HISTORY_FACES && !GRIM.test(`${item.name} ${item.condition}`))
+        .filter(({ item }) => /\.jpe?g/i.test(storedPhotos.get(item.id) || ""))
+        .filter(({ item, pos }) => !show.turns || kmBetween([item.lng, item.lat], historyCenter(pos / 1000)) < HISTORY_NEAR_KM) // on the side in view
+        .reduce((a, b) => (!a || b.item.notability > a.item.notability ? b : a), null);
+      if (!best) continue;
+      new Image().src = storedPhotos.get(best.item.id); // so that it is there in time
+      show.faces.push(best);
+    }
+    drawHistory(0);
+    show.frame = requestAnimationFrame(playHistory);
+  }
+
+  function playHistory(now) {
+    const show = historyRun;
+    if (!show) return;
+    if (!show.paused) {
+      const passed = show.last === null ? 0 : Math.min(100, now - show.last); // a hidden tab does not skip ahead
+      show.at = Math.min(1, show.at + passed / HISTORY_MS);
+      drawHistory(show.at);
+      if (show.at === 1) pauseHistory(true);
+    }
+    show.last = now;
+    show.frame = requestAnimationFrame(playHistory);
+  }
+
+  function drawHistory(at) {
+    const show = historyRun;
+    const pos = at * 1000;
+    const year = posToYear(pos);
+    document.getElementById("historyYear").textContent = formatYear(year);
+    const era = state.eras.find((e) => year >= e.start && year <= e.end) || state.eras.at(-1);
+    document.getElementById("historyEra").textContent = era?.name || "";
+    document.getElementById("historyBar").style.transform = `scaleX(${at})`;
+    if (show.turns) mlMap.jumpTo({ center: historyCenter(at) });
+
+    const step = at === 1 ? HISTORY_STEPS - 1 : Math.floor(at * HISTORY_STEPS) - 1;
+    while (show.lit < step) {
+      show.lit += 1;
+      const id = historyLayer(show.lit);
+      mlMap.setPaintProperty(id, "circle-opacity", 0.95);
+      mlMap.setPaintProperty(id, "circle-radius", historyRadius());
+      mlMap.setPaintProperty(id, "circle-blur", 0);
+    }
+    while (show.counted < show.places.length && (at === 1 || show.places[show.counted].pos <= pos)) show.counted += 1;
+    document.getElementById("historyCount").textContent = `${show.counted.toLocaleString("en")} of ${show.places.length.toLocaleString("en")} places with a known year`;
+
+    let face = show.face;
+    while (face + 1 < show.faces.length && show.faces[face + 1].pos <= pos) face += 1;
+    if (face !== show.face) {
+      show.face = face;
+      showHistoryFace(show.faces[face].item);
+    }
+  }
+
+  function showHistoryFace(item) {
+    const show = historyRun;
+    historyPlace.classList.remove("shown");
+    show.marker?.remove();
+    const element = document.createElement("div");
+    element.className = "history-ring";
+    show.marker = new maplibregl.Marker({ element }).setLngLat(onMap(item)).addTo(mlMap);
+    setTimeout(() => {
+      if (historyRun !== show || show.faces[show.face].item !== item) return;
+      historyPlace.innerHTML = `<img src="${escapeHtml(storedPhotos.get(item.id))}" alt="" /><div><b>${escapeHtml(item.name)}</b><small>${escapeHtml([item.yearDisplay, item.regionName].filter(Boolean).join(" · "))}</small></div>`;
+      historyPlace.classList.add("shown");
+    }, 180);
+  }
+
+  function pauseHistory(on) {
+    if (!historyRun) return;
+    historyRun.paused = on;
+    historyPauseBtn.textContent = !on ? "Pause" : historyRun.at === 1 ? "Play again" : "Continue";
+  }
+
+  function toggleHistory() {
+    if (historyRun.at === 1) {
+      stopHistory();
+      startHistory();
+    } else pauseHistory(!historyRun.paused);
+  }
+
+  function stopHistory() {
+    const show = historyRun;
+    if (!show) return;
+    historyRun = null;
+    cancelAnimationFrame(show.frame);
+    show.marker?.remove();
+    historyPlace.classList.remove("shown");
+    historyShow.classList.add("hidden");
+    historyPauseBtn.textContent = "Pause";
+    appShell.classList.remove("history-on");
+    if (state.styleReady) {
+      for (let i = 0; i < HISTORY_STEPS; i++) if (mlMap.getLayer(historyLayer(i))) mlMap.removeLayer(historyLayer(i));
+      if (mlMap.getSource("history")) mlMap.removeSource("history");
+      if (mlMap.getLayer("atlas-gpu-points")) mlMap.setLayoutProperty("atlas-gpu-points", "visibility", "visible");
+      updateBordersAndOverlays();
+    }
+    mlMap.resize();
+    applySidebar();
+    const cam = regionCamera(state.region);
+    mlMap.jumpTo({ center: cam.center, zoom: cam.zoom, pitch: state.is3D ? cam.pitch ?? 44 : 0, bearing: 0, padding: { top: 0, right: 0, bottom: 0, left: 0 } });
+    renderAll();
+  }
+
+  const historyBtn = document.getElementById("historyBtn");
+  historyBtn.addEventListener("click", startHistory);
+  historyPauseBtn.addEventListener("click", toggleHistory);
+  document.getElementById("historyCloseBtn").addEventListener("click", () => {
+    stopHistory();
+    historyBtn.focus({ preventScroll: true });
   });
 
   /* ---------------- GUIDED TOUR ---------------- */
@@ -5337,7 +5648,7 @@
     renderQuiz();
     let capitals = null;
     try {
-      [capitals] = await Promise.all([kind === "capitals" ? loadCapitals() : null, kind === "view" ? null : goTo(atlas, slug), ensureAtlasBordersLoaded(atlas)]);
+      [capitals] = await Promise.all([kind === "capitals" ? loadCapitals() : null, kind === "view" ? null : goTo(atlas, slug), ensureAtlasBordersLoaded(atlas, true)]);
     } catch (e) {
       if (quiz === run) stopQuiz();
       showLoadError(e, () => startQuiz(set));
@@ -5914,7 +6225,8 @@
     if (e.key !== "Escape") return;
     const optionsOpen = mapActionsEl.classList.contains("open") || Boolean(mapActionsEl.querySelector(".action-menu.open"));
     setOptionsOpen(false);
-    if (favoritesShown) closeFavorites();
+    if (historyRun) stopHistory();
+    else if (favoritesShown) closeFavorites();
     else if (quiz) stopQuiz();
     else if (tourActive) stopTour();
     else if (!optionsOpen && state.selectedId && e.target !== searchInput) closeDetailBtn.click();

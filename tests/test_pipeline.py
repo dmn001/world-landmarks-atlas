@@ -26,7 +26,7 @@ from pipeline.join_pageviews import join_pageviews
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from build_photos import expand, photos_by_title, shorten, title_of  # noqa: E402
+from build_photos import expand, photos_by_title, shorten, title_of, with_choices  # noqa: E402
 from country_regions import COUNTRIES  # noqa: E402
 
 
@@ -576,6 +576,24 @@ class NamingTest(unittest.TestCase):
         self.assertEqual(photos_by_title(["ur", "Old name", "Unanswered"], answer), {"ur": "", "Old name": "https://example.org/b.jpg"})
         self.assertEqual(title_of("https://en.wikipedia.org/wiki/Caf%C3%A9_X"), "Café X")
         self.assertIsNone(title_of("https://en.wikipedia.org/wiki/Special:Search?search=x"))
+
+    def test_chosen_photos_are_in_use_and_can_be_put_back(self) -> None:
+        photos = json.loads(Path("data/photos.json").read_text(encoding="utf-8"))["photos"]
+        choices = json.loads(Path("data/photo-choices.json").read_text(encoding="utf-8"))
+        self.assertEqual(with_choices(photos), photos, "run scripts/build_photos.py --apply-choices")
+        self.assertEqual([title for title, choice in choices.items() if set(choice) != {"use", "was"}], [])
+        former = with_choices(photos, "was")
+        self.assertEqual(former["Eiffel Tower"], choices["Eiffel Tower"]["was"])
+        self.assertEqual(with_choices(former), photos)
+
+    def test_light_borders_have_the_same_countries(self) -> None:
+        client = app.test_client()
+        full, light = (client.get(f"/api/atlas/world/{name}").get_json()["features"] for name in ("borders", "borders-light"))
+        self.assertEqual([f["properties"] for f in light], [f["properties"] for f in full])
+        self.assertTrue(all(f["geometry"]["coordinates"] for f in light))
+        shapes = {f["properties"]["slug"]: f["geometry"] for f in light}
+        self.assertTrue(point_in_geom(2.35, 48.85, shapes["france"]))
+        self.assertFalse(point_in_geom(2.35, 48.85, shapes["germany"]))
 
     def test_photos_are_served_with_the_places(self) -> None:
         client = app.test_client()

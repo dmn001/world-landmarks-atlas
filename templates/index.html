@@ -48,7 +48,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=43" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=44" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -112,17 +112,18 @@
           <div class="notability-header">
             <span>Highlight / Tour Mode</span>
             <div class="sort-toggle" role="group" aria-label="Sort list">
-              <button id="sortChronoBtn" class="sort-chip active" data-sort="chrono" title="Sort sidebar chronologically">Chrono</button>
-              <button id="sortRankBtn" class="sort-chip" data-sort="rank" title="Sort sidebar by notability rank">Ranked</button>
+              <button id="sortRankBtn" class="sort-chip active" data-sort="rank" title="Best-known places first">Ranked</button>
+              <button id="sortChronoBtn" class="sort-chip" data-sort="chrono" title="Oldest places first">Chrono</button>
             </div>
           </div>
           <div class="rank-pills" role="radiogroup" aria-label="Show top landmarks">
-            <button class="rank-pill active" data-rank="all" role="radio" aria-checked="true">All</button>
+            <button class="rank-pill active" data-rank="auto" role="radio" aria-checked="true" title="Every place, as small points when zoomed out. The better known a place, the larger its point">Auto</button>
+            <button class="rank-pill" data-rank="all" role="radio" aria-checked="false" title="Every place, all with large points">All</button>
             <button id="top3UnitBtn" class="rank-pill" data-rank="top3-unit" role="radio" aria-checked="false">Top 3 / country</button>
             <button class="rank-pill" data-rank="top10" role="radio" aria-checked="false">Top 10</button>
-            <button class="rank-pill" data-rank="top20" role="radio" aria-checked="false">Top 20</button>
-            <button class="rank-pill" data-rank="top50" role="radio" aria-checked="false">Top 50</button>
-            <button class="rank-pill" data-rank="top100" role="radio" aria-checked="false">Top 100</button>
+            <button class="rank-pill" data-rank="top20" role="radio" aria-checked="false" aria-label="Top 20" title="Only the 20 best-known places">20</button>
+            <button class="rank-pill" data-rank="top50" role="radio" aria-checked="false" aria-label="Top 50" title="Only the 50 best-known places">50</button>
+            <button class="rank-pill" data-rank="top100" role="radio" aria-checked="false" aria-label="Top 100" title="Only the 100 best-known places">100</button>
           </div>
           <label class="toggle-label view-toggle" title="List and rank only the places on screen, in any country. Updates when you move the map. Shortcut: V">
             <input type="checkbox" id="viewOnlyToggle" />
@@ -175,6 +176,7 @@
             <button id="fitBtn" class="action-btn" title="Recenter current region">Center</button>
             <button id="orbitBtn" class="action-btn" title="Slowly orbit camera around current view">⟳ Orbit</button>
             <button id="tourBtn" class="action-btn" title="Guided tour of the top 10 places in the list: see where each one is, then fly in">▶ Tour</button>
+            <button id="historyBtn" class="action-btn" type="button" title="Watch the places here appear through time, in half a minute">History</button>
             <button id="copyLinkBtn" class="action-btn" type="button" title="Copy a link that opens exactly this view">Copy link</button>
           </div>
           <div class="action-menu">
@@ -227,6 +229,21 @@
       <section id="quizPanel" class="quiz-panel hidden" aria-label="Quiz"></section>
 
       <section id="favoritesPanel" class="favorites-panel hidden" aria-label="Favorite places"></section>
+
+      <!-- Play history: covers the map with only a year, and the best-known place of the moment -->
+      <section id="historyShow" class="history-show hidden" aria-label="Play history">
+        <div id="historyPlace" class="history-place" aria-hidden="true"></div>
+        <div class="history-foot">
+          <strong id="historyYear" class="history-year"></strong>
+          <span id="historyEra" class="history-era"></span>
+          <div class="history-bar" aria-hidden="true"><span id="historyBar"></span></div>
+          <span id="historyCount" class="history-count"></span>
+          <div class="history-buttons">
+            <button id="historyPauseBtn" class="action-btn" type="button">Pause</button>
+            <button id="historyCloseBtn" class="action-btn" type="button" title="Back to the map (Esc)">Close</button>
+          </div>
+        </div>
+      </section>
 
       <!-- Dynamic Legend -->
       <div id="mapLegend" class="map-legend" aria-label="Map legend"></div>
@@ -342,11 +359,11 @@
     </main>
   </div>
 
-  <script src="{{ url_for('static', filename='links.js') }}?v=3"></script>
+  <script src="{{ url_for('static', filename='links.js') }}?v=4"></script>
   <script src="{{ url_for('static', filename='polar.js') }}?v=1"></script>
   <script src="{{ url_for('static', filename='photos.js') }}?v=3"></script>
-  <script src="{{ url_for('static', filename='photo-layout.js') }}?v=7"></script>
+  <script src="{{ url_for('static', filename='photo-layout.js') }}?v=8"></script>
   <script src="{{ url_for('static', filename='favorites.js') }}?v=2"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=62"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=63"></script>
 </body>
 </html>

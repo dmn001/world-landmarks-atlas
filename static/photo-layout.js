@@ -185,7 +185,11 @@
 
   /* The other layout: photos around the edge of the map, like a frame, each with a line to its place. For views in which
      too few photos fit on the map. */
-  const TILE = { width: 112, height: 78 };
+  // The photos are larger on a wide map, where the same size would look small
+  function tileFor(width) {
+    const scale = width < 1000 ? 1 : clamp(1.12 + (width - 1000) * 0.00018, 1.12, 1.34);
+    return { width: Math.round(112 * scale), height: Math.round(78 * scale) };
+  }
   const TILE_GAP = 8;
   const LONGEST_LINE = 0.45; // as a share of the diagonal of the map: just enough for places in the middle
   const LONG_LINE = 1; // how much the length of a line counts against its direction
@@ -196,6 +200,7 @@
   // Free spots around the edge of the area, evenly spread along each side. A card that lies over the right side, from x = card,
   // takes the spots there: a column beside it replaces them, and all other spots stay as they are
   function frameSlots({ x1, y1, x2, y2 }, taken, card = Infinity) {
+    const TILE = tileFor(x2 - x1);
     const slots = [];
     const along = (from, to, size) => {
       const count = Math.floor((to - from + TILE_GAP) / (size + TILE_GAP));

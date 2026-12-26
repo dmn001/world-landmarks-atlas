@@ -7,6 +7,13 @@ places it can load the pictures straight away, and only asks Wikipedia when an a
     python scripts/build_photos.py --refresh    ask again for every place, for photos that have changed
     python scripts/build_photos.py --dry-run    only say how much there is to do
 
+data/photo-choices.json has pictures that were chosen by hand, mostly because Wikipedia shows a logo that is not
+free to use elsewhere. They win over what Wikipedia answers. "use" is the chosen one, empty for none, and "was" the
+former one. Neither of these asks Wikipedia anything:
+
+    python scripts/build_photos.py --apply-choices     put the chosen pictures in, after a change to that file
+    python scripts/build_photos.py --without-choices   put the former pictures back
+
 Only article titles are sent, 50 at a time. Wikimedia allows 10 requests a minute from a script that does not
 say who runs it, and 200 with contact details in --user-agent (then use --per-minute 100, for example):
 https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits
@@ -24,6 +31,7 @@ from pathlib import Path
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 OUT_FILE = DATA_DIR / "photos.json"
+CHOICES_FILE = DATA_DIR / "photo-choices.json"
 API = "https://en.wikipedia.org/w/api.php"
 WIDTH = 330  # what the page summaries of Wikipedia use, so it is always ready to be sent
 BATCH = 50
@@ -85,7 +93,7 @@ def ask(titles, user_agent):
     """Photo address by title. A title is left out when the answer does not cover it."""
     query = urllib.parse.urlencode({
         "action": "query", "format": "json", "formatversion": 2, "redirects": 1, "maxlag": 5,
-        "prop": "pageimages", "piprop": "thumbnail", "pithumbsize": WIDTH, "pilicense": "any", "pilimit": BATCH,
+        "prop": "pageimages", "piprop": "thumbnail", "pithumbsize": WIDTH, "pilicense": "free", "pilimit": BATCH,
         "titles": "|".join(titles),
     })
     request = urllib.request.Request(API, data=query.encode(), headers={"User-Agent": user_agent})
@@ -109,6 +117,12 @@ def photos_by_title(titles, answer):
     return found
 
 
+def with_choices(photos, field="use"):
+    """The photos with those chosen by hand, or with field="was" the ones they replaced"""
+    choices = json.loads(CHOICES_FILE.read_text(encoding="utf-8")) if CHOICES_FILE.exists() else {}
+    return photos | {title: choice[field] for title, choice in choices.items() if title in photos}
+
+
 def save(photos):
     lines = ",\n".join(f"{json.dumps(t, ensure_ascii=False)}: {json.dumps(photos[t], ensure_ascii=False)}" for t in sorted(photos))
     temporary = OUT_FILE.with_suffix(".tmp")
@@ -120,12 +134,21 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--refresh", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--apply-choices", action="store_true")
+    parser.add_argument("--without-choices", action="store_true")
     parser.add_argument("--per-minute", type=float, default=8)
     parser.add_argument("--user-agent", default="photo-address-collector/1.0 (Python urllib)")
     options = parser.parse_args()
 
     titles = all_titles()
     stored = json.loads(OUT_FILE.read_text(encoding="utf-8"))["photos"] if OUT_FILE.exists() else {}
+    if options.apply_choices or options.without_choices:
+        photos = with_choices(stored, "was" if options.without_choices else "use")
+        changed = sum(photos[title] != stored[title] for title in stored)
+        if not options.dry_run:
+            save(photos)
+        print(f"{changed} pictures {'would change' if options.dry_run else 'changed'}")
+        return
     photos = {title: stored[title] for title in titles if title in stored}
     wanted = titles if options.refresh else [title for title in titles if title not in photos]
     batches = [wanted[i : i + BATCH] for i in range(0, len(wanted), BATCH)]
@@ -153,7 +176,7 @@ def main():
         unanswered += len(batches[at]) - len(found)
         at += 1
         if at % 10 == 0 or at == len(batches):
-            save(photos)
+            save(with_choices(photos))
             print(f"{at}/{len(batches)} requests, {len(photos)} articles, {sum(map(bool, photos.values()))} with a photo", flush=True)
         if at < len(batches):
             time.sleep(max(0, 60 / options.per_minute - (time.monotonic() - started)))

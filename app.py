@@ -400,6 +400,11 @@ def api_atlas_meta(atlas):
     })
 
 
+@app.route("/api/atlas/world/borders-light")
+def api_world_borders_light():
+    return send_file(DATA_DIR / "world" / "borders-light.geojson", mimetype="application/geo+json")
+
+
 @app.route("/api/atlas/<atlas>/borders")
 def api_atlas_borders(atlas):
     if atlas == "vegas":

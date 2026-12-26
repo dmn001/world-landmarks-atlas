@@ -14,7 +14,7 @@
 (() => {
   const MAP_NAMES = { road: "topo", satellite: "satellite" };
   // Setting -> its name in the address, and its default
-  const FILTERS = { placeGroup: ["kind", "all"], filter: ["type", "all"], eraFilter: ["era", "all"], rankMode: ["top", "all"], sortMode: ["sort", "chrono"] };
+  const FILTERS = { placeGroup: ["kind", "all"], filter: ["type", "all"], eraFilter: ["era", "all"], rankMode: ["top", "auto"], sortMode: ["sort", "rank"] };
 
   // Chat apps end a link at some punctuation, so that is encoded too
   const encode = (text) => encodeURIComponent(text).replace(/[!'()*.~]/g, (c) => `%${c.charCodeAt(0).toString(16).toUpperCase()}`);
